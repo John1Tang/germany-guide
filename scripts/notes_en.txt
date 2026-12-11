@@ -1,0 +1,247 @@
+0	state	DE-BW	sight	Heidelberger Schloss	Romantic castle ruins above the old town of Heidelberg, with the famous big wine barrel in the cellar.
+1	state	DE-BW	sight	Schwarzwald	Forested mountains in the west, known for hiking, cuckoo clocks and the cake named after it.
+2	state	DE-BW	sight	Bodensee	Large lake in the south, shared with Switzerland and Austria; the flower island Mainau is a favourite.
+3	state	DE-BW	sight	Mercedes-Benz Museum & Porsche Museum	Two car museums in Stuttgart, the state capital.
+4	state	DE-BW	food	Maultaschen	Square pasta parcels filled with minced meat, spinach and onions; served in broth or fried with egg.
+5	state	DE-BW	food	Spätzle & Käsespätzle	Soft hand-scraped egg noodles; Käsespätzle is layered with cheese and fried onions.
+6	state	DE-BW	food	Schwarzwälder Kirschtorte	Chocolate sponge with cherries, cream and kirsch.
+7	state	DE-BY	sight	Schloss Neuschwanstein	King Ludwig II’s fairy-tale castle near Füssen in the Allgäu Alps.
+8	state	DE-BY	sight	Zugspitze	Germany’s highest mountain (2,962 m), on the Austrian border.
+9	state	DE-BY	sight	Rothenburg ob der Tauber	Medieval walled town on the Romantic Road, with the Käthe-Wohlfahrt Christmas shop.
+10	state	DE-BY	sight	München	The state capital, home of Oktoberfest, Marienplatz and the English Garden.
+11	state	DE-BY	food	Weißwurst	Mild veal sausage, traditionally eaten before noon with sweet mustard and a pretzel.
+12	state	DE-BY	food	Brezn	The Bavarian pretzel with its dark, glossy crust and coarse salt.
+13	state	DE-BY	food	Obatzda	Creamy spread of Camembert, butter, paprika and onion, a beer-garden classic.
+14	state	DE-BY	food	Schweinshaxe	Roasted pork knuckle with crispy skin, served with dumplings and beer.
+15	state	DE-BE	sight	Brandenburger Tor	Berlin’s most famous landmark and a symbol of German reunification.
+16	state	DE-BE	sight	Reichstagsgebäude	Seat of the German parliament (Bundestag), with a glass dome visitors can walk up.
+17	state	DE-BE	sight	Museumsinsel	UNESCO-listed island in the Spree with five museums, including the Pergamon Museum.
+18	state	DE-BE	sight	East Side Gallery	The longest surviving stretch of the Berlin Wall, painted by artists.
+19	state	DE-BE	food	Currywurst	Sliced pork sausage with curry ketchup and curry powder, usually with chips. Invented in Berlin in 1949.
+20	state	DE-BE	food	Berliner Pfannkuchen	Jam-filled doughnut; in Berlin a doughnut is called “Pfannkuchen”.
+21	state	DE-BE	food	Döner Kebab	The döner sandwich in bread became popular across Germany from West Berlin.
+22	state	DE-BB	sight	Park Sanssouci	UNESCO-listed palace and park of Frederick the Great.
+23	state	DE-BB	sight	Spreewald	Biosphere reserve of canals and villages southeast of Berlin, explored by punt boat (Kahn).
+24	state	DE-BB	sight	Schloss Cecilienhof	Country house in Potsdam where the 1945 Potsdam Conference took place.
+25	state	DE-BB	sight	Filmpark Babelsberg	Theme park at one of Europe’s oldest large film studio sites, in Potsdam.
+26	state	DE-BB	food	Spreewälder Gurken	Pickled gherkins from the Spreewald, a protected regional speciality.
+27	state	DE-BB	food	Spreewälder Leinöl	Linseed oil eaten with potatoes and quark – a simple regional classic.
+28	state	DE-HB	sight	Rathaus und Roland	Gothic-Renaissance town hall and the Roland statue; both are UNESCO World Heritage.
+29	state	DE-HB	sight	Bremer Stadtmusikanten	Bronze statue of the donkey, dog, cat and rooster from the Grimm fairy tale, next to the town hall.
+30	state	DE-HB	sight	Schnoorviertel	Bremen’s oldest quarter, with tiny lanes and small houses.
+31	state	DE-HB	sight	Böttcherstraße	Short street famous for its expressionist brick architecture.
+32	state	DE-HB	food	Kohl und Pinkel	Kale stew with smoked Pinkel sausage, a winter dish of Bremen and the surrounding region.
+33	state	DE-HB	food	Bremer Knipp	Pan-fried sausage-like speciality made from meat, oats and spices.
+34	state	DE-HH	sight	Speicherstadt	UNESCO-listed historic warehouse quarter built on oak piles.
+35	state	DE-HH	sight	Elbphilharmonie	Concert hall with a wave-shaped glass top on an old warehouse, opened in 2017.
+36	state	DE-HH	sight	Miniatur Wunderland	The world’s largest model railway, in the Speicherstadt.
+37	state	DE-HH	sight	Hamburger Hafen	One of Europe’s largest ports; harbour tours leave from the Landungsbrücken piers.
+38	state	DE-HH	food	Franzbrötchen	Cinnamon-sugar pastry, a Hamburg bakery classic.
+39	state	DE-HH	food	Fischbrötchen	Bread roll filled with herring, salmon or other fish.
+40	state	DE-HH	food	Labskaus	Sailors’ dish of corned beef, potatoes and beetroot, usually with a fried egg and pickled herring.
+41	state	DE-HE	sight	Römer	Frankfurt’s medieval city hall on the Römerberg square.
+42	state	DE-HE	sight	Bergpark Wilhelmshöhe	UNESCO-listed hillside park with the Hercules monument and water features.
+43	state	DE-HE	sight	Rheingau	Famous Riesling wine region on the Rhine, west of Wiesbaden.
+44	state	DE-HE	sight	Deutsche Märchenstraße	Tourist route from Hanau (Brothers Grimm) north to Bremen, passing through Hesse.
+45	state	DE-HE	food	Frankfurter Grüne Soße	Cold herb sauce with seven herbs, usually served with eggs and potatoes.
+46	state	DE-HE	food	Handkäs mit Musik	Sour-milk cheese marinated with onions, vinegar and oil; “Musik” refers to the onions’ effect.
+47	state	DE-HE	food	Apfelwein	Frankfurt’s traditional cider, served in a ribbed glass called a Geripptes.
+48	state	DE-MV	sight	Kreidefelsen auf Rügen	White chalk cliffs in Jasmund National Park on Germany’s largest island, with the Königsstuhl.
+49	state	DE-MV	sight	Schweriner Schloss	Romantic palace on an island in Lake Schwerin; seat of the state parliament.
+50	state	DE-MV	sight	Stralsund und Wismar	Hanseatic old towns on the Baltic, together a UNESCO World Heritage site.
+51	state	DE-MV	sight	Müritz	Large lake in the Mecklenburg Lake District, part of a national park.
+52	state	DE-MV	food	Fischbrötchen	Roll with herring, mackerel or smoked fish – typical on the Baltic coast.
+53	state	DE-MV	food	Sanddorn	Orange Baltic berries made into juice, jam and sweets.
+54	state	DE-MV	food	Rote Grütze	Red berry compote, often served with vanilla sauce or cream.
+55	state	DE-NI	sight	Herrenhäuser Gärten	Baroque gardens with fountains and a palace museum.
+56	state	DE-NI	sight	Lüneburger Heide	Heathland famous for purple heather in late summer and the Heidschnucke sheep.
+57	state	DE-NI	sight	Harz	Forested low mountains with the Brocken peak; shared with Saxony-Anhalt and Thuringia.
+58	state	DE-NI	sight	Wattenmeer	UNESCO-listed tidal flats on the North Sea coast, with the East Frisian Islands.
+59	state	DE-NI	food	Grünkohl mit Pinkel	Winter kale dish with smoked sausage, popular in the northwest.
+60	state	DE-NI	food	Braunschweiger Mettwurst	Soft smoked pork sausage from Braunschweig, spread on bread.
+61	state	DE-NI	food	Heidschnuckenbraten	Roast of the small Lüneburg Heath sheep.
+62	state	DE-NW	sight	Kölner Dom	Gothic cathedral and UNESCO World Heritage site, right next to Cologne’s main station.
+63	state	DE-NW	sight	Zeche Zollverein	UNESCO-listed former coal mine and coking plant in the Ruhr area.
+64	state	DE-NW	sight	Düsseldorfer Altstadt	Historic old town on the Rhine, known for its pubs.
+65	state	DE-NW	sight	Hermannsdenkmal	Statue in the Teutoburg Forest near Detmold commemorating Arminius.
+66	state	DE-NW	food	Rheinischer Sauerbraten	Beef marinated in vinegar and raisins, served with a sweet-sour gravy.
+67	state	DE-NW	food	Himmel un Ääd	Mashed potatoes (“earth”) and apple sauce (“heaven”), often with black pudding.
+68	state	DE-NW	food	Halve Hahn	Cologne pub snack: a rye roll with aged Gouda, pickles and onions – no chicken, despite the name.
+69	state	DE-RP	sight	Oberes Mittelrheintal	UNESCO-listed Rhine gorge with castles and the Lorelei rock.
+70	state	DE-RP	sight	Porta Nigra	Roman city gate in Trier, part of the city’s UNESCO-listed Roman monuments.
+71	state	DE-RP	sight	Dom zu Speyer	Huge Romanesque cathedral and burial place of medieval emperors; UNESCO-listed.
+72	state	DE-RP	sight	Moseltal	Steep vineyards and pretty wine villages along the Moselle river.
+73	state	DE-RP	food	Pfälzer Saumagen	Pig’s stomach filled with pork, potatoes and spices, sliced and fried – a Palatinate speciality.
+74	state	DE-RP	food	Dibbelabbes	Pan-fried grated-potato cake with leeks and bacon, shared with Saarland.
+75	state	DE-RP	food	Riesling	The region’s famous white wine; Germany’s largest wine-growing area is Rheinhessen.
+76	state	DE-SL	sight	Völklinger Hütte	UNESCO-listed former ironworks, now a museum and exhibition space.
+77	state	DE-SL	sight	Saarschleife	Dramatic horseshoe bend of the Saar river near Mettlach, seen from the Cloef viewpoint.
+78	state	DE-SL	sight	Ludwigskirche	Baroque Protestant church on Ludwigsplatz in Saarbrücken.
+79	state	DE-SL	food	Dibbelabbes	Pan-fried grated-potato dish with leeks, often served with apple sauce.
+80	state	DE-SL	food	Lyonnaiser	Fine sausage named after Lyon, often sliced into the Dibbelabbes or eaten cold.
+81	state	DE-SL	food	Schwenker	Pork steak grilled on a swinging grill (Schwenker).
+82	state	DE-ST	sight	Lutherstadt Wittenberg	Town where Martin Luther posted his 95 Theses in 1517; UNESCO-listed Luther sites.
+83	state	DE-ST	sight	Quedlinburg	UNESCO-listed old town with more than 2,000 half-timbered houses.
+84	state	DE-ST	sight	Bauhaus Dessau	The iconic 1926 Bauhaus school building, UNESCO World Heritage.
+85	state	DE-ST	sight	Magdeburger Dom	Gothic cathedral on the Elbe, the oldest Gothic cathedral in Germany.
+86	state	DE-ST	food	Salzwedeler Baumkuchen	Layered spit cake baked in rings on a rotating spit, from Salzwedel.
+87	state	DE-ST	food	Halloren Kugeln	Chocolate balls from Halloren in Halle, Germany’s oldest chocolate factory.
+88	state	DE-ST	food	Harzer Käse	Strong-smelling low-fat sour-milk cheese from the Harz region.
+89	state	DE-SN	sight	Frauenkirche Dresden	Baroque domed church, destroyed in 1945 and rebuilt, reopening in 2005.
+90	state	DE-SN	sight	Zwinger	Baroque palace complex with galleries, including the Old Masters Picture Gallery.
+91	state	DE-SN	sight	Semperoper	Famous opera house named after architect Gottfried Semper.
+92	state	DE-SN	sight	Sächsische Schweiz	Sandstone rock landscape on the Elbe southeast of Dresden, with the Bastei bridge.
+93	state	DE-SN	food	Dresdner Stollen	Christmas fruit bread with raisins, almonds and marzipan; sold at the Dresden Striezelmarkt.
+94	state	DE-SN	food	Eierschecke	Three-layer cake with a quark and egg-custard top.
+95	state	DE-SN	food	Quarkkäulchen	Fried patties of potato and quark, often served with sugar and cinnamon.
+96	state	DE-SH	sight	Holstentor	Brick Gothic city gate, the symbol of the Hanseatic city of Lübeck.
+97	state	DE-SH	sight	Lübecker Altstadt	UNESCO-listed old town on an island in the Trave, famous for marzipan.
+98	state	DE-SH	sight	Sylt	North Frisian island in the North Sea, known for long beaches and thatched houses.
+99	state	DE-SH	sight	Wattenmeer	UNESCO-listed tidal flats; mudflat hiking (Wattwandern) is popular.
+100	state	DE-SH	food	Lübecker Marzipan	Marzipan from Lübeck, made famous by the Niederegger company.
+101	state	DE-SH	food	Rote Grütze	Red berry compote served with cream or vanilla sauce.
+102	state	DE-SH	food	Friesischer Tee	Strong black tea served with rock sugar (Kluntje) and cream.
+103	state	DE-TH	sight	Wartburg	UNESCO-listed castle above Eisenach where Luther translated the New Testament into German.
+104	state	DE-TH	sight	Weimar	City of Goethe and Schiller, and birthplace of the Bauhaus; classical Weimar is UNESCO-listed.
+105	state	DE-TH	sight	Erfurter Dom & Krämerbrücke	Cathedral and the medieval bridge lined with houses in Erfurt’s old town.
+106	state	DE-TH	sight	Thüringer Wald	Forested low mountain range with the famous Rennsteig hiking trail.
+107	state	DE-TH	food	Thüringer Rostbratwurst	Grilled sausage with marjoram, traditionally served in a long roll.
+108	state	DE-TH	food	Thüringer Klöße	Large potato dumplings, often with a bread-cube centre, served with roasts.
+109	state	DE-TH	food	Rostbrätel	Marinated pork neck steak grilled over charcoal.
+110	city	berlin	sight	Brandenburger Tor	Neoclassical gate on Pariser Platz, symbol of German reunification.
+111	city	berlin	sight	Reichstagsgebäude	Home of the Bundestag, with a glass dome (advance registration needed).
+112	city	berlin	sight	Museumsinsel	Five museums on an island in the Spree; UNESCO World Heritage.
+113	city	berlin	sight	East Side Gallery	Longest remaining stretch of the Berlin Wall, covered in murals.
+114	city	berlin	sight	Fernsehturm	368 m tower at Alexanderplatz with a viewing platform.
+115	city	berlin	food	Currywurst	Sliced sausage with curry ketchup, invented in Berlin in 1949.
+116	city	berlin	food	Berliner Pfannkuchen	The jam-filled doughnut called “Berliner” elsewhere in Germany.
+117	city	berlin	food	Bulette	Berlin’s word for a fried minced-meat patty (Frikadelle).
+118	city	hamburg	sight	Speicherstadt	UNESCO-listed red-brick warehouses on canals.
+119	city	hamburg	sight	Elbphilharmonie	Concert hall with a public viewing plaza (Plaza) above the old warehouse base.
+120	city	hamburg	sight	Miniatur Wunderland	World’s largest model railway.
+121	city	hamburg	sight	Landungsbrücken	Landing piers for harbour ferries and tours.
+122	city	hamburg	sight	Fischmarkt	Historic Sunday-morning market at the harbour.
+123	city	hamburg	food	Franzbrötchen	Cinnamon-sugar pastry typical of Hamburg.
+124	city	hamburg	food	Fischbrötchen	Bread roll with fish, a harbour favourite.
+125	city	hamburg	food	Labskaus	Corned beef, potato and beetroot mash with fried egg and herring.
+126	city	munich	sight	Marienplatz & Neues Rathaus	Central square with the neo-Gothic town hall and its Glockenspiel.
+127	city	munich	sight	Frauenkirche	Munich’s cathedral with two onion-domed towers.
+128	city	munich	sight	Englischer Garten	Huge city park with the Eisbach wave for river surfers and beer gardens.
+129	city	munich	sight	Viktualienmarkt	Famous food market in the old town.
+130	city	munich	sight	Schloss Nymphenburg	Baroque summer palace of the Bavarian rulers.
+131	city	munich	food	Weißwurst	Eaten traditionally before noon with sweet mustard and a pretzel.
+132	city	munich	food	Brezn	Bavarian pretzel with coarse salt.
+133	city	munich	food	Obatzda	Camembert spread with paprika, served with pretzels or radishes.
+134	city	munich	food	Schweinshaxe	Roast pork knuckle, a beer-hall classic.
+135	city	cologne	sight	Kölner Dom	Gothic cathedral and UNESCO World Heritage site.
+136	city	cologne	sight	Hohenzollernbrücke	Railway bridge covered with thousands of love padlocks.
+137	city	cologne	sight	Altstadt	Old town with brewhouses (Brauhäuser) serving Kölsch.
+138	city	cologne	sight	Schokoladenmuseum	Chocolate museum on the Rhine with a chocolate fountain.
+139	city	cologne	food	Halve Hahn	Rye roll with aged Gouda, pickles and onion.
+140	city	cologne	food	Himmel un Ääd	Mashed potatoes with apple sauce, often with black pudding.
+141	city	cologne	food	Kölsch	Cologne’s pale beer, served in small 0.2 l glasses (Stange).
+142	city	cologne	food	Kölsche Kaviar	Black pudding (blood sausage) – the humorous Cologne nickname.
+143	city	frankfurt	sight	Römerberg & Römer	Historic square with half-timbered houses and the city hall.
+144	city	frankfurt	sight	Kaiserdom St. Bartholomäus	Gothic church where Holy Roman emperors were elected and crowned.
+145	city	frankfurt	sight	Main Tower	Skyscraper with a public viewing platform over the skyline.
+146	city	frankfurt	sight	Museumsufer	Row of museums along both banks of the Main.
+147	city	frankfurt	food	Frankfurter Grüne Soße	Cold sauce of seven herbs with eggs and potatoes.
+148	city	frankfurt	food	Frankfurter Würstchen	Thin smoked pork sausage, protected as a regional speciality.
+149	city	frankfurt	food	Handkäs mit Musik	Cheese marinated with onions, vinegar and caraway.
+150	city	frankfurt	food	Apfelwein	Frankfurt’s cider, served in Sachsenhausen taverns.
+151	city	dresden	sight	Frauenkirche	Baroque church rebuilt after 1945 and reopened in 2005.
+152	city	dresden	sight	Zwinger	Baroque palace with the Old Masters Picture Gallery.
+153	city	dresden	sight	Semperoper	Historic opera house on Theaterplatz.
+154	city	dresden	sight	Brühlsche Terrasse	Riverside promenade known as the “Balcony of Europe”.
+155	city	dresden	sight	Fürstenzug	Longest porcelain picture in the world, made of Meissen tiles.
+156	city	dresden	food	Dresdner Stollen	Christmas fruit bread, celebrated at the Striezelmarkt.
+157	city	dresden	food	Eierschecke	Layered cake with quark and custard.
+158	city	dresden	food	Quarkkäulchen	Fried potato-quark patties.
+159	city	leipzig	sight	Thomaskirche	Church where Johann Sebastian Bach worked as cantor; his grave is inside.
+160	city	leipzig	sight	Völkerschlachtdenkmal	Huge 1913 monument to the 1813 battle against Napoleon.
+161	city	leipzig	sight	Markt & Altes Rathaus	Renaissance town hall on the central market square.
+162	city	leipzig	sight	Zoo Leipzig	Zoo known for Gondwanaland, a large tropical hall.
+163	city	leipzig	food	Leipziger Lerche	Shortcrust pastry filled with marzipan – today no birds are involved.
+164	city	leipzig	food	Leipziger Allerlei	Vegetable dish of peas, carrots, asparagus and morels, often with crayfish.
+165	city	leipzig	food	Gose	Sour, salty wheat beer associated with Leipzig.
+166	city	stuttgart	sight	Mercedes-Benz Museum	Car museum tracing the history of the automobile.
+167	city	stuttgart	sight	Porsche Museum	Museum of the sports-car maker in Zuffenhausen.
+168	city	stuttgart	sight	Schlossplatz	Central square with the New Palace and Jubilee Column.
+169	city	stuttgart	sight	Wilhelma	Zoological and botanical garden in a Moorish-style palace park.
+170	city	stuttgart	sight	Fernsehturm	The world’s first TV tower (1956), with a viewing deck.
+171	city	stuttgart	food	Maultaschen	Pasta parcels with meat and spinach filling.
+172	city	stuttgart	food	Käsespätzle	Spätzle with cheese and fried onions.
+173	city	stuttgart	food	Linsen mit Spätzle	Swabian lentils with Spätzle and Saitenwürstle sausages.
+174	city	bremen	sight	Rathaus und Roland	UNESCO World Heritage site on the market square.
+175	city	bremen	sight	Bremer Stadtmusikanten	Fairy-tale statue by Gerhard Marcks (1953).
+176	city	bremen	sight	Schnoorviertel	Oldest quarter, with narrow lanes and little shops.
+177	city	bremen	sight	Universum Bremen	Hands-on science centre, popular with families.
+178	city	bremen	food	Kohl und Pinkel	Winter kale stew with smoked sausage.
+179	city	bremen	food	Bremer Knipp	Fried speciality of meat and oats.
+180	city	bremen	food	Bremer Klaben	Yeast fruit loaf with raisins, a Christmas-time speciality.
+181	city	nuremberg	sight	Kaiserburg	Medieval castle towering over the old town.
+182	city	nuremberg	sight	Altstadt	Old town inside medieval walls, with the Hauptmarkt and Schöner Brunnen fountain.
+183	city	nuremberg	sight	Albrecht-Dürer-Haus	Home of the Renaissance painter Albrecht Dürer.
+184	city	nuremberg	sight	Christkindlesmarkt	One of Germany’s oldest and most famous Christmas markets.
+185	city	nuremberg	food	Nürnberger Rostbratwurst	Small grilled sausages with marjoram, served in a roll (“Drei im Weggla”) or with sauerkraut.
+186	city	nuremberg	food	Nürnberger Lebkuchen	Spiced gingerbread biscuits, a Christmas classic.
+187	city	nuremberg	food	Schäufele	Franconian roast pork shoulder with crispy crackling.
+188	city	duesseldorf	sight	Altstadt	Old town known as “the longest bar in the world”, full of Altbier pubs.
+189	city	duesseldorf	sight	Rheinuferpromenade	Riverside walk along the Rhine.
+190	city	duesseldorf	sight	Rheinturm	240 m TV tower with a viewing platform and revolving restaurant.
+191	city	duesseldorf	sight	MedienHafen	Redeveloped harbour with modern architecture, including buildings by Frank Gehry.
+192	city	duesseldorf	food	Altbier	Düsseldorf’s copper-coloured top-fermented beer.
+193	city	duesseldorf	food	Rheinischer Sauerbraten	Beef marinated in vinegar and raisins.
+194	city	duesseldorf	food	Senfrostbraten	Roast beef coated in mustard and breadcrumbs, a Düsseldorf speciality.
+195	city	hanover	sight	Herrenhäuser Gärten	Baroque Great Garden with fountains and a reconstructed palace.
+196	city	hanover	sight	Neues Rathaus	Domed town hall in a park, with a lift to the dome and models of the city.
+197	city	hanover	sight	Maschsee	Artificial lake south of the centre, popular for walking and boating.
+198	city	hanover	sight	Roter Faden	A red line painted on the pavement leading past the main sights.
+199	city	hanover	food	Braunschweiger Mettwurst	Soft smoked sausage from nearby Braunschweig.
+200	city	hanover	food	Grünkohl mit Bregenwurst	Kale with the regional Bregenwurst sausage, a winter dish.
+201	city	hanover	food	Lüttje Lage	Hanover’s combination of a small beer and a shot of Korn schnapps.
+202	city	potsdam	sight	Schloss Sanssouci	Frederick the Great’s summer palace with vineyard terraces; UNESCO-listed.
+203	city	potsdam	sight	Neues Palais	Large baroque palace at the west end of Sanssouci Park.
+204	city	potsdam	sight	Holländisches Viertel	Quarter of red-brick Dutch-style houses from the 18th century.
+205	city	potsdam	sight	Schloss Cecilienhof	Site of the 1945 Potsdam Conference.
+206	city	potsdam	food	Beelitzer Spargel	White asparagus from Beelitz near Potsdam, a protected regional speciality, typically served in spring with hollandaise sauce or butter.
+207	city	potsdam	food	Spreewälder Gurken	Pickled gherkins from the nearby Spreewald.
+208	city	mainz	sight	Mainzer Dom	Romanesque imperial cathedral of red sandstone.
+209	city	mainz	sight	Gutenberg-Museum	Museum of printing, with replicas of Gutenberg’s printing press.
+210	city	mainz	sight	Augustinerstraße	Old-town lane with shops and wine taverns.
+211	city	mainz	sight	Mainzer Fastnacht	One of Germany’s biggest carnival celebrations, with a Rose Monday parade.
+212	city	mainz	food	Mainzer Spundekäs	Spread of cream cheese, quark, onions and paprika, with pretzels.
+213	city	mainz	food	Handkäs mit Musik	Regional sour-milk cheese with onions and vinegar.
+214	city	mainz	food	Rheinhessen-Wein	Wine from Rheinhessen, Germany’s largest wine region, around Mainz.
+215	city	saarbruecken	sight	Ludwigskirche	Baroque church on Ludwigsplatz.
+216	city	saarbruecken	sight	Saarbrücker Schloss	Castle above the Saar, combining historic and modern architecture.
+217	city	saarbruecken	sight	Alt-Saarbrücken	Old town on the left bank of the Saar, with the castle church.
+218	city	saarbruecken	sight	Völklinger Hütte	UNESCO-listed ironworks a short train ride away.
+219	city	saarbruecken	food	Dibbelabbes	Pan-fried grated-potato dish with leek.
+220	city	saarbruecken	food	Lyonnaiser	Fine sausage typical of the Saarland.
+221	city	saarbruecken	food	Gefillde	Potato dumplings filled with minced meat, served with bacon sauce.
+222	city	magdeburg	sight	Magdeburger Dom	Gothic cathedral and tomb of Emperor Otto the Great.
+223	city	magdeburg	sight	Grüne Zitadelle	The last building designed by Friedensreich Hundertwasser, with pink façades and a golden dome.
+224	city	magdeburg	sight	Jahrtausendturm	Wooden tower in Elbauenpark with exhibitions on science and technology.
+225	city	magdeburg	sight	Magdeburger Reiter	Medieval equestrian statue, a copy of which stands on the Old Market.
+226	city	magdeburg	food	Bötel mit Lehm und Stroh	Magdeburg’s humorous name for boiled cured pork knuckle (Eisbein) with pea purée (“Lehm”, clay) and sauerkraut (“Stroh”, straw).
+227	city	magdeburg	food	Baumkuchen	Layered spit cake from Salzwedel in the north of the state.
+228	city	kiel	sight	Kiellinie	Waterfront promenade along the Kiel Fjord.
+229	city	kiel	sight	Kieler Woche	One of the world’s largest sailing events, held every June.
+230	city	kiel	sight	Laboe Marine-Ehrenmal	Memorial tower at the mouth of the fjord with a view over the Baltic.
+231	city	kiel	sight	Holstenstraße	Main shopping street in the city centre.
+232	city	kiel	food	Kieler Sprotten	Small smoked sprats, a protected regional speciality.
+233	city	kiel	food	Fischbrötchen	Roll with herring or other fish.
+234	city	kiel	food	Rote Grütze	Northern German red berry dessert.
+235	city	erfurt	sight	Krämerbrücke	Medieval bridge over the Gera lined with half-timbered houses and shops.
+236	city	erfurt	sight	Erfurter Dom	Cathedral on Domberg hill next to St. Severus Church.
+237	city	erfurt	sight	Domplatz	Large square with the cathedral steps, used for festivals.
+238	city	erfurt	sight	Zitadelle Petersberg	Large baroque fortress above the old town.
+239	city	erfurt	food	Thüringer Rostbratwurst	Grilled sausage with marjoram.
+240	city	erfurt	food	Thüringer Klöße	Potato dumplings served with roasts.
+241	city	schwerin	sight	Schweriner Schloss	Romantic palace on an island in the lake; seat of the state parliament.
+242	city	schwerin	sight	Schlossgarten	Landscaped gardens behind the castle.
+243	city	schwerin	sight	Schweriner Dom	Brick Gothic cathedral in the old town.
+244	city	schwerin	sight	Pfaffenteich	Pond in the city centre, lined with historic buildings.
+245	city	schwerin	food	Fischbrötchen	Roll with smoked or pickled fish.
+246	city	schwerin	food	Mecklenburger Rippenbraten	Roast pork belly stuffed with prunes and apples, served with red cabbage and potatoes – a traditional Mecklenburg dish.

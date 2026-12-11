@@ -1,0 +1,1300 @@
+{
+  "regions": {
+    "IT-62": {
+      "name": "Latium",
+      "nameEn": "Lazio",
+      "capital": "Rome",
+      "tagline": "Capital region with ancient Rome, Vatican neighbour and coastal plains.",
+      "taglineDe": "Hauptstadtregion mit antikem Rom, Vatikan-Nachbar und Küstenebenen.",
+      "sights": [
+        [
+          "Kolosseum",
+          "Colosseum"
+        ],
+        [
+          "Forum Romanum",
+          "Roman Forum"
+        ],
+        [
+          "Trevi-Brunnen",
+          "Trevi Fountain"
+        ],
+        [
+          "Pantheon",
+          "Pantheon"
+        ]
+      ],
+      "food": [
+        [
+          "Cacio e pepe",
+          "cacio e pepe"
+        ],
+        [
+          "Carbonara",
+          "carbonara"
+        ],
+        [
+          "Supplì",
+          "supplì"
+        ]
+      ]
+    },
+    "IT-25": {
+      "name": "Lombardei",
+      "nameEn": "Lombardy",
+      "capital": "Milan",
+      "tagline": "Economic powerhouse: fashion, lakes and Alpine foothills.",
+      "taglineDe": "Wirtschaftsmotor: Mode, Seen und Alpenvorland.",
+      "sights": [
+        [
+          "Mailänder Dom",
+          "Milan Cathedral"
+        ],
+        [
+          "Santa Maria delle Grazie",
+          "Santa Maria delle Grazie"
+        ],
+        [
+          "Galleria Vittorio Emanuele II",
+          "Galleria Vittorio Emanuele II"
+        ]
+      ],
+      "food": [
+        [
+          "Risotto alla milanese",
+          "Milanese risotto"
+        ],
+        [
+          "Cotoletta",
+          "Milanese cutlet"
+        ],
+        [
+          "Panettone",
+          "panettone"
+        ]
+      ]
+    },
+    "IT-72": {
+      "name": "Kampanien",
+      "nameEn": "Campania",
+      "capital": "Naples",
+      "tagline": "Vesuvius, Pompeii and the birthplace of pizza.",
+      "taglineDe": "Vesuv, Pompeji und Geburtsort der Pizza.",
+      "sights": [
+        [
+          "Pompeji",
+          "Pompeii"
+        ],
+        [
+          "Amalfiküste",
+          "Amalfi Coast"
+        ],
+        [
+          "Castel dell’Ovo",
+          "Castel dell'Ovo"
+        ]
+      ],
+      "food": [
+        [
+          "Pizza napoletana",
+          "Neapolitan pizza"
+        ],
+        [
+          "Sfogliatella",
+          "sfogliatella"
+        ],
+        [
+          "Spaghetti alle vongole",
+          "spaghetti with clams"
+        ]
+      ]
+    },
+    "IT-21": {
+      "name": "Piemont",
+      "nameEn": "Piedmont",
+      "capital": "Turin",
+      "tagline": "Alpine arc, wine hills and industrial heritage.",
+      "taglineDe": "Alpenbogen, Weinhügel und Industriegeschichte.",
+      "sights": [
+        [
+          "Mole Antonelliana",
+          "Mole Antonelliana"
+        ],
+        [
+          "Ägyptisches Museum",
+          "Egyptian Museum"
+        ],
+        [
+          "Langhe",
+          "Langhe"
+        ]
+      ],
+      "food": [
+        [
+          "Bagna cauda",
+          "bagna càuda"
+        ],
+        [
+          "Tajarin",
+          "tajarin pasta"
+        ],
+        [
+          "Gianduiotto",
+          "gianduiotto"
+        ]
+      ]
+    },
+    "IT-52": {
+      "name": "Toskana",
+      "nameEn": "Tuscany",
+      "capital": "Florence",
+      "tagline": "Renaissance heartland, Chianti hills and historic city-states.",
+      "taglineDe": "Renaissance-Herzland, Chianti-Hügel und historische Stadtstaaten.",
+      "sights": [
+        [
+          "Dom von Florenz",
+          "Florence Cathedral"
+        ],
+        [
+          "Ponte Vecchio",
+          "Ponte Vecchio"
+        ],
+        [
+          "Piazza della Signoria",
+          "Piazza della Signoria"
+        ]
+      ],
+      "food": [
+        [
+          "Bistecca alla fiorentina",
+          "Florentine steak"
+        ],
+        [
+          "Ribollita",
+          "ribollita"
+        ],
+        [
+          "Cantucci",
+          "cantucci"
+        ]
+      ]
+    },
+    "IT-34": {
+      "name": "Venetien",
+      "nameEn": "Veneto",
+      "capital": "Venice",
+      "tagline": "Lagoon city, Palladian villas and Prosecco hills.",
+      "taglineDe": "Lagunenstadt, palladianische Villen und Prosecco-Hügel.",
+      "sights": [
+        [
+          "Markusplatz",
+          "St Mark's Square"
+        ],
+        [
+          "Rialtobrücke",
+          "Rialto Bridge"
+        ],
+        [
+          "Dogenpalast",
+          "Doge's Palace"
+        ]
+      ],
+      "food": [
+        [
+          "Risotto al nero di seppia",
+          "cuttlefish-ink risotto"
+        ],
+        [
+          "Cicchetti",
+          "cicchetti"
+        ],
+        [
+          "Tiramisù",
+          "tiramisu"
+        ]
+      ]
+    },
+    "IT-45": {
+      "name": "Emilia-Romagna",
+      "nameEn": "Emilia-Romagna",
+      "capital": "Bologna",
+      "tagline": "Food valley: pasta, cured meats and motorsport.",
+      "taglineDe": "Food Valley: Pasta, Wurstwaren und Motorsport.",
+      "sights": [
+        [
+          "Piazza Maggiore",
+          "Piazza Maggiore"
+        ],
+        [
+          "Due Torri",
+          "Two Towers"
+        ],
+        [
+          "Ravenna-Mosaiken",
+          "Ravenna mosaics"
+        ]
+      ],
+      "food": [
+        [
+          "Tagliatelle al ragù",
+          "tagliatelle with ragù"
+        ],
+        [
+          "Tortellini",
+          "tortellini"
+        ],
+        [
+          "Parmigiano Reggiano",
+          "Parmesan"
+        ]
+      ]
+    },
+    "IT-42": {
+      "name": "Ligurien",
+      "nameEn": "Liguria",
+      "capital": "Genoa",
+      "tagline": "Riviera coast, pesto and historic maritime republic.",
+      "taglineDe": "Riviera-Küste, Pesto und historische Seerepublik.",
+      "sights": [
+        [
+          "Aquarium Genua",
+          "Aquarium of Genoa"
+        ],
+        [
+          "Via Garibaldi",
+          "Via Garibaldi"
+        ],
+        [
+          "Cinque Terre",
+          "Cinque Terre"
+        ]
+      ],
+      "food": [
+        [
+          "Pesto alla genovese",
+          "Genoese pesto"
+        ],
+        [
+          "Focaccia",
+          "focaccia"
+        ],
+        [
+          "Farinata",
+          "farinata"
+        ]
+      ]
+    },
+    "IT-82": {
+      "name": "Sizilien",
+      "nameEn": "Sicily",
+      "capital": "Palermo",
+      "tagline": "Mediterranean island of temples, markets and layered cultures.",
+      "taglineDe": "Mittelmeerinsel mit Tempeln, Märkten und geschichteten Kulturen.",
+      "sights": [
+        [
+          "Palermo-Kathedrale",
+          "Palermo Cathedral"
+        ],
+        [
+          "Cappella Palatina",
+          "Palatine Chapel"
+        ],
+        [
+          "Tal der Tempel",
+          "Valley of the Temples"
+        ]
+      ],
+      "food": [
+        [
+          "Arancini",
+          "arancini"
+        ],
+        [
+          "Pasta alla Norma",
+          "pasta alla Norma"
+        ],
+        [
+          "Cannoli",
+          "cannoli"
+        ]
+      ]
+    },
+    "IT-75": {
+      "name": "Apulien",
+      "nameEn": "Apulia",
+      "capital": "Bari",
+      "tagline": "Heel of Italy: trulli, olive groves and Adriatic towns.",
+      "taglineDe": "Absatz Italiens: Trulli, Olivenhaine und Adriastädte.",
+      "sights": [
+        [
+          "Basilika San Nicola",
+          "Basilica of Saint Nicholas"
+        ],
+        [
+          "Trulli von Alberobello",
+          "Trulli of Alberobello"
+        ],
+        [
+          "Kastell von Bari",
+          "Castello Svevo"
+        ]
+      ],
+      "food": [
+        [
+          "Orecchiette",
+          "orecchiette"
+        ],
+        [
+          "Burrata",
+          "burrata"
+        ],
+        [
+          "Panzerotti",
+          "panzerotti"
+        ]
+      ]
+    },
+    "IT-88": {
+      "name": "Sardinien",
+      "nameEn": "Sardinia",
+      "capital": "Cagliari",
+      "tagline": "Island of nuraghi, beaches and distinct language traditions.",
+      "taglineDe": "Insel der Nuraghen, Strände und eigener Sprachtraditionen.",
+      "sights": [
+        [
+          "Bastioni di Castello",
+          "Castello bastions"
+        ],
+        [
+          "Nuraghe Su Nuraxi",
+          "Su Nuraxi"
+        ],
+        [
+          "Poetto-Strand",
+          "Poetto Beach"
+        ]
+      ],
+      "food": [
+        [
+          "Porceddu",
+          "roast suckling pig"
+        ],
+        [
+          "Pane carasau",
+          "pane carasau"
+        ],
+        [
+          "Seadas",
+          "seadas"
+        ]
+      ]
+    },
+    "IT-36": {
+      "name": "Friaul-Julisch Venetien",
+      "nameEn": "Friuli-Venezia Giulia",
+      "capital": "Trieste",
+      "tagline": "Adriatic crossroads with Habsburg echoes and karst plateau.",
+      "taglineDe": "Adria-Kreuzung mit habsburgischen Spuren und Karstplateau.",
+      "sights": [
+        [
+          "Piazza Unità d’Italia",
+          "Piazza Unità d'Italia"
+        ],
+        [
+          "Castello di Miramare",
+          "Miramare Castle"
+        ],
+        [
+          "Risiera di San Sabba",
+          "Risiera di San Sabba"
+        ]
+      ],
+      "food": [
+        [
+          "Jota",
+          "jota stew"
+        ],
+        [
+          "Prosciutto di San Daniele",
+          "San Daniele ham"
+        ],
+        [
+          "Gubana",
+          "gubana"
+        ]
+      ]
+    },
+    "IT-32": {
+      "name": "Trentino-Südtirol",
+      "nameEn": "Trentino-Alto Adige",
+      "capital": "Trento",
+      "tagline": "Alpine bilingual region of Dolomites and historic council city.",
+      "taglineDe": "Alpine zweisprachige Region der Dolomiten und Konzilsstadt.",
+      "sights": [
+        [
+          "Castello del Buonconsiglio",
+          "Buonconsiglio Castle"
+        ],
+        [
+          "Dolomiten",
+          "Dolomites"
+        ],
+        [
+          "Piazza del Duomo",
+          "Cathedral Square"
+        ]
+      ],
+      "food": [
+        [
+          "Canederli",
+          "canederli dumplings"
+        ],
+        [
+          "Speck",
+          "South Tyrolean speck"
+        ],
+        [
+          "Strudel",
+          "strudel"
+        ]
+      ]
+    },
+    "IT-23": {
+      "name": "Aostatal",
+      "nameEn": "Aosta Valley",
+      "capital": "Aosta",
+      "tagline": "Smallest region: Alps, Roman remains and Franco-Provençal heritage.",
+      "taglineDe": "Kleinste Region: Alpen, Römerreste und frankoprovenzalische Tradition.",
+      "sights": [
+        [
+          "Römisches Theater Aosta",
+          "Roman theatre of Aosta"
+        ],
+        [
+          "Monte Bianco",
+          "Mont Blanc"
+        ],
+        [
+          "Castello di Fénis",
+          "Fénis Castle"
+        ]
+      ],
+      "food": [
+        [
+          "Fonduta",
+          "fondue"
+        ],
+        [
+          "Fontina",
+          "Fontina cheese"
+        ],
+        [
+          "Polenta concia",
+          "polenta concia"
+        ]
+      ]
+    },
+    "IT-57": {
+      "name": "Marken",
+      "nameEn": "Marche",
+      "capital": "Ancona",
+      "tagline": "Adriatic hills, Renaissance Urbino and ferry harbour city.",
+      "taglineDe": "Adria-Hügel, Renaissance-Urbino und Fährhafenstadt.",
+      "sights": [
+        [
+          "Duomo di San Ciriaco",
+          "Ancona Cathedral"
+        ],
+        [
+          "Urbino",
+          "Historic centre of Urbino"
+        ],
+        [
+          "Passetto",
+          "Passetto"
+        ]
+      ],
+      "food": [
+        [
+          "Vincisgrassi",
+          "vincisgrassi"
+        ],
+        [
+          "Brodetto",
+          "fish stew"
+        ],
+        [
+          "Olive all’ascolana",
+          "Ascolana olives"
+        ]
+      ]
+    },
+    "IT-55": {
+      "name": "Umbrien",
+      "nameEn": "Umbria",
+      "capital": "Perugia",
+      "tagline": "Green heart of Italy: hill towns and medieval art.",
+      "taglineDe": "Grünes Herz Italiens: Hügelstädte und mittelalterliche Kunst.",
+      "sights": [
+        [
+          "Fontana Maggiore",
+          "Fontana Maggiore"
+        ],
+        [
+          "Rocca Paolina",
+          "Rocca Paolina"
+        ],
+        [
+          "Assisi",
+          "Assisi"
+        ]
+      ],
+      "food": [
+        [
+          "Strangozzi",
+          "strangozzi"
+        ],
+        [
+          "Torta al testo",
+          "torta al testo"
+        ],
+        [
+          "Baci Perugina",
+          "Baci Perugina"
+        ]
+      ]
+    },
+    "IT-65": {
+      "name": "Abruzzen",
+      "nameEn": "Abruzzo",
+      "capital": "L’Aquila",
+      "tagline": "Apennine parks, mountain towns and Adriatic strip.",
+      "taglineDe": "Apennin-Parks, Bergstädte und Adriastreifen.",
+      "sights": [
+        [
+          "Basilica di Santa Maria di Collemaggio",
+          "Basilica of Collemaggio"
+        ],
+        [
+          "Gran Sasso",
+          "Gran Sasso"
+        ],
+        [
+          "Fontana Luminosa",
+          "Fontana Luminosa"
+        ]
+      ],
+      "food": [
+        [
+          "Arrosticini",
+          "arrosticini"
+        ],
+        [
+          "Maccheroni alla chitarra",
+          "guitar spaghetti"
+        ],
+        [
+          "Confetti di Sulmona",
+          "Sulmona sugared almonds"
+        ]
+      ]
+    },
+    "IT-67": {
+      "name": "Molise",
+      "nameEn": "Molise",
+      "capital": "Campobasso",
+      "tagline": "Quiet Apennine region of castles and olive hills.",
+      "taglineDe": "Ruhige Apenninregion mit Burgen und Olivenhügeln.",
+      "sights": [
+        [
+          "Castello Monforte",
+          "Monforte Castle"
+        ],
+        [
+          "Saepinum",
+          "Saepinum"
+        ],
+        [
+          "Alte Stadt Campobasso",
+          "Old town of Campobasso"
+        ]
+      ],
+      "food": [
+        [
+          "Cavatelli",
+          "cavatelli"
+        ],
+        [
+          "Pampanella",
+          "pampanella"
+        ],
+        [
+          "Scamorza",
+          "scamorza"
+        ]
+      ]
+    },
+    "IT-77": {
+      "name": "Basilikata",
+      "nameEn": "Basilicata",
+      "capital": "Potenza",
+      "tagline": "Sassi of Matera nearby and mountainous Lucania.",
+      "taglineDe": "Sassi von Matera in der Nähe und bergiges Lukanien.",
+      "sights": [
+        [
+          "Sassi di Matera",
+          "Sassi of Matera"
+        ],
+        [
+          "Duomo di Potenza",
+          "Potenza Cathedral"
+        ],
+        [
+          "Castello di Melfi",
+          "Melfi Castle"
+        ]
+      ],
+      "food": [
+        [
+          "Peperoni cruschi",
+          "cruschi peppers"
+        ],
+        [
+          "Pasta con peperoni cruschi",
+          "pasta with cruschi"
+        ],
+        [
+          "Lucanica",
+          "lucanica sausage"
+        ]
+      ]
+    },
+    "IT-78": {
+      "name": "Kalabrien",
+      "nameEn": "Calabria",
+      "capital": "Catanzaro",
+      "tagline": "Toe of Italy: rugged coast, bergamot and Greek heritage.",
+      "taglineDe": "Stiefelspitze Italiens: schroffe Küste, Bergamotte und griechische Spuren.",
+      "sights": [
+        [
+          "Ponte Morandi Catanzaro",
+          "Morandi Bridge"
+        ],
+        [
+          "Tropea",
+          "Tropea"
+        ],
+        [
+          "Bronzi di Riace",
+          "Riace bronzes"
+        ]
+      ],
+      "food": [
+        [
+          "Nduja",
+          "'nduja"
+        ],
+        [
+          "Bergamot sweets",
+          "bergamot sweets"
+        ],
+        [
+          "Fileja",
+          "fileja pasta"
+        ]
+      ]
+    }
+  },
+  "cities_extra": {
+    "roma": [
+      "IT-62",
+      "Via del Corso",
+      "Via del Corso",
+      "Die lange Einkaufsachse verbindet Piazza Venezia mit der Piazza del Popolo.",
+      "The long shopping axis links Piazza Venezia with Piazza del Popolo."
+    ],
+    "milano": [
+      "IT-25",
+      "Piazza del Duomo",
+      "Cathedral Square",
+      "Vor dem Dom öffnet sich der Platz zur Galleria und zu Straßenbahnen.",
+      "In front of the cathedral the square opens to the Galleria and trams."
+    ],
+    "napoli": [
+      "IT-72",
+      "Spaccanapoli",
+      "Spaccanapoli",
+      "Die enge Gerade teilt das historische Zentrum und ist voller Alltagslärm.",
+      "The narrow straight cuts the historic centre and is full of everyday noise."
+    ],
+    "torino": [
+      "IT-21",
+      "Via Po",
+      "Via Po",
+      "Arkaden führen vom Zentrum Richtung Po mit Cafés unter den Bögen.",
+      "Arcades lead from the centre toward the Po with cafés under the arches."
+    ],
+    "firenze": [
+      "IT-52",
+      "Ponte Vecchio-Zufahrt",
+      "Approach to Ponte Vecchio",
+      "Goldschmiedeläden säumen die mittelalterliche Brücke über den Arno.",
+      "Goldsmith shops line the medieval bridge over the Arno."
+    ],
+    "venezia": [
+      "IT-34",
+      "Riva degli Schiavoni",
+      "Riva degli Schiavoni",
+      "Die Uferpromenade blickt auf die Lagune nahe dem Markusplatz.",
+      "The waterfront promenade looks over the lagoon near St Mark’s Square."
+    ],
+    "bologna": [
+      "IT-45",
+      "Via dell’Independenza",
+      "Via dell'Indipendenza",
+      "Unter den Portiken fließt der Weg vom Bahnhof zur Piazza Maggiore.",
+      "Under the porticoes the route flows from the station to Piazza Maggiore."
+    ],
+    "genova": [
+      "IT-42",
+      "Via San Lorenzo",
+      "Via San Lorenzo",
+      "Zwischen Hafen und Kathedrale schlängeln sich die Gassen der Altstadt.",
+      "Between harbour and cathedral the old-town lanes wind along."
+    ],
+    "palermo": [
+      "IT-82",
+      "Via Maqueda",
+      "Via Maqueda",
+      "Am Quattro Canti kreuzen sich die Achsen des barocken Zentrums.",
+      "At Quattro Canti the axes of the Baroque centre cross."
+    ],
+    "bari": [
+      "IT-75",
+      "Lungomare",
+      "Seafront promenade",
+      "Die Promenade führt am Adriatischen Meer entlang zum Kastell.",
+      "The promenade runs along the Adriatic toward the castle."
+    ],
+    "cagliari": [
+      "IT-88",
+      "Bastioni di Saint Remy",
+      "Bastioni di Saint Remy",
+      "Die Terrasse öffnet den Blick über Golf und Unterstadt.",
+      "The terrace opens views over the gulf and lower town."
+    ],
+    "trieste": [
+      "IT-36",
+      "Canal Grande",
+      "Grand Canal",
+      "Das kurze Hafenbecken im Zentrum spiegelt Habsburger und mitteleuropäische Atmosphäre.",
+      "The short harbour basin in the centre reflects Habsburg and Central European atmosphere."
+    ],
+    "trento": [
+      "IT-32",
+      "Piazza del Duomo",
+      "Cathedral Square",
+      "Der Domplatz mit Neptunbrunnen ist das Herz der Konzilsstadt.",
+      "The cathedral square with the Neptune fountain is the heart of the council city."
+    ],
+    "aosta": [
+      "IT-23",
+      "Via Sant’Anselmo",
+      "Via Sant'Anselmo",
+      "Die Straße führt durch das römische Stadttor in die Altstadt.",
+      "The street leads through the Roman city gate into the old town."
+    ],
+    "ancona": [
+      "IT-57",
+      "Piazza del Plebiscito",
+      "Piazza del Plebiscito",
+      "Der Platz liegt nahe Hafen und Hügeln der Adriastadt.",
+      "The square sits near the harbour and hills of the Adriatic city."
+    ],
+    "perugia": [
+      "IT-55",
+      "Corso Vannucci",
+      "Corso Vannucci",
+      "Die Fußgängerachse der Hügelstadt endet an der Fontana Maggiore.",
+      "The hill town’s pedestrian axis ends at the Fontana Maggiore."
+    ],
+    "laquila": [
+      "IT-65",
+      "Piazza del Duomo",
+      "Cathedral Square",
+      "Der Platz ist Treffpunkt nach dem Wiederaufbau der Bergstadt.",
+      "The square is a meeting place after the mountain city’s reconstruction."
+    ],
+    "campobasso": [
+      "IT-67",
+      "Piazza Gabriele Pepe",
+      "Piazza Gabriele Pepe",
+      "Unterhalb der Burg liegt der belebte Platz der Provinzhauptstadt.",
+      "Below the castle lies the busy square of the provincial capital."
+    ],
+    "potenza": [
+      "IT-77",
+      "Via Pretoria",
+      "Via Pretoria",
+      "Die Fußgängerstraße verbindet modernes Zentrum und ältere Viertel.",
+      "The pedestrian street links the modern centre and older quarters."
+    ],
+    "catanzaro": [
+      "IT-78",
+      "Corso Mazzini",
+      "Corso Mazzini",
+      "Die Hauptachse führt durch das Zentrum der kalabrischen Hauptstadt.",
+      "The main axis runs through the centre of the Calabrian capital."
+    ]
+  },
+  "famous": {
+    "roma": [
+      [
+        "Galileo Galilei",
+        "1564–1642",
+        "science",
+        "lived",
+        "Galileo Galilei",
+        "https://en.wikipedia.org/wiki/Galileo_Galilei"
+      ],
+      [
+        "Enrico Fermi",
+        "1901–1954",
+        "science",
+        "born",
+        "Enrico Fermi",
+        "https://en.wikipedia.org/wiki/Enrico_Fermi"
+      ],
+      [
+        "Michelangelo",
+        "1475–1564",
+        "art",
+        "lived",
+        "Michelangelo",
+        "https://en.wikipedia.org/wiki/Michelangelo"
+      ],
+      [
+        "Margherita Hack",
+        "1922–2013",
+        "science",
+        "lived",
+        "Margherita Hack",
+        "https://en.wikipedia.org/wiki/Margherita_Hack"
+      ],
+      [
+        "Giuseppe Mazzini",
+        "1805–1872",
+        "politics",
+        "lived",
+        "Giuseppe Mazzini",
+        "https://en.wikipedia.org/wiki/Giuseppe_Mazzini"
+      ],
+      [
+        "Sophia Loren",
+        "1934–",
+        "art",
+        "lived",
+        "Sophia Loren",
+        "https://en.wikipedia.org/wiki/Sophia_Loren"
+      ]
+    ],
+    "milano": [
+      [
+        "Leonardo da Vinci",
+        "1452–1519",
+        "art",
+        "lived",
+        "Leonardo da Vinci",
+        "https://en.wikipedia.org/wiki/Leonardo_da_Vinci"
+      ],
+      [
+        "Alessandro Volta",
+        "1745–1827",
+        "science",
+        "lived",
+        "Alessandro Volta",
+        "https://en.wikipedia.org/wiki/Alessandro_Volta"
+      ],
+      [
+        "Giuseppe Verdi",
+        "1813–1901",
+        "art",
+        "lived",
+        "Giuseppe Verdi",
+        "https://en.wikipedia.org/wiki/Giuseppe_Verdi"
+      ],
+      [
+        "Bettino Craxi",
+        "1934–2000",
+        "politics",
+        "born",
+        "Bettino Craxi",
+        "https://en.wikipedia.org/wiki/Bettino_Craxi"
+      ],
+      [
+        "Gae Aulenti",
+        "1927–2012",
+        "art",
+        "lived",
+        "Gae Aulenti",
+        "https://en.wikipedia.org/wiki/Gae_Aulenti"
+      ]
+    ],
+    "napoli": [
+      [
+        "Giambattista Vico",
+        "1668–1744",
+        "science",
+        "born",
+        "Giambattista Vico",
+        "https://en.wikipedia.org/wiki/Giambattista_Vico"
+      ],
+      [
+        "Totò",
+        "1898–1967",
+        "art",
+        "born",
+        "Totò",
+        "https://en.wikipedia.org/wiki/Tot%C3%B2"
+      ],
+      [
+        "Renato Caccioppoli",
+        "1904–1959",
+        "science",
+        "born",
+        "Renato Caccioppoli",
+        "https://en.wikipedia.org/wiki/Renato_Caccioppoli"
+      ],
+      [
+        "Giuseppe Garibaldi",
+        "1807–1882",
+        "military",
+        "lived",
+        "Giuseppe Garibaldi",
+        "https://en.wikipedia.org/wiki/Giuseppe_Garibaldi"
+      ]
+    ],
+    "torino": [
+      [
+        "Camillo Benso di Cavour",
+        "1810–1861",
+        "politics",
+        "born",
+        "Camillo Benso, Count of Cavour",
+        "https://en.wikipedia.org/wiki/Camillo_Benso,_Count_of_Cavour"
+      ],
+      [
+        "Amedeo Avogadro",
+        "1776–1856",
+        "science",
+        "born",
+        "Amedeo Avogadro",
+        "https://en.wikipedia.org/wiki/Amedeo_Avogadro"
+      ],
+      [
+        "Primo Levi",
+        "1919–1987",
+        "art",
+        "born",
+        "Primo Levi",
+        "https://en.wikipedia.org/wiki/Primo_Levi"
+      ]
+    ],
+    "firenze": [
+      [
+        "Dante Alighieri",
+        "c.1265–1321",
+        "art",
+        "born",
+        "Dante Alighieri",
+        "https://en.wikipedia.org/wiki/Dante_Alighieri"
+      ],
+      [
+        "Galileo Galilei",
+        "1564–1642",
+        "science",
+        "born",
+        "Galileo Galilei",
+        "https://en.wikipedia.org/wiki/Galileo_Galilei"
+      ],
+      [
+        "Sandro Botticelli",
+        "c.1445–1510",
+        "art",
+        "born",
+        "Sandro Botticelli",
+        "https://en.wikipedia.org/wiki/Sandro_Botticelli"
+      ],
+      [
+        "Lorenzo de' Medici",
+        "1449–1492",
+        "politics",
+        "born",
+        "Lorenzo de' Medici",
+        "https://en.wikipedia.org/wiki/Lorenzo_de%27_Medici"
+      ]
+    ],
+    "venezia": [
+      [
+        "Antonio Vivaldi",
+        "1678–1741",
+        "art",
+        "born",
+        "Antonio Vivaldi",
+        "https://en.wikipedia.org/wiki/Antonio_Vivaldi"
+      ],
+      [
+        "Marco Polo",
+        "1254–1324",
+        "science",
+        "born",
+        "Marco Polo",
+        "https://en.wikipedia.org/wiki/Marco_Polo"
+      ],
+      [
+        "Titian",
+        "c.1488–1576",
+        "art",
+        "lived",
+        "Titian",
+        "https://en.wikipedia.org/wiki/Titian"
+      ]
+    ],
+    "bologna": [
+      [
+        "Guglielmo Marconi",
+        "1874–1937",
+        "science",
+        "born",
+        "Guglielmo Marconi",
+        "https://en.wikipedia.org/wiki/Guglielmo_Marconi"
+      ],
+      [
+        "Umberto Eco",
+        "1932–2016",
+        "art",
+        "lived",
+        "Umberto Eco",
+        "https://en.wikipedia.org/wiki/Umberto_Eco"
+      ],
+      [
+        "Luigi Galvani",
+        "1737–1798",
+        "science",
+        "born",
+        "Luigi Galvani",
+        "https://en.wikipedia.org/wiki/Luigi_Galvani"
+      ]
+    ],
+    "genova": [
+      [
+        "Christopher Columbus",
+        "1451–1506",
+        "science",
+        "born",
+        "Christopher Columbus",
+        "https://en.wikipedia.org/wiki/Christopher_Columbus"
+      ],
+      [
+        "Niccolò Paganini",
+        "1782–1840",
+        "art",
+        "born",
+        "Niccolò Paganini",
+        "https://en.wikipedia.org/wiki/Niccol%C3%B2_Paganini"
+      ],
+      [
+        "Eugenio Montale",
+        "1896–1981",
+        "art",
+        "born",
+        "Eugenio Montale",
+        "https://en.wikipedia.org/wiki/Eugenio_Montale"
+      ]
+    ],
+    "palermo": [
+      [
+        "Stanislao Cannizzaro",
+        "1826–1910",
+        "science",
+        "born",
+        "Stanislao Cannizzaro",
+        "https://en.wikipedia.org/wiki/Stanislao_Cannizzaro"
+      ],
+      [
+        "Giovanni Falcone",
+        "1939–1992",
+        "politics",
+        "born",
+        "Giovanni Falcone",
+        "https://en.wikipedia.org/wiki/Giovanni_Falcone"
+      ],
+      [
+        "Alessandro Scarlatti",
+        "1660–1725",
+        "art",
+        "born",
+        "Alessandro Scarlatti",
+        "https://en.wikipedia.org/wiki/Alessandro_Scarlatti"
+      ]
+    ],
+    "bari": [
+      [
+        "Niccolò dell'Arca",
+        "c.1435–1494",
+        "art",
+        "lived",
+        "Niccolò dell'Arca",
+        "https://en.wikipedia.org/wiki/Niccol%C3%B2_dell%27Arca"
+      ],
+      [
+        "Aldo Moro",
+        "1916–1978",
+        "politics",
+        "lived",
+        "Aldo Moro",
+        "https://en.wikipedia.org/wiki/Aldo_Moro"
+      ]
+    ],
+    "cagliari": [
+      [
+        "Eleonora d'Arborea",
+        "c.1347–1404",
+        "politics",
+        "lived",
+        "Eleanor of Arborea",
+        "https://en.wikipedia.org/wiki/Eleanor_of_Arborea"
+      ],
+      [
+        "Grazia Deledda",
+        "1871–1936",
+        "art",
+        "lived",
+        "Grazia Deledda",
+        "https://en.wikipedia.org/wiki/Grazia_Deledda"
+      ]
+    ],
+    "trieste": [
+      [
+        "Italo Svevo",
+        "1861–1928",
+        "art",
+        "born",
+        "Italo Svevo",
+        "https://en.wikipedia.org/wiki/Italo_Svevo"
+      ],
+      [
+        "Umberto Saba",
+        "1883–1957",
+        "art",
+        "born",
+        "Umberto Saba",
+        "https://en.wikipedia.org/wiki/Umberto_Saba"
+      ],
+      [
+        "Claudio Magris",
+        "1939–",
+        "art",
+        "born",
+        "Claudio Magris",
+        "https://en.wikipedia.org/wiki/Claudio_Magris"
+      ]
+    ],
+    "trento": [
+      [
+        "Alcide De Gasperi",
+        "1881–1954",
+        "politics",
+        "born",
+        "Alcide De Gasperi",
+        "https://en.wikipedia.org/wiki/Alcide_De_Gasperi"
+      ]
+    ],
+    "aosta": [
+      [
+        "Anselm of Canterbury",
+        "c.1033–1109",
+        "science",
+        "born",
+        "Anselm of Canterbury",
+        "https://en.wikipedia.org/wiki/Anselm_of_Canterbury"
+      ]
+    ],
+    "ancona": [
+      [
+        "Vito Volterra",
+        "1860–1940",
+        "science",
+        "born",
+        "Vito Volterra",
+        "https://en.wikipedia.org/wiki/Vito_Volterra"
+      ]
+    ],
+    "perugia": [
+      [
+        "Pietro Perugino",
+        "c.1446–1523",
+        "art",
+        "lived",
+        "Pietro Perugino",
+        "https://en.wikipedia.org/wiki/Pietro_Perugino"
+      ],
+      [
+        "Galeazzo Alessi",
+        "1512–1572",
+        "art",
+        "born",
+        "Galeazzo Alessi",
+        "https://en.wikipedia.org/wiki/Galeazzo_Alessi"
+      ]
+    ],
+    "laquila": [
+      [
+        "Buccio di Ranallo",
+        "c.1290–1363",
+        "art",
+        "born",
+        "Buccio di Ranallo",
+        "https://en.wikipedia.org/wiki/Buccio_di_Ranallo"
+      ],
+      [
+        "Karl Heinrich Ulrichs",
+        "1825–1895",
+        "politics",
+        "lived",
+        "Karl Heinrich Ulrichs",
+        "https://en.wikipedia.org/wiki/Karl_Heinrich_Ulrichs"
+      ]
+    ],
+    "campobasso": [
+      [
+        "Vincenzo Cuoco",
+        "1770–1823",
+        "politics",
+        "lived",
+        "Vincenzo Cuoco",
+        "https://en.wikipedia.org/wiki/Vincenzo_Cuoco"
+      ]
+    ],
+    "potenza": [
+      [
+        "Francesco Mario Pagano",
+        "1748–1799",
+        "politics",
+        "born",
+        "Francesco Mario Pagano",
+        "https://en.wikipedia.org/wiki/Francesco_Mario_Pagano"
+      ]
+    ],
+    "catanzaro": [
+      [
+        "Corrado Alvaro",
+        "1895–1956",
+        "art",
+        "lived",
+        "Corrado Alvaro",
+        "https://en.wikipedia.org/wiki/Corrado_Alvaro"
+      ]
+    ]
+  }
+}

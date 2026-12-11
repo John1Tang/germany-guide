@@ -1,0 +1,83 @@
+{
+  "bari": {
+    "foreignPct": 4.8,
+    "foreignN": 15231,
+    "italianPct": 95.2,
+    "year": 2024,
+    "scope": "city",
+    "srcName": "Istat via Tuttitalia (resident foreign nationals, 31 Dec 2024 / 1 Jan 2025)",
+    "srcUrl": "https://www.tuttitalia.it/puglia/95-bari/statistiche/cittadini-stranieri-2025/"
+  },
+  "cagliari": {
+    "foreignPct": 6.2,
+    "foreignN": 9072,
+    "italianPct": 93.8,
+    "year": 2024,
+    "scope": "city",
+    "srcName": "Istat via Tuttitalia (resident foreign nationals, 31 Dec 2024 / 1 Jan 2025)",
+    "srcUrl": "https://www.tuttitalia.it/sardegna/89-cagliari/statistiche/cittadini-stranieri-2025/"
+  },
+  "trento": {
+    "foreignPct": 11.4,
+    "foreignN": 13574,
+    "italianPct": 88.6,
+    "year": 2024,
+    "scope": "city",
+    "srcName": "Istat via Tuttitalia (resident foreign nationals, 31 Dec 2024 / 1 Jan 2025)",
+    "srcUrl": "https://www.tuttitalia.it/trentino-alto-adige/80-trento/statistiche/cittadini-stranieri-2025/"
+  },
+  "aosta": {
+    "foreignPct": 9.2,
+    "foreignN": 3041,
+    "italianPct": 90.8,
+    "year": 2024,
+    "scope": "city",
+    "srcName": "Istat via Tuttitalia (resident foreign nationals, 31 Dec 2024 / 1 Jan 2025)",
+    "srcUrl": "https://www.tuttitalia.it/valle-d-aosta/28-aosta/statistiche/cittadini-stranieri-2025/"
+  },
+  "ancona": {
+    "foreignPct": 15.2,
+    "foreignN": 15107,
+    "italianPct": 84.8,
+    "year": 2024,
+    "scope": "city",
+    "srcName": "Istat via Tuttitalia (resident foreign nationals, 31 Dec 2024 / 1 Jan 2025)",
+    "srcUrl": "https://www.tuttitalia.it/marche/40-ancona/statistiche/cittadini-stranieri-2025/"
+  },
+  "perugia": {
+    "foreignPct": 12.9,
+    "foreignN": 20887,
+    "italianPct": 87.1,
+    "year": 2024,
+    "scope": "city",
+    "srcName": "Istat via Tuttitalia (resident foreign nationals, 31 Dec 2024 / 1 Jan 2025)",
+    "srcUrl": "https://www.tuttitalia.it/umbria/50-perugia/statistiche/cittadini-stranieri-2025/"
+  },
+  "laquila": {
+    "foreignPct": 9.8,
+    "foreignN": 6899,
+    "italianPct": 90.2,
+    "year": 2024,
+    "scope": "city",
+    "srcName": "Istat via Tuttitalia (resident foreign nationals, 31 Dec 2024 / 1 Jan 2025)",
+    "srcUrl": "https://www.tuttitalia.it/abruzzo/98-l-aquila/statistiche/cittadini-stranieri-2025/"
+  },
+  "campobasso": {
+    "foreignPct": 5.4,
+    "foreignN": 2560,
+    "italianPct": 94.6,
+    "year": 2024,
+    "scope": "city",
+    "srcName": "Istat via Tuttitalia (resident foreign nationals, 31 Dec 2024 / 1 Jan 2025)",
+    "srcUrl": "https://www.tuttitalia.it/molise/75-campobasso/statistiche/cittadini-stranieri-2025/"
+  },
+  "potenza": {
+    "foreignPct": 3.0,
+    "foreignN": 1901,
+    "italianPct": 97.0,
+    "year": 2024,
+    "scope": "city",
+    "srcName": "Istat via Tuttitalia (resident foreign nationals, 31 Dec 2024 / 1 Jan 2025)",
+    "srcUrl": "https://www.tuttitalia.it/basilicata/71-potenza/statistiche/cittadini-stranieri-2025/"
+  }
+}

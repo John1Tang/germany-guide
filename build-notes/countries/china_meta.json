@@ -1,0 +1,425 @@
+{
+  "regions": {
+    "CN-BJ": {
+      "nameDe": "Peking",
+      "nameEn": "Beijing"
+    },
+    "CN-TJ": {
+      "nameDe": "Tianjin",
+      "nameEn": "Tianjin"
+    },
+    "CN-HE": {
+      "nameDe": "Hebei",
+      "nameEn": "Hebei"
+    },
+    "CN-SX": {
+      "nameDe": "Shanxi",
+      "nameEn": "Shanxi"
+    },
+    "CN-NM": {
+      "nameDe": "Innere Mongolei",
+      "nameEn": "Inner Mongolia"
+    },
+    "CN-LN": {
+      "nameDe": "Liaoning",
+      "nameEn": "Liaoning"
+    },
+    "CN-JL": {
+      "nameDe": "Jilin",
+      "nameEn": "Jilin"
+    },
+    "CN-HL": {
+      "nameDe": "Heilongjiang",
+      "nameEn": "Heilongjiang"
+    },
+    "CN-SH": {
+      "nameDe": "Shanghai",
+      "nameEn": "Shanghai"
+    },
+    "CN-JS": {
+      "nameDe": "Jiangsu",
+      "nameEn": "Jiangsu"
+    },
+    "CN-ZJ": {
+      "nameDe": "Zhejiang",
+      "nameEn": "Zhejiang"
+    },
+    "CN-AH": {
+      "nameDe": "Anhui",
+      "nameEn": "Anhui"
+    },
+    "CN-FJ": {
+      "nameDe": "Fujian",
+      "nameEn": "Fujian"
+    },
+    "CN-JX": {
+      "nameDe": "Jiangxi",
+      "nameEn": "Jiangxi"
+    },
+    "CN-SD": {
+      "nameDe": "Shandong",
+      "nameEn": "Shandong"
+    },
+    "CN-HA": {
+      "nameDe": "Henan",
+      "nameEn": "Henan"
+    },
+    "CN-HB": {
+      "nameDe": "Hubei",
+      "nameEn": "Hubei"
+    },
+    "CN-HN": {
+      "nameDe": "Hunan",
+      "nameEn": "Hunan"
+    },
+    "CN-GD": {
+      "nameDe": "Guangdong",
+      "nameEn": "Guangdong"
+    },
+    "CN-GX": {
+      "nameDe": "Guangxi",
+      "nameEn": "Guangxi"
+    },
+    "CN-HI": {
+      "nameDe": "Hainan",
+      "nameEn": "Hainan"
+    },
+    "CN-CQ": {
+      "nameDe": "Chongqing",
+      "nameEn": "Chongqing"
+    },
+    "CN-SC": {
+      "nameDe": "Sichuan",
+      "nameEn": "Sichuan"
+    },
+    "CN-GZ": {
+      "nameDe": "Guizhou",
+      "nameEn": "Guizhou"
+    },
+    "CN-YN": {
+      "nameDe": "Yunnan",
+      "nameEn": "Yunnan"
+    },
+    "CN-XZ": {
+      "nameDe": "Tibet",
+      "nameEn": "Tibet"
+    },
+    "CN-SN": {
+      "nameDe": "Shaanxi",
+      "nameEn": "Shaanxi"
+    },
+    "CN-GS": {
+      "nameDe": "Gansu",
+      "nameEn": "Gansu"
+    },
+    "CN-QH": {
+      "nameDe": "Qinghai",
+      "nameEn": "Qinghai"
+    },
+    "CN-NX": {
+      "nameDe": "Ningxia",
+      "nameEn": "Ningxia"
+    },
+    "CN-XJ": {
+      "nameDe": "Xinjiang",
+      "nameEn": "Xinjiang"
+    },
+    "CN-TW": {
+      "nameDe": "Taiwan",
+      "nameEn": "Taiwan"
+    },
+    "CN-HK": {
+      "nameDe": "Hongkong",
+      "nameEn": "Hong Kong"
+    },
+    "CN-MO": {
+      "nameDe": "Macau",
+      "nameEn": "Macau"
+    }
+  },
+  "cities": [
+    {
+      "id": "beijing",
+      "de": "Peking",
+      "en": "Beijing",
+      "state": "CN-BJ",
+      "lon": 116.4074,
+      "lat": 39.9042
+    },
+    {
+      "id": "tianjin",
+      "de": "Tianjin",
+      "en": "Tianjin",
+      "state": "CN-TJ",
+      "lon": 117.2008,
+      "lat": 39.0842
+    },
+    {
+      "id": "shijiazhuang",
+      "de": "Shijiazhuang",
+      "en": "Shijiazhuang",
+      "state": "CN-HE",
+      "lon": 114.5149,
+      "lat": 38.0428
+    },
+    {
+      "id": "taiyuan",
+      "de": "Taiyuan",
+      "en": "Taiyuan",
+      "state": "CN-SX",
+      "lon": 112.5489,
+      "lat": 37.8706
+    },
+    {
+      "id": "hohhot",
+      "de": "Hohhot",
+      "en": "Hohhot",
+      "state": "CN-NM",
+      "lon": 111.6708,
+      "lat": 40.8183
+    },
+    {
+      "id": "shenyang",
+      "de": "Shenyang",
+      "en": "Shenyang",
+      "state": "CN-LN",
+      "lon": 123.4315,
+      "lat": 41.8057
+    },
+    {
+      "id": "changchun",
+      "de": "Changchun",
+      "en": "Changchun",
+      "state": "CN-JL",
+      "lon": 125.3235,
+      "lat": 43.8171
+    },
+    {
+      "id": "harbin",
+      "de": "Harbin",
+      "en": "Harbin",
+      "state": "CN-HL",
+      "lon": 126.535,
+      "lat": 45.8021
+    },
+    {
+      "id": "shanghai",
+      "de": "Shanghai",
+      "en": "Shanghai",
+      "state": "CN-SH",
+      "lon": 121.4737,
+      "lat": 31.2304
+    },
+    {
+      "id": "nanjing",
+      "de": "Nanjing",
+      "en": "Nanjing",
+      "state": "CN-JS",
+      "lon": 118.7969,
+      "lat": 32.0603
+    },
+    {
+      "id": "hangzhou",
+      "de": "Hangzhou",
+      "en": "Hangzhou",
+      "state": "CN-ZJ",
+      "lon": 120.1551,
+      "lat": 30.2741
+    },
+    {
+      "id": "hefei",
+      "de": "Hefei",
+      "en": "Hefei",
+      "state": "CN-AH",
+      "lon": 117.2272,
+      "lat": 31.8206
+    },
+    {
+      "id": "fuzhou",
+      "de": "Fuzhou",
+      "en": "Fuzhou",
+      "state": "CN-FJ",
+      "lon": 119.2965,
+      "lat": 26.0745
+    },
+    {
+      "id": "nanchang",
+      "de": "Nanchang",
+      "en": "Nanchang",
+      "state": "CN-JX",
+      "lon": 115.8581,
+      "lat": 28.682
+    },
+    {
+      "id": "jinan",
+      "de": "Jinan",
+      "en": "Jinan",
+      "state": "CN-SD",
+      "lon": 117.1205,
+      "lat": 36.6512
+    },
+    {
+      "id": "zhengzhou",
+      "de": "Zhengzhou",
+      "en": "Zhengzhou",
+      "state": "CN-HA",
+      "lon": 113.6254,
+      "lat": 34.7466
+    },
+    {
+      "id": "wuhan",
+      "de": "Wuhan",
+      "en": "Wuhan",
+      "state": "CN-HB",
+      "lon": 114.3055,
+      "lat": 30.5928
+    },
+    {
+      "id": "changsha",
+      "de": "Changsha",
+      "en": "Changsha",
+      "state": "CN-HN",
+      "lon": 112.9388,
+      "lat": 28.2282
+    },
+    {
+      "id": "guangzhou",
+      "de": "Guangzhou",
+      "en": "Guangzhou",
+      "state": "CN-GD",
+      "lon": 113.2644,
+      "lat": 23.1291
+    },
+    {
+      "id": "shenzhen",
+      "de": "Shenzhen",
+      "en": "Shenzhen",
+      "state": "CN-GD",
+      "lon": 114.0579,
+      "lat": 22.5431
+    },
+    {
+      "id": "nanning",
+      "de": "Nanning",
+      "en": "Nanning",
+      "state": "CN-GX",
+      "lon": 108.3669,
+      "lat": 22.817
+    },
+    {
+      "id": "haikou",
+      "de": "Haikou",
+      "en": "Haikou",
+      "state": "CN-HI",
+      "lon": 110.3312,
+      "lat": 20.0311
+    },
+    {
+      "id": "chongqing",
+      "de": "Chongqing",
+      "en": "Chongqing",
+      "state": "CN-CQ",
+      "lon": 106.5516,
+      "lat": 29.563
+    },
+    {
+      "id": "chengdu",
+      "de": "Chengdu",
+      "en": "Chengdu",
+      "state": "CN-SC",
+      "lon": 104.0665,
+      "lat": 30.5728
+    },
+    {
+      "id": "guiyang",
+      "de": "Guiyang",
+      "en": "Guiyang",
+      "state": "CN-GZ",
+      "lon": 106.6302,
+      "lat": 26.647
+    },
+    {
+      "id": "kunming",
+      "de": "Kunming",
+      "en": "Kunming",
+      "state": "CN-YN",
+      "lon": 102.8329,
+      "lat": 24.8801
+    },
+    {
+      "id": "lhasa",
+      "de": "Lhasa",
+      "en": "Lhasa",
+      "state": "CN-XZ",
+      "lon": 91.1409,
+      "lat": 29.6456
+    },
+    {
+      "id": "xian",
+      "de": "Xi’an",
+      "en": "Xi’an",
+      "state": "CN-SN",
+      "lon": 108.9398,
+      "lat": 34.3416
+    },
+    {
+      "id": "lanzhou",
+      "de": "Lanzhou",
+      "en": "Lanzhou",
+      "state": "CN-GS",
+      "lon": 103.8343,
+      "lat": 36.0611
+    },
+    {
+      "id": "xining",
+      "de": "Xining",
+      "en": "Xining",
+      "state": "CN-QH",
+      "lon": 101.7782,
+      "lat": 36.6171
+    },
+    {
+      "id": "yinchuan",
+      "de": "Yinchuan",
+      "en": "Yinchuan",
+      "state": "CN-NX",
+      "lon": 106.2309,
+      "lat": 38.4872
+    },
+    {
+      "id": "urumqi",
+      "de": "Ürümqi",
+      "en": "Ürümqi",
+      "state": "CN-XJ",
+      "lon": 87.6168,
+      "lat": 43.8256
+    },
+    {
+      "id": "taipei",
+      "de": "Taipeh",
+      "en": "Taipei",
+      "state": "CN-TW",
+      "lon": 121.5654,
+      "lat": 25.033
+    },
+    {
+      "id": "hongkong",
+      "de": "Hongkong",
+      "en": "Hong Kong",
+      "state": "CN-HK",
+      "lon": 114.1694,
+      "lat": 22.3193
+    },
+    {
+      "id": "macau",
+      "de": "Macau",
+      "en": "Macau",
+      "state": "CN-MO",
+      "lon": 113.5439,
+      "lat": 22.1987
+    }
+  ],
+  "viewBox": "-20 -10 940 796.824",
+  "width": 900.0,
+  "height": 766.8238889500307
+}

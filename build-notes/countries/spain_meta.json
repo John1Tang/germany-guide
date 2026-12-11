@@ -1,0 +1,237 @@
+{
+  "regions": {
+    "ES-CE": {
+      "nameDe": "Ceuta",
+      "nameEn": "Ceuta"
+    },
+    "ES-ML": {
+      "nameDe": "Melilla",
+      "nameEn": "Melilla"
+    },
+    "ES-NC": {
+      "nameDe": "Navarra",
+      "nameEn": "Navarre"
+    },
+    "ES-PV": {
+      "nameDe": "Baskenland",
+      "nameEn": "Basque Country"
+    },
+    "ES-AR": {
+      "nameDe": "Aragonien",
+      "nameEn": "Aragon"
+    },
+    "ES-CT": {
+      "nameDe": "Katalonien",
+      "nameEn": "Catalonia"
+    },
+    "ES-EX": {
+      "nameDe": "Extremadura",
+      "nameEn": "Extremadura"
+    },
+    "ES-AN": {
+      "nameDe": "Andalusien",
+      "nameEn": "Andalusia"
+    },
+    "ES-GA": {
+      "nameDe": "Galicien",
+      "nameEn": "Galicia"
+    },
+    "ES-CL": {
+      "nameDe": "Kastilien und León",
+      "nameEn": "Castile and León"
+    },
+    "ES-VC": {
+      "nameDe": "Valencianische Gemeinschaft",
+      "nameEn": "Valencian Community"
+    },
+    "ES-MC": {
+      "nameDe": "Murcia",
+      "nameEn": "Region of Murcia"
+    },
+    "ES-AS": {
+      "nameDe": "Asturien",
+      "nameEn": "Asturias"
+    },
+    "ES-CB": {
+      "nameDe": "Kantabrien",
+      "nameEn": "Cantabria"
+    },
+    "ES-CN": {
+      "nameDe": "Kanaren",
+      "nameEn": "Canary Islands"
+    },
+    "ES-IB": {
+      "nameDe": "Balearen",
+      "nameEn": "Balearic Islands"
+    },
+    "ES-RI": {
+      "nameDe": "La Rioja",
+      "nameEn": "La Rioja"
+    },
+    "ES-CM": {
+      "nameDe": "Kastilien-La Mancha",
+      "nameEn": "Castile-La Mancha"
+    },
+    "ES-MD": {
+      "nameDe": "Madrid",
+      "nameEn": "Madrid"
+    }
+  },
+  "cities": [
+    {
+      "id": "sevilla",
+      "de": "Sevilla",
+      "en": "Seville",
+      "state": "ES-AN",
+      "lon": -5.9845,
+      "lat": 37.3891
+    },
+    {
+      "id": "zaragoza",
+      "de": "Zaragoza",
+      "en": "Zaragoza",
+      "state": "ES-AR",
+      "lon": -0.8891,
+      "lat": 41.6488
+    },
+    {
+      "id": "oviedo",
+      "de": "Oviedo",
+      "en": "Oviedo",
+      "state": "ES-AS",
+      "lon": -5.8448,
+      "lat": 43.3614
+    },
+    {
+      "id": "palma",
+      "de": "Palma",
+      "en": "Palma",
+      "state": "ES-IB",
+      "lon": 2.6502,
+      "lat": 39.5696
+    },
+    {
+      "id": "las-palmas",
+      "de": "Las Palmas",
+      "en": "Las Palmas de Gran Canaria",
+      "state": "ES-CN",
+      "lon": -15.43,
+      "lat": 28.1235
+    },
+    {
+      "id": "santander",
+      "de": "Santander",
+      "en": "Santander",
+      "state": "ES-CB",
+      "lon": -3.8104,
+      "lat": 43.4623
+    },
+    {
+      "id": "toledo",
+      "de": "Toledo",
+      "en": "Toledo",
+      "state": "ES-CM",
+      "lon": -4.0273,
+      "lat": 39.8628
+    },
+    {
+      "id": "valladolid",
+      "de": "Valladolid",
+      "en": "Valladolid",
+      "state": "ES-CL",
+      "lon": -4.7245,
+      "lat": 41.6523
+    },
+    {
+      "id": "barcelona",
+      "de": "Barcelona",
+      "en": "Barcelona",
+      "state": "ES-CT",
+      "lon": 2.1734,
+      "lat": 41.3851
+    },
+    {
+      "id": "merida",
+      "de": "Mérida",
+      "en": "Mérida",
+      "state": "ES-EX",
+      "lon": -6.3437,
+      "lat": 38.916
+    },
+    {
+      "id": "santiago",
+      "de": "Santiago",
+      "en": "Santiago de Compostela",
+      "state": "ES-GA",
+      "lon": -8.5448,
+      "lat": 42.8782
+    },
+    {
+      "id": "madrid",
+      "de": "Madrid",
+      "en": "Madrid",
+      "state": "ES-MD",
+      "lon": -3.7038,
+      "lat": 40.4168
+    },
+    {
+      "id": "murcia",
+      "de": "Murcia",
+      "en": "Murcia",
+      "state": "ES-MC",
+      "lon": -1.13,
+      "lat": 37.9922
+    },
+    {
+      "id": "pamplona",
+      "de": "Pamplona",
+      "en": "Pamplona",
+      "state": "ES-NC",
+      "lon": -1.644,
+      "lat": 42.8125
+    },
+    {
+      "id": "vitoria",
+      "de": "Vitoria-Gasteiz",
+      "en": "Vitoria-Gasteiz",
+      "state": "ES-PV",
+      "lon": -2.672,
+      "lat": 42.8467
+    },
+    {
+      "id": "logrono",
+      "de": "Logroño",
+      "en": "Logroño",
+      "state": "ES-RI",
+      "lon": -2.4456,
+      "lat": 42.4627
+    },
+    {
+      "id": "valencia",
+      "de": "Valencia",
+      "en": "Valencia",
+      "state": "ES-VC",
+      "lon": -0.3763,
+      "lat": 39.4699
+    },
+    {
+      "id": "ceuta",
+      "de": "Ceuta",
+      "en": "Ceuta",
+      "state": "ES-CE",
+      "lon": -5.3213,
+      "lat": 35.8894
+    },
+    {
+      "id": "melilla",
+      "de": "Melilla",
+      "en": "Melilla",
+      "state": "ES-ML",
+      "lon": -2.9381,
+      "lat": 35.2923
+    }
+  ],
+  "viewBox": "0 0 920 720",
+  "width": 920,
+  "height": 720
+}

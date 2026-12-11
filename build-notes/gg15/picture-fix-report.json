@@ -1,0 +1,186 @@
+{
+  "replaced": [
+    {
+      "path": "images/es/streets/ceuta.jpg",
+      "new": "File:Paseo de las Palmeras, Ceuta (2).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Paseo_de_las_Palmeras,_Ceuta_(2).jpg",
+      "license": "CC BY 2.0"
+    },
+    {
+      "path": "images/es/streets/santander.jpg",
+      "new": "File:Cantabria. Santander. Paseo de Pereda street. Spain (2745608657).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cantabria._Santander._Paseo_de_Pereda_street._Spain_(2745608657).jpg",
+      "license": "CC BY-SA 2.0"
+    },
+    {
+      "path": "images/es/streets/vitoria.jpg",
+      "new": "File:Vitoria - Plaza de la Virgen Blanca 01.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Vitoria_-_Plaza_de_la_Virgen_Blanca_01.jpg",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "path": "images/es/streets/barcelona.jpg",
+      "new": "File:La Rambla Barcelona 2004.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:La_Rambla_Barcelona_2004.JPG",
+      "license": "Public domain"
+    },
+    {
+      "path": "images/it/streets/venezia.jpg",
+      "new": "File:Venice, Castello, Riva degli Schiavoni.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Venice,_Castello,_Riva_degli_Schiavoni.jpg",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "path": "images/it/streets/palermo.jpg",
+      "new": "File:Palermo, Sicilia, Italia 2024 - Quattro Canti.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Palermo,_Sicilia,_Italia_2024_-_Quattro_Canti.jpg",
+      "license": "CC BY 2.0"
+    },
+    {
+      "path": "images/it/streets/catanzaro.jpg",
+      "new": "File:Catanzaro, corso Mazzini.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Catanzaro,_corso_Mazzini.jpg",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "path": "images/it/streets/laquila.jpg",
+      "new": "File:L'Aquila, portici di Corso Vittorio Emanuele 2007 by-RaBoe-1.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:L'Aquila,_portici_di_Corso_Vittorio_Emanuele_2007_by-RaBoe-1.jpg",
+      "license": "CC BY-SA 2.5"
+    },
+    {
+      "path": "images/es/food/madrid-stew.jpg",
+      "new": "File:Cocido madrileño.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cocido_madrileño.jpg",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "path": "images/es/food/cod-pil-pil.jpg",
+      "new": "File:Bacalao-pil-pil-01-jlastras.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Bacalao-pil-pil-01-jlastras.jpg",
+      "license": "CC BY 2.0"
+    },
+    {
+      "path": "images/it/food/florentine-steak.jpg",
+      "new": "File:Bistecca alla fiorentina.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Bistecca_alla_fiorentina.jpg",
+      "license": "Public domain"
+    },
+    {
+      "path": "images/it/food/panettone.jpg",
+      "new": "File:Panettone - Nicolettone 2017 - IMG 7085 (31752542285).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Panettone_-_Nicolettone_2017_-_IMG_7085_(31752542285).jpg",
+      "license": "CC BY 2.0"
+    },
+    {
+      "path": "images/es/sights/prado-museum.jpg",
+      "new": "File:Exterior of Prado Museum.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Exterior_of_Prado_Museum.JPG",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "path": "images/es/sights/silk-exchange.jpg",
+      "new": "File:La Lonja de la Seda - Exterior - Ciutat Vella, Valencia, Spain.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:La_Lonja_de_la_Seda_-_Exterior_-_Ciutat_Vella,_Valencia,_Spain.jpg",
+      "license": "CC0"
+    },
+    {
+      "path": "images/es/sights/picos-de-europa.jpg",
+      "new": "File:Macizo del Corniòn.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Macizo_del_Corniòn.jpg",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "path": "images/es/sights/wine-museums-of-briones.jpg",
+      "new": "File:Bodega y museo Dinastía Vivanco.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Bodega_y_museo_Dinastía_Vivanco.jpg",
+      "license": "CC BY 2.5"
+    },
+    {
+      "path": "images/es/sights/calle-laurel.jpg",
+      "new": "File:Logroño - Calle del Laurel 02.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Logroño_-_Calle_del_Laurel_02.jpg",
+      "license": "CC0"
+    },
+    {
+      "path": "images/es/famous/pedro-almodovar.jpg",
+      "new": "File:Pedro Almodóvar-69720 (cropped).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Pedro_Almodóvar-69720_(cropped).jpg",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "path": "images/es/famous/miguel-delibes.jpg",
+      "new": "File:Miguel Delibes (1998) - 1 (cropped).tif",
+      "page": "https://commons.wikimedia.org/wiki/File:Miguel_Delibes_(1998)_-_1_(cropped).tif",
+      "license": "CC BY-SA 3.0 es"
+    },
+    {
+      "path": "images/it/famous/francesco-mario-pagano.jpg",
+      "new": "File:Anonimo - ritratto di Mario Pagano - litografia - ed. ca. 1880.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Anonimo_-_ritratto_di_Mario_Pagano_-_litografia_-_ed._ca._1880.jpg",
+      "license": "Public domain"
+    }
+  ],
+  "blanked": [
+    {
+      "path": "images/es/food/melilla-couscous-melilla.jpg",
+      "reason": "no verified photo / wrong subject"
+    },
+    {
+      "path": "images/es/famous/ausias-march.jpg",
+      "reason": "no verified photo / wrong subject",
+      "js_nulled": 1
+    },
+    {
+      "path": "images/es/famous/gonzalo-de-berceo.jpg",
+      "reason": "no verified photo / wrong subject",
+      "js_nulled": 1
+    },
+    {
+      "path": "images/es/famous/francisco-salzillo.jpg",
+      "reason": "no verified photo / wrong subject",
+      "js_nulled": 1
+    }
+  ],
+  "city_life_synced": [
+    "es/madrid",
+    "es/barcelona",
+    "es/ceuta",
+    "es/santander",
+    "es/vitoria",
+    "it/roma",
+    "it/milano",
+    "it/napoli",
+    "it/venezia",
+    "it/palermo",
+    "it/catanzaro",
+    "it/laquila"
+  ],
+  "errors": [],
+  "captions": [
+    [
+      "es",
+      "madrid"
+    ],
+    [
+      "es",
+      "barcelona"
+    ],
+    [
+      "it",
+      "roma"
+    ],
+    [
+      "it",
+      "milano"
+    ],
+    [
+      "it",
+      "palermo"
+    ],
+    [
+      "it",
+      "laquila"
+    ]
+  ]
+}

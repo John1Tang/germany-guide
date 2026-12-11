@@ -1,0 +1,149 @@
+[
+  {
+    "file": "images/cn/streets/yinchuan.jpg",
+    "commons": "File:20260808 \u5b81A01719D at Tongda Street and Beijing Road.jpg",
+    "note": "\u5b81A bus street Tongda/Beijing",
+    "size": [
+      1600,
+      1066
+    ]
+  },
+  {
+    "file": "images/cn/streets/harbin.jpg",
+    "commons": "File:\u54c8\u5c14\u6ee8\u8857\u666f-\u4e2d\u592e\u5927\u8857 - panoramio.jpg",
+    "note": "Central Street Harbin",
+    "size": [
+      1200,
+      1600
+    ]
+  },
+  {
+    "file": "images/cn/streets/chengdu.jpg",
+    "commons": "File:2009\u6210\u90fd\u8857\u666f 01.jpg",
+    "note": "2009 Chengdu streetscape scooters/taxis",
+    "size": [
+      1600,
+      1066
+    ]
+  },
+  {
+    "file": "images/cn/streets/tianjin.jpg",
+    "commons": "File:Jinjie Street, Heping, Tianjin, China, 300141 - panoramio.jpg",
+    "note": "Jinjie Street Heping Tianjin",
+    "size": [
+      1600,
+      1200
+    ]
+  },
+  {
+    "file": "images/us/streets/honolulu.jpg",
+    "commons": "File:Waikiki Honolulu Buses.jpg",
+    "note": "Kuhio/Lewers TheBus 8 Ala Moana",
+    "size": [
+      1600,
+      1200
+    ]
+  },
+  {
+    "file": "images/us/streets/oklahoma-city.jpg",
+    "commons": "File:Oklahoma City May 2016 02 (Broadway Avenue).jpg",
+    "note": "Broadway Ave OKC street",
+    "size": [
+      1600,
+      1066
+    ]
+  },
+  {
+    "file": "images/us/streets/raleigh.jpg",
+    "commons": "File:Fayetteville Street in downtown Raleigh, North Carolina.jpg",
+    "note": "Fayetteville Street downtown",
+    "size": [
+      1600,
+      1062
+    ]
+  },
+  {
+    "file": "images/us/streets/tallahassee.jpg",
+    "commons": "File:South Adams Street, downtown Tallahassee.jpg",
+    "note": "College/Adams downtown Tallahassee",
+    "size": [
+      1600,
+      1200
+    ]
+  },
+  {
+    "file": "images/cn/streets/nanjing.jpg",
+    "commons": "File:\u5357\u4eac\u65b0\u8857\u53e32018 02.jpg",
+    "note": "Xinjiekou Nanjing street traffic",
+    "size": [
+      1600,
+      1200
+    ]
+  },
+  {
+    "file": "images/cn/streets/guangzhou.jpg",
+    "commons": "File:20250222 Street scene of Beijing Road 01.jpg",
+    "note": "Beijing Road Guangzhou pedestrian street",
+    "size": [
+      1600,
+      1066
+    ]
+  },
+  {
+    "file": "images/cn/streets/shenzhen.jpg",
+    "commons": "File:BINHE BOULEVARD, SHENZHEN (5).jpg",
+    "note": "Binhe Boulevard Shenzhen traffic",
+    "size": [
+      1600,
+      1067
+    ]
+  },
+  {
+    "file": "images/cn/streets/changsha.jpg",
+    "commons": "File:Changsha Pedestrian Street 3 July 2024F.jpg",
+    "note": "Huangxing Square pedestrian street Changsha",
+    "size": [
+      1600,
+      1200
+    ]
+  },
+  {
+    "file": "images/cn/streets/zhengzhou.jpg",
+    "commons": "File:20221014 Venucia D60 EV taxi on Dong Dajie in Zhengzhou.jpg",
+    "note": "Dong Dajie Zhengzhou taxi \u8c6bA",
+    "size": [
+      1600,
+      1066
+    ]
+  },
+  {
+    "city": "cheyenne",
+    "country": "us",
+    "src": "build-notes/bulk-finish/street-candidates/cheyenne/lincolnway.jpg",
+    "dest": "images/us/streets/cheyenne.jpg",
+    "commons": "File:Lincolnway - Cheyenne - Wyoming (51837641009).jpg",
+    "note": "Atlas Theatre Lincolnway downtown Cheyenne street frontage; replaces OKC City and County Building",
+    "replaced": "yes",
+    "verdict": "ok-street"
+  },
+  {
+    "city": "salem",
+    "country": "us",
+    "src": "build-notes/bulk-finish/street-candidates/salem/state-st.jpg",
+    "dest": "images/us/streets/salem.jpg",
+    "commons": "File:Salem Oregon downtown State Street buildings.JPG",
+    "note": "State Street Salem OR Cascade Baking / 503 florist van; replaces Boston Freedom Trail",
+    "replaced": "yes",
+    "verdict": "ok-street"
+  },
+  {
+    "city": "topeka",
+    "country": "us",
+    "src": "build-notes/bulk-finish/street-candidates/topeka/kansas-ave.jpg",
+    "dest": "images/us/streets/topeka.jpg",
+    "commons": "File:Kansas Avenue, Topeka, KS.jpg",
+    "note": "Kansas Avenue Topeka GPS 39.047,-95.675; replaces Lansing Bozho Nikan street",
+    "replaced": "yes",
+    "verdict": "ok-street"
+  }
+]

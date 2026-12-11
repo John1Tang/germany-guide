@@ -1,0 +1,135 @@
+{
+  "berlin": {
+    "totalPeople": 47,
+    "spans": 17,
+    "spansWith3": 8,
+    "spansShort": 3,
+    "spansEmpty": 6
+  },
+  "hamburg": {
+    "totalPeople": 30,
+    "spans": 25,
+    "spansWith3": 4,
+    "spansShort": 8,
+    "spansEmpty": 13
+  },
+  "munich": {
+    "totalPeople": 32,
+    "spans": 18,
+    "spansWith3": 5,
+    "spansShort": 7,
+    "spansEmpty": 6
+  },
+  "cologne": {
+    "totalPeople": 27,
+    "spans": 40,
+    "spansWith3": 3,
+    "spansShort": 10,
+    "spansEmpty": 27
+  },
+  "frankfurt": {
+    "totalPeople": 25,
+    "spans": 26,
+    "spansWith3": 4,
+    "spansShort": 6,
+    "spansEmpty": 16
+  },
+  "dresden": {
+    "totalPeople": 21,
+    "spans": 17,
+    "spansWith3": 3,
+    "spansShort": 7,
+    "spansEmpty": 7
+  },
+  "leipzig": {
+    "totalPeople": 22,
+    "spans": 21,
+    "spansWith3": 4,
+    "spansShort": 5,
+    "spansEmpty": 12
+  },
+  "stuttgart": {
+    "totalPeople": 24,
+    "spans": 22,
+    "spansWith3": 4,
+    "spansShort": 4,
+    "spansEmpty": 14
+  },
+  "bremen": {
+    "totalPeople": 21,
+    "spans": 26,
+    "spansWith3": 3,
+    "spansShort": 6,
+    "spansEmpty": 17
+  },
+  "nuremberg": {
+    "totalPeople": 25,
+    "spans": 20,
+    "spansWith3": 3,
+    "spansShort": 7,
+    "spansEmpty": 10
+  },
+  "duesseldorf": {
+    "totalPeople": 22,
+    "spans": 16,
+    "spansWith3": 4,
+    "spansShort": 3,
+    "spansEmpty": 9
+  },
+  "hanover": {
+    "totalPeople": 19,
+    "spans": 18,
+    "spansWith3": 3,
+    "spansShort": 5,
+    "spansEmpty": 10
+  },
+  "potsdam": {
+    "totalPeople": 21,
+    "spans": 22,
+    "spansWith3": 4,
+    "spansShort": 4,
+    "spansEmpty": 14
+  },
+  "mainz": {
+    "totalPeople": 19,
+    "spans": 41,
+    "spansWith3": 2,
+    "spansShort": 9,
+    "spansEmpty": 30
+  },
+  "saarbruecken": {
+    "totalPeople": 18,
+    "spans": 22,
+    "spansWith3": 3,
+    "spansShort": 5,
+    "spansEmpty": 14
+  },
+  "magdeburg": {
+    "totalPeople": 19,
+    "spans": 25,
+    "spansWith3": 3,
+    "spansShort": 7,
+    "spansEmpty": 15
+  },
+  "kiel": {
+    "totalPeople": 19,
+    "spans": 17,
+    "spansWith3": 4,
+    "spansShort": 4,
+    "spansEmpty": 9
+  },
+  "erfurt": {
+    "totalPeople": 19,
+    "spans": 27,
+    "spansWith3": 3,
+    "spansShort": 6,
+    "spansEmpty": 18
+  },
+  "schwerin": {
+    "totalPeople": 24,
+    "spans": 18,
+    "spansWith3": 5,
+    "spansShort": 4,
+    "spansEmpty": 9
+  }
+}

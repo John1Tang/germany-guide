@@ -1,0 +1,249 @@
+{
+  "regions": {
+    "IT-23": {
+      "nameDe": "Aostatal",
+      "nameEn": "Aosta Valley"
+    },
+    "IT-21": {
+      "nameDe": "Piemont",
+      "nameEn": "Piedmont"
+    },
+    "IT-25": {
+      "nameDe": "Lombardei",
+      "nameEn": "Lombardy"
+    },
+    "IT-32": {
+      "nameDe": "Trentino-Südtirol",
+      "nameEn": "Trentino-Alto Adige"
+    },
+    "IT-42": {
+      "nameDe": "Ligurien",
+      "nameEn": "Liguria"
+    },
+    "IT-45": {
+      "nameDe": "Emilia-Romagna",
+      "nameEn": "Emilia-Romagna"
+    },
+    "IT-57": {
+      "nameDe": "Marken",
+      "nameEn": "Marche"
+    },
+    "IT-34": {
+      "nameDe": "Venetien",
+      "nameEn": "Veneto"
+    },
+    "IT-36": {
+      "nameDe": "Friaul-Julisch Venetien",
+      "nameEn": "Friuli-Venezia Giulia"
+    },
+    "IT-65": {
+      "nameDe": "Abruzzen",
+      "nameEn": "Abruzzo"
+    },
+    "IT-67": {
+      "nameDe": "Molise",
+      "nameEn": "Molise"
+    },
+    "IT-75": {
+      "nameDe": "Apulien",
+      "nameEn": "Apulia"
+    },
+    "IT-77": {
+      "nameDe": "Basilikata",
+      "nameEn": "Basilicata"
+    },
+    "IT-78": {
+      "nameDe": "Kalabrien",
+      "nameEn": "Calabria"
+    },
+    "IT-72": {
+      "nameDe": "Kampanien",
+      "nameEn": "Campania"
+    },
+    "IT-62": {
+      "nameDe": "Latium",
+      "nameEn": "Lazio"
+    },
+    "IT-52": {
+      "nameDe": "Toskana",
+      "nameEn": "Tuscany"
+    },
+    "IT-82": {
+      "nameDe": "Sizilien",
+      "nameEn": "Sicily"
+    },
+    "IT-88": {
+      "nameDe": "Sardinien",
+      "nameEn": "Sardinia"
+    },
+    "IT-55": {
+      "nameDe": "Umbrien",
+      "nameEn": "Umbria"
+    }
+  },
+  "cities": [
+    {
+      "id": "roma",
+      "de": "Rom",
+      "en": "Rome",
+      "state": "IT-62",
+      "lon": 12.4964,
+      "lat": 41.9028
+    },
+    {
+      "id": "milano",
+      "de": "Mailand",
+      "en": "Milan",
+      "state": "IT-25",
+      "lon": 9.19,
+      "lat": 45.4642
+    },
+    {
+      "id": "napoli",
+      "de": "Neapel",
+      "en": "Naples",
+      "state": "IT-72",
+      "lon": 14.2681,
+      "lat": 40.8518
+    },
+    {
+      "id": "torino",
+      "de": "Turin",
+      "en": "Turin",
+      "state": "IT-21",
+      "lon": 7.6869,
+      "lat": 45.0703
+    },
+    {
+      "id": "firenze",
+      "de": "Florenz",
+      "en": "Florence",
+      "state": "IT-52",
+      "lon": 11.2558,
+      "lat": 43.7696
+    },
+    {
+      "id": "venezia",
+      "de": "Venedig",
+      "en": "Venice",
+      "state": "IT-34",
+      "lon": 12.3155,
+      "lat": 45.4408
+    },
+    {
+      "id": "bologna",
+      "de": "Bologna",
+      "en": "Bologna",
+      "state": "IT-45",
+      "lon": 11.3426,
+      "lat": 44.4949
+    },
+    {
+      "id": "genova",
+      "de": "Genua",
+      "en": "Genoa",
+      "state": "IT-42",
+      "lon": 8.9463,
+      "lat": 44.4056
+    },
+    {
+      "id": "palermo",
+      "de": "Palermo",
+      "en": "Palermo",
+      "state": "IT-82",
+      "lon": 13.3615,
+      "lat": 38.1157
+    },
+    {
+      "id": "bari",
+      "de": "Bari",
+      "en": "Bari",
+      "state": "IT-75",
+      "lon": 16.8719,
+      "lat": 41.1171
+    },
+    {
+      "id": "cagliari",
+      "de": "Cagliari",
+      "en": "Cagliari",
+      "state": "IT-88",
+      "lon": 9.1217,
+      "lat": 39.2238
+    },
+    {
+      "id": "trieste",
+      "de": "Triest",
+      "en": "Trieste",
+      "state": "IT-36",
+      "lon": 13.7768,
+      "lat": 45.6495
+    },
+    {
+      "id": "trento",
+      "de": "Trient",
+      "en": "Trento",
+      "state": "IT-32",
+      "lon": 11.1217,
+      "lat": 46.0748
+    },
+    {
+      "id": "aosta",
+      "de": "Aosta",
+      "en": "Aosta",
+      "state": "IT-23",
+      "lon": 7.3206,
+      "lat": 45.737
+    },
+    {
+      "id": "ancona",
+      "de": "Ancona",
+      "en": "Ancona",
+      "state": "IT-57",
+      "lon": 13.5189,
+      "lat": 43.6158
+    },
+    {
+      "id": "perugia",
+      "de": "Perugia",
+      "en": "Perugia",
+      "state": "IT-55",
+      "lon": 12.3888,
+      "lat": 43.1107
+    },
+    {
+      "id": "laquila",
+      "de": "L'Aquila",
+      "en": "L'Aquila",
+      "state": "IT-65",
+      "lon": 13.3995,
+      "lat": 42.3498
+    },
+    {
+      "id": "campobasso",
+      "de": "Campobasso",
+      "en": "Campobasso",
+      "state": "IT-67",
+      "lon": 14.6674,
+      "lat": 41.561
+    },
+    {
+      "id": "potenza",
+      "de": "Potenza",
+      "en": "Potenza",
+      "state": "IT-77",
+      "lon": 15.8056,
+      "lat": 40.6418
+    },
+    {
+      "id": "catanzaro",
+      "de": "Catanzaro",
+      "en": "Catanzaro",
+      "state": "IT-78",
+      "lon": 16.5947,
+      "lat": 38.9098
+    }
+  ],
+  "viewBox": "0 0 760 900",
+  "width": 760,
+  "height": 900
+}

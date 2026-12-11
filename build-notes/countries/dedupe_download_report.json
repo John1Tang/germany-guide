@@ -1,0 +1,50 @@
+{
+  "ok": 246,
+  "fail": 11,
+  "failures": [
+    [
+      "images/cn/streets/shijiazhuang.jpg",
+      []
+    ],
+    [
+      "images/cn/streets/yinchuan.jpg",
+      []
+    ],
+    [
+      "images/us/food/baked-idaho-potato.jpg",
+      []
+    ],
+    [
+      "images/us/food/walleye-dinner.jpg",
+      []
+    ],
+    [
+      "images/cn/food/hebei-lamb-dishes.jpg",
+      []
+    ],
+    [
+      "images/cn/food/harbin-red-sausage.jpg",
+      []
+    ],
+    [
+      "images/cn/food/huizhou-hairy-tofu.jpg",
+      []
+    ],
+    [
+      "images/cn/food/henan-stewed-noodles.jpg",
+      []
+    ],
+    [
+      "images/cn/food/doupi-rice-and-egg-wrap.jpg",
+      []
+    ],
+    [
+      "images/cn/food/guizhou-chili-fish.jpg",
+      []
+    ],
+    [
+      "images/cn/famous/tu-youyou.jpg",
+      []
+    ]
+  ]
+}

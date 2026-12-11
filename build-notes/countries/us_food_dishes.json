@@ -1,0 +1,873 @@
+{
+  "montgomery": [
+    [
+      "Chicken and Waffles",
+      "Chicken and waffles",
+      "Süß-herzhaftes Südstaaten-Gericht aus frittiertem Hähnchen und Waffeln.",
+      "Southern sweet-savoury plate of fried chicken with waffles.",
+      "chicken and waffles dish"
+    ],
+    [
+      "Alabama White BBQ",
+      "Alabama white barbecue",
+      "Hähnchen mit heller Mayonnaise-Essig-Sauce aus Nordalabama.",
+      "Chicken with North Alabama mayonnaise-vinegar white sauce.",
+      "Alabama white barbecue chicken"
+    ]
+  ],
+  "juneau": [
+    [
+      "King Crab",
+      "King crab",
+      "Frische Königskrabbe aus alaskischen Gewässern, oft gedämpft.",
+      "Fresh king crab from Alaskan waters, often steamed.",
+      "Alaska king crab legs food"
+    ],
+    [
+      "Salmon",
+      "Wild salmon",
+      "Wildlachs aus der Region, gegrillt oder geräuchert.",
+      "Regional wild salmon, grilled or smoked.",
+      "Alaska grilled salmon dish"
+    ]
+  ],
+  "phoenix": [
+    [
+      "Sonoran Hot Dog",
+      "Sonoran hot dog",
+      "Würstchen im Bolillo mit Speck, Bohnen und Salsa (Arizona).",
+      "Bacon-wrapped hot dog in a bolillo with beans and salsa.",
+      "Sonoran hot dog Arizona"
+    ],
+    [
+      "Navajo Taco",
+      "Navajo taco",
+      "Taco auf frybread mit Bohnen und Fleisch.",
+      "Taco on frybread with beans and meat.",
+      "Navajo taco frybread"
+    ]
+  ],
+  "little-rock": [
+    [
+      "Chocolate Gravy",
+      "Chocolate gravy biscuits",
+      "Süße Schokoladensauce zu Biscuits, Ozark/Arkansas-Frühstück.",
+      "Sweet chocolate sauce over biscuits, Ozark breakfast classic.",
+      "chocolate gravy biscuits"
+    ],
+    [
+      "Catfish Fry",
+      "Fried catfish",
+      "Frittierter Wels mit Hushpuppies, typisch für Arkansas.",
+      "Fried catfish with hushpuppies, typical in Arkansas.",
+      "fried catfish plate southern"
+    ]
+  ],
+  "sacramento": [
+    [
+      "Farmers Market Plate",
+      "Farmers market produce",
+      "Frisches Gemüse und Obst aus dem Central Valley.",
+      "Fresh produce from California’s Central Valley.",
+      "farmers market produce California"
+    ],
+    [
+      "California Burrito",
+      "California burrito",
+      "Burrito mit Fleisch, Pommes und Guacamole (Kalifornien).",
+      "Burrito with meat, fries and guacamole.",
+      "California burrito cut open"
+    ]
+  ],
+  "denver": [
+    [
+      "Colorado Green Chili",
+      "Colorado green chili",
+      "Schmorgericht mit gerösteten grünen Chilis und Schweinefleisch.",
+      "Stew of roasted green chiles with pork.",
+      "Colorado green chili bowl"
+    ],
+    [
+      "Rocky Mountain Oysters",
+      "Rocky Mountain oysters",
+      "Frittierte Stiertestikel, Ranch-Kuriosum Colorados.",
+      "Breaded fried bull testicles, a Colorado ranch novelty.",
+      "Rocky Mountain oysters food"
+    ]
+  ],
+  "hartford": [
+    [
+      "New Haven Pizza",
+      "New Haven apizza",
+      "Dünne, kohleofengebackene Pizza aus der Region Connecticut.",
+      "Thin coal-oven apizza from the Connecticut region.",
+      "New Haven apizza pizza"
+    ],
+    [
+      "Steamed Cheeseburger",
+      "Steamed cheeseburger",
+      "In Connecticut gedämpfter Cheeseburger statt gegrillt.",
+      "Cheeseburger steamed rather than grilled, a Connecticut style.",
+      "steamed cheeseburger Connecticut"
+    ]
+  ],
+  "dover": [
+    [
+      "Scrapple",
+      "Scrapple",
+      "Pfannenfrikadelle aus Schweinefleisch und Maismehl (Delmarva).",
+      "Pan-fried loaf of pork scraps and cornmeal (Delmarva).",
+      "scrapple fried slices"
+    ],
+    [
+      "Crab Cakes",
+      "Crab cakes",
+      "Krabbenfrikadellen der Mid-Atlantic-Küste.",
+      "Mid-Atlantic crab cakes.",
+      "Maryland crab cakes plate"
+    ]
+  ],
+  "tallahassee": [
+    [
+      "Florida Grouper Sandwich",
+      "Grouper sandwich",
+      "Sandwich mit gegrilltem oder frittiertem Grouper.",
+      "Sandwich of grilled or fried grouper.",
+      "grouper sandwich Florida"
+    ],
+    [
+      "Key Lime Pie",
+      "Key lime pie",
+      "Säure-süße Limettentorte, Florida-Klassiker.",
+      "Tart-sweet lime custard pie, a Florida classic.",
+      "key lime pie slice"
+    ]
+  ],
+  "atlanta": [
+    [
+      "Chicken and Waffles",
+      "Chicken and waffles",
+      "Atlanta-Seele: frittiertes Hähnchen auf Waffeln.",
+      "Atlanta soul-food favourite: fried chicken on waffles.",
+      "chicken and waffles Atlanta"
+    ],
+    [
+      "Peach Cobbler",
+      "Peach cobbler",
+      "Warmer Pfirsichauflauf, Georgia-Obst.",
+      "Warm peach dessert, Georgia fruit classic.",
+      "peach cobbler dessert"
+    ]
+  ],
+  "honolulu": [
+    [
+      "Poke Bowl",
+      "Poke bowl",
+      "Würfelroher Fisch mit Reis und Algen (Hawaiʻi).",
+      "Cubed raw fish with rice and seaweed (Hawaiʻi).",
+      "Hawaiian poke bowl"
+    ],
+    [
+      "Shave Ice",
+      "Shave ice",
+      "Feines Eis mit Sirup, hawaiianischer Snack.",
+      "Fine ice with syrup, a Hawaiian snack.",
+      "Hawaiian shave ice"
+    ]
+  ],
+  "boise": [
+    [
+      "Finger Steaks",
+      "Idaho finger steaks",
+      "Frittierte Rindfleischstreifen, Boise-Bar-Klassiker.",
+      "Fried beef strips, a Boise bar classic.",
+      "Idaho finger steaks"
+    ],
+    [
+      "Idaho Potato",
+      "Baked Idaho potato",
+      "Gebackene Kartoffel aus Idahos Anbau.",
+      "Baked potato from Idaho’s crop.",
+      "baked Idaho potato food"
+    ]
+  ],
+  "springfield-il": [
+    [
+      "Horseshoe Sandwich",
+      "Horseshoe sandwich",
+      "Offenes Sandwich mit Fleisch, Pommes und Käsesauce (Springfield).",
+      "Open-faced sandwich with meat, fries and cheese sauce.",
+      "Springfield horseshoe sandwich"
+    ],
+    [
+      "Corn Dog",
+      "Corn dog",
+      "Würstchen im Maisteig, State-Fair-Snack.",
+      "Hot dog in corn batter, a state-fair snack.",
+      "corn dog fair food"
+    ]
+  ],
+  "indianapolis": [
+    [
+      "Pork Tenderloin Sandwich",
+      "Pork tenderloin sandwich",
+      "Riesiges paniertes Schweineschnitzel im Bun (Indiana).",
+      "Huge breaded pork cutlet sandwich (Indiana).",
+      "Indiana pork tenderloin sandwich"
+    ],
+    [
+      "Sugar Cream Pie",
+      "Sugar cream pie",
+      "Einfache Sahnetorte, Hoosier-Pie.",
+      "Simple cream pie known as Hoosier pie.",
+      "sugar cream pie Indiana"
+    ]
+  ],
+  "des-moines": [
+    [
+      "Loose Meat Sandwich",
+      "Loose meat sandwich",
+      "Krümeliges Rinderhack im Bun (Iowa Maid-Rite-Stil).",
+      "Crumbled ground-beef sandwich (Iowa Maid-Rite style).",
+      "loose meat sandwich Maid-Rite"
+    ],
+    [
+      "Sweet Corn",
+      "Iowa sweet corn",
+      "Frischer Zuckermais aus Iowas Feldern.",
+      "Fresh sweet corn from Iowa fields.",
+      "butter sweet corn cob"
+    ]
+  ],
+  "topeka": [
+    [
+      "Kansas BBQ",
+      "Kansas barbecue",
+      "Geräuchertes Fleisch mit BBQ-Sauce, Kansas-Stil.",
+      "Smoked meats with Kansas-style barbecue sauce.",
+      "Kansas City barbecue plate"
+    ],
+    [
+      "Bierocks",
+      "Bierocks",
+      "Hefetaschen mit Fleisch und Kohl (Volga-German Kansas).",
+      "Yeast pockets filled with meat and cabbage.",
+      "bierock runza pastry"
+    ]
+  ],
+  "frankfort": [
+    [
+      "Kentucky Hot Brown",
+      "Hot Brown",
+      "Offenes Truthahn-Sandwich mit Mornay und Speck (Kentucky).",
+      "Open-face turkey sandwich with Mornay and bacon.",
+      "Kentucky Hot Brown sandwich"
+    ],
+    [
+      "Bourbon Balls",
+      "Bourbon balls",
+      "Schokoladenpralinen mit Bourbon, Kentucky-Süßigkeit.",
+      "Chocolate candy with bourbon, a Kentucky sweet.",
+      "bourbon balls candy"
+    ]
+  ],
+  "baton-rouge": [
+    [
+      "Crawfish Étuvée",
+      "Crawfish étouffée",
+      "Krebsfleisch in würziger Butter-Sauce auf Reis (Louisiana).",
+      "Crawfish in rich sauce over rice (Louisiana).",
+      "crawfish etouffee"
+    ],
+    [
+      "Gumbo",
+      "Gumbo",
+      "Dicke Suppe mit Okra oder Roux, Louisiana-Klassiker.",
+      "Thick stew with okra or roux, a Louisiana classic.",
+      "Louisiana gumbo bowl"
+    ]
+  ],
+  "augusta-me": [
+    [
+      "Lobster Roll",
+      "Lobster roll",
+      "Hummerfleisch im Toastbun, Maine-Küste.",
+      "Lobster meat in a toasted bun, Maine coast.",
+      "Maine lobster roll"
+    ],
+    [
+      "Whoopie Pie",
+      "Whoopie pie",
+      "Kakaokuchen mit Cremefüllung, New-England-Snack.",
+      "Cocoa cakes with cream filling, a New England snack.",
+      "whoopie pie Maine"
+    ]
+  ],
+  "annapolis": [
+    [
+      "Maryland Crab Cakes",
+      "Crab cakes",
+      "Krabbenfrikadellen mit wenig Füller, Maryland.",
+      "Crab cakes with little filler, Maryland style.",
+      "Maryland crab cakes"
+    ],
+    [
+      "Old Bay Shrimp",
+      "Old Bay shrimp",
+      "Garnelen mit Old-Bay-Gewürz.",
+      "Shrimp seasoned with Old Bay.",
+      "Old Bay steamed shrimp"
+    ]
+  ],
+  "boston": [
+    [
+      "New England Clam Chowder",
+      "Clam chowder",
+      "Cremige Muschelsuppe Bostoner Art.",
+      "Creamy clam soup in the Boston style.",
+      "New England clam chowder bowl"
+    ],
+    [
+      "Lobster Roll",
+      "Lobster roll",
+      "Kaltes Hummerfleisch mit Mayo im Bun.",
+      "Cold lobster salad in a bun.",
+      "Boston lobster roll"
+    ]
+  ],
+  "lansing": [
+    [
+      "Coney Dog",
+      "Coney dog",
+      "Würstchen mit Chili und Zwiebeln (Michigan Coney).",
+      "Hot dog with chili and onions (Michigan Coney).",
+      "Michigan coney dog"
+    ],
+    [
+      "Pasties",
+      "Upper Peninsula pasty",
+      "Fleisch-Kartoffel-Pastete der Bergleute (Michigan).",
+      "Meat-and-potato hand pie from Michigan mining country.",
+      "Michigan pasty food"
+    ]
+  ],
+  "saint-paul": [
+    [
+      "Juicy Lucy",
+      "Juicy Lucy",
+      "Cheeseburger mit geschmolzenem Käse im Patty (Twin Cities).",
+      "Cheeseburger with cheese melted inside the patty.",
+      "Juicy Lucy burger Minneapolis"
+    ],
+    [
+      "Walleye",
+      "Walleye dinner",
+      "Zanderfilet, typischer Minnesota-Fisch.",
+      "Walleye fillet, a Minnesota fish staple.",
+      "fried walleye dinner"
+    ]
+  ],
+  "jackson": [
+    [
+      "Mississippi Delta Tamales",
+      "Hot tamales",
+      "Würzige Tamales der Mississippi-Delta-Tradition.",
+      "Spicy tamales from the Mississippi Delta tradition.",
+      "Mississippi hot tamales"
+    ],
+    [
+      "Fried Catfish",
+      "Fried catfish",
+      "Frittierter Wels mit Coleslaw.",
+      "Fried catfish with coleslaw.",
+      "southern fried catfish"
+    ]
+  ],
+  "jefferson-city": [
+    [
+      "St Louis Ribs",
+      "St. Louis-style ribs",
+      "Schweinerippchen im St.-Louis-Schnitt.",
+      "Pork ribs in the St. Louis cut.",
+      "St Louis style ribs barbecue"
+    ],
+    [
+      "Toasted Ravioli",
+      "Toasted ravioli",
+      "Frittierte Ravioli mit Marinara (Missouri).",
+      "Breaded fried ravioli with marinara.",
+      "toasted ravioli St Louis"
+    ]
+  ],
+  "helena": [
+    [
+      "Huckleberry Dessert",
+      "Huckleberry dessert",
+      "Nachspeise mit wilden Heidelbeeren Montanas.",
+      "Dessert with wild Montana huckleberries.",
+      "huckleberry pie Montana"
+    ],
+    [
+      "Bison Burger",
+      "Bison burger",
+      "Burger aus Bisonfleisch der Plains.",
+      "Burger made with Plains bison meat.",
+      "bison burger food"
+    ]
+  ],
+  "lincoln": [
+    [
+      "Runza",
+      "Runza",
+      "Hefetasche mit Rind und Kohl, Nebraska.",
+      "Yeast pocket with beef and cabbage, Nebraska.",
+      "Runza sandwich Nebraska"
+    ],
+    [
+      "Corn-Fed Steak",
+      "Corn-fed steak",
+      "Rindersteak aus der Maisgürtel-Region.",
+      "Beef steak from the Corn Belt.",
+      "grilled steak plate"
+    ]
+  ],
+  "carson-city": [
+    [
+      "Basque Tri-Tip",
+      "Basque tri-tip",
+      "Tri-Tip und Bohnen der baskischen Ranch-Küche Nevadas.",
+      "Tri-tip and beans from Nevada Basque ranch cooking.",
+      "Basque tri tip Nevada"
+    ],
+    [
+      "Picon Punch",
+      "Picon punch",
+      "Baskischer Aperitif-Cocktail, oft zu Mahlzeiten.",
+      "Basque aperitif cocktail often served with meals.",
+      "Picon punch cocktail"
+    ]
+  ],
+  "concord": [
+    [
+      "Maple Syrup Breakfast",
+      "Maple syrup pancakes",
+      "Pfannkuchen mit Ahornsirup aus New Hampshire.",
+      "Pancakes with New Hampshire maple syrup.",
+      "maple syrup pancakes"
+    ],
+    [
+      "Apple Cider Doughnut",
+      "Cider doughnut",
+      "Apfelsaft-Donut aus Neuengland-Kellereien.",
+      "Apple-cider doughnut from New England orchards.",
+      "apple cider doughnut"
+    ]
+  ],
+  "trenton": [
+    [
+      "Taylor Ham Sandwich",
+      "Taylor ham breakfast sandwich",
+      "Frühstückssandwich mit Taylor Pork Roll (New Jersey).",
+      "Breakfast sandwich with Taylor pork roll (New Jersey).",
+      "Taylor ham pork roll sandwich"
+    ],
+    [
+      "Tomato Pie",
+      "Trenton tomato pie",
+      "Pizzaboden mit Tomaten obenauf, Trenton-Stil.",
+      "Pizza crust topped with tomatoes, Trenton style.",
+      "Trenton tomato pie"
+    ]
+  ],
+  "santa-fe": [
+    [
+      "Green Chile Stew",
+      "Green chile stew",
+      "Eintopf mit gerösteten grünen Chilis und Fleisch (New Mexico).",
+      "Stew with roasted green chiles and meat.",
+      "New Mexico green chile stew"
+    ],
+    [
+      "Stacked Enchiladas",
+      "Stacked enchiladas",
+      "Geschichtete Enchiladas mit roter oder grüner Sauce.",
+      "Stacked enchiladas with red or green chile sauce.",
+      "New Mexico stacked enchiladas"
+    ]
+  ],
+  "albany": [
+    [
+      "Chicken Riggies",
+      "Chicken riggies",
+      "Rigatoni mit Hähnchen und scharfer Sauce (Upstate NY).",
+      "Rigatoni with chicken in a spicy sauce (Upstate NY).",
+      "chicken riggies Utica"
+    ],
+    [
+      "Apple Regions Pie",
+      "Apple pie",
+      "Apfelkuchen aus New Yorks Obstgürteln.",
+      "Apple pie from New York orchard country.",
+      "apple pie slice"
+    ]
+  ],
+  "raleigh": [
+    [
+      "Eastern NC BBQ",
+      "Eastern North Carolina barbecue",
+      "Ganzes Schwein mit Essig-Pfeffer-Sauce.",
+      "Whole-hog pork with vinegar-pepper sauce.",
+      "Eastern North Carolina barbecue"
+    ],
+    [
+      "Sweet Potato Pie",
+      "Sweet potato pie",
+      "Süßkartoffeltorte der Carolinas.",
+      "Sweet potato pie of the Carolinas.",
+      "sweet potato pie slice"
+    ]
+  ],
+  "bismarck": [
+    [
+      "Knoephla Soup",
+      "Knoephla soup",
+      "Knödel-Suppe der deutschen Siedler Dakotas.",
+      "Dumpling soup of Dakota German settlers.",
+      "knoephla soup"
+    ],
+    [
+      "Walleye",
+      "Walleye",
+      "Zander aus den Seen der Region.",
+      "Walleye from regional lakes.",
+      "fried walleye"
+    ]
+  ],
+  "columbus": [
+    [
+      "Buckeye Candy",
+      "Buckeye candy",
+      "Erdnussbutter-Kugeln in Schokolade, Ohio.",
+      "Peanut-butter balls dipped in chocolate, Ohio.",
+      "buckeye candy Ohio"
+    ],
+    [
+      "Skyline-Style Chili",
+      "Cincinnati chili",
+      "Würziges Chili auf Spaghetti (Ohio-Stil).",
+      "Spiced chili served over spaghetti (Ohio style).",
+      "Cincinnati chili spaghetti"
+    ]
+  ],
+  "oklahoma-city": [
+    [
+      "Onion Burger",
+      "Oklahoma onion burger",
+      "Smash-Burger mit karamellisierten Zwiebeln.",
+      "Smash burger smashed with caramelized onions.",
+      "Oklahoma onion burger"
+    ],
+    [
+      "Chicken-Fried Steak",
+      "Chicken-fried steak",
+      "Paniertes Rindersteak mit Sauce.",
+      "Breaded fried beef steak with gravy.",
+      "chicken fried steak gravy"
+    ]
+  ],
+  "salem": [
+    [
+      "Marionberry Pie",
+      "Marionberry pie",
+      "Torte aus Marionberries, Oregon-Beere.",
+      "Pie made with Marionberries, an Oregon berry.",
+      "marionberry pie Oregon"
+    ],
+    [
+      "Pacific Salmon",
+      "Pacific salmon",
+      "Pazifiklachs aus Oregon-Gewässern.",
+      "Pacific salmon from Oregon waters.",
+      "grilled Pacific salmon"
+    ]
+  ],
+  "harrisburg": [
+    [
+      "Philippines-no",
+      "Soft pretzel",
+      "Weiche Brezel der Pennsylvania-Dutch-Region.",
+      "Soft pretzel from Pennsylvania Dutch country.",
+      "Pennsylvania soft pretzel"
+    ],
+    [
+      "Shoofly Pie",
+      "Shoofly pie",
+      "Melasse-Kuchen der Pennsylvania Dutch.",
+      "Molasses pie from Pennsylvania Dutch kitchens.",
+      "shoofly pie slice"
+    ]
+  ],
+  "providence": [
+    [
+      "Rhode Island Calamari",
+      "Fried calamari",
+      "Frittierte Tintenfischringe, RI-Vorspeise.",
+      "Fried squid rings, a Rhode Island starter.",
+      "fried calamari plate"
+    ],
+    [
+      "Coffee Milk",
+      "Coffee milk",
+      "Gesüßte Kaffeemilch, Getränk Rhode Islands.",
+      "Sweetened coffee milk, Rhode Island’s state drink.",
+      "coffee milk Rhode Island"
+    ]
+  ],
+  "columbia-sc": [
+    [
+      "Shrimp and Grits",
+      "Shrimp and grits",
+      "Garnelen auf Maisgrütze, Lowcountry.",
+      "Shrimp over grits, Lowcountry classic.",
+      "shrimp and grits"
+    ],
+    [
+      "Boiled Peanuts",
+      "Boiled peanuts",
+      "Gekochte Erdnüsse, Südstaaten-Snack.",
+      "Boiled peanuts, a Southern snack.",
+      "boiled peanuts southern"
+    ]
+  ],
+  "pierre": [
+    [
+      "Chislic",
+      "Chislic",
+      "Würzige Fleischwürfel, süddakotaische Spezialität.",
+      "Cubed seasoned fried meat, a South Dakota specialty.",
+      "South Dakota chislic"
+    ],
+    [
+      "Walleye",
+      "Walleye",
+      "Zander aus den Missouri-Seen.",
+      "Walleye from Missouri River lakes.",
+      "fried walleye dinner"
+    ]
+  ],
+  "nashville": [
+    [
+      "Hot Chicken",
+      "Nashville hot chicken",
+      "Sehr scharfes frittiertes Hähnchen auf Toast.",
+      "Very spicy fried chicken on white bread.",
+      "Nashville hot chicken"
+    ],
+    [
+      "Meat and Three",
+      "Meat and three",
+      "Fleischgericht mit drei Beilagen, Süd-Tisch.",
+      "Meat plate with three sides, Southern cafeteria style.",
+      "meat and three plate southern"
+    ]
+  ],
+  "austin": [
+    [
+      "Breakfast Tacos",
+      "Breakfast tacos",
+      "Frühstückstacos mit Ei und Salsa (Austin/Texas).",
+      "Breakfast tacos with egg and salsa (Austin/Texas).",
+      "Austin breakfast tacos"
+    ],
+    [
+      "Texas Brisket",
+      "Barbecue brisket",
+      "Lang geräuchertes Rinderbrisket.",
+      "Slow-smoked beef brisket.",
+      "Texas barbecue brisket"
+    ]
+  ],
+  "salt-lake-city": [
+    [
+      "Utah Fry Sauce",
+      "Fry sauce burger",
+      "Burger oder Pommes mit pinker Fry Sauce (Utah).",
+      "Burger or fries with Utah pink fry sauce.",
+      "Utah fry sauce burger"
+    ],
+    [
+      "Pastry Pub Roll",
+      "Funeral potatoes",
+      "Käse-Kartoffel-Auflauf, Utah-Beilage.",
+      "Cheesy potato casserole, a Utah side dish.",
+      "funeral potatoes casserole"
+    ]
+  ],
+  "montpelier": [
+    [
+      "Maple Creemee",
+      "Maple creemee",
+      "Weiches Eis mit Ahornsirup, Vermont.",
+      "Soft-serve ice cream with maple, Vermont.",
+      "Vermont maple creemee"
+    ],
+    [
+      "Cheddar",
+      "Vermont cheddar",
+      "Reifer Cheddar aus Vermont.",
+      "Aged cheddar cheese from Vermont.",
+      "Vermont cheddar cheese wedge"
+    ]
+  ],
+  "richmond": [
+    [
+      "Virginia Ham Biscuit",
+      "Ham biscuit",
+      "Biscuit mit Virginia-Schinken.",
+      "Biscuit stuffed with Virginia ham.",
+      "Virginia ham biscuit"
+    ],
+    [
+      "Peanut Soup",
+      "Peanut soup",
+      "Cremige Erdnusssuppe, Virginia-Tradition.",
+      "Creamy peanut soup, a Virginia tradition.",
+      "Virginia peanut soup"
+    ]
+  ],
+  "olympia": [
+    [
+      "Olympia Oysters",
+      "Olympia oysters",
+      "Kleine Austern der Puget-Sound-Region.",
+      "Small oysters of the Puget Sound region.",
+      "Olympia oysters plate"
+    ],
+    [
+      "Geoduck",
+      "Geoduck sashimi",
+      "Riesenmuschel der Nordwestküste.",
+      "Giant clam of the Pacific Northwest.",
+      "geoduck sashimi"
+    ]
+  ],
+  "charleston-wv": [
+    [
+      "Pepperoni Roll",
+      "Pepperoni roll",
+      "Teigrolle mit Pepperoni, West-Virginia-Bergmannssnack.",
+      "Bread roll stuffed with pepperoni, a West Virginia miners’ snack.",
+      "West Virginia pepperoni roll"
+    ],
+    [
+      "Apple Butter",
+      "Apple butter toast",
+      "Apfelkraut auf Toast aus den Appalachen.",
+      "Apple butter on toast from Appalachia.",
+      "apple butter toast"
+    ]
+  ],
+  "madison": [
+    [
+      "Cheese Curds",
+      "Cheese curds",
+      "Frittierte oder frische Käsebruchstücke, Wisconsin.",
+      "Fried or fresh cheese curds, Wisconsin.",
+      "fried cheese curds Wisconsin"
+    ],
+    [
+      "Bratwurst",
+      "Bratwurst",
+      "Gebratene Bratwurst mit Senf, Wisconsin-Grill.",
+      "Grilled bratwurst with mustard, Wisconsin cookout food.",
+      "Wisconsin bratwurst grill"
+    ]
+  ],
+  "cheyenne": [
+    [
+      "Rocky Mountain Oysters",
+      "Rocky Mountain oysters",
+      "Frittierte Stiertestikel der Ranch-Kultur.",
+      "Fried bull testicles from ranch culture.",
+      "Rocky Mountain oysters"
+    ],
+    [
+      "Bison Steak",
+      "Bison steak",
+      "Bisonsteak der High Plains.",
+      "Bison steak of the High Plains.",
+      "bison steak grilled"
+    ]
+  ],
+  "washington-dc": [
+    [
+      "Half-Smoke",
+      "Half-smoke",
+      "Würzige Wurst im Bun mit Chili (D.C., Ben’s Chili Bowl).",
+      "Spicy sausage in a bun with chili (D.C.).",
+      "half smoke chili dog DC"
+    ],
+    [
+      "Mumbo Sauce Chicken",
+      "Mumbo sauce wings",
+      "Flügel oder Fritten mit süß-scharfem Mumbo Sauce.",
+      "Wings or fries with sweet-tangy Mumbo sauce.",
+      "mumbo sauce chicken wings"
+    ]
+  ],
+  "new-york": [
+    [
+      "New York Pizza",
+      "New York pizza",
+      "Dünne, faltbare Pizzastücke vom Stückverkauf.",
+      "Thin foldable slices sold by the piece.",
+      "New York cheese pizza slice"
+    ],
+    [
+      "Bagel",
+      "Bagel",
+      "Handwerklicher Bagel, oft mit Lachs und Cream Cheese.",
+      "Hand-rolled bagel, often with lox and cream cheese.",
+      "New York bagel with lox"
+    ],
+    [
+      "Pastrami Sandwich",
+      "Pastrami sandwich",
+      "Gewürztes Räucherfleisch auf Roggenbrot, Deli-Klassiker.",
+      "Spiced smoked meat on rye bread, a deli classic.",
+      "pastrami on rye sandwich"
+    ]
+  ],
+  "los-angeles": [
+    [
+      "Fish Tacos",
+      "Fish tacos",
+      "Frittierter oder gegrillter Fisch in Tortillas (SoCal).",
+      "Fried or grilled fish in tortillas (Southern California).",
+      "California fish tacos"
+    ],
+    [
+      "Korean BBQ",
+      "Korean barbecue",
+      "Grillfleisch koreanischer Prägung in LA.",
+      "Korean-style grilled meats in Los Angeles.",
+      "Korean barbecue plate"
+    ]
+  ],
+  "chicago": [
+    [
+      "Deep-Dish Pizza",
+      "Deep-dish pizza",
+      "Hohe Butterkruste mit Käse und Tomatensauce oben.",
+      "Tall buttery crust with cheese and sauce on top.",
+      "Chicago deep dish pizza slice"
+    ],
+    [
+      "Italian Beef",
+      "Italian beef sandwich",
+      "Dünn geschnittenes Rind im Saft mit Giardiniera.",
+      "Thin-sliced beef in jus with giardiniera.",
+      "Chicago Italian beef sandwich"
+    ]
+  ]
+}

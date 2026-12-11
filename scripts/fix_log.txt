@@ -1,0 +1,50 @@
+OK images/streets/berlin.jpg <- File:4789 Unter den Linden Berlin July 2019.JPG (800, 533)
+OK images/streets/hamburg.jpg <- File:Hamburg, Speicherstadt, Block P -- 2016 -- 3330-6.jpg (800, 533)
+OK images/streets/munich.jpg <- File:Neues Rathaus und Marienplatz München.jpg (800, 552)
+OK images/streets/cologne.jpg <- File:Cologne cathedral 2022.jpg (800, 964)
+OK images/streets/frankfurt.jpg <- File:Frankfurt Römerberg Ostzeile 1.jpg (800, 450)
+OK images/streets/dresden.jpg <- File:Dresden Germany Neumarkt-01.jpg (800, 533)
+OK images/streets/hanover.jpg <- File:Hannover, das Opernhaus Hannover und Opernplatz Dm IMG 4595 2018-07-01 18.08.jpg (800, 495)
+OK images/streets/potsdam.jpg <- File:Schloss Sanssouci mit den Terrassen-C105.jpg (800, 636)
+OK images/streets/mainz.jpg <- File:Mainz Dom BW 2012-08-18 16-18-12.JPG (800, 1200)
+OK images/streets/kiel.jpg <- File:Kiellinie, Kiel, Alemania, 2019-09-10, DD 12.jpg (800, 350)
+OK images/streets/erfurt.jpg <- File:Ladenzeile Krämerbrücke Erfurt.jpg (800, 530)
+OK images/streets/schwerin.jpg <- File:Schwerin Markt Rathaus 2007-11-04.jpg (800, 600)
+OK images/food/altbier.jpg <- File:Altbier.jpg (529, 1543)
+OK images/food/beelitzer-spargel.jpg <- File:Spargel.jpg (800, 1195)
+  skip size File:Brezel.jpg 40 29
+OK images/food/brezn.jpg <- File:Clara Peeters - Still Life with Cheeses, Almonds and Pretzels.jpg (800, 562)
+OK images/food/koelsche-kaviar.jpg <- File:Blutwurst.jpg (800, 573)
+OK images/food/luettje-lage.jpg <- File:44. Lindener Schützenfest Lüttje Lage, junge Dame bei der Vorbereitung im Festzelt.jpg (800, 1066)
+OK images/food/sanddorn.jpg <- File:2020 year. Herbarium. Hippophae rhamnoides. img-015.jpg (528, 4157)
+OK images/food/schweinshaxe.jpg <- File:Ham Hock - Moksha 2025-08-01.jpg (800, 602)
+FAIL images/food/senfrostbraten.jpg
+OK images/food/dibbelabbes.jpg <- File:Schales 01 (sk).jpg (800, 489)
+OK images/food/heidschnuckenbraten.jpg <- File:Lammbraten Fiedler Burkheim.JPG (800, 533)
+OK images/food/kaesespaetzle.jpg <- File:Käsespätzle.jpg (800, 600)
+OK images/food/spaetzle-and-kaesespaetzle.jpg <- File:Käsespätzle.jpg (800, 600)
+FAIL images/food/lyonnaiser.jpg
+OK images/sights/fernsehturm-berlin.jpg <- File:Berliner Fernsehturm.jpg (683, 1024)
+OK images/sights/fernsehturm.jpg <- File:Stuttgarter Fernsehturm6.jpg (800, 1808)
+  skip size File:Fuerstenzug.jpg 12831 765
+  skip size File:Dresden-Fuerstenzug3.jpg 19764 1221
+  skip size File:Dresden-Fuerstenzug4.jpg 61972 3888
+OK images/sights/fuerstenzug.jpg <- File:Dresden Germany Fürstenzug-01.jpg (800, 533)
+OK images/sights/heidelberger-schloss.jpg <- File:Heidelberger Schloss.jpg (448, 336)
+OK images/sights/mainzer-fastnacht.jpg <- File:Rosenmontagszug IMGL7388.JPG (800, 533)
+OK images/sights/museumsinsel.jpg <- File:Museumsinsel Berlin.jpg (800, 530)
+OK images/sights/reichstagsgebaeude.jpg <- File:Berlin Reichstag.jpg (800, 414)
+OK images/sights/wartburg.jpg <- File:Wartburg Eisenach.jpg (684, 1016)
+OK images/sights/wilhelma.jpg <- File:Wilhelma-eingang-2004.jpg (500, 375)
+OK images/sights/zoo-leipzig.jpg <- File:Zoo Leipzig.jpg (640, 480)
+OK images/sights/zitadelle-petersberg.jpg <- File:2021-09-16 Erfurt bei Nacht 1DX 3971 by Stepro.jpg (800, 533)
+OK images/sights/voelklinger-huette.jpg <- File:Völklinger Hütte.jpg (800, 400)
+OK images/sights/voelkerschlachtdenkmal.jpg <- File:Völkerschlachtdenkmal Leipzig.jpg (800, 1069)
+OK images/sights/park-sanssouci.jpg <- File:Park Sanssouci.jpg (800, 600)
+OK images/sights/roter-faden.jpg <- File:Roter faden.jpg (800, 597)
+OK images/sights/holstentor.jpg <- File:Holstentor Lübeck.jpg (800, 870)
+OK images/sights/kaiserdom-st-bartholomaeus.jpg <- File:Frankfurter Dom.jpg (800, 1199)
+OK images/sights/thomaskirche.jpg <- File:Thomaskirche.jpg (600, 800)
+patched streetView meta; attrs 41
+fernsehturm ref images/sights/fernsehturm-berlin.jpg exists True size 33012
+fernsehturm ref images/sights/fernsehturm-stuttgart.jpg exists True size 224600

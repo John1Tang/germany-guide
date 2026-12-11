@@ -1,0 +1,4 @@
+c970bea551eaa9f43c781edc1feb09f6546f06791be5809fe9d7f4e78483bbed  index.html
+47fa7b8d14f2d7e81366d0ac2c3a08421ffd6805a33f5670c532158df9efdbb0  js/app.js
+5a6b1957faa2da95a5d997d38887ab4a3d2ef2a64ba99dd1fa6853c09fa6ad29  js/famous-people.js
+1ff26b9cb6a5c2d2f9e218f9f0b7f841cf597ce7bfbe651b52e82f11afd8fc56  css/styles.css

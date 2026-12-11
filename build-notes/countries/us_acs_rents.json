@@ -1,0 +1,326 @@
+{
+  "montgomery": {
+    "median_gross_rent_usd": 1110.0,
+    "geo": "16000US0151000",
+    "release": "ACS 2024 1-year",
+    "geoid": "0151000"
+  },
+  "juneau": {
+    "median_gross_rent_usd": 1444.0,
+    "geo": "16000US0236400",
+    "release": "ACS 2024 5-year",
+    "geoid": "0236400"
+  },
+  "phoenix": {
+    "median_gross_rent_usd": 1712.0,
+    "geo": "16000US0455000",
+    "release": "ACS 2024 1-year",
+    "geoid": "0455000"
+  },
+  "little-rock": {
+    "median_gross_rent_usd": 1136.0,
+    "geo": "16000US0541000",
+    "release": "ACS 2024 1-year",
+    "geoid": "0541000"
+  },
+  "sacramento": {
+    "median_gross_rent_usd": 1846.0,
+    "geo": "16000US0664000",
+    "release": "ACS 2024 1-year",
+    "geoid": "0664000"
+  },
+  "denver": {
+    "median_gross_rent_usd": 1870.0,
+    "geo": "16000US0820000",
+    "release": "ACS 2024 1-year",
+    "geoid": "0820000"
+  },
+  "hartford": {
+    "median_gross_rent_usd": 1283.0,
+    "geo": "16000US0937000",
+    "release": "ACS 2024 1-year",
+    "geoid": "0937000"
+  },
+  "dover": {
+    "median_gross_rent_usd": 1344.0,
+    "geo": "16000US1021200",
+    "release": "ACS 2024 5-year",
+    "geoid": "1021200"
+  },
+  "tallahassee": {
+    "median_gross_rent_usd": 1369.0,
+    "geo": "16000US1270600",
+    "release": "ACS 2024 1-year",
+    "geoid": "1270600"
+  },
+  "atlanta": {
+    "median_gross_rent_usd": 1765.0,
+    "geo": "16000US1304000",
+    "release": "ACS 2024 1-year",
+    "geoid": "1304000"
+  },
+  "honolulu": {
+    "median_gross_rent_usd": 1815.0,
+    "geo": "16000US1571550",
+    "release": "ACS 2024 1-year",
+    "geoid": "1571550"
+  },
+  "boise": {
+    "median_gross_rent_usd": 1535.0,
+    "geo": "16000US1608830",
+    "release": "ACS 2024 1-year",
+    "geoid": "1608830"
+  },
+  "springfield-il": {
+    "median_gross_rent_usd": 1071.0,
+    "geo": "16000US1772000",
+    "release": "ACS 2024 1-year",
+    "geoid": "1772000"
+  },
+  "indianapolis": {
+    "median_gross_rent_usd": 1219.0,
+    "geo": "16000US1836003",
+    "release": "ACS 2024 1-year",
+    "geoid": "1836003"
+  },
+  "des-moines": {
+    "median_gross_rent_usd": 1107.0,
+    "geo": "16000US1921000",
+    "release": "ACS 2024 1-year",
+    "geoid": "1921000"
+  },
+  "topeka": {
+    "median_gross_rent_usd": 1018.0,
+    "geo": "16000US2071000",
+    "release": "ACS 2024 1-year",
+    "geoid": "2071000"
+  },
+  "frankfort": {
+    "median_gross_rent_usd": 944.0,
+    "geo": "16000US2128900",
+    "release": "ACS 2024 5-year",
+    "geoid": "2128900"
+  },
+  "baton-rouge": {
+    "median_gross_rent_usd": 1081.0,
+    "geo": "16000US2205000",
+    "release": "ACS 2024 1-year",
+    "geoid": "2205000"
+  },
+  "augusta-me": {
+    "median_gross_rent_usd": 919.0,
+    "geo": "16000US2302100",
+    "release": "ACS 2024 5-year",
+    "geoid": "2302100"
+  },
+  "annapolis": {
+    "median_gross_rent_usd": 1860.0,
+    "geo": "16000US2401600",
+    "release": "ACS 2024 5-year",
+    "geoid": "2401600"
+  },
+  "boston": {
+    "median_gross_rent_usd": 2196.0,
+    "geo": "16000US2507000",
+    "release": "ACS 2024 1-year",
+    "geoid": "2507000"
+  },
+  "lansing": {
+    "median_gross_rent_usd": 1003.0,
+    "geo": "16000US2646000",
+    "release": "ACS 2024 1-year",
+    "geoid": "2646000"
+  },
+  "saint-paul": {
+    "median_gross_rent_usd": 1247.0,
+    "geo": "16000US2758000",
+    "release": "ACS 2024 1-year",
+    "geoid": "2758000"
+  },
+  "jackson": {
+    "median_gross_rent_usd": 1101.0,
+    "geo": "16000US2836000",
+    "release": "ACS 2024 1-year",
+    "geoid": "2836000"
+  },
+  "jefferson-city": {
+    "median_gross_rent_usd": 802.0,
+    "geo": "16000US2937000",
+    "release": "ACS 2024 5-year",
+    "geoid": "2937000"
+  },
+  "helena": {
+    "median_gross_rent_usd": 1092.0,
+    "geo": "16000US3035600",
+    "release": "ACS 2024 5-year",
+    "geoid": "3035600"
+  },
+  "lincoln": {
+    "median_gross_rent_usd": 1122.0,
+    "geo": "16000US3128000",
+    "release": "ACS 2024 1-year",
+    "geoid": "3128000"
+  },
+  "carson-city": {
+    "median_gross_rent_usd": 1248.0,
+    "geo": "16000US3209700",
+    "release": "ACS 2024 5-year",
+    "geoid": "3209700"
+  },
+  "concord": {
+    "median_gross_rent_usd": 1441.0,
+    "geo": "16000US3314200",
+    "release": "ACS 2024 5-year",
+    "geoid": "3314200"
+  },
+  "trenton": {
+    "median_gross_rent_usd": 1390.0,
+    "geo": "16000US3474000",
+    "release": "ACS 2024 1-year",
+    "geoid": "3474000"
+  },
+  "santa-fe": {
+    "median_gross_rent_usd": 1693.0,
+    "geo": "16000US3570500",
+    "release": "ACS 2024 1-year",
+    "geoid": "3570500"
+  },
+  "albany": {
+    "median_gross_rent_usd": 1317.0,
+    "geo": "16000US3601000",
+    "release": "ACS 2024 1-year",
+    "geoid": "3601000"
+  },
+  "raleigh": {
+    "median_gross_rent_usd": 1661.0,
+    "geo": "16000US3755000",
+    "release": "ACS 2024 1-year",
+    "geoid": "3755000"
+  },
+  "bismarck": {
+    "median_gross_rent_usd": 928.0,
+    "geo": "16000US3807200",
+    "release": "ACS 2024 1-year",
+    "geoid": "3807200"
+  },
+  "columbus": {
+    "median_gross_rent_usd": 1383.0,
+    "geo": "16000US3918000",
+    "release": "ACS 2024 1-year",
+    "geoid": "3918000"
+  },
+  "oklahoma-city": {
+    "median_gross_rent_usd": 1178.0,
+    "geo": "16000US4055000",
+    "release": "ACS 2024 1-year",
+    "geoid": "4055000"
+  },
+  "salem": {
+    "median_gross_rent_usd": 1507.0,
+    "geo": "16000US4164900",
+    "release": "ACS 2024 1-year",
+    "geoid": "4164900"
+  },
+  "harrisburg": {
+    "median_gross_rent_usd": 1062.0,
+    "geo": "16000US4232800",
+    "release": "ACS 2024 5-year",
+    "geoid": "4232800"
+  },
+  "providence": {
+    "median_gross_rent_usd": 1429.0,
+    "geo": "16000US4459000",
+    "release": "ACS 2024 1-year",
+    "geoid": "4459000"
+  },
+  "columbia-sc": {
+    "median_gross_rent_usd": 1249.0,
+    "geo": "16000US4516000",
+    "release": "ACS 2024 1-year",
+    "geoid": "4516000"
+  },
+  "pierre": {
+    "median_gross_rent_usd": 983.0,
+    "geo": "16000US4649600",
+    "release": "ACS 2024 5-year",
+    "geoid": "4649600"
+  },
+  "nashville": {
+    "median_gross_rent_usd": 1669.0,
+    "geo": "16000US4752006",
+    "release": "ACS 2024 1-year",
+    "geoid": "4752006"
+  },
+  "austin": {
+    "median_gross_rent_usd": 1770.0,
+    "geo": "16000US4805000",
+    "release": "ACS 2024 1-year",
+    "geoid": "4805000"
+  },
+  "salt-lake-city": {
+    "median_gross_rent_usd": 1440.0,
+    "geo": "16000US4967000",
+    "release": "ACS 2024 1-year",
+    "geoid": "4967000"
+  },
+  "montpelier": {
+    "median_gross_rent_usd": 1302.0,
+    "geo": "16000US5046000",
+    "release": "ACS 2024 5-year",
+    "geoid": "5046000"
+  },
+  "richmond": {
+    "median_gross_rent_usd": 1451.0,
+    "geo": "16000US5167000",
+    "release": "ACS 2024 1-year",
+    "geoid": "5167000"
+  },
+  "olympia": {
+    "median_gross_rent_usd": 1599.0,
+    "geo": "16000US5351300",
+    "release": "ACS 2024 5-year",
+    "geoid": "5351300"
+  },
+  "charleston-wv": {
+    "median_gross_rent_usd": 908.0,
+    "geo": "16000US5414600",
+    "release": "ACS 2024 5-year",
+    "geoid": "5414600"
+  },
+  "madison": {
+    "median_gross_rent_usd": 1484.0,
+    "geo": "16000US5548000",
+    "release": "ACS 2024 1-year",
+    "geoid": "5548000"
+  },
+  "cheyenne": {
+    "median_gross_rent_usd": 1178.0,
+    "geo": "16000US5613900",
+    "release": "ACS 2024 1-year",
+    "geoid": "5613900"
+  },
+  "washington-dc": {
+    "median_gross_rent_usd": 1931.0,
+    "geo": "16000US1150000",
+    "release": "ACS 2024 1-year",
+    "geoid": "1150000"
+  },
+  "new-york": {
+    "median_gross_rent_usd": 1811.0,
+    "geo": "16000US3651000",
+    "release": "ACS 2024 1-year",
+    "geoid": "3651000"
+  },
+  "los-angeles": {
+    "median_gross_rent_usd": 1958.0,
+    "geo": "16000US0644000",
+    "release": "ACS 2024 1-year",
+    "geoid": "0644000"
+  },
+  "chicago": {
+    "median_gross_rent_usd": 1486.0,
+    "geo": "16000US1714000",
+    "release": "ACS 2024 1-year",
+    "geoid": "1714000"
+  }
+}

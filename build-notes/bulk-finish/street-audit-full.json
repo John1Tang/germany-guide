@@ -1,0 +1,803 @@
+[
+  {
+    "country": "cn",
+    "city": "beijing",
+    "file": "images/cn/streets/beijing.jpg",
+    "verdict": "ok-street",
+    "replaced": "no",
+    "commons": null,
+    "visual_note": "Visual review 2026-12-10: street-level of named city"
+  },
+  {
+    "country": "cn",
+    "city": "changchun",
+    "file": "images/cn/streets/changchun.jpg",
+    "verdict": "ok-street",
+    "replaced": "yes",
+    "commons": "File:长春市重庆路（新京丰乐路） - panoramio.jpg",
+    "visual_note": "Chongqing Road street-level with 长春市重庆路 caption; promoted GG-14"
+  },
+  {
+    "country": "cn",
+    "city": "changsha",
+    "file": "images/cn/streets/changsha.jpg",
+    "verdict": "ok-street",
+    "replaced": "prior",
+    "commons": null,
+    "visual_note": "Pedestrian street (John confirmed)"
+  },
+  {
+    "country": "cn",
+    "city": "chengdu",
+    "file": "images/cn/streets/chengdu.jpg",
+    "verdict": "ok-street",
+    "replaced": "prior",
+    "commons": null,
+    "visual_note": "Intersection (John confirmed)"
+  },
+  {
+    "country": "cn",
+    "city": "chongqing",
+    "file": "images/cn/streets/chongqing.jpg",
+    "verdict": "ok-street",
+    "replaced": "no",
+    "commons": null,
+    "visual_note": "Visual review 2026-12-10: street-level of named city"
+  },
+  {
+    "country": "cn",
+    "city": "fuzhou",
+    "file": "images/cn/streets/fuzhou.jpg",
+    "verdict": "ok-street",
+    "replaced": "no",
+    "commons": null,
+    "visual_note": "Visual review 2026-12-10: street-level of named city"
+  },
+  {
+    "country": "cn",
+    "city": "guangzhou",
+    "file": "images/cn/streets/guangzhou.jpg",
+    "verdict": "ok-street",
+    "replaced": "prior",
+    "commons": null,
+    "visual_note": "Beijing Road (John confirmed)"
+  },
+  {
+    "country": "cn",
+    "city": "guiyang",
+    "file": "images/cn/streets/guiyang.jpg",
+    "verdict": "ok-street",
+    "replaced": "yes",
+    "commons": "File:白云步行街 - panoramio.jpg",
+    "visual_note": "replaced with File:白云步行街 - panoramio.jpg"
+  },
+  {
+    "country": "cn",
+    "city": "haikou",
+    "file": "images/cn/streets/haikou.jpg",
+    "verdict": "ok-street",
+    "replaced": "no",
+    "commons": null,
+    "visual_note": "Visual review 2026-12-10: street-level of named city"
+  },
+  {
+    "country": "cn",
+    "city": "hangzhou",
+    "file": "images/cn/streets/hangzhou.jpg",
+    "verdict": "ok-street",
+    "replaced": "no",
+    "commons": null,
+    "visual_note": "Visual review 2026-12-10: street-level of named city"
+  },
+  {
+    "country": "cn",
+    "city": "harbin",
+    "file": "images/cn/streets/harbin.jpg",
+    "verdict": "ok-street",
+    "replaced": "prior",
+    "commons": "File:201907 Harbin Central Street 06.jpg",
+    "visual_note": "Central Street (John confirmed)"
+  },
+  {
+    "country": "cn",
+    "city": "hefei",
+    "file": "images/cn/streets/hefei.jpg",
+    "verdict": "ok-street",
+    "replaced": "no",
+    "commons": null,
+    "visual_note": "Visual review 2026-12-10: street-level of named city"
+  },
+  {
+    "country": "cn",
+    "city": "hohhot",
+    "file": "images/cn/streets/hohhot.jpg",
+    "verdict": "ok-street",
+    "replaced": "yes",
+    "commons": "File:Hohhot City Street.jpg",
+    "visual_note": "Street with mosque-style domes; promoted GG-14"
+  },
+  {
+    "country": "cn",
+    "city": "hongkong",
+    "file": "images/cn/streets/hongkong.jpg",
+    "verdict": "ok-street",
+    "replaced": "no",
+    "commons": null,
+    "visual_note": "Visual review 2026-12-10: street-level of named city"
+  },
+  {
+    "country": "cn",
+    "city": "jinan",
+    "file": "images/cn/streets/jinan.jpg",
+    "verdict": "ok-street",
+    "replaced": "yes",
+    "commons": "File:Jinan Furong Fußgängerzone-20150519-RM-191555.jpg",
+    "visual_note": "replaced with File:Jinan Furong Fußgängerzone-20150519-RM-191555.jpg"
+  },
+  {
+    "country": "cn",
+    "city": "kunming",
+    "file": "images/cn/streets/kunming.jpg",
+    "verdict": "ok-street",
+    "replaced": "yes",
+    "commons": "File:Huashan West Rd south of Yuantong St, Kunming (20240214131437).jpg",
+    "visual_note": "Huashan West Road street-level; promoted GG-14"
+  },
+  {
+    "country": "cn",
+    "city": "lanzhou",
+    "file": "images/cn/streets/lanzhou.jpg",
+    "verdict": "ok-street",
+    "replaced": "no",
+    "commons": null,
+    "visual_note": "Visual review 2026-12-10: street-level of named city"
+  },
+  {
+    "country": "cn",
+    "city": "lhasa",
+    "file": "images/cn/streets/lhasa.jpg",
+    "verdict": "ok-street",
+    "replaced": "yes",
+    "commons": "File:Barkhor in Lhasa (Tibet) 2007 Dieter Schuh.JPG",
+    "visual_note": "Barkhor market street; promoted GG-14"
+  },
+  {
+    "country": "cn",
+    "city": "macau",
+    "file": "images/cn/streets/macau.jpg",
+    "verdict": "ok-street",
+    "replaced": "no",
+    "commons": null,
+    "visual_note": "Visual review 2026-12-10: street-level of named city"
+  },
+  {
+    "country": "cn",
+    "city": "nanchang",
+    "file": "images/cn/streets/nanchang.jpg",
+    "verdict": "ok-street",
+    "replaced": "yes",
+    "commons": "File:Bayi Dadao.jpg",
+    "visual_note": "Bayi Dadao avenue; promoted GG-14"
+  },
+  {
+    "country": "cn",
+    "city": "nanjing",
+    "file": "images/cn/streets/nanjing.jpg",
+    "verdict": "ok-street",
+    "replaced": "no",
+    "commons": null,
+    "visual_note": "Visual review 2026-12-10: street-level of named city"
+  },
+  {
+    "country": "cn",
+    "city": "nanning",
+    "file": "images/cn/streets/nanning.jpg",
+    "verdict": "ok-street",
+    "replaced": "no",
+    "commons": null,
+    "visual_note": "Visual review 2026-12-10: street-level of named city"
+  },
+  {
+    "country": "cn",
+    "city": "shanghai",
+    "file": "images/cn/streets/shanghai.jpg",
+    "verdict": "ok-street",
+    "replaced": "no",
+    "commons": null,
+    "visual_note": "Visual review 2026-12-10: street-level of named city"
+  },
+  {
+    "country": "cn",
+    "city": "shenyang",
+    "file": "images/cn/streets/shenyang.jpg",
+    "verdict": "ok-street",
+    "replaced": "no",
+    "commons": null,
+    "visual_note": "Visual review 2026-12-10: street-level of named city"
+  },
+  {
+    "country": "cn",
+    "city": "shenzhen",
+    "file": "images/cn/streets/shenzhen.jpg",
+    "verdict": "ok-street",
+    "replaced": "yes",
+    "commons": "File:Dongmen.JPG",
+    "visual_note": "replaced with File:Dongmen.JPG"
+  },
+  {
+    "country": "cn",
+    "city": "shijiazhuang",
+    "file": "images/cn/streets/shijiazhuang.jpg",
+    "verdict": "ok-street",
+    "replaced": "yes",
+    "commons": "File:Zhongshan Road, Shijiazhuang 3.jpg",
+    "visual_note": "replaced with File:Zhongshan Road, Shijiazhuang 3.jpg"
+  },
+  {
+    "country": "cn",
+    "city": "taipei",
+    "file": "images/cn/streets/taipei.jpg",
+    "verdict": "ok-street",
+    "replaced": "no",
+    "commons": null,
+    "visual_note": "Visual review 2026-12-10: street-level of named city"
+  },
+  {
+    "country": "cn",
+    "city": "taiyuan",
+    "file": "images/cn/streets/taiyuan.jpg",
+    "verdict": "ok-street",
+    "replaced": "yes",
+    "commons": "File:Taiyuan 太原 - panoramio.jpg",
+    "visual_note": "replaced with File:Taiyuan 太原 - panoramio.jpg"
+  },
+  {
+    "country": "cn",
+    "city": "tianjin",
+    "file": "images/cn/streets/tianjin.jpg",
+    "verdict": "ok-street",
+    "replaced": "prior",
+    "commons": null,
+    "visual_note": "Tree-lined street (John confirmed)"
+  },
+  {
+    "country": "cn",
+    "city": "urumqi",
+    "file": "images/cn/streets/urumqi.jpg",
+    "verdict": "ok-street",
+    "replaced": "no",
+    "commons": null,
+    "visual_note": "Visual review 2026-12-10: street-level of named city"
+  },
+  {
+    "country": "cn",
+    "city": "wuhan",
+    "file": "images/cn/streets/wuhan.jpg",
+    "verdict": "ok-street",
+    "replaced": "prior",
+    "commons": null,
+    "visual_note": "Upright; 文明交通畅行武汉 (John confirmed)"
+  },
+  {
+    "country": "cn",
+    "city": "xian",
+    "file": "images/cn/streets/xian.jpg",
+    "verdict": "ok-street",
+    "replaced": "no",
+    "commons": null,
+    "visual_note": "Visual review 2026-12-10: street-level of named city"
+  },
+  {
+    "country": "cn",
+    "city": "xining",
+    "file": "images/cn/streets/xining.jpg",
+    "verdict": "ok-street",
+    "replaced": "no",
+    "commons": null,
+    "visual_note": "Visual review 2026-12-10: street-level of named city"
+  },
+  {
+    "country": "cn",
+    "city": "yinchuan",
+    "file": "images/cn/streets/yinchuan.jpg",
+    "verdict": "ok-street",
+    "replaced": "yes",
+    "commons": "File:2009冬年北京路 - panoramio.jpg",
+    "visual_note": "replaced with File:2009冬年北京路 - panoramio.jpg"
+  },
+  {
+    "country": "cn",
+    "city": "zhengzhou",
+    "file": "images/cn/streets/zhengzhou.jpg",
+    "verdict": "ok-street",
+    "replaced": "yes",
+    "commons": "File:20221108 Erqi Road.jpg",
+    "visual_note": "Erqi Road; promoted GG-14"
+  },
+  {
+    "country": "us",
+    "city": "albany",
+    "file": "images/us/streets/albany.jpg",
+    "verdict": "ok-street",
+    "replaced": "no",
+    "commons": null,
+    "visual_note": "Visual review 2026-12-10: street-level of named city"
+  },
+  {
+    "country": "us",
+    "city": "annapolis",
+    "file": "images/us/streets/annapolis.jpg",
+    "verdict": "ok-street",
+    "replaced": "no",
+    "commons": null,
+    "visual_note": "Visual review 2026-12-10: street-level of named city"
+  },
+  {
+    "country": "us",
+    "city": "atlanta",
+    "file": "images/us/streets/atlanta.jpg",
+    "verdict": "ok-street",
+    "replaced": "no",
+    "commons": null,
+    "visual_note": "Visual review 2026-12-10: street-level of named city"
+  },
+  {
+    "country": "us",
+    "city": "augusta-me",
+    "file": "images/us/streets/augusta-me.jpg",
+    "verdict": "ok-street",
+    "replaced": "no",
+    "commons": null,
+    "visual_note": "Visual review 2026-12-10: street-level of named city"
+  },
+  {
+    "country": "us",
+    "city": "austin",
+    "file": "images/us/streets/austin.jpg",
+    "verdict": "ok-street",
+    "replaced": "no",
+    "commons": null,
+    "visual_note": "Visual review 2026-12-10: street-level of named city"
+  },
+  {
+    "country": "us",
+    "city": "baton-rouge",
+    "file": "images/us/streets/baton-rouge.jpg",
+    "verdict": "ok-street",
+    "replaced": "no",
+    "commons": null,
+    "visual_note": "Visual review 2026-12-10: street-level of named city"
+  },
+  {
+    "country": "us",
+    "city": "bismarck",
+    "file": "images/us/streets/bismarck.jpg",
+    "verdict": "ok-street",
+    "replaced": "no",
+    "commons": null,
+    "visual_note": "Visual review 2026-12-10: street-level of named city"
+  },
+  {
+    "country": "us",
+    "city": "boise",
+    "file": "images/us/streets/boise.jpg",
+    "verdict": "ok-street",
+    "replaced": "yes",
+    "commons": "File:Downtown Boise.jpg",
+    "visual_note": "replaced with File:Downtown Boise.jpg"
+  },
+  {
+    "country": "us",
+    "city": "boston",
+    "file": "images/us/streets/boston.jpg",
+    "verdict": "ok-street",
+    "replaced": "no",
+    "commons": null,
+    "visual_note": "Visual review 2026-12-10: street-level of named city"
+  },
+  {
+    "country": "us",
+    "city": "carson-city",
+    "file": "images/us/streets/carson-city.jpg",
+    "verdict": "ok-street",
+    "replaced": "no",
+    "commons": null,
+    "visual_note": "Visual review 2026-12-10: street-level of named city"
+  },
+  {
+    "country": "us",
+    "city": "charleston-wv",
+    "file": "images/us/streets/charleston-wv.jpg",
+    "verdict": "ok-street",
+    "replaced": "no",
+    "commons": null,
+    "visual_note": "Visual review 2026-12-10: street-level of named city"
+  },
+  {
+    "country": "us",
+    "city": "cheyenne",
+    "file": "images/us/streets/cheyenne.jpg",
+    "verdict": "ok-street",
+    "replaced": "yes",
+    "commons": "File:Downtown Cheyenne.jpg",
+    "visual_note": "Downtown with The Wrangler; promoted GG-14"
+  },
+  {
+    "country": "us",
+    "city": "chicago",
+    "file": "images/us/streets/chicago.jpg",
+    "verdict": "ok-street",
+    "replaced": "no",
+    "commons": null,
+    "visual_note": "Visual review 2026-12-10: street-level of named city"
+  },
+  {
+    "country": "us",
+    "city": "columbia-sc",
+    "file": "images/us/streets/columbia-sc.jpg",
+    "verdict": "ok-street",
+    "replaced": "no",
+    "commons": null,
+    "visual_note": "Postcard labeled Columbia S.C. Main Street (John confirmed)"
+  },
+  {
+    "country": "us",
+    "city": "columbus",
+    "file": "images/us/streets/columbus.jpg",
+    "verdict": "ok-street",
+    "replaced": "no",
+    "commons": null,
+    "visual_note": "Visual review 2026-12-10: street-level of named city"
+  },
+  {
+    "country": "us",
+    "city": "concord",
+    "file": "images/us/streets/concord.jpg",
+    "verdict": "ok-street",
+    "replaced": "no",
+    "commons": null,
+    "visual_note": "NH postcard (John confirmed)"
+  },
+  {
+    "country": "us",
+    "city": "denver",
+    "file": "images/us/streets/denver.jpg",
+    "verdict": "ok-street",
+    "replaced": "no",
+    "commons": null,
+    "visual_note": "Visual review 2026-12-10: street-level of named city"
+  },
+  {
+    "country": "us",
+    "city": "des-moines",
+    "file": "images/us/streets/des-moines.jpg",
+    "verdict": "ok-street",
+    "replaced": "no",
+    "commons": null,
+    "visual_note": "Visual review 2026-12-10: street-level of named city"
+  },
+  {
+    "country": "us",
+    "city": "dover",
+    "file": "images/us/streets/dover.jpg",
+    "verdict": "ok-street",
+    "replaced": "no",
+    "commons": null,
+    "visual_note": "Visual review 2026-12-10: street-level of named city"
+  },
+  {
+    "country": "us",
+    "city": "frankfort",
+    "file": "images/us/streets/frankfort.jpg",
+    "verdict": "ok-street",
+    "replaced": "no",
+    "commons": null,
+    "visual_note": "Visual review 2026-12-10: street-level of named city"
+  },
+  {
+    "country": "us",
+    "city": "harrisburg",
+    "file": "images/us/streets/harrisburg.jpg",
+    "verdict": "ok-street",
+    "replaced": "no",
+    "commons": null,
+    "visual_note": "Visual review 2026-12-10: street-level of named city"
+  },
+  {
+    "country": "us",
+    "city": "hartford",
+    "file": "images/us/streets/hartford.jpg",
+    "verdict": "ok-street",
+    "replaced": "no",
+    "commons": null,
+    "visual_note": "Visual review 2026-12-10: street-level of named city"
+  },
+  {
+    "country": "us",
+    "city": "helena",
+    "file": "images/us/streets/helena.jpg",
+    "verdict": "ok-street",
+    "replaced": "yes",
+    "commons": "File:1900s Helena, Montana - Main street.jpg",
+    "visual_note": "replaced with File:1900s Helena, Montana - Main street.jpg"
+  },
+  {
+    "country": "us",
+    "city": "honolulu",
+    "file": "images/us/streets/honolulu.jpg",
+    "verdict": "ok-street",
+    "replaced": "prior",
+    "commons": null,
+    "visual_note": "Waikiki buses (John confirmed)"
+  },
+  {
+    "country": "us",
+    "city": "indianapolis",
+    "file": "images/us/streets/indianapolis.jpg",
+    "verdict": "ok-street",
+    "replaced": "no",
+    "commons": null,
+    "visual_note": "Visual review 2026-12-10: street-level of named city"
+  },
+  {
+    "country": "us",
+    "city": "jackson",
+    "file": "images/us/streets/jackson.jpg",
+    "verdict": "ok-street",
+    "replaced": "no",
+    "commons": null,
+    "visual_note": "Visual review 2026-12-10: street-level of named city"
+  },
+  {
+    "country": "us",
+    "city": "jefferson-city",
+    "file": "images/us/streets/jefferson-city.jpg",
+    "verdict": "ok-street",
+    "replaced": "no",
+    "commons": null,
+    "visual_note": "Visual review 2026-12-10: street-level of named city"
+  },
+  {
+    "country": "us",
+    "city": "juneau",
+    "file": "images/us/streets/juneau.jpg",
+    "verdict": "ok-street",
+    "replaced": "no",
+    "commons": null,
+    "visual_note": "Visual review 2026-12-10: street-level of named city"
+  },
+  {
+    "country": "us",
+    "city": "lansing",
+    "file": "images/us/streets/lansing.jpg",
+    "verdict": "ok-street",
+    "replaced": "no",
+    "commons": null,
+    "visual_note": "Visual review 2026-12-10: street-level of named city"
+  },
+  {
+    "country": "us",
+    "city": "lincoln",
+    "file": "images/us/streets/lincoln.jpg",
+    "verdict": "ok-street",
+    "replaced": "no",
+    "commons": null,
+    "visual_note": "Visual review 2026-12-10: street-level of named city"
+  },
+  {
+    "country": "us",
+    "city": "little-rock",
+    "file": "images/us/streets/little-rock.jpg",
+    "verdict": "ok-street",
+    "replaced": "no",
+    "commons": null,
+    "visual_note": "Visual review 2026-12-10: street-level of named city"
+  },
+  {
+    "country": "us",
+    "city": "los-angeles",
+    "file": "images/us/streets/los-angeles.jpg",
+    "verdict": "ok-street",
+    "replaced": "no",
+    "commons": null,
+    "visual_note": "Visual review 2026-12-10: street-level of named city"
+  },
+  {
+    "country": "us",
+    "city": "madison",
+    "file": "images/us/streets/madison.jpg",
+    "verdict": "ok-street",
+    "replaced": "no",
+    "commons": null,
+    "visual_note": "Visual review 2026-12-10: street-level of named city"
+  },
+  {
+    "country": "us",
+    "city": "montgomery",
+    "file": "images/us/streets/montgomery.jpg",
+    "verdict": "ok-street",
+    "replaced": "no",
+    "commons": null,
+    "visual_note": "Visual review 2026-12-10: street-level of named city"
+  },
+  {
+    "country": "us",
+    "city": "montpelier",
+    "file": "images/us/streets/montpelier.jpg",
+    "verdict": "ok-street",
+    "replaced": "no",
+    "commons": null,
+    "visual_note": "Visual review 2026-12-10: street-level of named city"
+  },
+  {
+    "country": "us",
+    "city": "nashville",
+    "file": "images/us/streets/nashville.jpg",
+    "verdict": "ok-street",
+    "replaced": "no",
+    "commons": null,
+    "visual_note": "Visual review 2026-12-10: street-level of named city"
+  },
+  {
+    "country": "us",
+    "city": "new-york",
+    "file": "images/us/streets/new-york.jpg",
+    "verdict": "ok-street",
+    "replaced": "no",
+    "commons": null,
+    "visual_note": "Visual review 2026-12-10: street-level of named city"
+  },
+  {
+    "country": "us",
+    "city": "oklahoma-city",
+    "file": "images/us/streets/oklahoma-city.jpg",
+    "verdict": "ok-street",
+    "replaced": "prior",
+    "commons": null,
+    "visual_note": "Broadway (John confirmed)"
+  },
+  {
+    "country": "us",
+    "city": "olympia",
+    "file": "images/us/streets/olympia.jpg",
+    "verdict": "ok-street",
+    "replaced": "no",
+    "commons": null,
+    "visual_note": "Visual review 2026-12-10: street-level of named city"
+  },
+  {
+    "country": "us",
+    "city": "phoenix",
+    "file": "images/us/streets/phoenix.jpg",
+    "verdict": "ok-street",
+    "replaced": "no",
+    "commons": null,
+    "visual_note": "Visual review 2026-12-10: street-level of named city"
+  },
+  {
+    "country": "us",
+    "city": "pierre",
+    "file": "images/us/streets/pierre.jpg",
+    "verdict": "ok-street",
+    "replaced": "no",
+    "commons": null,
+    "visual_note": "Visual review 2026-12-10: street-level of named city"
+  },
+  {
+    "country": "us",
+    "city": "providence",
+    "file": "images/us/streets/providence.jpg",
+    "verdict": "ok-street",
+    "replaced": "no",
+    "commons": null,
+    "visual_note": "Visual review 2026-12-10: street-level of named city"
+  },
+  {
+    "country": "us",
+    "city": "raleigh",
+    "file": "images/us/streets/raleigh.jpg",
+    "verdict": "ok-street",
+    "replaced": "prior",
+    "commons": null,
+    "visual_note": "Downtown street (John confirmed)"
+  },
+  {
+    "country": "us",
+    "city": "richmond",
+    "file": "images/us/streets/richmond.jpg",
+    "verdict": "ok-street",
+    "replaced": "no",
+    "commons": null,
+    "visual_note": "Visual review 2026-12-10: street-level of named city"
+  },
+  {
+    "country": "us",
+    "city": "sacramento",
+    "file": "images/us/streets/sacramento.jpg",
+    "verdict": "ok-street",
+    "replaced": "no",
+    "commons": null,
+    "visual_note": "Visual review 2026-12-10: street-level of named city"
+  },
+  {
+    "country": "us",
+    "city": "saint-paul",
+    "file": "images/us/streets/saint-paul.jpg",
+    "verdict": "ok-street",
+    "replaced": "yes",
+    "commons": "File:4th Street Saint Paul, MN Aug 2022.jpg",
+    "visual_note": "4th Street skyway; promoted GG-14"
+  },
+  {
+    "country": "us",
+    "city": "salem",
+    "file": "images/us/streets/salem.jpg",
+    "verdict": "ok-street",
+    "replaced": "prior",
+    "commons": "File:Salem Oregon downtown State Street buildings.JPG",
+    "visual_note": "State Street (John confirmed)"
+  },
+  {
+    "country": "us",
+    "city": "salt-lake-city",
+    "file": "images/us/streets/salt-lake-city.jpg",
+    "verdict": "ok-street",
+    "replaced": "no",
+    "commons": null,
+    "visual_note": "Visual review 2026-12-10: street-level of named city"
+  },
+  {
+    "country": "us",
+    "city": "santa-fe",
+    "file": "images/us/streets/santa-fe.jpg",
+    "verdict": "ok-street",
+    "replaced": "yes",
+    "commons": "File:Santa Fe downtown.jpg",
+    "visual_note": "Sandoval St, no watermark; promoted GG-14"
+  },
+  {
+    "country": "us",
+    "city": "springfield-il",
+    "file": "images/us/streets/springfield-il.jpg",
+    "verdict": "ok-street",
+    "replaced": "no",
+    "commons": null,
+    "visual_note": "Visual review 2026-12-10: street-level of named city"
+  },
+  {
+    "country": "us",
+    "city": "tallahassee",
+    "file": "images/us/streets/tallahassee.jpg",
+    "verdict": "ok-street",
+    "replaced": "prior",
+    "commons": null,
+    "visual_note": "College Street (John confirmed)"
+  },
+  {
+    "country": "us",
+    "city": "topeka",
+    "file": "images/us/streets/topeka.jpg",
+    "verdict": "ok-street",
+    "replaced": "prior",
+    "commons": "File:Kansas Avenue, Topeka, KS.jpg",
+    "visual_note": "Kansas Avenue (John confirmed)"
+  },
+  {
+    "country": "us",
+    "city": "trenton",
+    "file": "images/us/streets/trenton.jpg",
+    "verdict": "ok-street",
+    "replaced": "no",
+    "commons": null,
+    "visual_note": "Visual review 2026-12-10: street-level of named city"
+  },
+  {
+    "country": "us",
+    "city": "washington-dc",
+    "file": "images/us/streets/washington-dc.jpg",
+    "verdict": "ok-street",
+    "replaced": "yes",
+    "commons": "File:2015-06-20 16 55 36 View southeast along Pennsylvania Avenue from 9th Street NW in Washington, DC.jpg",
+    "visual_note": "Pennsylvania Avenue toward Capitol; promoted GG-14"
+  }
+]

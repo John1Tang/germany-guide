@@ -1,0 +1,191 @@
+extra module load ok {'berlin': 17, 'hamburg': 20, 'munich': 18, 'cologne': 12, 'frankfurt': 14, 'dresden': 14, 'leipzig': 16, 'stuttgart': 15, 'bremen': 13, 'nuremberg': 20, 'duesseldorf': 16, 'hanover': 15, 'potsdam': 18, 'mainz': 14, 'saarbruecken': 15, 'magdeburg': 16, 'kiel': 12, 'erfurt': 16, 'schwerin': 15}
+cities 19 {'berlin': 46, 'hamburg': 27, 'munich': 31, 'cologne': 23, 'frankfurt': 23, 'dresden': 21, 'leipzig': 20, 'stuttgart': 20, 'bremen': 19, 'nuremberg': 24, 'duesseldorf': 20, 'hanover': 18, 'potsdam': 20, 'mainz': 18, 'saarbruecken': 18, 'magdeburg': 18, 'kiel': 16, 'erfurt': 17, 'schwerin': 19}
+NO IMG berlin Johann I. von Brandenburg
+NO IMG berlin Otto III. von Brandenburg
+OK images/famous/berlin/georg-simmel.jpg <- File:Georg Simmel.jpg
+OK images/famous/berlin/rosa-luxemburg.jpg <- File:Rosa Luxemburg.jpg
+OK images/famous/berlin/lise-meitner.jpg <- File:Lise Meitner (1878-1968), lecturing at Catholic University, Washington, D.C., 1946.jpg
+NO IMG berlin Bertolt Brecht
+NO IMG berlin Helene Weigel
+NO IMG berlin Nina Hagen
+NO IMG berlin Wolf Biermann
+NO IMG berlin Heiner Müller
+NO IMG berlin Eberhard Diepgen
+NO IMG berlin Walter Momper
+NO IMG berlin Klaus Wowereit
+NO IMG berlin Herta Müller
+NO IMG berlin Joachim Gauck
+NO IMG berlin Michael Müller (Berlin)
+NO IMG berlin Frank-Walter Steinmeier
+OK images/famous/berlin/olaf-scholz.jpg <- File:Olaf Scholz 2021 cropped.jpg
+CITY berlin {'totalPeople': 46, 'spans': 17, 'spansWith3': 8, 'spansShort': 3, 'spansEmpty': 6}
+NO IMG hamburg Adalbert von Bremen
+NO IMG hamburg Hinrich Castorp
+OK images/famous/hamburg/heinrich-heine-aufenthalt.jpg <- File:Heinrich Heine.jpg
+OK images/famous/hamburg/aby-warburg.jpg <- File:Aby Warburg.jpg
+NO IMG hamburg Uwe Timm
+NO IMG hamburg Wolfgang Borchert
+OK images/famous/hamburg/kirsten-boie.jpg <- File:Kirsten Boie.jpg
+NO IMG hamburg Fatih Akin
+NO IMG hamburg Jan Delay
+NO IMG hamburg Ole von Beust
+NO IMG hamburg Olaf Scholz (Hamburg)
+NO IMG hamburg Peter Tschentscher
+CITY hamburg {'totalPeople': 27, 'spans': 25, 'spansWith3': 4, 'spansShort': 8, 'spansEmpty': 13}
+NO IMG munich Otto von Freising
+OK images/famous/munich/lion-feuchtwanger.jpg <- File:Lion Feuchtwanger.jpg
+OK images/famous/munich/hans-scholl.jpg <- File:Hans Scholl.jpg
+NO IMG munich Sophie Scholl
+NO IMG munich Franz Beckenbauer
+NO IMG munich Gerd Müller
+NO IMG munich Joseph Ratzinger (Benedikt XVI.)
+NO IMG munich Christian Ude
+NO IMG munich Edmund Stoiber
+OK images/famous/munich/christiane-nuesslein-volhard.jpg <- File:Christiane Nüsslein-Volhard mg 4383.jpg
+NO IMG munich Uli Hoeneß
+NO IMG munich Dieter Reiter
+NO IMG munich Markus Söder
+CITY munich {'totalPeople': 31, 'spans': 18, 'spansWith3': 4, 'spansShort': 8, 'spansEmpty': 6}
+NO IMG cologne Bruno I. von Köln
+NO IMG cologne Agrippa von Nettesheim
+OK images/famous/cologne/jacques-offenbach.jpg <- File:Jacques Offenbach by Nadar.jpg
+NO IMG cologne Heinrich Böll
+NO IMG cologne Marietta Millowitsch
+NO IMG cologne Trude Herr
+NO IMG cologne Wolfgang Niedecken
+NO IMG cologne Fritz Schramma
+NO IMG cologne Jürgen Roters
+NO IMG cologne Henriette Reker
+CITY cologne {'totalPeople': 23, 'spans': 40, 'spansWith3': 3, 'spansShort': 9, 'spansEmpty': 28}
+OK images/famous/frankfurt/johann-wolfgang-von-goethe.jpg <- File:Goethe (Stieler 1828).jpg
+NO IMG frankfurt Jürgen Habermas
+NO IMG frankfurt Petra Roth
+OK images/famous/frankfurt/mario-draghi.jpg <- File:Mario Draghi 2019.jpg
+NO IMG frankfurt Peter Feldmann
+NO IMG frankfurt Christine Lagarde
+NO IMG frankfurt Mike Josef
+CITY frankfurt {'totalPeople': 23, 'spans': 26, 'spansWith3': 3, 'spansShort': 7, 'spansEmpty': 16}
+NO IMG dresden Heinrich der Erlauchte
+NO IMG dresden Johann Joachim Kaendler
+NO IMG dresden Caspar David Friedrich
+NO IMG dresden Gottfried Semper
+OK images/famous/dresden/maria-reiche.jpg <- File:Maria Reiche.jpg
+NO IMG dresden Helmut Schön
+NO IMG dresden Herbert Blomstedt
+NO IMG dresden Kurt Biedenkopf
+NO IMG dresden Christian Thielemann
+NO IMG dresden Dirk Hilbert
+NO IMG dresden Michael Kretschmer
+CITY dresden {'totalPeople': 21, 'spans': 17, 'spansWith3': 3, 'spansShort': 7, 'spansEmpty': 7}
+NO IMG leipzig Friedrich Magirius
+NO IMG leipzig Wolfgang Tiefensee
+NO IMG leipzig Burkhard Jung
+NO IMG leipzig Riccardo Chailly
+NO IMG leipzig Andris Nelsons
+CITY leipzig {'totalPeople': 20, 'spans': 21, 'spansWith3': 4, 'spansShort': 4, 'spansEmpty': 13}
+NO IMG stuttgart Manfred Rommel
+NO IMG stuttgart Wolfgang Schuster
+NO IMG stuttgart Winfried Kretschmann
+NO IMG stuttgart Fritz Kuhn
+NO IMG stuttgart Frank Nopper
+CITY stuttgart {'totalPeople': 20, 'spans': 22, 'spansWith3': 4, 'spansShort': 4, 'spansEmpty': 14}
+NO IMG bremen Willehad
+NO IMG bremen Adalbert von Bremen
+NO IMG bremen Wilhelm Olbers
+NO IMG bremen Henrich Focke
+NO IMG bremen Carl F. W. Borgward
+NO IMG bremen Henning Scherf
+NO IMG bremen Jens Böhrnsen
+NO IMG bremen Carsten Sieling
+NO IMG bremen Andreas Bovenschulte
+CITY bremen {'totalPeople': 19, 'spans': 26, 'spansWith3': 3, 'spansShort': 6, 'spansEmpty': 17}
+NO IMG nuremberg Hermann Zapf
+NO IMG nuremberg Renate Schmidt
+NO IMG nuremberg Günther Beckstein
+NO IMG nuremberg Mousse T.
+NO IMG nuremberg Ulrich Maly
+NO IMG nuremberg Dieter Hecking
+OK images/famous/nuremberg/yasmin-fahimi.jpg <- File:Yasmin Fahimi 2014.jpg
+NO IMG nuremberg Marcus König
+CITY nuremberg {'totalPeople': 24, 'spans': 20, 'spansWith3': 3, 'spansShort': 7, 'spansEmpty': 10}
+NO IMG duesseldorf Karl Immermann
+OK images/famous/duesseldorf/heinrich-hertz.jpg <- File:Heinrich Rudolf Hertz.jpg
+OK images/famous/duesseldorf/paul-klee.jpg <- File:Paul Klee 1911.jpg
+NO IMG duesseldorf Joachim Erwin
+NO IMG duesseldorf Hannelore Kraft
+NO IMG duesseldorf Thomas Geisel
+NO IMG duesseldorf Armin Laschet
+NO IMG duesseldorf Stephan Keller
+CITY duesseldorf {'totalPeople': 20, 'spans': 16, 'spansWith3': 4, 'spansShort': 3, 'spansEmpty': 9}
+NO IMG hanover Herbert Schmalstieg
+OK images/famous/hanover/christian-wulff.jpg <- File:Christian Wulff 2010.jpg
+NO IMG hanover Stefan Schostok
+NO IMG hanover Stephan Weil
+NO IMG hanover Belit Onay
+CITY hanover {'totalPeople': 18, 'spans': 18, 'spansWith3': 3, 'spansShort': 5, 'spansEmpty': 10}
+NO IMG potsdam Jutta Wachowiak
+NO IMG potsdam Manfred Stolpe
+NO IMG potsdam Jann Jakobs
+NO IMG potsdam Matthias Platzeck
+NO IMG potsdam Dietmar Woidke
+NO IMG potsdam Mike Schubert
+CITY potsdam {'totalPeople': 20, 'spans': 22, 'spansWith3': 4, 'spansShort': 4, 'spansEmpty': 14}
+NO IMG mainz Willigis
+NO IMG mainz Erzbischof Bardo
+NO IMG mainz Adalbert von Saarbrücken
+NO IMG mainz Diether von Isenburg
+NO IMG mainz Wilhelm Emrich
+NO IMG mainz Jürgen Klopp
+NO IMG mainz Kurt Beck
+NO IMG mainz Michael Ebling
+NO IMG mainz Malu Dreyer
+NO IMG mainz Nino Haase
+CITY mainz {'totalPeople': 18, 'spans': 41, 'spansWith3': 2, 'spansShort': 9, 'spansEmpty': 30}
+NO IMG saarbruecken Grafen von Saarbrücken / Simon I.
+NO IMG saarbruecken Zita Zehner
+NO IMG saarbruecken Wolfgang Staudte
+NO IMG saarbruecken Reinhard Klimmt
+NO IMG saarbruecken Peter Müller (Saarland)
+NO IMG saarbruecken Annegret Kramp-Karrenbauer
+NO IMG saarbruecken Heiko Maas
+NO IMG saarbruecken Tobias Hans
+NO IMG saarbruecken Anke Rehlinger
+CITY saarbruecken {'totalPeople': 18, 'spans': 22, 'spansWith3': 3, 'spansShort': 5, 'spansEmpty': 14}
+NO IMG magdeburg Editha von Wessex
+NO IMG magdeburg Otto I. (HRR)
+NO IMG magdeburg Eike von Repgow
+NO IMG magdeburg Mechthild von Magdeburg
+OK images/famous/magdeburg/otto-von-guericke.jpg <- File:Otto von Guericke.jpg
+NO IMG magdeburg Bruno Taut
+NO IMG magdeburg Martin Hoffmann (Fußball)
+NO IMG magdeburg Jürgen Sparwasser
+NO IMG magdeburg Hans-Jochen Tschiche
+NO IMG magdeburg Lutz Trümper
+NO IMG magdeburg Reiner Haseloff
+NO IMG magdeburg Simone Borris
+CITY magdeburg {'totalPeople': 18, 'spans': 25, 'spansWith3': 3, 'spansShort': 7, 'spansEmpty': 15}
+NO IMG kiel Angelika Volquartz
+NO IMG kiel Torsten Albig
+NO IMG kiel Ulf Kämpfer
+NO IMG kiel Daniel Günther
+CITY kiel {'totalPeople': 16, 'spans': 17, 'spansWith3': 3, 'spansShort': 5, 'spansEmpty': 9}
+NO IMG erfurt Yvonne Catterfeld
+NO IMG erfurt Josef Duchac
+NO IMG erfurt Bernhard Vogel
+NO IMG erfurt Dieter Althaus
+NO IMG erfurt Andreas Bausewein
+NO IMG erfurt Christine Lieberknecht
+NO IMG erfurt Bodo Ramelow
+CITY erfurt {'totalPeople': 17, 'spans': 27, 'spansWith3': 3, 'spansShort': 6, 'spansEmpty': 18}
+NO IMG schwerin Gunzelin von Hagen
+NO IMG schwerin Albrecht II. (Mecklenburg)
+NO IMG schwerin Rudolf Tarnow
+NO IMG schwerin Johannes Stelling
+NO IMG schwerin Alfred Gomolka
+NO IMG schwerin Berndt Seite
+NO IMG schwerin Harald Ringstorff
+NO IMG schwerin Angelika Gramkow
+NO IMG schwerin Erwin Sellering
+NO IMG schwerin Rico Badenschier
+CITY schwerin {'totalPeople': 19, 'spans': 18, 'spansWith3': 4, 'spansShort': 5, 'spansEmpty': 9}
+Wrote /workspace/germany-guide/js/famous-people.js bytes 357851

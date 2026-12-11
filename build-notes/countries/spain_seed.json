@@ -1,0 +1,1192 @@
+{
+  "regions": {
+    "ES-AN": {
+      "name": "Andalusien",
+      "nameEn": "Andalusia",
+      "capital": "Seville",
+      "tagline": "Flamenco, Moorish palaces and Atlantic–Mediterranean coasts.",
+      "taglineDe": "Flamenco, maurische Paläste und atlantisch-mediterrane Küsten.",
+      "sights": [
+        [
+          "Alhambra",
+          "Alhambra"
+        ],
+        [
+          "Mezquita-Kathedrale von Córdoba",
+          "Mosque–Cathedral of Córdoba"
+        ],
+        [
+          "Alcázar von Sevilla",
+          "Alcázar of Seville"
+        ],
+        [
+          "Giralda",
+          "Giralda"
+        ]
+      ],
+      "food": [
+        [
+          "Gazpacho",
+          "gazpacho"
+        ],
+        [
+          "Jamón ibérico",
+          "Iberian ham"
+        ],
+        [
+          "Pescaíto frito",
+          "fried fish"
+        ]
+      ]
+    },
+    "ES-AR": {
+      "name": "Aragonien",
+      "nameEn": "Aragon",
+      "capital": "Zaragoza",
+      "tagline": "Ebro valley, Mudéjar towers and Pyrenean valleys.",
+      "taglineDe": "Ebro-Tal, Mudéjar-Türme und Pyrenäentäler.",
+      "sights": [
+        [
+          "Basílica del Pilar",
+          "Basilica of Our Lady of the Pillar"
+        ],
+        [
+          "Aljafería",
+          "Aljafería Palace"
+        ],
+        [
+          "Ordesa-Nationalpark",
+          "Ordesa National Park"
+        ]
+      ],
+      "food": [
+        [
+          "Ternasco",
+          "roast lamb"
+        ],
+        [
+          "Migás",
+          "migas"
+        ],
+        [
+          "Fruta de Aragón",
+          "candied fruit"
+        ]
+      ]
+    },
+    "ES-AS": {
+      "name": "Asturien",
+      "nameEn": "Asturias",
+      "capital": "Oviedo",
+      "tagline": "Green coast, cider culture and pre-Romanesque churches.",
+      "taglineDe": "Grüne Küste, Apfelweinkultur und präromanische Kirchen.",
+      "sights": [
+        [
+          "Catedral de San Salvador",
+          "Oviedo Cathedral"
+        ],
+        [
+          "Santa María del Naranco",
+          "Santa María del Naranco"
+        ],
+        [
+          "Picos de Europa",
+          "Picos de Europa"
+        ]
+      ],
+      "food": [
+        [
+          "Fabada asturiana",
+          "Asturian bean stew"
+        ],
+        [
+          "Cachopo",
+          "cachopo"
+        ],
+        [
+          "Sidra",
+          "cider"
+        ]
+      ]
+    },
+    "ES-IB": {
+      "name": "Balearen",
+      "nameEn": "Balearic Islands",
+      "capital": "Palma",
+      "tagline": "Mediterranean islands: Gothic cathedral, coves and tourism hubs.",
+      "taglineDe": "Mittelmeerinseln: gotische Kathedrale, Buchten und Tourismuszentren.",
+      "sights": [
+        [
+          "Kathedrale von Palma",
+          "Palma Cathedral"
+        ],
+        [
+          "Serra de Tramuntana",
+          "Serra de Tramuntana"
+        ],
+        [
+          "Bellver-Burg",
+          "Bellver Castle"
+        ]
+      ],
+      "food": [
+        [
+          "Ensaimada",
+          "ensaimada"
+        ],
+        [
+          "Sobrasada",
+          "sobrasada"
+        ],
+        [
+          "Tumbet",
+          "tumbet"
+        ]
+      ]
+    },
+    "ES-CN": {
+      "name": "Kanaren",
+      "nameEn": "Canary Islands",
+      "capital": "Las Palmas de Gran Canaria",
+      "tagline": "Atlantic volcanic islands; co-capitals Las Palmas and Santa Cruz de Tenerife.",
+      "taglineDe": "Atlantische Vulkaninseln; Doppelhauptstädte Las Palmas und Santa Cruz de Tenerife.",
+      "sights": [
+        [
+          "Teide",
+          "Mount Teide"
+        ],
+        [
+          "Roque Nublo",
+          "Roque Nublo"
+        ],
+        [
+          "Maspalomas-Dünen",
+          "Maspalomas Dunes"
+        ]
+      ],
+      "food": [
+        [
+          "Papas arrugadas",
+          "wrinkly potatoes"
+        ],
+        [
+          "Mojo",
+          "mojo sauce"
+        ],
+        [
+          "Gofio",
+          "gofio"
+        ]
+      ]
+    },
+    "ES-CB": {
+      "name": "Kantabrien",
+      "nameEn": "Cantabria",
+      "capital": "Santander",
+      "tagline": "Bay of Biscay coast, Altamira caves and mountain valleys.",
+      "taglineDe": "Biskaya-Küste, Altamira-Höhlen und Bergtäler.",
+      "sights": [
+        [
+          "Altamira",
+          "Cave of Altamira"
+        ],
+        [
+          "Palacio de la Magdalena",
+          "Magdalena Palace"
+        ],
+        [
+          "Cabárceno",
+          "Cabárceno Park"
+        ]
+      ],
+      "food": [
+        [
+          "Cocido montañés",
+          "mountain stew"
+        ],
+        [
+          "Anchoas de Santoña",
+          "Santoña anchovies"
+        ],
+        [
+          "Quesada pasiega",
+          "quesada pasiega"
+        ]
+      ]
+    },
+    "ES-CM": {
+      "name": "Kastilien-La Mancha",
+      "nameEn": "Castile-La Mancha",
+      "capital": "Toledo",
+      "tagline": "Don Quixote plains, Toledo’s old town and windmills.",
+      "taglineDe": "Don-Quijote-Ebenen, Toledos Altstadt und Windmühlen.",
+      "sights": [
+        [
+          "Altstadt von Toledo",
+          "Historic centre of Toledo"
+        ],
+        [
+          "Windmühlen von Consuegra",
+          "Consuegra windmills"
+        ],
+        [
+          "Kathedrale von Toledo",
+          "Toledo Cathedral"
+        ]
+      ],
+      "food": [
+        [
+          "Pisto manchego",
+          "Manchego ratatouille"
+        ],
+        [
+          "Queso manchego",
+          "Manchego cheese"
+        ],
+        [
+          "Migas manchegas",
+          "Manchego migas"
+        ]
+      ]
+    },
+    "ES-CL": {
+      "name": "Kastilien und León",
+      "nameEn": "Castile and León",
+      "capital": "Valladolid",
+      "tagline": "Castles, Romanesque churches and Castilian meseta.",
+      "taglineDe": "Burgen, romanische Kirchen und kastilische Hochebene.",
+      "sights": [
+        [
+          "Kathedrale von Burgos",
+          "Burgos Cathedral"
+        ],
+        [
+          "Alcázar von Segovia",
+          "Alcázar of Segovia"
+        ],
+        [
+          "Plaza Mayor von Salamanca",
+          "Salamanca Plaza Mayor"
+        ]
+      ],
+      "food": [
+        [
+          "Lechazo",
+          "roast suckling lamb"
+        ],
+        [
+          "Morcilla de Burgos",
+          "Burgos blood sausage"
+        ],
+        [
+          "Sopa castellana",
+          "Castilian soup"
+        ]
+      ]
+    },
+    "ES-CT": {
+      "name": "Katalonien",
+      "nameEn": "Catalonia",
+      "capital": "Barcelona",
+      "tagline": "Gaudí, Mediterranean coast and Pyrenean hinterland.",
+      "taglineDe": "Gaudí, Mittelmeerküste und pyrenäisches Hinterland.",
+      "sights": [
+        [
+          "Sagrada Família",
+          "Sagrada Família"
+        ],
+        [
+          "Park Güell",
+          "Park Güell"
+        ],
+        [
+          "Gotisches Viertel",
+          "Gothic Quarter"
+        ]
+      ],
+      "food": [
+        [
+          "Pa amb tomàquet",
+          "bread with tomato"
+        ],
+        [
+          "Crema catalana",
+          "Catalan cream"
+        ],
+        [
+          "Escudella",
+          "escudella stew"
+        ]
+      ]
+    },
+    "ES-EX": {
+      "name": "Extremadura",
+      "nameEn": "Extremadura",
+      "capital": "Mérida",
+      "tagline": "Roman Mérida, dehesa landscapes and conquistador towns.",
+      "taglineDe": "Römisches Mérida, Dehesa-Landschaften und Konquistadorenstädte.",
+      "sights": [
+        [
+          "Römisches Theater von Mérida",
+          "Roman Theatre of Mérida"
+        ],
+        [
+          "Altstadt von Cáceres",
+          "Old town of Cáceres"
+        ],
+        [
+          "Kloster Guadalupe",
+          "Royal Monastery of Guadalupe"
+        ]
+      ],
+      "food": [
+        [
+          "Jamón de Dehesa",
+          "dehesa cured ham"
+        ],
+        [
+          "Migas extremeñas",
+          "Extremaduran migas"
+        ],
+        [
+          "Torta del Casar",
+          "Torta del Casar cheese"
+        ]
+      ]
+    },
+    "ES-GA": {
+      "name": "Galicien",
+      "nameEn": "Galicia",
+      "capital": "Santiago de Compostela",
+      "tagline": "Atlantic pilgrimage city, rías and seafood culture.",
+      "taglineDe": "Atlantische Pilgerstadt, Rías und Meeresfrüchtekultur.",
+      "sights": [
+        [
+          "Kathedrale von Santiago",
+          "Santiago Cathedral"
+        ],
+        [
+          "Torre de Hércules",
+          "Tower of Hercules"
+        ],
+        [
+          "Rías Baixas",
+          "Rías Baixas"
+        ]
+      ],
+      "food": [
+        [
+          "Pulpo a la gallega",
+          "Galician-style octopus"
+        ],
+        [
+          "Empanada gallega",
+          "Galician empanada"
+        ],
+        [
+          "Tetilla-Käse",
+          "Tetilla cheese"
+        ]
+      ]
+    },
+    "ES-MD": {
+      "name": "Madrid",
+      "nameEn": "Madrid",
+      "capital": "Madrid",
+      "tagline": "Capital region: museums, Retiro and royal landmarks.",
+      "taglineDe": "Hauptstadtregion: Museen, Retiro und königliche Wahrzeichen.",
+      "sights": [
+        [
+          "Museo del Prado",
+          "Prado Museum"
+        ],
+        [
+          "Königspalast",
+          "Royal Palace of Madrid"
+        ],
+        [
+          "Plaza Mayor",
+          "Plaza Mayor"
+        ]
+      ],
+      "food": [
+        [
+          "Cocido madrileño",
+          "Madrid stew"
+        ],
+        [
+          "Bocadillo de calamares",
+          "squid sandwich"
+        ],
+        [
+          "Churros con chocolate",
+          "churros with chocolate"
+        ]
+      ]
+    },
+    "ES-MC": {
+      "name": "Murcia",
+      "nameEn": "Region of Murcia",
+      "capital": "Murcia",
+      "tagline": "Huerta orchards, Baroque cathedral and Mediterranean coast.",
+      "taglineDe": "Huerta-Gärten, barocke Kathedrale und Mittelmeerküste.",
+      "sights": [
+        [
+          "Kathedrale von Murcia",
+          "Murcia Cathedral"
+        ],
+        [
+          "Kartagena-Römer theater",
+          "Roman Theatre of Cartagena"
+        ],
+        [
+          "Mar Menor",
+          "Mar Menor"
+        ]
+      ],
+      "food": [
+        [
+          "Zarangollo",
+          "zarangollo"
+        ],
+        [
+          "Pastel de carne murciano",
+          "Murcian meat pie"
+        ],
+        [
+          "Paparajotes",
+          "paparajotes"
+        ]
+      ]
+    },
+    "ES-NC": {
+      "name": "Navarra",
+      "nameEn": "Navarre",
+      "capital": "Pamplona",
+      "tagline": "Pyrenean foothills, San Fermín and medieval towns.",
+      "taglineDe": "Pyrenäenvorland, San Fermín und mittelalterliche Städte.",
+      "sights": [
+        [
+          "Plaza del Castillo",
+          "Plaza del Castillo"
+        ],
+        [
+          "Königliche Paläste von Olite",
+          "Palace of the Kings of Navarre"
+        ],
+        [
+          "Roncesvalles",
+          "Roncesvalles"
+        ]
+      ],
+      "food": [
+        [
+          "Chistorra",
+          "chistorra"
+        ],
+        [
+          "Pimientos del piquillo",
+          "piquillo peppers"
+        ],
+        [
+          "Cordero al chilindrón",
+          "lamb chilindrón"
+        ]
+      ]
+    },
+    "ES-PV": {
+      "name": "Baskenland",
+      "nameEn": "Basque Country",
+      "capital": "Vitoria-Gasteiz",
+      "tagline": "Pintxos culture, Atlantic coast and green hills.",
+      "taglineDe": "Pintxos-Kultur, Atlantikküste und grüne Hügel.",
+      "sights": [
+        [
+          "Guggenheim Bilbao",
+          "Guggenheim Museum Bilbao"
+        ],
+        [
+          "La Concha",
+          "La Concha Beach"
+        ],
+        [
+          "Altstadt von Vitoria",
+          "Old town of Vitoria-Gasteiz"
+        ]
+      ],
+      "food": [
+        [
+          "Pintxos",
+          "pintxos"
+        ],
+        [
+          "Bacalao al pil-pil",
+          "cod pil-pil"
+        ],
+        [
+          "Txakoli",
+          "txakoli wine"
+        ]
+      ]
+    },
+    "ES-RI": {
+      "name": "La Rioja",
+      "nameEn": "La Rioja",
+      "capital": "Logroño",
+      "tagline": "Wine country along the Ebro with medieval hill towns.",
+      "taglineDe": "Weinland am Ebro mit mittelalterlichen Hügelstädten.",
+      "sights": [
+        [
+          "Weinmuseen von Briones",
+          "Wine museums of Briones"
+        ],
+        [
+          "Kloster San Millán",
+          "San Millán de la Cogolla"
+        ],
+        [
+          "Calle Laurel",
+          "Calle Laurel"
+        ]
+      ],
+      "food": [
+        [
+          "Patatas a la riojana",
+          "Riojan potatoes"
+        ],
+        [
+          "Chuletillas al sarmiento",
+          "vine-shoot lamb chops"
+        ],
+        [
+          "Pimientos rellenos",
+          "stuffed peppers"
+        ]
+      ]
+    },
+    "ES-VC": {
+      "name": "Valencianische Gemeinschaft",
+      "nameEn": "Valencian Community",
+      "capital": "Valencia",
+      "tagline": "Paella homeland, City of Arts and Sciences, Mediterranean light.",
+      "taglineDe": "Heimat der Paella, Stadt der Künste und Wissenschaften, mediterranes Licht.",
+      "sights": [
+        [
+          "Stadt der Künste und Wissenschaften",
+          "City of Arts and Sciences"
+        ],
+        [
+          "Lonja de la Seda",
+          "Silk Exchange"
+        ],
+        [
+          "Mercado Central",
+          "Central Market"
+        ]
+      ],
+      "food": [
+        [
+          "Paella valenciana",
+          "Valencian paella"
+        ],
+        [
+          "Horchata",
+          "horchata"
+        ],
+        [
+          "Fideuà",
+          "fideuà"
+        ]
+      ]
+    },
+    "ES-CE": {
+      "name": "Ceuta",
+      "nameEn": "Ceuta",
+      "capital": "Ceuta",
+      "tagline": "Spanish autonomous city on the North African shore of the Strait.",
+      "taglineDe": "Spanische autonome Stadt am nordafrikanischen Ufer der Meerenge.",
+      "sights": [
+        [
+          "Murallas Reales",
+          "Royal Walls"
+        ],
+        [
+          "Parque Marítimo",
+          "Maritime Park"
+        ],
+        [
+          "Monte Hacho",
+          "Monte Hacho"
+        ]
+      ],
+      "food": [
+        [
+          "Fisch vom Hafen",
+          "harbour fish"
+        ],
+        [
+          "Tapas ceutíes",
+          "Ceuta tapas"
+        ],
+        [
+          "Süßigkeiten aus Ceuta",
+          "Ceuta sweets"
+        ]
+      ]
+    },
+    "ES-ML": {
+      "name": "Melilla",
+      "nameEn": "Melilla",
+      "capital": "Melilla",
+      "tagline": "Fortified Spanish city on the Mediterranean coast of North Africa.",
+      "taglineDe": "Befestigte spanische Stadt an der Mittelmeerküste Nordafrikas.",
+      "sights": [
+        [
+          "Melilla la Vieja",
+          "Old Melilla"
+        ],
+        [
+          "Modernistische Gebäude",
+          "Modernist buildings"
+        ],
+        [
+          "Parque Hernández",
+          "Hernández Park"
+        ]
+      ],
+      "food": [
+        [
+          "Cuscús melillense",
+          "Melilla couscous"
+        ],
+        [
+          "Pescaíto",
+          "fried fish"
+        ],
+        [
+          "Dulces locales",
+          "local sweets"
+        ]
+      ]
+    }
+  },
+  "cities_extra": {
+    "sevilla": [
+      "ES-AN",
+      "Plaza de España",
+      "Plaza de España",
+      "Die halbrunde Plaza mit Kachel-Bänken und Kanälen ist ein beliebter Treffpunkt unter Palmen.",
+      "The semicircular tiled plaza with benches and canals is a favourite meeting spot under palm trees."
+    ],
+    "zaragoza": [
+      "ES-AR",
+      "Platz vor dem Pilar",
+      "Plaza del Pilar",
+      "Vor der Basílica del Pilar öffnet sich ein weiter Platz mit Blick auf den Ebro.",
+      "In front of the Basilica of the Pillar a wide square opens toward the Ebro."
+    ],
+    "oviedo": [
+      "ES-AS",
+      "Calle Uría",
+      "Calle Uría",
+      "Die Hauptgeschäftsstraße führt vom Bahnhof in die Altstadt mit Sidrerías.",
+      "The main shopping street leads from the station into the old town and its cider houses."
+    ],
+    "palma": [
+      "ES-IB",
+      "Passeig del Born",
+      "Passeig del Born",
+      "Die baumbestandene Promenade verbindet Hafenstimmung mit dem gotischen Kern.",
+      "The tree-lined promenade links harbour atmosphere with the Gothic core."
+    ],
+    "las-palmas": [
+      "ES-CN",
+      "Calle Mayor de Triana",
+      "Calle Mayor de Triana",
+      "Die Fußgängerstraße von Triana ist das Einkaufsherz von Las Palmas; Santa Cruz de Tenerife ist die zweite Regionalhauptstadt.",
+      "Triana’s pedestrian street is the shopping heart of Las Palmas; Santa Cruz de Tenerife is the region’s co-capital."
+    ],
+    "santander": [
+      "ES-CB",
+      "Paseo de Pereda",
+      "Paseo de Pereda",
+      "Entlang der Bucht säumen Galerien und Gärten die Uferpromenade.",
+      "Along the bay, galleries and gardens line the waterfront promenade."
+    ],
+    "toledo": [
+      "ES-CM",
+      "Zocodover",
+      "Plaza de Zocodover",
+      "Der belebte Platz ist Tor zur Altstadt über dem Tajo.",
+      "The lively square is the gateway to the old town above the Tagus."
+    ],
+    "valladolid": [
+      "ES-CL",
+      "Plaza Mayor",
+      "Plaza Mayor",
+      "Die rote Arkaden-Plaza ist das Zentrum des kastilischen Alltags.",
+      "The red arcaded plaza is the centre of Castilian daily life."
+    ],
+    "barcelona": [
+      "ES-CT",
+      "La Rambla",
+      "La Rambla",
+      "Die berühmte Flaniermeile führt vom Plaça de Catalunya zum Hafen.",
+      "The famous stroll leads from Plaça de Catalunya to the harbour."
+    ],
+    "merida": [
+      "ES-EX",
+      "Vor dem römischen Theater",
+      "Roman theatre approach",
+      "Säulen und Steinreihen erinnern an Augusta Emerita unter blauem Himmel.",
+      "Columns and stone seating recall Augusta Emerita under a blue sky."
+    ],
+    "santiago": [
+      "ES-GA",
+      "Praza do Obradoiro",
+      "Obradoiro Square",
+      "Pilger erreichen die Westfassade der Kathedrale über diesen weiten Platz.",
+      "Pilgrims reach the cathedral’s west façade across this broad square."
+    ],
+    "madrid": [
+      "ES-MD",
+      "Puerta del Sol",
+      "Puerta del Sol",
+      "Der zentrale Knoten Madrids mit Kilometerstein Km 0 und belebten Straßen.",
+      "Madrid’s central hub with kilometre zero and busy streets."
+    ],
+    "murcia": [
+      "ES-MC",
+      "Plaza del Cardenal Belluga",
+      "Cardenal Belluga Square",
+      "Kathedrale und Bischofspalast rahmen den barocken Platz.",
+      "Cathedral and episcopal palace frame the Baroque square."
+    ],
+    "pamplona": [
+      "ES-NC",
+      "Calle Estafeta",
+      "Calle Estafeta",
+      "Die enge Gasse der Encierro-Route ist außerhalb der Fiesta ruhiger Einkaufsraum.",
+      "The narrow street of the bull-run route is quieter shopping space outside the fiesta."
+    ],
+    "vitoria": [
+      "ES-PV",
+      "Plaza de la Virgen Blanca",
+      "Plaza de la Virgen Blanca",
+      "Der Platz mit dem Denkmal ist Herz der baskischen Hauptstadt.",
+      "The square with its monument is the heart of the Basque capital."
+    ],
+    "logrono": [
+      "ES-RI",
+      "Calle Laurel",
+      "Calle Laurel",
+      "In den engen Gassen reihen sich Pintxo-Bars aneinander.",
+      "In the narrow lanes pintxo bars line up one after another."
+    ],
+    "valencia": [
+      "ES-VC",
+      "Plaza de la Virgen",
+      "Plaza de la Virgen",
+      "Brunnen und Kathedrale prägen diesen Platz im historischen Kern.",
+      "Fountains and the cathedral shape this square in the historic core."
+    ],
+    "ceuta": [
+      "ES-CE",
+      "Paseo de las Palmeras",
+      "Palm promenade",
+      "Palmen säumen die Uferstraße mit Blick auf die Meerenge.",
+      "Palms line the waterfront road overlooking the Strait."
+    ],
+    "melilla": [
+      "ES-ML",
+      "Plaza de España",
+      "Plaza de España",
+      "Der zentrale Platz verbindet moderne Stadt und Festungsviertel.",
+      "The central square links the modern city and the fortified quarter."
+    ]
+  },
+  "famous": {
+    "madrid": [
+      [
+        "Pedro Almodóvar",
+        "1949–",
+        "art",
+        "lived",
+        "Pedro Almodóvar",
+        "https://en.wikipedia.org/wiki/Pedro_Almod%C3%B3var"
+      ],
+      [
+        "Francisco Goya",
+        "1746–1828",
+        "art",
+        "lived",
+        "Francisco Goya",
+        "https://en.wikipedia.org/wiki/Francisco_Goya"
+      ],
+      [
+        "Severo Ochoa",
+        "1905–1993",
+        "science",
+        "lived",
+        "Severo Ochoa",
+        "https://en.wikipedia.org/wiki/Severo_Ochoa"
+      ],
+      [
+        "Clara Campoamor",
+        "1888–1972",
+        "politics",
+        "lived",
+        "Clara Campoamor",
+        "https://en.wikipedia.org/wiki/Clara_Campoamor"
+      ],
+      [
+        "Miguel de Cervantes",
+        "1547–1616",
+        "art",
+        "lived",
+        "Miguel de Cervantes",
+        "https://en.wikipedia.org/wiki/Miguel_de_Cervantes"
+      ],
+      [
+        "Santiago Ramón y Cajal",
+        "1852–1934",
+        "science",
+        "lived",
+        "Santiago Ramón y Cajal",
+        "https://en.wikipedia.org/wiki/Santiago_Ram%C3%B3n_y_Cajal"
+      ]
+    ],
+    "barcelona": [
+      [
+        "Antoni Gaudí",
+        "1852–1926",
+        "art",
+        "lived",
+        "Antoni Gaudí",
+        "https://en.wikipedia.org/wiki/Antoni_Gaud%C3%AD"
+      ],
+      [
+        "Joan Miró",
+        "1893–1983",
+        "art",
+        "born",
+        "Joan Miró",
+        "https://en.wikipedia.org/wiki/Joan_Mir%C3%B3"
+      ],
+      [
+        "Pau Casals",
+        "1876–1973",
+        "art",
+        "lived",
+        "Pablo Casals",
+        "https://en.wikipedia.org/wiki/Pablo_Casals"
+      ],
+      [
+        "Ildefons Cerdà",
+        "1815–1876",
+        "science",
+        "lived",
+        "Ildefons Cerdà",
+        "https://en.wikipedia.org/wiki/Ildefons_Cerd%C3%A0"
+      ],
+      [
+        "Lluís Companys",
+        "1882–1940",
+        "politics",
+        "lived",
+        "Lluís Companys",
+        "https://en.wikipedia.org/wiki/Llu%C3%ADs_Companys"
+      ],
+      [
+        "Mercè Rodoreda",
+        "1908–1983",
+        "art",
+        "born",
+        "Mercè Rodoreda",
+        "https://en.wikipedia.org/wiki/Merc%C3%A8_Rodoreda"
+      ]
+    ],
+    "sevilla": [
+      [
+        "Diego Velázquez",
+        "1599–1660",
+        "art",
+        "born",
+        "Diego Velázquez",
+        "https://en.wikipedia.org/wiki/Diego_Vel%C3%A1zquez"
+      ],
+      [
+        "Antonio de Ulloa",
+        "1716–1795",
+        "science",
+        "born",
+        "Antonio de Ulloa",
+        "https://en.wikipedia.org/wiki/Antonio_de_Ulloa"
+      ],
+      [
+        "Felipe González",
+        "1942–",
+        "politics",
+        "born",
+        "Felipe González",
+        "https://en.wikipedia.org/wiki/Felipe_Gonz%C3%A1lez"
+      ],
+      [
+        "Gustavo Adolfo Bécquer",
+        "1836–1870",
+        "art",
+        "born",
+        "Gustavo Adolfo Bécquer",
+        "https://en.wikipedia.org/wiki/Gustavo_Adolfo_B%C3%A9cquer"
+      ]
+    ],
+    "valencia": [
+      [
+        "Joaquín Sorolla",
+        "1863–1923",
+        "art",
+        "born",
+        "Joaquín Sorolla",
+        "https://en.wikipedia.org/wiki/Joaqu%C3%ADn_Sorolla"
+      ],
+      [
+        "Santiago Calatrava",
+        "1951–",
+        "art",
+        "born",
+        "Santiago Calatrava",
+        "https://en.wikipedia.org/wiki/Santiago_Calatrava"
+      ],
+      [
+        "Ausias March",
+        "1400–1459",
+        "art",
+        "lived",
+        "Ausiàs March",
+        "https://en.wikipedia.org/wiki/Ausi%C3%A0s_March"
+      ]
+    ],
+    "zaragoza": [
+      [
+        "Francisco de Goya",
+        "1746–1828",
+        "art",
+        "born",
+        "Francisco Goya",
+        "https://en.wikipedia.org/wiki/Francisco_Goya"
+      ],
+      [
+        "Santiago Ramón y Cajal",
+        "1852–1934",
+        "science",
+        "born",
+        "Santiago Ramón y Cajal",
+        "https://en.wikipedia.org/wiki/Santiago_Ram%C3%B3n_y_Cajal"
+      ]
+    ],
+    "santiago": [
+      [
+        "Rosalía de Castro",
+        "1837–1885",
+        "art",
+        "lived",
+        "Rosalía de Castro",
+        "https://en.wikipedia.org/wiki/Rosal%C3%ADa_de_Castro"
+      ],
+      [
+        "Alfonso Daniel Rodríguez Castelao",
+        "1886–1950",
+        "politics",
+        "lived",
+        "Castelao",
+        "https://en.wikipedia.org/wiki/Castelao"
+      ]
+    ],
+    "vitoria": [
+      [
+        "Manuel de Iradier",
+        "1854–1911",
+        "science",
+        "born",
+        "Manuel Iradier",
+        "https://en.wikipedia.org/wiki/Manuel_Iradier"
+      ],
+      [
+        "Francisco de Vitoria",
+        "1483–1546",
+        "politics",
+        "lived",
+        "Francisco de Vitoria",
+        "https://en.wikipedia.org/wiki/Francisco_de_Vitoria"
+      ]
+    ],
+    "pamplona": [
+      [
+        "Pablo de Sarasate",
+        "1844–1908",
+        "art",
+        "born",
+        "Pablo de Sarasate",
+        "https://en.wikipedia.org/wiki/Pablo_de_Sarasate"
+      ],
+      [
+        "Ignatius of Loyola",
+        "1491–1556",
+        "politics",
+        "lived",
+        "Ignatius of Loyola",
+        "https://en.wikipedia.org/wiki/Ignatius_of_Loyola"
+      ]
+    ],
+    "oviedo": [
+      [
+        "Leopoldo Alas Clarín",
+        "1852–1901",
+        "art",
+        "lived",
+        "Leopoldo Alas",
+        "https://en.wikipedia.org/wiki/Leopoldo_Alas"
+      ],
+      [
+        "Severo Ochoa",
+        "1905–1993",
+        "science",
+        "born",
+        "Severo Ochoa",
+        "https://en.wikipedia.org/wiki/Severo_Ochoa"
+      ]
+    ],
+    "santander": [
+      [
+        "José María de Pereda",
+        "1833–1906",
+        "art",
+        "born",
+        "José María de Pereda",
+        "https://en.wikipedia.org/wiki/Jos%C3%A9_Mar%C3%ADa_de_Pereda"
+      ]
+    ],
+    "toledo": [
+      [
+        "El Greco",
+        "1541–1614",
+        "art",
+        "lived",
+        "El Greco",
+        "https://en.wikipedia.org/wiki/El_Greco"
+      ],
+      [
+        "Garcilaso de la Vega",
+        "1501–1536",
+        "art",
+        "lived",
+        "Garcilaso de la Vega",
+        "https://en.wikipedia.org/wiki/Garcilaso_de_la_Vega_(poet)"
+      ]
+    ],
+    "valladolid": [
+      [
+        "Miguel Delibes",
+        "1920–2010",
+        "art",
+        "born",
+        "Miguel Delibes",
+        "https://en.wikipedia.org/wiki/Miguel_Delibes"
+      ],
+      [
+        "José Zorrilla",
+        "1817–1893",
+        "art",
+        "born",
+        "José Zorrilla",
+        "https://en.wikipedia.org/wiki/Jos%C3%A9_Zorrilla"
+      ]
+    ],
+    "palma": [
+      [
+        "Junípero Serra",
+        "1713–1784",
+        "politics",
+        "born",
+        "Junípero Serra",
+        "https://en.wikipedia.org/wiki/Jun%C3%ADpero_Serra"
+      ],
+      [
+        "Joan Miró",
+        "1893–1983",
+        "art",
+        "lived",
+        "Joan Miró",
+        "https://en.wikipedia.org/wiki/Joan_Mir%C3%B3"
+      ]
+    ],
+    "las-palmas": [
+      [
+        "Benito Pérez Galdós",
+        "1843–1920",
+        "art",
+        "born",
+        "Benito Pérez Galdós",
+        "https://en.wikipedia.org/wiki/Benito_P%C3%A9rez_Gald%C3%B3s"
+      ],
+      [
+        "Alfredo Kraus",
+        "1927–1999",
+        "art",
+        "born",
+        "Alfredo Kraus",
+        "https://en.wikipedia.org/wiki/Alfredo_Kraus"
+      ]
+    ],
+    "murcia": [
+      [
+        "Francisco Salzillo",
+        "1707–1783",
+        "art",
+        "born",
+        "Francisco Salzillo",
+        "https://en.wikipedia.org/wiki/Francisco_Salzillo"
+      ]
+    ],
+    "logrono": [
+      [
+        "Gonzalo de Berceo",
+        "c.1190–c.1264",
+        "art",
+        "lived",
+        "Gonzalo de Berceo",
+        "https://en.wikipedia.org/wiki/Gonzalo_de_Berceo"
+      ]
+    ],
+    "merida": [
+      [
+        "Trajan",
+        "53–117",
+        "politics",
+        "lived",
+        "Trajan",
+        "https://en.wikipedia.org/wiki/Trajan"
+      ]
+    ],
+    "ceuta": [
+      [
+        "Agustín Argüelles",
+        "1776–1844",
+        "politics",
+        "lived",
+        "Agustín Argüelles",
+        "https://en.wikipedia.org/wiki/Agust%C3%ADn_Arg%C3%BCelles"
+      ]
+    ],
+    "melilla": [
+      [
+        "Carmen de Burgos",
+        "1867–1932",
+        "art",
+        "lived",
+        "Carmen de Burgos",
+        "https://en.wikipedia.org/wiki/Carmen_de_Burgos"
+      ]
+    ]
+  }
+}

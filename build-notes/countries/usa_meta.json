@@ -1,0 +1,645 @@
+{
+  "regions": {
+    "US-AL": {
+      "nameDe": "Alabama",
+      "nameEn": "Alabama"
+    },
+    "US-AK": {
+      "nameDe": "Alaska",
+      "nameEn": "Alaska"
+    },
+    "US-AZ": {
+      "nameDe": "Arizona",
+      "nameEn": "Arizona"
+    },
+    "US-AR": {
+      "nameDe": "Arkansas",
+      "nameEn": "Arkansas"
+    },
+    "US-CA": {
+      "nameDe": "Kalifornien",
+      "nameEn": "California"
+    },
+    "US-CO": {
+      "nameDe": "Colorado",
+      "nameEn": "Colorado"
+    },
+    "US-CT": {
+      "nameDe": "Connecticut",
+      "nameEn": "Connecticut"
+    },
+    "US-DE": {
+      "nameDe": "Delaware",
+      "nameEn": "Delaware"
+    },
+    "US-DC": {
+      "nameDe": "Washington, D.C.",
+      "nameEn": "Washington, D.C."
+    },
+    "US-FL": {
+      "nameDe": "Florida",
+      "nameEn": "Florida"
+    },
+    "US-GA": {
+      "nameDe": "Georgia",
+      "nameEn": "Georgia"
+    },
+    "US-HI": {
+      "nameDe": "Hawaii",
+      "nameEn": "Hawaii"
+    },
+    "US-ID": {
+      "nameDe": "Idaho",
+      "nameEn": "Idaho"
+    },
+    "US-IL": {
+      "nameDe": "Illinois",
+      "nameEn": "Illinois"
+    },
+    "US-IN": {
+      "nameDe": "Indiana",
+      "nameEn": "Indiana"
+    },
+    "US-IA": {
+      "nameDe": "Iowa",
+      "nameEn": "Iowa"
+    },
+    "US-KS": {
+      "nameDe": "Kansas",
+      "nameEn": "Kansas"
+    },
+    "US-KY": {
+      "nameDe": "Kentucky",
+      "nameEn": "Kentucky"
+    },
+    "US-LA": {
+      "nameDe": "Louisiana",
+      "nameEn": "Louisiana"
+    },
+    "US-ME": {
+      "nameDe": "Maine",
+      "nameEn": "Maine"
+    },
+    "US-MD": {
+      "nameDe": "Maryland",
+      "nameEn": "Maryland"
+    },
+    "US-MA": {
+      "nameDe": "Massachusetts",
+      "nameEn": "Massachusetts"
+    },
+    "US-MI": {
+      "nameDe": "Michigan",
+      "nameEn": "Michigan"
+    },
+    "US-MN": {
+      "nameDe": "Minnesota",
+      "nameEn": "Minnesota"
+    },
+    "US-MS": {
+      "nameDe": "Mississippi",
+      "nameEn": "Mississippi"
+    },
+    "US-MO": {
+      "nameDe": "Missouri",
+      "nameEn": "Missouri"
+    },
+    "US-MT": {
+      "nameDe": "Montana",
+      "nameEn": "Montana"
+    },
+    "US-NE": {
+      "nameDe": "Nebraska",
+      "nameEn": "Nebraska"
+    },
+    "US-NV": {
+      "nameDe": "Nevada",
+      "nameEn": "Nevada"
+    },
+    "US-NH": {
+      "nameDe": "New Hampshire",
+      "nameEn": "New Hampshire"
+    },
+    "US-NJ": {
+      "nameDe": "New Jersey",
+      "nameEn": "New Jersey"
+    },
+    "US-NM": {
+      "nameDe": "New Mexico",
+      "nameEn": "New Mexico"
+    },
+    "US-NY": {
+      "nameDe": "New York",
+      "nameEn": "New York"
+    },
+    "US-NC": {
+      "nameDe": "North Carolina",
+      "nameEn": "North Carolina"
+    },
+    "US-ND": {
+      "nameDe": "North Dakota",
+      "nameEn": "North Dakota"
+    },
+    "US-OH": {
+      "nameDe": "Ohio",
+      "nameEn": "Ohio"
+    },
+    "US-OK": {
+      "nameDe": "Oklahoma",
+      "nameEn": "Oklahoma"
+    },
+    "US-OR": {
+      "nameDe": "Oregon",
+      "nameEn": "Oregon"
+    },
+    "US-PA": {
+      "nameDe": "Pennsylvania",
+      "nameEn": "Pennsylvania"
+    },
+    "US-RI": {
+      "nameDe": "Rhode Island",
+      "nameEn": "Rhode Island"
+    },
+    "US-SC": {
+      "nameDe": "South Carolina",
+      "nameEn": "South Carolina"
+    },
+    "US-SD": {
+      "nameDe": "South Dakota",
+      "nameEn": "South Dakota"
+    },
+    "US-TN": {
+      "nameDe": "Tennessee",
+      "nameEn": "Tennessee"
+    },
+    "US-TX": {
+      "nameDe": "Texas",
+      "nameEn": "Texas"
+    },
+    "US-UT": {
+      "nameDe": "Utah",
+      "nameEn": "Utah"
+    },
+    "US-VT": {
+      "nameDe": "Vermont",
+      "nameEn": "Vermont"
+    },
+    "US-VA": {
+      "nameDe": "Virginia",
+      "nameEn": "Virginia"
+    },
+    "US-WA": {
+      "nameDe": "Washington",
+      "nameEn": "Washington"
+    },
+    "US-WV": {
+      "nameDe": "West Virginia",
+      "nameEn": "West Virginia"
+    },
+    "US-WI": {
+      "nameDe": "Wisconsin",
+      "nameEn": "Wisconsin"
+    },
+    "US-WY": {
+      "nameDe": "Wyoming",
+      "nameEn": "Wyoming"
+    }
+  },
+  "cities": [
+    {
+      "id": "montgomery",
+      "de": "Montgomery",
+      "en": "Montgomery",
+      "state": "US-AL",
+      "lon": -86.3,
+      "lat": 32.3792
+    },
+    {
+      "id": "juneau",
+      "de": "Juneau",
+      "en": "Juneau",
+      "state": "US-AK",
+      "lon": -134.4197,
+      "lat": 58.3019
+    },
+    {
+      "id": "phoenix",
+      "de": "Phoenix",
+      "en": "Phoenix",
+      "state": "US-AZ",
+      "lon": -112.074,
+      "lat": 33.4484
+    },
+    {
+      "id": "little-rock",
+      "de": "Little Rock",
+      "en": "Little Rock",
+      "state": "US-AR",
+      "lon": -92.2896,
+      "lat": 34.7465
+    },
+    {
+      "id": "sacramento",
+      "de": "Sacramento",
+      "en": "Sacramento",
+      "state": "US-CA",
+      "lon": -121.4944,
+      "lat": 38.5816
+    },
+    {
+      "id": "denver",
+      "de": "Denver",
+      "en": "Denver",
+      "state": "US-CO",
+      "lon": -104.9903,
+      "lat": 39.7392
+    },
+    {
+      "id": "hartford",
+      "de": "Hartford",
+      "en": "Hartford",
+      "state": "US-CT",
+      "lon": -72.6851,
+      "lat": 41.7658
+    },
+    {
+      "id": "dover",
+      "de": "Dover",
+      "en": "Dover",
+      "state": "US-DE",
+      "lon": -75.5244,
+      "lat": 39.1582
+    },
+    {
+      "id": "washington-dc",
+      "de": "Washington, D.C.",
+      "en": "Washington, D.C.",
+      "state": "US-DC",
+      "lon": -77.0369,
+      "lat": 38.9072
+    },
+    {
+      "id": "tallahassee",
+      "de": "Tallahassee",
+      "en": "Tallahassee",
+      "state": "US-FL",
+      "lon": -84.2807,
+      "lat": 30.4383
+    },
+    {
+      "id": "atlanta",
+      "de": "Atlanta",
+      "en": "Atlanta",
+      "state": "US-GA",
+      "lon": -84.388,
+      "lat": 33.749
+    },
+    {
+      "id": "honolulu",
+      "de": "Honolulu",
+      "en": "Honolulu",
+      "state": "US-HI",
+      "lon": -157.8583,
+      "lat": 21.3069
+    },
+    {
+      "id": "boise",
+      "de": "Boise",
+      "en": "Boise",
+      "state": "US-ID",
+      "lon": -116.2023,
+      "lat": 43.615
+    },
+    {
+      "id": "springfield-il",
+      "de": "Springfield",
+      "en": "Springfield",
+      "state": "US-IL",
+      "lon": -89.6501,
+      "lat": 39.7817
+    },
+    {
+      "id": "indianapolis",
+      "de": "Indianapolis",
+      "en": "Indianapolis",
+      "state": "US-IN",
+      "lon": -86.1581,
+      "lat": 39.7684
+    },
+    {
+      "id": "des-moines",
+      "de": "Des Moines",
+      "en": "Des Moines",
+      "state": "US-IA",
+      "lon": -93.6091,
+      "lat": 41.5868
+    },
+    {
+      "id": "topeka",
+      "de": "Topeka",
+      "en": "Topeka",
+      "state": "US-KS",
+      "lon": -95.689,
+      "lat": 39.0473
+    },
+    {
+      "id": "frankfort",
+      "de": "Frankfort",
+      "en": "Frankfort",
+      "state": "US-KY",
+      "lon": -84.8733,
+      "lat": 38.2009
+    },
+    {
+      "id": "baton-rouge",
+      "de": "Baton Rouge",
+      "en": "Baton Rouge",
+      "state": "US-LA",
+      "lon": -91.1871,
+      "lat": 30.4515
+    },
+    {
+      "id": "augusta-me",
+      "de": "Augusta",
+      "en": "Augusta",
+      "state": "US-ME",
+      "lon": -69.7795,
+      "lat": 44.3106
+    },
+    {
+      "id": "annapolis",
+      "de": "Annapolis",
+      "en": "Annapolis",
+      "state": "US-MD",
+      "lon": -76.4922,
+      "lat": 38.9784
+    },
+    {
+      "id": "boston",
+      "de": "Boston",
+      "en": "Boston",
+      "state": "US-MA",
+      "lon": -71.0589,
+      "lat": 42.3601
+    },
+    {
+      "id": "lansing",
+      "de": "Lansing",
+      "en": "Lansing",
+      "state": "US-MI",
+      "lon": -84.5555,
+      "lat": 42.7325
+    },
+    {
+      "id": "saint-paul",
+      "de": "Saint Paul",
+      "en": "Saint Paul",
+      "state": "US-MN",
+      "lon": -93.09,
+      "lat": 44.9537
+    },
+    {
+      "id": "jackson",
+      "de": "Jackson",
+      "en": "Jackson",
+      "state": "US-MS",
+      "lon": -90.1848,
+      "lat": 32.2988
+    },
+    {
+      "id": "jefferson-city",
+      "de": "Jefferson City",
+      "en": "Jefferson City",
+      "state": "US-MO",
+      "lon": -92.1735,
+      "lat": 38.5767
+    },
+    {
+      "id": "helena",
+      "de": "Helena",
+      "en": "Helena",
+      "state": "US-MT",
+      "lon": -112.0362,
+      "lat": 46.5891
+    },
+    {
+      "id": "lincoln",
+      "de": "Lincoln",
+      "en": "Lincoln",
+      "state": "US-NE",
+      "lon": -96.7026,
+      "lat": 40.8258
+    },
+    {
+      "id": "carson-city",
+      "de": "Carson City",
+      "en": "Carson City",
+      "state": "US-NV",
+      "lon": -119.7674,
+      "lat": 39.1638
+    },
+    {
+      "id": "concord",
+      "de": "Concord",
+      "en": "Concord",
+      "state": "US-NH",
+      "lon": -71.5376,
+      "lat": 43.2081
+    },
+    {
+      "id": "trenton",
+      "de": "Trenton",
+      "en": "Trenton",
+      "state": "US-NJ",
+      "lon": -74.7429,
+      "lat": 40.2206
+    },
+    {
+      "id": "santa-fe",
+      "de": "Santa Fe",
+      "en": "Santa Fe",
+      "state": "US-NM",
+      "lon": -105.9378,
+      "lat": 35.687
+    },
+    {
+      "id": "albany",
+      "de": "Albany",
+      "en": "Albany",
+      "state": "US-NY",
+      "lon": -73.7562,
+      "lat": 42.6526
+    },
+    {
+      "id": "raleigh",
+      "de": "Raleigh",
+      "en": "Raleigh",
+      "state": "US-NC",
+      "lon": -78.6382,
+      "lat": 35.7796
+    },
+    {
+      "id": "bismarck",
+      "de": "Bismarck",
+      "en": "Bismarck",
+      "state": "US-ND",
+      "lon": -100.7837,
+      "lat": 46.8083
+    },
+    {
+      "id": "columbus",
+      "de": "Columbus",
+      "en": "Columbus",
+      "state": "US-OH",
+      "lon": -82.9988,
+      "lat": 39.9612
+    },
+    {
+      "id": "oklahoma-city",
+      "de": "Oklahoma City",
+      "en": "Oklahoma City",
+      "state": "US-OK",
+      "lon": -97.5164,
+      "lat": 35.4676
+    },
+    {
+      "id": "salem",
+      "de": "Salem",
+      "en": "Salem",
+      "state": "US-OR",
+      "lon": -123.0351,
+      "lat": 44.9429
+    },
+    {
+      "id": "harrisburg",
+      "de": "Harrisburg",
+      "en": "Harrisburg",
+      "state": "US-PA",
+      "lon": -76.8867,
+      "lat": 40.2732
+    },
+    {
+      "id": "providence",
+      "de": "Providence",
+      "en": "Providence",
+      "state": "US-RI",
+      "lon": -71.4128,
+      "lat": 41.824
+    },
+    {
+      "id": "columbia-sc",
+      "de": "Columbia",
+      "en": "Columbia",
+      "state": "US-SC",
+      "lon": -81.0348,
+      "lat": 34.0007
+    },
+    {
+      "id": "pierre",
+      "de": "Pierre",
+      "en": "Pierre",
+      "state": "US-SD",
+      "lon": -100.351,
+      "lat": 44.3683
+    },
+    {
+      "id": "nashville",
+      "de": "Nashville",
+      "en": "Nashville",
+      "state": "US-TN",
+      "lon": -86.7816,
+      "lat": 36.1627
+    },
+    {
+      "id": "austin",
+      "de": "Austin",
+      "en": "Austin",
+      "state": "US-TX",
+      "lon": -97.7431,
+      "lat": 30.2672
+    },
+    {
+      "id": "salt-lake-city",
+      "de": "Salt Lake City",
+      "en": "Salt Lake City",
+      "state": "US-UT",
+      "lon": -111.891,
+      "lat": 40.7608
+    },
+    {
+      "id": "montpelier",
+      "de": "Montpelier",
+      "en": "Montpelier",
+      "state": "US-VT",
+      "lon": -72.5806,
+      "lat": 44.2601
+    },
+    {
+      "id": "richmond",
+      "de": "Richmond",
+      "en": "Richmond",
+      "state": "US-VA",
+      "lon": -77.436,
+      "lat": 37.5407
+    },
+    {
+      "id": "olympia",
+      "de": "Olympia",
+      "en": "Olympia",
+      "state": "US-WA",
+      "lon": -122.9007,
+      "lat": 47.0379
+    },
+    {
+      "id": "charleston-wv",
+      "de": "Charleston",
+      "en": "Charleston",
+      "state": "US-WV",
+      "lon": -81.6326,
+      "lat": 38.3498
+    },
+    {
+      "id": "madison",
+      "de": "Madison",
+      "en": "Madison",
+      "state": "US-WI",
+      "lon": -89.4012,
+      "lat": 43.0731
+    },
+    {
+      "id": "cheyenne",
+      "de": "Cheyenne",
+      "en": "Cheyenne",
+      "state": "US-WY",
+      "lon": -104.8202,
+      "lat": 41.14
+    },
+    {
+      "id": "new-york",
+      "de": "New York City",
+      "en": "New York City",
+      "state": "US-NY",
+      "lon": -74.006,
+      "lat": 40.7128
+    },
+    {
+      "id": "los-angeles",
+      "de": "Los Angeles",
+      "en": "Los Angeles",
+      "state": "US-CA",
+      "lon": -118.2437,
+      "lat": 34.0522
+    },
+    {
+      "id": "chicago",
+      "de": "Chicago",
+      "en": "Chicago",
+      "state": "US-IL",
+      "lon": -87.6298,
+      "lat": 41.8781
+    }
+  ],
+  "viewBox": "-10 -10 1000 844.565",
+  "width": 980.0,
+  "height": 824.5646906121465
+}
