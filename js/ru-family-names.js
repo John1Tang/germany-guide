@@ -1375,6 +1375,24 @@
         "aboutEn": "Brothers Arkady and Nikolai Weiner, heirs of the Astrakhan “Weiner Breweries,” leased city land behind Reshetnikov’s ropeworks in Port-Petrovsk (today’s Makhachkala) in 1909 and built the Dagestan brewery. Office records of A. P. Weiner’s plant (1909/10–1914) are in the Dagestan state archive; the works were nationalized in 1918—Weiner Garden still marks the site.",
         "source": "https://midag.ru/veynerskiy_sad-3/",
         "sourceLabel": "Makhachkalinskie izvestiya — Weiner Garden / brewery"
+      },
+      {
+        "name": "Фельшау · Felschau",
+        "originDe": "Alexander Neigmann Felschau (Feldschau); preußischer/russischer Untertan; Brauerei in Port-Petrowsk ab 1876.",
+        "originEn": "Alexander Neigmann Felschau (Feldschau); Prussian/Russian subject; brewery in Port-Petrovsk from 1876.",
+        "aboutDe": "1876 nahm in Port-Petrowsk die Brauerei des Untertans Felschau (Feldschau) den Betrieb auf; 1878 lag der Umsatz bei etwa 3000 Rubel mit Absatz in der Stadt und den umliegenden Dörfern. 1902 braute das Werk 30 000 Wedro Bier für 40 000 Rubel; 1910 ging die Anlage an A. P. Weiner über.",
+        "aboutEn": "In 1876 the brewery of subject Felschau (Feldschau) started in Port-Petrovsk; by 1878 turnover was about 3,000 rubles with sales in the town and nearby villages. In 1902 the plant brewed 30,000 vedro of beer worth 40,000 rubles; in 1910 the works passed to A. P. Weiner.",
+        "source": "https://cyberleninka.ru/article/n/petrovsk-promyshlennyy",
+        "sourceLabel": "CyberLeninka — Petrovsk industrial (Felschau brewery); 1878 figure also in Midag"
+      },
+      {
+        "name": "Решетников–Петрококино · Reshetnikov–Petrokokino",
+        "originDe": "S. Reschetnikow und F. Petrokokino; Kaspiische Manufaktur; Baumwollspinnerei und -weberei in Port-Petrowsk.",
+        "originEn": "S. Reshetnikov and F. Petrokokino; Caspian Manufactory; cotton spinning and weaving in Port-Petrovsk.",
+        "aboutDe": "Die russischen Unternehmer S. Reschetnikow und F. Petrokokino eröffneten 1899 in Port-Petrowsk die Kaspiische Manufaktur, die größte Baumwollspinnerei und -weberei des Nordkaukasus; die Ware (u. a. derbe Bjase und Mitkal) ging nach Persien und Mittelasien. Die Fabrik hatte englische Maschinen: 50 Krempel, 54 Spinnrahmen (Waters) mit 18 200 Spindeln und 528 Selbstweberstühle mit Elektromotoren; Fachkräfte kamen aus dem Moskauer Textilgürtel.",
+        "aboutEn": "Russian entrepreneurs S. Reshetnikov and F. Petrokokino opened in 1899 in Port-Petrovsk the Caspian Manufactory, the North Caucasus’s largest cotton spinning and weaving mill; output (including coarse byaz and mitkal) went to Persia and Central Asia. The plant ran English machinery: 50 carders, 54 spinning frames with 18,200 spindles, and 528 power looms on electric motors; skilled hands were recruited from the Moscow textile belt.",
+        "source": "https://cyberleninka.ru/article/n/petrovsk-promyshlennyy",
+        "sourceLabel": "CyberLeninka — Petrovsk industrial (Caspian Manufactory)"
       }
     ],
     "vocab": [
@@ -1395,8 +1413,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
-    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "murmansk": {
     "leadDe": "Für Murmansk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -12598,6 +12616,15 @@
         "aboutEn": "Vasily Fyodorovich Bulygin (1848–?), hereditary honorary citizen and Kazan 1st-guild merchant, ran from 1885 with father Fyodor the trading house “Bulygin and Son” and five stone distilleries. Nikolaevsky distillery No. 13 on the right bank of the Malaya Kokshaga in Tsarevokokshaysk (today’s Yoshkar-Ola) employed 63 workers in 1914, two steam engines (32 hp) and produced about 2.5 million degrees of raw spirit—the town’s only large industrial plant.",
         "source": "https://i-ola-museum.ru/clauses/vystavki-i-ekspozitsii/virtualnye-vystavki/k-170-letiyu-so-dnya-rozhdeniya-kuptsa-vf-bulygina/",
         "sourceLabel": "Yoshkar-Ola City History Museum — V. F. Bulygin"
+      },
+      {
+        "name": "Пчелины · Pchelin",
+        "originDe": "Iwan Andrejewitsch Ptschelin; Kaufmann 1. Gilde in Zarewokokschaisk; Leder, Sägemühlen, Ziegel.",
+        "originEn": "Ivan Andreevich Pchelin; 1st-guild merchant in Tsarevokokshaysk; leather, sawmills, brick.",
+        "aboutDe": "Iwan Andrejewitsch Ptschelin, im 18. Jahrhundert der führende Kaufmann von Zarewokokschaisk, baute in der Stadt eine Gerberei und führte 1764 rote Juchten im Wert von 2000 Rubel zum Petersburger Hafen aus; 1787 war er mit 10 500 Rubel Kapital der einzige Kaufmann 1. Gilde der Stadt. 1766 errichtete er an der Malaja Kokschaga eine der ersten Wassersägemühlen der Gegend und besaß Ende des Jahrhunderts acht Sägemühlen (jährlich bis 17 400 Bretter) sowie zwei Ziegelscheunen in der Stadt.",
+        "aboutEn": "Ivan Andreevich Pchelin, the leading Tsarevokokshaysk merchant of the 18th century, built a tannery in the town and in 1764 shipped red yuft worth 2,000 rubles to the St Petersburg port; in 1787, with 10,500 rubles capital, he was the town’s only 1st-guild merchant. In 1766 he built on the Malaya Kokshaga one of the region’s first water-powered sawmills and by century’s end owned eight sawmills (up to 17,400 boards a year) plus two brick sheds in the town.",
+        "source": "http://marihistory.ru/index.php/2011-01-01-19-53-23-112/130-2010-11-05-18-51-49",
+        "sourceLabel": "Mari History — Ivan Pchelin (Tsarevokokshaysk)"
       }
     ],
     "vocab": [
@@ -12618,8 +12645,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
-    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
+    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "kirov": {
     "leadDe": "Für Kirov gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -12764,6 +12791,15 @@
         "aboutEn": "In the 1870s 2nd-guild merchants Mikhail Yakovlevich and Vasily Stepanovich Poskrebyshev ran a Vyatka leather works with 80–90 workers, turning out about 35,000 white yuft hides a year worth 210,000 rubles. The plant stood in a stone building and used a 12 hp steam engine to stamp willow bark and to lift up to 2,500 vedro of water an hour from the Vyatka.",
         "source": "https://cyberleninka.ru/article/n/o-nekotoryh-chertah-razvitiya-kupecheskoy-promyshlennosti-v-vyatsko-kamskom-regione-v-kontse-xviii-nachale-xx-v",
         "sourceLabel": "CyberLeninka — Vyatka–Kama merchant industry (Poskrebyshev)"
+      },
+      {
+        "name": "Якубовские · Yakubovsky",
+        "originDe": "Stanislaus Ossipowitsch Jakubowski (1843–1913); Pole; Kaufmann 2. Gilde; Schokoladen- und Konditoreifabrik in Wjatka.",
+        "originEn": "Stanislav Osipovich Yakubovsky (1843–1913); Pole; 2nd-guild merchant; chocolate and confectionery factory in Vyatka.",
+        "aboutDe": "Der wegen der polnischen Erhebung von 1863 nach Wjatka verbannte Stanislaus Jakubowski eröffnete 1874 an der Nikolajewskaja-Straße eine Konditoreifabrik (Schokolade, Bonbons, Pastila, Marmelade) und baute später eine Schokoladenwerkstatt an der Wladimirskaja. Laut der Fabrikliste von 1908 lieferten seine Schokoladen-Konditorei und Bäckerei an der Nikolajewskaja jährlich Waren für 42 200 Rubel mit 54 Arbeitern und einem 6-PS-Elektromotor; 1900 erhielt er auf der Pariser Ausstellung eine große Goldmedaille.",
+        "aboutEn": "Exiled to Vyatka for the 1863 Polish uprising, Stanislav Yakubovsky opened in 1874 on Nikolaevskaya Street a confectionery factory (chocolate, sweets, pastila, marmalade) and later a chocolate workshop on Vladimirskaya. Per the 1908 factory list his chocolate-confectionery and bakery on Nikolaevskaya turned over 42,200 rubles a year with 54 workers and a 6 hp electric motor; in 1900 he won a grand gold medal at the Paris exhibition.",
+        "source": "https://rodnaya-vyatka.ru/blog/3521/121062",
+        "sourceLabel": "Rodnaya Vyatka — Vyatka factories 1908 (Yakubovsky); Paris medal also in iKirov"
       }
     ],
     "vocab": [
@@ -12783,9 +12819,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "izhevsk": {
     "leadDe": "Für Izhevsk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -13761,6 +13795,15 @@
         "aboutEn": "Stepan Karpovich Karapetov, twice a city-duma deputy (1893–1897 and 1910–1913), owned a brickworks beyond the city line; around 1900 Maykop had nine brick plants, and Karapetov bricks stamped “K” survive. He also owned the two-storey Hotel Rossiya, later Maykop’s city hall; in 1910 his brother Ambartsum Karpovich likewise entered the duma.",
         "source": "https://www.armmuseum.ru/news-blog/armenians-of-maykop",
         "sourceLabel": "Armenian Museum of Moscow — Armenians of Maykop (Karapetov)"
+      },
+      {
+        "name": "Шапошниковы · Shaposhnikov",
+        "originDe": "Georgi Nikititsch Schaposchnikow; Armenier aus Nachitschewan am Don; Kaufmann 2. Gilde; Weinbrennerei in Maikop.",
+        "originEn": "Georgy Nikitich Shaposhnikov; Armenian from Nakhichevan-on-Don; 2nd-guild merchant; distillery in Maykop.",
+        "aboutDe": "Georgi Nikititsch Schaposchnikow, Armenier aus Nachitschewan am Don und Kaufmann 2. Gilde, besaß die Maikoper Weinbrennerei, die 1868 mit Anlagen der deutschen Firma Müller Fugelsang & Co. ausgerüstet wurde und noch viele Sowjetjahre lief. Er stand der Nachitschewaner Kaufmannsgemeinde als Starschina vor, wurde 1866–1870 erster Stadt-Starosta und bis 1875 Stadtoberhaupt von Maikop.",
+        "aboutEn": "Georgy Nikitich Shaposhnikov, an Armenian from Nakhichevan-on-Don and 2nd-guild merchant, owned the Maykop distillery fitted in 1868 with plant from the German firm Müller Fugelsang & Co. and still running for many Soviet years. He headed the Nakhichevan merchant society as starshina, was Maykop’s first city starosta in 1866–1870, and city head until 1875.",
+        "source": "https://nashasreda.ru/vklad-armyan-v-razvitie-promyshlennosti-dorevolyucionnogo-majkopa/",
+        "sourceLabel": "Nasha Sreda — Armenians in pre-revolutionary Maykop industry (Shaposhnikov)"
       }
     ],
     "vocab": [
@@ -13780,9 +13823,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   }
 };
 })();
