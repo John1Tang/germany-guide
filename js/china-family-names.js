@@ -3208,10 +3208,12 @@
       },
       {
         "name": "陈氏行商 · Chen (Thirteen Hongs)",
-        "originDe": "Chen-Hong-Kaufleute waren ebenfalls wichtige Familien der Dreizehn Faktoreien.",
-        "originEn": "Chen hong merchants were also important Thirteen Hongs families.",
-        "aboutDe": "Das lizenzierte Außenhandelsmonopol brachte großen Reichtum. Die Faktoreizone prägte die Hafenlandschaft. Namentliche Hong-Familien ersetzen vage „kantonesische Kaufmannsnetzwerke“.",
-        "aboutEn": "Licensed foreign-trade monopoly brought great riches. The factory zone shaped the port landscape. Named hong families replace vague “Cantonese merchant networks”."
+        "originDe": "Guangzhou; Chen unter den Dreizehn Hongs.",
+        "originEn": "Guangzhou; Chen among the Thirteen Hongs.",
+        "aboutDe": "Chen-Häuser gehörten zu den lizenzierten Dreizehn Hongs (Cohong) von Guangzhou, die bis 1842 den Außenhandel monopolisierten. Faktoreien am Perlfluss prägten die Hafenlandschaft und den Reichtum der Stadt. Guangzhou bleibt der Sitz dieser Handelshäuser.",
+        "aboutEn": "Chen houses ranked among Guangzhou’s licensed Thirteen Hongs (Cohong), which monopolised foreign trade until 1842. Factories on the Pearl River shaped the port landscape and the city’s wealth. Guangzhou remains the seat of these trading houses.",
+        "source": "https://en.wikipedia.org/wiki/Thirteen_Factories",
+        "sourceLabel": "Wikipedia — Thirteen Factories"
       },
       {
         "name": "梁经国 · Liang Jingguo",
