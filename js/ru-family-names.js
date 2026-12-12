@@ -639,6 +639,15 @@
         "aboutEn": "Stanislav Edikovich Derev, born on 14 September 1947, worked from 1982 as a shop foreman at a chemical plant in Cherkessk and in 1986 opened the city’s first cooperative café; he founded the cooperative and later firm “Mercury”, which in the 1990s produced mineral water and several vodka brands and ranked among Russia’s five largest vodka suppliers. In 1997–2000 he was mayor of Cherkessk; the firm employed more than 2,000 people, and with a fortune of about US$50 million he was regarded as the richest man in the region. His brother Vyacheslav Derev, president of “Mercury”, opened the “Derways” automobile plant in Cherkessk in 2004 with a planned yearly output of 5,000 off-road vehicles; the plant complex later covered about 53,500 m² of buildings on a 225,000 m² site.",
         "source": "https://ru.wikipedia.org/wiki/%D0%94%D0%B5%D1%80%D0%B5%D0%B2,_%D0%A1%D1%82%D0%B0%D0%BD%D0%B8%D1%81%D0%BB%D0%B0%D0%B2_%D0%AD%D0%B4%D0%B8%D0%BA%D0%BE%D0%B2%D0%B8%D1%87",
         "sourceLabel": "Wikipedia — Станислав Эдикович Дерев; Derways opening and sale from Kavkazsky Uzel / AiF"
+      },
+      {
+        "name": "Калаушины · Kalaushin",
+        "originDe": "Fedot Alexejewitsch Kalauschin; Sattler der Staniza Batalpaschinskaja (heute Tscherkessk); 1915 im Verzeichnis der Lieferanten des Kaiserlichen Hofs.",
+        "originEn": "Fedot Alekseyevich Kalaushin; saddler of the stanitsa Batalpashinskaya (today Cherkessk); on the 1915 List of Purveyors to the Imperial Court.",
+        "aboutDe": "Mehrere Generationen der Familie Kalauschin aus der Staniza Batalpaschinskaja (heute Tscherkessk) waren Sattler; ihre Sättel und Geschirre wurden auf Ausstellungen von Tiflis bis Nischni Nowgorod ausgezeichnet, und Offiziere des Eigenen Seiner Kaiserlichen Majestät Konvois kauften ihre Sättel. Der Konvoi-Historiker N. W. Galuschkin nennt den Kosaken Kalauschin der Staniza Batalpaschinskaja als über den ganzen Kaukasus berühmt durch die Arbeit seiner Werkstatt, der den Offizieren des Konvois die Sättel lieferte. Fedot Alexejewitsch Kalauschin erscheint im Verzeichnis der Lieferanten des Kaiserlichen Hofs von 1915; die Brüder Matwej, Michail und Fedot erhielten 1896 auf der Allrussischen Ausstellung in Nischni Nowgorod Bronzemedaille bzw. ehrenvolle Erwähnung für Lederwaren.",
+        "aboutEn": "For several generations the Kalaushins of the stanitsa Batalpashinskaya (today Cherkessk) were saddlers; their saddles and harness won awards at exhibitions from Tiflis to Nizhny Novgorod, and officers of His Imperial Majesty’s Own Convoy bought their saddles. The Convoy historian N. V. Galushkin names the Cossack Kalaushin of Batalpashinskaya stanitsa as famous throughout the Caucasus for the work of his workshop, which supplied saddles to the Convoy’s officers. Fedot Alekseyevich Kalaushin appears in the 1915 List of Purveyors to the Imperial Court; brothers Matvey, Mikhail and Fedot received a bronze medal or honourable mention for leather goods at the 1896 All-Russian Exhibition in Nizhny Novgorod.",
+        "source": "https://kalaushin.com/en/istoriya/masterskaya/",
+        "sourceLabel": "Kalaushin family history — Workshop (Galushkin; 1915 Purveyors List; exhibition awards)"
       }
     ],
     "vocab": [
@@ -659,8 +668,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "nalchik": {
     "leadDe": "Für Nalchik gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -12566,15 +12575,6 @@
         "aboutEn": "Master K. I. Mittelstedt ran the Polyakovs’ dye works at Banki (today’s Krasnogorsk) from the 1850s and leased it from 1861; in 1872 he bought the plant for 20,000 rubles, expanded it and at times employed up to 450 workers. He later joined the Moscow Dye Works partnership and stayed director of the Banki factory—beside the Polyakov weaving mills the factory settlement’s second major industrial plant.",
         "source": "https://www.krasnogorsk.info/hyst_banki.html",
         "sourceLabel": "Krasnogorsk.info — Banki history (Mittelstedt)"
-      },
-      {
-        "name": "Иокиши · Jokisch",
-        "originDe": "Wilhelm August Jokisch (geb. 1810 in Preußen), später Wassili Iwanowitsch; Gründer der Tuchmanufaktur Jokisch; Färberei in Gawrilkowo (heute Krasnogorsk).",
-        "originEn": "Wilhelm August Jokisch (born 1810 in Prussia), later Vasily Ivanovich; founder of the Jokisch cloth manufactory; dye works at Gavrilkovo (today Krasnogorsk).",
-        "aboutDe": "Wilhelm August Jokisch, am 15. Oktober 1810 in Preußen geboren, kam mit 22 Jahren nach Russland und gründete 1838 bei Michalkowo eine eigene Fabrik, in der zunächst fertige Tuche appretiert und gefärbt wurden; 1840 wurde er in die Moskauer Kaufmannschaft der 3. Gilde aufgenommen. 1851 richtete er eine eigene Spinnerei und Weberei ein, eine der ersten in Moskau mit Dampfmaschine; 1879 gründete die Familie die „Towarischtschestwo der Tuchmanufaktur Jokisch“, die Uniformtuche für das Don- und das Ural-Kosakenheer lieferte. 1861 wurde die Bleich- und Färbereiabteilung in das nahe gelegene Dorf Gawrilkowo verlegt, das heute zum Stadtkreis Krasnogorsk gehört; 1905 beschäftigte die Fabrik des Kaufmanns Jokisch bei Gawrilkowo 800 Arbeiter. 1914 arbeiteten in beiden Fabriken der Gesellschaft etwa 1.000 Arbeiter, die Stoffe im Wert von über 2 Mio. Rubel herstellten.",
-        "aboutEn": "Wilhelm August Jokisch, born in Prussia on 15 October 1810, came to Russia at the age of 22 and in 1838 founded his own factory near Mikhalkovo, where finished cloths were at first dressed and dyed; in 1840 he was enrolled in the Moscow merchant estate in the 3rd guild. In 1851 he set up his own spinning and weaving, one of the first in Moscow to use a steam engine; in 1879 the family founded the “Jokisch Cloth Manufactory Partnership”, which supplied uniform cloth to the Don and Ural Cossack hosts. In 1861 the bleaching and dyeing department was moved to the nearby village of Gavrilkovo, today part of the Krasnogorsk urban district; in 1905 the factory of the merchant Jokisch at Gavrilkovo employed 800 workers. In 1914 about 1,000 workers were employed at the partnership’s two factories, producing fabrics worth more than 2 million rubles.",
-        "source": "https://rusk.ru/st.php?idar=800474",
-        "sourceLabel": "Русская линия — Товарищество суконной мануфактуры «Иокиш»; Энциклопедия Москвы; Мачульский «Красногорская земля», 1905 год"
       }
     ],
     "vocab": [
@@ -12595,8 +12595,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "moscow": {
     "leadDe": "Für Moscow gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
