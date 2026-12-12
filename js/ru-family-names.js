@@ -7915,6 +7915,15 @@
         "aboutEn": "A. F. Philippeus, court councillor and Petropavlovsk 1st-guild merchant, founded the Far East transport firm “Philippeus & Co.” in 1867–69 and bought the steamer Kamchatka in 1870. Routes linked Japan, Vladivostok, Ayan and Petropavlovsk. Petropavlovsk-Kamchatsky was his port base until his death in 1889.",
         "source": "https://www.npacific.ru/np/library/encicl/21/0001.htm",
         "sourceLabel": "https://www.npacific.ru/np/library/encicl/21/0001.htm"
+      },
+      {
+        "name": "Подпругины · Podprugin",
+        "originDe": "Gawriil Timofejewitsch Podprugin (1847–1919); Kaufmann in Petropawlowsk; Getreide, Mehl und Pelzaufkauf.",
+        "originEn": "Gavriil Timofeyevich Podprugin (1847–1919); merchant in Petropavlovsk; grain, flour and fur buying.",
+        "aboutDe": "Gawriil Timofejewitsch Podprugin siedelte um 1850, noch unter Zawoiko, nach Petropawlowsk über, nahm 1854 an der Verteidigung der Stadt teil und gründete ein bedeutendes Handelsgeschäft. Er handelte mit Getreide und Mehl und kaufte bei den Jägern Zobelfelle; er hatte einen Wirtschaftsbetrieb an den Paratunski-Quellen und ein Handelslager im Hafen, und jeden Winter unternahm er eine Handelsreise ins Landesinnere, um Pelze aufzukaufen. Sein Sohn Iwan Gawrilowitsch wurde zweimal in die Petropawlowsker Stadtduma gewählt.",
+        "aboutEn": "Gavriil Timofeyevich Podprugin moved to Petropavlovsk around 1850, still under Zavoiko, took part in the defence of the town in 1854, and founded a substantial trading business. He traded in grain and flour and bought sable skins from hunters; he had a farm at the Paratunskie springs and a trading warehouse in the harbour, and every winter he made a trading journey into the interior to buy furs. His son Ivan Gavrilovich was elected twice to the Petropavlovsk city duma.",
+        "source": "https://www.kamchadaly.ru/files/doc/kambookshort.pdf",
+        "sourceLabel": "Камчатская родословная книга — Подпругины, quoting Komarov 1908–1909; trade also AiF Kamchatka"
       }
     ],
     "vocab": [
@@ -7935,8 +7944,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
+    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "ufa": {
     "leadDe": "Für Ufa gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -11704,6 +11713,15 @@
         "aboutEn": "Yefrem Yefimov (1795–1862) from Shinerposi founded the family firm in 1840; sons Prokopy (1821–1907) and Mikhail (1823–1894), 1st/2nd-guild merchants, owned Cheboksary’s largest grain warehouses, water and wind mills and from 1890 a sawmill; forest holdings in Vetluzhsky district reached 56,700 desyatins. In 1906 the trading house “P. Y. Efremov with Sons” formed (capital 325,000 rubles; 1909 turnover 500,000).",
         "source": "https://xn--d1abicaihnmk6e2d.xn--80aafhebudawu3c5a9cs.xn--p1ai/a/article/2158.html",
         "sourceLabel": "Энциклопедия Чебоксарского района — Ефремовы"
+      },
+      {
+        "name": "Астраханцевы · Astrakhantsev",
+        "originDe": "Andrei Petrowitsch Astrachanzew (1823–1918); Tscheboksaryer Kaufmann 1. Gilde; Mühlen, Schleppdampfer und Getreideaufkauf.",
+        "originEn": "Andrey Petrovich Astrakhantsev (1823–1918); Cheboksary 1st-guild merchant; mills, a tug steamer and grain buying.",
+        "aboutDe": "Andrei Petrowitsch Astrachanzew, geboren am 15. Oktober 1823 in Tscheboksary, war Kaufmann 1. Gilde und seit 1885 Ehrenbürger der Stadt. 1867 besaß er ein hölzernes zweistöckiges Haus, ein Haus mit Fabrik und Nebengebäuden sowie einen Gemüsegarten; in den 1860er–1870er Jahren beschäftigte sein Kulflechtbetrieb 12 Arbeiter und erzeugte 8 000 Kuli im Jahr. 1894 gehörten ihm eine Mühle mit vier Gängen an der Tscheboksarka und ein Schleppdampfer; zehn Jahre später hatte er bereits vier Mühlen, drei Häuser und ein Geschäft, kaufte Getreide auf, und seine Frau Warwara Petrowna besaß einen Speicher an der Anlegestelle. Er war 1849 Kaufmannsstarost und in mehreren Amtszeiten, darunter 1868–1888, Stadthaupt.",
+        "aboutEn": "Andrey Petrovich Astrakhantsev, born on 15 October 1823 in Cheboksary, was a 1st-guild merchant and from 1885 an honorary citizen of the town. In 1867 he owned a wooden two-storey house, a house with a factory and outbuildings, and a vegetable garden; in the 1860s–1870s his bast-sack workshop employed 12 workers and produced 8,000 sacks a year. In 1894 he owned a four-run mill on the Cheboksarka and a tug steamer; ten years later he already had four mills, three houses and a shop, bought grain, and his wife Varvara Petrovna owned a barn at the wharf. He was merchant starosta in 1849 and city head in several terms, including 1868–1888.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%90%D1%81%D1%82%D1%80%D0%B0%D1%85%D0%B0%D0%BD%D1%86%D0%B5%D0%B2,_%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B9_%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D0%B8%D1%87",
+        "sourceLabel": "Wikipedia — Андрей Петрович Астраханцев; bast-sack figures from Cheboksary crafts and industry"
       }
     ],
     "vocab": [
@@ -11724,8 +11742,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
+    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "vologda": {
     "leadDe": "Für Vologda gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -13222,6 +13240,15 @@
         "aboutEn": "Mikhail Nikolaevich Latkin traded with his father and brother Vasily, through a network of clerks, in game, furs, hides and calfskins, taking these goods to the Makaryev and Irbit fairs and to St Petersburg; in Ust-Sysolsk they sold food, above all grain, and manufactured goods brought in from other regions. After their father died in 1841 the brothers shifted their activity to Siberia and became shareholders in several gold-mining companies; in 1845 Mikhail was enrolled among the Kansk merchants, and in 1851 he was re-enrolled in Ust-Sysolsk. In 1855 he became owner of a whetstone works and sole lessee of the whetstone mountain in Shchugor volost; in 1861 he was the only one of 27 Ust-Sysolsk merchants in the 2nd guild, and by 1864 he was already in the 1st guild. From 1859 to 1864 he served two terms as city head; in 1863 he was among those who petitioned for a public bank in Ust-Sysolsk, and after permission came in 1865 he was its first director until 1870.",
         "source": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B0%D1%82%D0%BA%D0%B8%D0%BD,_%D0%9C%D0%B8%D1%85%D0%B0%D0%B8%D0%BB_%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B5%D0%B2%D0%B8%D1%87",
         "sourceLabel": "Wikipedia — Михаил Николаевич Латкин"
+      },
+      {
+        "name": "Комлины · Komlin",
+        "originDe": "Iwan Platonowitsch Komlin (1860 – nach 1918); Ust-Sysolsker Kaufmann 2. Gilde; Großhandel mit Lebensmitteln, Brot und Fisch.",
+        "originEn": "Ivan Platonovich Komlin (1860 – after 1918); Ust-Sysolsk 2nd-guild merchant; wholesale trade in food, grain and fish.",
+        "aboutDe": "Iwan Platonowitsch Komlin, geboren am 27. Oktober 1860 in Ust-Sysolsk, war Kaufmann 2. Gilde dieser Stadt. Die Brüder Iwan und Wassili Komlin betrieben Großhandel mit Lebensmitteln, darunter Brot und Fisch, und hatten eigene Läden. Iwan war 1892–1898 Direktor der Ust-Sysolsker städtischen öffentlichen Bank und vom 19. Januar 1899 bis 13. März 1904 Stadthaupt; die Familie galt als die reichste der Stadt und als eine der einflussreichsten Kaufmannsfamilien von Ust-Sysolsk am Ende des 19. und zu Beginn des 20. Jahrhunderts.",
+        "aboutEn": "Ivan Platonovich Komlin, born on 27 October 1860 in Ust-Sysolsk, was a 2nd-guild merchant of that town. The brothers Ivan and Vasily Komlin carried on wholesale trade in food, including grain and fish, and had their own shops. Ivan was director of the Ust-Sysolsk municipal public bank in 1892–1898 and city head from 19 January 1899 to 13 March 1904; the family was regarded as the richest in the town and as one of the most influential merchant families of Ust-Sysolsk at the end of the 19th and the beginning of the 20th century.",
+        "source": "https://xn--80adxb5abi4ec.xn--p1ai/attachments/category/3322/1898%20%E2%80%93%201904%20%D0%9A%D0%BE%D0%BC%D0%BB%D0%B8%D0%BD%20%D0%98.%D0%9F.pdf",
+        "sourceLabel": "Komi city heads — Ivan Platonovich Komlin"
       }
     ],
     "vocab": [
@@ -13242,8 +13269,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "perm": {
     "leadDe": "Für Perm gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
