@@ -291,11 +291,11 @@
         "sourceLabel": "https://en.wikipedia.org/wiki/Joseph_Whitworth"
       },
       {
-        "name": "Engels (business stay; Ermen & Engels)",
+        "name": "Engels",
         "originDe": "Die Familie Engels war über Ermen & Engels mit der Baumwollindustrie Manchesters verbunden.",
         "originEn": "The Engels family was linked to Manchester’s cotton industry through Ermen & Engels.",
-        "aboutDe": "Friedrich Engels’ Vateranteil am Geschäft band die Familie an Salford/Manchester. Industriekapital der Textilbranche prägte die Stadt. Der Name ist wirtschaftlich und historisch dokumentiert.",
-        "aboutEn": "Friedrich Engels’s family stake in the firm tied the house to Salford/Manchester. Textile industrial capital shaped the city. The name is documented economically and historically.",
+        "aboutDe": "Der väterliche Anteil am Geschäft band die Familie an Salford/Manchester. Industriekapital der Textilbranche prägte die Stadt. Der Name ist wirtschaftlich und historisch dokumentiert.",
+        "aboutEn": "The father’s stake in the firm tied the family to Salford/Manchester. Textile industrial capital shaped the city. The name is documented economically and historically.",
         "source": "https://en.wikipedia.org/wiki/Ermen_%26_Engels",
         "sourceLabel": "https://en.wikipedia.org/wiki/Ermen_%26_Engels"
       },
@@ -771,20 +771,11 @@
         "sourceLabel": "https://en.wikipedia.org/wiki/Jesse_Boot,_1st_Baron_Trent"
       },
       {
-        "name": "Familie Birkin",
-        "originDe": "Birkin war eine Nottinghamer Spitzen- und Textilunternehmerfamilie.",
-        "originEn": "Birkin was a Nottingham lace and textile entrepreneurial family.",
-        "aboutDe": "Spitzenindustrie machte Nottingham im 19. Jahrhundert reich. Familienwie die Birkins finanzierten Fabriken und Stadthäuser. Sie stehen für die Lace Market-Elite.",
-        "aboutEn": "The lace industry enriched Nottingham in the 19th century. Families such as the Birkins funded factories and townhouses. They stand for the Lace Market elite.",
-        "source": "https://en.wikipedia.org/wiki/Lace_Market",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Lace_Market"
-      },
-      {
         "name": "Birkin",
         "originDe": "Birkin war eine Nottingham Spitzen- und Textilunternehmerfamilie.",
         "originEn": "Birkin was a Nottingham lace and textile entrepreneurial family.",
-        "aboutDe": "Spitzenindustrie machte Nottingham reich; die Birkins gehörten zu den namentlichen Häusern. Fabrikvermögen prägte die Stadt. Der Eintrag ergänzt Player und Boot.",
-        "aboutEn": "Lace industry made Nottingham rich; the Birkins were among the named houses. Factory wealth shaped the city. This entry complements Player and Boot.",
+        "aboutDe": "Spitzenindustrie machte Nottingham reich; die Birkins gehörten zu den namentlichen Unternehmerhäusern. Fabrikvermögen prägte die Stadt. Der Name ist in der Textilgeschichte Nottinghams belegt.",
+        "aboutEn": "Lace industry made Nottingham rich; the Birkins ranked among named entrepreneurial houses. Factory wealth shaped the city. The name is attested in Nottingham textile history.",
         "source": "https://en.wikipedia.org/wiki/History_of_Nottingham",
         "sourceLabel": "https://en.wikipedia.org/wiki/History_of_Nottingham"
       },
@@ -796,6 +787,15 @@
         "aboutEn": "Publishing and press capital gave civic influence. Family enterprise shaped the city’s public opinion. The name is documented locally.",
         "source": "https://en.wikipedia.org/wiki/History_of_Nottingham",
         "sourceLabel": "https://en.wikipedia.org/wiki/History_of_Nottingham"
+      },
+      {
+        "name": "Player",
+        "originDe": "Player war eine Nottingham Tabakunternehmerfamilie.",
+        "originEn": "Player was a Nottingham tobacco entrepreneurial family.",
+        "aboutDe": "Zigarettenindustrie schuf großes Vermögen in der Stadt. Der Markenname Player’s ist mit Nottingham verbunden. Die Familie gehört zu den klaren Industriellenhäusern.",
+        "aboutEn": "Cigarette industry created great wealth in the city. The Player’s brand name is tied to Nottingham. The family ranks among clear industrial houses.",
+        "source": "https://en.wikipedia.org/wiki/John_Player_%26_Sons",
+        "sourceLabel": "https://en.wikipedia.org/wiki/John_Player_%26_Sons"
       }
     ],
     "vocab": [
@@ -1106,11 +1106,11 @@
         "sourceLabel": "https://en.wikipedia.org/wiki/John_Maynard_Keynes"
       },
       {
-        "name": "Rothschild (Cambridge philanthropy / science links)",
+        "name": "Rothschild",
         "originDe": "Zweige der Rothschilds förderten Wissenschaft und Institutionen mit Cambridge-Bezügen.",
         "originEn": "Rothschild branches patronised science and institutions with Cambridge links.",
-        "aboutDe": "Mäzenatentum verband das Bankhaus mit britischer Universitätskultur. Stiftungen und Sammlungen trugen den Namen. Der Stadtbezug läuft über Wissenschaftsförderung, nicht über eine Residenzdynastie.",
-        "aboutEn": "Patronage linked the banking house to British university culture. Endowments and collections carried the name. The city link runs through science patronage rather than a residential dynasty.",
+        "aboutDe": "Bankvermögen finanzierte Stiftungen und Sammlungen. Mäzenatentum band das Haus an die britische Universitätskultur. Cambridge profitierte von dieser Wissenschaftsförderung.",
+        "aboutEn": "Banking wealth funded endowments and collections. Patronage tied the house to British university culture. Cambridge benefited from this science philanthropy.",
         "source": "https://en.wikipedia.org/wiki/Rothschild_family",
         "sourceLabel": "https://en.wikipedia.org/wiki/Rothschild_family"
       },

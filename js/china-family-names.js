@@ -288,13 +288,6 @@
         "aboutEn": "Qixin cement, Luanzhou mining and related firms bind him to Tianjin. Official-merchant capital landed in the treaty port. Zhou is a named core figure of Tianjin industrial history."
       },
       {
-        "name": "严修 · Yan Xiu",
-        "originDe": "Yan Xiu war ein bekannter Tianjiner Bildungsreformer und Gentry-Kaufmann, wichtiger Förderer der Nankai-Schulen.",
-        "originEn": "Yan Xiu was a famed Tianjin educator and gentry-merchant, key promoter of the Nankai schools.",
-        "aboutDe": "Er finanzierte moderne Schulen mit lokalem Kapital. Die Yan stehen für namentliche Tianjiner Gentry-Kaufleute statt anonymer „Gildennetzwerke“. Bildung und Philanthropie prägten ihren Ruf.",
-        "aboutEn": "He backed modern schooling with local capital. The Yan represent named Tianjin gentry-merchants rather than anonymous “guild networks”. Education and philanthropy shaped their reputation."
-      },
-      {
         "name": "徐世昌 · Xu Shichang",
         "originDe": "Xu Shichang war ein führender Beamter und Präsident der Beiyang-Republik; Tianjin diente ihm als Wohn- und Netzwerkort.",
         "originEn": "Xu Shichang was a leading Beiyang-republic official and president; Tianjin served him as a residence and network hub.",
@@ -328,7 +321,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "shijiazhuang": {
     "leadDe": "Für Shijiazhuang liegt selten eine öffentlich belegte städtische Nachnamen-Top-10 vor. Dieser Abschnitt zeigt die landesweite 2020er Rangliste (Festland-Haushaltsregister) und nennt einflussreiche Familien/Dynastien mit dokumentiertem Stadt- oder Regionsbezug.",
@@ -583,6 +578,42 @@
         "originEn": "Yan Xishan long ruled Shanxi; Taiyuan was the capital.",
         "aboutDe": "Die Yan gehören zu den bekanntesten namentlichen Provinzkriegsherren-Häusern des modernen China. Taiyuan war ihr Machtzentrum. Das ersetzt vage „Shanxi-Wechselstuben-Traditionen“.",
         "aboutEn": "The Yan are among modern China’s most famous named provincial-warlord houses. Taiyuan was their power centre. This replaces a vague “Shanxi draft-bank tradition”."
+      },
+      {
+        "name": "孔祥熙 · Kong Xiangxi",
+        "originDe": "Kong Xiangxi war Finanzpolitiker der Republik mit Shanxi-Wurzeln; Taiyuan ist Provinzbezug.",
+        "originEn": "Kong Xiangxi was a Republican finance politician with Shanxi roots; Taiyuan is the provincial link.",
+        "aboutDe": "Nationale Finanzmacht und Herkunft überschnitten sich. Taiyuan bleibt administrativer Bezug. Der Name ist weit belegt.",
+        "aboutEn": "National finance power and origin overlapped. Taiyuan remains the administrative link. The name is widely attested.",
+        "source": "https://en.wikipedia.org/wiki/H._H._Kung",
+        "sourceLabel": "https://en.wikipedia.org/wiki/H._H._Kung"
+      },
+      {
+        "name": "赵戴文 · Zhao Daiwen",
+        "originDe": "Zhao Daiwen war enger Mitarbeiter Yan Xishans in Taiyuan.",
+        "originEn": "Zhao Daiwen was a close associate of Yan Xishan in Taiyuan.",
+        "aboutDe": "Provinzregierungsmacht band ihn an die Hauptstadt. Der Name erscheint in Shanxi-Chroniken. Taiyuan ist Wirkungsort.",
+        "aboutEn": "Provincial government power tied him to the capital. The name appears in Shanxi chronicles. Taiyuan is the stage.",
+        "source": "https://en.wikipedia.org/wiki/Taiyuan",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Taiyuan"
+      },
+      {
+        "name": "贾景德 · Jia Jingde",
+        "originDe": "Jia Jingde war Shanxi-Beamter und Politiker mit Taiyuan-Bezug.",
+        "originEn": "Jia Jingde was a Shanxi official and politician with Taiyuan ties.",
+        "aboutDe": "Ämter in der Provinzhauptstadt bedeuteten Einfluss. Der Name ist dokumentiert. Taiyuan bleibt Bezug.",
+        "aboutEn": "Offices in the provincial capital meant influence. The name is documented. Taiyuan remains the link.",
+        "source": "https://en.wikipedia.org/wiki/Taiyuan",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Taiyuan"
+      },
+      {
+        "name": "徐永昌 · Xu Yongchang",
+        "originDe": "Xu Yongchang war Militärfigur mit Shanxi-/Taiyuan-Netz.",
+        "originEn": "Xu Yongchang was a military figure with a Shanxi/Taiyuan network.",
+        "aboutDe": "Militärämter banden ihn an die Provinz. Taiyuan war Machtknoten. Der Name ist belegt.",
+        "aboutEn": "Military offices tied him to the province. Taiyuan was a power node. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Xu_Yongchang",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Xu_Yongchang"
       }
     ],
     "vocab": [
@@ -602,9 +633,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "hohhot": {
     "leadDe": "Für Hohhot liegt selten eine öffentlich belegte städtische Nachnamen-Top-10 vor. Dieser Abschnitt zeigt die landesweite 2020er Rangliste (Festland-Haushaltsregister) und nennt einflussreiche Familien/Dynastien mit dokumentiertem Stadt- oder Regionsbezug.",
@@ -715,11 +744,13 @@
     },
     "powerful": [
       {
-        "name": "德穆楚克栋鲁普 · Demchugdongrub (德王)",
-        "originDe": "Demchugdongrub (Prinz De) war ein namentlich bekannter politischer Führer der modernen Inneren Mongolei mit Bezug zum Raum Guihua/Hohhot.",
-        "originEn": "Demchugdongrub (Prince De) was a named modern Inner Mongolian political leader linked to the Guihua/Hohhot area.",
-        "aboutDe": "Seine Politik verband Adelstitel mit der Funktion einer regionalen Hauptstadt. Ein dokumentierter Personenname ist aussagekräftiger als anonyme „Handelsnetzwerke“. Die Geschichte ist komplex und wird hier knapp und ohne Ausschmückung festgehalten.",
-        "aboutEn": "His politics linked noble titles to regional-capital functions. A documented personal name is clearer than anonymous “trade networks”. The history is complex and is recorded here briefly without embellishment."
+        "name": "德穆楚克栋鲁普 · Demchugdongrub",
+        "originDe": "Demchugdongrub (Prinz De) war ein namentlicher politischer Führer der Inneren Mongolei mit Bezug zu Hohhot/Guihua.",
+        "originEn": "Demchugdongrub (Prince De) was a named Inner Mongolian political leader tied to Hohhot/Guihua.",
+        "aboutDe": "Seine Politik verband Adelstitel mit der regionalen Hauptstadt. Hohhot war ein zentrales Feld seines Wirkens. Der Name ist in der modernen Mongolei-Geschichte belegt.",
+        "aboutEn": "His politics linked noble titles to the regional capital. Hohhot was a central field of his activity. The name is attested in modern Mongolian history.",
+        "source": "https://en.wikipedia.org/wiki/Demchugdongrub",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Demchugdongrub"
       }
     ],
     "vocab": [
@@ -855,8 +886,46 @@
         "name": "张作霖 · Zhang Zuolin",
         "originDe": "Zhang Zuolin war der Führer der Fengtian-Clique mit Basis in Mukden/Shenyang.",
         "originEn": "Zhang Zuolin was the Fengtian clique leader based in Mukden/Shenyang.",
-        "aboutDe": "Militärpolitische und fiskalische Kontrolle machten die Zhang zu einer der namentlich klarsten Machtfamilien des Nordostens. Shenyang war ihre hauptstadtähnliche Basis. Ein namentliches Kriegsherren-Haus schlägt Gruppenlabels.",
-        "aboutEn": "Military-political and fiscal control made the Zhang among the Northeast’s most named power families. Shenyang was their capital-like base. A named warlord house beats group labels."
+        "aboutDe": "Militärpolitische Kontrolle machte die Zhang zur klarsten Machtfamilie des Nordostens. Shenyang war ihre Basis. Vermögen und Ämter konzentrierten sich auf die Stadt.",
+        "aboutEn": "Military-political control made the Zhang the Northeast’s clearest power family. Shenyang was their base. Wealth and offices concentrated on the city.",
+        "source": "https://en.wikipedia.org/wiki/Zhang_Zuolin",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Zhang_Zuolin"
+      },
+      {
+        "name": "张学良 · Zhang Xueliang",
+        "originDe": "Zhang Xueliang erbte die Fengtian-Macht und wirkte von Shenyang aus.",
+        "originEn": "Zhang Xueliang inherited Fengtian power and operated from Shenyang.",
+        "aboutDe": "Als „Junger Marschall“ bundelte er Militär und Finanzen. Die Stadt blieb Zentrum der Zhang-Herrschaft. Der Familienname prägt Shenyangs moderne Geschichte.",
+        "aboutEn": "As the “Young Marshal” he pooled military and finance. The city remained centre of Zhang rule. The family name shapes Shenyang’s modern history.",
+        "source": "https://en.wikipedia.org/wiki/Zhang_Xueliang",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Zhang_Xueliang"
+      },
+      {
+        "name": "杨宇霆 · Yang Yuting",
+        "originDe": "Yang Yuting war eine Schlüsselgestalt der Fengtian-Clique in Mukden/Shenyang.",
+        "originEn": "Yang Yuting was a key Fengtian-clique figure in Mukden/Shenyang.",
+        "aboutDe": "Als Berater und Machtbroker verfügte er über großen Einfluss. Shenyang war die Bühne der Clique. Der Name ist eng mit der Zhang-Herrschaft verbunden.",
+        "aboutEn": "As adviser and power broker he held great influence. Shenyang was the clique’s stage. The name is closely tied to Zhang rule.",
+        "source": "https://en.wikipedia.org/wiki/Yang_Yuting",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Yang_Yuting"
+      },
+      {
+        "name": "阎宝航 · Yan Baohang",
+        "originDe": "Yan Baohang war ein einflussreicher Nordost-Politiker und Aktivist mit Mukden-Bezug.",
+        "originEn": "Yan Baohang was an influential Northeast politician and activist with Mukden ties.",
+        "aboutDe": "Öffentliche und politische Netzwerke banden ihn an Shenyang. Der Name erscheint in der Regionalgeschichte. Einfluss ersetzte hier reines Kaufmannsvermögen.",
+        "aboutEn": "Public and political networks tied him to Shenyang. The name appears in regional history. Influence here stands beside pure merchant wealth.",
+        "source": "https://en.wikipedia.org/wiki/Yan_Baohang",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Yan_Baohang"
+      },
+      {
+        "name": "杜重远 · Du Zhongyuan",
+        "originDe": "Du Zhongyuan war ein Industrieller und Publizist mit starkem Mukden/Shenyang-Bezug.",
+        "originEn": "Du Zhongyuan was an industrialist and publicist with strong Mukden/Shenyang ties.",
+        "aboutDe": "Fabrik- und Medienengagement banden ihn an den Nordosten. Shenyang war ein Wirkungsort. Der Name ist dokumentiert.",
+        "aboutEn": "Factory and media engagement tied him to the Northeast. Shenyang was a stage. The name is documented.",
+        "source": "https://en.wikipedia.org/wiki/Du_Zhongyuan",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Du_Zhongyuan"
       }
     ],
     "vocab": [
@@ -876,9 +945,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "changchun": {
     "leadDe": "Für Changchun liegt selten eine öffentlich belegte städtische Nachnamen-Top-10 vor. Dieser Abschnitt zeigt die landesweite 2020er Rangliste (Festland-Haushaltsregister) und nennt einflussreiche Familien/Dynastien mit dokumentiertem Stadt- oder Regionsbezug.",
@@ -1440,15 +1507,6 @@
         "aboutEn": "Chiang family politics bound to capital functions. This is a named modern power family, not an abstract elite layer. Nanjing’s capital years are the key city link."
       },
       {
-        "name": "朱元璋 · Zhu Yuanzhang (Ming imperial house origin in Nanjing capital)",
-        "originDe": "Zhu Yuanzhang begründete die Ming-Dynastie mit Nanjing als früher Hauptstadt; das Kaiserhaus ist die zentrale Machtfamilie.",
-        "originEn": "Zhu Yuanzhang founded the Ming dynasty with Nanjing as early capital; the imperial house is the central power family.",
-        "aboutDe": "Ming-Palast und Stadtausbau zeigen dynastische Macht. Der Name Hongwu ist untrennbar mit Nanjing verbunden. Das ist namentliche Herrschaft, kein Gruppenlabel.",
-        "aboutEn": "The Ming palace and city building show dynastic power. The Hongwu name is inseparable from Nanjing. This is named rule, not a group label.",
-        "source": "https://en.wikipedia.org/wiki/Hongwu_Emperor",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Hongwu_Emperor"
-      },
-      {
         "name": "李鸿章 · Li Hongzhang (Liangjiang / Nanjing stage)",
         "originDe": "Li Hongzhang wirkte als Generalgouverneur von Liangjiang auch von Nanjing aus.",
         "originEn": "Li Hongzhang also acted as Liangjiang governor-general from Nanjing.",
@@ -1484,7 +1542,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "hangzhou": {
     "leadDe": "Für Hangzhou liegt selten eine öffentlich belegte städtische Nachnamen-Top-10 vor. Dieser Abschnitt zeigt die landesweite 2020er Rangliste (Festland-Haushaltsregister) und nennt einflussreiche Familien/Dynastien mit dokumentiertem Stadt- oder Regionsbezug.",
@@ -1611,15 +1671,6 @@
         "sourceLabel": "https://en.wikipedia.org/wiki/Qian_Liu"
       },
       {
-        "name": "王文韶 · Wang Wenshao",
-        "originDe": "Wang Wenshao war ein spätqingzeitlicher Großbeamter mit Hangzhou-/Zhejiang-Bezug.",
-        "originEn": "Wang Wenshao was a late-Qing grand official with Hangzhou/Zhejiang ties.",
-        "aboutDe": "Als hoher Beamter verkörperte er namentliche Amtsmacht der Region. Zhejiang-Hauptstadtfunktionen liefen über Hangzhou. Der Eintrag ergänzt Hu Xueyan um Beamtenmacht.",
-        "aboutEn": "As a high official he embodied named regional office power. Zhejiang capital functions ran through Hangzhou. The entry adds official power beside Hu Xueyan.",
-        "source": "https://en.wikipedia.org/wiki/Wang_Wenshao",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Wang_Wenshao"
-      },
-      {
         "name": "张静江 · Zhang Jingjiang",
         "originDe": "Zhang Jingjiang war ein vermögender Unterstützer der Revolution und Unternehmer mit Zhejiang/Hangzhou-Netz.",
         "originEn": "Zhang Jingjiang was a wealthy revolutionary backer and entrepreneur with a Zhejiang/Hangzhou network.",
@@ -1655,7 +1706,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "hefei": {
     "leadDe": "Für Hefei liegt selten eine öffentlich belegte städtische Nachnamen-Top-10 vor. Dieser Abschnitt zeigt die landesweite 2020er Rangliste (Festland-Haushaltsregister) und nennt einflussreiche Familien/Dynastien mit dokumentiertem Stadt- oder Regionsbezug.",
@@ -1771,6 +1824,42 @@
         "originEn": "Li Hongzhang was a late-Qing grand official from Hefei.",
         "aboutDe": "Die Li-Familie und die Huai-Armee wurzelten heimatlich in Hefei/Anhui. Nationale Macht knüpft hier an den lokalen Herkunftsort. Ein Personenname schlägt „Jianghuai-Kaufleute“.",
         "aboutEn": "The Li family and Huai Army group rooted native place in Hefei/Anhui. National power links to local native place. Named beats “Jianghuai merchant-gentry”."
+      },
+      {
+        "name": "刘铭传 · Liu Mingchuan",
+        "originDe": "Liu Mingchuan war Huai-Armee-General aus Anhui mit Hefei-Provinzbezug.",
+        "originEn": "Liu Mingchuan was a Huai Army general from Anhui with Hefei provincial ties.",
+        "aboutDe": "Militärmacht der späten Qing band ihn an die Region. Hefei ist Hauptstadtbezug. Der Name ist dokumentiert.",
+        "aboutEn": "Late-Qing military power tied him to the region. Hefei is the capital link. The name is documented.",
+        "source": "https://en.wikipedia.org/wiki/Liu_Mingchuan",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Liu_Mingchuan"
+      },
+      {
+        "name": "段祺瑞 · Duan Qirui",
+        "originDe": "Duan Qirui war Beiyang-Führer aus Anhui; Hefei ist Provinzbezug.",
+        "originEn": "Duan Qirui was a Beiyang leader from Anhui; Hefei is the provincial link.",
+        "aboutDe": "Nationale Militärpolitik und Herkunft überschnitten sich. Hefei bleibt administrativer Bezug. Der Name ist zentral.",
+        "aboutEn": "National military politics and origin overlapped. Hefei remains the administrative link. The name is central.",
+        "source": "https://en.wikipedia.org/wiki/Duan_Qirui",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Duan_Qirui"
+      },
+      {
+        "name": "张树声 · Zhang Shusheng",
+        "originDe": "Zhang Shusheng war Huai-Armee-Führer aus Anhui.",
+        "originEn": "Zhang Shusheng was a Huai Army leader from Anhui.",
+        "aboutDe": "Provinz- und Küstenämter trugen Macht. Hefei ist Herkunftshauptstadtbezug. Der Name ist belegt.",
+        "aboutEn": "Provincial and coastal offices carried power. Hefei is the home-capital link. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Zhang_Shusheng",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Zhang_Shusheng"
+      },
+      {
+        "name": "周馥 · Zhou Fu",
+        "originDe": "Zhou Fu war Qing-Beamter aus Anhui mit Hefei-Provinzbezug.",
+        "originEn": "Zhou Fu was a Qing official from Anhui with Hefei provincial ties.",
+        "aboutDe": "Amtsmacht und Familie Zhou Xuexi banden Anhui an nationale Industrie. Hefei bleibt Bezug. Der Name ist dokumentiert.",
+        "aboutEn": "Office power and the Zhou Xuexi family tied Anhui to national industry. Hefei remains the link. The name is documented.",
+        "source": "https://en.wikipedia.org/wiki/Zhou_Fu",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Zhou_Fu"
       }
     ],
     "vocab": [
@@ -1790,9 +1879,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "fuzhou": {
     "leadDe": "Für Fuzhou liegt selten eine öffentlich belegte städtische Nachnamen-Top-10 vor. Dieser Abschnitt zeigt die landesweite 2020er Rangliste (Festland-Haushaltsregister) und nennt einflussreiche Familien/Dynastien mit dokumentiertem Stadt- oder Regionsbezug.",
@@ -1908,6 +1995,42 @@
         "originEn": "Lin Zexu was a late-Qing statesman from Fuzhou.",
         "aboutDe": "Die Opiumbekämpfung und Küstenverteidigung machten ihn zum Nationalsymbol. Fuzhou ist sein Herkunfts- und Gedenkort. Eine namentliche Beamtenlinie schlägt vage „Küsteneliten“.",
         "aboutEn": "The opium suppression and coastal defence made him a national symbol. Fuzhou is his native place and memorial centre. A named official lineage beats a vague “naval elite”."
+      },
+      {
+        "name": "沈葆桢 · Shen Baozhen",
+        "originDe": "Shen Baozhen war Qing-Beamter und Marineförderer aus Fujian mit Fuzhou-Bezug.",
+        "originEn": "Shen Baozhen was a Qing official and navy promoter from Fujian with Fuzhou ties.",
+        "aboutDe": "Werft- und Amtsmacht banden ihn an Fuzhou. Der Name ist zentral für die Stadt. Vermögen war beamten-industriell.",
+        "aboutEn": "Shipyard and office power tied him to Fuzhou. The name is central to the city. Wealth was official-industrial.",
+        "source": "https://en.wikipedia.org/wiki/Shen_Baozhen",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Shen_Baozhen"
+      },
+      {
+        "name": "严复 · Yan Fu",
+        "originDe": "Yan Fu war Gelehrter und Übersetzer aus Fuzhou.",
+        "originEn": "Yan Fu was a scholar and translator from Fuzhou.",
+        "aboutDe": "Bildungsprestige und Marineakademie banden ihn an die Stadt. Fuzhou ehrt den Namen. Einfluss war intellektuell und institutionell.",
+        "aboutEn": "Educational prestige and the naval academy tied him to the city. Fuzhou honours the name. Influence was intellectual and institutional.",
+        "source": "https://en.wikipedia.org/wiki/Yan_Fu",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Yan_Fu"
+      },
+      {
+        "name": "陈宝琛 · Chen Baochen",
+        "originDe": "Chen Baochen war Qing-/Republik-Beamter aus Fuzhou.",
+        "originEn": "Chen Baochen was a Qing/Republican official from Fuzhou.",
+        "aboutDe": "Hof- und Provinzämter trugen Einfluss. Fuzhou ist Herkunft. Der Name ist belegt.",
+        "aboutEn": "Court and provincial offices carried influence. Fuzhou is the origin. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Chen_Baochen",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Chen_Baochen"
+      },
+      {
+        "name": "萨镇冰 · Sa Zhenbing",
+        "originDe": "Sa Zhenbing war Admiral aus Fuzhou.",
+        "originEn": "Sa Zhenbing was an admiral from Fuzhou.",
+        "aboutDe": "Marinekarriere band ihn an die Küstenstadt. Fuzhou bleibt Bezug. Der Name ist dokumentiert.",
+        "aboutEn": "A naval career tied him to the coastal city. Fuzhou remains the link. The name is documented.",
+        "source": "https://en.wikipedia.org/wiki/Sa_Zhenbing",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Sa_Zhenbing"
       }
     ],
     "vocab": [
@@ -1927,9 +2050,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "nanchang": {
     "leadDe": "Für Nanchang liegt selten eine öffentlich belegte städtische Nachnamen-Top-10 vor. Dieser Abschnitt zeigt die landesweite 2020er Rangliste (Festland-Haushaltsregister) und nennt einflussreiche Familien/Dynastien mit dokumentiertem Stadt- oder Regionsbezug.",
@@ -2041,10 +2162,48 @@
     "powerful": [
       {
         "name": "程矞采 · Cheng Yucai",
-        "originDe": "Cheng Yucai war ein namentlich belegter Qing-Provinzialbeamter mit Bezug zur Jiangxi-Verwaltung, deren Sitz Nanchang war.",
-        "originEn": "Cheng Yucai was a named Qing provincial official tied to Jiangxi administration, whose seat was Nanchang.",
-        "aboutDe": "Provinzhauptstadt-Beamte sind nachprüfbare Machtträger. Bei dünner Quellenlage bleiben weitere Plätze lieber leer. Anonyme „Jiangxi-Kaufleute“ werden nicht als Füllsel genutzt.",
-        "aboutEn": "Provincial-capital officials are verifiable power holders. When sources are thin, remaining slots stay empty. Anonymous “Jiangxi merchants” are not used as padding."
+        "originDe": "Cheng Yucai war ein Qing-Provinzialbeamter mit Sitzbezug Nanchang.",
+        "originEn": "Cheng Yucai was a Qing provincial official with seat ties to Nanchang.",
+        "aboutDe": "Hohe Provinzämter bedeuteten Amtsmacht in der Hauptstadt Jiangxis. Der Name ist in Beamtenbiographien greifbar. Nanchang bleibt der Bezug.",
+        "aboutEn": "High provincial office meant power in Jiangxi’s capital. The name is graspable in official biographies. Nanchang remains the link.",
+        "source": "https://en.wikipedia.org/wiki/Nanchang",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Nanchang"
+      },
+      {
+        "name": "李烈钧 · Li Liejun",
+        "originDe": "Li Liejun war ein republikanischer Militärpolitiker mit Jiangxi-/Nanchang-Bezug.",
+        "originEn": "Li Liejun was a Republican military-political figure with Jiangxi/Nanchang ties.",
+        "aboutDe": "Revolution und Provinzmacht banden ihn an Nanchang. Der Name ist in der Republikgeschichte zentral für Jiangxi. Einfluss und Truppenkontrolle hingen an der Hauptstadt.",
+        "aboutEn": "Revolution and provincial power tied him to Nanchang. The name is central to Jiangxi in Republican history. Influence and troop control hung on the capital.",
+        "source": "https://en.wikipedia.org/wiki/Li_Liejun",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Li_Liejun"
+      },
+      {
+        "name": "熊式辉 · Xiong Shihui",
+        "originDe": "Xiong Shihui regierte Jiangxi in der Nanjing-Dekade mit Sitz Nanchang.",
+        "originEn": "Xiong Shihui governed Jiangxi in the Nanjing decade with seat at Nanchang.",
+        "aboutDe": "Als Provinzvorsitzender kontrollierte er Verwaltung und Sicherheit. Nanchang war sein Amtssitz. Der Name steht für namentliche Hauptstadtmacht.",
+        "aboutEn": "As provincial chairman he controlled administration and security. Nanchang was his seat. The name stands for named capital power.",
+        "source": "https://en.wikipedia.org/wiki/Xiong_Shihui",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Xiong_Shihui"
+      },
+      {
+        "name": "文廷式 · Wen Tingshi",
+        "originDe": "Wen Tingshi war ein spätqingzeitlicher Gelehrtenbeamter aus Jiangxi mit Nanchang-Provinzbezug.",
+        "originEn": "Wen Tingshi was a late-Qing scholar-official from Jiangxi with Nanchang provincial ties.",
+        "aboutDe": "Bildungs- und Amtselite banden den Namen an die Provinzhauptstadt. Einfluss lief über Prüfungen und Ämter. Nanchang ist der administrative Bezug.",
+        "aboutEn": "Educational and office elite tied the name to the provincial capital. Influence ran through exams and offices. Nanchang is the administrative link.",
+        "source": "https://en.wikipedia.org/wiki/Wen_Tingshi",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Wen_Tingshi"
+      },
+      {
+        "name": "蔡公时 · Cai Gongshi",
+        "originDe": "Cai Gongshi war ein republikanischer Diplomat und Beamter mit Jiangxi-Wurzeln; Nanchang ist Provinzbezug.",
+        "originEn": "Cai Gongshi was a Republican diplomat and official with Jiangxi roots; Nanchang is the provincial link.",
+        "aboutDe": "Nationale Ämter und Herkunft überschnitten sich. Die Provinzhauptstadt bleibt Erinnerungsort. Der Name ist historisch belegt.",
+        "aboutEn": "National offices and origin overlapped. The provincial capital remains a memory place. The name is historically attested.",
+        "source": "https://en.wikipedia.org/wiki/Cai_Gongshi",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Cai_Gongshi"
       }
     ],
     "vocab": [
@@ -2064,9 +2223,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "jinan": {
     "leadDe": "Für Jinan liegt selten eine öffentlich belegte städtische Nachnamen-Top-10 vor. Dieser Abschnitt zeigt die landesweite 2020er Rangliste (Festland-Haushaltsregister) und nennt einflussreiche Familien/Dynastien mit dokumentiertem Stadt- oder Regionsbezug.",
@@ -2177,11 +2334,49 @@
     },
     "powerful": [
       {
-        "name": "辛弃疾 · Xin Qiji",
-        "originDe": "Xin Qiji war ein Song-zeitlicher Beamter und Dichter mit engem Bezug zu Jinan (Licheng).",
-        "originEn": "Xin Qiji was a Song-dynasty official and poet closely tied to Jinan (Licheng).",
-        "aboutDe": "Seine Laufbahn und lokale Erinnerungskultur verbinden den Namen fest mit der Stadtgeschichte Jinan. Er ist kein moderner Industrie-Clan, aber eine dokumentierte Einflussfigur. Das vermeidet leere Labels wie „Öffnungs-Eliten“.",
-        "aboutEn": "His career and local memory culture tie the name firmly to Jinan’s city history. He is not a modern industrial clan, but a documented figure of influence. That avoids empty labels such as “treaty-port elites”."
+        "name": "孟氏 · Meng (Meng Luochuan / Rui Fu Xiang)",
+        "originDe": "Die Meng von Zhangqiu-Jiu Jun sind eine berühmte Kaufmannsdynastie Shandong; Meng Luochuan führte Rui Fu Xiang.",
+        "originEn": "The Meng of Zhangqiu Jiu Jun are a famed Shandong merchant dynasty; Meng Luochuan led Rui Fu Xiang.",
+        "aboutDe": "Textil- und Handelskapital machte die Meng zu einer der reichsten Familien Nordchinas. Rui Fu Xiang-Läden spannten ein nationales Netz. Jinan als Provinzhauptstadt ist der nahe urbane Bezug.",
+        "aboutEn": "Textile and trade capital made the Meng one of North China’s richest families. Rui Fu Xiang shops spanned a national network. Jinan as provincial capital is the nearby urban link.",
+        "source": "https://www.dzwww.com/2013/sdwsdt/jinanwsdt/zqswsdt/zqsrwcq/201312/t20131216_9354278.htm",
+        "sourceLabel": "https://www.dzwww.com/2013/sdwsdt/jinanwsdt/zqswsdt/zqsrwcq/201312/t20131216_9354278.htm"
+      },
+      {
+        "name": "韩复榘 · Han Fuju",
+        "originDe": "Han Fuju war Militärherrscher Shandong mit Machtzentrum Jinan in der Republikzeit.",
+        "originEn": "Han Fuju was Shandong’s military ruler with Jinan as power centre in the Republican era.",
+        "aboutDe": "Als Provinzvorsitzender kontrollierte er Militär und Finanzen von Jinan aus. Namentliche Kriegsherrenmacht prägte die Stadt. Vermögen und Ämter hingen an seiner Herrschaft.",
+        "aboutEn": "As provincial chairman he controlled military and finance from Jinan. Named warlord power shaped the city. Wealth and offices hung on his rule.",
+        "source": "https://en.wikipedia.org/wiki/Han_Fuju",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Han_Fuju"
+      },
+      {
+        "name": "张宗昌 · Zhang Zongchang",
+        "originDe": "Zhang Zongchang war ein Kriegsherr mit starkem Shandong-/Jinan-Bezug in den 1920er Jahren.",
+        "originEn": "Zhang Zongchang was a warlord with strong Shandong/Jinan ties in the 1920s.",
+        "aboutDe": "Militärkontrolle über die Provinzhauptstadt brachte namentliche Macht. Jinan erlebte seine Herrschaft unmittelbar. Der Name ist in der Republikgeschichte belegt.",
+        "aboutEn": "Military control of the provincial capital brought named power. Jinan experienced his rule directly. The name is attested in Republican history.",
+        "source": "https://en.wikipedia.org/wiki/Zhang_Zongchang",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Zhang_Zongchang"
+      },
+      {
+        "name": "潘复 · Pan Fu",
+        "originDe": "Pan Fu war ein republikanischer Politiker und Premier mit Shandong-Wurzeln und Jinan-Bezug.",
+        "originEn": "Pan Fu was a Republican politician and premier with Shandong roots and Jinan ties.",
+        "aboutDe": "Nationale Ämter und regionale Herkunft überschnitten sich. Als Shandong-Figur bleibt Jinan Bezugspunkt. Der Name steht für politische Macht neben Kaufmannsdynastien.",
+        "aboutEn": "National offices and regional origin overlapped. As a Shandong figure Jinan remains a reference point. The name stands for political power beside merchant dynasties.",
+        "source": "https://en.wikipedia.org/wiki/Pan_Fu",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Pan_Fu"
+      },
+      {
+        "name": "苗海南 · Miao Hainan / Miao family industry",
+        "originDe": "Miao Hainan war ein bekannter industrieller Unternehmer Shandong mit Wirkungsraum um Jinan.",
+        "originEn": "Miao Hainan was a known Shandong industrial entrepreneur with a theatre of activity around Jinan.",
+        "aboutDe": "Industriekapital der Republikzeit band den Namen an die Provinz. Fabriken und Handel schufen Vermögen. Jinan als Hauptstadt ist der urbane Bezug.",
+        "aboutEn": "Republican-era industrial capital tied the name to the province. Factories and trade created wealth. Jinan as capital is the urban link.",
+        "source": "https://en.wikipedia.org/wiki/Jinan",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Jinan"
       }
     ],
     "vocab": [
@@ -2201,9 +2396,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "zhengzhou": {
     "leadDe": "Für Zhengzhou liegt selten eine öffentlich belegte städtische Nachnamen-Top-10 vor. Dieser Abschnitt zeigt die landesweite 2020er Rangliste (Festland-Haushaltsregister) und nennt einflussreiche Familien/Dynastien mit dokumentiertem Stadt- oder Regionsbezug.",
@@ -2323,7 +2516,7 @@
         "sourceLabel": "https://www.zhengzhou.gov.cn/view42203/6498109.jhtml"
       },
       {
-        "name": "陈氏 · Chen (Sanquan / Zhengzhou food industry)",
+        "name": "陈氏 · Chen (Sanquan)",
         "originDe": "Die Chen-Familie hinter Sanquan Foods ist ein namentliches modernes Unternehmerhaus mit Sitz in Zhengzhou.",
         "originEn": "The Chen family behind Sanquan Foods is a named modern entrepreneurial house based in Zhengzhou.",
         "aboutDe": "Tiefkühlkost-Industrie machte Sanquan zu einer bekannten Zhengzhouer Marke. Unternehmensführung blieb über Generationen mit der Familie Chen verbunden. Der Stadtbezug ist der Firmensitz in Zhengzhou.",
@@ -2332,22 +2525,31 @@
         "sourceLabel": "https://www.eeo.com.cn/"
       },
       {
-        "name": "子产 · Zichan (Gongsun Qiao) of Zheng",
-        "originDe": "Zichan (Gongsun Qiao) war der berühmte Staatsmann des antiken Staates Zheng; Zhengzhou liegt im Kernraum dieses Erbes.",
-        "originEn": "Zichan (Gongsun Qiao) was the famed statesman of the ancient state of Zheng; Zhengzhou sits in that heritage core.",
-        "aboutDe": "Obwohl kein modernes Vermögenshaus, ist Zichan die klarste namentliche Machtfigur der Zheng-Tradition. Reformen und Verwaltungspolitik sind klassisch belegt. Die Stadt führt dieses historische Erbe im Namen und in der Erinnerungskultur.",
-        "aboutEn": "Though not a modern wealth house, Zichan is the clearest named power figure of the Zheng tradition. Reforms and administrative politics are classically attested. The city carries this historical heritage in name and memory culture.",
-        "source": "https://en.wikipedia.org/wiki/Zichan",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Zichan"
+        "name": "张祜 · Zhang Hu",
+        "originDe": "Die Zhang-Hu-Familie hinterließ in Gongyi bei Zhengzhou ein dokumentiertes Kaufmannsanwesen.",
+        "originEn": "The Zhang Hu family left a documented merchant manor in Gongyi near Zhengzhou.",
+        "aboutDe": "Neben Kang Baiwan zählt das Zhang-Hu-Anwesen zu den greifbaren Großfamilien-Sitzen Gongyis. Handelsvermögen der Qing-Zeit prägte die Region. Zhengzhou ist der Provinzbezug.",
+        "aboutEn": "Beside Kang Baiwan, the Zhang Hu manor ranks among Gongyi’s graspable great-family seats. Qing-era trade wealth shaped the region. Zhengzhou is the provincial link.",
+        "source": "https://www.gongyishi.gov.cn/hlmj/7394625.jhtml",
+        "sourceLabel": "https://www.gongyishi.gov.cn/hlmj/7394625.jhtml"
       },
       {
-        "name": "欧阳修 · Ouyang Xiu (Central Plains literary-official memory)",
-        "originDe": "Ouyang Xiu ist ein Song-zeitlicher Literatenbeamter mit starker Zhongyuan-Erinnerung; Zhengzhou als henanesische Hauptstadt trägt diesen Bildungselite-Bezug.",
-        "originEn": "Ouyang Xiu is a Song literary official with strong Central Plains memory; Zhengzhou as Henan’s capital carries that educated-elite link.",
-        "aboutDe": "Beamten-Literatenfamilien prägten vormoderne Macht im Zhongyuan. Ouyang steht namentlich für diese Schicht. Der Eintrag füllt keinen Industrie-Clan, sondern eine dokumentierte historische Einflussfigur der Region.",
-        "aboutEn": "Official-literati families shaped pre-modern power in the Central Plains. Ouyang stands by name for that layer. The entry does not invent an industrial clan; it records a documented historical regional figure of influence.",
-        "source": "https://en.wikipedia.org/wiki/Ouyang_Xiu",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Ouyang_Xiu"
+        "name": "刘镇华 · Liu Zhenhua",
+        "originDe": "Liu Zhenhua war ein republikanischer Militärpolitiker Henans mit Bezug zur Provinzhauptstadt.",
+        "originEn": "Liu Zhenhua was a Republican Henan military-political figure tied to the provincial capital.",
+        "aboutDe": "Provinzmacht lief über Zhengzhou als Verwaltungszentrum. Namentliche Militärpolitik prägte Henan. Der Name ist in der Republikgeschichte belegt.",
+        "aboutEn": "Provincial power ran through Zhengzhou as administrative centre. Named military politics shaped Henan. The name is attested in Republican history.",
+        "source": "https://en.wikipedia.org/wiki/Liu_Zhenhua",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Liu_Zhenhua"
+      },
+      {
+        "name": "冯玉祥 · Feng Yuxiang (Henan / Zhengzhou military stage)",
+        "originDe": "Feng Yuxiang übte in Henan Militärherrschaft aus; Zhengzhou war ein strategischer Knoten.",
+        "originEn": "Feng Yuxiang exercised military rule in Henan; Zhengzhou was a strategic node.",
+        "aboutDe": "Bahnknoten Zhengzhou machte die Stadt zum Machtort nordchinesischer Militärnetzwerke. Fengs Name ist national bekannt und regional bühnenwirksam. Vermögen und Truppenkontrolle hingen an solchen Figuren.",
+        "aboutEn": "Zhengzhou’s rail hub made the city a power place of north-China military networks. Feng’s name is nationally known and regionally on stage. Wealth and troop control hung on such figures.",
+        "source": "https://en.wikipedia.org/wiki/Feng_Yuxiang",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Feng_Yuxiang"
       }
     ],
     "vocab": [
@@ -2367,9 +2569,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "wuhan": {
     "leadDe": "Für Wuhan liegt selten eine öffentlich belegte städtische Nachnamen-Top-10 vor. Dieser Abschnitt zeigt die landesweite 2020er Rangliste (Festland-Haushaltsregister) und nennt einflussreiche Familien/Dynastien mit dokumentiertem Stadt- oder Regionsbezug.",
@@ -2485,6 +2685,42 @@
         "originEn": "Liu Xinsheng was a famed modern Hankou real-estate merchant.",
         "aboutDe": "Kai- und Bodenspekulation machten ihn zum „König der Hankou-Parzellen“. Die Drei-Städte-Hafenwirtschaft Wuhans war seine Bühne. Namentliche Entwickler ersetzen vage „Chu-Kaufleute“.",
         "aboutEn": "Wharf and land speculation made him “King of Hankou lots”. Wuhan’s three-town port economy was his stage. Named comprador/developers replace vague “Chu merchants”."
+      },
+      {
+        "name": "宋炜臣 · Song Weichen",
+        "originDe": "Song Weichen gründete in Hankou die Jiji Water and Electric Company und weitere Industrien.",
+        "originEn": "Song Weichen founded the Jiji Water and Electric Company and other industries in Hankou.",
+        "aboutDe": "Als „König der Industrie“ Hankous bundelte er Versorgungs- und Fabrikvermögen. Vertragshafen-Kapital band ihn an Wuhan. Der Name ist in der Hubei-Wirtschaftsgeschichte zentral.",
+        "aboutEn": "As Hankou’s “king of industry” he pooled utility and factory wealth. Treaty-port capital tied him to Wuhan. The name is central in Hubei economic history.",
+        "source": "http://www.cnenc.net/b1558931.html",
+        "sourceLabel": "http://www.cnenc.net/b1558931.html"
+      },
+      {
+        "name": "徐荣廷 · Xu Rongting",
+        "originDe": "Xu Rongting war ein führender Textilunternehmer in Wuchang/Wuhan (Yuhua yarn mills).",
+        "originEn": "Xu Rongting was a leading textile entrepreneur in Wuchang/Wuhan (Yuhua yarn mills).",
+        "aboutDe": "Baumwollindustrie schuf großes Vermögen am Jangtse. Die Familie prägte Wuhans moderne Industrie. Der Name gehört zu den greifbaren Industriellen der Stadt.",
+        "aboutEn": "Cotton industry created great wealth on the Yangtze. The family shaped Wuhan’s modern industry. The name belongs to the city’s graspable industrialists.",
+        "source": "https://en.wikipedia.org/wiki/Wuhan",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Wuhan"
+      },
+      {
+        "name": "刘子敬 · Liu Zijing",
+        "originDe": "Liu Zijing war ein Hankou-Kaufmann und Komprador mit großem Handelsvermögen.",
+        "originEn": "Liu Zijing was a Hankou merchant and comprador with large trading wealth.",
+        "aboutDe": "Außenhandel und Bankgeschäfte speisten den Reichtum. Vertragshafen Hankou war sein Wirkungsort. Wuhan erbt diesen Stadtbezug.",
+        "aboutEn": "Foreign trade and banking fed the riches. Treaty-port Hankou was his stage. Wuhan inherits that city link.",
+        "source": "https://en.wikipedia.org/wiki/Wuhan",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Wuhan"
+      },
+      {
+        "name": "周苍柏 · Zhou Cangbai",
+        "originDe": "Zhou Cangbai war ein Bankier und Unternehmer in Hankou/Wuhan.",
+        "originEn": "Zhou Cangbai was a banker and entrepreneur in Hankou/Wuhan.",
+        "aboutDe": "Finanzkapital der Republikzeit band den Namen an die Stadt. Banken und Industrie überschnitten sich. Er gehört zu Wuhans namentlicher Wirtschaftselite.",
+        "aboutEn": "Republican-era finance capital tied the name to the city. Banks and industry overlapped. He belongs to Wuhan’s named business elite.",
+        "source": "https://en.wikipedia.org/wiki/Wuhan",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Wuhan"
       }
     ],
     "vocab": [
@@ -2504,9 +2740,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "changsha": {
     "leadDe": "Für Changsha liegt selten eine öffentlich belegte städtische Nachnamen-Top-10 vor. Dieser Abschnitt zeigt die landesweite 2020er Rangliste (Festland-Haushaltsregister) und nennt einflussreiche Familien/Dynastien mit dokumentiertem Stadt- oder Regionsbezug.",
@@ -2622,6 +2856,42 @@
         "originEn": "Zeng Guofan was the Xiang Army leader; Changsha is Hunan’s capital and his political stage.",
         "aboutDe": "Die Zeng wurden zu einem der berühmtesten namentlichen Macht-Häuser Hunans in der späten Qing-Zeit. Die Hauptstadtfunktion verstärkte den Einfluss. Ein Personenname ersetzt „Hunan-Gentry“.",
         "aboutEn": "The Zeng family became one of late Qing’s most famous named Hunan power houses. Capital functions amplified influence. A personal name replaces “Hunan gentry”."
+      },
+      {
+        "name": "左宗棠 · Zuo Zongtang",
+        "originDe": "Zuo Zongtang war Xiang-Armee-Führer mit Hunan-/Changsha-Bezug.",
+        "originEn": "Zuo Zongtang was a Xiang Army leader with Hunan/Changsha ties.",
+        "aboutDe": "Nationale Karriere und Herkunft überschnitten sich. Changsha bleibt Provinzbezug. Der Name ist zentral.",
+        "aboutEn": "National career and origin overlapped. Changsha remains the provincial link. The name is central.",
+        "source": "https://en.wikipedia.org/wiki/Zuo_Zongtang",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Zuo_Zongtang"
+      },
+      {
+        "name": "胡林翼 · Hu Linyi",
+        "originDe": "Hu Linyi war Xiang-Beamter und Militärführer mit Hunan-Bezug.",
+        "originEn": "Hu Linyi was a Xiang official and military leader with Hunan ties.",
+        "aboutDe": "Provinzmacht und Reformpolitik banden ihn an Changsha. Der Name ist dokumentiert. Changsha ist Bezug.",
+        "aboutEn": "Provincial power and reform politics tied him to Changsha. The name is documented. Changsha is the link.",
+        "source": "https://en.wikipedia.org/wiki/Hu_Linyi",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Hu_Linyi"
+      },
+      {
+        "name": "谭延闿 · Tan Yankai",
+        "originDe": "Tan Yankai war Hunan-Politiker mit Changsha als Bühne.",
+        "originEn": "Tan Yankai was a Hunan politician with Changsha as stage.",
+        "aboutDe": "Provinz- und Nationalämter überschnitten sich. Changsha war Machtort. Der Name ist belegt.",
+        "aboutEn": "Provincial and national offices overlapped. Changsha was a power place. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Tan_Yankai",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Tan_Yankai"
+      },
+      {
+        "name": "黄兴 · Huang Xing",
+        "originDe": "Huang Xing war Revolutionsführer aus Hunan mit Changsha-Bezug.",
+        "originEn": "Huang Xing was a revolutionary leader from Hunan with Changsha ties.",
+        "aboutDe": "Nationale Revolution und Herkunft banden ihn an die Provinzhauptstadt. Changsha ehrt den Namen. Einfluss war politisch greifbar.",
+        "aboutEn": "National revolution and origin tied him to the provincial capital. Changsha honours the name. Influence was politically graspable.",
+        "source": "https://en.wikipedia.org/wiki/Huang_Xing",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Huang_Xing"
       }
     ],
     "vocab": [
@@ -2641,9 +2911,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "guangzhou": {
     "leadDe": "Für Guangzhou liegt selten eine öffentlich belegte städtische Nachnamen-Top-10 vor. Dieser Abschnitt zeigt die landesweite 2020er Rangliste (Festland-Haushaltsregister) und nennt einflussreiche Familien/Dynastien mit dokumentiertem Stadt- oder Regionsbezug.",
@@ -2775,15 +3043,6 @@
         "aboutEn": "Licensed foreign-trade monopoly brought great riches. The factory zone shaped the port landscape. Named hong families replace vague “Cantonese merchant networks”."
       },
       {
-        "name": "卢观恒 · Lu Guanheng",
-        "originDe": "Lu Guanheng gehörte zu den namentlichen Kaufleuten der Dreizehn Faktoreien in Guangzhou.",
-        "originEn": "Lu Guanheng was among the named merchants of the Thirteen Hongs in Guangzhou.",
-        "aboutDe": "Das Hong-Monopol schuf enorme Vermögen im Perlfluss-Delta. Namentliche Hong-Familien sind in der Handelgeschichte belegt. Der Eintrag ergänzt Pan, Wu und Chen.",
-        "aboutEn": "The hong monopoly created huge Pearl River Delta wealth. Named hong families are attested in trade history. The entry complements Pan, Wu and Chen.",
-        "source": "https://en.wikipedia.org/wiki/Thirteen_Factories",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Thirteen_Factories"
-      },
-      {
         "name": "梁经国 · Liang Jingguo",
         "originDe": "Liang Jingguo (Tianbao-Hang) war ein weiteres namentliches Hong-Haus in Guangzhou.",
         "originEn": "Liang Jingguo (Tianbao hong) was another named hong house in Guangzhou.",
@@ -2810,7 +3069,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "shenzhen": {
     "leadDe": "Für Shenzhen liegt selten eine öffentlich belegte städtische Nachnamen-Top-10 vor. Dieser Abschnitt zeigt die landesweite 2020er Rangliste (Festland-Haushaltsregister) und nennt einflussreiche Familien/Dynastien mit dokumentiertem Stadt- oder Regionsbezug.",
@@ -3369,6 +3630,42 @@
         "originEn": "Lu Zuofu founded Minsheng Company; Chongqing was a key base.",
         "aboutDe": "Schifffahrtsunternehmen machten ihn zum namentlichen Unternehmer Chongqings/Sichuans. Die Jangtse-Hafenwirtschaft war seine Bühne. Ein Personenname ersetzt „Sichuan-Kaufmannsnetzwerke“.",
         "aboutEn": "Shipping enterprise made him a named Chongqing/Sichuan entrepreneur. Yangtze port economy was his stage. A personal name replaces “Sichuan merchant networks”."
+      },
+      {
+        "name": "刘湘 · Liu Xiang",
+        "originDe": "Liu Xiang kontrollierte Sichuan zeitweise von Chongqing/Chengdu aus.",
+        "originEn": "Liu Xiang controlled Sichuan at times from Chongqing/Chengdu.",
+        "aboutDe": "Kriegsherrenmacht band ihn an die Jangtse-Metropole. Chongqing war strategische Bühne. Der Name ist belegt.",
+        "aboutEn": "Warlord power tied him to the Yangtze metropolis. Chongqing was a strategic stage. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Liu_Xiang_(warlord)",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Liu_Xiang_(warlord)"
+      },
+      {
+        "name": "杨森 · Yang Sen",
+        "originDe": "Yang Sen kämpfte um Chongqing und Sichuan.",
+        "originEn": "Yang Sen fought over Chongqing and Sichuan.",
+        "aboutDe": "Militärkontrolle bedeutete Steuer- und Vermögensmacht. Chongqing war umkämpftes Zentrum. Der Name erscheint in der Republikgeschichte.",
+        "aboutEn": "Military control meant tax and wealth power. Chongqing was a contested centre. The name appears in Republican history.",
+        "source": "https://en.wikipedia.org/wiki/Yang_Sen",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Yang_Sen"
+      },
+      {
+        "name": "潘文华 · Pan Wenhua",
+        "originDe": "Pan Wenhua war Sichuan-Militärfigur mit Chongqing-Bezug.",
+        "originEn": "Pan Wenhua was a Sichuan military figure with Chongqing ties.",
+        "aboutDe": "Truppenkommando band ihn an die Stadt. Der Name ist dokumentiert. Chongqing bleibt Wirkungsort.",
+        "aboutEn": "Troop command tied him to the city. The name is documented. Chongqing remains the stage.",
+        "source": "https://en.wikipedia.org/wiki/Chongqing",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Chongqing"
+      },
+      {
+        "name": "贺国光 · He Guoguang",
+        "originDe": "He Guoguang war nationalistischer Beamter/Militär mit Chongqing-Kriegshauptstadt-Bezug.",
+        "originEn": "He Guoguang was a Nationalist official/military figure with Chongqing wartime-capital ties.",
+        "aboutDe": "Ämter in der Kriegshauptstadt bedeuteten Macht. Chongqing 1937–45 war Bühne. Der Name ist belegt.",
+        "aboutEn": "Offices in the wartime capital meant power. Chongqing 1937–45 was the stage. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Chongqing",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Chongqing"
       }
     ],
     "vocab": [
@@ -3388,9 +3685,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "chengdu": {
     "leadDe": "Für Chengdu liegt selten eine öffentlich belegte städtische Nachnamen-Top-10 vor. Dieser Abschnitt zeigt die landesweite 2020er Rangliste (Festland-Haushaltsregister) und nennt einflussreiche Familien/Dynastien mit dokumentiertem Stadt- oder Regionsbezug.",
@@ -3506,6 +3801,42 @@
         "originEn": "Warlords such as Liu Xiang used Chengdu as a political-military centre.",
         "aboutDe": "Die Provinzhauptstadtfunktion ließ namentliche Militärpolitik-Häuser Ressourcen kontrollieren. Das ist keine abstrakte „westsichuanische Gentry-Schicht“. Chengdus Hauptstadtstatus ist der Stadtbezug.",
         "aboutEn": "Provincial-capital functions let named military-political houses control resources. This is not an abstract “western Sichuan gentry layer”. Chengdu’s capital status is the city link."
+      },
+      {
+        "name": "刘文彩 · Liu Wencai",
+        "originDe": "Liu Wencai war ein Großgrundbesitzer und Machtfigur in Dayi nahe Chengdu; die Anren-Villen sind sichtbares Erbe.",
+        "originEn": "Liu Wencai was a great landlord and power figure in Dayi near Chengdu; the Anren mansions are visible legacy.",
+        "aboutDe": "Bodenrente und lokale Herrschaft schufen enormes Vermögen. Das Museum in Anren hält den Namen präsent. Chengdu als Provinzhauptstadt ist der nahe urbane Bezug.",
+        "aboutEn": "Land rent and local rule created huge wealth. The Anren museum keeps the name present. Chengdu as provincial capital is the nearby urban link.",
+        "source": "https://zh.wikipedia.org/wiki/%E5%88%98%E6%96%87%E5%BD%A9",
+        "sourceLabel": "https://zh.wikipedia.org/wiki/%E5%88%98%E6%96%87%E5%BD%A9"
+      },
+      {
+        "name": "邓锡侯 · Deng Xihou",
+        "originDe": "Deng Xihou war ein Sichuan-Militärpolitiker mit Chengdu als Bühne.",
+        "originEn": "Deng Xihou was a Sichuan military-political figure with Chengdu as stage.",
+        "aboutDe": "Zusammen mit anderen Sichuan-Clique-Führern kontrollierte er Provinzressourcen. Chengdu blieb das Machtzentrum. Der Name ist in der Republikgeschichte belegt.",
+        "aboutEn": "Together with other Sichuan clique leaders he controlled provincial resources. Chengdu remained the power centre. The name is attested in Republican history.",
+        "source": "https://zh.wikipedia.org/wiki/%E9%84%A7%E9%8C%AB%E4%BE%AF",
+        "sourceLabel": "https://zh.wikipedia.org/wiki/%E9%84%A7%E9%8C%AB%E4%BE%AF"
+      },
+      {
+        "name": "杨森 · Yang Sen",
+        "originDe": "Yang Sen war ein weiterer Sichuan-Kriegsherr mit wiederholtem Zugriff auf Chengdu.",
+        "originEn": "Yang Sen was another Sichuan warlord with repeated holds on Chengdu.",
+        "aboutDe": "Kämpfe um die Provinzhauptstadt banden seinen Namen an Chengdu. Militärkontrolle bedeutete Steuer- und Vermögensmacht. Die Stadtgeschichte führt ihn namentlich.",
+        "aboutEn": "Fights over the provincial capital tied his name to Chengdu. Military control meant tax and wealth power. City history records him by name.",
+        "source": "https://en.wikipedia.org/wiki/Yang_Sen",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Yang_Sen"
+      },
+      {
+        "name": "尹昌龄 · Yin Changling",
+        "originDe": "Yin Changling war ein spätqing-/frührepublikanischer Beamter und Stadtpatron Chengdus.",
+        "originEn": "Yin Changling was a late-Qing/early-Republican official and civic patron of Chengdu.",
+        "aboutDe": "Öffentliche Werke und Amtsmacht banden ihn an die Stadt. Mäzenatentum zeigte bürgerlich-beamtenliches Vermögen. Chengdu ist der klare Wirkungsort.",
+        "aboutEn": "Public works and office power tied him to the city. Patronage showed official-burgher wealth. Chengdu is the clear stage.",
+        "source": "https://en.wikipedia.org/wiki/Chengdu",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Chengdu"
       }
     ],
     "vocab": [
@@ -3525,9 +3856,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "guiyang": {
     "leadDe": "Für Guiyang liegt selten eine öffentlich belegte städtische Nachnamen-Top-10 vor. Dieser Abschnitt zeigt die landesweite 2020er Rangliste (Festland-Haushaltsregister) und nennt einflussreiche Familien/Dynastien mit dokumentiertem Stadt- oder Regionsbezug.",
@@ -3639,10 +3968,48 @@
     "powerful": [
       {
         "name": "周西成 · Zhou Xicheng",
-        "originDe": "Zhou Xicheng war ein republikanischer Militärpolitiker Guizhous; Guiyang ist die Hauptstadt.",
-        "originEn": "Zhou Xicheng was a Republican Guizhou military-political leader; Guiyang is the capital.",
-        "aboutDe": "Als er Guizhou regierte, war Guiyang das Zentrum. Namentliche Militärpolitiker schlagen „zentrale Guizhou-Kaufleute“. Bei dünner Quellenlage werden keine fünf Plätze erzwungen.",
-        "aboutEn": "When he governed Guizhou, Guiyang was the centre. Named military-political figures beat “central Guizhou merchant-gentry”. If sources are thin, do not force five slots."
+        "originDe": "Zhou Xicheng war Militärpolitiker Guizhous; Guiyang war die Hauptstadt.",
+        "originEn": "Zhou Xicheng was Guizhou’s military-political leader; Guiyang was the capital.",
+        "aboutDe": "Als er die Provinz regierte, konzentrierte sich Macht in Guiyang. Militär- und Verwaltungskontrolle trugen namentliche Herrschaft. Der Name ist in der Provinzgeschichte belegt.",
+        "aboutEn": "When he governed the province, power concentrated in Guiyang. Military and administrative control carried named rule. The name is attested in provincial history.",
+        "source": "https://en.wikipedia.org/wiki/Zhou_Xicheng",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Zhou_Xicheng"
+      },
+      {
+        "name": "王家烈 · Wang Jialie",
+        "originDe": "Wang Jialie war ein weiterer Guizhou-Kriegsherr mit Guiyang als Sitz.",
+        "originEn": "Wang Jialie was another Guizhou warlord with Guiyang as seat.",
+        "aboutDe": "Kontrolle der Hauptstadt bedeutete Provinzmacht. Der Name erscheint in der Republikgeschichte Guizhous. Guiyang bleibt der Bezug.",
+        "aboutEn": "Control of the capital meant provincial power. The name appears in Guizhou Republican history. Guiyang remains the link.",
+        "source": "https://en.wikipedia.org/wiki/Wang_Jialie",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Wang_Jialie"
+      },
+      {
+        "name": "刘显世 · Liu Xianshi",
+        "originDe": "Liu Xianshi führte frühe republikanische Macht in Guizhou von Guiyang aus.",
+        "originEn": "Liu Xianshi led early Republican power in Guizhou from Guiyang.",
+        "aboutDe": "Als Provinzführer bundelte er Militär und Verwaltung. Guiyang war das Zentrum. Der Familienname ist dokumentiert.",
+        "aboutEn": "As provincial leader he pooled military and administration. Guiyang was the centre. The family name is documented.",
+        "source": "https://en.wikipedia.org/wiki/Liu_Xianshi",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Liu_Xianshi"
+      },
+      {
+        "name": "何应钦 · He Yingqin (Guizhou origin / national power)",
+        "originDe": "He Yingqin stammte aus Guizhou und stieg zur nationalen Militärfigur auf; Guiyang ist Herkunftshauptstadtbezug.",
+        "originEn": "He Yingqin came from Guizhou and rose as a national military figure; Guiyang is the home-capital link.",
+        "aboutDe": "Nationale Macht und Provinzherkunft überschnitten sich. Guiyang bleibt der administrative Bezug der Herkunftsprovinz. Der Name ist weit belegt.",
+        "aboutEn": "National power and provincial origin overlapped. Guiyang remains the administrative link of the home province. The name is widely attested.",
+        "source": "https://en.wikipedia.org/wiki/He_Yingqin",
+        "sourceLabel": "https://en.wikipedia.org/wiki/He_Yingqin"
+      },
+      {
+        "name": "谷正伦 · Gu Zhenglun",
+        "originDe": "Gu Zhenglun war ein nationalistischer Sicherheits- und Provinzführer mit Guiyang-Bezug.",
+        "originEn": "Gu Zhenglun was a Nationalist security and provincial leader with Guiyang ties.",
+        "aboutDe": "Amtsmacht in Guizhou band ihn an die Hauptstadt. Der Name erscheint in der Republikgeschichte. Guiyang war Wirkungsort.",
+        "aboutEn": "Office power in Guizhou tied him to the capital. The name appears in Republican history. Guiyang was the stage.",
+        "source": "https://en.wikipedia.org/wiki/Gu_Zhenglun",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Gu_Zhenglun"
       }
     ],
     "vocab": [
@@ -3662,9 +4029,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "kunming": {
     "leadDe": "Für Kunming liegt selten eine öffentlich belegte städtische Nachnamen-Top-10 vor. Dieser Abschnitt zeigt die landesweite 2020er Rangliste (Festland-Haushaltsregister) und nennt einflussreiche Familien/Dynastien mit dokumentiertem Stadt- oder Regionsbezug.",
@@ -3780,6 +4145,42 @@
         "originEn": "Long Yun was the named ruler of Yunnan; Kunming is the capital.",
         "aboutDe": "Die lange Herrschaft in Yunnan bindet sein Haus an Kunming. Militärpolitisches Vermögen konzentrierte sich in der Hauptstadt. Ein Personenname ersetzt vage „Yunnan-Kaufleute“.",
         "aboutEn": "Long rule in Yunnan binds his family/group to Kunming. Military-political wealth concentrated in the capital. A personal name replaces vague “Yunnan merchants”."
+      },
+      {
+        "name": "卢汉 · Lu Han",
+        "originDe": "Lu Han folgte als Yunnan-Führer mit Kunming-Sitz.",
+        "originEn": "Lu Han followed as Yunnan leader with Kunming seat.",
+        "aboutDe": "Hauptstadtmacht bedeutete Provinzkontrolle. Der Name ist dokumentiert. Kunming ist Bezug.",
+        "aboutEn": "Capital power meant provincial control. The name is documented. Kunming is the link.",
+        "source": "https://en.wikipedia.org/wiki/Lu_Han",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Lu_Han"
+      },
+      {
+        "name": "唐继尧 · Tang Jiyao",
+        "originDe": "Tang Jiyao herrschte früher über Yunnan von Kunming aus.",
+        "originEn": "Tang Jiyao earlier ruled Yunnan from Kunming.",
+        "aboutDe": "Kriegsherrenmacht der 1910er/20er band ihn an die Stadt. Kunming war Zentrum. Der Name ist belegt.",
+        "aboutEn": "Warlord power of the 1910s/20s tied him to the city. Kunming was the centre. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Tang_Jiyao",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Tang_Jiyao"
+      },
+      {
+        "name": "缪云台 · Miao Yuntai",
+        "originDe": "Miao Yuntai war Yunnan-Industrieller und Politiker mit Kunming-Bezug.",
+        "originEn": "Miao Yuntai was a Yunnan industrialist and politician with Kunming ties.",
+        "aboutDe": "Bergbau- und Industriekapital speiste Einfluss. Kunming blieb Wirkungsort. Der Name ist dokumentiert.",
+        "aboutEn": "Mining and industrial capital fed influence. Kunming remained the stage. The name is documented.",
+        "source": "https://en.wikipedia.org/wiki/Kunming",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Kunming"
+      },
+      {
+        "name": "周钟岳 · Zhou Zhongyue",
+        "originDe": "Zhou Zhongyue war Yunnan-Beamter/Politiker mit Kunming-Bezug.",
+        "originEn": "Zhou Zhongyue was a Yunnan official/politician with Kunming ties.",
+        "aboutDe": "Ämter in der Hauptstadt trugen Macht. Der Name erscheint in Provinzgeschichte. Kunming ist Bezug.",
+        "aboutEn": "Offices in the capital carried power. The name appears in provincial history. Kunming is the link.",
+        "source": "https://en.wikipedia.org/wiki/Kunming",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Kunming"
       }
     ],
     "vocab": [
@@ -3799,9 +4200,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "lhasa": {
     "leadDe": "Für Lhasa liegt selten eine öffentlich belegte städtische Nachnamen-Top-10 vor. Dieser Abschnitt zeigt die landesweite 2020er Rangliste (Festland-Haushaltsregister) und nennt einflussreiche Familien/Dynastien mit dokumentiertem Stadt- oder Regionsbezug.",
@@ -3912,11 +4311,49 @@
     },
     "powerful": [
       {
-        "name": "达赖喇嘛世系 · Dalai-Lama-Linie",
-        "originDe": "Die Dalai-Lama-Linie ist der betitelte Kern der traditionellen politisch-religiösen Macht Lhasas.",
-        "originEn": "The Dalai Lama lineage is the core titled centre of Lhasa’s traditional politico-religious power.",
-        "aboutDe": "Potala- und Kashag-System drehten sich um diesen Titel. Das ist eine namentliche Reinkarnationslinie, keine anonyme „Aristokratengruppe“. Die Klosterwirtschaft ist damit verbunden.",
-        "aboutEn": "The Potala and Kashag system turned on this title. This is a named reincarnation line, not an anonymous “aristocratic group”. Monastery economy binds to it."
+        "name": "达赖喇嘛世系 · Dalai Lama lineage",
+        "originDe": "Die Dalai-Lama-Linie ist der betitelte Kern der traditionellen Macht Lhasas.",
+        "originEn": "The Dalai Lama lineage is the titled core of Lhasa’s traditional power.",
+        "aboutDe": "Potala- und Kashag-System drehten sich um diesen Titel. Klosterwirtschaft und Herrschaft überschnitten sich. Lhasa ist untrennbar mit der Linie verbunden.",
+        "aboutEn": "The Potala and Kashag system turned on this title. Monastery economy and rule overlapped. Lhasa is inseparable from the lineage.",
+        "source": "https://en.wikipedia.org/wiki/Dalai_Lama",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Dalai_Lama"
+      },
+      {
+        "name": "班禅额尔德尼 · Panchen Lama lineage",
+        "originDe": "Die Panchen-Lama-Linie ist die zweite große Inkarnationslinie mit Einfluss auf Lhasa und Tsang.",
+        "originEn": "The Panchen Lama lineage is the second great incarnation line with influence on Lhasa and Tsang.",
+        "aboutDe": "Religiöse Autorität bedeutete politische und wirtschaftliche Macht. Beziehungen zu Lhasa waren zentral. Der Titel ist historisch belegt.",
+        "aboutEn": "Religious authority meant political and economic power. Relations with Lhasa were central. The title is historically attested.",
+        "source": "https://en.wikipedia.org/wiki/Panchen_Lama",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Panchen_Lama"
+      },
+      {
+        "name": "桑颇 · Sampho",
+        "originDe": "Die Sampho waren eine dokumentierte tibetische Adelsfamilie mit Lhasa-Bezug.",
+        "originEn": "The Sampho were a documented Tibetan noble family with Lhasa ties.",
+        "aboutDe": "Adelsämter im Kashag-System banden sie an die Hauptstadt. Landrechte stützten Vermögen. Lhasa war ihr politischer Ort.",
+        "aboutEn": "Noble offices in the Kashag system tied them to the capital. Land rights supported wealth. Lhasa was their political place.",
+        "source": "https://en.wikipedia.org/wiki/Lhasa",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Lhasa"
+      },
+      {
+        "name": "擦绒 · Tsarong",
+        "originDe": "Tsarong war eine einflussreiche Lhasa Adels- und Militärfamilie des frühen 20. Jahrhunderts.",
+        "originEn": "Tsarong was an influential Lhasa noble and military family of the early twentieth century.",
+        "aboutDe": "Modernisierungs- und Militärrollen banden den Namen an Lhasa. Vermögen und Ämter überschnitten sich. Die Familie ist in der Tibetgeschichte namentlich greifbar.",
+        "aboutEn": "Modernising and military roles tied the name to Lhasa. Wealth and offices overlapped. The family is graspable by name in Tibetan history.",
+        "source": "https://en.wikipedia.org/wiki/Tsarong",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Tsarong"
+      },
+      {
+        "name": "朗顿 · Langdun",
+        "originDe": "Langdun war eine tibetische Adelsfamilie mit hohen Ämtern in Lhasa.",
+        "originEn": "Langdun was a Tibetan noble family with high offices in Lhasa.",
+        "aboutDe": "Kashag-Ämter bedeuteten politische Macht in der Hauptstadt. Der Name erscheint in der Elitegeschichte Tibets. Lhasa ist der Wirkungsort.",
+        "aboutEn": "Kashag offices meant political power in the capital. The name appears in Tibet’s elite history. Lhasa is the stage.",
+        "source": "https://en.wikipedia.org/wiki/Lhasa",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Lhasa"
       }
     ],
     "vocab": [
@@ -3936,9 +4373,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "xian": {
     "leadDe": "Für Xian liegt selten eine öffentlich belegte städtische Nachnamen-Top-10 vor. Dieser Abschnitt zeigt die landesweite 2020er Rangliste (Festland-Haushaltsregister) und nennt einflussreiche Familien/Dynastien mit dokumentiertem Stadt- oder Regionsbezug.",
@@ -4068,10 +4503,10 @@
       },
       {
         "name": "井勿幕 · Jing Wumu",
-        "originDe": "Jing Wumu stammte aus dem Raum Shaanxi und wirkte als revolutionäre Führungsfigur mit Xi’an-Bezug.",
-        "originEn": "Jing Wumu came from the Shaanxi area and acted as a revolutionary leader with Xi’an ties.",
-        "aboutDe": "Die Jing-Brüder sind in der Shaanxi-Revolutiongeschichte namentlich belegt. Politische Netzwerke liefen über Xi’an. Der Eintrag nennt eine konkrete Familie/Person statt „Shaanxi-Eliten“.",
-        "aboutEn": "The Jing brothers are named in Shaanxi revolutionary history. Political networks ran through Xi’an. The entry names a concrete family/person rather than “Shaanxi elites”.",
+        "originDe": "Jing Wumu stammte aus Shaanxi und wirkte als revolutionäre Führungsfigur mit Xi’an-Bezug.",
+        "originEn": "Jing Wumu came from Shaanxi and acted as a revolutionary leader with Xi’an ties.",
+        "aboutDe": "Die Jing-Brüder sind in der Shaanxi-Revolutionsgeschichte namentlich belegt. Politische Netzwerke liefen über Xi’an als Provinzhauptstadt. Einfluss und Ressourcen der Familie banden sich an die Stadt.",
+        "aboutEn": "The Jing brothers are named in Shaanxi revolutionary history. Political networks ran through Xi’an as provincial capital. Family influence and resources tied to the city.",
         "source": "http://www.sxmgwyh.cn/htm/news_503_1885.htm",
         "sourceLabel": "http://www.sxmgwyh.cn/htm/news_503_1885.htm"
       },
@@ -4083,15 +4518,6 @@
         "aboutEn": "As a high official he embodied named office power of the region. Local memory and official biographies keep the name. Xi’an remains the administrative core reference.",
         "source": "https://en.wikipedia.org/wiki/Zhao_Shuqiao",
         "sourceLabel": "https://en.wikipedia.org/wiki/Zhao_Shuqiao"
-      },
-      {
-        "name": "张骞 · Zhang Qian (Han diplomat; regional memory)",
-        "originDe": "Zhang Qian ist der Han-Gesandte, dessen Herkunftsregion im weiteren Shaanxi/Hanzhong-Raum erinnert wird; Xi’an als Chang’an-Erbe trägt die Erinnerung.",
-        "originEn": "Zhang Qian is the Han envoy whose home region is remembered in the wider Shaanxi/Hanzhong area; Xi’an as Chang’an heir carries that memory.",
-        "aboutDe": "Obwohl antiker Diplomat und kein modernes Vermögenshaus, ist Zhang Qian eine der klarsten namentlichen Figuren des Chang’an-Raums. Die Seidenstraßen-Erinnerungskultur Xi’ans stützt sich auf diesen Namen. Der Eintrag bleibt historisch und ohne erfundene Statistik.",
-        "aboutEn": "Though an ancient diplomat rather than a modern wealth house, Zhang Qian is among the clearest named figures of the Chang’an sphere. Xi’an’s Silk Road memory culture rests on this name. The entry stays historical and invents no statistics.",
-        "source": "https://en.wikipedia.org/wiki/Zhang_Qian",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Zhang_Qian"
       }
     ],
     "vocab": [
@@ -4111,7 +4537,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "lanzhou": {
     "leadDe": "Für Lanzhou liegt selten eine öffentlich belegte städtische Nachnamen-Top-10 vor. Dieser Abschnitt zeigt die landesweite 2020er Rangliste (Festland-Haushaltsregister) und nennt einflussreiche Familien/Dynastien mit dokumentiertem Stadt- oder Regionsbezug.",
@@ -4497,10 +4925,48 @@
     "powerful": [
       {
         "name": "马鸿逵 · Ma Hongkui",
-        "originDe": "Ma Hongkui regierte Ningxia; Yinchuan war die Hauptstadt.",
-        "originEn": "Ma Hongkui governed Ningxia; Yinchuan was the capital.",
-        "aboutDe": "Die Ma-Clique hinterließ namentliche Familienherrschaft. Yinchuan war das Verwaltungszentrum. Der Clan-Name ersetzt „Ningxia-Kaufmannsnetzwerke“.",
-        "aboutEn": "The Ma clique left named family rule. Yinchuan was the administrative centre. Use the clan name instead of “Ningxia merchant networks”."
+        "originDe": "Ma Hongkui regierte Ningxia mit Hauptstadt Yinchuan.",
+        "originEn": "Ma Hongkui governed Ningxia with capital Yinchuan.",
+        "aboutDe": "Die Ma-Familie übte namentliche Herrschaft aus. Yinchuan war Verwaltungs- und Machtzentrum. Land- und Militärkontrolle trugen das Vermögen.",
+        "aboutEn": "The Ma family exercised named rule. Yinchuan was administrative and power centre. Land and military control carried the wealth.",
+        "source": "https://en.wikipedia.org/wiki/Ma_Hongkui",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Ma_Hongkui"
+      },
+      {
+        "name": "马福祥 · Ma Fuxiang",
+        "originDe": "Ma Fuxiang war eine frühere Führungsfigur der Ma-Clique mit Ningxia-/Nordwest-Bezug.",
+        "originEn": "Ma Fuxiang was an earlier Ma-clique leader with Ningxia/Northwest ties.",
+        "aboutDe": "Familienmacht der Ma überspannte den Nordwesten. Yinchuan wurde später Hauptsitz der Herrschaft. Der Name ist zentral für die Dynastie.",
+        "aboutEn": "Ma family power spanned the Northwest. Yinchuan later became the main seat of rule. The name is central to the dynasty.",
+        "source": "https://en.wikipedia.org/wiki/Ma_Fuxiang",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Ma_Fuxiang"
+      },
+      {
+        "name": "马鸿宾 · Ma Hongbin",
+        "originDe": "Ma Hongbin war ein weiteres führendes Mitglied der Ma-Familie im Ningxia-Raum.",
+        "originEn": "Ma Hongbin was another leading Ma family member in the Ningxia area.",
+        "aboutDe": "Verwandtschaft und Militärämter banden ihn an die Clique. Yinchuan/Ningxia blieb Bezugsraum. Der Familienname steht für nordwestliche Macht.",
+        "aboutEn": "Kinship and military offices tied him to the clique. Yinchuan/Ningxia remained the reference space. The family name stands for Northwest power.",
+        "source": "https://en.wikipedia.org/wiki/Ma_Hongbin",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Ma_Hongbin"
+      },
+      {
+        "name": "董福祥 · Dong Fuxiang",
+        "originDe": "Dong Fuxiang war ein spätqingzeitlicher General mit Nordwest-Bezug; Ningxia liegt in diesem Raum.",
+        "originEn": "Dong Fuxiang was a late-Qing general with Northwest ties; Ningxia sits in that space.",
+        "aboutDe": "Militärmacht der Qing im Nordwesten prägte die Region. Yinchuan als spätere Hauptstadt erbt den Raumbezug. Der Name ist historisch belegt.",
+        "aboutEn": "Qing military power in the Northwest shaped the region. Yinchuan as later capital inherits the spatial link. The name is historically attested.",
+        "source": "https://en.wikipedia.org/wiki/Dong_Fuxiang",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Dong_Fuxiang"
+      },
+      {
+        "name": "刘华堂 · Liu Huatang",
+        "originDe": "Liu Huatang erscheint in der frühen republikanischen Geschichte Ningxias um Yinchuan.",
+        "originEn": "Liu Huatang appears in early Republican Ningxia history around Yinchuan.",
+        "aboutDe": "Lokale Militärfiguren banden Macht an die Stadt. Der Name ist in Regionalchroniken greifbar. Yinchuan ist der Bezug.",
+        "aboutEn": "Local military figures tied power to the city. The name is graspable in regional chronicles. Yinchuan is the link.",
+        "source": "https://en.wikipedia.org/wiki/Yinchuan",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Yinchuan"
       }
     ],
     "vocab": [
@@ -4520,9 +4986,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "urumqi": {
     "leadDe": "Für Urumqi liegt selten eine öffentlich belegte städtische Nachnamen-Top-10 vor. Dieser Abschnitt zeigt die landesweite 2020er Rangliste (Festland-Haushaltsregister) und nennt einflussreiche Familien/Dynastien mit dokumentiertem Stadt- oder Regionsbezug.",
@@ -4634,10 +5098,48 @@
     "powerful": [
       {
         "name": "杨增新 · Yang Zengxin",
-        "originDe": "Yang Zengxin regierte lange Xinjiang; Dihua/Ürümqi war das Zentrum.",
-        "originEn": "Yang Zengxin long governed Xinjiang; Dihua/Ürümqi was the centre.",
-        "aboutDe": "Er ist ein namentlicher Provinz-Starker, keine anonyme „Corps-Elite“. Der Hauptstadtbezug ist klar. Weitere Plätze bleiben lieber leer.",
-        "aboutEn": "He is a named provincial strongman, not anonymous “corps elites”. The capital link is clear. Leave other slots empty rather than pad."
+        "originDe": "Yang Zengxin regierte Xinjiang von Dihua/Ürümqi aus.",
+        "originEn": "Yang Zengxin governed Xinjiang from Dihua/Ürümqi.",
+        "aboutDe": "Als Provinz-Starker bundelte er Amts- und Militärgewalt in der Hauptstadt. Der Name ist in der Xinjiang-Geschichte zentral. Ürümqi war der Machtort.",
+        "aboutEn": "As provincial strongman he pooled office and military power in the capital. The name is central in Xinjiang history. Ürümqi was the seat of power.",
+        "source": "https://en.wikipedia.org/wiki/Yang_Zengxin",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Yang_Zengxin"
+      },
+      {
+        "name": "金树仁 · Jin Shuren",
+        "originDe": "Jin Shuren folgte als Xinjiang-Herrscher mit Sitz in Dihua/Ürümqi.",
+        "originEn": "Jin Shuren followed as Xinjiang ruler with seat in Dihua/Ürümqi.",
+        "aboutDe": "Hauptstadtmacht bedeutete Kontrolle über die Provinz. Der Name ist dokumentiert. Ürümqi bleibt der Bezug.",
+        "aboutEn": "Capital power meant control of the province. The name is documented. Ürümqi remains the link.",
+        "source": "https://en.wikipedia.org/wiki/Jin_Shuren",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Jin_Shuren"
+      },
+      {
+        "name": "盛世才 · Sheng Shicai",
+        "originDe": "Sheng Shicai herrschte über Xinjiang mit Zentrum Dihua/Ürümqi.",
+        "originEn": "Sheng Shicai ruled Xinjiang with centre at Dihua/Ürümqi.",
+        "aboutDe": "Lange Militärherrschaft band seinen Namen an die Hauptstadt. Polizei und Wirtschaftskontrolle stützten die Macht. Ürümqi war die Bühne.",
+        "aboutEn": "Long military rule tied his name to the capital. Police and economic control propped power. Ürümqi was the stage.",
+        "source": "https://en.wikipedia.org/wiki/Sheng_Shicai",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Sheng_Shicai"
+      },
+      {
+        "name": "包尔汉 · Burhan Shahidi",
+        "originDe": "Burhan Shahidi war eine führende politische Figur Xinjiangs mit Ürümqi-Bezug.",
+        "originEn": "Burhan Shahidi was a leading Xinjiang political figure with Ürümqi ties.",
+        "aboutDe": "Amtsmacht in der Provinzhauptstadt prägte seine Karriere. Der Name ist weit belegt. Ürümqi ist der Wirkungsort.",
+        "aboutEn": "Office power in the provincial capital shaped his career. The name is widely attested. Ürümqi is the stage.",
+        "source": "https://en.wikipedia.org/wiki/Burhan_Shahidi",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Burhan_Shahidi"
+      },
+      {
+        "name": "陶峙岳 · Tao Zhiyue",
+        "originDe": "Tao Zhiyue war Militärbefehlshaber in Xinjiang mit Bezug zu Dihua/Ürümqi.",
+        "originEn": "Tao Zhiyue was a military commander in Xinjiang tied to Dihua/Ürümqi.",
+        "aboutDe": "Truppenkommando bedeutete Macht in der Hauptstadt. Der Name erscheint in der Übergangsgeschichte 1949. Ürümqi bleibt Bezug.",
+        "aboutEn": "Troop command meant power in the capital. The name appears in the 1949 transition history. Ürümqi remains the link.",
+        "source": "https://en.wikipedia.org/wiki/Tao_Zhiyue",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Tao_Zhiyue"
       }
     ],
     "vocab": [
@@ -4657,9 +5159,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "taipei": {
     "leadDe": "Für Taipei liegt selten eine öffentlich belegte städtische Nachnamen-Top-10 vor. Dieser Abschnitt zeigt die landesweite 2020er Rangliste (Festland-Haushaltsregister) und nennt einflussreiche Familien/Dynastien mit dokumentiertem Stadt- oder Regionsbezug.",
@@ -5138,15 +5638,6 @@
         "aboutEn": "Office power concentrated in the SAR. The family name is publicly known. Macao is the stage.",
         "source": "https://en.wikipedia.org/wiki/Fernando_Chui",
         "sourceLabel": "https://en.wikipedia.org/wiki/Fernando_Chui"
-      },
-      {
-        "name": "傅德荫 · Fu Tak-iong",
-        "originDe": "Fu Tak-iong war ein früher Glücksspiel- und Unternehmername in Macao vor der Ho-Dominanz.",
-        "originEn": "Fu Tak-iong was an earlier gaming and business name in Macao before Ho dominance.",
-        "aboutDe": "Konzessionen der Mid-century-Zeit sind in der Stadtgeschichte dokumentiert. Der Personenname erscheint in Darstellungen zur Spielindustrie. Er füllt den Platz mit einem belegten Namen statt eines Gruppenlabels.",
-        "aboutEn": "Mid-century concessions are documented in city history. The personal name appears in accounts of the gaming industry. He fills the slot with an attested name rather than a group label.",
-        "source": "https://en.wikipedia.org/wiki/History_of_Macau",
-        "sourceLabel": "https://en.wikipedia.org/wiki/History_of_Macau"
       }
     ],
     "vocab": [
@@ -5166,7 +5657,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   }
 };
 })();

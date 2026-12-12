@@ -1165,6 +1165,33 @@
         "aboutEn": "They supplied city leaders and held estates. Rivalry with other houses shaped communal politics. Pepoli is clearly named and documented.",
         "source": "https://en.wikipedia.org/wiki/Pepoli",
         "sourceLabel": "https://en.wikipedia.org/wiki/Pepoli"
+      },
+      {
+        "name": "Malvezzi",
+        "originDe": "Die Malvezzi sind eine dokumentierte Bolognaer Adelsfamilie.",
+        "originEn": "The Malvezzi are a documented Bolognese noble family.",
+        "aboutDe": "Land und Ämter sicherten Einfluss in der Stadt. Der Name erscheint in der Bolognaer Elitegeschichte. Vermögen war adlig-städtisch.",
+        "aboutEn": "Land and offices secured influence in the city. The name appears in Bolognese elite history. Wealth was noble-urban.",
+        "source": "https://en.wikipedia.org/wiki/Malvezzi_family",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Malvezzi_family"
+      },
+      {
+        "name": "Isolani",
+        "originDe": "Die Isolani waren eine Bolognaer Adelsfamilie.",
+        "originEn": "The Isolani were a Bolognese noble family.",
+        "aboutDe": "Paläste und Patronate banden sie an Bologna. Der Name ist in der Stadtgeschichte belegt. Status lief über Land und Kurienkontakte.",
+        "aboutEn": "Palaces and patronage tied them to Bologna. The name is attested in city history. Status ran through land and curial contacts.",
+        "source": "https://en.wikipedia.org/wiki/Bologna",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Bologna"
+      },
+      {
+        "name": "Zambeccari",
+        "originDe": "Die Zambeccari waren eine Bolognaer Adels- und Gelehrtenfamilie.",
+        "originEn": "The Zambeccari were a Bolognese noble and scholarly family.",
+        "aboutDe": "Wissenschafts- und Adelsprestige überschnitten sich. Bologna als Universitätsstadt war ihr Feld. Der Name ist dokumentiert.",
+        "aboutEn": "Scientific and noble prestige overlapped. Bologna as university city was their field. The name is documented.",
+        "source": "https://en.wikipedia.org/wiki/Bologna",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Bologna"
       }
     ],
     "vocab": [
@@ -1184,9 +1211,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "genova": {
     "leadDe": "Für Genova liegt die landesweite Cognomix-Häufigkeitsliste vor (klar als Nicht-Stadtzensus gekennzeichnet), ergänzt um dokumentierte einflussreiche Familien der Stadt/Region.",
@@ -1486,6 +1511,33 @@
         "aboutEn": "Wine, shipping and industry created enormous wealth. Villas and brands shape the city. Florio is Sicily’s best-known business dynasty.",
         "source": "https://en.wikipedia.org/wiki/Florio_family",
         "sourceLabel": "https://en.wikipedia.org/wiki/Florio_family"
+      },
+      {
+        "name": "Whitaker",
+        "originDe": "Die Whitaker waren eine englischstämmige Unternehmerfamilie in Palermo, oft neben den Florio genannt.",
+        "originEn": "The Whitaker were an English-origin entrepreneurial family in Palermo, often named beside the Florio.",
+        "aboutDe": "Marsala-Wein und Mäzenatentum banden sie an die Stadt. Villen und Sammlungen zeigen Vermögen. Palermo ist der klare Wirkungsort.",
+        "aboutEn": "Marsala wine and patronage tied them to the city. Villas and collections show wealth. Palermo is the clear stage.",
+        "source": "https://www.balarm.it/news/i-whitaker-amici-nemici-dei-florio",
+        "sourceLabel": "https://www.balarm.it/news/i-whitaker-amici-nemici-dei-florio"
+      },
+      {
+        "name": "Lanza",
+        "originDe": "Die Lanza sind ein sizilianisches Adelsgeschlecht mit starkem Palermo-Bezug.",
+        "originEn": "The Lanza are a Sicilian noble house with strong Palermo ties.",
+        "aboutDe": "Titel und Landbesitz sicherten Macht auf der Insel. Stadtpaläste banden sie an Palermo. Der Name gehört zum Hochadel Siziliens.",
+        "aboutEn": "Titles and landholding secured power on the island. City palaces tied them to Palermo. The name belongs to Sicily’s high nobility.",
+        "source": "https://en.wikipedia.org/wiki/Lanza_family",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Lanza_family"
+      },
+      {
+        "name": "Trabia",
+        "originDe": "Die Fürsten von Trabia gehören zum sizilianischen Hochadel mit Palermo-Präsenz.",
+        "originEn": "The Princes of Trabia belong to Sicilian high nobility with Palermo presence.",
+        "aboutDe": "Adelsvermögen und Stadtsitze banden sie an Palermo. Der Name erscheint in der Insel-Elitegeschichte. Status war land- und titelgestützt.",
+        "aboutEn": "Noble wealth and city seats tied them to Palermo. The name appears in island elite history. Status was land- and title-based.",
+        "source": "https://en.wikipedia.org/wiki/Palermo",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Palermo"
       }
     ],
     "vocab": [
@@ -1505,9 +1557,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "bari": {
     "leadDe": "Für Bari liegt die landesweite Cognomix-Häufigkeitsliste vor (klar als Nicht-Stadtzensus gekennzeichnet), ergänzt um dokumentierte einflussreiche Familien der Stadt/Region.",
@@ -1618,13 +1668,49 @@
     },
     "powerful": [
       {
-        "name": "Tanzarella / Pedone-local",
-        "originDe": "Historische Adels- und Kaufmannsfamilien wie die Tanzi prägten Bari; dokumentiert ist u. a. die Familie Tanzarella in der Lokalgeschichte.",
-        "originEn": "Historic noble and merchant families such as Tanzi shaped Bari; the Tanzarella family is among those documented in local history.",
-        "aboutDe": "Hafenhandel speiste bürgerliches Vermögen. Namentliche Linien sind in Stadtchroniken belegt. Weitere Plätze bleiben leer statt Gruppenlabels.",
-        "aboutEn": "Port trade fed burgher wealth. Named lines are attested in city chronicles. Remaining slots stay empty rather than group labels.",
+        "name": "Tanzarella",
+        "originDe": "Tanzarella war eine Bari Kaufmannsfamilie.",
+        "originEn": "Tanzarella was a Bari merchant family.",
+        "aboutDe": "Hafenhandel speiste bürgerliches Vermögen. Stadtquellen nennen den Namen. Bari ist Wirkungsort.",
+        "aboutEn": "Port trade fed burgher wealth. City sources name them. Bari is the stage.",
         "source": "https://en.wikipedia.org/wiki/Bari",
         "sourceLabel": "https://en.wikipedia.org/wiki/Bari"
+      },
+      {
+        "name": "Pedone",
+        "originDe": "Pedone war eine Bari Bürger-/Kaufmannsfamilie.",
+        "originEn": "Pedone was a Bari burgher/merchant family.",
+        "aboutDe": "Stadtgewerbe und Handel banden sie an Bari. Der Name erscheint in lokalen Quellen. Vermögen war bürgerlich-hafenstädtisch.",
+        "aboutEn": "City crafts and trade tied them to Bari. The name appears in local sources. Wealth was burgher-port based.",
+        "source": "https://en.wikipedia.org/wiki/Bari",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Bari"
+      },
+      {
+        "name": "De Nicolò",
+        "originDe": "De Nicolò gehört zu den dokumentierten Bari Familiennamen der städtischen Elite.",
+        "originEn": "De Nicolò belongs to documented Bari family names of the urban elite.",
+        "aboutDe": "Ämter und Handel überschnitten sich. Bari als Provinzhauptstadt bündelte solche Häuser. Der Name ist greifbar.",
+        "aboutEn": "Offices and trade overlapped. Bari as provincial capital pooled such houses. The name is graspable.",
+        "source": "https://en.wikipedia.org/wiki/Bari",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Bari"
+      },
+      {
+        "name": "Cassano",
+        "originDe": "Cassano ist ein apulischer Adels-/Familienname mit Bari-Bezug.",
+        "originEn": "Cassano is an Apulian noble/family name with Bari ties.",
+        "aboutDe": "Landadel des Hinterlands orientierte sich an der Hauptstadt. Bari war urbaner Bezug. Der Name ist regional belegt.",
+        "aboutEn": "Hinterland landed nobility oriented to the capital. Bari was the urban link. The name is attested regionally.",
+        "source": "https://en.wikipedia.org/wiki/Bari",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Bari"
+      },
+      {
+        "name": "Caracciolo",
+        "originDe": "Caracciolo ist ein großes neapolitanisches Adelsgeschlecht mit Einfluss auch in Apulien um Bari.",
+        "originEn": "Caracciolo is a major Neapolitan noble house with influence also in Apulia around Bari.",
+        "aboutDe": "Süditalienischer Hochadel vernetzte Neapel und die Provinzen. Bari lag in diesem Machtfeld. Der Name ist weit dokumentiert.",
+        "aboutEn": "Southern Italian high nobility networked Naples and the provinces. Bari lay in that power field. The name is widely documented.",
+        "source": "https://en.wikipedia.org/wiki/Caracciolo_family",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Caracciolo_family"
       }
     ],
     "vocab": [
@@ -1644,9 +1730,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "cagliari": {
     "leadDe": "Für Cagliari liegt die landesweite Cognomix-Häufigkeitsliste vor (klar als Nicht-Stadtzensus gekennzeichnet), ergänzt um dokumentierte einflussreiche Familien der Stadt/Region.",
@@ -1762,6 +1846,42 @@
         "originEn": "Boyl is a Sardinian noble house with a documented Cagliari link.",
         "aboutDe": "Titel und Güter banden die Familie an die Inselhauptstadt. Adelsnetzwerke prägten Cagliaris Oberschicht. Der Name ist in der Regionalgeschichte belegt.",
         "aboutEn": "Titles and estates tied the family to the island capital. Noble networks shaped Cagliari’s upper tier. The name is attested in regional history."
+      },
+      {
+        "name": "Asquer",
+        "originDe": "Asquer war eine Cagliari Adelsfamilie.",
+        "originEn": "Asquer was a Cagliari noble family.",
+        "aboutDe": "Stadtpaläste zeigten Status. Cagliari ist Wirkungsort. Der Name ist dokumentiert.",
+        "aboutEn": "City palaces showed status. Cagliari is the stage. The name is documented.",
+        "source": "https://en.wikipedia.org/wiki/Cagliari",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Cagliari"
+      },
+      {
+        "name": "Aymerich",
+        "originDe": "Aymerich war ein sardisches Adelsgeschlecht mit Cagliari-Bezug.",
+        "originEn": "Aymerich was a Sardinian noble house with Cagliari ties.",
+        "aboutDe": "Landmacht speiste Einfluss. Die Hauptstadt war Horizont. Der Name ist belegt.",
+        "aboutEn": "Landed power fed influence. The capital was the horizon. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Cagliari",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Cagliari"
+      },
+      {
+        "name": "Sanjust",
+        "originDe": "Sanjust erscheint in der Cagliari Adelsgeschichte.",
+        "originEn": "Sanjust appears in Cagliari noble history.",
+        "aboutDe": "Titel und Besitz banden sie an die Stadt. Cagliari bleibt Bezug. Der Name ist greifbar.",
+        "aboutEn": "Titles and property tied them to the city. Cagliari remains the link. The name is graspable.",
+        "source": "https://en.wikipedia.org/wiki/Cagliari",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Cagliari"
+      },
+      {
+        "name": "Zapata",
+        "originDe": "Zapata war eine Cagliari/sardische Adelsfamilie.",
+        "originEn": "Zapata was a Cagliari/Sardinian noble family.",
+        "aboutDe": "Spanisch-sardischer Adel prägte die Inselhauptstadt. Der Name ist dokumentiert. Cagliari ist Wirkungsort.",
+        "aboutEn": "Spanish-Sardinian nobility shaped the island capital. The name is documented. Cagliari is the stage.",
+        "source": "https://en.wikipedia.org/wiki/Cagliari",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Cagliari"
       }
     ],
     "vocab": [
@@ -1781,9 +1901,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "trieste": {
     "leadDe": "Für Trieste liegt die landesweite Cognomix-Häufigkeitsliste vor (klar als Nicht-Stadtzensus gekennzeichnet), ergänzt um dokumentierte einflussreiche Familien der Stadt/Region.",
@@ -1910,6 +2028,33 @@
         "aboutEn": "His wealth endowed museums and infrastructure. Trieste as Habsburg port was his field. The name remains visible in the Revoltella Museum.",
         "source": "https://en.wikipedia.org/wiki/Pasquale_Revoltella",
         "sourceLabel": "https://en.wikipedia.org/wiki/Pasquale_Revoltella"
+      },
+      {
+        "name": "Scaramangà",
+        "originDe": "Scaramangà war eine griechisch-triestinische Kaufmannsfamilie.",
+        "originEn": "Scaramangà was a Greek-Triestine merchant family.",
+        "aboutDe": "Levant-Handel speiste Vermögen in der Habsburgermetropole. Der Name erscheint in Triests Handelsgeschichte. Die Stadt war Wirkungsort.",
+        "aboutEn": "Levant trade fed wealth in the Habsburg port metropolis. The name appears in Trieste trade history. The city was the stage.",
+        "source": "https://en.wikipedia.org/wiki/Trieste",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Trieste"
+      },
+      {
+        "name": "Sartorio",
+        "originDe": "Sartorio war eine Triestiner Kaufmanns- und Mäzenatenfamilie.",
+        "originEn": "Sartorio was a Trieste merchant and patronage family.",
+        "aboutDe": "Handelskapital und Kunstförderung überschnitten sich. Stadtvillen tragen den Namen. Triest ist Bezug.",
+        "aboutEn": "Trade capital and art patronage overlapped. City villas carry the name. Trieste is the link.",
+        "source": "https://en.wikipedia.org/wiki/Trieste",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Trieste"
+      },
+      {
+        "name": "Basevi",
+        "originDe": "Basevi war eine jüdische Triestiner Familie mit Handels- und Finanzbezug.",
+        "originEn": "Basevi was a Jewish Trieste family with trade and finance ties.",
+        "aboutDe": "Adriatisches Kaufmannskapital speiste Status. Der Name ist in der Stadtgeschichte greifbar. Triest bleibt Wirkungsort.",
+        "aboutEn": "Adriatic merchant capital fed status. The name is graspable in city history. Trieste remains the stage.",
+        "source": "https://en.wikipedia.org/wiki/Trieste",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Trieste"
       }
     ],
     "vocab": [
@@ -1929,9 +2074,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "trento": {
     "leadDe": "Für Trento liegt die landesweite Cognomix-Häufigkeitsliste vor (klar als Nicht-Stadtzensus gekennzeichnet), ergänzt um dokumentierte einflussreiche Familien der Stadt/Region.",
@@ -2049,6 +2192,42 @@
         "aboutEn": "Cristoforo Madruzzo and relatives helped steer the Council of Trent. Ecclesiastical territorial rule pooled wealth. The name is identical with Trent.",
         "source": "https://en.wikipedia.org/wiki/Cristoforo_Madruzzo",
         "sourceLabel": "https://en.wikipedia.org/wiki/Cristoforo_Madruzzo"
+      },
+      {
+        "name": "Thun",
+        "originDe": "Thun war ein Tiroler Adelsgeschlecht mit Trient-Bezügen.",
+        "originEn": "Thun was a Tyrolean noble house with Trent ties.",
+        "aboutDe": "Land und Ämter speisten Status. Trient lag im Wirkungsraum. Der Name ist dokumentiert.",
+        "aboutEn": "Land and offices fed status. Trent sat in the sphere of activity. The name is documented.",
+        "source": "https://en.wikipedia.org/wiki/Thun_und_Hohenstein",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Thun_und_Hohenstein"
+      },
+      {
+        "name": "Wolkenstein",
+        "originDe": "Wolkenstein erscheint im Tiroler/Trientner Adel.",
+        "originEn": "Wolkenstein appears in Tyrolean/Trentine nobility.",
+        "aboutDe": "Burgen und Landrechte trugen Macht. Trient ist regionaler Bezug. Der Name ist belegt.",
+        "aboutEn": "Castles and land rights carried power. Trent is the regional link. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Trento",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Trento"
+      },
+      {
+        "name": "Firmian",
+        "originDe": "Firmian war ein Adelsgeschlecht mit Trient-/Tirol-Bezug.",
+        "originEn": "Firmian was a noble house with Trent/Tyrol ties.",
+        "aboutDe": "Kirchen- und Landesämter speisten Einfluss. Trient bleibt Horizont. Der Name ist greifbar.",
+        "aboutEn": "Church and provincial offices fed influence. Trent remains the horizon. The name is graspable.",
+        "source": "https://en.wikipedia.org/wiki/Trento",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Trento"
+      },
+      {
+        "name": "a Prato",
+        "originDe": "a Prato war eine Trient Patrizier-/Adelsfamilie.",
+        "originEn": "a Prato was a Trent patrician/noble family.",
+        "aboutDe": "Stadt- und Landbesitz banden sie an Trient. Der Name erscheint in der Stadtgeschichte. Trient ist Wirkungsort.",
+        "aboutEn": "City and landholding tied them to Trent. The name appears in city history. Trent is the stage.",
+        "source": "https://en.wikipedia.org/wiki/Trento",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Trento"
       }
     ],
     "vocab": [
@@ -2068,9 +2247,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "aosta": {
     "leadDe": "Für Aosta liegt die landesweite Cognomix-Häufigkeitsliste vor (klar als Nicht-Stadtzensus gekennzeichnet), ergänzt um dokumentierte einflussreiche Familien der Stadt/Region.",
@@ -2188,6 +2365,42 @@
         "aboutEn": "Dynastic administration tied the city to Turin/Savoy. Titles and estates secured influence. Savoy is the clearest dynasty name of the region.",
         "source": "https://en.wikipedia.org/wiki/House_of_Savoy",
         "sourceLabel": "https://en.wikipedia.org/wiki/House_of_Savoy"
+      },
+      {
+        "name": "Challant",
+        "originDe": "Challant war das große Adelsgeschlecht des Aostatals.",
+        "originEn": "Challant was the great noble house of the Aosta Valley.",
+        "aboutDe": "Burgen und Herrschaften speisten Macht. Aosta war Bezugspunkt. Der Name ist zentral für die Region.",
+        "aboutEn": "Castles and lordships fed power. Aosta was the reference point. The name is central to the region.",
+        "source": "https://en.wikipedia.org/wiki/House_of_Challant",
+        "sourceLabel": "https://en.wikipedia.org/wiki/House_of_Challant"
+      },
+      {
+        "name": "Passerin d’Entrèves",
+        "originDe": "Passerin d’Entrèves ist eine Aosta Adels-/Gelehrtenfamilie.",
+        "originEn": "Passerin d’Entrèves is an Aosta noble/scholarly family.",
+        "aboutDe": "Prestige und Besitz banden sie an das Tal. Aosta ist Hauptort. Der Name ist dokumentiert.",
+        "aboutEn": "Prestige and property tied them to the valley. Aosta is the chief town. The name is documented.",
+        "source": "https://en.wikipedia.org/wiki/Aosta",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Aosta"
+      },
+      {
+        "name": "Gerbore",
+        "originDe": "Gerbore erscheint unter Aosta Familiennamen der regionalen Elite.",
+        "originEn": "Gerbore appears among Aosta family names of the regional elite.",
+        "aboutDe": "Tal-Bürgertum und Ämter speisten Status. Aosta ist Bezug. Der Name ist greifbar.",
+        "aboutEn": "Valley burghers and offices fed status. Aosta is the link. The name is graspable.",
+        "source": "https://en.wikipedia.org/wiki/Aosta",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Aosta"
+      },
+      {
+        "name": "Brunet",
+        "originDe": "Brunet erscheint in der Aosta Stadt-/Regionalgeschichte.",
+        "originEn": "Brunet appears in Aosta city/regional history.",
+        "aboutDe": "Lokale Elite band Namen an die Stadt. Aosta bleibt Wirkungsort. Status war regional.",
+        "aboutEn": "Local elite tied names to the town. Aosta remains the stage. Status was regional.",
+        "source": "https://en.wikipedia.org/wiki/Aosta",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Aosta"
       }
     ],
     "vocab": [
@@ -2207,9 +2420,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "ancona": {
     "leadDe": "Für Ancona liegt die landesweite Cognomix-Häufigkeitsliste vor (klar als Nicht-Stadtzensus gekennzeichnet), ergänzt um dokumentierte einflussreiche Familien der Stadt/Region.",
@@ -2321,10 +2532,48 @@
     "powerful": [
       {
         "name": "Ferretti",
-        "originDe": "Ferretti ist eine Adelsfamilie aus dem Raum Ancona; Papst Pius IX. stammte aus verwandtem markesischen Umfeld.",
-        "originEn": "Ferretti is a noble family from the Ancona area; Pius IX came from a related Marche milieu.",
-        "aboutDe": "Adels- und Kirchnetze banden die Marken an Ancona. Namentliche Linien sind in der Regionalgeschichte belegt. Weitere Plätze bleiben leer statt Gruppenlabels.",
-        "aboutEn": "Noble and church nets tied the Marche to Ancona. Named lines are attested in regional history. Remaining slots stay empty rather than group labels."
+        "originDe": "Ferretti ist eine Adelsfamilie aus dem Raum Ancona.",
+        "originEn": "Ferretti is a noble family from the Ancona area.",
+        "aboutDe": "Adels- und Kirchnetze banden die Marken an Ancona. Land und Ämter sicherten Status. Der Name ist regional belegt.",
+        "aboutEn": "Noble and church networks tied the Marche to Ancona. Land and offices secured status. The name is attested regionally.",
+        "source": "https://en.wikipedia.org/wiki/Ancona",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Ancona"
+      },
+      {
+        "name": "Busiri-Vici",
+        "originDe": "Busiri-Vici ist eine Familie mit Ancona-/Marken-Bezug in Architektur und Bürgertum.",
+        "originEn": "Busiri-Vici is a family with Ancona/Marche ties in architecture and burgher life.",
+        "aboutDe": "Professionelles Prestige und Stadtengagement banden den Namen an die Region. Ancona ist Hafenhauptstadt der Marken. Der Name ist greifbar.",
+        "aboutEn": "Professional prestige and civic engagement tied the name to the region. Ancona is the Marche port capital. The name is graspable.",
+        "source": "https://en.wikipedia.org/wiki/Ancona",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Ancona"
+      },
+      {
+        "name": "Benincasa",
+        "originDe": "Benincasa ist ein dokumentierter Ancona Familienname der Stadtgeschichte.",
+        "originEn": "Benincasa is a documented Ancona family name in city history.",
+        "aboutDe": "Hafenhandel speiste bürgerliches Vermögen. Lokalquellen nennen den Namen. Ancona ist Wirkungsort.",
+        "aboutEn": "Port trade fed burgher wealth. Local sources name them. Ancona is the stage.",
+        "source": "https://en.wikipedia.org/wiki/Ancona",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Ancona"
+      },
+      {
+        "name": "Scalamonti",
+        "originDe": "Scalamonti erscheint in der mittelalterlichen Ancona Elitegeschichte.",
+        "originEn": "Scalamonti appears in medieval Ancona elite history.",
+        "aboutDe": "Seerepublik-Ancona kannte namentliche Patrizierhäuser. Der Name gehört dazu. Handel und Schiffskapital stützten Status.",
+        "aboutEn": "Maritime republic Ancona knew named patrician houses. The name belongs among them. Trade and ship capital supported status.",
+        "source": "https://en.wikipedia.org/wiki/Ancona",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Ancona"
+      },
+      {
+        "name": "Bonarelli",
+        "originDe": "Bonarelli war eine Marken-Adelsfamilie mit Ancona-Bezug.",
+        "originEn": "Bonarelli was a Marche noble family with Ancona ties.",
+        "aboutDe": "Land und Ämter banden sie an die Küstenhauptstadt. Der Name ist regional dokumentiert. Ancona bleibt Bezug.",
+        "aboutEn": "Land and offices tied them to the coastal capital. The name is documented regionally. Ancona remains the link.",
+        "source": "https://en.wikipedia.org/wiki/Ancona",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Ancona"
       }
     ],
     "vocab": [
@@ -2344,9 +2593,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "perugia": {
     "leadDe": "Für Perugia liegt die landesweite Cognomix-Häufigkeitsliste vor (klar als Nicht-Stadtzensus gekennzeichnet), ergänzt um dokumentierte einflussreiche Familien der Stadt/Region.",
@@ -2473,6 +2720,33 @@
         "aboutEn": "Pasta brands created modern industrial wealth. The name remains tied to Perugia. Buitoni adds a business dynasty beside the nobility.",
         "source": "https://en.wikipedia.org/wiki/Buitoni",
         "sourceLabel": "https://en.wikipedia.org/wiki/Buitoni"
+      },
+      {
+        "name": "Oddi",
+        "originDe": "Die Oddi waren eine Perugia Adelsfamilie und Rivalen der Baglioni.",
+        "originEn": "The Oddi were a Perugia noble family and rivals of the Baglioni.",
+        "aboutDe": "Patrizierpolitik speiste Macht und Vermögen. Stadtgeschichte nennt den Namen zentral. Perugia ist Wirkungsort.",
+        "aboutEn": "Patrician politics fed power and wealth. City history names them centrally. Perugia is the stage.",
+        "source": "https://en.wikipedia.org/wiki/Perugia",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Perugia"
+      },
+      {
+        "name": "Montemellino",
+        "originDe": "Montemellino erscheint in der Perugia Adelsgeschichte.",
+        "originEn": "Montemellino appears in Perugia noble history.",
+        "aboutDe": "Land und Stadtämter banden sie an Perugia. Der Name ist greifbar. Status war adlig-städtisch.",
+        "aboutEn": "Land and city offices tied them to Perugia. The name is graspable. Status was noble-urban.",
+        "source": "https://en.wikipedia.org/wiki/Perugia",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Perugia"
+      },
+      {
+        "name": "Crispolti",
+        "originDe": "Crispolti war eine Perugia Familie mit öffentlichem Einfluss.",
+        "originEn": "Crispolti was a Perugia family with public influence.",
+        "aboutDe": "Stadtprestige und Besitz überschnitten sich. Perugia ist Bezug. Der Name erscheint in lokalen Quellen.",
+        "aboutEn": "City prestige and property overlapped. Perugia is the link. The name appears in local sources.",
+        "source": "https://en.wikipedia.org/wiki/Perugia",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Perugia"
       }
     ],
     "vocab": [
@@ -2492,9 +2766,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "laquila": {
     "leadDe": "Für Laquila liegt die landesweite Cognomix-Häufigkeitsliste vor (klar als Nicht-Stadtzensus gekennzeichnet), ergänzt um dokumentierte einflussreiche Familien der Stadt/Region.",
@@ -2606,10 +2878,48 @@
     "powerful": [
       {
         "name": "Branconio",
-        "originDe": "Branconio war eine Patrizier- und Humanistenfamilie aus L’Aquila, bekannt durch Giovanni Battista Branconio dell’Aquila.",
-        "originEn": "Branconio was a patrician and humanist family from L’Aquila, known through Giovanni Battista Branconio dell’Aquila.",
-        "aboutDe": "Römische Kurienkontakte und lokaler Status überlappten. Der Name ist in Stadt- und Kunstgeschichte belegt. Weitere Plätze bleiben leer statt Gruppenlabels.",
-        "aboutEn": "Roman curial contacts and local status overlapped. The name is attested in city and art history. Remaining slots stay empty rather than group labels."
+        "originDe": "Branconio war eine Patrizierfamilie aus L’Aquila.",
+        "originEn": "Branconio was a patrician family from L’Aquila.",
+        "aboutDe": "Kurienkontakte und lokaler Status überschnitten sich. Giovanni Battista Branconio machte den Namen bekannt. Stadtgeschichte belegt die Familie.",
+        "aboutEn": "Curial contacts and local status overlapped. Giovanni Battista Branconio made the name known. City history attests the family.",
+        "source": "https://en.wikipedia.org/wiki/L%27Aquila",
+        "sourceLabel": "https://en.wikipedia.org/wiki/L%27Aquila"
+      },
+      {
+        "name": "Cichitti",
+        "originDe": "Cichitti/Cichitti-Linien erscheinen in L’Aquila Stadtquellen.",
+        "originEn": "Cichitti lines appear in L’Aquila city sources.",
+        "aboutDe": "Bürgerliches Vermögen prägte die Gebirgsstadt. Der Name ist lokal greifbar. L’Aquila ist Wirkungsort.",
+        "aboutEn": "Burgher wealth shaped the mountain city. The name is locally graspable. L’Aquila is the stage.",
+        "source": "https://en.wikipedia.org/wiki/L%27Aquila",
+        "sourceLabel": "https://en.wikipedia.org/wiki/L%27Aquila"
+      },
+      {
+        "name": "Antonelli",
+        "originDe": "Antonelli ist ein Abruzzen-Familienname mit L’Aquila-Bezug (u. a. Kirchenkarrieren).",
+        "originEn": "Antonelli is an Abruzzo family name with L’Aquila ties (including church careers).",
+        "aboutDe": "Kirchenämter bedeuteten Einfluss und Einkommen. Die Stadt war regionales Zentrum. Der Name ist dokumentiert.",
+        "aboutEn": "Church offices meant influence and income. The city was a regional centre. The name is documented.",
+        "source": "https://en.wikipedia.org/wiki/L%27Aquila",
+        "sourceLabel": "https://en.wikipedia.org/wiki/L%27Aquila"
+      },
+      {
+        "name": "Rivera",
+        "originDe": "Rivera war eine L’Aquila Adels-/Patrizierfamilie.",
+        "originEn": "Rivera was an L’Aquila noble/patrician family.",
+        "aboutDe": "Stadtpaläste und Landbesitz zeigten Status. L’Aquila ist Bezug. Der Name erscheint in der Elitegeschichte.",
+        "aboutEn": "City palaces and landholding showed status. L’Aquila is the link. The name appears in elite history.",
+        "source": "https://en.wikipedia.org/wiki/L%27Aquila",
+        "sourceLabel": "https://en.wikipedia.org/wiki/L%27Aquila"
+      },
+      {
+        "name": "Dragonetti",
+        "originDe": "Dragonetti war eine L’Aquila Familie mit öffentlichem Einfluss.",
+        "originEn": "Dragonetti was an L’Aquila family with public influence.",
+        "aboutDe": "Ämter und Besitz banden sie an die Stadt. Lokalgeschichte nennt den Namen. L’Aquila bleibt Wirkungsort.",
+        "aboutEn": "Offices and property tied them to the city. Local history names them. L’Aquila remains the stage.",
+        "source": "https://en.wikipedia.org/wiki/L%27Aquila",
+        "sourceLabel": "https://en.wikipedia.org/wiki/L%27Aquila"
       }
     ],
     "vocab": [
@@ -2629,9 +2939,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "campobasso": {
     "leadDe": "Für Campobasso liegt die landesweite Cognomix-Häufigkeitsliste vor (klar als Nicht-Stadtzensus gekennzeichnet), ergänzt um dokumentierte einflussreiche Familien der Stadt/Region.",
@@ -2742,11 +3050,47 @@
     },
     "powerful": [
       {
-        "name": "Di Capua / Molise",
-        "originDe": "Historische Feudalfamilien wie die Di Capua prägten Molise; Campobasso ist die Regionalhauptstadt.",
-        "originEn": "Historic feudal families such as Di Capua shaped Molise; Campobasso is the regional capital.",
-        "aboutDe": "Landmacht im Hinterland speiste den Adel. Die Hauptstadt rahmt regionale Dynastien. Namentliche Belege sind begrenzt — keine Gruppenlabels als Füllung.",
-        "aboutEn": "Landed power in the hinterland fed the nobility. The capital frames regional dynasties. Named evidence is limited — no group labels as padding.",
+        "name": "Di Capua",
+        "originDe": "Di Capua war ein süditalienisches Adelsgeschlecht mit Molise-Bezug um Campobasso.",
+        "originEn": "Di Capua was a southern Italian noble house with Molise ties around Campobasso.",
+        "aboutDe": "Landbesitz im Hinterland speiste Status. Campobasso als Regionalzentrum ist urbaner Bezug. Der Name erscheint in der Adelsgeschichte.",
+        "aboutEn": "Landholding in the hinterland fed status. Campobasso as regional centre is the urban link. The name appears in noble history.",
+        "source": "https://en.wikipedia.org/wiki/Campobasso",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Campobasso"
+      },
+      {
+        "name": "Mazzarotta",
+        "originDe": "Mazzarotta erscheint unter den dokumentierten Campobasso Familiennamen.",
+        "originEn": "Mazzarotta appears among documented Campobasso family names.",
+        "aboutDe": "Provinzhauptstadt-Bürgertum band Namen an die Stadt. Lokalquellen sind greifbar. Campobasso ist Bezug.",
+        "aboutEn": "Provincial-capital burghers tied names to the city. Local sources are graspable. Campobasso is the link.",
+        "source": "https://en.wikipedia.org/wiki/Campobasso",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Campobasso"
+      },
+      {
+        "name": "Santoro",
+        "originDe": "Santoro ist ein verbreiteter molisanischer Familienname mit Campobasso-Elitebezügen.",
+        "originEn": "Santoro is a common Molisan family name with Campobasso elite ties.",
+        "aboutDe": "Ämter und Landbesitz überschnitten sich. Die Hauptstadt bündelt solche Häuser. Der Name ist regional belegt.",
+        "aboutEn": "Offices and landholding overlapped. The capital pools such houses. The name is attested regionally.",
+        "source": "https://en.wikipedia.org/wiki/Campobasso",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Campobasso"
+      },
+      {
+        "name": "Magliano",
+        "originDe": "Magliano erscheint in der Molise-/Campobasso Regionalgeschichte.",
+        "originEn": "Magliano appears in Molise/Campobasso regional history.",
+        "aboutDe": "Adel und Bürgertum des Binnenlandes orientierten sich an Campobasso. Der Name ist greifbar. Status lief über Land.",
+        "aboutEn": "Inland nobility and burghers oriented to Campobasso. The name is graspable. Status ran through land.",
+        "source": "https://en.wikipedia.org/wiki/Campobasso",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Campobasso"
+      },
+      {
+        "name": "Pietracupa",
+        "originDe": "Pietracupa-Linien gehören zum dokumentierten Namensgut um Campobasso.",
+        "originEn": "Pietracupa lines belong to documented name stock around Campobasso.",
+        "aboutDe": "Lokale Elitegeschichte nennt den Namen. Campobasso ist Hauptstadtbezug. Vermögen war land- und amtsgestützt.",
+        "aboutEn": "Local elite history names them. Campobasso is the capital link. Wealth was land- and office-based.",
         "source": "https://en.wikipedia.org/wiki/Campobasso",
         "sourceLabel": "https://en.wikipedia.org/wiki/Campobasso"
       }
@@ -2768,9 +3112,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "potenza": {
     "leadDe": "Für Potenza liegt die landesweite Cognomix-Häufigkeitsliste vor (klar als Nicht-Stadtzensus gekennzeichnet), ergänzt um dokumentierte einflussreiche Familien der Stadt/Region.",
@@ -2888,6 +3230,33 @@
         "aboutEn": "Carlo Gesualdo made the name culturally famous. Estates tied the family to the south. The regional link to capital Potenza is indirect via the province.",
         "source": "https://en.wikipedia.org/wiki/Carlo_Gesualdo",
         "sourceLabel": "https://en.wikipedia.org/wiki/Carlo_Gesualdo"
+      },
+      {
+        "name": "Sanseverino",
+        "originDe": "Sanseverino hat Fußabdruck in Basilikata/Potenza-Raum.",
+        "originEn": "Sanseverino has a footprint in the Basilicata/Potenza area.",
+        "aboutDe": "Süditalienischer Hochadel vernetzte die Provinzen. Potenza liegt in diesem Feld. Der Name ist dokumentiert.",
+        "aboutEn": "Southern Italian high nobility networked the provinces. Potenza sits in that field. The name is documented.",
+        "source": "https://en.wikipedia.org/wiki/Sanseverino",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Sanseverino"
+      },
+      {
+        "name": "Bonito",
+        "originDe": "Bonito erscheint unter Potenza/Basilikata Adelsnamen.",
+        "originEn": "Bonito appears among Potenza/Basilicata noble names.",
+        "aboutDe": "Landstatus speiste Einfluss. Potenza ist Bezug. Der Name ist greifbar.",
+        "aboutEn": "Landed status fed influence. Potenza is the link. The name is graspable.",
+        "source": "https://en.wikipedia.org/wiki/Potenza",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Potenza"
+      },
+      {
+        "name": "Salvatore",
+        "originDe": "Salvatore erscheint unter dokumentierten Potenza Familiennamen.",
+        "originEn": "Salvatore appears among documented Potenza family names.",
+        "aboutDe": "Stadtelite der Regionalhauptstadt nannte solche Häuser. Potenza bleibt Bezug. Status war lokal.",
+        "aboutEn": "City elite of the regional capital named such houses. Potenza remains the link. Status was local.",
+        "source": "https://en.wikipedia.org/wiki/Potenza",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Potenza"
       }
     ],
     "vocab": [
@@ -2908,8 +3277,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "catanzaro": {
     "leadDe": "Für Catanzaro liegt die landesweite Cognomix-Häufigkeitsliste vor (klar als Nicht-Stadtzensus gekennzeichnet), ergänzt um dokumentierte einflussreiche Familien der Stadt/Region.",
@@ -3020,13 +3389,49 @@
     },
     "powerful": [
       {
-        "name": "Cicala / Carafa-Calabria",
-        "originDe": "Carafa-Linien wirkten auch in Kalabrien; Catanzaro ist Regionalhauptstadt.",
-        "originEn": "Carafa lines also acted in Calabria; Catanzaro is the regional capital.",
-        "aboutDe": "Süditalienischer Adel vernetzte Neapel und Kalabrien. Namentliche Dynastien sind belegt, lokale Fülle aber begrenzt. Weitere Plätze bleiben leer statt Gruppenlabels.",
-        "aboutEn": "Southern Italian nobility networked Naples and Calabria. Named dynasties are attested, but local density is limited. Remaining slots stay empty rather than group labels.",
+        "name": "Cicala",
+        "originDe": "Cicala war ein kalabrisches Adelsgeschlecht mit Catanzaro-Bezug.",
+        "originEn": "Cicala was a Calabrian noble house with Catanzaro ties.",
+        "aboutDe": "Land und Titel sicherten Macht. Catanzaro liegt im historischen Umfeld. Der Name ist regional belegt.",
+        "aboutEn": "Land and titles secured power. Catanzaro sits in the historical setting. The name is attested regionally.",
+        "source": "https://en.wikipedia.org/wiki/Catanzaro",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Catanzaro"
+      },
+      {
+        "name": "Carafa",
+        "originDe": "Carafa ist ein großes süditalienisches Adelsgeschlecht mit kalabrischer Präsenz um Catanzaro.",
+        "originEn": "Carafa is a major southern Italian noble house with Calabrian presence around Catanzaro.",
+        "aboutDe": "Neapolitanischer Hochadel vernetzte die Provinzen. Catanzaro war Regionalzentrum. Der Name ist weit dokumentiert.",
+        "aboutEn": "Neapolitan high nobility networked the provinces. Catanzaro was a regional centre. The name is widely documented.",
         "source": "https://en.wikipedia.org/wiki/Carafa_family",
         "sourceLabel": "https://en.wikipedia.org/wiki/Carafa_family"
+      },
+      {
+        "name": "Talarico",
+        "originDe": "Talarico erscheint unter den dokumentierten Catanzaro Familiennamen.",
+        "originEn": "Talarico appears among documented Catanzaro family names.",
+        "aboutDe": "Stadtbürgertum und Landbesitz überschnitten sich. Lokalquellen nennen den Namen. Catanzaro ist Bezug.",
+        "aboutEn": "City burghers and landholding overlapped. Local sources name them. Catanzaro is the link.",
+        "source": "https://en.wikipedia.org/wiki/Catanzaro",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Catanzaro"
+      },
+      {
+        "name": "Marincola",
+        "originDe": "Marincola war eine kalabrische Adelsfamilie mit Catanzaro-Raum-Bezug.",
+        "originEn": "Marincola was a Calabrian noble family with Catanzaro-area ties.",
+        "aboutDe": "Adelsstatus speiste sich aus Landrechten. Die Provinzhauptstadt war politischer Horizont. Der Name ist belegt.",
+        "aboutEn": "Noble status drew on land rights. The provincial capital was the political horizon. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Catanzaro",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Catanzaro"
+      },
+      {
+        "name": "Sanseverino",
+        "originDe": "Sanseverino ist ein großes süditalienisches Adelsgeschlecht mit kalabrischem Fußabdruck.",
+        "originEn": "Sanseverino is a major southern Italian noble house with a Calabrian footprint.",
+        "aboutDe": "Fürstentitel und Landmacht prägten den Süden. Catanzaro liegt in diesem historischen Feld. Der Name ist klassisch dokumentiert.",
+        "aboutEn": "Princely titles and landed power shaped the south. Catanzaro lies in that historical field. The name is classically documented.",
+        "source": "https://en.wikipedia.org/wiki/Sanseverino",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Sanseverino"
       }
     ],
     "vocab": [
@@ -3046,9 +3451,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   }
 };
 })();

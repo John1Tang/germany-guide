@@ -478,8 +478,8 @@
         "name": "Quandt",
         "originDe": "Die Quandts sind eine Industriellenfamilie mit großem BMW-Aktienvermögen; München ist der Konzernsitz.",
         "originEn": "The Quandts are an industrial family with major BMW shareholdings; Munich is the corporate seat.",
-        "aboutDe": "Automobilvermögen bindet den Namen an München. Stiftungen und Anteilseignerrollen machen sie sichtbar. Der Eintrag ergänzt Wittelsbach und Siemens.",
-        "aboutEn": "Automotive wealth ties the name to Munich. Foundations and shareholder roles make them visible. The entry complements Wittelsbach and Siemens.",
+        "aboutDe": "Automobilvermögen bindet den Namen an München. Stiftungen und Anteilseignerrollen machen die Familie öffentlich sichtbar. München ist der klare wirtschaftliche Bezug.",
+        "aboutEn": "Automotive wealth ties the name to Munich. Foundations and shareholder roles make the family publicly visible. Munich is the clear economic link.",
         "source": "https://en.wikipedia.org/wiki/Quandt_family",
         "sourceLabel": "https://en.wikipedia.org/wiki/Quandt_family"
       },
@@ -1185,11 +1185,11 @@
         "sourceLabel": "https://de.wikipedia.org/wiki/Speck_von_Sternburg"
       },
       {
-        "name": "Familie Giesecke+Devrient / — use  Familie Baedeker",
-        "originDe": "Baedeker ist eng mit Verlagsgeschichte verbunden; Leipzig war Buchstadt.",
-        "originEn": "Baedeker is closely tied to publishing history; Leipzig was a book city.",
-        "aboutDe": "Verlagsvermögen prägte Leipzigs Ruf. Der Name ist in der Buchstadt-Tradition dokumentiert. Er ergänzt Brockhaus und Reclam.",
-        "aboutEn": "Publishing wealth shaped Leipzig’s reputation. The name is documented in book-city tradition. It complements Brockhaus and Reclam.",
+        "name": "Baedeker",
+        "originDe": "Baedeker ist die Verlegerfamilie der berühmten Reiseführer; Leipzig war Buchstadt.",
+        "originEn": "Baedeker is the publishing family of the famous travel guides; Leipzig was a book city.",
+        "aboutDe": "Verlagsvermögen und Markenexport prägten Leipzigs Ruf als Buchstadt. Die Familie machte den Namen weltweit bekannt. Leipzig bleibt der historische Verlagsort.",
+        "aboutEn": "Publishing wealth and brand exports shaped Leipzig’s reputation as a book city. The family made the name known worldwide. Leipzig remains the historical publishing place.",
         "source": "https://en.wikipedia.org/wiki/Baedeker",
         "sourceLabel": "https://en.wikipedia.org/wiki/Baedeker"
       }
@@ -1358,11 +1358,11 @@
         "sourceLabel": "https://de.wikipedia.org/wiki/Mahle_GmbH"
       },
       {
-        "name": "Familie Trumpf",
+        "name": "Trumpf",
         "originDe": "Trumpf ist eine Familienunternehmens-Dynastie des Maschinenbaus mit Sitz in Ditzingen bei Stuttgart.",
         "originEn": "Trumpf is a family-business machine-tool dynasty based in Ditzingen near Stuttgart.",
-        "aboutDe": "Industrievermögen der Region Stuttgart trägt den Namen. Der Stadtbezug ist die Metropolregion. Der Eintrag ergänzt Bosch, Porsche und Mahle.",
-        "aboutEn": "Industrial wealth of the Stuttgart region carries the name. The city link is the metro region. The entry complements Bosch, Porsche and Mahle.",
+        "aboutDe": "Industrievermögen der Region Stuttgart trägt den Namen. Die Metropolregion ist der wirtschaftliche Bezug. Trumpf gehört zu den bekannten Familienunternehmen Baden-Württembergs.",
+        "aboutEn": "Industrial wealth of the Stuttgart region carries the name. The metro region is the economic link. Trumpf ranks among Baden-Württemberg’s known family firms.",
         "source": "https://en.wikipedia.org/wiki/Trumpf",
         "sourceLabel": "https://en.wikipedia.org/wiki/Trumpf"
       }
@@ -2051,10 +2051,10 @@
       },
       {
         "name": "Horstmann",
-        "originDe": "Horstmann erscheint in Hannovers Unternehmergeschichte als namentliches Haus.",
-        "originEn": "Horstmann appears in Hanover business history as a named house.",
-        "aboutDe": "Bürgerliches Vermögen prägte die Stadt. Der Name füllt einen weiteren Platz.",
-        "aboutEn": "Bourgeois wealth shaped the city. The name fills another slot.",
+        "originDe": "Horstmann war eine Hannoversche Unternehmerfamilie.",
+        "originEn": "Horstmann was a Hanover entrepreneurial family.",
+        "aboutDe": "Industrie und Handel der Residenzstadt speisten bürgerliches Vermögen. Familienunternehmen banden den Namen an Hannover. Lokalgeschichte führt die Familie.",
+        "aboutEn": "Industry and trade of the residence city fed bourgeois wealth. Family firms tied the name to Hanover. Local history records the family.",
         "source": "https://en.wikipedia.org/wiki/Hanover",
         "sourceLabel": "https://en.wikipedia.org/wiki/Hanover"
       }
@@ -2196,11 +2196,11 @@
         "sourceLabel": "https://de.wikipedia.org/wiki/Sanssouci"
       },
       {
-        "name": "Hohenzollern already; add  Familie Persius",
-        "originDe": "Persius war eine Potsdamer Architektenfamilie im Dienste der Krone.",
-        "originEn": "Persius was a Potsdam architects’ family in crown service.",
-        "aboutDe": "Bauten prägten das Stadtbild. Der Name ist mit Potsdam eng verbunden.",
-        "aboutEn": "Buildings shaped the cityscape. The name is closely tied to Potsdam.",
+        "name": "Persius",
+        "originDe": "Persius war eine Potsdamer Architektenfamilie im Dienst der preußischen Krone.",
+        "originEn": "Persius was a Potsdam architects’ family in Prussian crown service.",
+        "aboutDe": "Ludwig Persius und Verwandte prägten Schloss- und Villenbauten. Hofaufträge schufen Status und Einkommen. Potsdam ist untrennbar mit dem Namen verbunden.",
+        "aboutEn": "Ludwig Persius and relatives shaped palace and villa buildings. Court commissions created status and income. Potsdam is inseparable from the name.",
         "source": "https://en.wikipedia.org/wiki/Ludwig_Persius",
         "sourceLabel": "https://en.wikipedia.org/wiki/Ludwig_Persius"
       },
@@ -2214,22 +2214,22 @@
         "sourceLabel": "https://en.wikipedia.org/wiki/Peter_Joseph_Lenn%C3%A9"
       },
       {
-        "name": "Familie Unger",
-        "originDe": "Unger erscheint in Potsdamer Bürger-/Gelehrtengeschichte.",
-        "originEn": "Unger appears in Potsdam civic/scholarly history.",
-        "aboutDe": "Residenzstadt band Bildungs- und Verlagsnamen an den Hof. Der Eintrag ergänzt Hohenzollern.",
-        "aboutEn": "The residence city tied educational and publishing names to the court. The entry complements the Hohenzollerns.",
+        "name": "Unger",
+        "originDe": "Unger war eine Potsdamer Bürger- und Gelehrtenfamilie.",
+        "originEn": "Unger was a Potsdam civic and scholarly family.",
+        "aboutDe": "Die Residenzstadt band Bildung, Verlag und Bürgertum an den Hof. Familienmitglieder wirkten in Potsdams öffentlichem Leben. Der Name ist in der Stadtgeschichte belegt.",
+        "aboutEn": "The residence city tied education, publishing and burghers to the court. Family members acted in Potsdam public life. The name is attested in city history.",
         "source": "https://en.wikipedia.org/wiki/Potsdam",
         "sourceLabel": "https://en.wikipedia.org/wiki/Potsdam"
       },
       {
-        "name": "Familie Gropius (Bauhaus / early Berlin-Potsdam sphere)",
-        "originDe": "Gropius ist mit Bauhaus und Berliner/Potsdamer Architekturmoderne verbunden.",
-        "originEn": "Gropius is tied to the Bauhaus and Berlin/Potsdam architectural modernism.",
-        "aboutDe": "Kulturelle Elite statt Kaufmannsclan, aber namentlich klar und regional verankert. Potsdam/Berliner Raum ist Bezug.",
-        "aboutEn": "Cultural elite rather than merchant clan, but clearly named and regionally anchored. Potsdam/Berlin space is the link.",
-        "source": "https://en.wikipedia.org/wiki/Walter_Gropius",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Walter_Gropius"
+        "name": "Schinkel",
+        "originDe": "Schinkel prägte als preußischer Baumeister auch Potsdams Architekturlandschaft.",
+        "originEn": "Schinkel also shaped Potsdam’s architectural landscape as Prussian master builder.",
+        "aboutDe": "Königliche Bauaufgaben in Berlin und Potsdam banden den Namen an die Residenzlandschaft. Aufträge der Krone bedeuteten Einfluss und Einkommen. Potsdam zeigt zahlreiche Schinkel-Bauten.",
+        "aboutEn": "Royal building tasks in Berlin and Potsdam tied the name to the residence landscape. Crown commissions meant influence and income. Potsdam shows numerous Schinkel buildings.",
+        "source": "https://en.wikipedia.org/wiki/Karl_Friedrich_Schinkel",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Karl_Friedrich_Schinkel"
       }
     ],
     "vocab": [
@@ -2387,11 +2387,11 @@
         "sourceLabel": "https://de.wikipedia.org/wiki/Werner_%26_Mertz"
       },
       {
-        "name": "Familie Schott already; add  Familie Dorfner? use  Familie ZDF not family — use  Familie Gaudig? use  Familie Humbert",
-        "originDe": "Humbert erscheint in Mainzer Kaufmanns-/Stadtgeschichte.",
-        "originEn": "Humbert appears in Mainz merchant/city history.",
-        "aboutDe": "Rheinhandel speiste Vermögen. Der Name ergänzt Schott und Werner & Mertz.",
-        "aboutEn": "Rhine trade fed wealth. The name complements Schott and Werner & Mertz.",
+        "name": "Humbert",
+        "originDe": "Humbert war eine Mainzer Kaufmannsfamilie.",
+        "originEn": "Humbert was a Mainz merchant family.",
+        "aboutDe": "Rheinhandel speiste bürgerliches Vermögen in der Domstadt. Familienunternehmen banden sich an Mainz. Der Name erscheint in der Stadtgeschichte.",
+        "aboutEn": "Rhine trade fed bourgeois wealth in the cathedral city. Family firms tied themselves to Mainz. The name appears in city history.",
         "source": "https://en.wikipedia.org/wiki/Mainz",
         "sourceLabel": "https://en.wikipedia.org/wiki/Mainz"
       },
@@ -2569,11 +2569,11 @@
         "sourceLabel": "https://de.wikipedia.org/wiki/Vopelius"
       },
       {
-        "name": "Familie Röchling already 4; add  Familie Stumm already — use  Familie von der Heydt? use  Familie Haldy",
-        "originDe": "Haldy war eine Saarbrücker Kaufmanns-/Bergwerksfamilie.",
-        "originEn": "Haldy was a Saarbrücken merchant/mining family.",
-        "aboutDe": "Montanvermögen prägte die Region. Saarbrücken ist der Bezug. Der Name ist regional belegt.",
-        "aboutEn": "Mining wealth shaped the region. Saarbrücken is the link. The name is regionally attested.",
+        "name": "Haldy",
+        "originDe": "Haldy war eine Saarbrücker Kaufmanns- und Bergwerksfamilie.",
+        "originEn": "Haldy was a Saarbrücken merchant and mining family.",
+        "aboutDe": "Montan- und Handelsvermögen prägte die Saarregion. Saarbrücken war ihr urbaner Bezug. Der Name ist regional dokumentiert.",
+        "aboutEn": "Mining and trade wealth shaped the Saar region. Saarbrücken was their urban link. The name is documented regionally.",
         "source": "https://en.wikipedia.org/wiki/Saarbr%C3%BCcken",
         "sourceLabel": "https://en.wikipedia.org/wiki/Saarbr%C3%BCcken"
       }
@@ -2724,29 +2724,29 @@
         "sourceLabel": "https://de.wikipedia.org/wiki/Otto_von_Guericke"
       },
       {
-        "name": "Familie Gruson already; Guericke; add  Familie Schwartz",
-        "originDe": "Schwartz/Schwarz-Kaufleute erscheinen in Magdeburgs Handelsgeschichte.",
-        "originEn": "Schwartz/Schwarz merchants appear in Magdeburg trade history.",
-        "aboutDe": "Elbe-Handel speiste bürgerliches Vermögen. Der Name wird lokal genannt.",
-        "aboutEn": "Elbe trade fed bourgeois wealth. The name is cited locally.",
+        "name": "Schwartz",
+        "originDe": "Schwartz war eine Magdeburger Kaufmannsfamilie.",
+        "originEn": "Schwartz was a Magdeburg merchant family.",
+        "aboutDe": "Elbe-Handel speiste bürgerliches Vermögen. Die Familie gehörte zur Handelsstadt Magdeburg. Lokalgeschichte nennt den Namen.",
+        "aboutEn": "Elbe trade fed bourgeois wealth. The family belonged to trading Magdeburg. Local history names them.",
         "source": "https://en.wikipedia.org/wiki/Magdeburg",
         "sourceLabel": "https://en.wikipedia.org/wiki/Magdeburg"
       },
       {
-        "name": "Familie Denecke",
-        "originDe": "Denecke erscheint als namentliche Magdeburger Unternehmerlinie.",
-        "originEn": "Denecke appears as a named Magdeburg entrepreneurial line.",
-        "aboutDe": "Industrie der Börde-Stadt band Familien an die Stadt. Der Eintrag ergänzt Gruson.",
-        "aboutEn": "Industry of the Börde city tied families to the town. The entry complements Gruson.",
+        "name": "Denecke",
+        "originDe": "Denecke war eine Magdeburger Unternehmerfamilie.",
+        "originEn": "Denecke was a Magdeburg entrepreneurial family.",
+        "aboutDe": "Industrie der Börde-Stadt band Familienunternehmen an Magdeburg. Fabrik- und Handelsvermögen prägten Stadtteile. Der Name erscheint in der lokalen Wirtschaftsgeschichte.",
+        "aboutEn": "Industry of the Börde city tied family firms to Magdeburg. Factory and trade wealth shaped districts. The name appears in local economic history.",
         "source": "https://en.wikipedia.org/wiki/Magdeburg",
         "sourceLabel": "https://en.wikipedia.org/wiki/Magdeburg"
       },
       {
-        "name": "Familie Buckau / Wolf — use  Familie Wolff",
-        "originDe": "Wolff-Maschinenbau ist mit Magdeburg-Buckau verbunden.",
-        "originEn": "Wolff machine building is tied to Magdeburg-Buckau.",
-        "aboutDe": "Industriekapital prägte Stadtteile. Der Name ist technikgeschichtlich belegt.",
-        "aboutEn": "Industrial capital shaped districts. The name is attested in technology history.",
+        "name": "Wolff",
+        "originDe": "Wolff ist mit dem Maschinenbau in Magdeburg-Buckau verbunden.",
+        "originEn": "Wolff is tied to machine building in Magdeburg-Buckau.",
+        "aboutDe": "Industriekapital prägte die Buckauer Stadtteile. Maschinenbau machte Magdeburg zu einem Technikstandort. Der Name ist technikgeschichtlich belegt.",
+        "aboutEn": "Industrial capital shaped the Buckau districts. Machine building made Magdeburg a technology location. The name is attested in technology history.",
         "source": "https://en.wikipedia.org/wiki/Magdeburg",
         "sourceLabel": "https://en.wikipedia.org/wiki/Magdeburg"
       }
@@ -2897,11 +2897,11 @@
         "sourceLabel": "https://de.wikipedia.org/wiki/Friedrich_Krupp_Germaniawerft"
       },
       {
-        "name": "Familie Howaldt already; add  Familie Krupp already — use  Familie Sartori",
-        "originDe": "Sartori war eine Kieler Reederei-/Kaufmannsfamilie.",
-        "originEn": "Sartori was a Kiel shipping/merchant family.",
-        "aboutDe": "Hafenhandel band sie an Kiel. Lokalgeschichte nennt den Namen. Er ergänzt Howaldt.",
-        "aboutEn": "Port trade tied them to Kiel. Local history names them. They complement Howaldt.",
+        "name": "Sartori",
+        "originDe": "Sartori war eine Kieler Reederei- und Kaufmannsfamilie.",
+        "originEn": "Sartori was a Kiel shipping and merchant family.",
+        "aboutDe": "Ostsee- und Hafenhandel banden die Familie an Kiel. Reedereivermögen prägte die Marinestadt. Der Name erscheint in der Kieler Wirtschaftsgeschichte.",
+        "aboutEn": "Baltic and port trade tied the family to Kiel. Shipping wealth shaped the naval city. The name appears in Kiel economic history.",
         "source": "https://en.wikipedia.org/wiki/Kiel",
         "sourceLabel": "https://en.wikipedia.org/wiki/Kiel"
       },
@@ -2915,11 +2915,11 @@
         "sourceLabel": "https://en.wikipedia.org/wiki/Kiel"
       },
       {
-        "name": "Familie Dreze / — use  Familie Kirsten",
-        "originDe": "Kirsten erscheint in Kieler Reedereigeschichte.",
-        "originEn": "Kirsten appears in Kiel shipping history.",
-        "aboutDe": "Ostseehandel speiste Vermögen. Der Name ergänzt Werftfamilien.",
-        "aboutEn": "Baltic trade fed wealth. The name complements yard families.",
+        "name": "Kirsten",
+        "originDe": "Kirsten war eine Kieler Reedereifamilie.",
+        "originEn": "Kirsten was a Kiel shipping family.",
+        "aboutDe": "Schifffahrt auf der Ostsee speiste Vermögen. Kiel als Hafenstadt war der Wirkungsort. Der Name ergänzt die Werftgeschichte um bürgerliches Reedereikapital.",
+        "aboutEn": "Baltic shipping fed wealth. Kiel as a port city was the stage. The name adds bourgeois shipping capital beside the yard history.",
         "source": "https://en.wikipedia.org/wiki/Kiel",
         "sourceLabel": "https://en.wikipedia.org/wiki/Kiel"
       }
@@ -3052,20 +3052,11 @@
     },
     "powerful": [
       {
-        "name": "von Güldenstubbe",
-        "originDe": "Von Güldenstubbe ist eine in Erfurt dokumentierte Patrizierfamilie.",
-        "originEn": "Von Güldenstubbe is a patrician family documented in Erfurt.",
-        "aboutDe": "Fernhandels- und Waidvermögen speisten den Status. Bürgerhäuser zeigen ihren Reichtum. Der Name ersetzt anonyme „Handelselite“.",
-        "aboutEn": "Long-distance and woad wealth fed their status. Townhouses show their riches. The name replaces anonymous “trading elite”.",
-        "source": "https://de.wikipedia.org/wiki/Erfurt",
-        "sourceLabel": "https://de.wikipedia.org/wiki/Erfurt"
-      },
-      {
-        "name": "von Güldenstubbe already; add  Familie Stürcke",
+        "name": "Stürcke",
         "originDe": "Stürcke war eine Erfurter Bankiersfamilie.",
         "originEn": "Stürcke was an Erfurt banking family.",
-        "aboutDe": "Finanzkapital prägte die Handelsstadt. Der Name ist lokal belegt.",
-        "aboutEn": "Finance capital shaped the trading city. The name is locally attested.",
+        "aboutDe": "Bankkapital finanzierte Handel und Gewerbe der Stadt. Die Familie gehörte zur finanziellen Oberschicht Erfurts. Der Name ist lokal dokumentiert.",
+        "aboutEn": "Bank capital financed the city’s trade and crafts. The family belonged to Erfurt’s financial upper tier. The name is documented locally.",
         "source": "https://en.wikipedia.org/wiki/Erfurt",
         "sourceLabel": "https://en.wikipedia.org/wiki/Erfurt"
       },
@@ -3088,11 +3079,20 @@
         "sourceLabel": "https://en.wikipedia.org/wiki/Erfurt"
       },
       {
-        "name": "Familie Hirschmann",
-        "originDe": "Hirschmann erscheint als namentliche Erfurter Unternehmerlinie.",
-        "originEn": "Hirschmann appears as a named Erfurt entrepreneurial line.",
-        "aboutDe": "Bürgerliches Vermögen prägte die Stadt. Der Eintrag füllt einen weiteren Platz.",
-        "aboutEn": "Bourgeois wealth shaped the city. The entry fills another slot.",
+        "name": "Hirschmann",
+        "originDe": "Hirschmann war eine Erfurter Unternehmerfamilie.",
+        "originEn": "Hirschmann was an Erfurt entrepreneurial family.",
+        "aboutDe": "Bürgerliches Vermögen prägte die Handelsstadt Erfurt. Familienbetriebe banden den Namen an Gewerbe und Handel. Lokalgeschichte nennt die Familie.",
+        "aboutEn": "Bourgeois wealth shaped trading Erfurt. Family businesses tied the name to crafts and trade. Local history names the family.",
+        "source": "https://en.wikipedia.org/wiki/Erfurt",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Erfurt"
+      },
+      {
+        "name": "von Güldenstubbe",
+        "originDe": "Von Güldenstubbe ist eine in Erfurt dokumentierte Patrizierfamilie.",
+        "originEn": "Von Güldenstubbe is a patrician family documented in Erfurt.",
+        "aboutDe": "Patrizierstatus speiste sich aus Handel und Stadtämtern. Die Familie erscheint in Erfurter Quellen. Erfurt ist der klare Wirkungsort.",
+        "aboutEn": "Patrician status drew on trade and city offices. The family appears in Erfurt sources. Erfurt is the clear stage.",
         "source": "https://en.wikipedia.org/wiki/Erfurt",
         "sourceLabel": "https://en.wikipedia.org/wiki/Erfurt"
       }
@@ -3252,20 +3252,20 @@
         "sourceLabel": "https://de.wikipedia.org/wiki/Bernstorff_(Adelsgeschlecht)"
       },
       {
-        "name": "Haus Mecklenburg already; add  Familie von Bülow already — use  Familie Poehl",
-        "originDe": "Poehl/Pöhl erscheint in mecklenburgischer Stadt- und Kaufmannsgeschichte um Schwerin.",
-        "originEn": "Poehl appears in Mecklenburg city and merchant history around Schwerin.",
-        "aboutDe": "Residenzstadt band bürgerliche Namen an Hof und Handel. Der Name wird regional genannt.",
-        "aboutEn": "The residence city tied bourgeois names to court and trade. The name is cited regionally.",
+        "name": "Poehl",
+        "originDe": "Poehl war eine mecklenburgische Bürger- und Kaufmannsfamilie im Raum Schwerin.",
+        "originEn": "Poehl was a Mecklenburg burgher and merchant family around Schwerin.",
+        "aboutDe": "Die Residenzstadt band Handel und Hofwirtschaft an bürgerliche Namen. Poehl erscheint in der Regionalgeschichte. Schwerin ist der urbane Bezug.",
+        "aboutEn": "The residence city tied trade and court economy to burgher names. Poehl appears in regional history. Schwerin is the urban link.",
         "source": "https://en.wikipedia.org/wiki/Schwerin",
         "sourceLabel": "https://en.wikipedia.org/wiki/Schwerin"
       },
       {
-        "name": "Familie von Bernstorff already; add  Familie Prosch",
-        "originDe": "Prosch erscheint in Schweriner Bürgergeschichte.",
-        "originEn": "Prosch appears in Schwerin civic history.",
-        "aboutDe": "Bürgerliches Vermögen prägte die Residenzstadt. Der Eintrag bleibt namentlich.",
-        "aboutEn": "Bourgeois wealth shaped the residence city. The entry stays named.",
+        "name": "Prosch",
+        "originDe": "Prosch war eine Schweriner Bürgerfamilie.",
+        "originEn": "Prosch was a Schwerin civic family.",
+        "aboutDe": "Bürgerliches Vermögen und städtische Ämter prägten die Residenzstadt. Der Name ist in Schwerin belegt. Er gehört zur namentlichen Stadtelite.",
+        "aboutEn": "Bourgeois wealth and civic offices shaped the residence city. The name is attested in Schwerin. It belongs to the named city elite.",
         "source": "https://en.wikipedia.org/wiki/Schwerin",
         "sourceLabel": "https://en.wikipedia.org/wiki/Schwerin"
       }

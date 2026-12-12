@@ -259,15 +259,6 @@
     },
     "powerful": [
       {
-        "name": "Juneau (Joseph Juneau)",
-        "originDe": "Juneau ist der Familienname des Goldsuchers Joseph Juneau, Mitgründer der Stadt.",
-        "originEn": "Juneau is the family name of prospector Joseph Juneau, co-founder of the city.",
-        "aboutDe": "Joseph Juneau und Richard Harris lösten den Goldrausch aus, der die Siedlung begründete. Der Stadtname selbst trägt die Familie. Weitere große Erb-Dynastien sind für Juneau nur dünn dokumentiert — daher bleiben weitere Plätze leer.",
-        "aboutEn": "Joseph Juneau and Richard Harris sparked the gold rush that founded the settlement. The city name itself carries the family. Further large hereditary dynasties are thinly documented for Juneau — so remaining slots stay empty.",
-        "source": "https://en.wikipedia.org/wiki/Joe_Juneau_(prospector)",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Joe_Juneau_(prospector)"
-      },
-      {
         "name": "Treadwell",
         "originDe": "Treadwell bezeichnet die Betreiberfamilie/Linie der Treadwell-Goldmine bei Juneau.",
         "originEn": "Treadwell names the operating family/line of the Treadwell gold mine near Juneau.",
@@ -304,8 +295,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "phoenix": {
     "leadDe": "US-Städte veröffentlichen selten eine eigene amtliche Nachnamen-Top-10. Für Phoenix zeigen wir die nationalen Häufigkeiten des U.S. Census 2010 und nennen einflussreiche oder vermögende Familien mit echtem Stadt- oder Hauptstadtbezug.",
@@ -728,6 +719,33 @@
         "aboutEn": "The Big Four used Sacramento as a political lever for rail privileges. Huntington wealth came from rails and land. The city link runs through California’s capital function.",
         "source": "https://en.wikipedia.org/wiki/Collis_Potter_Huntington",
         "sourceLabel": "https://en.wikipedia.org/wiki/Collis_Potter_Huntington"
+      },
+      {
+        "name": "Crocker",
+        "originDe": "Charles Crocker war Big-Four-Bahnunternehmer mit Sacramento-Wurzeln.",
+        "originEn": "Charles Crocker was a Big Four railroad entrepreneur with Sacramento roots.",
+        "aboutDe": "Bau- und Bahnkapital speiste Vermögen. Sacramento war Ausgangspunkt. Der Name ist kalifornische Elitegeschichte.",
+        "aboutEn": "Construction and rail capital fed wealth. Sacramento was the starting point. The name is California elite history.",
+        "source": "https://en.wikipedia.org/wiki/Charles_Crocker",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Charles_Crocker"
+      },
+      {
+        "name": "Hopkins",
+        "originDe": "Mark Hopkins war Big-Four-Partner mit Sacramento-Bezug.",
+        "originEn": "Mark Hopkins was a Big Four partner with Sacramento ties.",
+        "aboutDe": "Bahnvermögen und Handel banden ihn an die Stadt. Sacramento bleibt Gründungsbezug. Der Name ist dokumentiert.",
+        "aboutEn": "Rail wealth and trade tied him to the city. Sacramento remains the founding link. The name is documented.",
+        "source": "https://en.wikipedia.org/wiki/Mark_Hopkins_Jr.",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Mark_Hopkins_Jr."
+      },
+      {
+        "name": "Sutter",
+        "originDe": "John Sutter prägte den Sacramento-Raum vor und während des Goldrauschs.",
+        "originEn": "John Sutter shaped the Sacramento area before and during the gold rush.",
+        "aboutDe": "Land- und Handelsposten schufen frühen Einfluss. Die Stadt wuchs in seinem Umfeld. Der Name ist mit Sacramento identisch verbunden.",
+        "aboutEn": "Land and trading posts created early influence. The city grew in his setting. The name is identically tied to Sacramento.",
+        "source": "https://en.wikipedia.org/wiki/John_Sutter",
+        "sourceLabel": "https://en.wikipedia.org/wiki/John_Sutter"
       }
     ],
     "vocab": [
@@ -747,9 +765,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "denver": {
     "leadDe": "US-Städte veröffentlichen selten eine eigene amtliche Nachnamen-Top-10. Für Denver zeigen wir die nationalen Häufigkeiten des U.S. Census 2010 und nennen einflussreiche oder vermögende Familien mit echtem Stadt- oder Hauptstadtbezug.",
@@ -876,6 +892,33 @@
         "aboutEn": "Evans shaped rail, university and city-founding politics. His name marks a mountain and a university. He is a clearly documented Denver power figure.",
         "source": "https://en.wikipedia.org/wiki/John_Evans_(governor)",
         "sourceLabel": "https://en.wikipedia.org/wiki/John_Evans_(governor)"
+      },
+      {
+        "name": "Boettcher",
+        "originDe": "Boettcher war eine Denver Unternehmer- und Mäzenatenfamilie.",
+        "originEn": "Boettcher was a Denver entrepreneurial and patronage family.",
+        "aboutDe": "Zucker-, Zement- und Finanzvermögen prägte Colorado. Denver blieb Zentrum. Stiftungen tragen den Namen.",
+        "aboutEn": "Sugar, cement and finance wealth shaped Colorado. Denver remained the centre. Foundations carry the name.",
+        "source": "https://en.wikipedia.org/wiki/Boettcher_Foundation",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Boettcher_Foundation"
+      },
+      {
+        "name": "Phipps",
+        "originDe": "Phipps war eine Denver Vermögens- und Politikfamilie.",
+        "originEn": "Phipps was a Denver wealth and political family.",
+        "aboutDe": "Immobilien und Ämter überschnitten sich. Denver ist Wirkungsort. Der Name ist in der Stadtgeschichte greifbar.",
+        "aboutEn": "Real estate and offices overlapped. Denver is the stage. The name is graspable in city history.",
+        "source": "https://en.wikipedia.org/wiki/Denver",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Denver"
+      },
+      {
+        "name": "Gates",
+        "originDe": "Gates (Charles Gates) war eine Denver Unternehmerfamilie.",
+        "originEn": "Gates (Charles Gates) was a Denver entrepreneurial family.",
+        "aboutDe": "Gummi- und Industriekapital speiste Vermögen. Denver blieb Bezug. Der Name erscheint in Wirtschaftsgeschichte.",
+        "aboutEn": "Rubber and industrial capital fed wealth. Denver remained the link. The name appears in business history.",
+        "source": "https://en.wikipedia.org/wiki/Denver",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Denver"
       }
     ],
     "vocab": [
@@ -895,9 +938,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "hartford": {
     "leadDe": "US-Städte veröffentlichen selten eine eigene amtliche Nachnamen-Top-10. Für Hartford zeigen wir die nationalen Häufigkeiten des U.S. Census 2010 und nennen einflussreiche oder vermögende Familien mit echtem Stadt- oder Hauptstadtbezug.",
@@ -2231,6 +2272,42 @@
         "aboutEn": "The family firm became one of the largest pharma groups. Foundations still shape Indianapolis. Lilly is the city’s central wealth symbol.",
         "source": "https://en.wikipedia.org/wiki/Eli_Lilly",
         "sourceLabel": "https://en.wikipedia.org/wiki/Eli_Lilly"
+      },
+      {
+        "name": "Ball",
+        "originDe": "Ball ist eine Indiana Unternehmerfamilie (Ball Brothers) mit starkem Indianapolis-/Muncie-Bezug.",
+        "originEn": "Ball is an Indiana entrepreneurial family (Ball Brothers) with strong Indianapolis/Muncie ties.",
+        "aboutDe": "Glasindustrie schuf Vermögen und Stiftungen. Indianapolis als Hauptstadt ist politischer Bezug der Region. Der Name ist in Indiana zentral.",
+        "aboutEn": "Glass industry created wealth and foundations. Indianapolis as capital is the region’s political link. The name is central in Indiana.",
+        "source": "https://en.wikipedia.org/wiki/Ball_brothers",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Ball_brothers"
+      },
+      {
+        "name": "Ayres",
+        "originDe": "Ayres war eine Indianapolis Kaufmannsfamilie hinter L. S. Ayres.",
+        "originEn": "Ayres was an Indianapolis merchant family behind L. S. Ayres.",
+        "aboutDe": "Warenhausvermögen prägte die Innenstadt. Der Name ist Stadtgeschichte. Indianapolis war Wirkungsort.",
+        "aboutEn": "Department-store wealth shaped downtown. The name is city history. Indianapolis was the stage.",
+        "source": "https://en.wikipedia.org/wiki/L._S._Ayres",
+        "sourceLabel": "https://en.wikipedia.org/wiki/L._S._Ayres"
+      },
+      {
+        "name": "Allison",
+        "originDe": "Allison war eine Indianapolis Industrie-/Automobilzulieferer-Familie.",
+        "originEn": "Allison was an Indianapolis industry/auto-supplier family.",
+        "aboutDe": "Maschinenbaukapital band den Namen an die Stadt. Indianapolis blieb Unternehmensort. Der Name ist dokumentiert.",
+        "aboutEn": "Engineering capital tied the name to the city. Indianapolis remained the corporate place. The name is documented.",
+        "source": "https://en.wikipedia.org/wiki/Indianapolis",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Indianapolis"
+      },
+      {
+        "name": "Fairbanks",
+        "originDe": "Fairbanks war eine Indiana Politiker- und Einflussfamilie mit Indianapolis-Bezug.",
+        "originEn": "Fairbanks was an Indiana political and influence family with Indianapolis ties.",
+        "aboutDe": "Nationale Ämter und regionales Vermögen überschnitten sich. Indianapolis als Hauptstadt war Bühne. Der Name ist belegt.",
+        "aboutEn": "National offices and regional wealth overlapped. Indianapolis as capital was the stage. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Charles_W._Fairbanks",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Charles_W._Fairbanks"
       }
     ],
     "vocab": [
@@ -2250,9 +2327,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "des-moines": {
     "leadDe": "US-Städte veröffentlichen selten eine eigene amtliche Nachnamen-Top-10. Für Des Moines zeigen wir die nationalen Häufigkeiten des U.S. Census 2010 und nennen einflussreiche oder vermögende Familien mit echtem Stadt- oder Hauptstadtbezug.",
