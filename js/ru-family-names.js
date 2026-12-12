@@ -1396,7 +1396,7 @@
       },
       {
         "name": "Михайловы · Mikhailov",
-        "originDe": "A. M. Michailow; Typograph und Tabakfabrik „Fortuna“ in Port-Petrowsk.",
+        "originDe": "A. M. Michailow; Drucker und Tabakfabrik „Fortuna“ in Port-Petrowsk.",
         "originEn": "A. M. Mikhailov; printer and “Fortuna” tobacco factory in Port-Petrovsk.",
         "aboutDe": "A. M. Michailow betrieb in Port-Petrowsk zuerst die erste Druckerei der Dagestanischen Oblast und dann die Tabakfabrik „Fortuna“ mit 87 Arbeitern. 1902 verarbeitete sie 2929 Pud Tabak und fertigte 16,25 Mio. Papyrosy für 61 895 Rubel; der Jahresumsatz lag bei 170 000 Rubel, der Absatz reichte bis Transkaukasien, die Terek-Oblast und ins Ausland.",
         "aboutEn": "A. M. Mikhailov first ran Port-Petrovsk’s earliest print shop in the Dagestan oblast and then the “Fortuna” tobacco factory with 87 workers. In 1902 it processed 2,929 pud of tobacco and made 16.25 million papyrosy for 61,895 rubles; yearly turnover was 170,000 rubles, with sales across Transcaucasia, Terek oblast and abroad.",
@@ -2205,6 +2205,15 @@
         "aboutEn": "Taras Efimovich Ignatiev, a Smolensk merchant, ran according to the 1903 factory list two brickworks in the city: a plant of 1893 (yearly output 10,000 rubles, 27 workers) and a steam brickworks of 1889 (20,000 rubles, 48 workers). Bricks stamped “T. I.” come from his works; in 1909/10 he also ran a brick plant near Yamskaya Sloboda in the uezd.",
         "source": "https://cegla.ru/istoricheskaya-spravka/kirpich-s-klejmom-t-i/",
         "sourceLabel": "Cegla — Ignatiev brick stamp T.I. / 1903 factory list"
+      },
+      {
+        "name": "Шервуд-Верные · Sherwood-Verny",
+        "originDe": "Nikolai Scherwud-Werny, Fähnrich; Brauerei in Smolensk ab 1863.",
+        "originEn": "Nikolai Sherwood-Verny, ensign; brewery in Smolensk from 1863.",
+        "aboutDe": "Der Fähnrich Nikolai Scherwud-Werny erwarb 1863 im Sadneprowje ein Grundstück neben der Quelle „Sdorowez“ und übernahm die Smolensker Brauerei. 1874 leitete er die „Smolensker Aktiengesellschaft für Bier- und Metbrauerei“, die er mit dem Moskauer Kaufmann 1. Gilde Grigori Ginsburg und dem Kaufmann 1. Gilde Iwan Filatow aus Nowgorod-Sewerski gründete. Das Werk erhielt Goldmedaillen in Neapel 1883 und Paris 1884.",
+        "aboutEn": "Ensign Nikolai Sherwood-Verny bought a plot in Zadneprovye beside the “Zdorovets” spring in 1863 and took over the Smolensk brewery. In 1874 he headed the Smolensk Joint-Stock Beer and Mead Company, which he founded with Moscow 1st-guild merchant Grigory Ginzburg and Novgorod-Seversky 1st-guild merchant Ivan Filatov. The plant won gold medals in Naples in 1883 and Paris in 1884.",
+        "source": "https://534510.ru/varnica.html",
+        "sourceLabel": "Varnitsa — history of Smolensk beer before the revolution (Sherwood-Verny)"
       }
     ],
     "vocab": [
@@ -2225,8 +2234,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "bryansk": {
     "leadDe": "Für Bryansk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -3524,12 +3533,30 @@
       },
       {
         "name": "Игнатьевы · Ignatiev (Chita)",
-        "originDe": "Dmitri Leoktistowitsch Ignatjew; Kaufmann 2. Gilde; Sägemühle, Ziegelei und Bauunternehmer in Tschita.",
-        "originEn": "Dmitry Leoktistovich Ignatiev; 2nd-guild merchant; sawmill, brickworks and builder in Chita.",
-        "aboutDe": "Dmitri Leoktistowitsch Ignatjew, Kaufmann 2. Gilde, begann in Tschita mit einer Sägemühle bei der Titowskaja-Sopka und lieferte Ziegel von seinem Werk am Kenon-See — etwa eine Million Stück im Jahr — für eigene Bauten. Er errichtete unter anderem das Hotel „Daurisches Podworje“ (heute „Daurija“), das Gebäude der Handwerksschule und den Komplex des Städtischen Krankenhauses und übernahm den Rohbau des Wtorow-Passagenblocks an der Amurskaja, den er bis zu seinem Tod 1911 nicht mehr vollenden konnte.",
-        "aboutEn": "Dmitry Leoktistovich Ignatiev, a 2nd-guild merchant, started in Chita with a sawmill by Titovskaya Sopka and supplied bricks from his Kenon Lake works—about a million a year—for his own buildings. He raised among other works the hotel “Daurskoe Podvorye” (today “Dauria”), the craft-school building and the city-hospital complex, and took on the shell of the Vtorov passage block on Amurskaya, which he did not live to finish before his death in 1911.",
+        "originDe": "Dmitri Feoktistowitsch Ignatjew; Kaufmann 2. Gilde; Sägemühle, Ziegelei und Bauunternehmer in Tschita.",
+        "originEn": "Dmitry Feoktistovich Ignatiev; 2nd-guild merchant; sawmill, brickworks and builder in Chita.",
+        "aboutDe": "Dmitri Feoktistowitsch Ignatjew, Kaufmann 2. Gilde, begann in Tschita mit einer Sägemühle bei der Titowskaja-Sopka und lieferte Ziegel von seinem Werk am Kenon-See — etwa eine Million Stück im Jahr — für eigene Bauten. Er errichtete unter anderem das Hotel „Daurisches Podworje“ (heute „Daurija“), das Gebäude der Handwerksschule und den Komplex des Städtischen Krankenhauses und übernahm den Rohbau des Wtorow-Passagenblocks an der Amurskaja, den er bis zu seinem Tod 1911 nicht mehr vollenden konnte.",
+        "aboutEn": "Dmitry Feoktistovich Ignatiev, a 2nd-guild merchant, started in Chita with a sawmill by Titovskaya Sopka and supplied bricks from his Kenon Lake works—about a million a year—for his own buildings. He raised among other works the hotel “Daurskoe Podvorye” (today “Dauria”), the craft-school building and the city-hospital complex, and took on the shell of the Vtorov passage block on Amurskaya, which he did not live to finish before his death in 1911.",
         "source": "https://chita-news.ru/society/2026/03/20/54298.html",
         "sourceLabel": "Chita News — Dmitry Ignatiev, builder and brickmaker"
+      },
+      {
+        "name": "Юдовичи · Yudovich",
+        "originDe": "Abram Iljitsch Judowitsch (1848–1915) und Sohn Grigori; Kaufleute; Keramik- und Ziegelwerk in Tschita.",
+        "originEn": "Abram Ilyich Yudovich (1848–1915) and son Grigory; merchants; ceramics and brick works in Chita.",
+        "aboutDe": "Abram Iljitsch Judowitsch richtete 1902 in Tschita zusammen mit seinem Sohn Grigori die Produktion von Fayencegeschirr, keramischen Drainagerohren, Ofenrohren, feuerfesten Ziegeln, glasierten Fliesen und Skulpturen ein. Das Werk der „Gesellschaft des Bürgers Abr. Judowitsch und Co.“ entstand auf örtlichen Tonlagern und stellte bis 1910 auch gewöhnliche Ziegel sowie Fassadenplatten und Stuck her. 1907 erhielt er eine Belobigung der Amur-Landwirtschaftsgesellschaft, 1908 eine Goldmedaille der Transbaikalischen Landwirtschaftsgesellschaft; 1910 zeigte er seine Erzeugnisse im Schukowski-Garten.",
+        "aboutEn": "Abram Ilyich Yudovich, together with his son Grigory, organised in Chita in 1902 the production of faience tableware, ceramic drainage pipes, stove pipes, refractory brick, glazed tiles and sculpture. The works of the “partnership of citizen Abr. Yudovich and Co.” stood on local clay deposits and by 1910 also made ordinary brick, facade facing tiles and stucco. In 1907 he received a commendation from the Amur Agricultural Society and in 1908 a gold medal from the Transbaikal Agricultural Society; in 1910 he exhibited his wares in the Zhukovsky Garden.",
+        "source": "https://ez.chita.ru/encycl/person/?id=3340",
+        "sourceLabel": "Encyclopedia of Transbaikalia — Yudovich A. I.; plant in Chita also concepts/id=9247"
+      },
+      {
+        "name": "Берманы · Berman",
+        "originDe": "Sachar Borissowitsch Berman und Iuda Berman; aus Ust-Ilinskoje im Kreis Akscha; Ziegelei am Fernen Bahnhof in Tschita.",
+        "originEn": "Zakhar Borisovich Berman and Iuda Berman; from Ust-Ilinskoye in Aksha district; brickworks at the Far Station in Chita.",
+        "aboutDe": "Sachar Borissowitsch Berman und Iuda Berman betrieben eine große Ziegelei am Fernen Bahnhof, etwa 800 Meter von der heutigen Station Tschita-I. Ihre Ziegel gingen in die Hauptwerkstätten der Eisenbahn (heute Reparaturwerk), in zwei Pfarrschulen von 1909 und 1913, in das Eisenbahner-Versammlungshaus und in das Wagendepot. 1911 eröffnete Sachar Berman eine Werkstatt für Wasserleitungsrohre und später eine Schmiede; 1914 baute er das zweistöckige Steinhaus an der Amurskaja 109.",
+        "aboutEn": "Zakhar Borisovich Berman and Iuda Berman ran a large brickworks at the Far Station, about 800 metres from today’s Chita-I station. Their bricks went into the main railway workshops (today the repair works), two parish schools of 1909 and 1913, the railway assembly rooms and the carriage depot. In 1911 Zakhar Berman opened a workshop for water pipes and later a smithy; in 1914 he built the two-storey stone house at Amurskaya 109.",
+        "source": "https://chita-news.ru/society/2026/05/04/60741.html",
+        "sourceLabel": "Chita News — Zakhar Berman brickworks; origin also JustPast / Lobanov"
       }
     
     ],
@@ -3551,8 +3578,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
-    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "blagoveshchensk": {
     "leadDe": "Für Blagoveshchensk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
