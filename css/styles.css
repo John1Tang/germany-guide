@@ -901,6 +901,9 @@ body {
 .flag-stripe.flag-it span:nth-child(1) { background: #009246; }
 .flag-stripe.flag-it span:nth-child(2) { background: #ffffff; }
 .flag-stripe.flag-it span:nth-child(3) { background: #ce2b37; }
+.flag-stripe.flag-ru span:nth-child(1) { background: #ffffff; }
+.flag-stripe.flag-ru span:nth-child(2) { background: #0039a6; }
+.flag-stripe.flag-ru span:nth-child(3) { background: #d52b1e; }
 
 /* Multi-map: only one visible */
 .map-wrap svg[hidden] { display: none !important; }

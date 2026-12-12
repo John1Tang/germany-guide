@@ -103,8 +103,9 @@ Inline SVGs sit beside the Germany map inside `.map-wrap`. Only one is visible a
 | `#usa-map` | 50 states + D.C.; AK/HI insets | Built by `scripts/build_us_map.py` |
 | `#spain-map` | 17 autonomous communities + Ceuta + Melilla | Canary Islands inset; built by `scripts/build_spain_map.py` |
 | `#italy-map` | 20 regions + regional capitals | Built by `scripts/build_italy_map.py` |
+| `#russia-map` | 85 federal subjects + capital cities | Kaliningrad inset; Chukotka unwrapped; `scripts/build_russia_map.py` |
 
-Boundaries: Natural Earth Admin-1 (public domain), dissolved to autonomous communities (Spain) or regions (Italy).
+Boundaries: Natural Earth Admin-1 (public domain), dissolved to autonomous communities (Spain) or regions (Italy); Russia keeps Natural Earth federal subjects (see below).
 
 ### Spain regions (`data-state`)
 
@@ -117,3 +118,14 @@ City dots (regional capitals): Sevilla, Zaragoza, Oviedo, Palma, Las Palmas de G
 IT-21 Piedmont · IT-23 Aosta Valley · IT-25 Lombardy · IT-32 Trentino-Alto Adige · IT-34 Veneto · IT-36 Friuli-Venezia Giulia · IT-42 Liguria · IT-45 Emilia-Romagna · IT-52 Tuscany · IT-55 Umbria · IT-57 Marche · IT-62 Lazio · IT-65 Abruzzo · IT-67 Molise · IT-72 Campania · IT-75 Apulia · IT-77 Basilicata · IT-78 Calabria · IT-82 Sicily · IT-88 Sardinia.
 
 City dots: Rome, Milan, Naples, Turin, Florence, Venice, Bologna, Genoa, Palermo, Bari, Cagliari, Trieste, Trento, Aosta, Ancona, Perugia, L'Aquila, Campobasso, Potenza, Catanzaro.
+
+
+### Russia federal subjects (`data-state`)
+
+Natural Earth 1:10m Admin-1 features with `adm0_a3=RUS` (85 after dropping nameless artefact `RU-X01~`). Display names are bilingual German/English overrides.
+
+**Kaliningrad** is shown in a bottom-left inset. **Chukotka** longitudes west of −20° are shifted +360° so the Far East stays contiguous on the map.
+
+**Crimea (`UA-43`) and Sevastopol (`UA-40`)** appear in the Natural Earth extract under `adm0_a3=RUS`. Their political status is internationally disputed. The site follows the Natural Earth depiction used for the world globe and labels them as disputed in German and English. This is a cartographic choice for consistency with Natural Earth, not a political claim.
+
+City dots: one capital (or administrative centre) per subject — 85 cities (e.g. Moscow, Saint Petersburg, Novosibirsk, Kazan, Kaliningrad, Anadyr, Simferopol, Sevastopol, …).

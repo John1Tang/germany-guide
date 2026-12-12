@@ -67,14 +67,26 @@
       stateOrder: null,
       dataKey: 'GG_IT_DATA', lifeKey: 'GG_IT_CITY_LIFE', famousKey: 'GG_IT_FAMOUS_PEOPLE'
     },
+    ru: {
+      id: 'ru', mapId: 'russia-map', flagClass: 'flag-ru',
+      titleHtml: 'Russia Guide <span class="de-title">· Russland entdecken</span>',
+      taglineHtml: '<span lang="de">Interaktive Lernkarte · Föderationssubjekte · Hauptstädte · Gespräche A1–C2 (Deutsch lernen)</span><br><span class="en">Interactive learning map · federal subjects · capital cities · conversations A1–C2 (learn German)</span>',
+      hintHtml: '👆 <span lang="de">Klicken Sie auf ein <strong>Föderationssubjekt</strong> oder einen <strong>Städtepunkt</strong>.</span><br><span class="en">Click a <strong>federal subject</strong> or a <strong>city dot</strong>.</span>',
+      legendCity: 'Stadt · City',
+      mapHeadingHtml: 'Karte von Russland <span class="muted">· Map of Russia</span>',
+      legendBoxHtml: '<p class="legend-title"><span lang="de">Nachbarn und Meere</span> · Neighbouring countries and seas</p><p class="legend-body">Norwegen · Norway · Finnland · Finland · Estland · Estonia · Lettland · Latvia · Litauen · Lithuania · Polen · Poland · Belarus · Belarus · Ukraine · Ukraine · Georgien · Georgia · Aserbaidschan · Azerbaijan · Kasachstan · Kazakhstan · Mongolei · Mongolia · China · China · Nordkorea · North Korea · Japan · Japan · USA (Alaska) · USA (Alaska) · Ostsee · Baltic Sea · Schwarzes Meer · Black Sea · Pazifik · Pacific</p><p class="legend-title"><span lang="de">Föderationssubjekte</span> · Federal subjects</p><p class="legend-body">Natural-Earth-Admin-1-Darstellung (inkl. Kaliningrad-Einsatz; Tschukotka über den Antimeridian zusammengeführt). Krim und Sewastopol sind international umstritten und hier wie bei Natural Earth beschriftet · Natural Earth Admin-1 depiction (incl. Kaliningrad inset; Chukotka unwrapped across the antimeridian). Crimea and Sevastopol are internationally disputed and labelled here as in Natural Earth.</p>',
+      regionWordDe: 'Föderationssubjekt', regionWordEn: 'federal subject',
+      stateOrder: null,
+      dataKey: 'GG_RU_DATA', lifeKey: 'GG_RU_CITY_LIFE', famousKey: 'GG_RU_FAMOUS_PEOPLE'
+    },
     world: {
       id: 'world', mapId: 'world-map', flagClass: 'flag-world', isGlobe: true,
       titleHtml: 'World Guide <span class="de-title">· Die Welt entdecken</span>',
-      taglineHtml: '<span lang="de">3D-Weltkugel · fünf Lernländer · per Klick zur Landkarte</span><br><span class="en">3D world globe · five learning countries · click to open a country map</span>',
+      taglineHtml: '<span lang="de">3D-Weltkugel · sechs Lernländer · per Klick zur Landkarte</span><br><span class="en">3D world globe · six learning countries · click to open a country map</span>',
       hintHtml: '🌐 <span lang="de"><strong>Ziehen</strong> zum Drehen · <strong>Mausrad/+−</strong> zum Zoomen · <strong>Klick</strong> auf ein hervorgehobenes Land.</span><br><span class="en"><strong>Drag</strong> to rotate · <strong>wheel/+−</strong> to zoom · <strong>click</strong> a highlighted country.</span>',
       legendCity: 'Hervorgehoben · Highlighted',
       mapHeadingHtml: '3D-Weltkugel <span class="muted">· 3D world globe</span>',
-      legendBoxHtml: '<p class="legend-title"><span lang="de">Fünf Lernländer</span> · Five learning countries</p><ul class="world-legend-swatches"><li><span class="swatch" style="background:#e85d04"></span> Deutschland · Germany</li><li><span class="swatch" style="background:#d00000"></span> China · China</li><li><span class="swatch" style="background:#3a86ff"></span> USA · United States</li><li><span class="swatch" style="background:#ffba08"></span> Spanien · Spain</li><li><span class="swatch" style="background:#2a9d8f"></span> Italien · Italy</li></ul><p class="legend-body"><span lang="de">Ziehen zum Drehen · Mausrad oder +/− zum Zoomen · Klick öffnet die Landkarte. Alle Länder mit Grenzen; fünf Lernländer hervorgehoben. Längen- und Breitengrade beschriftet.</span><br><span class="en">Drag to rotate · mouse wheel or +/− to zoom · click opens that country map. All countries have borders; five learning countries highlighted. Longitude and latitude labeled.</span></p><p class="legend-title"><span lang="de">Daten</span> · Data</p><p class="legend-body">Natural Earth 1:110m Admin 0 (gemeinfrei · public domain), lokal eingebettet · embedded offline</p>',
+      legendBoxHtml: '<p class="legend-title"><span lang="de">Sechs Lernländer</span> · Six learning countries</p><ul class="world-legend-swatches"><li><span class="swatch" style="background:#e85d04"></span> Deutschland · Germany</li><li><span class="swatch" style="background:#d00000"></span> China · China</li><li><span class="swatch" style="background:#3a86ff"></span> USA · United States</li><li><span class="swatch" style="background:#ffba08"></span> Spanien · Spain</li><li><span class="swatch" style="background:#2a9d8f"></span> Italien · Italy</li><li><span class="swatch" style="background:#9b5de5"></span> Russland · Russia</li></ul><p class="legend-body"><span lang="de">Ziehen zum Drehen · Mausrad oder +/− zum Zoomen · Klick öffnet die Landkarte. Alle Länder mit Grenzen; sechs Lernländer hervorgehoben. Längen- und Breitengrade beschriftet.</span><br><span class="en">Drag to rotate · mouse wheel or +/− to zoom · click opens that country map. All countries have borders; six learning countries highlighted. Longitude and latitude labeled.</span></p><p class="legend-title"><span lang="de">Daten</span> · Data</p><p class="legend-body">Natural Earth 1:110m Admin 0 (gemeinfrei · public domain), lokal eingebettet · embedded offline</p>',
       regionWordDe: 'Land', regionWordEn: 'country',
       stateOrder: [],
       dataKey: 'GG_WORLD_DATA', lifeKey: 'GG_WORLD_CITY_LIFE', famousKey: 'GG_WORLD_FAMOUS_PEOPLE'
@@ -522,8 +534,22 @@
   }
   function lifeSource(src) {
     if (!src) return '';
-    var scopeDe = src.scope === 'city' ? 'Stadtwert' : src.scope === 'state' ? 'Landeswert' : src.scope === 'region' ? 'Regionswert' : 'Bundeswert';
-    var scopeEn = src.scope === 'city' ? 'city figure' : src.scope === 'state' ? 'state figure' : src.scope === 'region' ? 'region figure' : 'national figure';
+    var scopeCode = src.scope || '';
+    var scopeDe, scopeEn;
+    if (scopeCode === 'city') { scopeDe = 'Stadtwert'; scopeEn = 'city figure'; }
+    else if (scopeCode === 'state') { scopeDe = 'Landeswert'; scopeEn = 'state figure'; }
+    else if (scopeCode === 'region') { scopeDe = 'Regionswert'; scopeEn = 'region figure'; }
+    else if (scopeCode === 'national' || scopeCode === 'overview') {
+      scopeDe = scopeCode === 'overview' ? 'Überblick' : 'Bundeswert';
+      scopeEn = scopeCode === 'overview' ? 'overview' : 'national figure';
+    } else if (scopeCode) {
+      /* free-text scope from non-DE packs (e.g. Russia city/subject labels) */
+      scopeDe = scopeCode;
+      scopeEn = scopeCode;
+    } else {
+      scopeDe = 'Bundeswert';
+      scopeEn = 'national figure';
+    }
     var link = src.url ? '<a href="' + esc(src.url) + '" target="_blank" rel="noopener">' + esc(src.name) + '</a>' : esc(src.name || '');
     return '<p class="life-source"><span lang="de">Quelle</span> · Source: ' + link +
       (src.year ? ' (' + esc(String(src.year)) + ')' : '') +
@@ -680,8 +706,8 @@
         bilingualLead(h.leadDe, h.leadEn) +
         '<p class="life-chart-note"><span lang="de">' + esc(h.unavailableDe || 'Keine belegte Mietzahl aus unseren Quellen vorhanden.') + '</span><br>' +
         '<span class="en">' + esc(h.unavailableEn || 'No sourced rent figure is available in our sources here.') + '</span></p>' +
-        '<h4 lang="de">Kaufpreise <span class="en">· Purchase prices</span> (€/m²)</h4>' +
-        barChart([{ de: h.buyLabelDe || 'Kaufpreis Angebot', en: h.buyLabelEn || 'Asking purchase price', value: h.buyAptPerSqm, color: '#1e40af' }], { unit: ' €', aria: 'Purchase prices per square metre' }) +
+        '<h4 lang="de">Kaufpreise <span class="en">· Purchase prices</span> (' + esc(h.buyUnit || '€/m²') + ')</h4>' +
+        barChart([{ de: h.buyLabelDe || 'Kaufpreis Angebot', en: h.buyLabelEn || 'Asking purchase price', value: h.buyAptPerSqm, color: '#1e40af' }], { unit: (h.buyChartUnit != null ? h.buyChartUnit : ' €'), aria: 'Purchase prices' }) +
         lifeSource(h.buySrc) +
         lifeVocab(h.vocab) + '</section>';
     } else {
@@ -701,7 +727,7 @@
       lifePhoto(h.img, 'Wohnen', 'Housing') +
       bilingualLead(h.leadDe, h.leadEn) +
       '<h4 lang="de">Miete <span class="en">· Rent</span> (' + esc(h.rentUnit || '€/m²') + ')</h4>' +
-      barChart(rentItems, { unit: (h.chartUnit || ' €'), aria: 'Rent per square metre' }) +
+      barChart(rentItems, { unit: (h.chartUnit != null ? h.chartUnit : ' €'), aria: 'Rent per square metre' }) +
       lifeSource(h.rentSrc);
     if (h.buyAptPerSqm) {
       var buyItems = [
@@ -710,8 +736,8 @@
       if (h.buyHousePerSqm) {
         buyItems.push({ de: 'Einfamilienhaus Bestand', en: 'Existing house', value: h.buyHousePerSqm, color: '#46962b' });
       }
-      html += '<h4 lang="de">Kaufpreise <span class="en">· Purchase prices</span> (€/m²)</h4>' +
-        barChart(buyItems, { unit: ' €', aria: 'Purchase prices per square metre' }) +
+      html += '<h4 lang="de">Kaufpreise <span class="en">· Purchase prices</span> (' + esc(h.buyUnit || '€/m²') + ')</h4>' +
+        barChart(buyItems, { unit: (h.buyChartUnit != null ? h.buyChartUnit : ' €'), aria: 'Purchase prices' }) +
         lifeSource(h.buySrc);
       if (!h.buyHousePerSqm) {
         html += '<p class="life-chart-note"><span lang="de">Ein Haus-Kaufpreis €/m² ist in dieser Quelle für die Stadt nicht ausgewiesen.</span><br>' +
@@ -947,6 +973,7 @@
         '<button type="button" class="chip" data-jump-country="us"><span lang="de">USA</span> <span class="small">· United States</span></button>' +
         '<button type="button" class="chip" data-jump-country="es"><span lang="de">Spanien</span> <span class="small">· Spain</span></button>' +
         '<button type="button" class="chip" data-jump-country="it"><span lang="de">Italien</span> <span class="small">· Italy</span></button>' +
+        '<button type="button" class="chip" data-jump-country="ru"><span lang="de">Russland</span> <span class="small">· Russia</span></button>' +
         '</div></section>';
       updateSpeechStatus();
       return;
@@ -956,7 +983,8 @@
       cn: ['China entdecken, Ort für Ort', 'Explore China, one place at a time'],
       us: ['USA entdecken, Ort für Ort', 'Explore the USA, one place at a time'],
       es: ['Spanien entdecken, Ort für Ort', 'Explore Spain, one place at a time'],
-      it: ['Italien entdecken, Ort für Ort', 'Explore Italy, one place at a time']
+      it: ['Italien entdecken, Ort für Ort', 'Explore Italy, one place at a time'],
+      ru: ['Russland entdecken, Ort für Ort', 'Explore Russia, one place at a time']
     }[currentCountry] || ['Deutschland entdecken, Ort für Ort', 'Explore Germany, one place at a time'];
     var regionListTitle = {
       de: ['Die 16 Bundesländer', 'The 16 federal states'],
@@ -1185,8 +1213,8 @@
       if (kv.length !== 2) return;
       var k = decodeURIComponent(kv[0]);
       var v = decodeURIComponent(kv[1]);
-      if (k === 'country' && (v === 'de' || v === 'cn' || v === 'us' || v === 'es' || v === 'it' || v === 'world' || v === 'germany' || v === 'china' || v === 'usa' || v === 'spain' || v === 'italy')) {
-        out.country = v === 'germany' ? 'de' : v === 'china' ? 'cn' : v === 'usa' ? 'us' : v === 'spain' ? 'es' : v === 'italy' ? 'it' : v === 'world' ? 'world' : v;
+      if (k === 'country' && (v === 'de' || v === 'cn' || v === 'us' || v === 'es' || v === 'it' || v === 'ru' || v === 'world' || v === 'germany' || v === 'china' || v === 'usa' || v === 'spain' || v === 'italy' || v === 'russia')) {
+        out.country = v === 'germany' ? 'de' : v === 'china' ? 'cn' : v === 'usa' ? 'us' : v === 'spain' ? 'es' : v === 'italy' ? 'it' : v === 'russia' ? 'ru' : v === 'world' ? 'world' : v;
       } else if (k === 'state' || k === 'city') {
         out.type = k; out.id = v;
       }
@@ -1231,7 +1259,7 @@
     var meta = COUNTRY_META[id];
 
     // maps / globe
-    ['germany-map','china-map','usa-map','spain-map','italy-map','world-map'].forEach(function (mid) {
+    ['germany-map','china-map','usa-map','spain-map','italy-map','russia-map','world-map'].forEach(function (mid) {
       var el = document.getElementById(mid);
       if (!el) return;
       if (mid === meta.mapId) el.removeAttribute('hidden');

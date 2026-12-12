@@ -15,7 +15,8 @@
 | `js/us-data.js` / `us-city-life.js` / `us-famous-people.js` | USA packs |
 | `js/es-data.js` / `es-city-life.js` / `es-famous-people.js` | Spain packs (`GG_ES_*`) |
 | `js/it-data.js` / `it-city-life.js` / `it-famous-people.js` | Italy packs (`GG_IT_*`) |
-| `js/app.js` | Interaction, rendering, speech, hash, field filter, 5-country switcher |
+| `js/ru-data.js` / `ru-city-life.js` / `ru-famous-people.js` | Russia packs (`GG_RU_*`) |
+| `js/app.js` | Interaction, rendering, speech, hash, field filter, country switcher (World + 6 learning countries) |
 | `images/` | Local photos (offline) |
 | `images/ATTRIBUTION.md` | Wikimedia Commons source, license, author per file |
 | `images/mapping.json` | Helper map from logical food/sight keys → local paths (used by fetch/patch tooling) |
@@ -108,3 +109,16 @@ Supporting JSON/text under `scripts/` (`levels-a2-c2.json`, `note_de.json`, logs
 | `build-notes/countries/es_admin1.geojson` / `it_admin1.geojson` | Dissolved Natural Earth provinces |
 | `build-notes/countries/spain_seed.json` / `italy_seed.json` | Sights, food, streets, famous seeds |
 | `images/es/` / `images/it/` | Offline streets, sights, food, city-life, famous portraits |
+
+
+### Russia authoring (2026-12-11)
+
+| Script / artefact | Role |
+| --- | --- |
+| `scripts/build_russia_map.py` | Russia SVG + Kaliningrad inset + Chukotka unwrap → `build-notes/countries/russia_map.svg` |
+| `scripts/build_russia_packs.py` | Emit `js/ru-*.js` from capitals + curated/default content |
+| `scripts/download_ru_images.py` | Wikimedia Commons downloads under `images/ru/` |
+| `build-notes/countries/ru_admin1.geojson` | Natural Earth Admin-1 for Russia (85 subjects) |
+| `build-notes/countries/ru_capitals.json` | Capitals / administrative centres |
+| `images/ru/` | Offline streets, sights, food, city-life, famous portraits |
+| Disputed territories | Crimea & Sevastopol included as Natural Earth places them; labelled disputed in UI/docs |

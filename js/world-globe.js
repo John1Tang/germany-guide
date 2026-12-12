@@ -7,7 +7,8 @@
     CHN: { country: 'cn', de: 'China', en: 'China', color: '#d00000' },
     USA: { country: 'us', de: 'USA', en: 'United States', color: '#3a86ff' },
     ESP: { country: 'es', de: 'Spanien', en: 'Spain', color: '#ffba08' },
-    ITA: { country: 'it', de: 'Italien', en: 'Italy', color: '#2a9d8f' }
+    ITA: { country: 'it', de: 'Italien', en: 'Italy', color: '#2a9d8f' },
+    RUS: { country: 'ru', de: 'Russland', en: 'Russia', color: '#9b5de5' }
   };
 
   var DEG = Math.PI / 180;

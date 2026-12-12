@@ -2,7 +2,7 @@
 
 This folder outlines how the **Germany Guide** offline learning site is implemented today.
 
-It started as the Germany map outline and now also documents the China, United States, Spain, and Italy maps plus the five-country switcher.
+It started as the Germany map outline and now also documents the China, United States, Spain, Italy, and Russia maps plus the country switcher (World + six learning countries).
 
 ## Doc index
 
@@ -14,6 +14,7 @@ It started as the Germany map outline and now also documents the China, United S
 | [04-city-life-sections.md](04-city-life-sections.md) | Five city-only sections in `js/city-life.js` (culture, politics, population, housing, education) |
 | [05-famous-people.md](05-famous-people.md) | Full-width famous-people band, 50-year spans, field tags, known gaps |
 | [06-files-and-data.md](06-files-and-data.md) | File map, image folders, attribution, data shapes, sourcing & offline constraint |
+| [07-russia.md](07-russia.md) | Russia federal-subject map, disputed-territory note, gaps |
 
 ## Short outline of the site
 
@@ -37,11 +38,11 @@ It started as the Germany map outline and now also documents the China, United S
 
 Counts were read from the code on the documentation date; regenerate locally if the data files change.
 
-## Multi-country maps (2026-12-10)
+## Multi-country maps (2026-12-10, Russia 2026-12-11)
 
-In addition to Germany, the site includes interactive maps for **China**, the **United States**, **Spain**, and **Italy**.
+In addition to Germany, the site includes interactive maps for **China**, the **United States**, **Spain**, **Italy**, and **Russia**.
 
-- Top-left switcher order: Deutschland · Germany · China · China · USA · United States · Spanien · Spain · Italien · Italy
-- Hash deep links: `#country=es&city=madrid`, `#country=it&city=roma` (legacy `#city=munich` stays Germany)
-- Separate data packs: `js/es-*.js`, `js/it-*.js` (same pattern as `china-*.js` / `us-*.js`)
+- Top-left switcher order: Welt · World · Deutschland · Germany · China · China · USA · United States · Spanien · Spain · Italien · Italy · Russland · Russia
+- Hash deep links: `#country=es&city=madrid`, `#country=it&city=roma`, `#country=ru&city=moscow` / `#country=russia&city=moscow` (legacy `#city=munich` stays Germany)
+- Separate data packs: `js/es-*.js`, `js/it-*.js`, `js/ru-*.js` (same pattern as `china-*.js` / `us-*.js`)
 - See [02-map.md](02-map.md) and [06-files-and-data.md](06-files-and-data.md) for details.
