@@ -991,7 +991,8 @@
       cn: ['Provinzen und Regionen', 'Provinces and regions'],
       us: ['Die 50 Staaten + D.C.', 'The 50 states + D.C.'],
       es: ['Autonome Gemeinschaften, Ceuta und Melilla', 'Autonomous communities, Ceuta and Melilla'],
-      it: ['Die 20 Regionen', 'The 20 regions']
+      it: ['Die 20 Regionen', 'The 20 regions'],
+      ru: ['Die Föderationssubjekte', 'The federal subjects']
     }[currentCountry] || ['Die 16 Bundesländer', 'The 16 federal states'];
     panel.innerHTML =
       '<span class="panel-kicker">Willkommen · Welcome</span>' +

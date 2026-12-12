@@ -1,4 +1,4 @@
-window.RU_CITY_LIFE = {
+window.GG_RU_CITY_LIFE = {
   "gorno-altaysk": {
     "culture": {
       "leadDe": "Gorno-Altaisk zeigt altaische Bergrepublik-Kultur: typische Orte sind Nationalmuseum Anokhin, Kapelle / Stadtkirche, Ulala-Fluss / Stadtblick.",
