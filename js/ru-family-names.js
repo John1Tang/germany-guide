@@ -1548,7 +1548,17 @@
         }
       ]
     },
-    "powerful": [],
+        "powerful": [
+      {
+        "name": "Орловы · Orlov",
+        "originDe": "Witali Petrowitsch Orlow; Murmansker; Gründer und Eigentümer des Fischereiholdings „Norebo“ mit Sitz in Murmansk.",
+        "originEn": "Vitaly Petrovich Orlov; Murmansk native; founder and owner of the “Norebo” fishing holding headquartered in Murmansk.",
+        "aboutDe": "Witali Petrowitsch Orlow, Absolvent der Murmansker Höheren Ingenieur-Seefahrtsschule (1991), gründete mit Partnern 1997/98 den späteren Fischereiholding „Norebo“ (zunächst „Karat“); die Konzernzentrale liegt in Murmansk, Schmidststraße 43. „Norebo“ wuchs zum größten Fischereiholding Russlands mit Fangunternehmen im Nordwesten und Fernen Osten, eigener Verarbeitung und Handel; 2017 überschritt Bloomberg Orlows Vermögen die Marke von 1 Mrd. US-Dollar. RBC bezeichnete den Murmansker als reichsten Mann der Region; der Hauptsitz und die Führung des Konzerns bleiben in Murmansk verankert.",
+        "aboutEn": "Vitaly Petrovich Orlov, a 1991 graduate of the Murmansk Higher Marine Engineering School, co-founded in 1997/98 what became the “Norebo” fishing holding (first “Karat”); the group’s head office is in Murmansk at 43 Schmidt Street. “Norebo” grew into Russia’s largest fishing holding, with catching companies in the Northwest and Far East plus its own processing and trading arms; in 2017 Bloomberg put Orlov’s fortune above US$1 billion. RBC called the Murmansk native the richest person in the region; the holding’s headquarters and leadership remain anchored in Murmansk.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%9D%D0%BE%D1%80%D0%B5%D0%B1%D0%BE",
+        "sourceLabel": "Wikipedia — Норебо; RBC «Рыбный король» (Murmansk native, HQ, billionaire)"
+      }
+    ],
     "vocab": [
       {
         "de": "der Familienname",
@@ -1567,8 +1577,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Für diese Stadt sind hier keine besonders gut belegten, namentlich genannten mächtigen oder vermögenden Familien hinterlegt; die Plätze bleiben leer, statt sie mit ungeprüften Namen aufzufüllen.",
-    "powerfulNoteEn": "No especially well-documented, named powerful or wealthy families are stored here for this city; slots stay empty rather than padding with unverified names."
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
+    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "petrozavodsk": {
     "leadDe": "Für Petrozavodsk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -3892,7 +3902,17 @@
         }
       ]
     },
-    "powerful": [],
+        "powerful": [
+      {
+        "name": "Мамедовы · Mamedov",
+        "originDe": "Hikmet Aligeidarowitsch Mamedow; Gründer des Handelshauses „Brider“ in Birobidschan; Abgeordneter der Gesetzgebenden Versammlung des Jüdischen Autonomen Gebiets.",
+        "originEn": "Hikmet Aligeydarovich Mamedov; founder of the “Brider” trading house in Birobidzhan; deputy of the Legislative Assembly of the Jewish Autonomous Oblast.",
+        "aboutDe": "Hikmet Aligeidarowitsch Mamedow baute in Birobidschan aus dem Handelshaus „Brider“ ein regionales Unternehmensnetz mit Wurstfabrik, Supermarktketten „Schan“, „Pensioner“ und „Brider“, der Apothekenkette „Bira-Farm“, einer Bäckerei und einer Konditorei auf. Er ist Abgeordneter der Gesetzgebenden Versammlung des Jüdischen Autonomen Gebiets in mehreren Einberufungen und wurde als Ehrenbürger der Region ausgezeichnet. Sein Geschäftssitz liegt im Zentrum Birobidschans; die Marke gilt lokal als Visitenkarte der Wirtschaft des Gebiets.",
+        "aboutEn": "Hikmet Aligeydarovich Mamedov built from the “Brider” trading house in Birobidzhan a regional business network with a sausage plant, the supermarket chains “Shan”, “Pensioner” and “Brider”, the pharmacy chain “Bira-Pharm”, a bakery and a confectionery. He has been a deputy of the Legislative Assembly of the Jewish Autonomous Oblast in several convocations and was named an honorary citizen of the region. His business base is in central Birobidzhan; the brand is treated locally as a calling card of the oblast’s economy.",
+        "source": "https://riabir.ru/320543/",
+        "sourceLabel": "РИА Биробиджан — Hikmet Mamedov jubilee profile; EAOMedia interview on Birobidzhan business"
+      }
+    ],
     "vocab": [
       {
         "de": "der Familienname",
@@ -3911,8 +3931,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Für diese Stadt sind hier keine besonders gut belegten, namentlich genannten mächtigen oder vermögenden Familien hinterlegt; die Plätze bleiben leer, statt sie mit ungeprüften Namen aufzufüllen.",
-    "powerfulNoteEn": "No especially well-documented, named powerful or wealthy families are stored here for this city; slots stay empty rather than padding with unverified names."
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
+    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "khabarovsk": {
     "leadDe": "Für Khabarovsk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -6270,7 +6290,17 @@
         }
       ]
     },
-    "powerful": [],
+        "powerful": [
+      {
+        "name": "Христовы · Khristov",
+        "originDe": "Vladimir Kirillowitsch Christow (1949–2020); Eigentümer und Aufsichtsratsvorsitzender von PAO „Susumansoloto“; lebte in Magadan.",
+        "originEn": "Vladimir Kirillovich Khristov (1949–2020); owner and board chairman of PJSC “Susumanzoloto”; lived in Magadan.",
+        "aboutDe": "Vladimir Kirillowitsch Christow kam Ende der 1980er Jahre an den Susumaner Bergbau-Aufbereitungskombinat in der Magadaner Region, wurde Anfang der 1990er Jahre Chefingenieur und 1991 Generaldirektor; der Kombinat gehörte zum Magadaner Verband „Seweroostoksoloto“. Er baute PAO „Susumansoloto“ mit Hauptsitz in Magadan zur größten Goldfördergesellschaft der Magadaner Region aus (2019 Platz 11 in Russland) und hielt mit seiner Frau etwa 87 % der Anteile; Forbes schätzte sein Vermögen 2020 auf etwa 500 Mio. US-Dollar. Er lebte in Magadan, saß in mehreren Einberufungen der Magadaner Gebietsduma, und Familienangehörige arbeiteten im Unternehmen.",
+        "aboutEn": "Vladimir Kirillovich Khristov joined the Susuman mining and processing combine in Magadan Oblast in the late 1980s, became chief engineer in the early 1990s and general director in 1991; the combine belonged to the Magadan association “Severoostokzoloto”. He built PJSC “Susumanzoloto”, headquartered in Magadan, into the Magadan region’s largest gold producer (11th in Russia in 2019) and with his wife held about 87% of the shares; in 2020 Forbes put his fortune at about US$500 million. He lived in Magadan, sat in several convocations of the Magadan Oblast Duma, and family members worked in the company.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%A5%D1%80%D0%B8%D1%81%D1%82%D0%BE%D0%B2,_%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80_%D0%9A%D0%B8%D1%80%D0%B8%D0%BB%D0%BB%D0%BE%D0%B2%D0%B8%D1%87",
+        "sourceLabel": "Wikipedia — Владимир Кириллович Христов; HQ location from Сусуманзолото article"
+      }
+    ],
     "vocab": [
       {
         "de": "der Familienname",
@@ -6289,8 +6319,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Für diese Stadt sind hier keine besonders gut belegten, namentlich genannten mächtigen oder vermögenden Familien hinterlegt; die Plätze bleiben leer, statt sie mit ungeprüften Namen aufzufüllen.",
-    "powerfulNoteEn": "No especially well-documented, named powerful or wealthy families are stored here for this city; slots stay empty rather than padding with unverified names."
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
+    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "yuzhno-sakhalinsk": {
     "leadDe": "Für Yuzhno Sakhalinsk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -7809,8 +7839,18 @@
         }
       ]
     },
-    "powerful": [],
-    "vocab": [
+        "powerful": [
+      {
+        "name": "Илюмжиновы · Ilyumzhinov",
+        "originDe": "Kirsan Nikolajewitsch Iljumschinow (geb. 1962 in Elista); Unternehmer; 1993–2010 Präsident bzw. Oberhaupt Kalmückiens.",
+        "originEn": "Kirsan Nikolayevich Ilyumzhinov (b. 1962 in Elista); entrepreneur; 1993–2010 president/head of Kalmykia.",
+        "aboutDe": "Kirsan Nikolajewitsch Iljumschinow wurde am 5. April 1962 in Elista geboren, besuchte dort die Schule Nr. 3 und arbeitete am örtlichen Werk „Swesda“. 1990 gründete er die internationale Körperschaft „SAN“ und stand bis 1993 an der Spitze von mehr als 50 Firmen, Banken und Börsen; im selben Jahr wurde er zum ersten Präsidenten der Republik Kalmückien gewählt und blieb bis 2010 an der Spitze der Republik. In Elista ließ er für die Schacholympiade 1998 den Komplex „Siti-Chess“ (Stadt der Schache) errichten und war ab 2000 Präsident des Fußballklubs „Uralan“ Elista; 1995–2018 war er Präsident des Weltschachbunds FIDE.",
+        "aboutEn": "Kirsan Nikolayevich Ilyumzhinov was born on 5 April 1962 in Elista, attended School No. 3 there and worked at the local “Zvezda” plant. In 1990 he founded the international corporation “SAN” and until 1993 headed more than 50 companies, banks and exchanges; the same year he was elected the first president of the Republic of Kalmykia and remained at the head of the republic until 2010. In Elista he had the “City-Chess” complex built for the 1998 Chess Olympiad and from 2000 was president of the football club “Uralan” Elista; from 1995 to 2018 he was president of the world chess federation FIDE.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%98%D0%BB%D1%8E%D0%BC%D0%B6%D0%B8%D0%BD%D0%BE%D0%B2,_%D0%9A%D0%B8%D1%80%D1%81%D0%B0%D0%BD_%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B5%D0%B2%D0%B8%D1%87",
+        "sourceLabel": "Wikipedia — Кирсан Николаевич Илюмжинов; City-Chess and business from kirsan.today"
+      }
+    ],
+        "vocab": [
       {
         "de": "der Familienname",
         "en": "family name / surname"
@@ -7826,15 +7866,6 @@
       {
         "de": "die Dynastie",
         "en": "dynasty"
-      },
-      {
-        "name": "Илюмжиновы · Ilyumzhinov",
-        "originDe": "Kirsan Nikolajewitsch Iljumschinow (geb. 1962 in Elista); Unternehmer; 1993–2010 Präsident bzw. Oberhaupt Kalmückiens.",
-        "originEn": "Kirsan Nikolayevich Ilyumzhinov (b. 1962 in Elista); entrepreneur; 1993–2010 president/head of Kalmykia.",
-        "aboutDe": "Kirsan Nikolajewitsch Iljumschinow wurde am 5. April 1962 in Elista geboren, besuchte dort die Schule Nr. 3 und arbeitete am örtlichen Werk „Swesda“. 1990 gründete er die internationale Körperschaft „SAN“ und stand bis 1993 an der Spitze von mehr als 50 Firmen, Banken und Börsen; im selben Jahr wurde er zum ersten Präsidenten der Republik Kalmückien gewählt und blieb bis 2010 an der Spitze der Republik. In Elista ließ er für die Schacholympiade 1998 den Komplex „Siti-Chess“ (Stadt der Schache) errichten und war ab 2000 Präsident des Fußballklubs „Uralan“ Elista; 1995–2018 war er Präsident des Weltschachbunds FIDE.",
-        "aboutEn": "Kirsan Nikolayevich Ilyumzhinov was born on 5 April 1962 in Elista, attended School No. 3 there and worked at the local “Zvezda” plant. In 1990 he founded the international corporation “SAN” and until 1993 headed more than 50 companies, banks and exchanges; the same year he was elected the first president of the Republic of Kalmykia and remained at the head of the republic until 2010. In Elista he had the “City-Chess” complex built for the 1998 Chess Olympiad and from 2000 was president of the football club “Uralan” Elista; from 1995 to 2018 he was president of the world chess federation FIDE.",
-        "source": "https://ru.wikipedia.org/wiki/%D0%98%D0%BB%D1%8E%D0%BC%D0%B6%D0%B8%D0%BD%D0%BE%D0%B2,_%D0%9A%D0%B8%D1%80%D1%81%D0%B0%D0%BD_%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B5%D0%B2%D0%B8%D1%87",
-        "sourceLabel": "Wikipedia — Кирсан Николаевич Илюмжинов; City-Chess and business from kirsan.today"
       }
     ],
     "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
@@ -9618,8 +9649,18 @@
         }
       ]
     },
-    "powerful": [],
-    "vocab": [
+        "powerful": [
+      {
+        "name": "Зубицкие · Zubitsky",
+        "originDe": "Boris Dawydowitsch Subizki (1947–2017); Generaldirektor des Kemerowoer Kokswerks 1995–1999; Mitinhaber der Industrie-Metallurgie-Holding „Koks“.",
+        "originEn": "Boris Davydovich Zubitsky (1947–2017); general director of the Kemerovo coke plant 1995–1999; co-owner of the Industrial Metallurgical Holding “Koks”.",
+        "aboutDe": "Boris Dawydowitsch Subizki wurde am 16. Dezember 1947 in Kemerowo geboren und arbeitete ab 1968 am Kemerowoer Kokschemiewerk vom Schlosser bis zum Produktionsleiter; 1991–1995 war er Abteilungsleiter und stellvertretender Generaldirektor, 1995 erwarb er etwa 10 % der Aktien und war 1995–1999 Generaldirektor von AO „Koks“. Auf dem Kemerowoer Kokswerk baute er mit seinen Söhnen Jewgeni und Andrei den Familienanteil am Industrie-Metallurgie-Holding „Koks“ auf; Forbes schätzte das Vermögen jedes der drei um 2016 auf etwa 0,35 Mrd. US-Dollar. 1999–2016 war er Abgeordneter der Staatsduma von der Kemerowoer Region.",
+        "aboutEn": "Boris Davydovich Zubitsky was born on 16 December 1947 in Kemerovo and from 1968 worked at the Kemerovo coke-chemical plant from fitter to production head; in 1991–1995 he was department head and deputy general director, in 1995 he acquired about 10% of the shares, and in 1995–1999 he was general director of AO “Koks”. On the Kemerovo coke plant he and his sons Yevgeny and Andrey built the family’s stake in the Industrial Metallurgical Holding “Koks”; around 2016 Forbes put each of the three at about US$0.35 billion. In 1999–2016 he was a State Duma deputy from the Kemerovo region.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%97%D1%83%D0%B1%D0%B8%D1%86%D0%BA%D0%B8%D0%B9,_%D0%91%D0%BE%D1%80%D0%B8%D1%81_%D0%94%D0%B0%D0%B2%D1%8B%D0%B4%D0%BE%D0%B2%D0%B8%D1%87",
+        "sourceLabel": "Wikipedia — Борис Давыдович Зубицкий; Forbes family figures from Sibdepo"
+      }
+    ],
+        "vocab": [
       {
         "de": "der Familienname",
         "en": "family name / surname"
@@ -9635,15 +9676,6 @@
       {
         "de": "die Dynastie",
         "en": "dynasty"
-      },
-      {
-        "name": "Зубицкие · Zubitsky",
-        "originDe": "Boris Dawydowitsch Subizki (1947–2017); Generaldirektor des Kemerowoer Kokswerks 1995–1999; Mitinhaber der Industrie-Metallurgie-Holding „Koks“.",
-        "originEn": "Boris Davydovich Zubitsky (1947–2017); general director of the Kemerovo coke plant 1995–1999; co-owner of the Industrial Metallurgical Holding “Koks”.",
-        "aboutDe": "Boris Dawydowitsch Subizki wurde am 16. Dezember 1947 in Kemerowo geboren und arbeitete ab 1968 am Kemerowoer Kokschemiewerk vom Schlosser bis zum Produktionsleiter; 1991–1995 war er Abteilungsleiter und stellvertretender Generaldirektor, 1995 erwarb er etwa 10 % der Aktien und war 1995–1999 Generaldirektor von AO „Koks“. Auf dem Kemerowoer Kokswerk baute er mit seinen Söhnen Jewgeni und Andrei den Familienanteil am Industrie-Metallurgie-Holding „Koks“ auf; Forbes schätzte das Vermögen jedes der drei um 2016 auf etwa 0,35 Mrd. US-Dollar. 1999–2016 war er Abgeordneter der Staatsduma von der Kemerowoer Region.",
-        "aboutEn": "Boris Davydovich Zubitsky was born on 16 December 1947 in Kemerovo and from 1968 worked at the Kemerovo coke-chemical plant from fitter to production head; in 1991–1995 he was department head and deputy general director, in 1995 he acquired about 10% of the shares, and in 1995–1999 he was general director of AO “Koks”. On the Kemerovo coke plant he and his sons Yevgeny and Andrey built the family’s stake in the Industrial Metallurgical Holding “Koks”; around 2016 Forbes put each of the three at about US$0.35 billion. In 1999–2016 he was a State Duma deputy from the Kemerovo region.",
-        "source": "https://ru.wikipedia.org/wiki/%D0%97%D1%83%D0%B1%D0%B8%D1%86%D0%BA%D0%B8%D0%B9,_%D0%91%D0%BE%D1%80%D0%B8%D1%81_%D0%94%D0%B0%D0%B2%D1%8B%D0%B4%D0%BE%D0%B2%D0%B8%D1%87",
-        "sourceLabel": "Wikipedia — Борис Давыдович Зубицкий; Forbes family figures from Sibdepo"
       }
     ],
     "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
@@ -10250,6 +10282,25 @@
         "source": "http://www.kp-info.ru/sites/default/files/7st-2022-4.pdf",
         "sourceLabel": "Кабели и провода — юбилей Э. А. Боксимера; Optikenergo site and RusCable interview"
       }
+    ,
+      {
+        "name": "Кубанцевы · Kubantsev",
+        "originDe": "Ilja Iwanowitsch Kubanzew; Kaufmann der 2. Gilde und Stadthaupt von Saransk 1853–1855; Familie weiterer Stadtoberhäupter.",
+        "originEn": "Ilya Ivanovich Kubantsev; 2nd-guild merchant and city head of Saransk 1853–1855; family of further city heads.",
+        "aboutDe": "Ilja Iwanowitsch Kubanzew, Kaufmann der 2. Gilde, war 1853–1855 Stadthaupt von Saransk und ließ 60 Laternen für die Innenstadt sowie die ersten Brettertrottoire setzen. 1870 führte der Kaufmann der 1. Gilde Wassili Iwanowitsch Kubanzew die Stadt und ließ steinerne Brücken bauen; Dmitri Iljitsch Kubanzew erwirkte als Stadthaupt die Führung der Moskau–Kasan-Eisenbahn durch Saransk und die Stelle eines städtischen Feldschers. Die Familie erscheint in Saransker Kirchenbüchern als erbliche Ehrenbürger und Kaufmannsdynastie über mehrere Generationen.",
+        "aboutEn": "Ilya Ivanovich Kubantsev, a 2nd-guild merchant, was city head of Saransk in 1853–1855 and had 60 street lamps installed in the centre plus the first board sidewalks. In 1870 the 1st-guild merchant Vasily Ivanovich Kubantsev led the city and had stone bridges built; Dmitry Ilyich Kubantsev, as city head, secured the Moscow–Kazan railway’s route through Saransk and a municipal feldsher post. Church registers in Saransk record the family as hereditary honorary citizens and a multi-generation merchant dynasty.",
+        "source": "https://xn--80aa4alnee.xn--p1ai/other/1/saransk_and_el_mayor.php",
+        "sourceLabel": "Администрация г.о. Саранск — Саранск и его градоначальники; метрики via VGD «Саранская старина»"
+      },
+      {
+        "name": "Фалилеевы · Falileev",
+        "originDe": "Dmitri Fjodorowitsch Falilejew; Kaufmann der 2. Gilde; acht Jahre Stadthaupt von Saransk.",
+        "originEn": "Dmitry Fyodorovich Falileev; 2nd-guild merchant; city head of Saransk for eight years.",
+        "aboutDe": "Dmitri Fjodorowitsch Falilejew, Kaufmann der 2. Gilde, leitete Saransk acht Jahre als Stadthaupt. Unter ihm entstand 1883 die steinerne Brücke am Uspenski-Hang (heute Abstieg der Krasnoarmeiskaja-Straße); 1886 wurde der Spasski-Dom fertiggestellt und eine steinerne Kapelle zum Gedenken an Kaiser Alexander II. auf dem Uspenski-Platz errichtet. Ein Erlass verbot, Stadthäuser mit Stroh zu decken, was die Brandgefahr in Saransk deutlich senkte.",
+        "aboutEn": "Dmitry Fyodorovich Falileev, a 2nd-guild merchant, led Saransk as city head for eight years. Under him the stone bridge on Uspenskaya hill was built in 1883 (today the descent along Krasnoarmeyskaya Street); in 1886 the Spassky Cathedral was completed and a stone chapel in memory of Emperor Alexander II was raised on Uspenskaya Square. A decree banned straw roofs on city houses, which sharply reduced fires in Saransk.",
+        "source": "https://xn--80aa4alnee.xn--p1ai/other/1/saransk_and_el_mayor.php",
+        "sourceLabel": "Администрация г.о. Саранск — Саранск и его градоначальники"
+      }
     ],
     "vocab": [
       {
@@ -10269,8 +10320,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
-    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "kaluga": {
     "leadDe": "Für Kaluga gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
