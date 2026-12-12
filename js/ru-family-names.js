@@ -118,15 +118,6 @@
         "aboutEn": "Grigory Ivanovich Choros-Gurkin (1870–1937) was born in Ulala (today Gorno-Altaysk), studied at the Academy under Shishkin, and became the first professional Altaian landscape painter. In 1918 he helped establish Altai self-government in Ulala. A monument in Gorno-Altaysk honours him.",
         "source": "https://en.wikipedia.org/wiki/Grigory_Gurkin",
         "sourceLabel": "https://en.wikipedia.org/wiki/Grigory_Gurkin"
-      },
-      {
-        "name": "Таныгины · Tanygin",
-        "originDe": "Tanygin erscheint unter altaischen Elite-/öffentlichen Namen um Gorno-Altaisk.",
-        "originEn": "Tanygin appears among Altai elite/public names around Gorno-Altaysk.",
-        "aboutDe": "Tanygin erscheint unter den öffentlichen und Bildungsfiguren der altaischen Hauptstadt Gorno-Altaisk. Schul- und Amtsarbeit banden den Namen an die junge Republikhauptstadt.",
-        "aboutEn": "Tanygin appears among public and educational figures of the Altai capital Gorno-Altaysk. School and office work tied the name to the young republic capital. The name belongs to the documented city elite.",
-        "source": "https://en.wikipedia.org/wiki/Gorno-Altaysk",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Gorno-Altaysk"
       }
     ],
     "vocab": [
@@ -147,8 +138,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "pskov": {
     "leadDe": "Für Pskov gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -1066,12 +1057,12 @@
     "powerful": [
       {
         "name": "Аушевы · Aushev",
-        "originDe": "Die Auschews sind eine namentliche politische Familie Inguschetiens; Magas ist die moderne Hauptstadt.",
-        "originEn": "The Aushevs are a named political family of Ingushetia; Magas is the modern capital.",
-        "aboutDe": "Ruslan Auschew war Präsident Inguschetiens. Amtsmacht band den Familiennamen an die Republik. Magas als Hauptstadt ist der administrative Bezug.",
-        "aboutEn": "Ruslan Aushev was president of Ingushetia. Office power tied the family name to the republic. Magas as capital is the administrative link.",
-        "source": "https://en.wikipedia.org/wiki/Ruslan_Aushev",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Ruslan_Aushev"
+        "originDe": "Ruslan Sultanowitsch Auschew; erster Präsident Inguschetiens, Gründung von Magas.",
+        "originEn": "Ruslan Sultanovich Aushev; first president of Ingushetia, founding of Magas.",
+        "aboutDe": "Ruslan Sultanowitsch Auschew (geb. 1954), sowjetischer Offizier und Held der Sowjetunion, war 1993–2001 erster Präsident der Republik Inguschetien. Am 23. Februar 1994 legte er den Grundstein der neuen Hauptstadt Magas; der Bau folgte dem Erlass Jelzins vom 15. April 1994. Magas verdankt der Präsidentschaft Auschew seine Gründung als republikanische Hauptstadt.",
+        "aboutEn": "Ruslan Sultanovich Aushev (b. 1954), Soviet officer and Hero of the Soviet Union, was first president of the Republic of Ingushetia in 1993–2001. On 23 February 1994 he laid the foundation stone of the new capital Magas; construction followed Yeltsin’s decree of 15 April 1994. Magas owes its founding as republican capital to Aushev’s presidency.",
+        "source": "https://kspmagas.ru/istoriya-goroda/",
+        "sourceLabel": "КСП Магас — История города"
       }
     ],
     "vocab": [
@@ -1205,30 +1196,21 @@
     "powerful": [
       {
         "name": "Кадыровы · Kadyrov",
-        "originDe": "Die Kadyrows sind die namentliche politische Machtfamilie Tschetscheniens mit Zentrum Grosny.",
-        "originEn": "The Kadyrovs are the named political power family of Chechnya with Grozny as centre.",
-        "aboutDe": "Amts- und Sicherheitsmacht konzentriert sich in der Hauptstadt. Der Familienname ist öffentlich bekannt. Grosny ist der klare Bezug.",
-        "aboutEn": "Office and security power concentrates in the capital. The family name is publicly known. Grozny is the clear link.",
-        "source": "https://en.wikipedia.org/wiki/Kadyrov_family",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Kadyrov_family"
+        "originDe": "Achmat-Hadschi Kadyrow; erster Präsident Tschetscheniens, Moschee „Herz Tschetscheniens“.",
+        "originEn": "Akhmat-Hadji Kadyrov; first president of Chechnya, “Heart of Chechnya” mosque.",
+        "aboutDe": "Achmat-Hadschi Kadyrow (1951–2004) war Mufti und ab 2003 erster Präsident der Tschetschenischen Republik; nach seinem Tod wurde die 2006–2008 erbaute Freitagsmoschee „Herz Tschetscheniens“ in Grosny nach ihm benannt (Eröffnung 17. Oktober 2008, ca. 10.000 Plätze). Die Familie hält seither die politische Führung der Republik mit Sitz in Grosny. Grosny ist klarer Bezug von Amt und Stiftung.",
+        "aboutEn": "Akhmat-Hadji Kadyrov (1951–2004) was mufti and from 2003 first president of the Chechen Republic; after his death the Friday mosque “Heart of Chechnya,” built in Grozny in 2006–2008, was named for him (opened 17 October 2008, about 10,000 capacity). The family has since held the republic’s political leadership with Grozny as seat. Grozny is clearly the link of office and endowment.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B5%D1%80%D0%B4%D1%86%D0%B5_%D0%A7%D0%B5%D1%87%D0%BD%D0%B8",
+        "sourceLabel": "Wikipedia — Сердце Чечни"
       },
       {
         "name": "Чермоевы · Chermoyev",
-        "originDe": "Die Tschermoews waren eine einflussreiche tschetschenische Familie; Tapa Tschermoew wurde Premierminister der Bergrepublik.",
-        "originEn": "The Chermoyevs were an influential Chechen family; Tapa Chermoyev became prime minister of the Mountain Republic.",
-        "aboutDe": "Ölvermögen und politische Ämter trugen den Status vor der Sowjetzeit. Grosny war urbane Bühne dieses Einflusses.",
-        "aboutEn": "Oil wealth and political offices sustained their standing before the Soviet era. Grozny was the urban stage of that influence.",
-        "source": "https://en.wikipedia.org/wiki/Tapa_Tchermoeff",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Tapa_Tchermoeff"
-      },
-      {
-        "name": "Яндаровы · Yandarov",
-        "originDe": "Die Jandarows gehören zu den dokumentierten tschetschenischen Adels-/Elitenamen um Grosny.",
-        "originEn": "The Yandarovs rank among documented Chechen noble/elite names around Grozny.",
-        "aboutDe": "Die Jandarows gehören zu den dokumentierten tschetschenischen Adels-/Elitenamen; Genealogien führen sie im Terek-Raum um Grosny. Landprestige und regionale Macht trugen den Status vor der Sowjetzeit. Grosny war urbanes Zentrum dieses Elitenraums.",
-        "aboutEn": "The Yandarovs belong to documented Chechen noble/elite names; genealogies place them in the Terek area around Grozny. Landed prestige and regional power sustained their standing before the Soviet era. Grozny was the urban centre of that elite space.",
-        "source": "https://en.wikipedia.org/wiki/Grozny",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Grozny"
+        "originDe": "Tapa Arzujewitsch Tschermojew (1882–1937); Ölunternehmer, Premier der Bergrepublik.",
+        "originEn": "Tapa Artsuevich Chermoyev (1882–1937); oil industrialist, Mountain Republic premier.",
+        "aboutDe": "Tapa (Abdul Medschid) Arzujewitsch Tschermojew wurde am 15. März 1882 in Grosny geboren; Vater General Arzu Tschermojew ließ sich nach dem Russisch-Türkischen Krieg dort nieder. Tapa, erblicher Adel ab 1899, wurde Ölunternehmer und vom 11. Mai bis 15. Dezember 1918 Premier der Republik der Bergvölker des Nordkaukasus. Grosny war Geburtsort und frühe Bühne der Dynastie.",
+        "aboutEn": "Tapa (Abdul Mejid) Artsuevich Chermoyev was born in Grozny on 15 March 1882; father General Artsu Chermoyev settled there after the Russo-Turkish War. Tapa, hereditary nobility from 1899, became an oil industrialist and from 11 May to 15 December 1918 premier of the Mountain Republic of the North Caucasus. Grozny was the dynasty’s birthplace and early stage.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%A7%D0%B5%D1%80%D0%BC%D0%BE%D0%B5%D0%B2,_%D0%A2%D0%B0%D0%BF%D0%B0_%D0%90%D1%80%D1%86%D1%83%D0%B5%D0%B2%D0%B8%D1%87",
+        "sourceLabel": "Wikipedia — Чермоев, Тапа Арцуевич"
       }
     ],
     "vocab": [
@@ -1249,8 +1231,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "makhachkala": {
     "leadDe": "Für Makhachkala gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -1361,15 +1343,6 @@
     },
     "powerful": [
       {
-        "name": "Далгаты · Dalgat",
-        "originDe": "Die Dalgats sind eine bekannte dagestanische Familie mit öffentlichem Einfluss; Machatschkala ist die Hauptstadt.",
-        "originEn": "The Dalgats are a well-known Dagestani family with public influence; Makhachkala is the capital.",
-        "aboutDe": "Bashir Dalgat war ein dagestanischer Jurist, Ethnograph und öffentlicher Intellektueller; der Familienname Dalgat gehört zur dokumentierten Elite um die Hauptstadt. Wissenschaftliche und Amtskarrieren banden den Namen an Machatschkala als neues Zentrum. Der Name steht für gebildete Stadtelite der frühen Sowjetzeit.",
-        "aboutEn": "Bashir Dalgat was a Dagestani jurist, ethnographer and public intellectual; the Dalgat family name belongs to the documented elite around the capital. Scholarly and office careers tied the name to Makhachkala as the new centre. The name stands for the educated urban elite of the early Soviet period.",
-        "source": "https://en.wikipedia.org/wiki/Makhachkala",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Makhachkala"
-      },
-      {
         "name": "Шамхалы · Shamkhal",
         "originDe": "Die Schamchale von Tarki prägten den Dagestaner Raum um Machatschkala.",
         "originEn": "The Shamkhals of Tarki shaped the Dagestani space around Makhachkala.",
@@ -1377,6 +1350,15 @@
         "aboutEn": "The Shamkhals of Tarki ruled much of Dagestan from the 16th to 19th centuries; their residence at Tarki sat immediately beside later Makhachkala. Russian treaties and campaigns ended the princely power, yet the title shaped the region. Makhachkala grew as a Russian port and administrative city next to that older centre.",
         "source": "https://en.wikipedia.org/wiki/Shamkhalate_of_Tarki",
         "sourceLabel": "https://en.wikipedia.org/wiki/Shamkhalate_of_Tarki"
+      },
+      {
+        "name": "Далгаты · Dalgat",
+        "originDe": "Baschir Kerimowitsch Dalgat (1870–1934); Jurist, Ethnograph, Staatsanwalt der DagSSR.",
+        "originEn": "Bashir Kerimovich Dalgat (1870–1934); jurist, ethnographer, Dagestan ASSR prosecutor.",
+        "aboutDe": "Baschir Kerimowitsch Dalgat (5.10.1870 Urachi – 1934 Machatschkala), Darginer, studierte in Sankt Petersburg und wurde Kaukasologe, Ethnograph und Jurist. 1924–1925 war er Staatsanwalt der Dagestanischen ASSR und leitete die Justizabteilung des DagCIK; er starb in Machatschkala. Amt und Werk binden die Familie an die Hauptstadt.",
+        "aboutEn": "Bashir Kerimovich Dalgat (5 Oct 1870 Uraji – 1934 Makhachkala), a Dargin, studied in St Petersburg and became a Caucasologist, ethnographer and jurist. In 1924–1925 he was prosecutor of the Dagestan ASSR and headed the DagCIK justice department; he died in Makhachkala. Office and scholarship tie the family to the capital.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%94%D0%B0%D0%BB%D0%B3%D0%B0%D1%82,_%D0%91%D0%B0%D1%88%D0%B8%D1%80_%D0%9A%D0%B5%D1%80%D0%B8%D0%BC%D0%BE%D0%B2%D0%B8%D1%87",
+        "sourceLabel": "Wikipedia — Далгат, Башир Керимович"
       }
     ],
     "vocab": [
@@ -2488,22 +2470,13 @@
     },
     "powerful": [
       {
-        "name": "Шереметевы · Sheremetev",
-        "originDe": "Scheremetew-Besitz erscheint im Kursker Adelsraum.",
-        "originEn": "Sheremetev holdings appear in the Kursk noble space.",
-        "aboutDe": "Scheremetew-Güter lagen auch im Kursker Gouvernement; Landrenten trugen dynastisches Vermögen. Kursk als Gouvernementsstadt verwaltete diesen Adelsraum. Der Name steht für Großgrundbesitz der Region.",
-        "aboutEn": "Sheremetev estates also lay in Kursk Governorate; land rents fed dynastic wealth. Kursk as governorate city administered that noble space. The name stands for great landholding in the region.",
-        "source": "https://en.wikipedia.org/wiki/House_of_Sheremetev",
-        "sourceLabel": "https://en.wikipedia.org/wiki/House_of_Sheremetev"
-      },
-      {
         "name": "Анненковы · Annenkov",
-        "originDe": "Annenkow erscheint unter Kursker Adels-/Güternamen.",
-        "originEn": "Annenkov appears among Kursk noble/estate names.",
-        "aboutDe": "Die Annenkows gehörten zum Kursker Adel mit Gütern und Dienststellen. Landbesitz trug den Status in der Schwarzerde-Region. Kursk war Gouvernementszentrum.",
-        "aboutEn": "The Annenkovs belonged to Kursk nobility with estates and service posts. Landholding sustained their standing in the black-earth region. Kursk was the governorate centre.",
-        "source": "https://en.wikipedia.org/wiki/Kursk",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Kursk"
+        "originDe": "Iwan Petrowitsch Annenkow (1711–1784); Kursker Adelsmarschall, Gut Karmanowo.",
+        "originEn": "Ivan Petrovich Annenkov (1711–1784); Kursk marshal of nobility, Karmanovo estate.",
+        "aboutDe": "Iwan Petrowitsch Annenkow (1711–1784), Kursker Gutsbesitzer und Gouvernements-Adelsmarschall, verdreifachte in 40 Jahren seine Güter auf rund 4.000 Desjatinen und etwa 150 Leibeigene; Hauptsitz war Karmanowo, daneben Scherebzowo, Lebjaschje und Mokwa. Er unterhielt ein Leibeigenentheater und ließ Archivquellen zur Kursker Geschichte kopieren. Das steinerne Herrenhaus in Karmanowo bleibt das Dokument der Familie; Kursk war der Verwaltungsbezug.",
+        "aboutEn": "Ivan Petrovich Annenkov (1711–1784), Kursk landowner and provincial marshal of the nobility, tripled his estates in 40 years to about 4,000 desyatins and some 150 serfs; the head seat was Karmanovo, with Zherebtsovo, Lebyazhye and Mokva besides. He kept a serf theatre and had archival sources on Kursk history copied. The stone manor at Karmanovo remains the family’s document; Kursk was the administrative link.",
+        "source": "https://nashural.ru/russia/usadba-annenkova/",
+        "sourceLabel": "Наш Урал — Усадьба Анненковых (Карманово)"
       },
       {
         "name": "Новосильцевы · Novosiltsev",
@@ -2533,8 +2506,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "belgorod": {
     "leadDe": "Für Belgorod gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -2645,24 +2618,6 @@
     },
     "powerful": [
       {
-        "name": "Юсуповы · Yusupov",
-        "originDe": "Die Jusupows gehörten zu den reichsten Adels-Häusern Russlands mit Gütern im Süden Zentralrusslands.",
-        "originEn": "The Yusupovs ranked among Russia’s richest noble houses with estates in southern central Russia.",
-        "aboutDe": "Landrenten trugen enormes Vermögen. Belgorod liegt in diesem historischen Güterraum. Der Name steht für adeligen Großgrundbesitz.",
-        "aboutEn": "Land rents fed huge wealth. Belgorod sits in that historical estate space. The name stands for noble great landholding.",
-        "source": "https://en.wikipedia.org/wiki/House_of_Yusupov",
-        "sourceLabel": "https://en.wikipedia.org/wiki/House_of_Yusupov"
-      },
-      {
-        "name": "Станкевичи · Stankevich",
-        "originDe": "Stankewitsch erscheint unter Belgoroder Adels-/Güternamen.",
-        "originEn": "Stankevich appears among Belgorod noble/estate names.",
-        "aboutDe": "Die Stankewitschs gehörten zum Adel des Belgoroder Grenzraums mit Gütern und Ämtern. Landrente trug den Status in der Festungsregion. Belgorod war Gouvernements- und Regionalzentrum.",
-        "aboutEn": "The Stankeviches belonged to the nobility of the Belgorod frontier with estates and offices. Land rent sustained their standing in the fortress region. Belgorod was governorate and regional centre.",
-        "source": "https://en.wikipedia.org/wiki/Belgorod",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Belgorod"
-      },
-      {
         "name": "Чумичевы · Chumichev",
         "originDe": "Nikolai Tschumitschew; Kirchenbau, öffentliche Bank und Armenhaus.",
         "originEn": "Nikolai Chumichev; church building, public bank and almshouse.",
@@ -2690,8 +2645,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "voronezh": {
     "leadDe": "Für Voronezh gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -4539,15 +4494,6 @@
         "sourceLabel": "Трамплин — Омск купеческий / Козьмины"
       },
       {
-        "name": "Сыромятниковы · Syromyatnikov",
-        "originDe": "Iwan Fjodorowitsch Syromjatnikow; Tobolsker Kaufmann 2. Gilde, Irtysch-Handel.",
-        "originEn": "Ivan Fyodorovich Syromyatnikov; Tobolsk 2nd-guild merchant, Irtysh trade.",
-        "aboutDe": "Iwan Fjodorowitsch Syromjatnikow (geb. 1742), Kaufmann 2. Gilde in Tobolsk, und die Brüder Iwan und Jakow führten Steuerpachten, Lieferungen an Behörden und Tauschhandel an der Petropawlowsker Zollstelle (Manufakturwaren gegen Vieh). Die Syromjatnikows zählen zu den belegten westsibirischen Kaufmannshäusern des Irtysch-Korridors, dessen späteres Verwaltungszentrum Omsk wurde. Omsk bleibt der regionale Bezug.",
-        "aboutEn": "Ivan Fyodorovich Syromyatnikov (b. 1742), 2nd-guild merchant in Tobolsk, and brothers Ivan and Yakov ran tax farms, government supply contracts and exchange trade at the Petropavlovsk customs (manufactures for livestock). The Syromyatnikovs rank among documented West Siberian merchant houses of the Irtysh corridor, whose later administrative centre was Omsk. Omsk remains the regional link.",
-        "source": "https://forum.vgd.ru/1256/125009/",
-        "sourceLabel": "ВГД — Сыромятниковы (Тобольск / Западная Сибирь)"
-      },
-      {
         "name": "Шанины · Shanina",
         "originDe": "Marija Alexandrowna Shanina (1864–1920); Kaufhaus am Ljubinski-Prospekt.",
         "originEn": "Maria Alexandrovna Shanina (1864–1920); department store on Lyubinsky Prospect.",
@@ -4564,6 +4510,15 @@
         "aboutEn": "Alexei Andreevich Batyushkin, 2nd-guild merchant and Kozmin in-law (marriage to Ulyana Timofeyevna), founded the Omsk branch; son Kapiton Alexeyevich (teachers’ seminary 1877) built the stone house at Irtysh Embankment 9—later Kolchak’s residence, today the Civil War History Centre. The family shaped education and real estate in Omsk. Omsk was clearly the seat.",
         "source": "https://omsk.aif.ru/society/kollizii_vremeni_kak_slozhilas_sudba_izvestnogo_omskogo_roda_batyushkinyh",
         "sourceLabel": "АиФ Омск — род Батюшкиных"
+      },
+      {
+        "name": "Штумпфы · Stumpf",
+        "originDe": "Filipp Filippovitsch Schtumpf (1864–1921); Agronom, Fabriken, Börsenkomitee.",
+        "originEn": "Philipp Philippovich Stumpf (1864–1921); agronomist, factories, exchange committee.",
+        "aboutDe": "Filipp Filippovitsch Schtumpf (1864–1921) kam 1898 als Hauptagronom der Steppe nach Omsk; er pachtete bei Troizkoje über 7.000 ha Musterwirtschaft, besaß Butter- und Käsefabriken und war Vorsitzender des Börsenkomitees sowie Stadtduma-Abgeordneter. Sein Holzhaus an der Plotnikowskaja (heute Walichanowa 10) beherbergt das Belov-Museum. Omsk war klarer Sitz.",
+        "aboutEn": "Philipp Philippovich Stumpf (1864–1921) came to Omsk in 1898 as chief agronomist of the Steppe Territory; he leased over 7,000 ha of model farming near Troitskoye, owned butter and cheese factories, and chaired the exchange committee as a city-duma deputy. His wooden house on Plotnikovskaya (today Valikhanova 10) now holds the Belov Museum. Omsk was clearly the seat.",
+        "source": "http://belovmuseum.ru/about/shtumpf-house",
+        "sourceLabel": "Омский музей Кондратия Белова — Дом Штумпфа"
       }
     ],
     "vocab": [
@@ -6932,15 +6887,6 @@
     },
     "powerful": [
       {
-        "name": "Эверстовы · Everstov",
-        "originDe": "Die Everstows erscheinen als namentliche Linien im Raum Jakutsk.",
-        "originEn": "The Everstovs appear as named lines in the Yakutsk area.",
-        "aboutDe": "Pelz- und Regionalhandel trugen den Status. Jakutsk ist das Verwaltungszentrum. Der Name wird in Regionaldarstellungen genannt.",
-        "aboutEn": "Fur and regional trade sustained their standing. Yakutsk is the administrative centre. The name is cited in regional accounts.",
-        "source": "https://en.wikipedia.org/wiki/Yakutsk",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Yakutsk"
-      },
-      {
         "name": "Атласовы · Atlasov",
         "originDe": "Atlasow prägte die frühe Jakutsker Eroberungs-/Stadtgeschichte.",
         "originEn": "Atlasov shaped early Yakutsk conquest/city history.",
@@ -6968,8 +6914,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "saint-petersburg": {
     "leadDe": "Für Saint Petersburg gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -8230,26 +8176,7 @@
         }
       ]
     },
-    "powerful": [
-      {
-        "name": "Алачевы · Alachev",
-        "originDe": "Die Alatschews waren ein dokumentiertes Fürsten-/Elitehaus der Chanten im Ob-Raum; Chanty-Mansijsk ist die moderne Hauptstadt.",
-        "originEn": "The Alachevs were a documented Khanty princely/elite house of the Ob region; Khanty-Mansiysk is the modern capital.",
-        "aboutDe": "Vormoderne Führungslinien sind namentlich überliefert. Ölzeit-Eliten werden hier nicht als erfundene Clans eingesetzt.",
-        "aboutEn": "Pre-modern leadership lines are transmitted by name. Oil-age elites are not inserted as invented clans.",
-        "source": "https://en.wikipedia.org/wiki/Khanty-Mansiysk",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Khanty-Mansiysk"
-      },
-      {
-        "name": "Кайдаловы · Kaydalov",
-        "originDe": "Kaidalow erscheint unter Chanty-Mansijsker Regionalnamen.",
-        "originEn": "Kaydalov appears among Khanty-Mansiysk regional names.",
-        "aboutDe": "Kaidalow erscheint in der öffentlichen Geschichte der Chanty-Mansijsker Hauptstadt. Amts- und Stadtrollen banden den Namen an Chanty-Mansijsk.",
-        "aboutEn": "Kaydalov appears in the public history of the Khanty-Mansiysk capital. Office and civic roles tied the name to Khanty-Mansiysk. The name belongs to the documented capital elite.",
-        "source": "https://en.wikipedia.org/wiki/Khanty-Mansiysk",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Khanty-Mansiysk"
-      }
-    ],
+    "powerful": [],
     "vocab": [
       {
         "de": "der Familienname",
@@ -8268,8 +8195,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 0 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 0 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "lipetsk": {
     "leadDe": "Für Lipetsk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -8380,15 +8307,6 @@
     },
     "powerful": [
       {
-        "name": "Пастуховы · Pastukhov",
-        "originDe": "Pastuchow-Verbindungen erscheinen in der Industriegeschichte des Lipetsker Raums.",
-        "originEn": "Pastukhov ties appear in the industrial history of the Lipetsk area.",
-        "aboutDe": "Eisenindustrie prägte die Region. Lipetsk ist der Verwaltungsbezug. Der Name wird in Regionaldarstellungen genannt.",
-        "aboutEn": "Iron industry shaped the region. Lipetsk is the administrative link. The name is cited in regional accounts.",
-        "source": "https://en.wikipedia.org/wiki/Lipetsk",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Lipetsk"
-      },
-      {
         "name": "Кожины · Kozhin",
         "originDe": "Iossif Iwanowitsch Koschin; Gut Repez ab 1761, Fabriken und Brennereien.",
         "originEn": "Iosif Ivanovich Kozhin; Repec estate from 1761, factories and distilleries.",
@@ -8425,8 +8343,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "tambov": {
     "leadDe": "Für Tambov gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -9236,15 +9154,6 @@
         "sourceLabel": "Пензенская энциклопедия — Финогеевы"
       },
       {
-        "name": "Шереметевы · Sheremetev",
-        "originDe": "Scheremetew-Besitz erscheint auch im Pensaer Gouvernementsraum.",
-        "originEn": "Sheremetev holdings also appear in the Penza governorate space.",
-        "aboutDe": "Scheremetew-Güter reichten in das Pensaner Gouvernement; Landrenten trugen dynastisches Vermögen. Pensa verwaltete Teile dieses Adelsraums. Der Name steht für Großgrundbesitz.",
-        "aboutEn": "Sheremetev estates reached into Penza Governorate; land rents fed dynastic wealth. Penza administered parts of that noble space. The name stands for great landholding.",
-        "source": "https://en.wikipedia.org/wiki/House_of_Sheremetev",
-        "sourceLabel": "https://en.wikipedia.org/wiki/House_of_Sheremetev"
-      },
-      {
         "name": "Казеевы · Kazeev",
         "originDe": "Stepan Antonowitsch Kasejew (1818–1885); „Tuchkönige“ des Suragebiets.",
         "originEn": "Stepan Antonovich Kazeev (1818–1885); “cloth kings” of the Sura region.",
@@ -9261,6 +9170,15 @@
         "aboutEn": "Dmitry Vasilyevich Zolotarev (b. 1774) founded in 1815 on the Ardym at Zolotaryovka a cloth factory that shipped up to 60,000 arshins of uniform cloth a year to the army; in 1832 he passed the estate to Sergei and Pavel, who moved the factory to Alexeyevka (today Zolotaryovka). The Zolotarevs were Penza nobles and manufacturers. Penza was the governorate and market seat.",
         "source": "https://penzanews.ru/region/encyclopedia/9345-2009",
         "sourceLabel": "ПензаNews — Золотаревы"
+      },
+      {
+        "name": "Очкины · Ochkin",
+        "originDe": "Iwan Iwanowitsch Otschkin; Kaufmann 1. Gilde, Mühle, Sägewerk, Stadthaupt.",
+        "originEn": "Ivan Ivanovich Ochkin; 1st-guild merchant, mill, sawmill, town head.",
+        "aboutDe": "Iwan Iwanowitsch Otschkin (1732–nach 1800), Kaufmann 1. Gilde und „imenity grazhdanin“, handelte ab 1775 in Pensa, baute Anfang der 1780er eine Mehlmühle mit vier Gängen und ein Sägewerk, 1795 eine Gerberei und war 1787–1790 Stadthaupt. Michail Petrowitsch (1743–1821) und Alexei Fjodorowitsch führten Kirchenstiftungen und weitere Stadthaupt-Amtszeiten. Pensa war klarer Sitz der Dynastie.",
+        "aboutEn": "Ivan Ivanovich Ochkin (1732–after 1800), 1st-guild merchant and “imenity grazhdanin,” traded in Penza from 1775, built in the early 1780s a flour mill with four runs and a sawmill, in 1795 a tannery, and was town head in 1787–1790. Mikhail Petrovich (1743–1821) and Alexei Fyodorovich continued church endowments and further town-head terms. Penza was clearly the dynasty’s seat.",
+        "source": "https://penza-enc.ru/wiki/%D0%9E%D1%87%D0%BA%D0%B8%D0%BD%D1%8B",
+        "sourceLabel": "Пензенская энциклопедия — Очкины"
       }
     ],
     "vocab": [
@@ -12906,22 +12824,22 @@
     },
     "powerful": [
       {
-        "name": "Сурины · Surin",
-        "originDe": "Surin-Kaufleute erscheinen in der Geschichte des Komi-Raums/Syktywkar.",
-        "originEn": "Surin merchants appear in the history of the Komi area/Syktyvkar.",
-        "aboutDe": "Surin-Kaufleute erscheinen in Syktywkarer/Ust-Syssolsker Handelsquellen. Provinzhandel trug das Vermögen. Syktywkar wurde Hauptstadtbezug.",
-        "aboutEn": "Surin merchants appear in Syktyvkar/Ust-Sysolsk trade sources. Provincial trade built their fortune. Syktyvkar became the capital reference.",
-        "source": "https://en.wikipedia.org/wiki/Syktyvkar",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Syktyvkar"
+        "name": "Жеребцовы · Zherebtsov",
+        "originDe": "Pjotr Wassiljewitsch Scherebzow (1847–1896); Stadthaupt von Ust-Sysolsk 1885–1889.",
+        "originEn": "Pyotr Vasilyevich Zherebtsov (1847–1896); town head of Ust-Sysolsk 1885–1889.",
+        "aboutDe": "Pjotr Wassiljewitsch Scherebzow (25.6.1847–11.9.1896) wurde in Ust-Sysolsk geboren und starb dort; 1885–1889 war er Stadthaupt der späteren Komi-Hauptstadt. Amt und Ortsbindung belegen die Familie als führende Bürgerdynastie von Ust-Sysolsk/Syktywkar. Syktywkar (Ust-Sysolsk) war klarer Sitz.",
+        "aboutEn": "Pyotr Vasilyevich Zherebtsov (25 June 1847–11 September 1896) was born and died in Ust-Sysolsk; in 1885–1889 he was town head of what became the Komi capital. Office and local birth document the family as a leading civic house of Ust-Sysolsk/Syktyvkar. Syktyvkar (Ust-Sysolsk) was clearly the seat.",
+        "source": "https://xn--80adxb5abi4ec.xn--p1ai/attachments/category/3326/1885%20%E2%80%93%201889%20%D0%96%D0%B5%D1%80%D0%B5%D0%B1%D1%86%D0%BE%D0%B2%20%D0%9F.%D0%92",
+        "sourceLabel": "Республика Коми — Жеребцов П. В. (городской голова)"
       },
       {
-        "name": "Жеребцовы · Zherebtsov",
-        "originDe": "Scherebzow erscheint unter Syktywkarer/Komi-Regionalnamen.",
-        "originEn": "Zherebtsov appears among Syktyvkar/Komi regional names.",
-        "aboutDe": "Scherebzow erscheint unter den öffentlichen Figuren der Komi-Hauptstadt Syktywkar. Amtsrollen banden den Namen an die Stadt.",
-        "aboutEn": "Zherebtsov appears among public figures of the Komi capital Syktyvkar. Office roles tied the name to the city. The name belongs to the documented capital elite.",
-        "source": "https://en.wikipedia.org/wiki/Syktyvkar",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Syktyvkar"
+        "name": "Сухановы · Sukhanov",
+        "originDe": "Baschen Leontjewitsch Suchanow; Pelz- und Getreidehandel, Ust-Sysolsk.",
+        "originEn": "Bazhen Leontyevich Sukhanov; fur and grain trade, Ust-Sysolsk.",
+        "aboutDe": "Die Suchanows, seit dem 17. Jahrhundert in Ust-Sysolsk bezeugt, wurden zur einflussreichsten Kaufmannsfamilie des Pogosts; Baschen Leontjewitsch kaufte Pelze für Weliki Ustjug und Moskau, handelte mit Getreide und Industriewaren und mietete 1682 Fluss, Seen und Land. Söhne wurden 1723 als Jarensker Kaufleute geführt und bauten eine Branntweinbrennerei an der Tschowju. Syktywkar (Ust-Sysolsk) war klarer Sitz.",
+        "aboutEn": "The Sukhanovs, attested in Ust-Sysolsk from the 17th century, became the pogost’s most influential merchant house; Bazhen Leontyevich bought furs for Veliky Ustyug and Moscow, traded grain and manufactures, and in 1682 leased a river, lakes and land. Sons were enrolled as Yarensk merchants in 1723 and built a distillery on the Chovyu. Syktyvkar (Ust-Sysolsk) was clearly the seat.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83%D1%85%D0%B0%D0%BD%D0%BE%D0%B2%D1%8B",
+        "sourceLabel": "Wikipedia — Сухановы"
       }
     ],
     "vocab": [
@@ -13410,12 +13328,12 @@
       },
       {
         "name": "Воронцовы · Vorontsov",
-        "originDe": "Woronzow prägte den Kaukasus; Stawropol lag im Verwaltungsraum.",
-        "originEn": "Vorontsov shaped the Caucasus; Stavropol sat in the administrative space.",
-        "aboutDe": "Michail Woronzow war Kaukasus-Vizekönig und prägte Verwaltung und Städtebau; Stawropol lag in seinem Amtsbereich. Vizekönigsmacht trug enormen Einfluss. Der Name steht für imperiale Kaukasusverwaltung.",
-        "aboutEn": "Mikhail Vorontsov was Caucasus viceroy and shaped administration and city-building; Stavropol lay in his jurisdiction. Viceroyal power fed huge influence. The name stands for imperial Caucasus administration.",
-        "source": "https://en.wikipedia.org/wiki/Mikhail_Semyonovich_Vorontsov",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Mikhail_Semyonovich_Vorontsov"
+        "originDe": "Michail Semjonowitsch Woronzow; Kaukasus-Statthalter, Woronzow-Hain in Stawropol.",
+        "originEn": "Mikhail Semyonovich Vorontsov; Caucasus viceroy, Vorontsov Grove in Stavropol.",
+        "aboutDe": "Graf Michail Semjonowitsch Woronzow wurde 1844 Oberbefehlshaber und Statthalter im Kaukasus; unter ihm wurde die Kaukasus-Oblast zur Stawropoler Gouvernements umbenannt, 1850 erschienen die „Stawropolskie gubernskie wedomosti“, und aus dem Stadtforst entstand der Woronzow-Hain – heutiger Zentralpark. Gymnasial-Pensionate für Bergvölker und die Gouvernementsdruckerei gehen auf seine Verwaltung zurück. Stawropol blieb Gouvernementsstadt seines Wirkens.",
+        "aboutEn": "Count Mikhail Semyonovich Vorontsov became commander-in-chief and viceroy in the Caucasus in 1844; under him the Caucasus Oblast was renamed Stavropol Governorate, the Stavropolskie gubernskie vedomosti began in 1850, and the city forest became the Vorontsov Grove—today’s Central Park. Boarding places for highlanders’ children and the guberniya press date from his administration. Stavropol remained the governorate city of his work.",
+        "source": "https://vechorka.ru/article/grafskie-korni-starinnogo-parka",
+        "sourceLabel": "Вечерний Ставрополь — Воронцовская роща"
       },
       {
         "name": "Алафузовы · Alafuzov",
