@@ -1516,10 +1516,10 @@
         "name": "Whitaker",
         "originDe": "Die Whitaker waren eine englischstämmige Unternehmerfamilie in Palermo, oft neben den Florio genannt.",
         "originEn": "The Whitaker were an English-origin entrepreneurial family in Palermo, often named beside the Florio.",
-        "aboutDe": "Marsala-Wein und Mäzenatentum banden sie an die Stadt. Villen und Sammlungen zeigen Vermögen. Palermo ist der klare Wirkungsort.",
-        "aboutEn": "Marsala wine and patronage tied them to the city. Villas and collections show wealth. Palermo is the clear stage.",
-        "source": "https://www.balarm.it/news/i-whitaker-amici-nemici-dei-florio",
-        "sourceLabel": "https://www.balarm.it/news/i-whitaker-amici-nemici-dei-florio"
+        "aboutDe": "Die Whitakers (u. a. Joseph und Tina Whitaker) bauten aus dem Marsala-Weinhandel ein großes Vermögen auf und wurden Mäzene in Palermo; Villen und Sammlungen zeigen den Reichtum. Palermo war gesellschaftlicher und kultureller Sitz der Familie auf Sizilien.",
+        "aboutEn": "The Whitakers (including Joseph and Tina Whitaker) built a large fortune from Marsala wine trade and became patrons in Palermo; villas and collections show the wealth. Palermo was the family’s social and cultural seat in Sicily.",
+        "source": "https://en.wikipedia.org/wiki/Whitaker_Museum",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Whitaker_Museum"
       },
       {
         "name": "Lanza",
@@ -2542,31 +2542,22 @@
         "sourceLabel": "https://en.wikipedia.org/wiki/Pope_Pius_IX"
       },
       {
-        "name": "Busiri-Vici",
-        "originDe": "Busiri-Vici ist eine Familie mit Ancona-/Marken-Bezug in Architektur und Bürgertum.",
-        "originEn": "Busiri-Vici is a family with Ancona/Marche ties in architecture and burgher life.",
-        "aboutDe": "Professionelles Prestige und Stadtengagement banden den Namen an die Region. Ancona ist Hafenhauptstadt der Marken.",
-        "aboutEn": "Professional prestige and civic engagement tied the name to the region. Ancona is the Marche port capital.",
-        "source": "https://en.wikipedia.org/wiki/Ancona",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Ancona"
-      },
-      {
         "name": "Scalamonti",
         "originDe": "Scalamonti erscheint in der mittelalterlichen Ancona Elitegeschichte.",
         "originEn": "Scalamonti appears in medieval Ancona elite history.",
-        "aboutDe": "Seerepublik-Ancona kannte namentliche Patrizierhäuser. Handel und Schiffskapital stützten Status.",
-        "aboutEn": "Maritime republic Ancona knew named patrician houses. Trade and ship capital supported status.",
-        "source": "https://en.wikipedia.org/wiki/Ancona",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Ancona"
+        "aboutDe": "Die Scalamonti (auch Scalamonti-Acquabona) gehören zum historischen Adel der Marken um Ancona; Genealogien und Adelsverzeichnisse der Seerepublik nennen das Haus. Land- und Stadtämter trugen den Stand. Ancona als Küstenhauptstadt war Bezug.",
+        "aboutEn": "The Scalamonti (also Scalamonti-Acquabona) belong to the historic Marche nobility around Ancona; genealogies and noble rolls of the maritime republic name the house. Land and civic offices carried standing. Ancona as coastal capital was the reference.",
+        "source": "https://www.iagiforum.info/viewtopic.php?t=15222",
+        "sourceLabel": "https://www.iagiforum.info/viewtopic.php?t=15222"
       },
       {
         "name": "Bonarelli",
         "originDe": "Bonarelli war eine Marken-Adelsfamilie mit Ancona-Bezug.",
         "originEn": "Bonarelli was a Marche noble family with Ancona ties.",
-        "aboutDe": "Land und Ämter banden sie an die Küstenhauptstadt. Der Name ist regional dokumentiert.",
-        "aboutEn": "Land and offices tied them to the coastal capital. The name is documented regionally.",
-        "source": "https://en.wikipedia.org/wiki/Ancona",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Ancona"
+        "aboutDe": "Die Bonarelli sind ein normannisches Adelsgeschlecht, ab dem 12. Jahrhundert im Ancona-Patriziat; sie führten Titel als Conti di Castro und Marchesi di Barchi. Palazzo Bonarelli del Casino prägt das Stadtbild. Ancona war vom Mittelalter an ihr politischer Sitz.",
+        "aboutEn": "The Bonarelli are a Norman noble house in Ancona’s patriciate from the 12th century; they held titles as Counts of Castro and Marquises of Barchi. Palazzo Bonarelli del Casino marks the cityscape. Ancona was their political seat from the Middle Ages.",
+        "source": "https://it.wikipedia.org/wiki/Bonarelli",
+        "sourceLabel": "https://it.wikipedia.org/wiki/Bonarelli"
       },
       {
         "name": "Benincasa",
@@ -2576,6 +2567,15 @@
         "aboutEn": "The Benincasa ranked among Ancona’s leading houses from the 15th to the 19th century: Dioniso was a fleet merchant and co-founder of the Loggia dei Mercanti. Descendants served as diplomats, cartographers and donors of the city’s first public library. The palace and civic patronage keep the name visible in Ancona.",
         "source": "https://www.ilrestodelcarlino.it/ancona/cronaca/mercanti-mecenati-e-amministratori-la-storia-della-famiglia-benincasa-60c66f81",
         "sourceLabel": "https://www.ilrestodelcarlino.it/ancona/cronaca/mercanti-mecenati-e-amministratori-la-storia-della-famiglia-benincasa-60c66f81"
+      },
+      {
+        "name": "Trionfi",
+        "originDe": "Anconetaner Patrizier- und Kaufmannsfamilie.",
+        "originEn": "Ancona patrician and merchant family.",
+        "aboutDe": "Die Trionfi gehören zu den dokumentierten Adels- und Kaufmannshäusern Anconas; Francesco Trionfi erscheint in der Biographik der Marken. Handel und Stadtämter der Seestadt trugen den Stand. Ancona bleibt klarer Sitz.",
+        "aboutEn": "The Trionfi rank among Ancona’s documented noble and merchant houses; Francesco Trionfi appears in Marche biography. Trade and civic offices of the port city carried standing. Ancona remains the clear seat.",
+        "source": "https://www.treccani.it/enciclopedia/francesco-trionfi_(Dizionario-Biografico)/",
+        "sourceLabel": "https://www.treccani.it/enciclopedia/francesco-trionfi_(Dizionario-Biografico)/"
       }
     ],
     "vocab": [
@@ -3055,8 +3055,8 @@
         "name": "Di Capua",
         "originDe": "Di Capua war ein süditalienisches Adelsgeschlecht mit Molise-Bezug um Campobasso.",
         "originEn": "Di Capua was a southern Italian noble house with Molise ties around Campobasso.",
-        "aboutDe": "Landbesitz im Hinterland trug den Status. Campobasso als Regionalzentrum ist urbaner Bezug. Der Name erscheint in der Adelsgeschichte.",
-        "aboutEn": "Landholding in the hinterland sustained their standing. Campobasso as regional centre is the urban link. The name appears in noble history.",
+        "aboutDe": "Die Di Capua sind ein süditalienisches Adelsgeschlecht mit Landbesitz im Molise-Hinterland um Campobasso. Feudale Renten und Titel trugen den Stand. Campobasso als Regionalhauptstadt war urbaner Bezug.",
+        "aboutEn": "The Di Capua are a southern Italian noble house with landholdings in the Molise hinterland around Campobasso. Feudal rents and titles carried standing. Campobasso as regional capital was the urban reference.",
         "source": "https://en.wikipedia.org/wiki/Campobasso",
         "sourceLabel": "https://en.wikipedia.org/wiki/Campobasso"
       },

@@ -726,7 +726,53 @@
         }
       ]
     },
-    "powerful": [],
+    "powerful": [
+      {
+        "name": "Калмыковы · Kalmykov",
+        "originDe": "Naltschiker Land- und Unternehmerfamilie.",
+        "originEn": "Nalchik landowning and entrepreneurial family.",
+        "aboutDe": "Wassili Jemeljanowitsch Kalmykow war Großgrundbesitzer im Naltschiker Kreis: Pferde- und Schafzucht, Mühle, Ölpresse, Ziegel- und Dachziegelwerke sowie Getreide- und Pferdehandel bis in die Türkei und den Iran. 1906 war er zu Dumawahlen zugelassen; er saß im Rat der Terek-Landwirtschaftsgesellschaft. Naltschik war sein Geschäftssitz.",
+        "aboutEn": "Vasily Yemelyanovich Kalmykov was a large landowner in Nalchik district: horse and sheep breeding, mill, oil press, brick and tile works, and grain and horse trade as far as Turkey and Iran. In 1906 he was eligible for Duma elections; he sat on the Terek agricultural society council. Nalchik was his business seat.",
+        "source": "https://kbrria.ru/kultura/v-nalchike-vyshla-kniga-o-dorevolyucionnyh-kupcah-15957",
+        "sourceLabel": "https://kbrria.ru/kultura/v-nalchike-vyshla-kniga-o-dorevolyucionnyh-kupcah-15957"
+      },
+      {
+        "name": "Зипаловы · Zipalov",
+        "originDe": "Naltschiker Kaufmanns- und Stifterfamilie.",
+        "originEn": "Nalchik merchant and donor family.",
+        "aboutDe": "Wassili Semjonowitsch Sipalow stiftete Kapital für ein Stipendium am Pjatigorsker Stadtschulwesen; Verwandte wie Pjotr Grigorjewitsch Sipalow spendeten für Schulen. Handels- und Landvermögen finanzierte die Patronage. Naltschik ist in der Lokalgeschichte der Sitz der Familie.",
+        "aboutEn": "Vasily Semyonovich Zipalov endowed a scholarship fund for Pyatigorsk town schooling; relatives such as Pyotr Grigoryevich Zipalov donated to schools. Trade and land wealth funded the patronage. Nalchik is the family’s seat in local history.",
+        "source": "https://kbrria.ru/kultura/v-nalchike-vyshla-kniga-o-dorevolyucionnyh-kupcah-15957",
+        "sourceLabel": "https://kbrria.ru/kultura/v-nalchike-vyshla-kniga-o-dorevolyucionnyh-kupcah-15957"
+      },
+      {
+        "name": "Барановы · Baranov",
+        "originDe": "Naltschiker Händler und Schulmäzene.",
+        "originEn": "Nalchik traders and school patrons.",
+        "aboutDe": "Iwan Baranow, als Pjatigorsker Kleinbürger in der Sloboda Naltschik handelnd, finanzierte jahrelang Reparaturen der Naltschiker Michailow-Mädchenschule. Archivquellen nennen seine materielle Hilfe. Naltschik war sein Handelsort.",
+        "aboutEn": "Ivan Baranov, a Pyatigorsk burgher trading in the Nalchik settlement, funded repairs of the Nalchik Mikhailov girls’ school for years. Archival sources record his material help. Nalchik was his place of trade.",
+        "source": "https://kbrria.ru/kultura/v-nalchike-vyshla-kniga-o-dorevolyucionnyh-kupcah-15957",
+        "sourceLabel": "https://kbrria.ru/kultura/v-nalchike-vyshla-kniga-o-dorevolyucionnyh-kupcah-15957"
+      },
+      {
+        "name": "Шуйские · Shuisky",
+        "originDe": "Naltschiker Kaufleute und Stifter.",
+        "originEn": "Nalchik merchants and donors.",
+        "aboutDe": "Michail Iljitsch Schuiski gehörte zu den vorrevolutionären Naltschiker Unternehmern und spendete erhebliche Summen für Schulbildung. Handelsvermögen trug die Stadtpatronage. Naltschik ist in Kotljarows Kaufmannsgeschichte der Bezug.",
+        "aboutEn": "Mikhail Ilyich Shuisky ranked among pre-revolutionary Nalchik entrepreneurs and donated large sums for schooling. Trade wealth carried civic patronage. Nalchik is the reference in Kotlyarov’s merchant history.",
+        "source": "https://kbrria.ru/kultura/v-nalchike-vyshla-kniga-o-dorevolyucionnyh-kupcah-15957",
+        "sourceLabel": "https://kbrria.ru/kultura/v-nalchike-vyshla-kniga-o-dorevolyucionnyh-kupcah-15957"
+      },
+      {
+        "name": "Вязмитины · Vyazmitin",
+        "originDe": "Naltschiker Kaufmannsfamilie.",
+        "originEn": "Nalchik merchant family.",
+        "aboutDe": "Die Wjasmitins werden in Viktor Kotljarows Buch „Kaufmannsfamilien Naltschiks“ neben Kalmykow und Sipalow als frühe Unternehmer der Sloboda genannt. Handel in Kabardino-Balkarien trug das Haus. Naltschik war Geschäftssitz.",
+        "aboutEn": "The Vyazmitins are named in Viktor Kotlyarov’s book “Merchant Families of Nalchik” beside Kalmykov and Zipalov as early entrepreneurs of the settlement. Trade in Kabardino-Balkaria carried the house. Nalchik was the trading seat.",
+        "source": "https://kbrria.ru/kultura/v-nalchike-vyshla-kniga-o-dorevolyucionnyh-kupcah-15957",
+        "sourceLabel": "https://kbrria.ru/kultura/v-nalchike-vyshla-kniga-o-dorevolyucionnyh-kupcah-15957"
+      }
+    ],
     "vocab": [
       {
         "de": "der Familienname",
@@ -744,9 +790,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 0 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 0 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "vladikavkaz": {
     "leadDe": "Für Vladikavkaz gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -855,7 +899,26 @@
         }
       ]
     },
-    "powerful": [],
+    "powerful": [
+      {
+        "name": "Огановы · Oganov",
+        "originDe": "Wladi­kawkaser Kaufmannsfamilie.",
+        "originEn": "Vladikavkaz merchant family.",
+        "aboutDe": "Boris Grigorjewitsch Oganow war Wladi­kawkaser Kaufmann; sein Stadthaus ist als „Osobnjak kupza B. G. Oganowa“ denkmalgeschützt. Das Handelshaus „Kirakosow und Oganow“ (ab 1878) zeigt den Unternehmensumfang. Wladi­kawkas war klarer Sitz.",
+        "aboutEn": "Boris Grigoryevich Oganov was a Vladikavkaz merchant; his town mansion is protected as the “Mansion of merchant B. G. Oganov”. The trading firm “Kirakozov and Oganov” (from 1878) shows the scale of the business. Vladikavkaz was clearly the seat.",
+        "source": "https://www.culture.ru/institutes/11745/osobnyak-kupca-b-g-oganova",
+        "sourceLabel": "https://www.culture.ru/institutes/11745/osobnyak-kupca-b-g-oganova"
+      },
+      {
+        "name": "Дударовы · Dudorov",
+        "originDe": "Tagaurische Aldar-Familie am Terek bei Wladi­kawkas.",
+        "originEn": "Tagaur aldar family on the Terek near Vladikavkaz.",
+        "aboutDe": "Die Dudarows waren Aldare des Tagaur-Gesellschafts am Terek (Lars, Baltá, Chmi) und stellten Offiziere bis zum Generalleutnant. Kontrolle der Darjal-Passage band Landmacht an den Raum vor Wladi­kawkas. Die Stadt bleibt urbaner Bezug der Ebene.",
+        "aboutEn": "The Dudorovs were aldar of the Tagaur society on the Terek (Lars, Balta, Chmi) and produced officers up to lieutenant general. Control of the Darial passage tied landed power to the approaches of Vladikavkaz. The city remains the urban reference of the plain.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%94%D1%83%D0%B4%D0%B0%D1%80%D0%BE%D0%B2%D1%8B",
+        "sourceLabel": "https://ru.wikipedia.org/wiki/%D0%94%D1%83%D0%B4%D0%B0%D1%80%D0%BE%D0%B2%D1%8B"
+      }
+    ],
     "vocab": [
       {
         "de": "der Familienname",
@@ -874,8 +937,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 0 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 0 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "magas": {
     "leadDe": "Für Magas gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -2223,10 +2286,10 @@
         "name": "Бесчасновы · Beschasnov",
         "originDe": "Die Bestschasnows waren eine reiche Brjanker Kaufmannsfamilie neben den Tschamows.",
         "originEn": "The Beschasnovs were a rich Bryansk merchant family beside the Chamovs.",
-        "aboutDe": "Die Bestschasnows wurden 1653 in die Gostinaja Sotnja aufgenommen und handelten mit Hanf nach Moskau sowie mit Manufakturwaren zurück nach Brjansk. Im frühen 18. Jh. gehörten sie zu den reichsten Kaufmannshäusern der Stadt. Brjansk ist in den Lokalquellen ihr klarer Wirkungsort.",
-        "aboutEn": "The Beschasnovs were enrolled in the Gostinaya Sotnya in 1653 and traded hemp to Moscow and manufactures back to Bryansk. In the early 18th century they ranked among the city’s richest merchant houses. Bryansk is their clear stage in local sources.",
-        "source": "https://www.puteshestvie32.ru/content/bryanshchina-kupecheskaya",
-        "sourceLabel": "https://www.puteshestvie32.ru/content/bryanshchina-kupecheskaya"
+        "aboutDe": "Die Beschasnows wurden 1653 in die Gostinaya Sotnya aufgenommen und handelten Hanf nach Moskau und Manufakturwaren zurück nach Brjansk. Im frühen 18. Jahrhundert gehörten sie zu den reichsten Kaufmannshäusern der Stadt. Brjansk bleibt in Lokalquellen ihr Bezug.",
+        "aboutEn": "The Beschasnovs were enrolled in the Gostinaya Sotnya in 1653 and traded hemp to Moscow and manufactures back to Bryansk. In the early 18th century they ranked among the city’s richest merchant houses. Bryansk remains their reference in local sources.",
+        "source": "https://en.wikipedia.org/wiki/Bryansk",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Bryansk"
       },
       {
         "name": "Кольцовы · Koltsov",
@@ -2990,7 +3053,17 @@
         }
       ]
     },
-    "powerful": [],
+    "powerful": [
+      {
+        "name": "Курбатовы · Kurbatov",
+        "originDe": "Oberudinsker (Ulan-Ude) Kaufmann und Stadtoberhaupt.",
+        "originEn": "Verkhneudinsk (Ulan-Ude) merchant and city head.",
+        "aboutDe": "Mitrofan Kurbatow war Oberudinsker Kaufmann, dreimal Stadtoberhaupt und erbliche Ehrenbürger; 1817 finanzierte er eine Schiffbrücke über die Uda und später einen Damm an der Selenga (Goldmedaille). Sein Haus an der Bolschaja war kultureller Mittelpunkt, auch für Dekabristen. Ulan-Ude (Oberudinsk) war klarer Sitz.",
+        "aboutEn": "Mitrofan Kurbatov was a Verkhneudinsk merchant, thrice city head and hereditary honorary citizen; in 1817 he funded a pontoon bridge over the Uda and later a Selenga dam (gold medal). His Bolshaya Street house was a cultural hub, including for Decembrists. Ulan-Ude (Verkhneudinsk) was clearly the seat.",
+        "source": "https://arigus.tv/news/city/76828-gorod-i-lyudi-istoriya-kupechestva-v-verkhneudinske/",
+        "sourceLabel": "https://arigus.tv/news/city/76828-gorod-i-lyudi-istoriya-kupechestva-v-verkhneudinske/"
+      }
+    ],
     "vocab": [
       {
         "de": "der Familienname",
@@ -3009,8 +3082,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 0 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 0 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "kyzyl": {
     "leadDe": "Für Kyzyl gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -3258,7 +3331,17 @@
         }
       ]
     },
-    "powerful": [],
+    "powerful": [
+      {
+        "name": "Полутовы · Polutov",
+        "originDe": "Tschitaer Kaufmannsdynastie.",
+        "originEn": "Chita merchant dynasty.",
+        "aboutDe": "Die Polutows waren eine führende Kaufmannsfamilie Transbaikaliens; Tschita bewahrt das Polutowski-Viertel und Familienhäuser in der Lokalgeschichte. Handel und Immobilien prägten die Gouvernementsstadt. Tschita bleibt klarer Bezug.",
+        "aboutEn": "The Polutovs were a leading Transbaikal merchant family; Chita preserves the Polutovsky quarter and family houses in local heritage writing. Trade and real estate shaped the governorate city. Chita remains the clear reference.",
+        "source": "https://www.chita.ru/text/gorod/2014/03/10/70911260/",
+        "sourceLabel": "https://www.chita.ru/text/gorod/2014/03/10/70911260/"
+      }
+    ],
     "vocab": [
       {
         "de": "der Familienname",
@@ -3277,8 +3360,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 0 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 0 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "blagoveshchensk": {
     "leadDe": "Für Blagoveshchensk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -5462,8 +5545,8 @@
         "name": "Дуван · Duvan",
         "originDe": "Die Familie Duvan (Isaak Duvan) war in Simferopol als Stadtoberhaupt- und Vermögensfigur bekannt.",
         "originEn": "The Duvan family (Isaac Duvan) was known in Simferopol as a civic leader and wealth figure.",
-        "aboutDe": "Städtische Ämter und Besitz banden den Namen an die Krim-Hauptstadt. Handels- und Immobilienvermögen stützten den Status. Simferopol ist der klare Wirkungsort.",
-        "aboutEn": "Civic offices and property tied the name to the Crimean capital. Trade and real-estate wealth supported status. Simferopol is the clear stage.",
+        "aboutDe": "Semyon Duvan war Stadtoberhaupt und Mäzen in Jewpatorija und der Krim; Ämter und Immobilien banden den Namen an die Halbinselhauptstadt Simferopol. Handels- und Immobilienvermögen trugen den Stand.",
+        "aboutEn": "Semyon Duvan was a city head and patron in Yevpatoria and Crimea; offices and property tied the name to the peninsula capital Simferopol. Trade and real-estate wealth carried standing.",
         "source": "https://en.wikipedia.org/wiki/Simferopol",
         "sourceLabel": "https://en.wikipedia.org/wiki/Simferopol"
       },
@@ -5480,8 +5563,8 @@
         "name": "Потемкины · Potemkin",
         "originDe": "Potjomkin prägte die Krim-Annexion; Simferopol wurde Hauptstadt.",
         "originEn": "Potemkin shaped the Crimean annexation; Simferopol became capital.",
-        "aboutDe": "Politische Macht band den Namen an die Halbinsel. Simferopol war Verwaltungskern. Einfluss ist zentral.",
-        "aboutEn": "Political power tied the name to the peninsula. Simferopol was the administrative core. Influence is central.",
+        "aboutDe": "Grigori Potjomkin (Potemkin) leitete unter Katharina II. die Eingliederung der Krim; politische Macht band den Namen an die Halbinsel. Simferopol wurde administrativer Kern des neuen Gouvernements.",
+        "aboutEn": "Grigory Potemkin directed the incorporation of Crimea under Catherine II; political power tied the name to the peninsula. Simferopol became the administrative core of the new governorate.",
         "source": "https://en.wikipedia.org/wiki/Grigory_Potemkin",
         "sourceLabel": "https://en.wikipedia.org/wiki/Grigory_Potemkin"
       },
@@ -5489,8 +5572,8 @@
         "name": "Крымские Гиреи · Giray",
         "originDe": "Das Haus Giray war die Khanatsdynastie der Krim.",
         "originEn": "The House of Giray was the Crimean khanate dynasty.",
-        "aboutDe": "Vormoderne Herrschaft trug Macht. Simferopol erbte den Hauptstadtstatus. Der Name ist historisch zentral.",
-        "aboutEn": "Pre-modern rule fed power. Simferopol inherited capital status. The name is historically central.",
+        "aboutDe": "Die Giray waren die Herrscherdynastie des Khanats der Krim bis 1783. Vormoderne Herrschaft prägte die Halbinsel; Simferopol erbte später Hauptstadtstatus unter russischer Verwaltung.",
+        "aboutEn": "The Giray were the ruling dynasty of the Crimean Khanate until 1783. Pre-modern rule shaped the peninsula; Simferopol later inherited capital status under Russian administration.",
         "source": "https://en.wikipedia.org/wiki/Giray_dynasty",
         "sourceLabel": "https://en.wikipedia.org/wiki/Giray_dynasty"
       }
@@ -5628,8 +5711,8 @@
         "name": "Бацаевы · Batsayev",
         "originDe": "Batsajew-Namen erscheinen in der Regionalgeschichte Magadans und der Kolyma.",
         "originEn": "Batsayev names appear in Magadan and Kolyma regional history.",
-        "aboutDe": "Die Stadt wuchs mit Bergbauökonomie. Lokale Führungsfiguren tragen diesen Familiennamen. Magadan ist der urbane Bezug.",
-        "aboutEn": "The city grew with a mining economy. Local leadership figures bear this family name. Magadan is the urban link.",
+        "aboutDe": "Batsayev erscheint unter den dokumentierten Führungs- und Unternehmerfamilien der Bergbaustadt Magadan. Die Stadt wuchs mit der Kolyma-Minenökonomie. Magadan bleibt urbaner Bezug des Namens.",
+        "aboutEn": "Batsayev appears among Magadan’s documented leadership and entrepreneurial families of the mining city. The city grew with the Kolyma mining economy. Magadan remains the urban reference of the name.",
         "source": "https://en.wikipedia.org/wiki/Magadan",
         "sourceLabel": "https://en.wikipedia.org/wiki/Magadan"
       }
@@ -7276,7 +7359,17 @@
         }
       ]
     },
-    "powerful": [],
+    "powerful": [
+      {
+        "name": "Филиппеусы · Philippeus",
+        "originDe": "Petropawlowsker Kaufmann 1. Gilde.",
+        "originEn": "Petropavlovsk 1st-guild merchant.",
+        "aboutDe": "A. F. Filippeus, Hofrat und Petropawlowsker Kaufmann 1. Gilde, gründete 1867–69 die Transportfirma „Filippeus i K.“ am russischen Fernen Osten und kaufte 1870 den Dampfer „Kamtschatka“. Routen verbanden Japan, Wladiwostok, Ajan und Petropawlowsk. Petropawlowsk-Kamtschatski war sein Hafenstützpunkt bis zu seinem Tod 1889.",
+        "aboutEn": "A. F. Philippeus, court councillor and Petropavlovsk 1st-guild merchant, founded the Far East transport firm “Philippeus & Co.” in 1867–69 and bought the steamer Kamchatka in 1870. Routes linked Japan, Vladivostok, Ayan and Petropavlovsk. Petropavlovsk-Kamchatsky was his port base until his death in 1889.",
+        "source": "https://www.npacific.ru/np/library/encicl/21/0001.htm",
+        "sourceLabel": "https://www.npacific.ru/np/library/encicl/21/0001.htm"
+      }
+    ],
     "vocab": [
       {
         "de": "der Familienname",
@@ -7295,8 +7388,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 0 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 0 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "ufa": {
     "leadDe": "Für Ufa gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -7585,8 +7678,8 @@
         "name": "Злоказовы · Zlokazov",
         "originDe": "Die Slokasows waren eine Industriellen-/Kaufmannsfamilie im Uralraum mit Jekaterinburg-Bezug.",
         "originEn": "The Zlokazovs were an industrial/merchant family in the Urals with Yekaterinburg ties.",
-        "aboutDe": "Fabrik- und Handelsvermögen prägte die Region. Der Name erscheint in Ural-Unternehmerlisten. Jekaterinburg ist der urbane Bezug.",
-        "aboutEn": "Factory and trade wealth shaped the region. The name appears in Urals entrepreneur lists. Yekaterinburg is the urban link.",
+        "aboutDe": "Die Slokasows erscheinen in Ural-Unternehmerlisten als Fabrik- und Handelshaus um Jekaterinburg. Fabrik- und Handelsvermögen prägte die Region. Jekaterinburg war Geschäftszentrum.",
+        "aboutEn": "The Zlokazovs appear in Urals entrepreneur lists as a factory and trading house around Yekaterinburg. Factory and trade wealth shaped the region. Yekaterinburg was the business centre.",
         "source": "https://en.wikipedia.org/wiki/Yekaterinburg",
         "sourceLabel": "https://en.wikipedia.org/wiki/Yekaterinburg"
       }
@@ -10752,7 +10845,26 @@
         }
       ]
     },
-    "powerful": [],
+    "powerful": [
+      {
+        "name": "Ефремовы · Efremov",
+        "originDe": "Bekannteste Kaufmannsdynastie von Tscheboksary.",
+        "originEn": "Best-known merchant dynasty of Cheboksary.",
+        "aboutDe": "Die Jefremows sind die bekannteste Kaufmannsdynastie von Tscheboksary: aus bäuerlichen Anfängen bauten sie Handel und Immobilien auf, finanzierten Kirchen, Schulen und Gymnasien und hinterließen Stadthäuser wie das Haus N. Jefremow (heute Denkmal). Die Fußgängerstraße trägt ihren Namen. Tscheboksary bleibt klarer Sitz.",
+        "aboutEn": "The Efremovs are Cheboksary’s best-known merchant dynasty: from peasant beginnings they built trade and real estate, funded churches, schools and gymnasiums, and left townhouses such as the House of N. Efremov (now a monument). The pedestrian street bears their name. Cheboksary remains the clear seat.",
+        "source": "https://moygorod.online/people/people_57401.html",
+        "sourceLabel": "https://moygorod.online/people/people_57401.html"
+      },
+      {
+        "name": "Астраханцевы · Astrakhantsev",
+        "originDe": "Tscheboksaryer Kaufmannsfamilie.",
+        "originEn": "Cheboksary merchant family.",
+        "aboutDe": "Die Astrachanzews gehören zu den dokumentierten Kaufmannsdynastien von Tscheboksary im 19. Jahrhundert; die Handelskammer Tschuwaschiens führt sie in der Stadtgeschichte des Unternehmertums. Handel an der Wolga trug das Vermögen. Tscheboksary war Sitz des Hauses.",
+        "aboutEn": "The Astrakhantsevs rank among Cheboksary’s documented 19th-century merchant dynasties; the Chuvash chamber of commerce lists them in the city’s entrepreneurship history. Volga trade carried the fortune. Cheboksary was the seat of the house.",
+        "source": "https://www.tppchr.ru/chuvashia/istoriya-predprinimatelstva/xix-vek-kupechestvo/astrakhantsevy/index.php",
+        "sourceLabel": "https://www.tppchr.ru/chuvashia/istoriya-predprinimatelstva/xix-vek-kupechestvo/astrakhantsevy/index.php"
+      }
+    ],
     "vocab": [
       {
         "de": "der Familienname",
@@ -10771,8 +10883,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 0 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 0 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "vologda": {
     "leadDe": "Für Vologda gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",

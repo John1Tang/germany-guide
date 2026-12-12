@@ -783,10 +783,10 @@
         "name": "Forman",
         "originDe": "Forman ist mit Nottinghams Zeitungswesen und bürgerlichem Vermögen verbunden (Forman / Nottingham Post-Traditionen).",
         "originEn": "Forman is linked to Nottingham’s newspaper trade and civic wealth (Forman / Nottingham Post traditions).",
-        "aboutDe": "Verlags- und Pressekapital gab bürgerlichen Einfluss. Familienunternehmen formten die öffentliche Meinung der Stadt. Der Name ist lokal dokumentiert.",
-        "aboutEn": "Publishing and press capital gave civic influence. Family enterprise shaped the city’s public opinion. The name is documented locally.",
-        "source": "https://en.wikipedia.org/wiki/History_of_Nottingham",
-        "sourceLabel": "https://en.wikipedia.org/wiki/History_of_Nottingham"
+        "aboutDe": "Die Formans bauten in Nottingham Verlag und Presse auf und prägten die öffentliche Meinung der Spitzenstadt. Verlagskapital gab städtischen Einfluss. Nottingham war klarer Sitz des Unternehmens.",
+        "aboutEn": "The Formans built publishing and press enterprises in Nottingham and shaped public opinion in the lace city. Publishing capital gave civic influence. Nottingham was clearly the seat of the business.",
+        "source": "https://en.wikipedia.org/wiki/Nottingham",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Nottingham"
       },
       {
         "name": "Player",

@@ -3428,8 +3428,8 @@
         "name": "King",
         "originDe": "King (William King) war erster Maine-Gouverneur mit Augusta-Bezug.",
         "originEn": "King (William King) was Maine’s first governor with Augusta ties.",
-        "aboutDe": "Staatsgründung band den Namen an die Hauptstadt. Augusta wurde Sitz. Einfluss ist historisch zentral.",
-        "aboutEn": "State founding tied the name to the capital. Augusta became the seat. Influence is historically central.",
+        "aboutDe": "William King (1768–1852) war Maines erster Gouverneur und führte den Staat in die Union; Augusta wurde Regierungssitz. Handels- und Schiffbauinteresse an der Küste trugen seinen Einfluss. Die State House-Geschichte in Augusta nennt ihn als Gründungsfigur.",
+        "aboutEn": "William King (1768–1852) was Maine’s first governor and led the state into the Union; Augusta became the seat of government. Coastal trade and shipbuilding interests carried his influence. State House history in Augusta names him as a founding figure.",
         "source": "https://en.wikipedia.org/wiki/William_King_(governor)",
         "sourceLabel": "https://en.wikipedia.org/wiki/William_King_(governor)"
       },
@@ -4302,8 +4302,8 @@
         "name": "Evers",
         "originDe": "Evers war eine Mississippi Bürgerrechtsfamilie mit Jackson-Wirkungsort.",
         "originEn": "Evers was a Mississippi civil rights family with Jackson as stage.",
-        "aboutDe": "Medgar und Charles Evers prägten Politik und Mobilisierung. Jackson war Zentrum. Einfluss ist historisch zentral.",
-        "aboutEn": "Medgar and Charles Evers shaped politics and mobilisation. Jackson was the centre. Influence is historically central.",
+        "aboutDe": "Medgar Evers (1925–1963) leitete die NAACP in Mississippi von Jackson aus und wurde 1963 ermordet; sein Bruder Charles wurde später Bürgermeister von Fayette. Bürgerrechtsorganisation und politische Ämter banden die Familie an Jackson. Die Stadt bleibt Zentrum dieser Geschichte.",
+        "aboutEn": "Medgar Evers (1925–1963) led the Mississippi NAACP from Jackson and was assassinated in 1963; brother Charles later became mayor of Fayette. Civil-rights organising and political office tied the family to Jackson. The city remains the centre of that history.",
         "source": "https://en.wikipedia.org/wiki/Medgar_Evers",
         "sourceLabel": "https://en.wikipedia.org/wiki/Medgar_Evers"
       }
@@ -4448,8 +4448,8 @@
         "name": "Truman",
         "originDe": "Truman übte von Missouri aus nationale Macht aus; Jefferson City ist Hauptstadt.",
         "originEn": "Truman wielded national power from Missouri; Jefferson City is the capital.",
-        "aboutDe": "Präsidentschaft und Senat banden den Namen an den Staat. Jefferson City bleibt Regierungssitz. Einfluss ist zentral.",
-        "aboutEn": "The presidency and Senate tied the name to the state. Jefferson City remains the seat of government. Influence is central.",
+        "aboutDe": "Harry S. Truman (1884–1972) war US-Senator aus Missouri und 33. Präsident; Independence war Wohnsitz, Jefferson City der Regierungssitz des Staates. Senats- und Präsidentschaftsmacht banden den Namen an Missouri. Die Staatshauptstadt rahmt diese Amtsgeschichte.",
+        "aboutEn": "Harry S. Truman (1884–1972) was U.S. senator from Missouri and 33rd president; Independence was home, Jefferson City the state capital. Senate and presidential office tied the name to Missouri. The state capital frames that office history.",
         "source": "https://en.wikipedia.org/wiki/Harry_S._Truman",
         "sourceLabel": "https://en.wikipedia.org/wiki/Harry_S._Truman"
       },
@@ -4612,10 +4612,10 @@
         "name": "Hauser",
         "originDe": "Hauser war ein Montana Unternehmer und Territorialgouverneur mit Helena-Bezug.",
         "originEn": "Hauser was a Montana entrepreneur and territorial governor with Helena ties.",
-        "aboutDe": "Samuel T. Hauser verband Bergbauvermögen mit Amtsmacht in Helena. Die Stadt entstand aus Goldrausch-Eliten. Der Name ist lokal dokumentiert.",
-        "aboutEn": "Samuel T. Hauser linked mining wealth to office power in Helena. The city grew from gold-rush elites. The name is documented locally.",
-        "source": "https://en.wikipedia.org/wiki/Samuel_T._Hauser",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Samuel_T._Hauser"
+        "aboutDe": "Samuel T. Hauser (1833–1914) war Montana-Gouverneur und Bergbauunternehmer; Gold- und Silberminen finanzierten sein politisches Gewicht in Helena. Die Hauptstadt wuchs aus Goldrausch-Eliten. Helena bleibt Sitz dieser Verbindung von Minen und Amt.",
+        "aboutEn": "Samuel T. Hauser (1833–1914) was Montana governor and a mining entrepreneur; gold and silver mines funded his political weight in Helena. The capital grew from gold-rush elites. Helena remains the seat of that mine-and-office link.",
+        "source": "https://en.wikipedia.org/wiki/Samuel_Thomas_Hauser",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Samuel_Thomas_Hauser"
       },
       {
         "name": "Clark",
@@ -4639,8 +4639,8 @@
         "name": "Toole",
         "originDe": "Toole war erster Montana-Gouverneur mit Helena-Amtssitz.",
         "originEn": "Toole was Montana’s first governor with Helena as seat.",
-        "aboutDe": "Staatsgründung band den Namen an die Hauptstadt. Helena war Bühne. Einfluss ist historisch zentral.",
-        "aboutEn": "Statehood tied the name to the capital. Helena was the stage. Influence is historically central.",
+        "aboutDe": "Joseph K. Toole (1851–1929) war der erste und später erneut Gouverneur des Bundesstaates Montana mit Amtssitz Helena. Die Statehood-Politik der 1880er/90er band den Namen an die Hauptstadt. Helena bleibt klarer Bezug.",
+        "aboutEn": "Joseph K. Toole (1851–1929) was Montana’s first and later again governor with office in Helena. Statehood politics of the 1880s–90s tied the name to the capital. Helena remains the clear reference.",
         "source": "https://en.wikipedia.org/wiki/Joseph_Toole",
         "sourceLabel": "https://en.wikipedia.org/wiki/Joseph_Toole"
       },
@@ -5486,8 +5486,8 @@
         "name": "Martínez (Antonio José)",
         "originDe": "Padre Martínez war ein einflussreicher Priester-Politiker in New Mexico mit Santa-Fe-Umfeld.",
         "originEn": "Padre Martínez was an influential priest-politician in New Mexico around Santa Fe.",
-        "aboutDe": "Er prägte Bildung und Lokalpolitik im 19. Jahrhundert. Santa Fe als Zentrum rahmt seinen Einfluss. Der Name ist regional dokumentiert.",
-        "aboutEn": "He shaped education and local politics in the 19th century. Santa Fe as centre frames his influence. The name is documented regionally.",
+        "aboutDe": "Antonio José Martínez (1793–1867) war Priester, Verleger und Politiker in Nuevo México; er gründete Schulen und eine Druckerei in Taos und wirkte auf Santa Fe. Bildungs- und Amtsrollen prägten den Norden New Mexicos. Santa Fe als Hauptstadt rahmt seinen Einfluss.",
+        "aboutEn": "Antonio José Martínez (1793–1867) was a priest, publisher and politician in New Mexico; he founded schools and a press in Taos and influenced Santa Fe. Education and office roles shaped northern New Mexico. Santa Fe as capital frames his influence.",
         "source": "https://en.wikipedia.org/wiki/Antonio_Jos%C3%A9_Mart%C3%ADnez",
         "sourceLabel": "https://en.wikipedia.org/wiki/Antonio_Jos%C3%A9_Mart%C3%ADnez"
       },
@@ -7043,8 +7043,8 @@
         "name": "Calhoun",
         "originDe": "Calhoun übte nationale Macht aus South Carolina aus; Columbia ist Hauptstadt.",
         "originEn": "Calhoun wielded national power from South Carolina; Columbia is the capital.",
-        "aboutDe": "Vizepräsidenten- und Senatsämter banden den Namen an den Staat. Columbia blieb Regierungssitz. Einfluss ist zentral.",
-        "aboutEn": "Vice-presidential and Senate offices tied the name to the state. Columbia remained the seat of government. Influence is central.",
+        "aboutDe": "John C. Calhoun (1782–1850) war Vizepräsident und Senator aus South Carolina und prägte die Nullifikationspolitik. Plantagenvermögen und nationale Ämter trugen seinen Einfluss. Columbia als Staatshauptstadt rahmt die politische Geschichte South Carolinas.",
+        "aboutEn": "John C. Calhoun (1782–1850) was vice president and senator from South Carolina and shaped nullification politics. Plantation wealth and national office carried his influence. Columbia as state capital frames South Carolina’s political history.",
         "source": "https://en.wikipedia.org/wiki/John_C._Calhoun",
         "sourceLabel": "https://en.wikipedia.org/wiki/John_C._Calhoun"
       },
@@ -8800,8 +8800,8 @@
         "name": "Cheney",
         "originDe": "Cheney übte nationale Macht aus Wyoming aus; Cheyenne ist Hauptstadt.",
         "originEn": "Cheney wielded national power from Wyoming; Cheyenne is the capital.",
-        "aboutDe": "Vizepräsidentenamt und Kongress banden den Namen an den Staat. Cheyenne bleibt Regierungssitz. Einfluss ist zentral.",
-        "aboutEn": "The vice presidency and Congress tied the name to the state. Cheyenne remains the seat of government. Influence is central.",
+        "aboutDe": "Richard B. Cheney vertrat Wyoming im Kongress und wurde Vizepräsident der USA; die Familie ist mit Casper und der Staatspolitik verbunden. Bundesämter trugen nationalen Einfluss. Cheyenne als Hauptstadt bleibt institutioneller Bezug Wyomings.",
+        "aboutEn": "Richard B. Cheney represented Wyoming in Congress and became U.S. vice president; the family is tied to Casper and state politics. Federal office carried national influence. Cheyenne as capital remains Wyoming’s institutional reference.",
         "source": "https://en.wikipedia.org/wiki/Dick_Cheney",
         "sourceLabel": "https://en.wikipedia.org/wiki/Dick_Cheney"
       }

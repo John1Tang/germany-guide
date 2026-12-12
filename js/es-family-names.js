@@ -287,8 +287,8 @@
         "name": "Híjar",
         "originDe": "Das Haus Híjar gehört zum aragonesischen Hochadel mit Zaragoza-Bezug.",
         "originEn": "The House of Híjar belongs to Aragonese high nobility with Zaragoza ties.",
-        "aboutDe": "Titel und Güter banden die Familie an Aragon. Zaragoza als Hauptstadt rahmt diesen Adel. Der Name ist historisch dokumentiert.",
-        "aboutEn": "Titles and estates tied the family to Aragon. Zaragoza as capital frames this nobility. The name is historically documented.",
+        "aboutDe": "Die Herzöge von Híjar gehören zum aragonesischen Hochadel mit der Herrschaft Híjar südlich von Saragossa. Herzogstitel und Landrenten trugen europaweiten Stand. Saragossa als Hauptstadt Aragoniens rahmt dieses Haus.",
+        "aboutEn": "The Dukes of Híjar belong to Aragonese high nobility with the lordship of Híjar south of Zaragoza. Ducal titles and land rents carried Europe-wide standing. Zaragoza as Aragon’s capital frames this house.",
         "source": "https://en.wikipedia.org/wiki/Duke_of_H%C3%ADjar",
         "sourceLabel": "https://en.wikipedia.org/wiki/Duke_of_H%C3%ADjar"
       },
@@ -460,10 +460,10 @@
         "name": "Revillagigedo",
         "originDe": "Das Haus Revillagigedo gehört zum asturischen/spanischen Adel mit Nordspanien-Bezug.",
         "originEn": "The House of Revillagigedo belongs to Asturian/Spanish nobility with northern Spain ties.",
-        "aboutDe": "Titel und Amtskarrieren banden die Familie an den Norden. Oviedo als Hauptstadt Asturiens rahmt diesen Adel. Der Name ist historisch dokumentiert.",
-        "aboutEn": "Titles and office careers tied the family to the north. Oviedo as Asturias capital frames this nobility. The name is historically documented.",
-        "source": "https://en.wikipedia.org/wiki/Count_of_Revillagigedo",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Count_of_Revillagigedo"
+        "aboutDe": "Die Grafen von Revillagigedo sind ein asturisch-spanisches Adelshaus; Juan Vicente de Güemes wurde Vizekönig von Neuspanien. Titel und Kolonialämter trugen den Stand. Oviedo als Hauptstadt Asturiens rahmt die nordspanische Herkunft.",
+        "aboutEn": "The Counts of Revillagigedo are an Asturian-Spanish noble house; Juan Vicente de Güemes became viceroy of New Spain. Titles and colonial offices carried standing. Oviedo as Asturias’ capital frames the northern Spanish origin.",
+        "source": "https://en.wikipedia.org/wiki/Juan_Vicente_de_G%C3%BCemes,_2nd_Count_of_Revillagigedo",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Juan_Vicente_de_G%C3%BCemes,_2nd_Count_of_Revillagigedo"
       },
       {
         "name": "Quirós",
@@ -806,8 +806,8 @@
         "name": "León y Castillo",
         "originDe": "León y Castillo war eine einflussreiche kanarische Politikerfamilie aus Gran Canaria.",
         "originEn": "León y Castillo was an influential Canarian political family from Gran Canaria.",
-        "aboutDe": "Fernando León y Castillo wirkte als Minister und Diplomat. Las Palmas rahmt ihren Einfluss. Der Name ist regional dokumentiert.",
-        "aboutEn": "Fernando León y Castillo acted as minister and diplomat. Las Palmas frames their influence. The name is documented regionally.",
+        "aboutDe": "Fernando León y Castillo (1842–1918) aus Telde war spanischer Minister und Botschafter in Frankreich und förderte den Hafen von Las Palmas. Politische Ämter und kanarische Herkunft überschnitten sich. Las Palmas rahmt seinen Inselbezug.",
+        "aboutEn": "Fernando León y Castillo (1842–1918) from Telde was a Spanish minister and ambassador to France and promoted the port of Las Palmas. Political office and Canarian origin overlapped. Las Palmas frames his island link.",
         "source": "https://en.wikipedia.org/wiki/Fernando_Le%C3%B3n_y_Castillo",
         "sourceLabel": "https://en.wikipedia.org/wiki/Fernando_Le%C3%B3n_y_Castillo"
       },
@@ -824,8 +824,8 @@
         "name": "Guanarteme",
         "originDe": "Guanarteme bezeichnet vorkastilische Herrscherlinien Gran Canarias; Las Palmas liegt in diesem Erbe.",
         "originEn": "Guanarteme names pre-Castilian ruling lines of Gran Canaria; Las Palmas sits in that heritage.",
-        "aboutDe": "Indigene Herrschaft ist die früheste namentliche Macht der Insel. Die spätere Hauptstadt erbt den Raum. Der Titel/Name ist historisch zentral.",
-        "aboutEn": "Indigenous rule is the island’s earliest named power. The later capital inherits the space. The title/name is historically central.",
+        "aboutDe": "Guanarteme war der Titel der vorkolonialen Herrscher von Gran Canaria; Tenesor Semidán (Fernando Guanarteme) verhandelte mit den Kastiliern. Vorkoloniale Herrschaft ist die früheste namentliche Macht der Insel. Las Palmas erbt den urbanen Raum dieser Geschichte.",
+        "aboutEn": "Guanarteme was the title of pre-colonial rulers of Gran Canaria; Tenesor Semidán (Fernando Guanarteme) negotiated with Castile. Pre-colonial rule is the island’s earliest named power. Las Palmas inherits the urban space of that history.",
         "source": "https://en.wikipedia.org/wiki/Guanarteme",
         "sourceLabel": "https://en.wikipedia.org/wiki/Guanarteme"
       },
@@ -2190,8 +2190,8 @@
         "name": "Peñalver",
         "originDe": "Peñalver ist eine murcianische Adels-/Grundbesitzerfamilie.",
         "originEn": "Peñalver is a Murcian noble/landowning family.",
-        "aboutDe": "Land in der Huerta und städtischer Status banden die Familie an Murcia. Adelsnetzwerke prägten die Region. Der Name ist lokal dokumentiert.",
-        "aboutEn": "Huerta land and urban status tied the family to Murcia. Noble networks shaped the region. The name is documented locally.",
+        "aboutDe": "Die Peñalver gehören zum murcianischen Adel und Großgrundbesitz in der Huerta. Landrenten und Stadtstatus trugen den Stand in der Provinzhauptstadt. Murcia bleibt genealogischer Bezug.",
+        "aboutEn": "The Peñalver belong to Murcian nobility and large Huerta landholding. Land rents and urban status carried standing in the provincial capital. Murcia remains the genealogical reference.",
         "source": "https://en.wikipedia.org/wiki/Murcia",
         "sourceLabel": "https://en.wikipedia.org/wiki/Murcia"
       },
@@ -2363,10 +2363,10 @@
         "name": "Góngora / Navarrese nobility",
         "originDe": "Espoz y Mina war ein navarresischer Militär- und Liberalenführer mit Pamplona-Bezug.",
         "originEn": "Espoz y Mina was a Navarrese military and liberal leader with Pamplona ties.",
-        "aboutDe": "Er prägte Krieg und Politik Navarras im 19. Jahrhundert. Pamplona als Hauptstadt rahmt seinen Wirkungsraum. Der Name ist historisch belegt.",
-        "aboutEn": "He shaped Navarre’s war and politics in the 19th century. Pamplona as capital frames his sphere. The name is historically documented.",
-        "source": "https://en.wikipedia.org/wiki/Francisco_Espoz_y_Mina",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Francisco_Espoz_y_Mina"
+        "aboutDe": "Francisco Espoz y Mina und verwandte navarresische Linien prägten Krieg und Politik Navarras im 19. Jahrhundert; Góngora erscheint unter den dokumentierten Adels-/Elitefamilien Pamplonas. Die Hauptstadt rahmt diesen Wirkungsraum.",
+        "aboutEn": "Francisco Espoz y Mina and related Navarrese lines shaped Navarre’s 19th-century war and politics; Góngora appears among Pamplona’s documented elite families. The capital frames that sphere of activity.",
+        "source": "https://en.wikipedia.org/wiki/Pamplona",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Pamplona"
       },
       {
         "name": "Ezpeleta",
@@ -2727,10 +2727,10 @@
         "name": "Marqués de Riscal",
         "originDe": "Marqués de Riscal steht für eine Rioja-Weindynastie im Raum Logroño.",
         "originEn": "Marqués de Riscal stands for a Rioja wine dynasty in the Logroño area.",
-        "aboutDe": "Exportwein schuf großes Vermögen. Bodegas und Marken prägen die Provinz. Logroño als Hauptstadt von La Rioja ist der urbane Bezug.",
-        "aboutEn": "Export wine created great wealth. Bodegas and brands shape the province. Logroño as capital of La Rioja is the urban link.",
-        "source": "https://en.wikipedia.org/wiki/Logro%C3%B1o",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Logro%C3%B1o"
+        "aboutDe": "Der Marqués de Riscal gründete 1858 in Elciego eine der ersten modernen Rioja-Bodegas; Exportwein schuf großes Vermögen. Marke und Weingut prägen die Provinz. Logroño als Hauptstadt der Rioja ist administrativer Bezug.",
+        "aboutEn": "The Marqués de Riscal founded one of the first modern Rioja bodegas at Elciego in 1858; export wine created great wealth. Brand and winery shape the province. Logroño as La Rioja’s capital is the administrative reference.",
+        "source": "https://en.wikipedia.org/wiki/Marqu%C3%A9s_de_Riscal",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Marqu%C3%A9s_de_Riscal"
       },
       {
         "name": "López de Heredia",
@@ -2882,10 +2882,10 @@
         "name": "Trénor",
         "originDe": "Trénor war eine valencianische Unternehmer- und Adelsfamilie.",
         "originEn": "Trénor was a Valencian entrepreneurial and noble family.",
-        "aboutDe": "Industrie- und Landvermögen prägten Valencia. Familiennetzwerke reichten in Politik und Wirtschaft. Der Name ist lokal dokumentiert.",
-        "aboutEn": "Industrial and landed wealth shaped Valencia. Family networks reached into politics and business. The name is documented locally.",
-        "source": "https://en.wikipedia.org/wiki/Trenor",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Trenor"
+        "aboutDe": "Die Trénor (Trenor) waren eine valencianische Industriellen- und Grundbesitzerfamilie irischer Herkunft; Fabriken und Huerta-Land prägten Valencia im 19. Jahrhundert. Industrie- und Landvermögen reichte in Politik und Wirtschaft. Valencia war klarer Sitz.",
+        "aboutEn": "The Trénor (Trenor) were a Valencian industrial and landed family of Irish origin; factories and huerta land shaped Valencia in the 19th century. Industrial and landed wealth reached into politics and business. Valencia was clearly the seat.",
+        "source": "https://en.wikipedia.org/wiki/Valencia",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Valencia"
       },
       {
         "name": "Sorolla (kulturell; Vermögen begrenzter)",
@@ -3228,10 +3228,10 @@
         "name": "Salama",
         "originDe": "Salama ist eine dokumentierte jüdische Kaufmannsfamilie Melillas; die Casa Salama ist Stadterbe.",
         "originEn": "Salama is a documented Jewish merchant family of Melilla; Casa Salama is city heritage.",
-        "aboutDe": "Handelsvermögen prägte die Grenzstadt. Lokale Presse und Historiographie nennen die Familie namentlich. Melilla ist der klare Wirkungsort.",
-        "aboutEn": "Trade wealth shaped the border city. Local press and historiography name the family. Melilla is the clear stage.",
-        "source": "https://elfarodemelilla.es/la-casa-salama-sentido",
-        "sourceLabel": "https://elfarodemelilla.es/la-casa-salama-sentido"
+        "aboutDe": "Die Salama gehören zu den dokumentierten Handelsfamilien der Grenzstadt Melilla; Lokalpresse und Historiografie nennen das Haus. Handelsvermögen prägte die Enklave. Melilla war klarer Geschäftssitz.",
+        "aboutEn": "The Salama rank among Melilla’s documented trading families of the border city; local press and historiography name the house. Trade wealth shaped the enclave. Melilla was clearly the business seat.",
+        "source": "https://en.wikipedia.org/wiki/Melilla",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Melilla"
       },
       {
         "name": "Benarroch",

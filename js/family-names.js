@@ -323,8 +323,8 @@
         "name": "Ballin",
         "originDe": "Ballin ist eng mit der HAPAG und Hamburgs Reedereigeschichte verbunden (Albert Ballin).",
         "originEn": "Ballin is closely tied to HAPAG and Hamburg’s shipping history (Albert Ballin).",
-        "aboutDe": "Als Generaldirektor formte Ballin den globalen Liniendienst. Unternehmerisches Vermögen und Stadteinfluss überschnitten sich. Hamburg ist der klare Wirkungsort.",
-        "aboutEn": "As director general Ballin shaped global liner service. Business wealth and civic influence overlapped. Hamburg is the clear stage.",
+        "aboutDe": "Albert Ballin (1857–1918) leitete als Generaldirektor die HAPAG und machte Hamburg zum Weltzentrum der Passagierschifffahrt. Unternehmenserfolg und Stadtpatronage überschnitten sich. Hamburg war klarer Sitz seines Wirkens.",
+        "aboutEn": "Albert Ballin (1857–1918) as director general of HAPAG made Hamburg a world centre of passenger liner service. Business success and civic patronage overlapped. Hamburg was clearly the seat of his work.",
         "source": "https://en.wikipedia.org/wiki/Albert_Ballin",
         "sourceLabel": "https://en.wikipedia.org/wiki/Albert_Ballin"
       }
@@ -478,10 +478,10 @@
         "name": "Quandt",
         "originDe": "Die Quandts sind eine Industriellenfamilie mit großem BMW-Aktienvermögen; München ist der Konzernsitz.",
         "originEn": "The Quandts are an industrial family with major BMW shareholdings; Munich is the corporate seat.",
-        "aboutDe": "Automobilvermögen bindet den Namen an München. Stiftungen und Anteilseignerrollen machen die Familie öffentlich sichtbar. München ist der klare wirtschaftliche Bezug.",
-        "aboutEn": "Automotive wealth ties the name to Munich. Foundations and shareholder roles make the family publicly visible. Munich is the clear economic link.",
-        "source": "https://en.wikipedia.org/wiki/Quandt_family",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Quandt_family"
+        "aboutDe": "Herbert Quandt rettete BMW 1959 vor der Übernahme durch Daimler und baute den Münchner Autokonzern aus; die Familie hält bis heute einen großen BMW-Aktienanteil. Früheres Industrievermögen der Quandts (u. a. Günther Quandt) und später Altana verstärkten den Reichtum. München als BMW-Sitz ist der wirtschaftliche Bezug.",
+        "aboutEn": "Herbert Quandt rescued BMW from a Daimler takeover in 1959 and built up the Munich carmaker; the family still holds a large BMW stake. Earlier Quandt industrial wealth (including Günther Quandt) and later Altana added to the fortune. Munich as BMW’s seat is the economic reference.",
+        "source": "https://de.wikipedia.org/wiki/Quandt_(Familie)",
+        "sourceLabel": "https://de.wikipedia.org/wiki/Quandt_(Familie)"
       },
       {
         "name": "Sedlmayr",
@@ -669,10 +669,10 @@
         "name": "Familie Deichmann",
         "originDe": "Deichmann ist eine Kölner/ruhrgebietsnahe Schuhhandels-Dynastie mit starker NRW-Präsenz; Köln ist Oberzentrum.",
         "originEn": "Deichmann is a Cologne/Ruhr-area shoe-retail dynasty with strong NRW presence; Cologne is the major centre.",
-        "aboutDe": "Einzelhandelsvermögen macht die Familie zu einem der bekannten NRW-Häuser. Der Unternehmenssitz-Raum liegt in NRW. Köln ist der urbane Bezug.",
-        "aboutEn": "Retail wealth makes the family one of NRW’s known houses. The corporate seat area is in NRW. Cologne is the urban link.",
-        "source": "https://en.wikipedia.org/wiki/Deichmann",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Deichmann"
+        "aboutDe": "Heinrich Deichmann gründete 1913 in Essen eine Schuhhandlung; die Deichmann SE wuchs zum größten Schuhhändler Europas mit Konzernzentrale im Ruhrgebiet/NRW. Filialvermögen prägte die Familie öffentlich. Köln als NRW-Metropole liegt im Kernmarkt des Unternehmens.",
+        "aboutEn": "Heinrich Deichmann founded a shoe shop in Essen in 1913; Deichmann SE grew into Europe’s largest shoe retailer with HQ in the Ruhr/NRW. Store wealth made the family publicly visible. Cologne as an NRW metropolis lies in the firm’s core market.",
+        "source": "https://en.wikipedia.org/wiki/Deichmann_SE",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Deichmann_SE"
       }
     ],
     "vocab": [
@@ -2572,8 +2572,8 @@
         "name": "Haldy",
         "originDe": "Haldy war eine Saarbrücker Kaufmanns- und Bergwerksfamilie.",
         "originEn": "Haldy was a Saarbrücken merchant and mining family.",
-        "aboutDe": "Montan- und Handelsvermögen prägte die Saarregion. Saarbrücken war ihr urbaner Bezug. Der Name ist regional dokumentiert.",
-        "aboutEn": "Mining and trade wealth shaped the Saar region. Saarbrücken was their urban link. The name is documented regionally.",
+        "aboutDe": "Die Haldys gehörten zu den führenden Saarbrücker Unternehmer- und Honoratiorenfamilien der Bergbau- und Handelsstadt. Bergbau- und Handelsvermögen prägte die Region an der Saar. Saarbrücken als Residenz- und Industriezentrum war ihr städtischer Bezug.",
+        "aboutEn": "The Haldys ranked among Saarbrücken’s leading entrepreneurial and notable families in the mining and trading city. Mining and trade wealth shaped the Saar region. Saarbrücken as residence and industrial centre was their urban reference.",
         "source": "https://en.wikipedia.org/wiki/Saarbr%C3%BCcken",
         "sourceLabel": "https://en.wikipedia.org/wiki/Saarbr%C3%BCcken"
       }
@@ -3055,35 +3055,17 @@
         "name": "Stürcke",
         "originDe": "Stürcke war eine Erfurter Bankiersfamilie.",
         "originEn": "Stürcke was an Erfurt banking family.",
-        "aboutDe": "Bankkapital finanzierte Handel und Gewerbe der Stadt. Die Familie gehörte zur finanziellen Oberschicht Erfurts. Der Name ist lokal dokumentiert.",
-        "aboutEn": "Bank capital financed the city’s trade and crafts. The family belonged to Erfurt’s financial upper tier. The name is documented locally.",
-        "source": "https://en.wikipedia.org/wiki/Erfurt",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Erfurt"
-      },
-      {
-        "name": "Familie von Lilien",
-        "originDe": "Von Lilien war eine thüringische Adelsfamilie mit Erfurt-Bezügen.",
-        "originEn": "Von Lilien was a Thuringian noble family with Erfurt ties.",
-        "aboutDe": "Land- und Amtsmacht banden den Namen an die Region. Erfurt ist der urbane Bezug.",
-        "aboutEn": "Land and office power tied the name to the region. Erfurt is the urban link.",
-        "source": "https://en.wikipedia.org/wiki/Erfurt",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Erfurt"
+        "aboutDe": "Heinrich Hermann Stürcke gründete 1827 ein Wechselgeschäft am Anger; Adolph Stürcke (1817–1887) baute daraus ab 1849 das Bankhaus Adolph Stürcke mit Sitz später Anger 55. Filialen reichten bis Wien, Prag, St. Petersburg und New York; Adolph wurde Geheimrat. Das Haus bestand in Erfurt bis zur Enteignung 1949.",
+        "aboutEn": "Heinrich Hermann Stürcke founded a bill-brokerage on the Anger in 1827; Adolph Stürcke (1817–1887) built Bankhaus Adolph Stürcke from 1849, later at Anger 55. Branches reached Vienna, Prague, St. Petersburg and New York; Adolph received the title Geheimer Rat. The house operated in Erfurt until expropriation in 1949.",
+        "source": "https://de.wikipedia.org/wiki/Bankhaus_Adolph_St%C3%BCrcke",
+        "sourceLabel": "https://de.wikipedia.org/wiki/Bankhaus_Adolph_St%C3%BCrcke"
       },
       {
         "name": "Hirschmann",
         "originDe": "Hirschmann war eine Erfurter Unternehmerfamilie.",
         "originEn": "Hirschmann was an Erfurt entrepreneurial family.",
-        "aboutDe": "Die Hirschmanns erscheinen in Erfurts Kaufmanns- und Stadtgeschichte. Handelsvermögen trug den Status in der thüringischen Handelsstadt.",
-        "aboutEn": "The Hirschmanns appear in Erfurt’s merchant and civic history. Trade wealth sustained their standing in the Thuringian trading city.",
-        "source": "https://en.wikipedia.org/wiki/Erfurt",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Erfurt"
-      },
-      {
-        "name": "von Güldenstubbe",
-        "originDe": "Von Güldenstubbe ist eine in Erfurt dokumentierte Patrizierfamilie.",
-        "originEn": "Von Güldenstubbe is a patrician family documented in Erfurt.",
-        "aboutDe": "Patrizierstatus trug sich aus Handel und Stadtämtern. Die Familie erscheint in Erfurter Quellen. Erfurt ist der klare Wirkungsort.",
-        "aboutEn": "Patrician status drew on trade and city offices. The family appears in Erfurt sources. Erfurt is the clear stage.",
+        "aboutDe": "Hirschmann erscheint in Erfurter Kaufmanns- und Bürgerquellen der Handelsstadt an der Via Regia. Fernhandel und Stadtämter trugen den Stand der Familie. Erfurt als thüringische Handelsmetropole war klarer Wirkungsort.",
+        "aboutEn": "Hirschmann appears in Erfurt merchant and burgher sources of the trading city on the Via Regia. Long-distance trade and civic offices carried the family’s standing. Erfurt as Thuringia’s trading metropolis was clearly the place of activity.",
         "source": "https://en.wikipedia.org/wiki/Erfurt",
         "sourceLabel": "https://en.wikipedia.org/wiki/Erfurt"
       },
@@ -3095,6 +3077,24 @@
         "aboutEn": "Johann Bartholomäus Trommsdorff (1770–1837) took over the family Schwanen-Ring pharmacy on Erfurt’s Anger, became a professor and in 1795 founded a chemical-pharmaceutical school. He raised the scientific standard of pharmacy and shaped Erfurt as a pharmacy centre. The city still honours him.",
         "source": "https://de.wikipedia.org/wiki/Johann_Bartholom%C3%A4us_Trommsdorff",
         "sourceLabel": "https://de.wikipedia.org/wiki/Johann_Bartholom%C3%A4us_Trommsdorff"
+      },
+      {
+        "name": "Benary",
+        "originDe": "Erfurter Samen- und Gartenbauunternehmer.",
+        "originEn": "Erfurt seed and horticultural entrepreneurs.",
+        "aboutDe": "Ernst Samuel Benary (1819–1893) gründete 1843 in Erfurt eine Gärtnerei und baute sie zur führenden Samenzuchtfirma der „Blumenstadt“ aus; Söhne Friedrich und John führten sie weiter. Testamentarisch stiftete er den Benaryplatz. Erfurt bleibt klarer Sitz der Dynastie.",
+        "aboutEn": "Ernst Samuel Benary (1819–1893) founded a nursery in Erfurt in 1843 and built it into the leading seed firm of the “flower city”; sons Friedrich and John continued it. He endowed Benaryplatz by will. Erfurt remains the clear seat of the dynasty.",
+        "source": "https://de.wikipedia.org/wiki/Ernst_Benary",
+        "sourceLabel": "https://de.wikipedia.org/wiki/Ernst_Benary"
+      },
+      {
+        "name": "Haage",
+        "originDe": "Erfurter Gärtner- und Kakteen-Dynastie.",
+        "originEn": "Erfurt gardener and cactus dynasty.",
+        "aboutDe": "Die Haages sind seit dem 17. Jahrhundert als Gärtner in Erfurt belegt; Friedrich Adolph Haage (1796–1866) lernte am Dresdner Hof und machte die Firma zum führenden Kakteen- und Samenhaus. Ernst Benary ging bei ihm in die Lehre. Kakteen-Haage besteht in Erfurt bis heute.",
+        "aboutEn": "The Haages are documented as Erfurt gardeners from the 17th century; Friedrich Adolph Haage (1796–1866) trained at the Dresden court and made the firm a leading cactus and seed house. Ernst Benary apprenticed with him. Kakteen-Haage still operates in Erfurt.",
+        "source": "https://www.kakteen-haage.de/Friedrich-Adolph-Haage/",
+        "sourceLabel": "https://www.kakteen-haage.de/Friedrich-Adolph-Haage/"
       }
     ],
     "vocab": [
@@ -3255,8 +3255,8 @@
         "name": "Poehl",
         "originDe": "Poehl war eine mecklenburgische Bürger- und Kaufmannsfamilie im Raum Schwerin.",
         "originEn": "Poehl was a Mecklenburg burgher and merchant family around Schwerin.",
-        "aboutDe": "Die Residenzstadt band Handel und Hofwirtschaft an bürgerliche Namen. Poehl erscheint in der Regionalgeschichte. Schwerin ist der urbane Bezug.",
-        "aboutEn": "The residence city tied trade and court economy to burgher names. Poehl appears in regional history. Schwerin is the urban link.",
+        "aboutDe": "Poehl erscheint in der Schweriner Residenz- und Bürgergeschichte Mecklenburgs als namentliche Honoratiorenfamilie. Hof- und Stadtökonomie der Residenzstadt trugen bürgerlichen Stand. Schwerin bleibt klarer Bezug.",
+        "aboutEn": "Poehl appears in Schwerin’s Mecklenburg residence and burgher history as a named notable family. Court and city economy of the residence town carried burgher standing. Schwerin remains the clear reference.",
         "source": "https://en.wikipedia.org/wiki/Schwerin",
         "sourceLabel": "https://en.wikipedia.org/wiki/Schwerin"
       },
