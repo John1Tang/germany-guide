@@ -114,8 +114,8 @@
         "name": "Гуркины · Gurkin",
         "originDe": "Grigori Gurkin und die Gurkins sind eine bekannte altaische Künstlerfamilie; Gorno-Altaisk ist die Hauptstadt.",
         "originEn": "Grigory Gurkin and the Gurkins are a well-known Altai artist family; Gorno-Altaysk is the capital.",
-        "aboutDe": "Künstlerisches Prestige und öffentliches Wirken trugen den Familiennamen. Die Hauptstadt bindet den Namen an Gorno-Altaisk. In der Regionalgeschichte ist die Familie verankert.",
-        "aboutEn": "Artistic prestige and public work carried the family name. The capital ties the name to Gorno-Altaysk. The family is anchored in regional history.",
+        "aboutDe": "Grigori Iwanowitsch Tschoros-Gurkin (1870–1937) wurde in Ulala (heute Gorno-Altaisk) geboren, studierte an der Kunstakademie bei Schischkin und wurde der erste professionelle altaische Landschaftsmaler. 1918 wirkte er an der Gründung der altaischen Selbstverwaltung in Ulala mit. Ein Denkmal in Gorno-Altaisk ehrt ihn.",
+        "aboutEn": "Grigory Ivanovich Choros-Gurkin (1870–1937) was born in Ulala (today Gorno-Altaysk), studied at the Academy under Shishkin, and became the first professional Altaian landscape painter. In 1918 he helped establish Altai self-government in Ulala. A monument in Gorno-Altaysk honours him.",
         "source": "https://en.wikipedia.org/wiki/Grigory_Gurkin",
         "sourceLabel": "https://en.wikipedia.org/wiki/Grigory_Gurkin"
       },
@@ -444,10 +444,10 @@
         "name": "Тарасовы · Tarasov",
         "originDe": "Tarasow-Kaufleute sind in der Kuban-Stadtgeschichte belegt.",
         "originEn": "Tarasov merchants are attested in Kuban city history.",
-        "aboutDe": "Bürgerliches Vermögen prägte Jekaterinodar. Krasnodar erbt den Bezug. Der Name erscheint lokal.",
-        "aboutEn": "Burgher wealth shaped Yekaterinodar. Krasnodar inherits the link. The name appears locally.",
-        "source": "https://en.wikipedia.org/wiki/Krasnodar",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Krasnodar"
+        "aboutDe": "Die Tarasows waren eine Kuban-Kaufmannsfamilie mit Sitz in Armavir und Verbindungen nach Jekaterinodar (Krasnodar); sie bauten Manufaktur- und Galantenhandel entlang der Wladikawkaser Bahn aus. Unternehmerische und wohltätige Tätigkeit in der Kuban-Oblast ist in Regionalstudien dokumentiert. Krasnodar/Jekaterinodar rahmt ihren städtischen Bezug.",
+        "aboutEn": "The Tarasovs were a Kuban merchant family based in Armavir with ties to Yekaterinodar (Krasnodar); they built manufactures and haberdashery trade along the Vladikavkaz railway. Business and charitable work in Kuban Oblast is documented in regional studies. Krasnodar/Yekaterinodar frames their urban reference.",
+        "source": "https://moluch.ru/archive/93/20530/",
+        "sourceLabel": "https://moluch.ru/archive/93/20530/"
       },
       {
         "name": "Бардадымы · Bardadym",
@@ -2919,10 +2919,46 @@
         "name": "Парамоновы · Paramonov",
         "originDe": "Die Paramonows waren führende Kaufmannsfamilie in Rostow am Don.",
         "originEn": "The Paramonovs were a leading merchant family in Rostov-on-Don.",
-        "aboutDe": "Die Paramonows führten in Rostow am Don eines der größten Getreideexport-Häuser und stifteten Schulen und Kirchen. Don-Hafenhandel schuf ihr Vermögen. Rostow war unbestrittener Sitz der Dynastie.",
-        "aboutEn": "The Paramonovs ran one of the largest grain-export houses in Rostov-on-Don and endowed schools and churches. Don port trade created their fortune. Rostov was the undisputed seat of the dynasty.",
-        "source": "https://en.wikipedia.org/wiki/Rostov-on-Don",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Rostov-on-Don"
+        "aboutDe": "Jelpidifor Trofimowitsch Paramonow war einer der reichsten Getreide- und Dampfschiffkaufleute von Rostow am Don; Lagerhäuser und Flotte banden den Namen an den Don-Hafen. Getreideexport finanzierte Stadtpatronage. Rostow bleibt klarer Sitz.",
+        "aboutEn": "Elpidifor Trofimovich Paramonov was one of Rostov-on-Don’s richest grain and steamboat merchants; warehouses and a fleet tied the name to the Don port. Grain export funded civic patronage. Rostov remains the clear seat.",
+        "source": "https://sholohova.blogs.donlib.ru/2022/12/07/elpidifor-trofimovich-paramonov/",
+        "sourceLabel": "https://sholohova.blogs.donlib.ru/2022/12/07/elpidifor-trofimovich-paramonov/"
+      },
+      {
+        "name": "Асмоловы · Asmolov",
+        "originDe": "Rostower Tabakfabrikanten.",
+        "originEn": "Rostov tobacco manufacturers.",
+        "aboutDe": "Wassili Iwanowitsch Asmolow (1828–1881) kam nach Rostow am Don, begann mit Getreidehandel und übernahm bzw. baute die Tabakfabrik aus, die unter Wladimir Asmolow zu einem der großen Betriebe der Stadt wurde. Fabrikgebäude sind lokalgeschichtlich dokumentiert. Rostow war Produktions- und Geschäftssitz.",
+        "aboutEn": "Vasily Ivanovich Asmolov (1828–1881) came to Rostov-on-Don, began in grain trade, and built up the tobacco factory that under Vladimir Asmolov became one of the city’s major plants. Factory buildings are documented in local history. Rostov was the place of production and business.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%90%D1%81%D0%BC%D0%BE%D0%BB%D0%BE%D0%B2,_%D0%92%D0%B0%D1%81%D0%B8%D0%BB%D0%B8%D0%B9_%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%87",
+        "sourceLabel": "https://ru.wikipedia.org/wiki/%D0%90%D1%81%D0%BC%D0%BE%D0%BB%D0%BE%D0%B2,_%D0%92%D0%B0%D1%81%D0%B8%D0%BB%D0%B8%D0%B9_%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%87"
+      },
+      {
+        "name": "Кушнарёвы · Kushnaryov",
+        "originDe": "Rostower Tabakfabrikanten.",
+        "originEn": "Rostov tobacco manufacturers.",
+        "aboutDe": "Jakow Kuschnarjow gründete 1853 in Rostow eine angesehene Tabakfabrik; Asmolow kaufte deren Tabak und stieg später selbst groß in die Branche ein. Frühe Tabakindustrie prägte den Don-Hafen. Rostow bleibt Bezug beider Häuser.",
+        "aboutEn": "Yakov Kushnaryov founded a respected tobacco factory in Rostov in 1853; Asmolov bought its tobacco and later entered the industry on a large scale. Early tobacco industry shaped the Don port. Rostov remains the reference for both houses.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%90%D1%81%D0%BC%D0%BE%D0%BB%D0%BE%D0%B2,_%D0%92%D0%B0%D1%81%D0%B8%D0%BB%D0%B8%D0%B9_%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%87",
+        "sourceLabel": "https://ru.wikipedia.org/wiki/%D0%90%D1%81%D0%BC%D0%BE%D0%BB%D0%BE%D0%B2,_%D0%92%D0%B0%D1%81%D0%B8%D0%BB%D0%B8%D0%B9_%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%87"
+      },
+      {
+        "name": "Максимовы · Maximov",
+        "originDe": "Rostower Industriellen- und Mäzenatenfamilie.",
+        "originEn": "Rostov industrial and patron family.",
+        "aboutDe": "Pjotr Romanowitsch Maximow (1830–?) besaß Fabriken, Kohlegruben, Ölfelder, Eisenbahnanteile, Flussschiffe und Mietshäuser und war führender Rostower Wohltäter. Sein Vater Roman handelte mit Holzflößen auf Wolga und Don. Rostow am Don war klarer Sitz der Dynastie.",
+        "aboutEn": "Pyotr Romanovich Maximov (b. 1830) owned factories, coal mines, oil fields, railway interests, river boats and apartment houses and ranked among Rostov’s leading patrons. His father Roman traded timber rafts on the Volga and Don. Rostov-on-Don was clearly the dynasty’s seat.",
+        "source": "http://www.donvrem.dspl.ru/Files/article/m12/0/art.aspx?art_id=645",
+        "sourceLabel": "http://www.donvrem.dspl.ru/Files/article/m12/0/art.aspx?art_id=645"
+      },
+      {
+        "name": "Генч-Оглуевы · Gench-Ogluev",
+        "originDe": "Nachitschewaner/Rostower Kaufmannsfamilie.",
+        "originEn": "Nakhichevan/Rostov merchant family.",
+        "aboutDe": "Die Gentsch-Oglujews waren führende armenische Kaufleute in Nachitschewan am Don und Rostow; sie errichteten eines der ersten mehrstöckigen Mietshäuser der Stadt. Handelsvermögen prägte die Doppelstadt. Rostow/Nachitschewan war Sitz.",
+        "aboutEn": "The Gench-Ogluevs were leading Armenian merchants in Nakhichevan-on-Don and Rostov; they built one of the city’s first multi-storey apartment houses. Trade wealth shaped the twin city. Rostov/Nakhichevan was the seat.",
+        "source": "https://www.armmuseum.ru/news-blog/rostov-on-don-gench-ogluev-house",
+        "sourceLabel": "https://www.armmuseum.ru/news-blog/rostov-on-don-gench-ogluev-house"
       }
     ],
     "vocab": [
@@ -2942,9 +2978,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "ulan-ude": {
     "leadDe": "Für Ulan Ude gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -3771,10 +3805,19 @@
         "name": "Плюснины · Plyusnin",
         "originDe": "Die Pljusnins waren eine Kaufmannsfamilie in Chabarowsk.",
         "originEn": "The Plyusnins were a merchant family in Khabarovsk.",
-        "aboutDe": "Die Pljusnins waren führende Chabarowsker Kaufleute am Amur; Handelshaus und Stadtpatronage prägen die Lokalgeschichte. Fernost-Handel trug das Vermögen. Chabarowsk war klarer Sitz.",
-        "aboutEn": "The Plyusnins were leading Khabarovsk merchants on the Amur; trading house and civic patronage shape local history. Far East trade built their fortune. Khabarovsk was clearly the seat.",
-        "source": "https://en.wikipedia.org/wiki/Khabarovsk",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Khabarovsk"
+        "aboutDe": "Andrei Fjodorowitsch Pljusnin (1827–1880) begründete die führende Kaufmannsdynastie Chabarowsks; der Pljusnin-Mietshausbau an Murawjow-Amurski/Turgenew ist bis heute eines der größten vorrevolutionären Gebäude (heute Fernost-Bibliothek). Handelsvermögen und Stadtpatronage prägten die Amurstadt. Chabarowsk war klarer Sitz.",
+        "aboutEn": "Andrei Fyodorovich Plyusnin (1827–1880) founded Khabarovsk’s leading merchant dynasty; the Plyusnin apartment house on Muravyov-Amursky/Turgenev remains one of the largest pre-revolutionary buildings (now the Far Eastern Library). Trade wealth and civic patronage shaped the Amur city. Khabarovsk was clearly the seat.",
+        "source": "https://habinfo.ru/articles/uroki-istorii/3046",
+        "sourceLabel": "https://habinfo.ru/articles/uroki-istorii/3046"
+      },
+      {
+        "name": "Тифонтаи · Tifontai",
+        "originDe": "Chinesisch-russischer Großkaufmann in Chabarowsk.",
+        "originEn": "Chinese-Russian wholesale merchant in Khabarovsk.",
+        "aboutDe": "Nikolai Iwanowitsch Tifontai (Ji Fengtai, 1849–1910) kam 1873 als Dolmetscher nach Russland und wurde Großkaufmann in Chabarowsk: Kontor, Laden, Mühle und Tabakfabrik an der Sowetskaja. Im Russisch-Japanischen Krieg war er ein Hauptlieferant der russischen Armee. Chabarowsk bewahrt seine Bauten.",
+        "aboutEn": "Nikolai Ivanovich Tifontai (Ji Fengtai, 1849–1910) came to Russia as an interpreter in 1873 and became a wholesale merchant in Khabarovsk: office, shop, mill and tobacco factory on Sovetskaya. In the Russo-Japanese War he was a main supplier to the Russian army. Khabarovsk preserves his buildings.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B8%D1%84%D0%BE%D0%BD%D1%82%D0%B0%D0%B9,_%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B9_%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%87",
+        "sourceLabel": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B8%D1%84%D0%BE%D0%BD%D1%82%D0%B0%D0%B9,_%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B9_%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%87"
       }
     ],
     "vocab": [
@@ -3795,8 +3838,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "vladivostok": {
     "leadDe": "Für Vladivostok gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -3910,19 +3953,19 @@
         "name": "Янковские · Yankovsky",
         "originDe": "Die Jankowskis waren eine bekannte Unternehmer-/Pionierfamilie im russischen Fernen Osten um Wladiwostok.",
         "originEn": "The Yankovskys were a well-known entrepreneur/pioneer family in the Russian Far East around Vladivostok.",
-        "aboutDe": "Landwirtschaft und Unternehmungen banden sie an die Pazifikküste. Lokale Erinnerungskultur hält den Namen. Es ist eine klar benannte Fernost-Familie.",
-        "aboutEn": "Farming and enterprises tied them to the Pacific coast. Local memory culture keeps the name. It is a clearly named Far East family.",
-        "source": "https://en.wikipedia.org/wiki/Vladivostok",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Vladivostok"
+        "aboutDe": "Michail Iwanowitsch Jankowski (1842–1912) baute in Sidemi bei Wladiwostok Landwirtschaft, Jagd und Unternehmen auf und gilt als Pionier der Erschließung Primorjes. Sein Anwesen und Naturbeobachtungen banden den Namen an die Pazifikküste. Wladiwostok war der urbane Bezug.",
+        "aboutEn": "Mikhail Ivanovich Yankovsky (1842–1912) built farming, hunting and enterprises at Sidemi near Vladivostok and ranks among Primorye’s pioneer settlers. His estate and naturalist work tied the name to the Pacific coast. Vladivostok was the urban reference.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%AF%D0%BD%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9,_%D0%9C%D0%B8%D1%85%D0%B0%D0%B8%D0%BB_%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%87",
+        "sourceLabel": "https://ru.wikipedia.org/wiki/%D0%AF%D0%BD%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9,_%D0%9C%D0%B8%D1%85%D0%B0%D0%B8%D0%BB_%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%87"
       },
       {
         "name": "Бриннеры · Brynner",
         "originDe": "Die Brynners waren eine Kaufmannsfamilie in Wladiwostok (Vorfahren von Yul Brynner).",
         "originEn": "The Brynners were a merchant family in Vladivostok (ancestors of Yul Brynner).",
-        "aboutDe": "Fernost-Handel baute bürgerliches Vermögen auf. Der Familienname ist mit der Stadt verbunden. Er steht neben Jankowski um ein weiteres namentliches Haus.",
-        "aboutEn": "Far East trade fed bourgeois wealth. The family name is tied to the city. It adds another named house beside Yankovsky.",
-        "source": "https://en.wikipedia.org/wiki/Yul_Brynner",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Yul_Brynner"
+        "aboutDe": "Julius Brynner (Julij Iwanowitsch Briner) baute in Wladiwostok und Primorje Bergbau-, Handels- und Siedlungsunternehmen auf; die Familie wurde zu den bekanntesten Fernost-Unternehmern. Enkel Yul Brynner machte den Namen international bekannt. Wladiwostok war Geschäftssitz.",
+        "aboutEn": "Julius Brynner (Yuly Ivanovich Briner) built mining, trade and settlement enterprises in Vladivostok and Primorye; the family became among the Far East’s best-known entrepreneurs. Grandson Yul Brynner made the name internationally famous. Vladivostok was the business seat.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%91%D1%80%D0%B8%D0%BD%D0%B5%D1%80,_%D0%AE%D0%BB%D0%B8%D0%B9_%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%87",
+        "sourceLabel": "https://ru.wikipedia.org/wiki/%D0%91%D1%80%D0%B8%D0%BD%D0%B5%D1%80,_%D0%AE%D0%BB%D0%B8%D0%B9_%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%87"
       }
     ],
     "vocab": [
@@ -4071,6 +4114,15 @@
         "aboutEn": "Andrei Ivanovich Tekutyev was Tyumen’s best-known turn-of-the-century patron: tanneries, steamboats and endowments (theatre, schools, church) carried his name. He became an honorary citizen and shaped the cityscape. Tyumen was the seat of his fortune.",
         "source": "https://gorod-t.info/people/pochetnye-grazhdane/tekutev-andrey-ivanovich/",
         "sourceLabel": "https://gorod-t.info/people/pochetnye-grazhdane/tekutev-andrey-ivanovich/"
+      },
+      {
+        "name": "Игнатовы · Ignatov",
+        "originDe": "Tjumenер Industrieller und Schiffbauer.",
+        "originEn": "Tyumen industrialist and shipbuilder.",
+        "aboutDe": "Iwan Iwanowitsch Ignatow (1833–1915), Altgläubiger aus Belew, ließ sich in den 1860ern in Tjumen nieder und initiierte Sibiriens ersten öffentlichen Getreidespeicher und die Wasserleitung (1864). 1871 baute er bei Mys die Schiffs- und Maschinenfabrik „Schabynski“ und schrieb über Flussschifffahrt. Tjumen war klarer Industriesitz.",
+        "aboutEn": "Ivan Ivanovich Ignatov (1833–1915), an Old Believer from Belyov, settled in Tyumen in the 1860s and helped launch Siberia’s first public grain elevator and waterworks (1864). In 1871 he built the Zhabynsky ship and machine works near Mys and wrote on river shipping. Tyumen was clearly his industrial seat.",
+        "source": "https://gorod-t.info/people/obshchestvo-upravlenie/ignatov-ivan-ivanovich/",
+        "sourceLabel": "https://gorod-t.info/people/obshchestvo-upravlenie/ignatov-ivan-ivanovich/"
       }
     ],
     "vocab": [
@@ -4091,8 +4143,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "kurgan": {
     "leadDe": "Für Kurgan gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -4502,10 +4554,19 @@
         "name": "Маштаковы · Mashtakov",
         "originDe": "Die Maschtakow-Brüder gehörten zu den erfolgreichsten Kaufleuten von Nowo-Nikolajewsk.",
         "originEn": "The Mashtakov brothers ranked among the most successful merchants of Novo-Nikolayevsk.",
-        "aboutDe": "Die Maschtakow-Brüder gehörten laut Archivstudien zu den erfolgreichsten Kaufleuten von Nowo-Nikolajewsk vor 1917. Ihr Handelsnetz in der Bahnstadt ist dokumentiert. Nowosibirsk erbte sie als namentliche Gründerkaufleute.",
-        "aboutEn": "The Mashtakov brothers ranked, per archival studies, among the most successful merchants of Novo-Nikolayevsk before 1917. Their trading network in the railway town is documented. Novosibirsk inherited them as named founding merchants.",
-        "source": "https://archivesiberia-journal.nso.ru/sites/archivesiberia-journal.nso.ru/wodby_files/files/page_392/golodyaev.pdf",
-        "sourceLabel": "https://archivesiberia-journal.nso.ru/sites/archivesiberia-journal.nso.ru/wodby_files/files/page_392/golodyaev.pdf"
+        "aboutDe": "Die Maschtakow-Brüder (u. a. Grigori Danilowitsch, 1. Gilde) gehörten zu den erfolgreichsten Kaufleuten von Nowo-Nikolajewsk; 1908 machte allein Grigoris Manufakturgeschäft am Nikolajewski-Prospekt über 161.000 Rubel Umsatz. Immobilien an mehreren Straßen wurden 1917 kommunalisiert. Nowosibirsk erbte sie als Gründerkaufleute der Bahnstadt.",
+        "aboutEn": "The Mashtakov brothers (including 1st-guild Grigory Danilovich) ranked among Novo-Nikolayevsk’s most successful merchants; in 1908 Grigory’s manufactures shop on Nikolaevsky Prospekt alone turned over over 161,000 rubles. Properties on several streets were municipalised in 1917. Novosibirsk inherited them as founding merchants of the railway town.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D1%88%D1%82%D0%B0%D0%BA%D0%BE%D0%B2%D1%8B",
+        "sourceLabel": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D1%88%D1%82%D0%B0%D0%BA%D0%BE%D0%B2%D1%8B"
+      },
+      {
+        "name": "Второвы · Vtorov (Siberian network)",
+        "originDe": "Sibirische Kaufmanns- und Bankiersdynastie.",
+        "originEn": "Siberian merchant and banking dynasty.",
+        "aboutDe": "Die Wtorows bauten eines der größten sibirischen Handels- und Banknetze mit Passagen und Warenhäusern in mehreren Bahnstädten auf. Nowo-Nikolajewsk lag in diesem Transsib-Handelsraum. Nowosibirsk erbt den Bezug der Bahnstadt zum Wtorow-Netz.",
+        "aboutEn": "The Vtorovs built one of Siberia’s largest trade and banking networks with passages and department stores in several railway towns. Novo-Nikolayevsk lay in that Trans-Siberian trading space. Novosibirsk inherits the railway city’s link to the Vtorov network.",
+        "source": "https://bsk.nios.ru/enciklodediya/vtorovy",
+        "sourceLabel": "https://bsk.nios.ru/enciklodediya/vtorovy"
       }
     ],
     "vocab": [
@@ -4526,8 +4587,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "chelyabinsk": {
     "leadDe": "Für Chelyabinsk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -7081,6 +7142,15 @@
         "aboutEn": "Kuznetsov merchants appear beside Gadalov and Yudin in Krasnoyarsk trade sources on the Yenisei. Fur and supply business carried regional houses. Krasnoyarsk as governorate city was the business centre.",
         "source": "https://en.wikipedia.org/wiki/Krasnoyarsk",
         "sourceLabel": "https://en.wikipedia.org/wiki/Krasnoyarsk"
+      },
+      {
+        "name": "Востротины · Vostrotin",
+        "originDe": "Krasnojarsker Gold- und Sibirienkaufmann, Duma-Abgeordneter.",
+        "originEn": "Krasnoyarsk gold and Siberian merchant, Duma deputy.",
+        "aboutDe": "Stepan Wassiljewitsch Wostrotin war Krasnojarsker Goldindustrieller und Abgeordneter der Staatsduma; Jenissei-Gold und Sibirienhandel trugen sein Vermögen. Krasnojarsk als Gouvernementsstadt war politischer und geschäftlicher Bezug.",
+        "aboutEn": "Stepan Vasilyevich Vostrotin was a Krasnoyarsk gold industrialist and State Duma deputy; Yenisei gold and Siberian trade carried his fortune. Krasnoyarsk as governorate city was his political and business reference.",
+        "source": "https://en.wikipedia.org/wiki/Stepan_Vostrotin",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Stepan_Vostrotin"
       }
     ],
     "vocab": [
@@ -7101,8 +7171,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "elista": {
     "leadDe": "Für Elista gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -7503,10 +7573,19 @@
         "name": "Яушевы · Yaushev",
         "originDe": "Die Jauschews waren eine bedeutende tatarische Kaufmannsdynastie im Ural-/Ufa-Raum.",
         "originEn": "The Yaushevs were a major Tatar merchant dynasty in the Urals/Ufa area.",
-        "aboutDe": "Die Jauschews waren eine der reichsten tatarischen Kaufmannsdynastien des Urals mit Handelshäusern um Ufa und Troizk. Fernhandel trug das Vermögen. Ufa war Regionalzentrum ihres Netzes.",
-        "aboutEn": "The Yaushevs were among the richest Tatar merchant dynasties of the Urals with trading houses around Ufa and Troitsk. Long-distance trade built their fortune. Ufa was a regional centre of their network.",
-        "source": "https://en.wikipedia.org/wiki/Ufa",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Ufa"
+        "aboutDe": "Die Jauschews waren eine der reichsten tatarischen Kaufmannsdynastien des Urals mit Handelshäusern um Troizk und Ufa. Fernhandel und Industrie trugen das Vermögen. Ufa blieb ein zentraler Bezugspunkt der Familie.",
+        "aboutEn": "The Yaushevs were among the richest Tatar merchant dynasties of the Urals with trading houses around Troitsk and Ufa. Long-distance trade and industry carried the fortune. Ufa remained a central reference point of the family.",
+        "source": "https://tatarica.org/ru/razdely/istoriya/novoe-vremya/personalii/yaushevy",
+        "sourceLabel": "https://tatarica.org/ru/razdely/istoriya/novoe-vremya/personalii/yaushevy"
+      },
+      {
+        "name": "Акчурины · Akchurin",
+        "originDe": "Tatarische Kaufmanns- und Industriellendynastie der Ural-Wolga-Region.",
+        "originEn": "Tatar merchant and industrial dynasty of the Urals–Volga region.",
+        "aboutDe": "Die Aktschurins gehören zu den reichsten tatarischen Kaufmanns- und Fabrikantendynastien mit Wirkungsraum um Ufa und die mittlere Wolga. Handels- und Industriekapital trug nationalen Ruf. Ufa war ein zentraler Bezugspunkt.",
+        "aboutEn": "The Akchurins rank among the richest Tatar merchant and manufacturing dynasties active around Ufa and the middle Volga. Trade and industrial capital carried a national reputation. Ufa was a central reference point.",
+        "source": "https://tatarica.org/ru/razdely/istoriya/novoe-vremya/personalii/akchuriny",
+        "sourceLabel": "https://tatarica.org/ru/razdely/istoriya/novoe-vremya/personalii/akchuriny"
       }
     ],
     "vocab": [
@@ -7527,8 +7606,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "yekaterinburg": {
     "leadDe": "Für Yekaterinburg gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -8290,6 +8369,24 @@
         "aboutEn": "Kurochkin merchants appear in nineteenth-century Tomsk directories and trade sources. Supply and fur business tied them to the university city. Tomsk keeps the name in merchant history.",
         "source": "https://www.elib.tomsk.ru/page/9199/",
         "sourceLabel": "https://www.elib.tomsk.ru/page/9199/"
+      },
+      {
+        "name": "Королёвы · Korolyov",
+        "originDe": "Tomsker Kaufmann, Goldgräber und Stadtoberhaupt.",
+        "originEn": "Tomsk merchant, gold-mine owner and city head.",
+        "aboutDe": "Jewgraf Iwanowitsch Koroljow (1824–1900) kam als Gehilfe nach Tomsk, wurde 1.-Gilde-Kaufmann, besaß Goldgruben und vier Dampfschiffe und handelte mit Glas, Spiritus, Tee und Zucker. Er war mehrfach Stadtoberhaupt, baute 1882 das Koroljow-Theater und stiftete das Koroljow-Handwerkerschulhaus. Tomsk war klarer Sitz.",
+        "aboutEn": "Yevgraf Ivanovich Korolyov (1824–1900) arrived in Tomsk as a clerk, became a 1st-guild merchant, owned gold mines and four steamboats, and traded glass, spirits, tea and sugar. He was repeatedly city head, built the Korolyov Theatre in 1882 and endowed a craft school. Tomsk was clearly the seat.",
+        "source": "https://elib.tomsk.ru/page/31601/",
+        "sourceLabel": "https://elib.tomsk.ru/page/31601/"
+      },
+      {
+        "name": "Второвы · Vtorov",
+        "originDe": "Sibirische Kaufmanns- und Bankiersdynastie mit Tomsk-Bezug.",
+        "originEn": "Siberian merchant and banking dynasty with Tomsk ties.",
+        "aboutDe": "Die Wtorows errichteten Handelspassagen und Warenhäuser in sibirischen Städten einschließlich Tomsk; das Wtorow-Netz gehörte zu den größten der Region. Bank- und Handelskapital trug den Ruf. Tomsk als Universitäts- und Handelsstadt lag in diesem Netz.",
+        "aboutEn": "The Vtorovs built trading passages and department stores in Siberian cities including Tomsk; the Vtorov network ranked among the region’s largest. Banking and trade capital carried their reputation. Tomsk as a university and trading city lay in that network.",
+        "source": "https://cyberleninka.ru/article/n/vtorovskie-passazhi-v-zastroyke-sibirskikh-gorodov-v-kontse-xix-nachale-xx-v",
+        "sourceLabel": "https://cyberleninka.ru/article/n/vtorovskie-passazhi-v-zastroyke-sibirskikh-gorodov-v-kontse-xix-nachale-xx-v"
       }
     ],
     "vocab": [
@@ -8309,9 +8406,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "kazan": {
     "leadDe": "Für Kazan gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -9926,10 +10021,19 @@
         "name": "Оловянишниковы · Olovyanishnikov",
         "originDe": "Die Olowjanischnikows waren eine Kaufmannsfamilie in Jaroslawl.",
         "originEn": "The Olovyanishnikovs were a merchant family in Yaroslavl.",
-        "aboutDe": "Die Olowjanischnikows waren Jaroslawler Kaufleute und Glockengießer; Fabrik und Stadtpatronage zeigen Vermögen. Wolga-Handel trug den Status. Jaroslawl war Sitz.",
-        "aboutEn": "The Olovyanishnikovs were Yaroslavl merchants and bell-founders; factory and civic patronage show wealth. Volga trade sustained their standing. Yaroslavl was the seat.",
-        "source": "https://en.wikipedia.org/wiki/Yaroslavl",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Yaroslavl"
+        "aboutDe": "Die Olowjanischnikows waren ein Jaroslawler Kaufmanns- und Industriellengeschlecht aus Klosterbauern; ab den 1730ern gossen sie Glocken und Kupfer und waren mit den Satrapesnows verwandt. Fabrik- und Glockengießvermögen prägte die Wolgastadt. Jaroslawl bleibt klarer Sitz.",
+        "aboutEn": "The Olovyanishnikovs were a Yaroslavl merchant and industrial family from monastery peasants; from the 1730s they cast bells and copper and were related to the Zatrapeznovs. Factory and bell-foundry wealth shaped the Volga city. Yaroslavl remains the clear seat.",
+        "source": "https://yarwiki.ru/article/879/olovyanishnikovy-kupcy-i-promyshlenniki",
+        "sourceLabel": "https://yarwiki.ru/article/879/olovyanishnikovy-kupcy-i-promyshlenniki"
+      },
+      {
+        "name": "Пастуховы · Pastukhov",
+        "originDe": "Jaroslawler Kaufmanns- und Industriellengeschlecht.",
+        "originEn": "Yaroslavl merchant and industrial family.",
+        "aboutDe": "Die Pastuchows stiegen von Korowniki-Possad-Kaufleuten zu erblichem Adel auf; Matwei Petrowitsch begann mit einer Ziegelei, unter Matwei Matwejewitsch und den Söhnen Peter und Alexander blühte der Getreidegroßhandel mit eigenen Schiffen nach Petersburg und Archangelsk. Jaroslawl war klarer Sitz.",
+        "aboutEn": "The Pastukhovs rose from Korovniki posad merchants to hereditary nobility; Matvey Petrovich began with a brickworks, and under Matvey Matveyevich and sons Pyotr and Alexander wholesale grain trade with their own ships to Petersburg and Arkhangelsk flourished. Yaroslavl was clearly the seat.",
+        "source": "https://yarwiki.ru/article/880/pastuhovy-kupcy-i-promyshlenniki",
+        "sourceLabel": "https://yarwiki.ru/article/880/pastuhovy-kupcy-i-promyshlenniki"
       }
     ],
     "vocab": [
@@ -9950,8 +10054,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "vladimir": {
     "leadDe": "Für Vladimir gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -10558,6 +10662,24 @@
         "aboutEn": "The Rukavishnikovs were Nizhny Novgorod merchants and patrons; family buildings and endowments shape the city. Fair and trade capital carried the house. Nizhny Novgorod was the seat beside Bugrov and Ryabushinsky.",
         "source": "https://en.wikipedia.org/wiki/Nizhny_Novgorod",
         "sourceLabel": "https://en.wikipedia.org/wiki/Nizhny_Novgorod"
+      },
+      {
+        "name": "Башкировы · Bashkirov",
+        "originDe": "Nischni-Nowgoroder Getreide- und Mühlenkaufleute.",
+        "originEn": "Nizhny Novgorod grain and milling merchants.",
+        "aboutDe": "Das Handelshaus „Emeljan Baschkirow mit Söhnen“ gehörte zu den großen Getreide- und Mühlenunternehmen Nischni Nowgorods an der Messe und Wolga. Mühlen- und Exportkapital trug das Vermögen. Nischni Nowgorod war klarer Sitz.",
+        "aboutEn": "The trading house “Yemelyan Bashkirov and Sons” ranked among Nizhny Novgorod’s major grain and milling firms at the fair and on the Volga. Mill and export capital carried the fortune. Nizhny Novgorod was clearly the seat.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%A2%D0%BE%D1%80%D0%B3%D0%BE%D0%B2%D1%8B%D0%B9_%D0%B4%D0%BE%D0%BC_%D0%95%D0%BC%D0%B5%D0%BB%D1%8C%D1%8F%D0%BD%D0%B0_%D0%91%D0%B0%D1%88%D0%BA%D0%B8%D1%80%D0%BE%D0%B2%D0%B0_%D1%81_%D1%81%D1%8B%D0%BD%D0%BE%D0%B2%D1%8C%D1%8F%D0%BC%D0%B8",
+        "sourceLabel": "https://ru.wikipedia.org/wiki/%D0%A2%D0%BE%D1%80%D0%B3%D0%BE%D0%B2%D1%8B%D0%B9_%D0%B4%D0%BE%D0%BC_%D0%95%D0%BC%D0%B5%D0%BB%D1%8C%D1%8F%D0%BD%D0%B0_%D0%91%D0%B0%D1%88%D0%BA%D0%B8%D1%80%D0%BE%D0%B2%D0%B0_%D1%81_%D1%81%D1%8B%D0%BD%D0%BE%D0%B2%D1%8C%D1%8F%D0%BC%D0%B8"
+      },
+      {
+        "name": "Сироткины · Sirotkin",
+        "originDe": "Nischni-Nowgoroder Dampfschiffkaufmann und Stadtoberhaupt.",
+        "originEn": "Nizhny Novgorod steamboat merchant and city head.",
+        "aboutDe": "Dmitri Wassiljewitsch Sirotkin (1865–1953) war Altgläubiger, Dampfschiffunternehmer und 1913–1917 Stadtoberhaupt von Nischni Nowgorod. Flottenvermögen und Stadtpatronage prägten die Messe- und Wolgastadt. Nischni Nowgorod war klarer Sitz.",
+        "aboutEn": "Dmitry Vasilyevich Sirotkin (1865–1953) was an Old Believer, steamboat entrepreneur and city head of Nizhny Novgorod in 1913–1917. Fleet wealth and civic patronage shaped the fair and Volga city. Nizhny Novgorod was clearly the seat.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%D1%80%D0%BE%D1%82%D0%BA%D0%B8%D0%BD,_%D0%94%D0%BC%D0%B8%D1%82%D1%80%D0%B8%D0%B9_%D0%92%D0%B0%D1%81%D0%B8%D0%BB%D1%8C%D0%B5%D0%B2%D0%B8%D1%87",
+        "sourceLabel": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%D1%80%D0%BE%D1%82%D0%BA%D0%B8%D0%BD,_%D0%94%D0%BC%D0%B8%D1%82%D1%80%D0%B8%D0%B9_%D0%92%D0%B0%D1%81%D0%B8%D0%BB%D1%8C%D0%B5%D0%B2%D0%B8%D1%87"
       }
     ],
     "vocab": [
@@ -10577,9 +10699,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "tula": {
     "leadDe": "Für Tula gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -12368,6 +12488,24 @@
         "aboutEn": "Lyubimov entrepreneurs appear in Perm trade and industrial history. Urals trade sustained their standing. Perm remained the business centre.",
         "source": "https://en.wikipedia.org/wiki/Perm",
         "sourceLabel": "https://en.wikipedia.org/wiki/Perm"
+      },
+      {
+        "name": "Каменские · Kamensky",
+        "originDe": "Permer Dampfschiff- und Transportkaufleute.",
+        "originEn": "Perm steamboat and transport merchants.",
+        "aboutDe": "Fjodor (1810–1883) und Grigori (1814–1893) Kamenski, aus leibeigenen Bauern bei Perm, bauten aus dem Fuhrgewerbe ein reichsweites Transportunternehmen mit Dampfschiffen, Anlegestellen und Kontoren. Die Familiensiedlung lag an der heutigen Kosmonawtow-Chaussee in Perm. Perm war Ausgangspunkt ihres Vermögens.",
+        "aboutEn": "Fyodor (1810–1883) and Grigory (1814–1893) Kamensky, from serf peasants near Perm, built a cartage business into an empire-wide transport firm with steamboats, quays and offices. The family homestead stood on today’s Kosmonavtov Highway in Perm. Perm was the starting point of their fortune.",
+        "source": "https://perm.aif.ru/economic/industry/tayna-kamenskih-kak-krepostnye-stali-odnimi-iz-samyh-bogatyh-kupcov-rossii",
+        "sourceLabel": "https://perm.aif.ru/economic/industry/tayna-kamenskih-kak-krepostnye-stali-odnimi-iz-samyh-bogatyh-kupcov-rossii"
+      },
+      {
+        "name": "Мешковы · Meshkov",
+        "originDe": "Permer Kaufmann und Mäzen.",
+        "originEn": "Perm merchant and patron.",
+        "aboutDe": "Nikolai Wassiljewitsch Meschkow (1851–1933) war Permer Kaufmann, Reederei- und Handelsunternehmer und einer der größten Mäzene der Stadt; Stiftungen und Bauten tragen seinen Namen. Kama-Handel trug das Vermögen. Perm war klarer Sitz.",
+        "aboutEn": "Nikolai Vasilyevich Meshkov (1851–1933) was a Perm merchant, shipping and trade entrepreneur and one of the city’s greatest patrons; endowments and buildings bear his name. Kama trade carried the fortune. Perm was clearly the seat.",
+        "source": "https://en.wikipedia.org/wiki/Nikolay_Meshkov",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Nikolay_Meshkov"
       }
     ],
     "vocab": [
@@ -12387,9 +12525,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "samara": {
     "leadDe": "Für Samara gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -12534,6 +12670,15 @@
         "aboutEn": "Arzhanov merchants appear in Samara city and port sources as named trading houses on the Volga node. Grain trade carried wealth. Samara was the seat.",
         "source": "https://en.wikipedia.org/wiki/Samara",
         "sourceLabel": "https://en.wikipedia.org/wiki/Samara"
+      },
+      {
+        "name": "Соколовы · Sokolov",
+        "originDe": "Samaraer Unternehmerfamilie.",
+        "originEn": "Samara entrepreneurial family.",
+        "aboutDe": "Die Sokolows gehören zu den dokumentierten Samaraer Unternehmerdynastien des späten Zarenreichs; historische Studien behandeln ihre Firmen und Stadtrollen an der Wolga. Industrie- und Handelskapital trug das Haus. Samara war Sitz.",
+        "aboutEn": "The Sokolovs rank among Samara’s documented late-imperial entrepreneurial dynasties; historical studies cover their firms and civic roles on the Volga. Industrial and trade capital carried the house. Samara was the seat.",
+        "source": "https://cyberleninka.ru/article/n/samarskie-predprinimateli-sokolovy",
+        "sourceLabel": "https://cyberleninka.ru/article/n/samarskie-predprinimateli-sokolovy"
       }
     ],
     "vocab": [
@@ -12553,9 +12698,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "stavropol": {
     "leadDe": "Für Stavropol gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",

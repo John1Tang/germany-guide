@@ -3061,15 +3061,6 @@
         "sourceLabel": "https://de.wikipedia.org/wiki/Bankhaus_Adolph_St%C3%BCrcke"
       },
       {
-        "name": "Hirschmann",
-        "originDe": "Hirschmann war eine Erfurter Unternehmerfamilie.",
-        "originEn": "Hirschmann was an Erfurt entrepreneurial family.",
-        "aboutDe": "Hirschmann erscheint in Erfurter Kaufmanns- und Bürgerquellen der Handelsstadt an der Via Regia. Fernhandel und Stadtämter trugen den Stand der Familie. Erfurt als thüringische Handelsmetropole war klarer Wirkungsort.",
-        "aboutEn": "Hirschmann appears in Erfurt merchant and burgher sources of the trading city on the Via Regia. Long-distance trade and civic offices carried the family’s standing. Erfurt as Thuringia’s trading metropolis was clearly the place of activity.",
-        "source": "https://en.wikipedia.org/wiki/Erfurt",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Erfurt"
-      },
-      {
         "name": "Trommsdorff",
         "originDe": "Erfurter Apotheker- und Pharmazeutenfamilie.",
         "originEn": "Erfurt pharmacist and pharmaceutical family.",
@@ -3095,6 +3086,15 @@
         "aboutEn": "The Haages are documented as Erfurt gardeners from the 17th century; Friedrich Adolph Haage (1796–1866) trained at the Dresden court and made the firm a leading cactus and seed house. Ernst Benary apprenticed with him. Kakteen-Haage still operates in Erfurt.",
         "source": "https://www.kakteen-haage.de/Friedrich-Adolph-Haage/",
         "sourceLabel": "https://www.kakteen-haage.de/Friedrich-Adolph-Haage/"
+      },
+      {
+        "name": "Heinemann",
+        "originDe": "Erfurter Samen- und Gartenbauunternehmen F.C. Heinemann.",
+        "originEn": "Erfurt seed and horticultural firm F.C. Heinemann.",
+        "aboutDe": "Friedrich Carl Heinemann (1819–1875) gründete 1848 in Erfurt die Firma F.C. Heinemann; Versandkataloge führten schon 1850 Tausende Samensorten und trugen den Ruf der Blumenstadt. 1865 gewann er auf der Erfurter Gartenbauausstellung den von Kaiserin Augusta gestifteten Ersten Preis. Heinemann zählte wie Benary zur städtischen Honoratiorenschaft.",
+        "aboutEn": "Friedrich Carl Heinemann (1819–1875) founded F.C. Heinemann in Erfurt in 1848; mail-order catalogues listed thousands of seed varieties by 1850 and built the flower city’s reputation. In 1865 he won the Empress Augusta first prize at Erfurt’s horticultural exhibition. Like Benary, he ranked among the city’s notables.",
+        "source": "https://erfurt-web.de/Gartenbauunternehmen_F.C._Heinemann",
+        "sourceLabel": "https://erfurt-web.de/Gartenbauunternehmen_F.C._Heinemann"
       }
     ],
     "vocab": [
