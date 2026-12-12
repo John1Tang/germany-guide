@@ -1186,6 +1186,15 @@
         "aboutEn": "Ivan Minaevich Mirzoev, titular councillor and a major Baku oil man, leased from 1865 three groups of Terek Cossack oil fields near Grozny and in 1864 had the first kerosene plant in Chechnya built in the Grozny ravine—processing about 36,000 puds of oil a month. Baku chemist Javad Melikov built the works; the small private plant is counted as the region’s first official factory.",
         "source": "https://checheninfo.ru/19014-chechenskie-hroniki-1864-god-1-yy-zavod-v-chechne.html",
         "sourceLabel": "ChechenInfo — Mirzoev kerosene plant 1864"
+      },
+      {
+        "name": "Русановские · Rusanovsky",
+        "originDe": "Alexander Rafailowitsch Russanowski; Erstes Groznyjer Öl-Towarischtschestwo 1894.",
+        "originEn": "Alexander Rafailovich Rusanovsky; First Grozny Oil Partnership 1894.",
+        "aboutDe": "Der ausscheidende Oberst Alexander Rafailowitsch Russanowski pachtete Ölflächen der Staniza Alchan-Jurt bei Groznyj und gründete 1894 das Erste Groznyjer Öl-Towarischtschestwo mit 800 000 Rubel Kapital; der Vorstand saß in Groznyj. Um 1896 lieferte die Gesellschaft rund 18 % der lokalen Förderung neben Achwerdow und erschloss die Alchan-Jurt-Felder bis zur Nationalisierung 1918.",
+        "aboutEn": "Retired colonel Alexander Rafailovich Rusanovsky leased oil lands of Alkhan-Yurt stanitsa near Grozny and in 1894 founded the First Grozny Oil Partnership with 800,000 rubles capital; the board sat in Grozny. Around 1896 the company supplied about 18% of local output beside Akhverdov and developed the Alkhan-Yurt fields until nationalisation in 1918.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B5%D1%80%D0%B2%D0%BE%D0%B5_%D0%93%D1%80%D0%BE%D0%B7%D0%BD%D0%B5%D0%BD%D1%81%D0%BA%D0%BE%D0%B5_%D0%BD%D0%B5%D1%84%D1%82%D0%B5%D0%BF%D1%80%D0%BE%D0%BC%D1%8B%D1%88%D0%BB%D0%B5%D0%BD%D0%BD%D0%BE%D0%B5_%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D0%B8%D1%89%D0%B5%D1%81%D1%82%D0%B2%D0%BE",
+        "sourceLabel": "Wikipedia — Первое Грозненское нефтепромышленное товарищество"
       }
     ],
     "vocab": [
@@ -1205,9 +1214,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "makhachkala": {
     "leadDe": "Für Makhachkala gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -1625,7 +1632,7 @@
         "name": "Беляевы · Belyaev",
         "originDe": "A. P. Beljajew und Co.; Dampf-Sägewerk Solomennoje 1908; Alfred Abramowitsch Beljajew.",
         "originEn": "A. P. Belyaev & Co.; steam sawmill at Solomennoye 1908; Alfred Abramovich Belyaev.",
-        "aboutDe": "Der Handelshaus «A. P. Beljajew und Co.»—mit dem britischen Untertanen Alfred Abramowitsch Beljajew und Edmund Dschelliband—eröffnete im Juli 1908 am Logmosero in Solomennoje das größte Dampf-Sägewerk des Onega-Gouvernements: drei Sägenahmen, 60-PS-Maschine, bis 150 Arbeiter und eigenes elektrisches Licht. Die Firma brachte große Waldgeschäfte aus dem Wologdaer Gebiet mit und prägte den Industriestandort Solomennoje neben den älteren Gromow-Werken.",
+        "aboutDe": "Das Handelshaus «A. P. Beljajew und Co.»—mit dem britischen Untertanen Alfred Abramowitsch Beljajew und Edmund Dschelliband—eröffnete im Juli 1908 am Logmosero in Solomennoje das größte Dampf-Sägewerk des Onega-Gouvernements: drei Sägegatter, 60-PS-Maschine, bis 150 Arbeiter und eigenes elektrisches Licht. Die Firma brachte große Waldgeschäfte aus dem Wologdaer Gebiet mit und prägte den Industriestandort Solomennoje neben den älteren Gromow-Werken.",
         "aboutEn": "The trading house “A. P. Belyaev & Co.”—with British subject Alfred Abramovich Belyaev and Edmund Jellibrand—opened in July 1908 on Lake Logmozero at Solomennoye the Olonets Governorate’s largest steam sawmill: three frames, a 60-hp engine, up to 150 workers and its own electric light. The firm brought large timber interests from Vologda province and shaped Solomennoye’s industrial shore beside the older Gromov works.",
         "source": "https://heninen.net/salmennoe/sanomat.htm",
         "sourceLabel": "Heninen — Solomennoye sawmill (Olonets Vedomosti 1908)"
@@ -1795,13 +1802,13 @@
         "sourceLabel": "Gatchina.org — merchant Polikarp Vargin"
       },
       {
-        "name": "Брядовы · Bryadov",
-        "originDe": "Fjodor Trofimowitsch Brjadov; Gatschinaer Kaufmann; Manufakturladen Sobornaja.",
-        "originEn": "Fyodor Trofimovich Bryadov; Gatchina merchant; manufactory shop on Sobornaya.",
-        "aboutDe": "Fjodor Trofimowitsch Brjadow (1855–1942), Ehrenbürger, besaß ab 1897 das Haus Sobornaja / Hospitalnaja 2/20 und führte dort einen Laden für Manufaktur- und Fertigkleidung sowie Surrogate und Kolonialwaren. Er war Mitglied der Gatschinaer Bruderschaft der Allerheiligsten Gottesmutter und der städtischen Gegenseitigen Kreditgesellschaft; der Laden an der Sobornaja prägte den Handelskern der Straße.",
-        "aboutEn": "Fyodor Trofimovich Bryadov (1855–1942), an honorary citizen, from 1897 owned the house at Sobornaya / Gospitalnaya 2/20 and ran there a shop for manufactory and ready-made clothing plus surrogates and colonial goods. He belonged to Gatchina’s Brotherhood of the Most Holy Theotokos and the city mutual credit society; the Sobornaya shop shaped the street’s trading core.",
-        "source": "https://kraeved-gatchina.de/ocherki/vydayushchiesya-zhiteli/bryadovy/",
-        "sourceLabel": "Kraeved Gatchina — Bryadov family"
+        "name": "Лавровы · Lavrov",
+        "originDe": "Alexander Stepanowitsch Lawrow; Gatschinaer Kupfer-/Stahl-/Glockenwerk an der Kolpanka.",
+        "originEn": "Alexander Stepanovich Lavrov; Gatchina copper/steel/bell works on the Kolpanka.",
+        "aboutDe": "Generalmajor und Metallurg Alexander Stepanowitsch Lawrow (1838–1904) gründete 1876/77 in Gatschina (Marienburg, Ende der Srednjaja, am Kolpanka-Ufer) ein Bronze- und später Kupfer-Stahl- und Glockenwerk zur Nutzung seiner phosphorigen Bronze. Das Towarischtschestwo A. S. Lawrowa goss u. a. Glocken für den Pawlowski-Dom und die Jäger-Sloboda und 1905 die große umgegossene Petersburger Peter-Paul-Glocke; das Werk bestand bis 1918.",
+        "aboutEn": "Major-general and metallurgist Alexander Stepanovich Lavrov (1838–1904) founded in 1876/77 in Gatchina (Marienburg, end of Srednyaya, on the Kolpanka) a bronze and later copper-steel and bell works to exploit his phosphor bronze. The Partnership of A. S. Lavrov cast bells for the Pavlovsky Cathedral and the Jaeger Sloboda and in 1905 the great recast Peter and Paul Cathedral bell in St Petersburg; the works ran until 1918.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B0%D0%B2%D1%80%D0%BE%D0%B2,_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80_%D0%A1%D1%82%D0%B5%D0%BF%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%87",
+        "sourceLabel": "Wikipedia — А. С. Лавров"
       }
     ],
     "vocab": [
@@ -4343,7 +4350,7 @@
         "name": "Кропанины · Kropanin",
         "originDe": "Dmitri Petrowitsch Kropanin; Kurganer Kaufmann; Eisenwaren auf dem Basar; Haus Sowetskaja 142.",
         "originEn": "Dmitry Petrovich Kropanin; Kurgan merchant; hardware on the bazaar; house Sovetskaya 142.",
-        "aboutDe": "Die Kropanins hielten ab 1845 die Usadba an der heutigen Sowetskaja 142; Dmitri Petrowitsch ersetzte Ende des 19. Jahrhunderts den Holzbau durch ein steinernes zweistöckiges Wohn- und Ladenhaus und handelte auf dem Basarplatz mit Eisen- und Schlosserwaren. 1888–1891 war er Duma-Mitglied und stellvertretender Stadthaupt; Sohn Matwej setzte den Eisenwarenhandel fort.",
+        "aboutDe": "Die Kropanins hielten ab 1845 die Usadba an der heutigen Sowetskaja 142; Dmitri Petrowitsch ersetzte Ende des 19. Jahrhunderts den Holzbau durch ein steinernes zweistöckiges Wohn- und Ladenhaus und handelte auf dem Basarplatz mit Eisen- und Schlosserwaren. 1888–1891 war er Duma-Mitglied und stellvertretendes Stadthaupt; Sohn Matwej setzte den Eisenwarenhandel fort.",
         "aboutEn": "The Kropanins held from 1845 the town estate at today’s Sovetskaya 142; Dmitry Petrovich late in the nineteenth century replaced the wooden house with a stone two-storey dwelling-and-shop and traded ironmongery and hardware on the bazaar square. In 1888–1891 he was a duma member and acting city head; son Matvey continued the hardware trade.",
         "source": "https://kurgan.pro/okn/n061/",
         "sourceLabel": "Kurgan.pro — Kropanin house, Sovetskaya 142"
@@ -8463,7 +8470,7 @@
         "name": "Аносовы · Anosov",
         "originDe": "Wassili Michailowitsch Anossow; Tambower Kaufmann 1. Gilde; Manufaktur- und Eisenwarenläden.",
         "originEn": "Vasily Mikhailovich Anosov; Tambov 1st-guild merchant; manufactory and hardware shops.",
-        "aboutDe": "Wassili Michailowitsch Anossow († 1905), Kaufmann 1. Gilde, handelte in Tambow mit Manufaktur, Kupfer, Kristall, Porzellan, Eisenwaren und Farben und führte bekannte Läden an der Basarnaja-Platz sowie an Nossowskaja und Gymnasitscheskaja. 1870 Stadthaupt, finanzierte er den Christgeburts-Dom und Klosterkirchen; Sohn Wassili Wassiljewitsch erwarb 1909 das «Schloss»-Haus an der heutigen Sowetskaja 66 mit eigener Stromversorgung.",
+        "aboutDe": "Wassili Michailowitsch Anossow († 1905), Kaufmann 1. Gilde, handelte in Tambow mit Manufaktur, Kupfer, Kristall, Porzellan, Eisenwaren und Farben und führte bekannte Läden am Basarplatz sowie an Nossowskaja und Gymnasitscheskaja. 1870 Stadthaupt, finanzierte er den Christgeburts-Dom und Klosterkirchen; Sohn Wassili Wassiljewitsch erwarb 1909 das «Schloss»-Haus an der heutigen Sowetskaja 66 mit eigener Stromversorgung.",
         "aboutEn": "Vasily Mikhailovich Anosov (d. 1905), a 1st-guild merchant, traded in Tambov in manufactory goods, copper, crystal, porcelain, hardware and paints and ran well-known shops on Bazaar Square and on Nosovskaya and Gimnazicheskaya. City head in 1870, he funded the Nativity cathedral and convent churches; son Vasily Vasilyevich bought in 1909 the “castle” house at today’s Sovetskaya 66 with its own electricity supply.",
         "source": "https://lib.tambovodb.ru/tambov/html/citezen_old_anosov.html",
         "sourceLabel": "Tambov library — V. M. Anosov"
@@ -12721,7 +12728,7 @@
         "name": "Березины · Berezin",
         "originDe": "Ilja Stepanowitsch / Nikolai Iljitsch Beresin; Ischewsker Jagdwaffenfabrik an der Basarnaja.",
         "originEn": "Ilya Stepanovich / Nikolai Ilyich Berezin; Izhevsk hunting-arms factory on Bazarnaya.",
-        "aboutDe": "Ilja Stepanowitsch Beresin gründete 1870 die private Jagdwaffenfabrik an der Basarnaja (heute Gorki); nach seinem Tod 1897 führte Sohn Nikolai Iljitsch sie weiter—1899 mit rund 60 Werks- und bis 100 Heimarbeitern. Nikolai baute eine der ersten privaten Elektrozentrale Ischewsks, den Kinosaal «Lira» und 1904 eine Eisengießerei an der Wjatskaja; 1918 wurde die Fabrik konfisziert.",
+        "aboutDe": "Ilja Stepanowitsch Beresin gründete 1870 die private Jagdwaffenfabrik an der Basarnaja (heute Gorki); nach seinem Tod 1897 führte Sohn Nikolai Iljitsch sie weiter—1899 mit rund 60 Werks- und bis 100 Heimarbeitern. Nikolai baute eine der ersten privaten Elektrozentralen Ischewsks, den Kinosaal «Lira» und 1904 eine Eisengießerei an der Wjatskaja; 1918 wurde die Fabrik konfisziert.",
         "aboutEn": "Ilya Stepanovich Berezin founded in 1870 the private hunting-arms factory on Bazarnaya (today Gorkogo); after his death in 1897 son Nikolai Ilyich continued it—by 1899 with about 60 factory and up to 100 home workers. Nikolai built one of Izhevsk’s first private power stations, the “Lira” cinema and in 1904 an iron foundry on Vyatskaya; the factory was confiscated in 1918.",
         "source": "https://iz-article.ru/article/262/fabrikant-berezin-nikolaj-ilich",
         "sourceLabel": "iz-article — manufacturer N. I. Berezin"
