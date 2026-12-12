@@ -118,6 +118,24 @@
         "aboutDe": "Michail Wassiljewitsch Tobokow, einer der reichsten Männer seiner Zeit und vorletzter Zaisan des Seoks Komdosch, stand einer Ulalaer (heute Gorno-Altaisk) Kaufmannsdynastie mit Verbindungen zum sibirischen Handelskapital vor. Bis 1897 betrieben die Tobokows einen Basarladen mit etwa 3000 Rubel Reingewinn im Jahr; Sohn Daniil eröffnete 1904 eigene Räume am Platz, und 1910 baute Michail ein zweistöckiges Backsteinhaus mit sechs Zimmern oben, vier unten, Steinspeicher und Laden – heute Teil des GAGU-Campus.",
         "source": "https://www.gorno-altaisk.info/news/166366",
         "sourceLabel": "Gorno-Altaisk.info — Ulala merchant Tobokov"
+      },
+      {
+        "name": "Бодуновы · Bodunov",
+        "originDe": "Michail Matwejewitsch Bodunow; Kaufmann der 2. Gilde in Ulala (heute Gorno-Altaisk); aus dem Gouvernement Wladimir zugewandert.",
+        "originEn": "Mikhail Matveyevich Bodunov; 2nd-guild merchant in Ulala (today Gorno-Altaysk); migrant from Vladimir province.",
+        "aboutDe": "Die Brüder Iwan und Michail Matwejewitsch Bodunow zogen aus dem Gouvernement Wladimir nach Sibirien; Michail ließ sich mit seiner Frau Anna Iwanowna in Ulala (heute Gorno-Altaisk) nieder und baute sein Kapital im Handel mit den Einheimischen des Gorny Altai, Chinesen und Mongolen auf, unter anderem auf den Jahrmärkten von Kosch-Agatsch, von wo er die eingetauschten Waren zur Messe nach Irbit brachte. Anfang der 1880er Jahre erhielt er von der Bijsker Stadtverwaltung einen Gildenschein der 2. Gilde und errichtete neben dem Basarplatz von Ulala einen steinernen und danach einen hölzernen Manufakturwarenladen; im steinernen Laden arbeiteten fünf Handlungsgehilfen und ein Wächter. Bis 1891 ließ er neben dem Dorffriedhof von Ulala eine steinerne Mariä-Entschlafens-Kirche errichten, war Kirchenältester und Mitglied des Kuratoriums und stellte eines seiner Häuser für das Postamt zur Verfügung. Sein Kaufmannshaus mit Laden am Basarplatz und sein Wohnhaus an der Sozialistitscheskaja-Straße stehen auf der Liste besonders wertvoller Denkmäler der Republik Altai.",
+        "aboutEn": "The brothers Ivan and Mikhail Matveyevich Bodunov moved from Vladimir province to Siberia; Mikhail settled with his wife Anna Ivanovna in Ulala (today Gorno-Altaysk) and built his capital trading with the indigenous people of the Altai Mountains, the Chinese and the Mongols, including at the Kosh-Agach fairs, from where he took the goods he had bartered to the Irbit fair. In the early 1880s he received a 2nd-guild certificate from the Biysk city board and built a stone manufactory shop and then a wooden one beside Ulala’s Bazaar Square; five clerks and a guard worked in the stone shop. By 1891 he had built a stone Church of the Dormition beside the Ulala village cemetery, served as church elder and on the trusteeship council, and gave one of his houses for the post office. His merchant house with shop on Bazaar Square and his residence on Sotsialisticheskaya Street are on the list of especially valuable heritage sites of the Altai Republic.",
+        "source": "https://altaimountains.com/ot_kupechestva_otechestvu",
+        "sourceLabel": "Altai Mountains — «От купечества — Отечеству» (Bodunov)"
+      },
+      {
+        "name": "Юргановы · Yurganov",
+        "originDe": "Wassili Iwanowitsch Jurganow; Ulalaer Kaufmann; Wollwäscherei bei Uljastai in der Nordwestmongolei.",
+        "originEn": "Vasily Ivanovich Yurganov; Ulala merchant; wool-washing works near Uliastai in north-western Mongolia.",
+        "aboutDe": "Wassili Iwanowitsch Jurganow war ein erfolgreicher Kaufmann von Ulala (heute Gorno-Altaisk). Er unterhielt bei der Stadt Uljastai in der Nordwestmongolei eine Wollwäscherei, in der die verschmutzte Schafwolle gewaschen wurde, bevor sie in Lasten über den Tschuja-Trakt verschickt wurde, und kaufte Murmelfelle und Pelze auf, die er in Russland mit Gewinn weiterverkaufte. Er unterstützte die Missionsschulen, war Kurator der Knabenschule von Ulala und spendete von den Kaufleuten die größte Summe für den Bau des Telegrafen. Sein hölzernes Kaufmannshaus stand am Basarplatz links vom Laden A. I. Chakins und ist auf vielen historischen Fotografien der 1920er–1930er Jahre zu sehen, ist aber nicht erhalten.",
+        "aboutEn": "Vasily Ivanovich Yurganov was a successful merchant of Ulala (today Gorno-Altaysk). Near the town of Uliastai in north-western Mongolia he kept a wool-washing works where dirty sheep’s wool was washed before being sent in packs along the Chuysky Tract, and he bought up marmot skins and furs, which he resold at a profit in Russia. He supported the missionary schools, was a trustee of the Ulala boys’ school, and gave the largest sum among the merchants toward building the telegraph. His wooden merchant mansion stood on Bazaar Square, to the left of A. I. Khakin’s shop, and appears in many historical photographs of the 1920s–1930s, but it has not survived.",
+        "source": "https://altaimountains.com/ot_kupechestva_otechestvu",
+        "sourceLabel": "Altai Mountains — «От купечества — Отечеству» (Yurganov)"
       }
     ],
     "vocab": [
@@ -138,8 +156,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "pskov": {
     "leadDe": "Für Pskov gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -8481,6 +8499,15 @@
         "aboutEn": "Vasily Trofimovich Zemtsov, who moved from the Ryazan village of Lyubichi to the Tobolsk North, settled in Samarovo (today Khanty-Mansiysk) and ran fishing, a wine warehouse and grain trade by barge from southern districts; in 1896 he delivered 25,000 puds of flour into Samarovo volost. Contemporaries praised his moderate flour prices in famine years.",
         "source": "https://xn----dtbdzdfqbczhet1kob.xn--p1ai/2019/10/05/vasilij-zemtsov-i-samarovskaya-rybolovnaya-shkola/",
         "sourceLabel": "остяко-вогульск.рф — Василий Земцов и Самарово"
+      },
+      {
+        "name": "Шеймины · Sheymin",
+        "originDe": "Nikolai Grigorjewitsch Schejmin (1833–1887); Fisch-, Pelz- und Weinhandel in Samarowo (heute Chanty-Mansijsk).",
+        "originEn": "Nikolai Grigoryevich Sheymin (1833–1887); fish, fur and wine trade in Samarovo (today Khanty-Mansiysk).",
+        "aboutDe": "Anfang des 20. Jahrhunderts gehörten die Schejmins zu den wohlhabendsten Einwohnern von Samarowo (heute Chanty-Mansijsk), wo die Familie spätestens seit dem Ende des 17. Jahrhunderts als Fuhrleute des Jam lebte. Nikolai Grigorjewitsch Schejmin (9. März 1833 – 18. März 1887) mehrte das ererbte Vermögen: Die an Ob und Nasym lebenden Einheimischen nahmen bei ihm Brot, andere Waren und Gelddarlehen und lieferten dafür Fisch, Pelze und Zedernnüsse; zudem betrieb er Weinhandel mit einer Schenke im Dorf Kondinskoje, einem Ausschank in Atlym, einem Weinlager in Samarowo und Läden in Samarowo, Romanowskoje, Belogorskaja und Tschembaktschina. In seinem zweistöckigen Holzhaus an der Zerkownaja-Straße, das mit 1.500 Rubel bewertet war, empfing er 1879 den Generalgouverneur Westsibiriens N. G. Kasnakow; das nach seinem Tod hinterlassene Vermögen wurde mit 38.678 Rubel angegeben, und aus eigenen Mitteln unterstützte er die Dorfschule von Samarowo. Nach ihm führten seine Söhne Alexander und Nikolai Fischfang und Handel der Familie weiter.",
+        "aboutEn": "At the start of the twentieth century the Sheymins were among the most prosperous residents of Samarovo (today Khanty-Mansiysk), where the family had lived as coachmen of the yam service since no later than the end of the seventeenth century. Nikolai Grigoryevich Sheymin (9 March 1833 – 18 March 1887) increased the fortune he inherited: indigenous people living along the Ob and Nazym took bread, other goods and money loans from him and supplied fish, furs and cedar nuts in return; he also traded in wine, with a tavern in the village of Kondinskoye, a drinking house in Atlym, a wine warehouse in Samarovo and shops in Samarovo, Romanovskoye, Belogorskaya and Chembakchina. In his two-storey wooden house on Tserkovnaya Street, valued at 1,500 rubles, he received the governor-general of Western Siberia, N. G. Kaznakov, in 1879; the property left at his death was valued at 38,678 rubles, and he supported the Samarovo village school from his own funds. After him his sons Alexander and Nikolai carried on the family’s fishing and trade.",
+        "source": "https://xn----dtbdzdfqbczhet1kob.xn--p1ai/2022/06/27/shejminy/",
+        "sourceLabel": "остяко-вогульск.рф — Шеймины (В. Белобородов)"
       }
     ],
     "vocab": [
@@ -8501,8 +8528,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "lipetsk": {
     "leadDe": "Für Lipetsk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -10299,13 +10326,12 @@
         "aboutEn": "Dmitry Fyodorovich Falileev, a 2nd-guild merchant, led Saransk as city head for eight years. Under him the stone bridge on Uspenskaya hill was built in 1883 (today the descent along Krasnoarmeyskaya Street); in 1886 the Spassky Cathedral was completed and a stone chapel in memory of Emperor Alexander II was raised on Uspenskaya Square. A decree banned straw roofs on city houses, which sharply reduced fires in Saransk.",
         "source": "https://xn--80aa4alnee.xn--p1ai/other/1/saransk_and_el_mayor.php",
         "sourceLabel": "Администрация г.о. Саранск — Саранск и его градоначальники"
-      }
-    ,
+      },
       {
         "name": "Никитины · Nikitin",
         "originDe": "Michail Georgijewitsch Nikitin; Kaufmann aus Saransker Kaufmannsfamilie; Stadthaupt 1906–1917; Handelshaus der Brüder Nikitin.",
         "originEn": "Mikhail Georgiyevich Nikitin; merchant from a Saransk merchant family; city head 1906–1917; Trading House of the Nikitin Brothers.",
-        "aboutDe": "Michail Georgijewitsch Nikitin stammte aus einer Saransker Kaufmannsfamilie, handelte mit Holz, lieferte Stein von der Station Insa für die Pflasterung der Straßen und kaufte mit seinem Bruder eine Tabak-Machorka-Fabrik, woraus das „Handelshaus der Brüder Nikitin“ entstand. Als Stadthaupt 1906–1917 ließ er Realschule (1907), zweite Mädchen-Grundschule (1909), zweites städtisches Knaben-Vierklassenschule, Handwerksschule (1916) und Lehrerinnenseminar eröffnen; die städtische Klinik zog in einen Neubau an der Troizkaja mit kostenloser Geburtenabteilung (1912), und in der Stadtapotheke erhielten Arme Medikamente unentgeltlich. 1908 stiftete er 400 von 1055 Rubeln für hellere Laternen, 1913 kamen 50 elektrische Lampen hinzu, und 1914 erwarb die Stadt das Elektrizitätswerk; erhalten sind das Realschulgebäude und das dreistöckige Handelshaus am Bazarplatz (heute Stadtverwaltung).",
+        "aboutDe": "Michail Georgijewitsch Nikitin stammte aus einer Saransker Kaufmannsfamilie, handelte mit Holz, lieferte Stein von der Station Insa für die Pflasterung der Straßen und kaufte mit seinem Bruder eine Tabak-Machorka-Fabrik, woraus das „Handelshaus der Brüder Nikitin“ entstand. Als Stadthaupt 1906–1917 ließ er Realschule (1907), zweite Mädchen-Grundschule (1909), zweite städtische vierklassige Knabenschule, Handwerksschule (1916) und Lehrerinnenseminar eröffnen; die städtische Klinik zog in einen Neubau an der Troizkaja mit kostenloser Geburtenabteilung (1912), und in der Stadtapotheke erhielten Arme Medikamente unentgeltlich. 1908 stiftete er 400 von 1055 Rubeln für hellere Laternen, 1913 kamen 50 elektrische Lampen hinzu, und 1914 erwarb die Stadt das Elektrizitätswerk; erhalten sind das Realschulgebäude und das dreistöckige Handelshaus am Bazarplatz (heute Stadtverwaltung).",
         "aboutEn": "Mikhail Georgiyevich Nikitin came from a Saransk merchant family, traded timber, supplied stone from Inza station for paving the city streets, and with his brother bought a tobacco-makhorka factory that became the “Trading House of the Nikitin Brothers”. As city head in 1906–1917 he opened a boys’ real school (1907), a second girls’ primary school (1909), a second four-class municipal boys’ school, a crafts school (1916) and a teachers’ seminary; the municipal clinic moved into a new building on Troitskaya with a free maternity ward (1912), and the city pharmacy dispensed medicines free to the poor. In 1908 he gave 400 of 1,055 rubles for brighter lamps, in 1913 fifty electric lamps were added, and in 1914 the city acquired the power station; the real-school building and the three-storey trading block on Bazaar Square (today the city administration) still stand.",
         "source": "https://xn--80aa4alnee.xn--p1ai/other/1/saransk_and_el_mayor.php",
         "sourceLabel": "Администрация г.о. Саранск — Саранск и его градоначальники; historybiz.ru — Никитин М. Г."
@@ -12540,6 +12566,15 @@
         "aboutEn": "Master K. I. Mittelstedt ran the Polyakovs’ dye works at Banki (today’s Krasnogorsk) from the 1850s and leased it from 1861; in 1872 he bought the plant for 20,000 rubles, expanded it and at times employed up to 450 workers. He later joined the Moscow Dye Works partnership and stayed director of the Banki factory—beside the Polyakov weaving mills the factory settlement’s second major industrial plant.",
         "source": "https://www.krasnogorsk.info/hyst_banki.html",
         "sourceLabel": "Krasnogorsk.info — Banki history (Mittelstedt)"
+      },
+      {
+        "name": "Иокиши · Jokisch",
+        "originDe": "Wilhelm August Jokisch (geb. 1810 in Preußen), später Wassili Iwanowitsch; Gründer der Tuchmanufaktur Jokisch; Färberei in Gawrilkowo (heute Krasnogorsk).",
+        "originEn": "Wilhelm August Jokisch (born 1810 in Prussia), later Vasily Ivanovich; founder of the Jokisch cloth manufactory; dye works at Gavrilkovo (today Krasnogorsk).",
+        "aboutDe": "Wilhelm August Jokisch, am 15. Oktober 1810 in Preußen geboren, kam mit 22 Jahren nach Russland und gründete 1838 bei Michalkowo eine eigene Fabrik, in der zunächst fertige Tuche appretiert und gefärbt wurden; 1840 wurde er in die Moskauer Kaufmannschaft der 3. Gilde aufgenommen. 1851 richtete er eine eigene Spinnerei und Weberei ein, eine der ersten in Moskau mit Dampfmaschine; 1879 gründete die Familie die „Towarischtschestwo der Tuchmanufaktur Jokisch“, die Uniformtuche für das Don- und das Ural-Kosakenheer lieferte. 1861 wurde die Bleich- und Färbereiabteilung in das nahe gelegene Dorf Gawrilkowo verlegt, das heute zum Stadtkreis Krasnogorsk gehört; 1905 beschäftigte die Fabrik des Kaufmanns Jokisch bei Gawrilkowo 800 Arbeiter. 1914 arbeiteten in beiden Fabriken der Gesellschaft etwa 1.000 Arbeiter, die Stoffe im Wert von über 2 Mio. Rubel herstellten.",
+        "aboutEn": "Wilhelm August Jokisch, born in Prussia on 15 October 1810, came to Russia at the age of 22 and in 1838 founded his own factory near Mikhalkovo, where finished cloths were at first dressed and dyed; in 1840 he was enrolled in the Moscow merchant estate in the 3rd guild. In 1851 he set up his own spinning and weaving, one of the first in Moscow to use a steam engine; in 1879 the family founded the “Jokisch Cloth Manufactory Partnership”, which supplied uniform cloth to the Don and Ural Cossack hosts. In 1861 the bleaching and dyeing department was moved to the nearby village of Gavrilkovo, today part of the Krasnogorsk urban district; in 1905 the factory of the merchant Jokisch at Gavrilkovo employed 800 workers. In 1914 about 1,000 workers were employed at the partnership’s two factories, producing fabrics worth more than 2 million rubles.",
+        "source": "https://rusk.ru/st.php?idar=800474",
+        "sourceLabel": "Русская линия — Товарищество суконной мануфактуры «Иокиш»; Энциклопедия Москвы; Мачульский «Красногорская земля», 1905 год"
       }
     ],
     "vocab": [
@@ -12560,8 +12595,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "moscow": {
     "leadDe": "Für Moscow gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
