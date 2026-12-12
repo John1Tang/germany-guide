@@ -2039,24 +2039,6 @@
         "aboutEn": "Sprengel works made chocolate a Hanover brand product. Family wealth flowed into the factory and civic life. The name remains part of local industrial history.",
         "source": "https://de.wikipedia.org/wiki/Sprengel_(Unternehmen)",
         "sourceLabel": "https://de.wikipedia.org/wiki/Sprengel_(Unternehmen)"
-      },
-      {
-        "name": "Kind",
-        "originDe": "Die Familie Kind ist in Hannovers Unternehmergeschichte dokumentiert.",
-        "originEn": "The Kind family is documented in Hanover business history.",
-        "aboutDe": "Lokale Wirtschaftsgeschichte nennt den Namen. Er steht neben Bahlsen und Sprengel.",
-        "aboutEn": "Local economic history names them. They complement Bahlsen and Sprengel.",
-        "source": "https://en.wikipedia.org/wiki/Hanover",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Hanover"
-      },
-      {
-        "name": "Horstmann",
-        "originDe": "Horstmann war eine Hannoversche Unternehmerfamilie.",
-        "originEn": "Horstmann was a Hanover entrepreneurial family.",
-        "aboutDe": "Industrie und Handel der Residenzstadt bauten bürgerliche Vermögen auf; Familienfirmen banden den Namen an Hannover. Die Lokalgeschichte führt das Haus unter den Unternehmernamen der Stadt.",
-        "aboutEn": "Industry and trade of the residence city built merchant fortunes; family firms tied the name to Hanover. Local history records the house among the city’s entrepreneurial names.",
-        "source": "https://en.wikipedia.org/wiki/Hanover",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Hanover"
       }
     ],
     "vocab": [
@@ -2215,21 +2197,21 @@
       },
       {
         "name": "Unger",
-        "originDe": "Unger war eine Potsdamer Bürger- und Gelehrtenfamilie.",
-        "originEn": "Unger was a Potsdam civic and scholarly family.",
-        "aboutDe": "Die Ungers gehörten zu Potsdams gebildeter Bürger- und Gelehrtenelite; öffentliche Ämter und Stiftungen banden den Namen an die Residenzstadt. Bürgerliches Vermögen und Wissenschaftsprestige überschnitten sich. Potsdam bleibt Wirkungsort.",
-        "aboutEn": "The Ungers belonged to Potsdam’s educated burgher and scholarly elite; public offices and endowments tied the name to the residence city. Burgher wealth and scholarly prestige overlapped. Potsdam remains the place of activity.",
-        "source": "https://en.wikipedia.org/wiki/Potsdam",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Potsdam"
+        "originDe": "Georg Christian Unger (1743–1799); Architekt und Baumeister Friedrichs des Großen in Potsdam und Berlin; schuf in Potsdam unter anderem das Brandenburger Tor (Feldseite) und das Belvedere auf dem Klausberg.",
+        "originEn": "Georg Christian Unger (1743–1799); architect and master builder to Frederick the Great in Potsdam and Berlin; in Potsdam designed, among other works, the Brandenburg Gate (field side) and the Belvedere on the Klausberg.",
+        "aboutDe": "Georg Christian Unger (25. Mai 1743–20. Februar 1799), geboren in Bayreuth, studierte dort bei Carl von Gontard und arbeitete später in Potsdam und Berlin als Kondukteur bei Johann Gottfried Büring und als engster Mitarbeiter Gontards. Nach eigenen Entwürfen entstanden in Potsdam Bürgerhäuser sowie öffentliche und militärische Gebäude; insgesamt lieferte er die Entwürfe für etwa 260 Bauten. In Potsdam schuf er unter anderem die Hiller-Brandtschen Häuser (1769), die Feldseite des Brandenburger Tors (1770), das Belvedere auf dem Klausberg (1770–1772), den Umbau der Neuen Kammern (1771–1775) und die Alte Post (1783–1784). 1787 wurde er Oberhofbaurat, 1788 Direktor der Immediatbaukommission; er starb 1799 in Berlin.",
+        "aboutEn": "Georg Christian Unger (25 May 1743 – 20 February 1799), born in Bayreuth, studied there under Carl von Gontard and later worked in Potsdam and Berlin as a conductor under Johann Gottfried Büring and as Gontard’s closest collaborator. From his own designs came town houses and public and military buildings in Potsdam; in all he supplied designs for about 260 buildings. In Potsdam he created, among other works, the Hiller-Brandt houses (1769), the field side of the Brandenburg Gate (1770), the Belvedere on the Klausberg (1770–1772), the rebuilding of the Neue Kammern (1771–1775) and the Alte Post (1783–1784). In 1787 he became Oberhofbaurat and in 1788 director of the Immediatbaukommission; he died in Berlin in 1799.",
+        "source": "https://de.wikipedia.org/wiki/Georg_Christian_Unger",
+        "sourceLabel": "Wikipedia (de) — Georg Christian Unger"
       },
       {
         "name": "Schinkel",
-        "originDe": "Schinkel prägte als preußischer Baumeister auch Potsdams Architekturlandschaft.",
-        "originEn": "Schinkel also shaped Potsdam’s architectural landscape as Prussian master builder.",
-        "aboutDe": "Königliche Bauaufgaben in Berlin und Potsdam banden den Namen an die Residenzlandschaft. Aufträge der Krone bedeuteten Einfluss und Einkommen. Potsdam zeigt zahlreiche Schinkel-Bauten.",
-        "aboutEn": "Royal building tasks in Berlin and Potsdam tied the name to the residence landscape. Crown commissions meant influence and income. Potsdam shows numerous Schinkel buildings.",
-        "source": "https://en.wikipedia.org/wiki/Karl_Friedrich_Schinkel",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Karl_Friedrich_Schinkel"
+        "originDe": "Karl Friedrich Schinkel (1781–1841); preußischer Architekt, Oberlandesbaudirektor und Architekt des Königs; entwarf in Potsdam Schloss Charlottenhof und die Nikolaikirche.",
+        "originEn": "Karl Friedrich Schinkel (1781–1841); Prussian architect, chief building director and architect to the king; designed Schloss Charlottenhof and St Nicholas’ Church in Potsdam.",
+        "aboutDe": "Karl Friedrich Schinkel (13. März 1781–9. Oktober 1841), geboren in Neuruppin, war Architekt, Stadtplaner und Maler in Preußen; als Leiter der Oberbaudeputation prüfte seine Bauverwaltung fast alle staatlichen Bauvorhaben, und er war Oberlandesbaudirektor und Architekt des Königs. 1826 begann er die Entwürfe für das Schloss Charlottenhof und die Potsdamer Kirche St. Nikolai; Charlottenhof wurde 1829 einschließlich der erhaltenen Innenarchitektur fertiggestellt, der Grundstein der Nikolaikirche am Alten Markt wurde im September 1830 gelegt. Die Nikolaikirche zählt zu seinen Hauptwerken. Für königliche Schlösser entwarf er auch Innenausstattung und Möbel; im Schloss Charlottenhof sind diese Arbeiten gut erhalten.",
+        "aboutEn": "Karl Friedrich Schinkel (13 March 1781 – 9 October 1841), born in Neuruppin, was an architect, town planner and painter in Prussia; as head of the Oberbaudeputation his building administration reviewed almost all state building projects, and he was chief building director and architect to the king. In 1826 he began the designs for Schloss Charlottenhof and for St Nicholas’ Church in Potsdam; Charlottenhof was completed in 1829, including its surviving interiors, and the foundation stone of the Nikolaikirche on the Alter Markt was laid in September 1830. The Nikolaikirche is counted among his main works. He also designed interiors and furniture for royal palaces, and these works are well preserved at Schloss Charlottenhof.",
+        "source": "https://de.wikipedia.org/wiki/Karl_Friedrich_Schinkel",
+        "sourceLabel": "Wikipedia (de) — Karl Friedrich Schinkel"
       }
     ],
     "vocab": [
@@ -2898,12 +2880,12 @@
       },
       {
         "name": "Sartori",
-        "originDe": "Sartori war eine Kieler Reederei- und Kaufmannsfamilie.",
-        "originEn": "Sartori was a Kiel shipping and merchant family.",
-        "aboutDe": "Ostsee- und Hafenhandel banden die Familie an Kiel. Reedereivermögen prägte die Marinestadt. Der Name erscheint in der Kieler Wirtschaftsgeschichte.",
-        "aboutEn": "Baltic and port trade tied the family to Kiel. Shipping wealth shaped the naval city. The name appears in Kiel economic history.",
-        "source": "https://en.wikipedia.org/wiki/Kiel",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Kiel"
+        "originDe": "August Anton Heinrich Sartori (1837–1903); Schiffsmakler und Reeder in Kiel, Mitgründer von Sartori & Berger (1858); Kommunalpolitiker.",
+        "originEn": "August Anton Heinrich Sartori (1837–1903); shipbroker and shipowner in Kiel, co-founder of Sartori & Berger (1858); municipal politician.",
+        "aboutDe": "August Anton Heinrich Sartori (16. Juni 1837 Lübeck–15. Oktober 1903 Kiel) kam 1855 nach Kiel, trat beim Schiffsmakler A. Voigt ein und erwarb 1859 das Bürgerrecht. 1858 gründete er mit dem Kaufmann Johann Albert Berger die Schiffsmaklerei und Spedition Sartori & Berger, die er ab 1862 allein weiterführte; das Unternehmen begann mit einem Segler, stellte 1868 mit der in Gaarden gebauten Holsatia sein erstes Dampfschiff in Dienst und hatte 1883 das 50. Schiff in Fahrt. Sartori baute Linien von Kiel nach Göteborg, Stettin, Königsberg und Danzig auf, betrieb im Einvernehmen mit dem Reichspostamt die Postdampferlinie Kiel–Korsør und gründete 1896 die „Neue Damper-Companie“, die Ausflugs-, Fähr- und Schleppschifffahrt in der Kieler Förde zusammenfasste; er war außerdem Teilhaber der Kieler Dockgesellschaft.",
+        "aboutEn": "August Anton Heinrich Sartori (16 June 1837, Lübeck – 15 October 1903, Kiel) came to Kiel in 1855, joined the shipbroker A. Voigt and acquired citizenship rights in 1859. In 1858 he founded the shipbroking and forwarding firm Sartori & Berger with the merchant Johann Albert Berger and ran it alone from 1862; the firm began with one sailing ship, put its first steamer, the Holsatia built in Gaarden, into service in 1868, and had its 50th ship sailing by 1883. Sartori built up liner routes from Kiel to Gothenburg, Stettin, Königsberg and Danzig, operated the Kiel–Korsør mail-steamer line in agreement with the Imperial Post Office, and in 1896 founded the “Neue Damper-Companie”, which combined excursion, ferry and tug shipping on the Kiel Fjord; he was also a partner in the Kiel dock company.",
+        "source": "https://de.wikipedia.org/wiki/August_Sartori_(Reeder)",
+        "sourceLabel": "Wikipedia (de) — August Sartori (Reeder)"
       },
       {
         "name": "Familie Seebeck",
@@ -2911,15 +2893,6 @@
         "originEn": "Seebeck was a shipyard family in the Kiel/Bremerhaven area with Baltic shipbuilding.",
         "aboutDe": "Die Seebecks prägten Kiels Werft- und Schiffbauindustrie (Seebeck-Werft-Tradition im norddeutschen Raum). Industrievermögen trug den Status in der Hafenstadt.",
         "aboutEn": "The Seebecks shaped Kiel’s shipyard and shipbuilding industry (Seebeck yard tradition in northern Germany). Industrial wealth sustained their standing in the port city.",
-        "source": "https://en.wikipedia.org/wiki/Kiel",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Kiel"
-      },
-      {
-        "name": "Kirsten",
-        "originDe": "Kirsten war eine Kieler Reedereifamilie.",
-        "originEn": "Kirsten was a Kiel shipping family.",
-        "aboutDe": "Schifffahrt auf der Ostsee trug das Vermögen. Kiel als Hafenstadt war der Wirkungsort.",
-        "aboutEn": "Baltic shipping built their fortune. Kiel as a port city was the stage. The name adds bourgeois shipping capital beside the yard history.",
         "source": "https://en.wikipedia.org/wiki/Kiel",
         "sourceLabel": "https://en.wikipedia.org/wiki/Kiel"
       }

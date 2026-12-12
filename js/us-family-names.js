@@ -148,12 +148,12 @@
       },
       {
         "name": "Bankhead",
-        "originDe": "Bankhead war eine Alabama Politikerfamilie mit Montgomery-Bühne.",
-        "originEn": "Bankhead was an Alabama political family with Montgomery as stage.",
-        "aboutDe": "Die Bankheads stellten mit John H. und William B. Bankhead führende Kongresspolitiker Alabamas; Tallulah Bankhead machte den Namen national bekannt. William war Speaker des US-Repräsentantenhauses. Montgomery als Hauptstadt war Bühne ihrer Landesmacht.",
-        "aboutEn": "The Bankheads produced leading Alabama congressmen in John H. and William B. Bankhead; Tallulah Bankhead made the name nationally known. William was Speaker of the U. S. House. Montgomery as capital was the stage of their state power.",
-        "source": "https://en.wikipedia.org/wiki/Bankhead_family",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Bankhead_family"
+        "originDe": "Familie Bankhead aus Alabama; John H. Bankhead (1842–1920) und William B. Bankhead (1874–1940) saßen im Parlament von Alabama in Montgomery; William war 1936–1940 Speaker des US-Repräsentantenhauses.",
+        "originEn": "Bankhead family of Alabama; John H. Bankhead (1842–1920) and William B. Bankhead (1874–1940) sat in the Alabama legislature in Montgomery; William was Speaker of the U.S. House 1936–1940.",
+        "aboutDe": "John Hollis Bankhead (13. September 1842–1. März 1920) aus Lamar County saß 1865–1867 und 1880–1881 im Repräsentantenhaus von Alabama und 1876–1877 im Staatssenat, bevor er in den US-Kongress und 1907 in den US-Senat einzog. Sein Sohn William Brockman Bankhead (12. April 1874–15. September 1940) wurde 1900 und 1902 in das Parlament von Alabama gewählt, das in Montgomery tagt, praktizierte ab 1905 in Jasper und saß ab 1917 im US-Repräsentantenhaus. 1936 wurde er Speaker des Hauses und blieb es bis zu seinem Tod 1940; er unterstützte New-Deal-Gesetze Roosevelts. Seine Tochter Tallulah Bankhead wurde als Schauspielerin national bekannt; der Familienname gehört damit zu Alabamas dokumentierter Politikelite mit Amtssitz in der Hauptstadt Montgomery.",
+        "aboutEn": "John Hollis Bankhead (13 September 1842 – 1 March 1920) of Lamar County sat in the Alabama House of Representatives in 1865–1867 and 1880–1881 and in the state Senate in 1876–1877 before entering Congress and, in 1907, the U.S. Senate. His son William Brockman Bankhead (12 April 1874 – 15 September 1940) was elected to the Alabama legislature, which sits in Montgomery, in 1900 and 1902, practised law in Jasper from 1905 and entered the U.S. House in 1917. In 1936 he became Speaker of the House and held the post until his death in 1940, backing Roosevelt’s New Deal measures. His daughter Tallulah Bankhead became a nationally known actress; the family name thus belongs to Alabama’s documented political elite with its capital seat in Montgomery.",
+        "source": "https://encyclopediaofalabama.org/article/william-b-bankhead/",
+        "sourceLabel": "Encyclopedia of Alabama — William B. Bankhead; Biographical Directory of the U.S. Congress — John H. Bankhead"
       }
     ],
     "vocab": [
@@ -658,12 +658,12 @@
       },
       {
         "name": "Fulbright",
-        "originDe": "Fulbright war eine Arkansas Politikerfamilie mit Little Rock-Bühne.",
-        "originEn": "Fulbright was an Arkansas political family with Little Rock as stage.",
-        "aboutDe": "Senatsmacht band den Namen an die Hauptstadt. Bildungsaustausch-Programme tragen den Namen. Einfluss war national und lokal.",
-        "aboutEn": "Senate power tied the name to the capital. Exchange programs bear the name. Influence was national and local.",
+        "originDe": "J. William Fulbright (1905–1995); Familie zog 1906 nach Fayetteville; Präsident der University of Arkansas, US-Senator aus Arkansas 1945–1974; Begründer des Fulbright-Programms.",
+        "originEn": "J. William Fulbright (1905–1995); family moved to Fayetteville in 1906; president of the University of Arkansas, U.S. senator from Arkansas 1945–1974; founder of the Fulbright Program.",
+        "aboutDe": "James William Fulbright (9. April 1905–9. Februar 1995) wurde in Sumner, Missouri, geboren; 1906 zog die Familie nach Fayetteville in Arkansas, wo die Mutter als Verlegerin und Journalistin einflussreich wurde. Er studierte an der University of Arkansas und wurde später deren Präsident, bevor er Arkansas im US-Repräsentantenhaus und von 1945 bis 1974 im Senat vertrat. Als langjähriger Vorsitzender des Senatsausschusses für Außenbeziehungen prägte er die Debatte über Vietnam und gilt als Begründer des internationalen Fulbright-Austauschprogramms. Little Rock als Staatshauptstadt war der politische Bezug seiner Senatskarriere für Arkansas; beigesetzt wurde er auf dem Evergreen Cemetery in Fayetteville.",
+        "aboutEn": "James William Fulbright (9 April 1905 – 9 February 1995) was born in Sumner, Missouri; in 1906 the family moved to Fayetteville, Arkansas, where his mother became an influential publisher and journalist. He studied at the University of Arkansas and later served as its president before representing Arkansas in the U.S. House and, from 1945 to 1974, in the Senate. As long-serving chair of the Senate Foreign Relations Committee he shaped the Vietnam debate and is known for founding the international Fulbright exchange programme. Little Rock as state capital was the political reference of his Senate career for Arkansas; he was buried in Evergreen Cemetery in Fayetteville.",
         "source": "https://en.wikipedia.org/wiki/J._William_Fulbright",
-        "sourceLabel": "https://en.wikipedia.org/wiki/J._William_Fulbright"
+        "sourceLabel": "Wikipedia — J. William Fulbright"
       },
       {
         "name": "Tyson",
@@ -1514,12 +1514,12 @@
       },
       {
         "name": "Gore",
-        "originDe": "Gore-Familienbesitz und Politik hatten DC-Bezüge über nationale Ämter.",
-        "originEn": "Gore family property and politics had DC ties through national offices.",
-        "aboutDe": "Vizepräsidentenamt band den Namen an Washington. Politisches Kapital war national. DC war Amtssitz.",
-        "aboutEn": "The vice presidency tied the name to Washington. Political capital was national. DC was the seat of office.",
+        "originDe": "Al Gore (* 1948), geboren in Washington, D.C.; Sohn des Senators Albert Gore Sr.; Abgeordneter und Senator von Tennessee, 1993–2001 Vizepräsident der USA.",
+        "originEn": "Al Gore (b. 1948), born in Washington, D.C.; son of Senator Albert Gore Sr.; congressman and senator from Tennessee, U.S. vice president 1993–2001.",
+        "aboutDe": "Albert Arnold Gore Jr. wurde am 31. März 1948 in Washington, D.C., als Sohn des Abgeordneten und späteren Senators Albert Gore Sr. aus Tennessee und der Juristin Pauline LaFon Gore geboren. Während der Schulzeit lebte er mit seiner Familie im Fairfax Hotel im Viertel Embassy Row in Washington und besuchte die St. Albans School; die Sommer verbrachte er auf der Familienfarm in Carthage, Tennessee. Er vertrat Tennessee von 1977 bis 1985 im Repräsentantenhaus und von 1985 bis 1993 im Senat und war von 1993 bis 2001 Vizepräsident unter Bill Clinton. Bei der Präsidentschaftswahl 2000 gewann er die Mehrheit der Wählerstimmen, unterlag aber im Wahlmännerkollegium; 2007 erhielt er gemeinsam mit dem IPCC den Friedensnobelpreis für sein Engagement gegen den Klimawandel.",
+        "aboutEn": "Albert Arnold Gore Jr. was born on 31 March 1948 in Washington, D.C., the son of Albert Gore Sr., a U.S. representative and later senator from Tennessee, and Pauline LaFon Gore. During the school year he lived with his family in the Fairfax Hotel in Washington’s Embassy Row district and attended St. Albans School, spending summers on the family farm in Carthage, Tennessee. He represented Tennessee in the House of Representatives from 1977 to 1985 and in the Senate from 1985 to 1993, and served as vice president under Bill Clinton from 1993 to 2001. In the 2000 presidential election he won the popular vote but lost the Electoral College; in 2007 he shared the Nobel Peace Prize with the IPCC for his work on climate change.",
         "source": "https://en.wikipedia.org/wiki/Al_Gore",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Al_Gore"
+        "sourceLabel": "Wikipedia — Al Gore"
       },
       {
         "name": "Kennedy",
@@ -1532,12 +1532,12 @@
       },
       {
         "name": "Hilton",
-        "originDe": "Hilton-Hotelvermögen und DC-Präsenz verbanden den Namen mit der Hauptstadt.",
-        "originEn": "Hilton hotel wealth and DC presence linked the name to the capital.",
-        "aboutDe": "Hotelkettenkapital trug Reichtum. Washington war Markt und Residenzort.",
-        "aboutEn": "Hotel-chain capital fed riches. Washington was a market and residence place.",
-        "source": "https://en.wikipedia.org/wiki/Hilton_family",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Hilton_family"
+        "originDe": "Conrad Hilton (1887–1979) aus New Mexico; gründete 1919 mit dem Mobley Hotel in Texas die Hilton-Hotelkette, zu der auch das Mayflower Hotel in Washington, D.C., gehörte.",
+        "originEn": "Conrad Hilton (1887–1979) of New Mexico; started the Hilton hotel chain in 1919 with the Mobley Hotel in Texas; the chain came to include the Mayflower Hotel in Washington, D.C.",
+        "aboutDe": "Conrad Nicholson Hilton (25. Dezember 1887–3. Januar 1979) wurde in San Antonio in New Mexico geboren und saß von 1912 bis 1916 als Republikaner im ersten Parlament des neuen Bundesstaates New Mexico. 1919 kaufte er für 40 000 Dollar sein erstes Hotel, das Mobley Hotel in Cisco, Texas, und nutzte den Ölboom; daraus entstand die erste internationale Hotelkette der Welt. Hilton besaß schließlich 188 Hotels in 38 US-Städten, darunter das Mayflower Hotel in Washington, D.C., das Palmer House in Chicago sowie das Plaza und das Waldorf-Astoria in New York, dazu 54 Hotels im Ausland. Als er 1979 starb, hinterließ er den Großteil seines Vermögens der Conrad N. Hilton Foundation.",
+        "aboutEn": "Conrad Nicholson Hilton (25 December 1887 – 3 January 1979) was born in San Antonio, New Mexico, and served as a Republican in the first legislature of the new state of New Mexico from 1912 to 1916. In 1919 he bought his first hotel, the Mobley Hotel in Cisco, Texas, for $40,000 and capitalised on the oil boom; from this grew the world’s first international hotel chain. Hilton eventually owned 188 hotels in 38 U.S. cities, including the Mayflower Hotel in Washington, D.C., the Palmer House in Chicago, and the Plaza and Waldorf-Astoria in New York, plus 54 hotels abroad. When he died in 1979 he left the bulk of his estate to the Conrad N. Hilton Foundation.",
+        "source": "https://en.wikipedia.org/wiki/Conrad_Hilton",
+        "sourceLabel": "Wikipedia — Conrad Hilton"
       }
     ],
     "vocab": [
@@ -2197,12 +2197,12 @@
       },
       {
         "name": "Albertson",
-        "originDe": "Albertson ist die Supermarkt-Gründerfamilie mit Idaho/Boise-Wurzeln.",
-        "originEn": "Albertson is the supermarket founding family with Idaho/Boise roots.",
-        "aboutDe": "Joe Albertson gründete die Kette in Idaho. Einzelhandelsvermögen band den Namen an Boise. Die Familie zählt zu den dokumentierten Unternehmerhäusern der Hauptstadtregion.",
-        "aboutEn": "Joe Albertson founded the chain in Idaho. Retail wealth tied the name to Boise. The family ranks among documented entrepreneurial houses of the capital region.",
+        "originDe": "Joe Albertson (1906–1993); eröffnete 1939 an der Kreuzung 16th und State Street in Boise seinen ersten Supermarkt, aus dem die Kette Albertsons entstand.",
+        "originEn": "Joe Albertson (1906–1993); opened his first supermarket at Sixteenth and State Streets in Boise in 1939, the start of the Albertsons chain.",
+        "aboutDe": "Joseph Albert Albertson (17. Oktober 1906–20. Januar 1993), geboren in Yukon im Oklahoma-Territorium, zog 1909 mit seiner Familie nach Caldwell in Idaho und arbeitete ab 1927 bei Safeway, wo er bis 1939 mehr als ein Dutzend Filialen leitete. 1939 eröffnete er mit 5 000 Dollar eigenem Geld und 7 500 Dollar, die er von der Tante seiner Frau lieh, zusammen mit L. S. Skaggs und Tom Cuthbert seinen ersten Albertsons-Supermarkt an der Kreuzung Sixteenth und State Street in Boise. 1945 wurde die Partnerschaft mit Skaggs aufgelöst und Albertsons gegründet; Albertson blieb bis 1976 Vorstandsvorsitzender, als das Unternehmen über 300 Filialen und eine Milliarde Dollar Jahresumsatz hatte. 1966 gründeten Joe und seine Frau Kathryn die J. A. and Kathryn Albertson Foundation; er starb 1993 in Boise.",
+        "aboutEn": "Joseph Albert Albertson (17 October 1906 – 20 January 1993), born in Yukon, Oklahoma Territory, moved with his family to Caldwell, Idaho, in 1909 and from 1927 worked at Safeway, where by 1939 he supervised more than a dozen stores. In 1939, with $5,000 of his own money and $7,500 borrowed from his wife’s aunt, he opened his first Albertsons supermarket at Sixteenth and State Streets in Boise, in partnership with L. S. Skaggs and Tom Cuthbert. In 1945 the partnership with Skaggs was dissolved and Albertsons was founded; Albertson remained chairman until 1976, by which time the company had over 300 stores and $1 billion in annual sales. In 1966 Joe and his wife Kathryn set up the J. A. and Kathryn Albertson Foundation, and he died in Boise in 1993.",
         "source": "https://en.wikipedia.org/wiki/Joe_Albertson",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Joe_Albertson"
+        "sourceLabel": "Wikipedia — Joe Albertson"
       },
       {
         "name": "Morrison",
@@ -2379,12 +2379,12 @@
       },
       {
         "name": "Edwards",
-        "originDe": "Edwards war Illinois Politikerfamilie mit Springfield-Bezug.",
-        "originEn": "Edwards was an Illinois political family with Springfield ties.",
-        "aboutDe": "Gouverneurs- und Staatsämter banden den Namen an die Hauptstadt. Springfield war Bühne. Einfluss ist belegt.",
-        "aboutEn": "Gubernatorial and state offices tied the name to the capital. Springfield was the stage.",
+        "originDe": "Ninian Edwards (1775–1833); Gouverneur des Illinois-Territoriums 1809–1818, einer der ersten US-Senatoren aus Illinois, Gouverneur von Illinois 1826–1830; begraben in Springfield.",
+        "originEn": "Ninian Edwards (1775–1833); governor of Illinois Territory 1809–1818, one of Illinois’s first U.S. senators, governor of Illinois 1826–1830; buried in Springfield.",
+        "aboutDe": "Ninian Edwards (17. März 1775–20. Juli 1833), geboren in Maryland, war 1808 Chief Justice am Kentucky Court of Appeals, bevor ihn Präsident Madison 1809 zum Gouverneur des neu geschaffenen Illinois-Territoriums ernannte. Er blieb Territorialgouverneur bis zur Staatsgründung 1818 und wurde am zweiten Tag der neuen Generalversammlung zu einem der ersten beiden US-Senatoren aus Illinois gewählt. 1826 gewann er die Wahl zum Gouverneur von Illinois und amtierte bis 1830; als Territorial- und Staatsgouverneur führte er zweimal die Miliz gegen Indianer und unterzeichnete Landabtretungsverträge. Er starb 1833 an Cholera und wurde später auf dem Oak Ridge Cemetery in Springfield beigesetzt.",
+        "aboutEn": "Ninian Edwards (17 March 1775 – 20 July 1833), born in Maryland, was chief justice of the Kentucky Court of Appeals in 1808 before President Madison appointed him governor of the newly created Illinois Territory in 1809. He remained territorial governor until statehood in 1818 and on the second day of the new General Assembly was elected one of Illinois’s first two U.S. senators. In 1826 he won election as governor of Illinois and served until 1830; as territorial and state governor he twice led the militia against Native Americans and signed land-cession treaties. He died of cholera in 1833 and was later reinterred in Springfield’s Oak Ridge Cemetery.",
         "source": "https://en.wikipedia.org/wiki/Ninian_Edwards",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Ninian_Edwards"
+        "sourceLabel": "Wikipedia — Ninian Edwards"
       },
       {
         "name": "Yates",
@@ -2552,12 +2552,12 @@
       },
       {
         "name": "Ayres",
-        "originDe": "Ayres war eine Indianapolis Kaufmannsfamilie hinter L. S. Ayres.",
-        "originEn": "Ayres was an Indianapolis merchant family behind L. S. Ayres.",
-        "aboutDe": "Warenhausvermögen prägte die Innenstadt. Der Name ist Stadtgeschichte. Indianapolis war Wirkungsort.",
-        "aboutEn": "Department-store wealth shaped downtown. The name is city history. Indianapolis was the stage.",
+        "originDe": "Lyman S. Ayres; gründete 1872 in Indianapolis das Warenhaus L. S. Ayres and Company, dessen Stammhaus in der Innenstadt 1905 eröffnet wurde.",
+        "originEn": "Lyman S. Ayres; founded the L. S. Ayres and Company department store in Indianapolis in 1872; its downtown flagship opened in 1905.",
+        "aboutDe": "Lyman S. Ayres, der in Geneva im Staat New York ein Kurzwarengeschäft besaß, gründete 1872 in Indianapolis ein neues Unternehmen, als er die Mehrheit an N. R. Smith and Company erwarb, einem Kurzwarengeschäft in der West Washington Street 26–28, das auch „Trade Palace“ genannt wurde. 1874 kaufte er Smiths Anteil; das Geschäft wurde später als L. S. Ayres & Co. bekannt. Das 1905 eröffnete und später erweiterte Stammhaus in der Innenstadt von Indianapolis war für Damenmode, den Tea Room und weihnachtliche Dekorationen bekannt. Ayr-Way, die Discount-Tochter von Ayres, war das erste Discount-Warenhaus, das ein Vollsortiment-Warenhaus gründete; 1972, im hundertsten Jahr, wurde Ayres von Associated Dry Goods übernommen, und 1992 schloss das Stammhaus.",
+        "aboutEn": "Lyman S. Ayres, who owned a dry-goods store in Geneva, New York, founded a new firm in Indianapolis in 1872, the year he bought a controlling interest in N. R. Smith and Company, a dry-goods store at 26–28 West Washington Street also known as the Trade Palace. In 1874 he bought out Smith’s interest, and the store later became known as L. S. Ayres & Co. The Indianapolis flagship, which opened in 1905 and was later enlarged, became known for women’s fashions, its Tea Room and holiday displays. Ayr-Way, the Ayres discount subsidiary, was the first discount store launched by a full-line department store; in 1972, its centenary year, Ayres was acquired by Associated Dry Goods, and the flagship closed in 1992.",
         "source": "https://en.wikipedia.org/wiki/L._S._Ayres",
-        "sourceLabel": "https://en.wikipedia.org/wiki/L._S._Ayres"
+        "sourceLabel": "Wikipedia — L. S. Ayres"
       },
       {
         "name": "Allison",
@@ -2725,12 +2725,12 @@
       },
       {
         "name": "Weeks",
-        "originDe": "Weeks erscheint unter Des Moines Vermögens-/Bürgernamen.",
-        "originEn": "Weeks appears among Des Moines wealth/burgher names.",
-        "aboutDe": "Die Weeks gehören zu Des Moines’ dokumentierten Geschäfts- und Stadtpatronage-Familien; lokale Wirtschaftsgeschichte nennt den Namen. Handels- und Immobilienvermögen banden sie an die Hauptstadt. Der Einfluss ist in Stadtannalen belegt.",
-        "aboutEn": "The Weeks rank among Des Moines’ documented business and civic-patronage families; local business history names them. Trade and real-estate wealth tied them to the capital. Influence is documented in city annals.",
-        "source": "https://en.wikipedia.org/wiki/Des_Moines,_Iowa",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Des_Moines,_Iowa"
+        "originDe": "Carl Weeks (1876–1962); Kosmetikfabrikant der D. Weeks Company und Gründer der Armand Face Powder Company in Des Moines; Bauherr des Salisbury House.",
+        "originEn": "Carl Weeks (1876–1962); cosmetics manufacturer of the D. Weeks Company and founder of the Armand Face Powder Company in Des Moines; builder of Salisbury House.",
+        "aboutDe": "Carl Weeks (2. Dezember 1876–2. Juni 1962) kam 1888 mit seiner Familie nach Des Moines und arbeitete dort im Unternehmen der Familie seiner Mutter, der Chamberlain Medicine Company; 1893 legte er die Prüfung zum approbierten Apotheker ab. 1902 kehrte er nach Des Moines zurück und arbeitete mit seinen Brüdern Deyet und Leo in der D. Weeks Company, die Patentmedizin und Gesichtspuder herstellte; 1916 gründete er über diese Firma die Armand Face Powder Company, die das Magazin Fortune 1927 als größten Gesichtspuderhersteller der USA führte. Mit diesem Vermögen ließ er 1923–1928 in Des Moines das Salisbury House errichten, einen 42-Zimmer-Nachbau eines englischen Herrenhauses, in dem er und seine Frau Edith eine Sammlung von fast 10 000 Kunstwerken, Antiquitäten und Büchern zusammentrugen. Er gehörte zu den Gründern des Des Moines Art Center, der Civic Music Association und des Des Moines Community Playhouse und war viele Jahre Kuratoriumsmitglied der Drake University.",
+        "aboutEn": "Carl Weeks (2 December 1876 – 2 June 1962) came to Des Moines with his family in 1888 and worked in his mother’s family business, the Chamberlain Medicine Company; in 1893 he passed the examination to become a registered pharmacist. In 1902 he returned to Des Moines and worked with his brothers Deyet and Leo at the D. Weeks Company, which made patent medicines and face powder; in 1916 he incorporated the Armand Face Powder Company through that firm, and in 1927 Fortune magazine ranked Armand first in U.S. face-powder sales. With that fortune he had Salisbury House built in Des Moines between 1923 and 1928, a 42-room re-creation of an English manor, where he and his wife Edith assembled a collection of nearly 10,000 artworks, antiques and books. He was a founder of the Des Moines Art Center, the Civic Music Association and the Des Moines Community Playhouse, and served for many years as a trustee of Drake University.",
+        "source": "https://uipress.lib.uiowa.edu/bdi/DetailsPage.aspx?id=401",
+        "sourceLabel": "The Biographical Dictionary of Iowa – Weeks, Carl"
       },
       {
         "name": "Cowles",
@@ -2889,12 +2889,12 @@
       },
       {
         "name": "Landón",
-        "originDe": "Landon war Kansas-Gouverneur mit Topeka-Sitz und Präsidentschaftskandidat.",
-        "originEn": "Landon was Kansas governor with Topeka seat and a presidential nominee.",
-        "aboutDe": "Staatspolitik band ihn an Topeka. Nationale Kampagnen machten den Namen bekannt. Einfluss ist belegt.",
-        "aboutEn": "State politics tied him to Topeka. National campaigns made the name known.",
+        "originDe": "Alf Landon (1887–1987); Ölunternehmer, Gouverneur von Kansas 1933–1937 mit Amtssitz Topeka; republikanischer Präsidentschaftskandidat 1936; lebte in Topeka.",
+        "originEn": "Alf Landon (1887–1987); oilman and governor of Kansas 1933–1937, seated in Topeka; Republican presidential nominee in 1936; lived in Topeka.",
+        "aboutDe": "Alfred Mossman Landon (9. September 1887–12. Oktober 1987), geboren in West Middlesex, Pennsylvania, zog mit 17 Jahren mit seiner Familie nach Kansas und wurde nach dem Studium an der University of Kansas unabhängiger Ölproduzent in Lawrence; dieses Geschäft machte ihn zum Millionär. 1932 wurde er zum Gouverneur von Kansas gewählt und amtierte von 1933 bis 1937; in der Weltwirtschaftskrise versuchte er, Steuern zu senken und den Haushalt auszugleichen. 1936 nominierte ihn die Republikanische Partei als Präsidentschaftskandidaten; er gewann nur Maine und Vermont. Später hielt er an der Kansas State University die erste der heute nach ihm benannten Landon Lectures; er starb 1987 im Alter von 100 Jahren in Topeka, wo auch Präsident Reagan 1987 zu seinem 100. Geburtstag in seinem Haus erschien. Seine Tochter Nancy Kassebaum vertrat Kansas von 1978 bis 1997 im US-Senat.",
+        "aboutEn": "Alfred Mossman Landon (9 September 1887 – 12 October 1987), born in West Middlesex, Pennsylvania, moved to Kansas with his family at 17 and, after graduating from the University of Kansas, became an independent oil producer in Lawrence, a business that made him a millionaire. He was elected governor of Kansas in 1932 and served from 1933 to 1937, seeking to cut taxes and balance the budget during the Great Depression. In 1936 the Republicans nominated him for president, and he carried only Maine and Vermont. Later he gave the first of the lectures at Kansas State University now known as the Landon Lecture Series; he died in Topeka in 1987 at the age of 100, and President Reagan attended his 100th birthday party at his Topeka home. His daughter Nancy Kassebaum represented Kansas in the U.S. Senate from 1978 to 1997.",
         "source": "https://en.wikipedia.org/wiki/Alf_Landon",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Alf_Landon"
+        "sourceLabel": "Wikipedia — Alf Landon"
       },
       {
         "name": "White",
@@ -2916,12 +2916,12 @@
       },
       {
         "name": "Menninger",
-        "originDe": "Menninger ist die Topeka Psychiatrie-/Klinik-Dynastie.",
-        "originEn": "Menninger is the Topeka psychiatry/clinic dynasty.",
-        "aboutDe": "Klinikvermögen und Ruf banden den Namen an Topeka. Die Menninger Foundation prägte die Stadt. Einfluss war medizinisch-institutionell.",
-        "aboutEn": "Clinic wealth and reputation tied the name to Topeka. The Menninger Foundation shaped the city. Influence was medical-institutional.",
+        "originDe": "Familie Menninger; Charles F. Menninger gründete 1919 mit seinen Söhnen Karl und William in Topeka die Menninger Foundation mit Klinik, Sanatorium und psychiatrischer Schule.",
+        "originEn": "Menninger family; Charles F. Menninger and his sons Karl and William founded the Menninger Foundation in Topeka in 1919, with a clinic, sanatorium and school of psychiatry.",
+        "aboutDe": "Die Menninger Foundation wurde 1919 von Charles F. Menninger und seinen Söhnen Karl und William Menninger in Topeka gegründet und war die erste psychiatrische Gruppenpraxis. Sie umfasste eine Klinik, ein Sanatorium und eine Schule für Psychiatrie, die alle den Namen Menninger trugen; das Sanatorium wurde 1925 eröffnet, die Southard School für Kinder 1926. Der Campus lag an der 5800 S.W. 6th Avenue in Topeka. Karl Menningers erstes Buch „The Human Mind“ (1930) wurde ein Bestseller; 2003 zog die Menninger-Klinik nach Houston um.",
+        "aboutEn": "The Menninger Foundation was founded in Topeka in 1919 by Charles F. Menninger and his sons Karl and William Menninger, and was the first group psychiatry practice. It consisted of a clinic, a sanatorium and a school of psychiatry, all bearing the Menninger name; the sanatorium was founded in 1925 and the Southard School for children in 1926. Its campus was at 5800 S.W. 6th Avenue in Topeka. Karl Menninger’s first book, The Human Mind (1930), became a bestseller; in 2003 the Menninger Clinic moved to Houston.",
         "source": "https://en.wikipedia.org/wiki/Menninger_Foundation",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Menninger_Foundation"
+        "sourceLabel": "Wikipedia — Menninger Foundation"
       }
     ],
     "vocab": [
@@ -3080,21 +3080,21 @@
       },
       {
         "name": "Chandler",
-        "originDe": "Chandler (Happy Chandler) war Kentucky-Gouverneur und Senator mit Frankfort-Sitz.",
-        "originEn": "Chandler (Happy Chandler) was Kentucky governor and senator with Frankfort seat.",
-        "aboutDe": "Sport- und Politikmacht banden den Namen an die Hauptstadt. Frankfort war Bühne.",
-        "aboutEn": "Sports and political power tied the name to the capital. Frankfort was the stage.",
+        "originDe": "Albert Benjamin „Happy“ Chandler Sr. (1898–1991); zweimal Gouverneur von Kentucky (Amtssitz Frankfort), US-Senator und 1945–1951 Commissioner of Baseball.",
+        "originEn": "Albert Benjamin “Happy” Chandler Sr. (1898–1991); twice governor of Kentucky (seat in Frankfort), U.S. senator, and commissioner of baseball 1945–1951.",
+        "aboutDe": "Albert Benjamin „Happy“ Chandler Sr. (14. Juli 1898–15. Juni 1991) wurde 1929 in den Senat von Kentucky gewählt und 1931 zum Vizegouverneur. Als amtierender Gouverneur berief er das Parlament ein, während Gouverneur Ruby Laffoon außer Landes war, und ließ ein Gesetz über verbindliche Vorwahlen beschließen; danach gewann er die Nominierung und wurde mit dem damals größten Vorsprung in einer Gouverneurswahl Kentuckys gewählt. Als Gouverneur hob er die Umsatzsteuer auf und führte stattdessen Verbrauchssteuern und die erste Einkommensteuer des Staates ein; beim Ohio-Hochwasser 1937 half er persönlich bei der Evakuierung des Staatsgefängnisses in Frankfort. 1945 gab er seinen Senatssitz auf, um Commissioner of Baseball zu werden (1945–1951), und wurde 1982 in die Baseball Hall of Fame aufgenommen.",
+        "aboutEn": "Albert Benjamin “Happy” Chandler Sr. (14 July 1898 – 15 June 1991) was elected to the Kentucky Senate in 1929 and became lieutenant governor in 1931. As acting governor he called the legislature into session while Governor Ruby Laffoon was out of state and secured a mandatory primary-election law; he then won the nomination and was elected governor by the largest margin in a Kentucky gubernatorial race up to that time. As governor he repealed the sales tax, replacing it with excise taxes and the state’s first income tax, and during the Ohio River flood of 1937 he personally helped evacuate the Frankfort Penitentiary. In 1945 he resigned his U.S. Senate seat to become commissioner of baseball (1945–1951) and was inducted into the Baseball Hall of Fame in 1982.",
         "source": "https://en.wikipedia.org/wiki/Happy_Chandler",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Happy_Chandler"
+        "sourceLabel": "Wikipedia — Happy Chandler"
       },
       {
         "name": "Combs",
-        "originDe": "Combs war Kentucky-Gouverneur mit Frankfort-Amtssitz.",
-        "originEn": "Combs was Kentucky governor with Frankfort as seat.",
-        "aboutDe": "Staatspolitik band ihn an die Hauptstadt. Frankfort blieb Wirkungsort. Einfluss ist belegt.",
-        "aboutEn": "State politics tied him to the capital. Frankfort remained the stage.",
-        "source": "https://en.wikipedia.org/wiki/Bert_T._Combs",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Bert_T._Combs"
+        "originDe": "Bert Combs (1911–1991) aus Clay County, Kentucky; Richter am Kentucky Court of Appeals, Gouverneur von Kentucky 1959–1963 mit Amtssitz Frankfort; später Bundesberufungsrichter.",
+        "originEn": "Bert Combs (1911–1991) of Clay County, Kentucky; judge on the Kentucky Court of Appeals, governor of Kentucky 1959–1963, seated in Frankfort; later federal appeals judge.",
+        "aboutDe": "Bertram Thomas Combs (13. August 1911–4. Dezember 1991) stammte aus armen Verhältnissen in Clay County, studierte Jura an der University of Kentucky und eröffnete eine Kanzlei in Prestonsburg; nach dem Krieg wirkte er an der Anklage gegen japanische Kriegsverbrecher mit. 1951 ernannte ihn Gouverneur Wetherby zum Richter am Kentucky Court of Appeals. 1959 wurde er als 50. Gouverneur von Kentucky gewählt; zu Beginn seiner Amtszeit setzte er eine dreiprozentige Umsatzsteuer durch, um Veteranen eine Prämie zu zahlen, und verwendete die Mehreinnahmen für den Ausbau des Straßen- und Staatsparknetzes sowie für Bildung. Nach seiner Amtszeit ernannte ihn Präsident Johnson 1967 zum Richter am Bundesberufungsgericht des Sixth Circuit; 1984 vertrat er 66 arme Schulbezirke in der Klage Rose v. Council for Better Education, die zur Bildungsreform von 1991 führte.",
+        "aboutEn": "Bertram Thomas Combs (13 August 1911 – 4 December 1991) rose from poverty in Clay County, earned a law degree from the University of Kentucky and opened a law practice in Prestonsburg; after World War II he helped prosecute Japanese war criminals. In 1951 Governor Wetherby appointed him to the Kentucky Court of Appeals. In 1959 he was elected the 50th governor of Kentucky; early in his term he secured a three-percent sales tax to pay a bonus to veterans and used the surplus to expand the state highway and park systems and to fund education. After his term President Johnson appointed him in 1967 to the U.S. Court of Appeals for the Sixth Circuit; in 1984 he represented 66 poor school districts in Rose v. Council for Better Education, which led to the 1991 education reform.",
+        "source": "https://en.wikipedia.org/wiki/Bert_Combs",
+        "sourceLabel": "Wikipedia — Bert Combs"
       }
     ],
     "vocab": [
@@ -3259,15 +3259,6 @@
         "aboutEn": "Samuel D. McEnery was governor and later U. S. senator from Louisiana. As governor he served in Baton Rouge. The name belongs to the Democratic elite of the post-Reconstruction era.",
         "source": "https://en.wikipedia.org/wiki/Samuel_D._McEnery",
         "sourceLabel": "https://en.wikipedia.org/wiki/Samuel_D._McEnery"
-      },
-      {
-        "name": "Warmoth",
-        "originDe": "Warmoth war Reconstruction-Gouverneur mit Baton Rouge-/Staatsbezug.",
-        "originEn": "Warmoth was a Reconstruction governor with Baton Rouge/state ties.",
-        "aboutDe": "Frühe Republik-nach-Bürgerkrieg-Politik band ihn an die Hauptstadt. Baton Rouge war Bühne. Einfluss ist historisch belegt.",
-        "aboutEn": "Early post-Civil War politics tied him to the capital. Baton Rouge was the stage. Influence is historically attested.",
-        "source": "https://en.wikipedia.org/wiki/Henry_C._Warmoth",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Henry_C._Warmoth"
       }
     ],
     "vocab": [
@@ -4109,12 +4100,12 @@
       },
       {
         "name": "Ordway",
-        "originDe": "Ordway war eine Saint Paul Vermögens-/Mäzenatenfamilie.",
-        "originEn": "Ordway was a Saint Paul wealth/patronage family.",
-        "aboutDe": "Lucius Pond Ordway war ein führender Saint Pauler Geschäftsmann und früher 3M-Investor; sein Vermögen trug Stadtpatronage. Industrie- und Investitionskapital banden den Namen an Saint Paul. Der Einfluss ist in Unternehmens- und Stadtgeschichte belegt.",
-        "aboutEn": "Lucius Pond Ordway was a leading Saint Paul businessman and early 3M investor; his fortune fed civic patronage. Industrial and investment capital tied the name to Saint Paul. Influence is documented in company and city history.",
+        "originDe": "Lucius Pond Ordway (1862–1948); Geschäftsmann in St. Paul, früher Investor und Präsident von 3M; ließ 1908–1910 das Saint Paul Hotel bauen.",
+        "originEn": "Lucius Pond Ordway (1862–1948); St. Paul businessman, early investor in and president of 3M; built the Saint Paul Hotel, opened in 1910.",
+        "aboutDe": "Lucius Pond Ordway (21. Januar 1862–10. Januar 1948), geboren in Brooklyn, ging nach seinem Abschluss an der Brown University 1883 nach St. Paul und wurde Vertreter der Werkzeug- und Sanitärfirma Wilson and Rogers; 1892 wurde er Teilhaber und kaufte die Firma später, die als Crane & Ordway bis 1897 zum führenden Hersteller von Dampfmaschinenteilen der Region wurde. Von 1904 bis 1906 steckte er mehr als 200 000 Dollar in die damals kriselnde Minnesota Mining and Manufacturing Company (heute 3M) und war von 1906 bis 1910 deren Präsident. 1910 verlegte er den Firmensitz nach St. Paul und baute dort eine neue Schleifpapierfabrik. 1908 hatte er Grund in St. Paul gekauft und das Saint Paul Hotel errichten lassen, das 1910 feierlich eröffnet wurde.",
+        "aboutEn": "Lucius Pond Ordway (21 January 1862 – 10 January 1948), born in Brooklyn, went to St. Paul after graduating from Brown in 1883 and became a salesman for the tool and plumbing firm Wilson and Rogers; he became a partner in 1892 and later bought the firm, which as Crane & Ordway had become the region’s leading maker of steam-engine parts by 1897. From 1904 to 1906 he put more than $200,000 into the struggling Minnesota Mining and Manufacturing Company (now 3M) and was its president from 1906 to 1910. In 1910 he moved the company’s headquarters to St. Paul and built a new sandpaper plant there. In 1908 he had bought property in St. Paul and built the Saint Paul Hotel, which opened with much fanfare in 1910.",
         "source": "https://en.wikipedia.org/wiki/Lucius_Pond_Ordway",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Saint_Paul,_Minnesota"
+        "sourceLabel": "Wikipedia — Lucius Pond Ordway"
       },
       {
         "name": "Griggs",
@@ -4445,15 +4436,6 @@
         "sourceLabel": "https://en.wikipedia.org/wiki/John_S._Phelps"
       },
       {
-        "name": "Truman",
-        "originDe": "Truman übte von Missouri aus nationale Macht aus; Jefferson City ist Hauptstadt.",
-        "originEn": "Truman wielded national power from Missouri; Jefferson City is the capital.",
-        "aboutDe": "Harry S. Truman (1884–1972) war US-Senator aus Missouri und 33. Präsident; Independence war Wohnsitz, Jefferson City der Regierungssitz des Staates. Senats- und Präsidentschaftsmacht banden den Namen an Missouri. Die Staatshauptstadt rahmt diese Amtsgeschichte.",
-        "aboutEn": "Harry S. Truman (1884–1972) was U.S. senator from Missouri and 33rd president; Independence was home, Jefferson City the state capital. Senate and presidential office tied the name to Missouri. The state capital frames that office history.",
-        "source": "https://en.wikipedia.org/wiki/Harry_S._Truman",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Harry_S._Truman"
-      },
-      {
         "name": "Benton",
         "originDe": "Benton war einflussreicher Missouri-Senator mit Jefferson City-Staatsbezug.",
         "originEn": "Benton was an influential Missouri senator with Jefferson City state ties.",
@@ -4637,12 +4619,12 @@
       },
       {
         "name": "Toole",
-        "originDe": "Toole war erster Montana-Gouverneur mit Helena-Amtssitz.",
-        "originEn": "Toole was Montana’s first governor with Helena as seat.",
-        "aboutDe": "Joseph K. Toole (1851–1929) war der erste und später erneut Gouverneur des Bundesstaates Montana mit Amtssitz Helena. Die Statehood-Politik der 1880er/90er band den Namen an die Hauptstadt. Helena bleibt klarer Bezug.",
-        "aboutEn": "Joseph K. Toole (1851–1929) was Montana’s first and later again governor with office in Helena. Statehood politics of the 1880s–90s tied the name to the capital. Helena remains the clear reference.",
+        "originDe": "Joseph K. Toole (1851–1929); zog 1870 nach Helena, praktizierte dort als Anwalt; erster Gouverneur von Montana 1889–1893 und erneut 1901–1908.",
+        "originEn": "Joseph K. Toole (1851–1929); moved to Helena in 1870 and practised law there; first governor of Montana 1889–1893 and again 1901–1908.",
+        "aboutDe": "Joseph Kemp Toole (12. Mai 1851–11. März 1929), geboren in Savannah, Missouri, zog 1870 nach Helena, studierte Jura und wurde 1871 als Anwalt zugelassen; er war 1872–1876 Bezirksstaatsanwalt, 1879–1881 Abgeordneter im Territorialparlament und 1881–1883 Präsident des Territorialrats. Er nahm an den Verfassungskonventen von Montana in Helena 1884 und 1889 teil und vertrat das Territorium 1885–1889 im US-Kongress. Als erster Gouverneur des neuen Bundesstaates Montana amtierte er vom 8. November 1889 bis zum 1. Januar 1893 und kehrte danach in seine Anwaltspraxis in Helena zurück. Von 1901 bis 1908 war er erneut Gouverneur; in dieser Zeit wurden Gesetze zur Minensicherheit und zum Schutz der Bergleute erlassen, bevor er aus gesundheitlichen Gründen zurücktrat.",
+        "aboutEn": "Joseph Kemp Toole (12 May 1851 – 11 March 1929), born in Savannah, Missouri, moved to Helena in 1870, studied law and was admitted to the bar in 1871; he was district attorney 1872–1876, a member of the territorial House of Representatives 1879–1881 and president of the territorial council 1881–1883. He was a delegate to Montana’s constitutional conventions in Helena in 1884 and 1889 and represented the territory in Congress from 1885 to 1889. He served as the first governor of the new state of Montana from 8 November 1889 to 1 January 1893, then resumed his law practice in Helena. He was governor again from 1901 to 1908, when laws on mine safety and protection of mineworkers were passed, before resigning because of ill health.",
         "source": "https://en.wikipedia.org/wiki/Joseph_Toole",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Joseph_Toole"
+        "sourceLabel": "Wikipedia — Joseph Kemp Toole"
       },
       {
         "name": "Mansfield",
@@ -4819,12 +4801,12 @@
       },
       {
         "name": "Abel",
-        "originDe": "Abel erscheint unter Lincoln Unternehmer-/Bürgernamen.",
-        "originEn": "Abel appears among Lincoln entrepreneurial/burgher names.",
-        "aboutDe": "Die Abels gehören zu Lincolns dokumentierten Geschäfts- und Stadtpatronage-Familien; lokale Annalen nennen den Namen. Handelsvermögen band sie an die Hauptstadt. Der Einfluss ist in Stadtgeschichte belegt.",
-        "aboutEn": "The Abels rank among Lincoln’s documented business and civic-patronage families; local annals name them. Trade wealth tied them to the capital. Influence is documented in city history.",
-        "source": "https://en.wikipedia.org/wiki/Lincoln,_Nebraska",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Lincoln,_Nebraska"
+        "originDe": "Familie Abel aus Lincoln; seit vier Generationen Eigentümer von NEBCO, einem Bau- und Baustoffkonzern mit Sitz in Lincoln.",
+        "originEn": "Abel family of Lincoln; owners for four generations of NEBCO, a construction and building-materials group based in Lincoln.",
+        "aboutDe": "Die Familie Abel führt in vierter Generation NEBCO, ein Familienunternehmen aus Lincoln, das die Bauwirtschaft in Nebraska mit Beton, Zuschlagstoffen, Betonfertigteilen und Straßenbau beliefert und auch in Bergbau, Immobilien, Landwirtschaft und Bahnlogistik tätig ist. NEBCO-Ingenieure führten in Nebraska die Nutzung von Flugasche für Beton und Bodenstabilisierung ein und stellten als Erste im Staat Beton-Stützwände her. James P. Abel übernahm 1985 als dritte Generation die Leitung von seinem Vater und baute neben dem Baugeschäft die Immobilien- und Freizeitsparte aus; sein Sohn Jack P. Abel ist seit 2021 Präsident. Die Familie ist in Lincoln unter anderem über den Lincoln Children’s Zoo und die Lincoln Saltdogs engagiert.",
+        "aboutEn": "The Abel family runs NEBCO, a family business in Lincoln now in its fourth generation, which supplies Nebraska’s construction industry with concrete, aggregates, precast products and road construction and also works in mining, real estate, agriculture and rail logistics. NEBCO engineers pioneered the use of fly ash in Nebraska for concrete and soil stabilisation and were the first in the state to manufacture concrete retaining walls. James P. Abel succeeded his father as president in 1985 as the third generation and expanded the real-estate and recreation side alongside construction; his son Jack P. Abel has been president since 2021. In Lincoln the family is involved with bodies such as the Lincoln Children’s Zoo, and NEBCO lists the Lincoln Saltdogs among its recreation ventures.",
+        "source": "https://nebcoinc.com/aboutus/",
+        "sourceLabel": "NEBCO, Inc. — About Us (family-owned for 4 generations)"
       }
     ],
     "vocab": [
@@ -5320,11 +5302,11 @@
       },
       {
         "name": "Edge",
-        "originDe": "Edge war New Jersey-Gouverneur und Senator mit Trenton-Sitz.",
-        "originEn": "Edge was New Jersey governor and senator with Trenton seat.",
-        "aboutDe": "Walter Evans Edge (1873–1956) war zweimal Gouverneur von New Jersey (1917–1919 und 1944–1947) und US-Senator; Trenton als Hauptstadt war Bühne seiner Amtszeiten. Er gehörte zu den führenden Republikanern des Staates. Die Edge-Familie zählt zur dokumentierten Politikelite.",
-        "aboutEn": "Walter Evans Edge (1873–1956) was twice governor of New Jersey (1917–1919 and 1944–1947) and a U.S. senator; Trenton as capital was the stage of his terms. He ranked among the state’s leading Republicans. The Edge family belongs to the documented political elite.",
-        "source": "https://en.wikipedia.org/wiki/Walter_Evans_Edge",
+        "originDe": "Walter E. Edge (1873–1956); Werbeunternehmer und Zeitungsverleger in Atlantic City; Gouverneur von New Jersey 1917–1919 und 1944–1947, US-Senator 1919–1929, Botschafter in Frankreich.",
+        "originEn": "Walter E. Edge (1873–1956); advertising businessman and newspaper publisher in Atlantic City; governor of New Jersey 1917–1919 and 1944–1947, U.S. senator 1919–1929, ambassador to France.",
+        "aboutDe": "Walter Evans Edge (20. November 1873–29. Oktober 1956), geboren in Philadelphia, begann mit 14 Jahren bei der Atlantic Review in Atlantic City und kaufte mit 17 für 500 Dollar die Dorland Agency, die er zu einer Werbeagentur mit Büros in zahlreichen Städten der USA und Europas ausbaute; 1893 gründete er die Sommerzeitung Atlantic City Guest. Er war von 1917 bis 1919 und erneut von 1944 bis 1947 Gouverneur von New Jersey, also in beiden Weltkriegen, und von 1919 bis 1929 US-Senator. Als Senator brachte er eine Resolution ein, die zum Budget and Accounting Act von 1921 und damit zur Gründung des Bureau of the Budget führte, und förderte den Edge Act von 1919, der nationalen Banken internationale Bankgeschäfte über Tochtergesellschaften erlaubte. Von 1929 bis 1933 war er US-Botschafter in Frankreich.",
+        "aboutEn": "Walter Evans Edge (20 November 1873 – 29 October 1956), born in Philadelphia, began working at the Atlantic Review in Atlantic City at 14 and at 17 bought the Dorland Agency for $500, building it into an advertising agency with offices in many U.S. and European cities; in 1893 he founded the summer newspaper Atlantic City Guest. He was governor of New Jersey from 1917 to 1919 and again from 1944 to 1947, during both world wars, and a U.S. senator from 1919 to 1929. In the Senate he introduced a resolution that led to the Budget and Accounting Act of 1921, which created the Bureau of the Budget, and sponsored the Edge Act of 1919, which let national banks do international banking through subsidiaries. From 1929 to 1933 he was U.S. ambassador to France.",
+        "source": "https://en.wikipedia.org/wiki/Walter_E._Edge",
         "sourceLabel": "Wikipedia — Walter Evans Edge"
       },
       {
@@ -5493,12 +5475,12 @@
       },
       {
         "name": "Armijo",
-        "originDe": "Armijo war New-Mexico-Gouverneur mit Santa Fe-Amtssitz.",
-        "originEn": "Armijo was New Mexico governor with Santa Fe as seat.",
-        "aboutDe": "Mexikanische Provinzpolitik band den Namen an die Hauptstadt. Santa Fe war Bühne. Einfluss ist belegt.",
-        "aboutEn": "Mexican provincial politics tied the name to the capital. Santa Fe was the stage.",
+        "originDe": "Manuel Armijo (um 1793–1853) aus der Gegend von Albuquerque; dreimal Gouverneur von New Mexico zwischen 1827 und 1846 mit Sitz in Santa Fe; wohlhabender Schaf- und Wollhändler.",
+        "originEn": "Manuel Armijo (c. 1793–1853) from the Albuquerque area; three times governor of New Mexico between 1827 and 1846, seated in Santa Fe; wealthy sheep and wool-blanket merchant.",
+        "aboutDe": "Manuel Armijo (um 1793–9. Dezember 1853), geboren in der Gegend von Albuquerque, vermutlich in Belen, war 1822 und 1824 Alcalde von Albuquerque und Milizleutnant. 1827 wurde er zum Gouverneur von New Mexico ernannt, kehrte aber 1828 von Santa Fe als wohlhabender Händler mit Schafen und Wolldecken nach Albuquerque zurück. Er amtierte insgesamt dreimal als Gouverneur zwischen 1827 und 1846, schlug den Aufstand von 1837 nieder und ließ 1841 die Teilnehmer der texanischen Santa-Fe-Expedition gefangen nehmen. Im Mexikanisch-Amerikanischen Krieg ergab er sich 1846 den USA, worauf Santa Fe besetzt wurde; durch große Landschenkungen an einflussreiche Personen versuchte er, die Besiedlung und Sicherheit New Mexicos zu stärken.",
+        "aboutEn": "Manuel Armijo (c. 1793 – 9 December 1853), born in the Albuquerque area, most likely in Belen, was alcalde of Albuquerque and a militia lieutenant in 1822 and 1824. In 1827 he was appointed governor of New Mexico, but in 1828 he returned from Santa Fe to Albuquerque as a wealthy merchant in sheep and wool blankets. He served three times as governor between 1827 and 1846, helped put down the Revolt of 1837, and in 1841 captured the members of the Texan Santa Fe Expedition. In the Mexican–American War he surrendered to the United States in 1846, leading to the occupation of Santa Fe; by granting large tracts of land to prominent individuals he tried to expand settlement and strengthen New Mexico’s security.",
         "source": "https://en.wikipedia.org/wiki/Manuel_Armijo",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Manuel_Armijo"
+        "sourceLabel": "Wikipedia — Manuel Armijo"
       },
       {
         "name": "Chávez",
@@ -6531,12 +6513,12 @@
       },
       {
         "name": "Hatfield",
-        "originDe": "Hatfield war Oregon-Gouverneur und Senator mit Salem-Amtssitz.",
-        "originEn": "Hatfield was Oregon governor and senator with Salem as seat.",
-        "aboutDe": "Lange Ämter banden den Namen an die Hauptstadt. Salem war Bühne. Einfluss ist belegt.",
-        "aboutEn": "Long offices tied the name to the capital. Salem was the stage.",
+        "originDe": "Mark Hatfield (1922–2011); wuchs in Salem auf und studierte an der Willamette University; Gouverneur von Oregon und 30 Jahre US-Senator, Vorsitzender des Bewilligungsausschusses.",
+        "originEn": "Mark Hatfield (1922–2011); grew up in Salem and studied at Willamette University; governor of Oregon and U.S. senator for 30 years, chair of the Appropriations Committee.",
+        "aboutDe": "Mark Odom Hatfield (12. Juli 1922–7. August 2011) zog als Kind mit seiner Familie nach Salem, wo seine Mutter an einer Junior High School unterrichtete; Ende der 1930er Jahre arbeitete er als Fremdenführer im neuen Kapitol von Oregon in Salem. Er machte 1940 seinen Abschluss an der Salem High School und studierte an der Willamette University in Salem; nach dem Krieg und einem Studium in Stanford kehrte er als Professor an die Willamette zurück. Noch während seiner Lehrtätigkeit saß er in beiden Kammern des Parlaments von Oregon, wurde mit 34 Jahren Secretary of State und danach Gouverneur von Oregon. Anschließend vertrat er Oregon 30 Jahre im US-Senat und war Vorsitzender des Bewilligungsausschusses; die Bibliothek der Willamette University trägt seinen Namen.",
+        "aboutEn": "Mark Odom Hatfield (12 July 1922 – 7 August 2011) moved to Salem as a child with his family, where his mother taught junior high school, and in the late 1930s worked as a tour guide at the new Oregon State Capitol in Salem. He graduated from Salem High School in 1940 and enrolled at Willamette University, also in Salem; after the war and graduate study at Stanford he returned to Willamette as a professor. While still teaching he served in both houses of the Oregon legislature, was elected secretary of state at 34 and then became governor of Oregon. He then represented Oregon in the U.S. Senate for 30 years and chaired the Appropriations Committee; the library at Willamette University is named after him.",
         "source": "https://en.wikipedia.org/wiki/Mark_Hatfield",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Mark_Hatfield"
+        "sourceLabel": "Wikipedia — Mark Hatfield"
       },
       {
         "name": "Packwood",
@@ -6549,12 +6531,12 @@
       },
       {
         "name": "Snell",
-        "originDe": "Snell war Oregon-Gouverneur mit Salem-Amtssitz.",
-        "originEn": "Snell was Oregon governor with Salem as seat.",
-        "aboutDe": "Staatspolitik band ihn an die Hauptstadt. Salem war Wirkungsort. Einfluss ist belegt.",
-        "aboutEn": "State politics tied him to the capital. Salem was the stage.",
+        "originDe": "Earl Snell (1895–1947) aus Arlington, Oregon; Abgeordneter und Speaker des Repräsentantenhauses von Oregon, Secretary of State 1935–1943, Gouverneur ab 1943; starb 1947 bei einem Flugzeugabsturz.",
+        "originEn": "Earl Snell (1895–1947) of Arlington, Oregon; state representative and speaker of the Oregon House, secretary of state 1935–1943, governor from 1943; died in a 1947 plane crash.",
+        "aboutDe": "Earl Wilcox Snell (11. Juli 1895–28. Oktober 1947) wurde auf einer Farm bei Olex in Oregon geboren und wuchs in Arlington auf. Nach seiner Zeit im Stadtrat von Arlington wurde er 1926 erstmals ins Repräsentantenhaus von Oregon gewählt, dem er vier Legislaturperioden angehörte, zuletzt als Speaker. 1934 wurde er zum Secretary of State gewählt und amtierte von 1935 bis 1943; danach wurde er 23. Gouverneur von Oregon. Am 28. Oktober 1947 starb er bei einem Flugzeugabsturz; das Staatsbegräbnis für ihn und zwei weitere Opfer fand im Kapitol in Salem statt, und er wurde auf dem Belcrest Memorial Park in Salem beigesetzt.",
+        "aboutEn": "Earl Wilcox Snell (11 July 1895 – 28 October 1947) was born on a farm near Olex, Oregon, and grew up in Arlington. After serving on the Arlington city council, he was elected in 1926 to the first of four consecutive terms in the Oregon House of Representatives, the last as speaker. In 1934 he was elected Oregon secretary of state, serving from 1935 to 1943, and he then became the 23rd governor of Oregon. He died in a plane crash on 28 October 1947; a state funeral for him and two other victims was held at the Capitol in Salem, and he was buried at Belcrest Memorial Park in Salem.",
         "source": "https://en.wikipedia.org/wiki/Earl_Snell",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Earl_Snell"
+        "sourceLabel": "Wikipedia — Earl Wilcox Snell"
       }
     ],
     "vocab": [
@@ -6695,12 +6677,12 @@
       },
       {
         "name": "Grundy",
-        "originDe": "Grundy erscheint in Pennsylvania/Harrisburg Politikgeschichte.",
-        "originEn": "Grundy appears in Pennsylvania/Harrisburg political history.",
-        "aboutDe": "Lobby- und Parteimacht banden den Namen an die Hauptstadt. Harrisburg war Bühne. Einfluss ist belegt.",
-        "aboutEn": "Lobby and party power tied the name to the capital. Harrisburg was the stage.",
+        "originDe": "Joseph R. Grundy (1863–1961) aus Bristol, Pennsylvania; Textilfabrikant, Gründer und Präsident der Pennsylvania Manufacturers Association; US-Senator aus Pennsylvania.",
+        "originEn": "Joseph R. Grundy (1863–1961) of Bristol, Pennsylvania; textile manufacturer, founder and president of the Pennsylvania Manufacturers Association; U.S. senator from Pennsylvania.",
+        "aboutDe": "Joseph Ridgway Grundy (13. Januar 1863–3. März 1961) stammte aus Bristol in Pennsylvania, studierte am Swarthmore College und baute ein Textilunternehmen auf. Er gründete die Pennsylvania Manufacturers Association und war deren Präsident sowie ein entschiedener Verfechter des Protektionismus; als republikanischer Lobbyist und Parteiführer prägte er jahrzehntelang die Wirtschaftspolitik des Staates mit Sitz der Regierung in Harrisburg. Später vertrat er Pennsylvania im US-Senat. Bis 1947 blieb er in Bristol im Textil- und Bankgeschäft (President of Farmer’s Bank) tätig und starb 1961 auf den Bahamas.",
+        "aboutEn": "Joseph Ridgway Grundy (13 January 1863 – 3 March 1961) came from Bristol, Pennsylvania, studied at Swarthmore College and built up a textile business. He founded the Pennsylvania Manufacturers Association and was its president and a strong advocate of protectionism; as a Republican lobbyist and party leader he shaped state economic policy for decades around the capital at Harrisburg. He later represented Pennsylvania in the U.S. Senate. He remained in textiles and banking in Bristol (president of Farmer’s Bank) until 1947 and died in the Bahamas in 1961.",
         "source": "https://en.wikipedia.org/wiki/Joseph_R._Grundy",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Joseph_R._Grundy"
+        "sourceLabel": "Wikipedia — Joseph R. Grundy"
       },
       {
         "name": "Scranton",
@@ -6713,12 +6695,12 @@
       },
       {
         "name": "Ridge",
-        "originDe": "Ridge war Pennsylvania-Gouverneur mit Harrisburg-Sitz.",
-        "originEn": "Ridge was Pennsylvania governor with Harrisburg seat.",
-        "aboutDe": "Staatspolitik band ihn an die Hauptstadt. Harrisburg blieb Bühne. Einfluss ist belegt.",
-        "aboutEn": "State politics tied him to the capital. Harrisburg remained the stage.",
+        "originDe": "Tom Ridge (* 1945) aus Erie, Pennsylvania; 43. Gouverneur von Pennsylvania 1995–2001 mit Amtssitz Harrisburg; danach erster US-Heimatschutzminister.",
+        "originEn": "Tom Ridge (b. 1945) of Erie, Pennsylvania; 43rd governor of Pennsylvania 1995–2001, seated in Harrisburg; later the first U.S. secretary of homeland security.",
+        "aboutDe": "Thomas Joseph Ridge (* 26. August 1945) wuchs in Erie auf, studierte in Harvard und diente im Vietnamkrieg, bevor er als Bezirksstaatsanwalt in Erie und ab 1983 sechs Legislaturperioden im US-Repräsentantenhaus saß. 1994 wurde er zum Gouverneur von Pennsylvania gewählt und 1998 mit der höchsten Stimmenzahl für einen republikanischen Gouverneur des Staates wiedergewählt; Amtssitz war Harrisburg. Nach den Anschlägen vom 11. September 2001 wurde er Berater des Präsidenten für Heimatschutz und 2003–2005 erster Minister für Heimatschutz der USA.",
+        "aboutEn": "Thomas Joseph Ridge (born 26 August 1945) grew up in Erie, studied at Harvard and served in Vietnam before working as an assistant district attorney in Erie and sitting six terms in the U.S. House from 1983. He was elected governor of Pennsylvania in 1994 and re-elected in 1998 with the most votes for a Republican governor in the state; his seat of office was Harrisburg. After the 11 September 2001 attacks he became the president’s homeland-security adviser and from 2003 to 2005 the first U.S. secretary of homeland security.",
         "source": "https://en.wikipedia.org/wiki/Tom_Ridge",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Tom_Ridge"
+        "sourceLabel": "Wikipedia — Tom Ridge"
       },
       {
         "name": "Rendell",
@@ -6895,12 +6877,12 @@
       },
       {
         "name": "Ives",
-        "originDe": "Ives war eine Providence Bürger-/Unternehmerfamilie.",
-        "originEn": "Ives was a Providence burgher/entrepreneurial family.",
-        "aboutDe": "Die Ives gehörten zu Providence’ dokumentierten Geschäfts- und Kulturpatronage-Familien; lokale Annalen und Sammlungen nennen den Namen. Handels- und Stiftungsvermögen banden sie an die Stadt. Der Einfluss ist in der Stadtgeschichte belegt.",
-        "aboutEn": "The Ives ranked among Providence’s documented business and cultural-patronage families; local annals and collections name them. Trade and endowment wealth tied them to the city. Influence is documented in city history.",
-        "source": "https://en.wikipedia.org/wiki/Providence,_Rhode_Island",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Providence,_Rhode_Island"
+        "originDe": "Thomas Poynton Ives (1769–1835); Kaufmann und Bankier in Providence, Mitgründer von Brown & Ives; Präsident der Providence Bank und Kurator der Brown University.",
+        "originEn": "Thomas Poynton Ives (1769–1835); merchant and banker in Providence, co-founder of Brown & Ives; president of Providence Bank and trustee of Brown University.",
+        "aboutDe": "Thomas Poynton Ives (9. April 1769–30. April 1835), geboren in Beverly, Massachusetts, begann mit 13 Jahren als Schreiber bei Nicholas Brown Sr. in dessen Handelsfirma Brown & Benson. Nach Browns Tod 1791 gründete er mit dessen Sohn Nicholas Brown II die Firma Brown & Ives. Er war 24 Jahre Präsident der Providence Bank und 15 Jahre Präsident der Providence Institution for Savings; außerdem war er 43 Jahre Kurator der Brown University, die nach der Familie seiner Frau benannt war. Er starb 1835 in Providence; über seine älteste Tochter war er Großvater des Bankiers und Philanthropen Robert Hale Ives Goddard.",
+        "aboutEn": "Thomas Poynton Ives (9 April 1769 – 30 April 1835), born in Beverly, Massachusetts, began at 13 as a clerk for Nicholas Brown Sr. in his trading firm Brown & Benson. After Brown’s death in 1791 he went into partnership with Brown’s son Nicholas Brown II, founding Brown & Ives. He served as president of Providence Bank for 24 years and of the Providence Institution for Savings for 15 years, and was a trustee of Brown University, named for his wife’s family, for 43 years. He died in Providence in 1835; through his eldest daughter he was the grandfather of the banker and philanthropist Robert Hale Ives Goddard.",
+        "source": "https://en.wikipedia.org/wiki/Thomas_Poynton_Ives",
+        "sourceLabel": "Wikipedia — Thomas Poynton Ives"
       }
     ],
     "vocab": [
@@ -7050,12 +7032,12 @@
       },
       {
         "name": "Hampton",
-        "originDe": "Hampton war South Carolina-Gouverneursfamilie mit Columbia-Bezug.",
-        "originEn": "Hampton was a South Carolina gubernatorial family with Columbia ties.",
-        "aboutDe": "Reconstruction-Politik band den Namen an die Hauptstadt. Columbia war Bühne. Einfluss ist belegt.",
-        "aboutEn": "Reconstruction politics tied the name to the capital. Columbia was the stage.",
+        "originDe": "Wade Hampton III (1818–1902); Großgrundbesitzer aus einer der reichsten Familien des Südens, General der Konföderierten; Gouverneur von South Carolina 1876–1879, danach US-Senator; starb in Columbia.",
+        "originEn": "Wade Hampton III (1818–1902); planter from one of the richest families in the antebellum South and Confederate general; governor of South Carolina 1876–1879, then U.S. senator; died in Columbia.",
+        "aboutDe": "Wade Hampton III (28. März 1818–11. April 1902), geboren in Charleston, gehörte zu einer der reichsten Familien des Südens vor dem Bürgerkrieg und besaß Tausende Hektar Baumwolland in South Carolina und Mississippi sowie Tausende Sklaven. Im Bürgerkrieg stieg er zum Generalleutnant der konföderierten Kavallerie auf; bei der Einnahme von Columbia im Februar 1865 brannte sein Elternhaus, die Millwood Plantation, nieder. Bei der Gouverneurswahl 1876, die von Gewalt der rassistischen paramilitärischen Red Shirts gegen schwarze Wähler geprägt war, wurde er gewählt und amtierte von 1876 bis 1879 als Gouverneur; danach war er von 1879 bis 1891 US-Senator. Er starb 1902 in Columbia und wurde auf dem Friedhof der Trinity Cathedral beigesetzt; im State House von South Carolina steht eine Statue von ihm.",
+        "aboutEn": "Wade Hampton III (28 March 1818 – 11 April 1902), born in Charleston, belonged to one of the richest families in the antebellum South, owning thousands of acres of cotton land in South Carolina and Mississippi and thousands of enslaved people. In the Civil War he rose to lieutenant general of Confederate cavalry; during the capture of Columbia in February 1865 his childhood home, Millwood Plantation, burned. In the 1876 governor’s race, marked by violence by the white-supremacist Red Shirts against black voters, he was elected and served as governor from 1876 to 1879, then as U.S. senator from 1879 to 1891. He died in Columbia in 1902 and was buried in Trinity Cathedral churchyard; a statue of him stands in the South Carolina State House.",
         "source": "https://en.wikipedia.org/wiki/Wade_Hampton_III",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Wade_Hampton_III"
+        "sourceLabel": "Wikipedia — Wade Hampton III"
       },
       {
         "name": "Thurmond",
@@ -7905,13 +7887,13 @@
         "sourceLabel": "https://en.wikipedia.org/wiki/Redfield_Proctor"
       },
       {
-        "name": "Aiken",
-        "originDe": "Aiken war Vermont-Senator und Gouverneur mit Montpelier-Bezug.",
-        "originEn": "Aiken was a Vermont senator and governor with Montpelier ties.",
-        "aboutDe": "Lange Ämter banden den Namen an die Hauptstadt. Montpelier war Bühne. Einfluss ist belegt.",
-        "aboutEn": "Long offices tied the name to the capital. Montpelier was the stage.",
-        "source": "https://en.wikipedia.org/wiki/George_Aiken",
-        "sourceLabel": "https://en.wikipedia.org/wiki/George_Aiken"
+        "name": "Hubbard",
+        "originDe": "Familie Hubbard in Montpelier; Roger Hubbard kam 1779 aus Connecticut; John Erastus Hubbard (1847–1899) war der größte Einzelsteuerzahler der Stadt und Stifter der Kellogg-Hubbard Library.",
+        "originEn": "Hubbard family of Montpelier; Roger Hubbard arrived from Connecticut in 1779; John Erastus Hubbard (1847–1899) was the city’s largest individual taxpayer and founder of the Kellogg-Hubbard Library.",
+        "aboutDe": "Roger Hubbard kam 1779 aus Connecticut nach Montpelier und betrieb mit seinem Bruder Timothy Handel; der Stadtteil Hubbard’s Meadow trägt noch den Familiennamen. Sein Enkel John Erastus Hubbard (24. Oktober 1847–1899) wurde in Montpelier geboren, besuchte die öffentlichen Schulen der Stadt und übernahm nach und nach die Verwaltung des Familienbesitzes, als sein Vater Erastus erblindete. Die Hubbards gehörten zeitweise zu den größten Grundbesitzern Montpeliers; Erastus trug zum Bau des Pavilion Hotels bei und war einer von drei Bürgern, die eine Bürgschaft von 100 000 Dollar unterzeichneten, damit der Bau des State House fortgesetzt werden konnte. John E. Hubbard betrieb lange das „Hubbard Spring Water“-System und war bei seinem Tod der größte Einzelsteuerzahler der Stadt; nach einem Vergleich über das Testament seiner Tante Fanny Kellogg ließ er die Kellogg-Hubbard Library errichten und stattete sie mit einem Unterhaltsfonds aus.",
+        "aboutEn": "Roger Hubbard came to Montpelier from Connecticut in 1779 and traded with his brother Timothy; the Hubbard’s Meadow neighbourhood still bears the family name. His grandson John Erastus Hubbard (24 October 1847–1899) was born in Montpelier, attended the city’s public schools and gradually took over management of the family estate as his father Erastus went blind. The Hubbards were at one time among the city’s largest landowners; Erastus contributed to building the Pavilion Hotel and was one of three citizens who signed a $100,000 bond that allowed work on the State House to continue. John E. Hubbard long ran the Hubbard Spring Water system and at his death was Montpelier’s largest individual taxpayer; after a settlement over his aunt Fanny Kellogg’s will he built the Kellogg-Hubbard Library and endowed a maintenance fund.",
+        "source": "http://waterworkshistory.us/VT/Montpelier/Hubbard.htm",
+        "sourceLabel": "Argus and Patriot, 19 July 1899 (obituary of John E. Hubbard), via Documentary History of American Water-works"
       },
       {
         "name": "Leahy",
@@ -8261,12 +8243,12 @@
       },
       {
         "name": "Magnuson",
-        "originDe": "Magnuson war Washington-Senator mit Olympia-Bezug.",
-        "originEn": "Magnuson was a Washington senator with Olympia ties.",
-        "aboutDe": "Lange Senatsmacht band den Namen an den Staat. Olympia blieb Regierungssitz. Einfluss ist belegt.",
-        "aboutEn": "Long Senate power tied the name to the state. Olympia remained the seat of government.",
+        "originDe": "Warren Magnuson (1905–1989); Anwalt in Seattle, Abgeordneter und 1944–1981 US-Senator aus Washington; dienstältester Senator und President pro tempore; Olympia ist die Staatshauptstadt.",
+        "originEn": "Warren Magnuson (1905–1989); Seattle lawyer, congressman and U.S. senator from Washington 1944–1981; most senior senator and president pro tempore; Olympia is the state capital.",
+        "aboutDe": "Warren Grant Magnuson (12. April 1905–20. Mai 1989) kam 1925 nach Seattle an die University of Washington, wurde 1929 als Anwalt zugelassen und arbeitete in der Kanzlei von Judge Samuel Stern. 1932 war er Sonderstaatsanwalt für King County; ab 1937 vertrat er Washington im US-Repräsentantenhaus und von 1944 bis 1981 im Senat – länger als jeder andere Senator des Staates. In seinen letzten beiden Amtsjahren war er dienstältester Senator und President pro tempore. Olympia als Regierungssitz Washingtons war der staatliche Bezug seiner Kongresskarriere.",
+        "aboutEn": "Warren Grant Magnuson (12 April 1905 – 20 May 1989) entered the University of Washington in Seattle in 1925, was admitted to the bar in 1929 and joined Judge Samuel Stern’s law office. In 1932 he was a special prosecutor for King County; from 1937 he represented Washington in the U.S. House and from 1944 to 1981 in the Senate — longer than any other senator from the state. In his final two years he was the most senior senator and president pro tempore. Olympia as Washington’s seat of government was the state reference of his congressional career.",
         "source": "https://en.wikipedia.org/wiki/Warren_Magnuson",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Warren_Magnuson"
+        "sourceLabel": "Wikipedia — Warren Magnuson"
       },
       {
         "name": "Evans",
@@ -8279,12 +8261,12 @@
       },
       {
         "name": "Inslee",
-        "originDe": "Inslee war Washington-Gouverneur mit Olympia-Amtssitz.",
-        "originEn": "Inslee was Washington governor with Olympia as seat.",
-        "aboutDe": "Staatspolitik trug Macht. Olympia blieb Wirkungsort. Einfluss ist belegt.",
-        "aboutEn": "State politics fed power. Olympia remained the stage.",
+        "originDe": "Jay Inslee (* 1951) aus Seattle; Abgeordneter im Parlament von Washington und im US-Repräsentantenhaus; 23. Gouverneur von Washington 2013–2025 mit Amtssitz Olympia.",
+        "originEn": "Jay Inslee (b. 1951) of Seattle; member of the Washington legislature and the U.S. House; 23rd governor of Washington 2013–2025, seated in Olympia.",
+        "aboutDe": "Jay Robert Inslee (* 9. Februar 1951) wurde in Seattle geboren, studierte an der University of Washington und der Willamette University College of Law und zog als Anwalt nach Central Washington. Er saß im Parlament von Washington und vertrat den Staat 1993–1995 sowie 1999–2012 im US-Repräsentantenhaus. 2012 wurde er zum Gouverneur gewählt und 2016 sowie 2020 wiedergewählt – der erste Gouverneur Washingtons seit Dan Evans mit einer dritten Amtszeit; Amtssitz war Olympia. 2020 bewarb er sich kurz um die demokratische Präsidentschaftsnominierung.",
+        "aboutEn": "Jay Robert Inslee (born 9 February 1951) was born in Seattle, studied at the University of Washington and Willamette University College of Law and practised law in Central Washington. He sat in the Washington legislature and represented the state in the U.S. House in 1993–1995 and 1999–2012. He was elected governor in 2012 and re-elected in 2016 and 2020 — the first Washington governor since Dan Evans to win a third term — with his seat of office in Olympia. In 2020 he briefly sought the Democratic presidential nomination.",
         "source": "https://en.wikipedia.org/wiki/Jay_Inslee",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Jay_Inslee"
+        "sourceLabel": "Wikipedia — Jay Inslee"
       }
     ],
     "vocab": [
@@ -8625,12 +8607,12 @@
       },
       {
         "name": "Walker",
-        "originDe": "Walker war Wisconsin-Gouverneur mit Madison-Amtssitz.",
-        "originEn": "Walker was Wisconsin governor with Madison as seat.",
-        "aboutDe": "Staatspolitik band den Namen an die Hauptstadt. Madison war Bühne. Einfluss ist belegt.",
-        "aboutEn": "State politics tied the name to the capital. Madison was the stage.",
-        "source": "https://en.wikipedia.org/wiki/Scott_Walker",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Scott_Walker"
+        "originDe": "Scott Walker (* 1967); County Executive von Milwaukee 2002–2010, 45. Gouverneur von Wisconsin 2011–2019 mit Amtssitz Madison.",
+        "originEn": "Scott Walker (b. 1967); Milwaukee County executive 2002–2010, 45th governor of Wisconsin 2011–2019, seated in Madison.",
+        "aboutDe": "Scott Kevin Walker (* 2. November 1967) wuchs in Delavan, Wisconsin, auf und wurde 1992 in die Wisconsin State Assembly gewählt. 2002 wurde er County Executive von Milwaukee County und 2004 sowie 2008 im Amt bestätigt. 2010 gewann er die Gouverneurswahl und amtierte von 2011 bis 2019 in Madison; er überstand 2012 eine Abwahlkampagne und wurde 2014 wiedergewählt. In seiner Amtszeit lehnte er unter anderem Bundesmittel für eine Schnellbahnstrecke Madison–Milwaukee ab.",
+        "aboutEn": "Scott Kevin Walker (born 2 November 1967) grew up in Delavan, Wisconsin, and was elected to the Wisconsin State Assembly in 1992. In 2002 he became Milwaukee County executive and was re-elected in 2004 and 2008. He won the governorship in 2010 and served from 2011 to 2019 in Madison; he survived a 2012 recall election and was re-elected in 2014. In office he refused, among other things, federal funds for a high-speed rail line from Madison to Milwaukee.",
+        "source": "https://en.wikipedia.org/wiki/Scott_Walker_(politician)",
+        "sourceLabel": "Wikipedia — Scott Walker (politician)"
       }
     ],
     "vocab": [

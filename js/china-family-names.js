@@ -637,12 +637,12 @@
       },
       {
         "name": "赵戴文 · Zhao Daiwen",
-        "originDe": "Zhao Daiwen war enger Mitarbeiter Yan Xishans in Taiyuan.",
-        "originEn": "Zhao Daiwen was a close associate of Yan Xishan in Taiyuan.",
-        "aboutDe": "Zhao Daiwen war enger Mitstreiter Yan Xishans und hoher Amtsträger in Shanxi mit Sitz Taiyuan. Provinzverwaltungsmacht band den Namen an die Hauptstadt.",
-        "aboutEn": "Zhao Daiwen was a close associate of Yan Xishan and a high Shanxi official based in Taiyuan. Provincial administrative power tied the name to the capital. The name belongs to Taiyuan’s Yan Xishan elite.",
-        "source": "https://en.wikipedia.org/wiki/Taiyuan",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Taiyuan"
+        "originDe": "Zhao Daiwen (1867–1943) aus Wutai, Shanxi; enger Vertrauter Yan Xishans, 1912 Generalsekretär des Shanxi-Militärgouvernements in Taiyuan; später Präsident des Kontroll-Yuan in Nanjing.",
+        "originEn": "Zhao Daiwen (1867–1943) of Wutai, Shanxi; close confidant of Yan Xishan and secretary-general of the Shanxi military government in Taiyuan in 1912; later president of the Control Yuan in Nanjing.",
+        "aboutDe": "Zhao Daiwen (28. November 1867–17. Dezember 1943) aus Wutai in Shanxi unterrichtete an der Shanxi-Universität und ging 1905 zum Studium nach Japan, wo er der Tongmenghui beitrat und Yan Xishan kennenlernte, mit dem er nach China zurückkehrte; er war an der Planung des revolutionären Aufstands in Shanxi beteiligt. Als Yan Xishan im März 1912 Militärgouverneur von Shanxi wurde, ernannte er Zhao zum Generalsekretär des Gouvernements; Zhao unterstützte Yans Reformen in der Provinz vor allem bei der lokalen Verwaltung und im Bildungswesen. 1928 wurde er Generalstabschef und Leiter der politischen Ausbildung von Yans 3. Heeresgruppe und im Juni 1928 Militärgouverneur (Dutong) von Chahar. Auf Yans Empfehlung ging er nach Nanjing und war dort unter anderem Innenminister und Präsident des Kontroll-Yuan; 1932 wurde er Chefberater des Taiyuan-Befriedungsamts und half, Yans Zehnjahresplan für Shanxi auszuarbeiten.",
+        "aboutEn": "Zhao Daiwen (28 November 1867 – 17 December 1943), from Wutai in Shanxi, taught at Shanxi University and went to study in Japan in 1905, where he joined the Tongmenghui and met Yan Xishan, with whom he returned to China; he helped plan the revolutionary uprising in Shanxi. When Yan became military governor of Shanxi in March 1912, he made Zhao secretary-general of the military government, and Zhao strongly supported Yan’s provincial reforms, especially in local administration and education. In 1928 he became chief counsellor and head of political training of Yan’s 3rd Army Group, and in June 1928 military governor (dutong) of Chahar. Recommended by Yan, he went to Nanjing, where he served among other posts as interior minister and president of the Control Yuan; in 1932 he became chief counsellor of the Taiyuan Pacification Headquarters and helped draft Yan’s ten-year plan for Shanxi.",
+        "source": "https://zh.wikipedia.org/wiki/%E8%B6%99%E6%88%B4%E6%96%87",
+        "sourceLabel": "Wikipedia (zh) — 趙戴文"
       },
       {
         "name": "贾景德 · Jia Jingde",
@@ -801,12 +801,12 @@
       },
       {
         "name": "乌兰夫 · Ulanhu",
-        "originDe": "Ulanhu war führende Figur der Inneren Mongolei; Hohhot war Hauptstadt.",
-        "originEn": "Ulanhu was a leading Inner Mongolia figure; Hohhot was the capital.",
-        "aboutDe": "Ulanhu (Yun Ze) führte die Innere Mongolei über Jahrzehnte und war Vizepräsident der VR China; Hohhot war seine Hauptstadtbasis. Parteiamtsmacht band den Namen an die Stadt. Er ist die klarste moderne politische Führungsfigur Hohhots.",
-        "aboutEn": "Ulanhu (Yun Ze) led Inner Mongolia for decades and was PRC vice president; Hohhot was his capital base. Party office power tied the name to the city. He is Hohhot’s clearest modern political leader.",
+        "originDe": "Ulanhu (Yun Ze, 1906–1988), Tümed-Mongole aus der Gegend des heutigen Hohhot; 1947–1966 erster Vorsitzender des Autonomen Gebiets Innere Mongolei; 1983–1988 Vizepräsident der VR China.",
+        "originEn": "Ulanhu (Yun Ze, 1906–1988), Tümed Mongol born near present-day Hohhot; founding chairman of the Inner Mongolia Autonomous Region 1947–1966; vice president of the PRC 1983–1988.",
+        "aboutDe": "Ulanhu (23. Dezember 1906–8. Dezember 1988), geboren als Yun Ze als Tümed-Mongole nahe dem heutigen Hohhot im damaligen Suiyuan, besuchte ab 1923 die Mongolen-und-Tibeter-Schule in Peking, trat 1925 der Kommunistischen Partei bei und studierte an der Sun-Yat-sen-Universität in Moskau. Im Mai 1947 wurde die Autonome Regierung der Inneren Mongolei gegründet, mit Ulanhu als Vorsitzendem und militärischem Befehlshaber; er leitete das Gebiet bis 1966 als erster Vorsitzender und war zugleich stellvertretender Ministerpräsident. In der Kulturrevolution wurde er gestürzt; nach seiner Rehabilitierung 1973 leitete er die Einheitsfront-Abteilung der KP und war 1983–1988 Vizepräsident der Volksrepublik China. Sein Sohn Buhe war zehn Jahre Vorsitzender der Inneren Mongolei, seine Enkelin Bu Xiaolin übernahm dieses Amt 2016.",
+        "aboutEn": "Ulanhu (23 December 1906 – 8 December 1988), born Yun Ze, a Tümed Mongol born near present-day Hohhot in what was then Suiyuan, entered the Mongolian and Tibetan School in Beijing in 1923, joined the Communist Party in 1925 and studied at Sun Yat-sen University in Moscow. In May 1947 the Inner Mongolia Autonomous Government was founded with Ulanhu as its chairman and military commander, and he led the region as its founding chairman until 1966 while also serving as a vice premier. He was purged during the Cultural Revolution; after his rehabilitation in 1973 he headed the party’s United Front Work Department and served as vice president of the People’s Republic from 1983 to 1988. His son Buhe was chairman of Inner Mongolia for a decade, and his granddaughter Bu Xiaolin took the same post in 2016.",
         "source": "https://en.wikipedia.org/wiki/Ulanhu",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Ulanhu"
+        "sourceLabel": "Wikipedia — Ulanhu; Wikipedia (zh) — 乌兰夫"
       },
       {
         "name": "阿拉坦汗 · Altan Khan",
@@ -828,12 +828,12 @@
       },
       {
         "name": "荣祥 · Rong Xiang",
-        "originDe": "Rong Xiang war einflussreiche Figur der modernen Inneren Mongolei mit Hohhot-Bezug.",
-        "originEn": "Rong Xiang was an influential modern Inner Mongolia figure with Hohhot ties.",
-        "aboutDe": "Öffentliche Ämter banden ihn an die Hauptstadt. Hohhot war Wirkungsort.",
-        "aboutEn": "Public offices tied him to the capital. Hohhot was the stage.",
-        "source": "https://en.wikipedia.org/wiki/Hohhot",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Hohhot"
+        "originDe": "Rong Xiang (1894–1978), Mongole aus dem Tümed-Gebiet; Generalstab der Suiyuan-Garnison, Gesamtverwalter des Tümed-Sonderbanners; nach 1949 Vizebürgermeister von Hohhot.",
+        "originEn": "Rong Xiang (1894–1978), Mongol from the Tümed area; chief of staff of the Suiyuan garrison, head of the Tümed special banner; deputy mayor of Hohhot after 1949.",
+        "aboutDe": "Rong Xiang (1894–1978), Mongole aus dem Tümed-Gebiet von Guihua (heute Hohhot), studierte Rechtswissenschaft an der Pekinger Fachschule für Politik und Recht und war danach unter anderem Abgeordneter der Provinzversammlung von Shanxi und später Stabschef der Suiyuan-Garnison. 1931 begann er mit dem Aufbau des Provinzgeschichtsinstituts von Suiyuan und leitete als Chefredakteur die Kompilation des „Suiyuan tongzhi gao“; 1932 wurde er Gesamtverwalter (Zongguan) des Tümed-Sonderbanners. Im Krieg gegen Japan war er Mitglied des Nationalen Politischen Rats und Befehlshaber des 3. Militärbezirks der mongolischen antijapanischen Guerillaarmee; am 19. September 1949 gehörte er zu den Unterzeichnern des friedlichen Seitenwechsels von Suiyuan. Danach war er Vizebürgermeister von Hohhot und Vizevorsitzender der Politischen Konsultativkonferenz der Stadt; von 1953 bis 1978 leitete er als erster Direktor das Forschungsinstitut für Kultur und Geschichte der Inneren Mongolei und schrieb unter anderem „Huhehaote shi yange jiyao“ zur Stadtgeschichte.",
+        "aboutEn": "Rong Xiang (1894–1978), a Mongol from the Tümed area of Guihua (today Hohhot), studied law at the Beijing College of Politics and Law and later served, among other posts, as a member of the Shanxi provincial assembly and as chief of staff of the Suiyuan garrison command. In 1931 he helped set up Suiyuan’s provincial gazetteer office and directed the compilation of the draft provincial gazetteer as head of its editorial department; in 1932 he became head (zongguan) of the Tümed special banner. During the war against Japan he sat in the first National Political Council and commanded the 3rd military district of the Mongol anti-Japanese guerrilla army; on 19 September 1949 he was one of the signatories of Suiyuan’s peaceful switch to the Communist side. He then served as deputy mayor of Hohhot and vice-chair of the city’s Political Consultative Conference, and from 1953 to 1978 was the first director of the Inner Mongolia institute of culture and history; his writings include a history of Hohhot’s development.",
+        "source": "https://zh.wikipedia.org/wiki/%E8%8D%A3%E7%A5%A5",
+        "sourceLabel": "Wikipedia (zh) — 荣祥"
       }
     ],
     "vocab": [
@@ -1154,21 +1154,21 @@
       },
       {
         "name": "张景惠 · Zhang Jinghui",
-        "originDe": "Zhang Jinghui war Mandschukuo-Premierminister in Changchun.",
-        "originEn": "Zhang Jinghui was Manchukuo premier in Changchun.",
-        "aboutDe": "Regierungsmacht band den Namen an die Stadt. Changchun war Amtssitz.",
-        "aboutEn": "Government power tied the name to the city. Changchun was the seat.",
+        "originDe": "Zhang Jinghui (1871–1959); General der Fengtian-Clique, Minister in der Beiyang-Regierung; 1935–1945 Premierminister (Staatsratsvorsitzender) von Mandschukuo in Xinjing/Changchun.",
+        "originEn": "Zhang Jinghui (1871–1959); Fengtian-clique general and Beiyang government minister; prime minister (chair of the State Council) of Manchukuo in Xinjing/Changchun, 1935–1945.",
+        "aboutDe": "Zhang Jinghui (21. Juni 1871–11. Januar 1959), geboren in Tai’an (Liaoning), führte eine lokale Miliz, übergab deren Führung 1902 an Zhang Zuolin und wurde dessen Stellvertreter; 1907 gehörte er zu Zhang Zuolins acht geschworenen Brüdern und galt lange als zweiter Mann der Fengtian-Clique. In den 1920er Jahren war er Heeresminister der Beiyang-Regierung in Peking und später Verwalter des Sonderbezirks Harbin. Nach dem Mukden-Zwischenfall arbeitete er mit den Japanern zusammen; nach der Gründung Mandschukuos wurde er 1932 Vorsitzender des Geheimen Staatsrats und Verteidigungsminister. Am 21. Mai 1935 folgte er Zheng Xiaoxu als Premierminister und leitete den Staatsrat in der Hauptstadt Xinjing (Changchun) bis zum Zusammenbruch Mandschukuos im August 1945; die eigentliche Kontrolle über Personal und Haushalte lag jedoch beim Generalangelegenheiten-Amt. Nach sowjetischer Haft wurde er 1950 an die Volksrepublik China übergeben und starb 1959 in Fushun.",
+        "aboutEn": "Zhang Jinghui (21 June 1871 – 11 January 1959), born in Tai’an (Liaoning), led a local militia, handed its leadership to Zhang Zuolin in 1902 and became his deputy; in 1907 he became one of Zhang Zuolin’s eight sworn brothers and for much of the warlord era was regarded as the second man of the Fengtian clique. In the 1920s he served as minister of the army in the Beiyang government in Beijing and later as administrator of the Harbin Special District. After the Mukden Incident he cooperated with the Japanese; after Manchukuo was founded in 1932 he became chairman of its Privy Council and minister of defence. On 21 May 1935 he succeeded Zheng Xiaoxu as prime minister and chaired the State Council in the capital Xinjing (Changchun) until Manchukuo collapsed in August 1945, though real control of personnel and budgets lay with the General Affairs Office. After Soviet detention he was handed to the People’s Republic of China in 1950 and died at Fushun in 1959.",
         "source": "https://en.wikipedia.org/wiki/Zhang_Jinghui",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Zhang_Jinghui"
+        "sourceLabel": "Wikipedia — Zhang Jinghui; Wikipedia (zh) — 张景惠"
       },
       {
         "name": "熙洽 · Xi Qia",
-        "originDe": "Xi Qia war Mandschukuo-Figur mit Changchun-Bezug.",
-        "originEn": "Xi Qia was a Manchukuo figure with Changchun ties.",
-        "aboutDe": "Militär- und Amtsrollen banden ihn an die Hauptstadt. Changchun war Bühne.",
-        "aboutEn": "Military and office roles tied him to the capital. Changchun was the stage.",
-        "source": "https://en.wikipedia.org/wiki/Xi_Qia",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Xi_Qia"
+        "originDe": "Xi Qia (1884–1950), Aisin Gioro; Befehlshaber der Jilin-Provinzarmee, rief 1931 die Unabhängigkeit Jilins aus; 1932 Finanzminister, ab 1935 Minister des Kaiserlichen Haushalts von Mandschukuo.",
+        "originEn": "Xi Qia (1884–1950), Aisin Gioro; commander of the Jilin provincial army, declared Jilin independent in 1931; Manchukuo minister of finance from 1932 and imperial household minister from 1935.",
+        "aboutDe": "Xi Qia (18. Oktober 1884–1950), Mandschu der kaiserlichen Sippe Aisin Gioro, geboren in Shengjing (Shenyang), wurde an der japanischen Heeresoffiziersschule ausgebildet und war ab 1919 Ausbildungsleiter der Nordost-Militärakademie, die Zhang Zuolin in Shenyang gegründet hatte. Beim Mukden-Zwischenfall 1931 führte er vertretungsweise die Zivil- und Militärverwaltung der Provinz Jilin, ließ die japanische 2. Division kampflos in Jilin einziehen und erklärte am 30. September 1931 die Provinz für unabhängig von der Republik China. Nach der Gründung Mandschukuos wurde er am 10. März 1932 Finanzminister und Gouverneur von Jilin; 1934 amtierte er als Finanzminister, am 21. Mai 1935 wechselte er an die Spitze des Ministeriums des Kaiserlichen Haushalts, das in der Hauptstadt Xinjing (Changchun) residierte. 1945 nahm ihn die Rote Armee gefangen; 1950 wurde er an die Volksrepublik China ausgeliefert.",
+        "aboutEn": "Xi Qia (18 October 1884 – 1950), a Manchu of the imperial Aisin Gioro clan born in Shengjing (Shenyang), trained at the Imperial Japanese Army Academy and from 1919 was chief of instruction at the Northeast Military Academy that Zhang Zuolin had opened in Shenyang. At the time of the Mukden Incident in 1931 he was acting head of Jilin’s civil and military affairs; he let the Japanese 2nd Division enter Jilin city without a fight and on 30 September 1931 declared the province independent of the Republic of China. After Manchukuo was founded he became its minister of finance and governor of Jilin on 10 March 1932; he served as finance minister from 1934 and on 21 May 1935 became imperial household minister, based in the capital Xinjing (Changchun). The Soviet Red Army captured him in 1945, and in 1950 he was extradited to the People’s Republic of China.",
+        "source": "https://zh.wikipedia.org/wiki/%E7%86%99%E6%B4%BD",
+        "sourceLabel": "Wikipedia (zh) — 熙洽; Wikipedia (en) — Xi Qia"
       },
       {
         "name": "罗振玉 · Luo Zhenyu",
@@ -1334,21 +1334,12 @@
       },
       {
         "name": "霍尔瓦特 · Horvat",
-        "originDe": "Dmitri Horvat leitete die CER mit Harbin als Zentrum.",
-        "originEn": "Dmitri Horvat directed the CER with Harbin as centre.",
-        "aboutDe": "Bahnverwaltungsmacht band den Namen an die Stadt. Harbin wuchs als CER-Knoten. Einfluss war institutionell.",
-        "aboutEn": "Railway-administration power tied the name to the city. Harbin grew as a CER node. Influence was institutional.",
+        "originDe": "Dmitri Leonidowitsch Horvat (1859–1937); russischer Generalleutnant und Eisenbahningenieur; ab 1903 Leiter der Chinesischen Osteisenbahn (CER) mit Sitz in Harbin.",
+        "originEn": "Dmitry Leonidovich Horvat (1859–1937); Russian lieutenant general and railway engineer; head of the Chinese Eastern Railway (CER), based in Harbin, from 1903.",
+        "aboutDe": "Dmitri Leonidowitsch Horvat (25. Juli 1859–16. Mai 1937), Sohn eines erblichen Adligen des Gouvernements Cherson, erhielt im November 1902 das Angebot, die Chinesische Osteisenbahn (CER) zu leiten. 1903 wurde er Bauleiter und danach bis zum 27. April 1918 Verwalter der CER, deren Zentrum Harbin war. Im Russischen Bürgerkrieg gehörte er zu den Führern der Weißen Bewegung und behielt die Kontrolle über die CER bis 1919; am 10. Juli 1918 erklärte er sich zum „provisorischen Herrscher“, bis die russische Staatssouveränität wiederhergestellt sei. Am 31. August 1919 kehrte er aus Wladiwostok nach Harbin zurück und blieb an der Spitze der Verwaltung des Eisenbahngebiets.",
+        "aboutEn": "Dmitry Leonidovich Horvat (25 July 1859 – 16 May 1937), son of a hereditary noble family of Kherson Governorate, was offered the post of manager of the Chinese Eastern Railway (CER) in November 1902. In 1903 he became head of construction and then, until 27 April 1918, manager of the CER, whose centre was Harbin. During the Russian Civil War he became one of the leaders of the White movement and kept control of the CER until 1919; on 10 July 1918 he declared himself “Temporary Ruler” until Russian national sovereignty was restored. On 31 August 1919 he returned from Vladivostok to Harbin and remained at the head of the administration of the railway zone.",
         "source": "https://en.wikipedia.org/wiki/Dmitry_Horvat",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Dmitry_Horvat"
-      },
-      {
-        "name": "马特耶夫 · Matveyev",
-        "originDe": "Matwejew-Kaufleute erscheinen in Harbins russischer Handelsgeschichte.",
-        "originEn": "Matveyev merchants appear in Harbin’s Russian trade history.",
-        "aboutDe": "CER-Stadt-Handel trug das Vermögen. Harbin war Wirkungsort.",
-        "aboutEn": "CER-city trade built their fortune. Harbin was the stage.",
-        "source": "https://en.wikipedia.org/wiki/Harbin",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Harbin"
+        "sourceLabel": "Wikipedia — Dmitry Horvat"
       }
     ],
     "vocab": [
@@ -2010,12 +2001,12 @@
       },
       {
         "name": "张树声 · Zhang Shusheng",
-        "originDe": "Hefei; Zhang Shusheng und Shu-Bataillone der Huai-Armee.",
-        "originEn": "Hefei; Zhang Shusheng and the Shu battalions of the Huai Army.",
-        "aboutDe": "Zhang Shusheng (1824–1884), aus Hefei, baute ab 1862 mit Li Hongzhang die „Shu“-Bataillone der Huai-Armee auf und wurde u. a. Generalgouverneur von Liangguang (1879–82, erneut 1883–84) sowie zeitweise von Zhili. Die Beamten- und Militärkarriere band den Namen an Anhui. Hefei bleibt Herkunftsort.",
-        "aboutEn": "Zhang Shusheng (1824–1884), from Hefei, built the “Shu” battalions of the Huai Army with Li Hongzhang from 1862 and served as Liangguang governor-general (1879–82, again 1883–84) and briefly of Zhili. The official and military career tied the name to Anhui. Hefei remains the place of origin.",
+        "originDe": "Zhang Shusheng (1824–1884) aus Hefei; General der Huai-Armee, Gouverneur von Jiangsu, Generalgouverneur von Liangguang und von Zhili.",
+        "originEn": "Zhang Shusheng (1824–1884) of Hefei; Huai Army general, governor of Jiangsu, governor-general of Liangguang and of Zhili.",
+        "aboutDe": "Zhang Shusheng (1824–1884) aus Hefei stellte 1853 in seiner Heimat eine Miliz auf und zog 1862 mit Li Hongzhang nach Shanghai, wo er neben Liu Mingchuan Teile der Huai-Armee gegen die Taiping führte; später kämpfte er auch gegen die Nian. 1872 wurde er Gouverneur von Jiangsu, Ende 1879 Generalgouverneur von Liangguang (bis 1882) und 1882–1883 Generalgouverneur von Zhili; er starb im November 1884 in Guangzhou. Sein Bruder Zhang Shushan war ebenfalls General der Huai-Armee und fiel 1867 im Kampf gegen die Nian. In Hefei erinnert der Standort des Zhang-Gong-Gedenktempels an der Changjiang-Straße im Bezirk Luyang an ihn; sein Grab bei Hefei wurde in der Republikzeit zerstört.",
+        "aboutEn": "Zhang Shusheng (1824–1884), from Hefei, raised a local militia in 1853 and in 1862 went with Li Hongzhang to Shanghai, where alongside Liu Mingchuan he led parts of the Huai Army against the Taiping; later he also fought the Nian. He became governor of Jiangsu in 1872, governor-general of Liangguang from late 1879 to 1882 and governor-general of Zhili in 1882–1883, and died in Guangzhou in November 1884. His younger brother Zhang Shushan was also a Huai Army general and was killed fighting the Nian in 1867. In Hefei the site of the Zhang family memorial shrine on Changjiang Road in Luyang District commemorates him; his tomb near Hefei was destroyed during the Republican era.",
         "source": "https://zh.wikipedia.org/wiki/%E5%BC%B5%E6%A8%B9%E8%81%B2",
-        "sourceLabel": "Wikipedia — 张树声"
+        "sourceLabel": "Wikipedia (zh) — 張樹聲"
       },
       {
         "name": "周馥 · Zhou Fu",
@@ -2174,12 +2165,12 @@
       },
       {
         "name": "严复 · Yan Fu",
-        "originDe": "Yan Fu war Gelehrter und Übersetzer aus Fuzhou.",
-        "originEn": "Yan Fu was a scholar and translator from Fuzhou.",
-        "aboutDe": "Bildungsprestige und Marineakademie banden ihn an die Stadt. Fuzhou ehrt den Namen. Einfluss war intellektuell und institutionell.",
-        "aboutEn": "Educational prestige and the naval academy tied him to the city. Fuzhou honours the name. Influence was intellectual and institutional.",
+        "originDe": "Yan Fu (1854–1921), geboren in Fuzhou; Absolvent der Marineakademie des Fuzhou-Arsenals; Übersetzer westlicher Werke wie Huxleys „Evolution and Ethics“ ins Chinesische.",
+        "originEn": "Yan Fu (1854–1921), born in Fuzhou; graduate of the Foochow Arsenal Academy; translator of Western works such as Huxley’s Evolution and Ethics into Chinese.",
+        "aboutDe": "Yan Fu (8. Januar 1854–27. Oktober 1921) wurde in Fuzhou in eine Gelehrtenfamilie geboren, die mit chinesischer Medizin handelte. Nach dem Tod seines Vaters trat er 1867 in die Marineakademie des Fuzhou-Arsenals ein, wo er Englisch, Mathematik, Physik und Navigation lernte, und schloss 1871 mit Auszeichnung ab. 1877–1879 studierte er am Royal Naval College in Greenwich; später unterrichtete er an der Marineakademie in Fuzhou und an der Beiyang-Marineoffiziersschule in Tianjin. Berühmt wurde er durch seine Übersetzungen, darunter Huxleys „Evolution and Ethics“, Adam Smiths „Wohlstand der Nationen“ und Mills „On Liberty“; 1921 starb er in seiner Heimatstadt Fuzhou.",
+        "aboutEn": "Yan Fu (8 January 1854 – 27 October 1921) was born in Fuzhou into a scholar-gentry family in the Chinese medicine trade. After his father’s death he entered the Foochow Arsenal Academy in 1867, studying English, mathematics, physics and navigation, and graduated with high honours in 1871. He studied at the Royal Naval College, Greenwich, in 1877–1879, and later taught at the Foochow Arsenal Academy and at the Beiyang Naval Officers’ School in Tianjin. He became famous for his translations, including Huxley’s Evolution and Ethics, Adam Smith’s The Wealth of Nations and Mill’s On Liberty; he died in his home city of Fuzhou in 1921.",
         "source": "https://en.wikipedia.org/wiki/Yan_Fu",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Yan_Fu"
+        "sourceLabel": "Wikipedia — Yan Fu"
       },
       {
         "name": "陈宝琛 · Chen Baochen",
@@ -2192,12 +2183,12 @@
       },
       {
         "name": "萨镇冰 · Sa Zhenbing",
-        "originDe": "Sa Zhenbing war Admiral aus Fuzhou.",
-        "originEn": "Sa Zhenbing was an admiral from Fuzhou.",
-        "aboutDe": "Sa Zhenbing war Admiral und Marine minister der späten Qing und frühen Republik und stammte aus Fuzhou. Marinekarriere und Fujian-Elite banden den Namen an die Stadt. Fuzhou war sein familiärer und politischer Bezug.",
-        "aboutEn": "Sa Zhenbing was a late-Qing and early-Republic admiral and navy minister and came from Fuzhou. Naval career and Fujian elite status tied the name to the city. Fuzhou was his family and political reference.",
+        "originDe": "Sa Zhenbing (1859–1952), geboren in Fuzhou; Admiral der späten Qing und frühen Republik, Marineminister der Qing und Marineminister der Republik.",
+        "originEn": "Sa Zhenbing (1859–1952), born in Fuzhou; admiral of the late Qing and early Republic, Qing navy minister and Republican navy minister.",
+        "aboutDe": "Sa Zhenbing (30. März 1859–10. April 1952) wurde in Fuzhou geboren; auf Empfehlung von Shen Baozhen trat er 1869 als jüngster Schüler in die Marineakademie des Fuzhou-Arsenals ein und schloss 1872 als Jahrgangsbester ab. 1877–1880 gehörte er zur ersten Gruppe von Absolventen, die am Royal Naval College in Greenwich studierten. In der Seeschlacht von Weihaiwei 1895 übernahm er als einziger noch lebender Kapitän die förmliche Kapitulation; später wurde er Marineminister der Qing und Marineminister der Republik und lebte unter vier Regierungen. Er starb 1952 im Alter von 94 Jahren in seiner Heimatstadt Fuzhou.",
+        "aboutEn": "Sa Zhenbing (30 March 1859 – 10 April 1952) was born in Fuzhou; recommended by Shen Baozhen, he entered the Fuzhou Naval Academy in 1869 as its youngest student and graduated top of his class in 1872. In 1877–1880 he was among the first group of academy alumni sent to study at the Royal Naval College, Greenwich. At the Battle of Weihaiwei in 1895 he was the only captain still alive and was given the task of formally surrendering; he later served as navy minister of the Qing and of the Republic and lived under four governments. He died in his hometown of Fuzhou in 1952, aged 94.",
         "source": "https://en.wikipedia.org/wiki/Sa_Zhenbing",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Sa_Zhenbing"
+        "sourceLabel": "Wikipedia — Sa Zhenbing; Wikipedia (zh) — 薩鎮冰"
       }
     ],
     "vocab": [
@@ -2353,15 +2344,6 @@
         "aboutEn": "As provincial chairman he controlled administration and security. Nanchang was his seat. The name stands for named capital power.",
         "source": "https://en.wikipedia.org/wiki/Xiong_Shihui",
         "sourceLabel": "https://en.wikipedia.org/wiki/Xiong_Shihui"
-      },
-      {
-        "name": "文廷式 · Wen Tingshi",
-        "originDe": "Wen Tingshi war ein spätqingzeitlicher Gelehrtenbeamter aus Jiangxi mit Nanchang-Provinzbezug.",
-        "originEn": "Wen Tingshi was a late-Qing scholar-official from Jiangxi with Nanchang provincial ties.",
-        "aboutDe": "Bildungs- und Amtselite banden den Namen an die Provinzhauptstadt. Einfluss lief über Prüfungen und Ämter. Nanchang ist der administrative Bezug.",
-        "aboutEn": "Educational and office elite tied the name to the provincial capital. Influence ran through exams and offices. Nanchang is the administrative link.",
-        "source": "https://en.wikipedia.org/wiki/Wen_Tingshi",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Wen_Tingshi"
       },
       {
         "name": "蔡公时 · Cai Gongshi",
@@ -2528,22 +2510,13 @@
         "sourceLabel": "https://en.wikipedia.org/wiki/Pan_Fu"
       },
       {
-        "name": "苗海南 · Miao Hainan / Miao family industry",
-        "originDe": "Miao Hainan war ein bekannter industrieller Unternehmer Shandong mit Wirkungsraum um Jinan.",
-        "originEn": "Miao Hainan was a known Shandong industrial entrepreneur with a theatre of activity around Jinan.",
-        "aboutDe": "Miao Hainan und die Miao-Familie bauten in Shandong republikanische Industrieunternehmen auf; Fabrik- und Handelskapital band den Namen an die Provinz. Jinan als Provinzhauptstadt war politischer und wirtschaftlicher Bezug.",
-        "aboutEn": "Miao Hainan and the Miao family built Republican-era industrial firms in Shandong; factory and trade capital tied the name to the province. Jinan as provincial capital was the political and economic reference.",
-        "source": "https://en.wikipedia.org/wiki/Jinan",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Jinan"
-      },
-      {
         "name": "孟洛川 · Meng Luochuan",
-        "originDe": "Meng Luochuan führte die Rui-Fu-Xiang-Kaufmannsdynastie mit Shandong-/Jinan-Bezug.",
-        "originEn": "Meng Luochuan led the Rui Fu Xiang merchant dynasty with Shandong/Jinan ties.",
-        "aboutDe": "Warenhausvermögen trug Ruhm. Shandong-Handel band den Namen an Jinan.",
-        "aboutEn": "Department-store wealth fed fame. Shandong trade tied the name to Jinan.",
-        "source": "https://en.wikipedia.org/wiki/Ruifuxiang",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Ruifuxiang"
+        "originDe": "Meng Jisheng (1851–1939), genannt Meng Luochuan, aus Zhangqiu; Leiter des Handelshauses der Meng-Familie von Jiu Jun; verlegte 1896 den Hauptsitz der Firma Quanxiang nach Jinan.",
+        "originEn": "Meng Jisheng (1851–1939), known as Meng Luochuan, of Zhangqiu; head of the Meng family’s Jiu Jun business house; moved the headquarters of its Quanxiang firm to Jinan in 1896.",
+        "aboutDe": "Meng Jisheng (1851–1939), bekannt unter seinem Großjährigkeitsnamen Luochuan, war der vierte Sohn des Großkaufmanns Meng Chuanshan aus Zhangqiu in Shandong. Nach dem frühen Tod des Vaters übernahm er schon jung die Leitung des Familienzweigs Jinshutang, der unter ihm die anderen Zweige des Familienunternehmens aufkaufte. 1896 verlegte er den Hauptsitz des Handelshauses Quanxiang von Zhoucun in die Guyi-Straße in Jinan, wo es mit dem Seiden- und Tuchgeschäft Ruifuxiang verbunden war, während Zhoucun zur Filiale wurde. 1910 machte er Quanxiang zu einem reinen Teehandelshaus mit Ankaufstellen und Teefabriken in Fujian, Anhui und Zhejiang und Filialen unter anderem in Beijing, Tianjin, Yantai und Qingdao.",
+        "aboutEn": "Meng Jisheng (1851–1939), known by his courtesy name Luochuan, was the fourth son of the merchant Meng Chuanshan of Zhangqiu, Shandong. After his father’s early death he took charge of the family branch Jinshutang while still young, and under him it absorbed the other branches of the family business. In 1896 he moved the headquarters of the Quanxiang trading house from Zhoucun to Guyi Street in Jinan, linked with the Ruifuxiang silk and cloth store, while Zhoucun became a branch. In 1910 he turned Quanxiang into a specialist tea firm, with tea-buying stations and processing factories in Fujian, Anhui and Zhejiang and branches in Beijing, Tianjin, Yantai and Qingdao.",
+        "source": "https://zh.wikipedia.org/wiki/%E5%AD%9F%E7%B9%BC%E7%AC%99",
+        "sourceLabel": "Wikipedia (zh) — 孟继笙 (Meng Luochuan)"
       }
     ],
     "vocab": [
@@ -2848,12 +2821,12 @@
     "powerful": [
       {
         "name": "刘歆生 · Liu Xinsheng",
-        "originDe": "Wuhan/Hankou; Grundstücks- und Kaikönig.",
-        "originEn": "Wuhan/Hankou; land and wharf magnate.",
-        "aboutDe": "Liu Xinsheng (auch Liu Xinsheng) wurde durch Kai- und Bodenspekulation in Hankou als „König der Hankou-Parzellen“ bekannt; die Drei-Städte-Hafenwirtschaft Wuhans war sein Geschäftsfeld. Immobilienkapital band den Namen an die Stadt. Wuhan bleibt der Bezug.",
-        "aboutEn": "Liu Xinsheng became known through wharf and land speculation in Hankou as “King of Hankou lots”; Wuhan’s three-town port economy was his field. Property capital tied the name to the city. Wuhan remains the reference.",
+        "originDe": "Liu Xinsheng (1857–1941) aus Hanyang; Komprador und Grundstücksmagnat, „König der Hankou-Grundstücke“; Hauptfinanzier des Zhanggong-Deichs.",
+        "originEn": "Liu Xinsheng (1857–1941) of Hanyang; comprador and land magnate, the “King of Hankou lots”; main financier of the Zhanggong Dyke.",
+        "aboutDe": "Liu Xinsheng (3. Februar 1857–2. Februar 1941) aus einer armen Bauernfamilie in Hanyang betrieb in Hankou zunächst eine Molkerei und wurde dann Komprador der französischen Firma Racine sowie der Banque de l’Indochine. Er kaufte billig große sumpfige Flächen am Stadtrand von Hankou, zusammen etwa 60 Quadratkilometer, rund ein Viertel des damals entwickelbaren Landes, was ihm den Beinamen „König der Hankou-Grundstücke“ einbrachte. Als Zhang Zhidong 1904 den Bau des Zhanggong-Deichs gegen die Überschwemmungen plante, spendete Liu 500 000 der benötigten 800 000 Tael Silber; nach der Fertigstellung 1905 stieg der Wert seines Landes stark, und er erhielt den Rang eines Daotai. Er gründete eine Aufschüttungsfirma und beteiligte sich am Bau der Jianghan-Straße, an der Anlage des Zhongshan-Parks und einer Pferderennbahn sowie an mehreren Wohnvierteln (Lifen); 1907 wurde er erster stellvertretender Vorsitzender der Handelskammer von Hankou.",
+        "aboutEn": "Liu Xinsheng (3 February 1857 – 2 February 1941), from a poor farming family in Hanyang, first ran a dairy in Hankou and then became comprador for the French firm Racine and for the Banque de l’Indochine. He cheaply bought large stretches of marshy land on the edge of Hankou, about 60 square kilometres in all and roughly a quarter of the land then available for development, which earned him the nickname “King of Hankou lots”. When Zhang Zhidong planned the Zhanggong Dyke against flooding in 1904, Liu donated 500,000 of the 800,000 taels of silver needed; after it was completed in 1905 his land rose sharply in value and he was awarded the rank of daotai. He set up a land-filling company and took part in building Jianghan Road, developing Zhongshan Park and a racecourse, and building several lane-house neighbourhoods (lifen); in 1907 he was elected the first vice-chairman of the Hankou chamber of commerce.",
         "source": "https://zh.wikipedia.org/wiki/%E5%88%98%E6%AD%87%E7%94%9F",
-        "sourceLabel": "Wikipedia — 刘歆生"
+        "sourceLabel": "Wikipedia (zh) — 刘歆生"
       },
       {
         "name": "宋炜臣 · Song Weichen",
@@ -2884,12 +2857,12 @@
       },
       {
         "name": "周苍柏 · Zhou Cangbai",
-        "originDe": "Zhou Cangbai war ein Bankier und Unternehmer in Hankou/Wuhan.",
-        "originEn": "Zhou Cangbai was a banker and entrepreneur in Hankou/Wuhan.",
-        "aboutDe": "Finanzkapital der Republikzeit band den Namen an die Stadt. Banken und Industrie überschnitten sich. Er gehört zu Wuhans namentlicher Wirtschaftselite.",
-        "aboutEn": "Republican-era finance capital tied the name to the city. Banks and industry overlapped. He belongs to Wuhan’s named business elite.",
-        "source": "https://en.wikipedia.org/wiki/Wuhan",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Wuhan"
+        "originDe": "Zhou Cangbai (1888–1970) aus Wuchang; Bankier und Unternehmer, Leiter der Hankou-Filiale der Shanghai Commercial and Savings Bank und Generaldirektor der Hubei-Provinzbank.",
+        "originEn": "Zhou Cangbai (1888–1970) of Wuchang; banker and entrepreneur, manager of the Hankou branch of the Shanghai Commercial and Savings Bank and general manager of the Hubei Provincial Bank.",
+        "aboutDe": "Zhou Cangbai (1888–1970) stammte aus einer Wuchanger Familie, deren Vorfahren eine Gießerei betrieben hatten, aus der die Maschinenfabrik Zhou Hengshun in Hanyang hervorging; sein Vater eröffnete 1902 ein Handelshaus in Hankou. Zhou studierte in den USA und schloss 1917 das Bankfach an der New York University ab. Nach der Rückkehr leitete er die Hankou-Filiale der Shanghai Commercial and Savings Bank und war Generaldirektor der Hubei-Provinzbank sowie Vorsitzender von Industriebetrieben in Chongqing und Hanzhong. 1929 legte er am Westufer des Ostsees (Donghu) den Garten Haiguang Nongpu an, aus dem später das Donghu-Landschaftsgebiet hervorging; nach 1949 war er unter anderem Mitglied des Finanz- und Wirtschaftsausschusses des Staatsverwaltungsrats.",
+        "aboutEn": "Zhou Cangbai (1888–1970) came from a Wuchang family whose ancestors ran a foundry that later became the Zhou Hengshun machinery works in Hanyang; his father opened a trading firm in Hankou in 1902. Zhou studied in the United States and graduated in banking from New York University in 1917. After returning he managed the Hankou branch of the Shanghai Commercial and Savings Bank and served as general manager of the Hubei Provincial Bank and as chairman of industrial firms in Chongqing and Hanzhong. In 1929 he laid out the Haiguang Nongpu garden on the west shore of East Lake (Donghu), which later grew into the Donghu scenic area; after 1949 he was, among other posts, a member of the Government Administration Council’s finance and economics committee.",
+        "source": "https://zh.wikipedia.org/wiki/%E5%91%A8%E8%8B%8D%E6%9F%8F",
+        "sourceLabel": "Wikipedia (zh) — 周苍柏"
       }
     ],
     "vocab": [
@@ -3370,12 +3343,12 @@
       },
       {
         "name": "王石 · Wang Shi (Vanke)",
-        "originDe": "Shenzhen; Vanke und SEZ-Immobilienkapital.",
-        "originEn": "Shenzhen; Vanke and SEZ property capital.",
-        "aboutDe": "Wang Shi gründete und führte lange China Vanke, einen der größten Immobilienkonzerne, der in der Sonderwirtschaftszone Shenzhen aufstieg. Konzernsitz und frühe Projekte banden den Namen an die Stadt. Shenzhen bleibt der Bezug dieser Unternehmerlinie.",
-        "aboutEn": "Wang Shi founded and long led China Vanke, one of the largest property firms that rose in Shenzhen’s Special Economic Zone. Headquarters and early projects tied the name to the city. Shenzhen remains the reference of this business line.",
+        "originDe": "Wang Shi (* 1951); Gründer von China Vanke in Shenzhen (1984), Vorstandsvorsitzender bis 2017.",
+        "originEn": "Wang Shi (b. 1951); founder of China Vanke in Shenzhen (1984), chairman until 2017.",
+        "aboutDe": "Wang Shi (* 1951), geboren in Liuzhou, arbeitete Anfang der 1980er Jahre in Shenzhen als Vermittler im Futtermittel- und Importgeschäft und sammelte so sein erstes Kapital. 1984 gründete er das Shenzhen Modern Science and Education Instruments Exhibition Center, den Vorläufer von Vanke, und wurde dessen General Manager. Nach der Umwandlung in eine Aktiengesellschaft 1988 war er Vorstandsvorsitzender und General Manager, von 1999 bis 2017 Vorstandsvorsitzender und danach Ehrenvorsitzender. 2011 nannte ihn Fortune unter den „Fifteen Business Leaders Who’ve Changed China“.",
+        "aboutEn": "Wang Shi (born 1951), born in Liuzhou, worked in Shenzhen in the early 1980s as an intermediary in the animal-feed and import trade and built up his first capital that way. In 1984 he founded the Shenzhen Modern Science and Education Instruments Exhibition Center, the predecessor of Vanke, and became its general manager. After Vanke’s shareholding reform in 1988 he served as chairman and general manager, from 1999 to 2017 as chairman, and afterwards as honorary chairman. In 2011 Fortune named him one of “Fifteen Business Leaders Who’ve Changed China”.",
         "source": "https://en.wikipedia.org/wiki/Wang_Shi_(entrepreneur)",
-        "sourceLabel": "Wikipedia — Wang Shi"
+        "sourceLabel": "Wikipedia — Wang Shi (entrepreneur); Wikipedia (zh) — 王石"
       },
       {
         "name": "马化腾 · Ma Huateng",
@@ -3541,12 +3514,12 @@
       },
       {
         "name": "谭浩明 · Tan Haoming",
-        "originDe": "Tan Haoming war Guangxi-Militärfigur mit Nanning-Bezug.",
-        "originEn": "Tan Haoming was a Guangxi military figure with Nanning ties.",
-        "aboutDe": "Clique-Macht band ihn an die Hauptstadt. Nanning war Wirkungsort.",
-        "aboutEn": "Clique power tied him to the capital. Nanning was the stage.",
-        "source": "https://en.wikipedia.org/wiki/Nanning",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Nanning"
+        "originDe": "Tan Haoming (1871–1925) aus Longzhou; Schwager Lu Rongtings, Kommandeur der Guangxi-Patrouillentruppen in Nanning (1911); Militärgouverneur von Guangxi 1917–1921.",
+        "originEn": "Tan Haoming (1871–1925) of Longzhou; brother-in-law of Lu Rongting and commander of the Guangxi patrol troops stationed in Nanning (1911); military governor of Guangxi 1917–1921.",
+        "aboutDe": "Tan Haoming (3. Juli 1871–17. April 1925) aus Longzhou stammte aus einer Familie, die Landwirtschaft und Flusstransport betrieb; Lu Rongting heiratete seine ältere Schwester. Als Lu 1911 Guangxi-Militärkommandant wurde, erhielt Tan das Kommando über die Patrouillentruppen der Provinz und war in Nanning stationiert; nach Gründung der Republik wurde er Kommandeur der 2. Division der Guangxi-Armee. 1916 folgte er Lu im Krieg gegen Yuan Shikai und befehligte die 5. Armee des Nationale Schutzheeres; am 10. April 1917 wurde er amtierender Militärgouverneur von Guangxi. Im Schutzkrieg der Verfassung führte er als Oberbefehlshaber der verbündeten Liangguang-Truppen seine Armee nach Hunan und wurde im November 1917 Militärgouverneur von Hunan; nach der Niederlage gegen Wu Peifu kehrte er im November 1918 nach Guangxi zurück. Am 19. Juli 1921 floh er zusammen mit Lu Rongting aus Nanning.",
+        "aboutEn": "Tan Haoming (3 July 1871 – 17 April 1925), from Longzhou, came from a family in farming and river transport; Lu Rongting married his elder sister. When Lu became provincial military commander of Guangxi in 1911, Tan was made commander of the province’s patrol battalions and was stationed in Nanning; after the Republic was founded he became commander of the 2nd Division of the Guangxi army. In 1916 he followed Lu in the war against Yuan Shikai and commanded the 5th Army of the National Protection Army; on 10 April 1917 he became acting military governor of Guangxi. In the Constitutional Protection War he led the allied Liangguang forces into Hunan and in November 1917 was made military governor of Hunan; after defeat by Wu Peifu he returned to Guangxi in November 1918. On 19 July 1921 he fled Nanning together with Lu Rongting.",
+        "source": "https://zh.wikipedia.org/wiki/%E8%B0%AD%E6%B5%A9%E6%98%8E",
+        "sourceLabel": "Wikipedia (zh) — 譚浩明"
       },
       {
         "name": "李宗仁 · Li Zongren",
@@ -3559,21 +3532,21 @@
       },
       {
         "name": "白崇禧 · Bai Chongxi",
-        "originDe": "Bai Chongxi war New-Guangxi-Führer mit Nanning-Bezug.",
-        "originEn": "Bai Chongxi was New Guangxi leader with Nanning ties.",
-        "aboutDe": "Militärmacht band den Namen an Guangxi. Nanning war Hauptstadtbühne.",
-        "aboutEn": "Military power tied the name to Guangxi. Nanning was the capital stage.",
+        "originDe": "Bai Chongxi (1893–1966) aus Guilin; General der Neuen Guangxi-Clique, neben Li Zongren deren Kernfigur; erster Verteidigungsminister der Republik China.",
+        "originEn": "Bai Chongxi (1893–1966) of Guilin; general of the New Guangxi clique and, with Li Zongren, one of its core leaders; first minister of national defence of the Republic of China.",
+        "aboutDe": "Bai Chongxi (18. März 1893–2. Dezember 1966) aus Guilin, ein Hui-Muslim, besuchte die von Cai E geleitete Guangxi-Kadettenschule, wo er mit Li Zongren und Huang Shaohong zusammentraf. 1923 wurde er Stabschef der Guangxi-Armee gegen die alten Machthaber; zusammen mit Li Zongren vertrieb er die alten Militärmachthaber aus Guangxi und baute die Neue Guangxi-Clique auf. Im Nordfeldzug war er stellvertretender Generalstabschef der Nationalrevolutionären Armee und Frontbefehlshaber der Ostroute; später war er stellvertretender Oberbefehlshaber der 4. Heeresgruppe. Von Mitte der 1920er Jahre bis 1949 beherrschten Bai und Li Zongren Guangxi mit eigenen Truppen und großer Autonomie; im Krieg gegen Japan befehligten sie gemeinsam Guangxi-Truppen. Er war erster Verteidigungsminister der Republik China und starb 1966 in Taipeh.",
+        "aboutEn": "Bai Chongxi (18 March 1893 – 2 December 1966), a Hui Muslim from Guilin, attended the Guangxi military cadre school run by Cai E, where he met Li Zongren and Huang Shaohong. In 1923 he became chief of staff of the Guangxi forces fighting the old rulers; together with Li Zongren he drove the old militarists out of Guangxi and built up the New Guangxi clique. In the Northern Expedition he was deputy chief of staff of the National Revolutionary Army and front commander of the eastern route, and later deputy commander of the 4th Army Group. From the mid-1920s to 1949 Bai and Li Zongren ruled Guangxi with their own troops and considerable autonomy, and during the war against Japan they jointly commanded Guangxi’s armies. He was the first minister of national defence of the Republic of China and died in Taipei in 1966.",
         "source": "https://en.wikipedia.org/wiki/Bai_Chongxi",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Bai_Chongxi"
+        "sourceLabel": "Wikipedia — Bai Chongxi; Wikipedia (zh) — 白崇禧"
       },
       {
         "name": "黄绍竑 · Huang Shaohong",
-        "originDe": "Huang Shaohong war New-Guangxi-Figur mit Nanning-Bezug.",
-        "originEn": "Huang Shaohong was a New Guangxi figure with Nanning ties.",
-        "aboutDe": "Provinzpolitik band ihn an die Hauptstadt. Nanning war Wirkungsort.",
-        "aboutEn": "Provincial politics tied him to the capital. Nanning was the stage.",
+        "originDe": "Huang Shaohong (1895–1966) aus Rongxian, Guangxi; einer der drei Führer der Neuen Guangxi-Clique, ab 1926 Vorsitzender der Provinzregierung Guangxi; Gründer der Guangxi-Universität.",
+        "originEn": "Huang Shaohong (1895–1966) of Rong County, Guangxi; one of the three leaders of the New Guangxi clique and chair of the Guangxi provincial government from 1926; founder of Guangxi University.",
+        "aboutDe": "Huang Shaohong (1. Dezember 1895–31. August 1966) aus Rongxian in Guangxi stammte aus einer Familie mit mehreren Jinshi-Gelehrten, besuchte die Militärschule in Baoding und kehrte 1916 als Offizier nach Guangxi zurück. Nach der Einigung Guangxis durch die Neue Guangxi-Clique wurde er deren zweiter Mann nach Li Zongren und am 1. Juni 1926 Vorsitzender der Provinzregierung Guangxi. Er gehörte mit Li Zongren und Bai Chongxi zu den drei führenden Köpfen der Clique und gründete die Guangxi-Universität. Später war er dreimal Vorsitzender der Provinzregierung von Zhejiang sowie Innen- und Verkehrsminister; nach 1949 blieb er auf dem Festland und war Mitglied des Verwaltungsrats der Zentralen Volksregierung.",
+        "aboutEn": "Huang Shaohong (1 December 1895 – 31 August 1966), from Rong County in Guangxi, came from a family with several jinshi degree-holders, studied at the Baoding Military Academy and returned to the Guangxi army as an officer in 1916. After the New Guangxi clique unified the province he became its second-ranking leader after Li Zongren and on 1 June 1926 chair of the Guangxi provincial government. With Li Zongren and Bai Chongxi he was one of the clique’s three leading figures, and he founded Guangxi University. He later served three terms as chair of the Zhejiang provincial government and as interior and communications minister; after 1949 he stayed on the mainland and was a member of the Government Administration Council.",
         "source": "https://en.wikipedia.org/wiki/Huang_Shaohong",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Huang_Shaohong"
+        "sourceLabel": "Wikipedia — Huang Shaohong; Wikipedia (zh) — 黃紹竑"
       }
     ],
     "vocab": [
@@ -3723,12 +3696,12 @@
       },
       {
         "name": "冯白驹 · Feng Baiju",
-        "originDe": "Feng Baiju war Hainan-Revolutionsführer mit Haikou-Bezug.",
-        "originEn": "Feng Baiju was a Hainan revolutionary leader with Haikou ties.",
-        "aboutDe": "Inselpolitik band den Namen an die spätere Hauptstadt. Haikou blieb Zentrum.",
-        "aboutEn": "Island politics tied the name to the later capital. Haikou remained the centre.",
-        "source": "https://en.wikipedia.org/wiki/Feng_Baiju",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Feng_Baiju"
+        "originDe": "Feng Baiju (1903–1973) aus Qiongshan (heute Qiongshan-Bezirk von Haikou); Führer der kommunistischen Guerilla auf Hainan; nach 1950 Direktor des Verwaltungsamts Hainan.",
+        "originEn": "Feng Baiju (1903–1973) of Qiongshan (today the Qiongshan district of Haikou); leader of the communist guerrilla forces on Hainan; director of the Hainan Administrative Office after 1950.",
+        "aboutDe": "Feng Baiju (7. Juni 1903–19. Juli 1973) wurde im Dorf Changtai im heutigen Qiongshan-Bezirk von Haikou geboren und trat 1926 der Kommunistischen Partei bei; im September 1927 nahm er mit seinen Truppen am bewaffneten Aufstand auf Hainan teil. Während des Bürgerkriegs wurde er Sekretär des Sonderkomitees Qiongya; im Krieg gegen Japan befehligte er die unabhängige Kolonne Qiongya und im zweiten Bürgerkrieg die Qiongya-Kolonne der Volksbefreiungsarmee. Nach der Einnahme Hainans im Frühjahr 1950 war er erster Sekretär des Gebietskomitees Hainan und Direktor des Verwaltungsamts Hainan. In den Kampagnen gegen „Lokalismus“ und in der Kulturrevolution geriet er in politische Schwierigkeiten und wurde erst kurz vor seinem Tod 1973 rehabilitiert.",
+        "aboutEn": "Feng Baiju (7 June 1903 – 19 July 1973) was born in Changtai village in today’s Qiongshan district of Haikou and joined the Communist Party in 1926; in September 1927 he led his troops in the armed uprising on Hainan. During the civil war he was appointed secretary of the Qiongya special committee; in the war against Japan he commanded the Qiongya independent column, and in the second civil war the Qiongya column of the People’s Liberation Army. After Hainan was taken in spring 1950 he became first secretary of the Hainan regional party committee and director of the Hainan Administrative Office. He faced political trouble in the “anti-localism” campaigns and the Cultural Revolution and was rehabilitated only shortly before his death in 1973.",
+        "source": "https://zh.wikipedia.org/wiki/%E9%A6%AE%E7%99%BD%E9%A7%92",
+        "sourceLabel": "Wikipedia (zh) — 馮白駒; Wikipedia (en) — Feng Baiju"
       },
       {
         "name": "张云逸 · Zhang Yunyi",
@@ -3903,21 +3876,21 @@
       },
       {
         "name": "潘文华 · Pan Wenhua",
-        "originDe": "Pan Wenhua war Sichuan-Militärfigur mit Chongqing-Bezug.",
-        "originEn": "Pan Wenhua was a Sichuan military figure with Chongqing ties.",
-        "aboutDe": "Truppenkommando band ihn an die Stadt. Chongqing bleibt Wirkungsort.",
-        "aboutEn": "Troop command tied him to the city. Chongqing remains the stage.",
-        "source": "https://en.wikipedia.org/wiki/Chongqing",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Chongqing"
+        "originDe": "Pan Wenhua (1886–1950) aus Renshou, Sichuan; General der Sichuan-Armee, 1926 Leiter des Chongqing-Handelshafen-Amts, 1929–1935 erster Bürgermeister von Chongqing.",
+        "originEn": "Pan Wenhua (1886–1950) of Renshou, Sichuan; Sichuan army general, head of the Chongqing treaty-port administration in 1926, and first mayor of Chongqing 1929–1935.",
+        "aboutDe": "Pan Wenhua (1886–1950) aus Renshou in Sichuan schloss 1909 die beschleunigte Offiziersschule der Sichuan-Armee ab, wo Liu Xiang zu seinen Mitschülern gehörte, und zog mit der Armee nach Tibet. 1920 schloss er sich seinem Mitschüler Liu Xiang an und wurde Divisionskommandeur; im Juli 1926 übernahm er zusätzlich die Leitung des Amts für den Handelshafen Chongqing. 1929 wurde er erster Bürgermeister von Chongqing und blieb es bis Juli 1935. Nach Liu Xiangs Tod 1938 übernahm er dessen Gefolgschaft in Sichuan und wurde Oberbefehlshaber der 28. Heeresgruppe; im Dezember 1949 ging er mit Deng Xihou und Liu Wenhui zum kommunistischen Lager über.",
+        "aboutEn": "Pan Wenhua (1886–1950), from Renshou in Sichuan, graduated in 1909 from the Sichuan army’s accelerated officers’ school, where Liu Xiang was among his classmates, and went with the army to Tibet. In 1920 he joined his classmate Liu Xiang and became a division commander; in July 1926 he also took over as head of the office administering the Chongqing treaty port. In 1929 he became the first mayor of Chongqing and held the post until July 1935. After Liu Xiang’s death in 1938 he took over Liu’s following in Sichuan and became commander of the 28th Army Group; in December 1949 he went over to the Communists together with Deng Xihou and Liu Wenhui.",
+        "source": "https://zh.wikipedia.org/wiki/%E6%BD%98%E6%96%87%E8%8F%AF",
+        "sourceLabel": "Wikipedia (zh) — 潘文華; Wikipedia (en) — Pan Wenhua"
       },
       {
         "name": "贺国光 · He Guoguang",
-        "originDe": "He Guoguang war nationalistischer Beamter/Militär mit Chongqing-Kriegshauptstadt-Bezug.",
-        "originEn": "He Guoguang was a Nationalist official/military figure with Chongqing wartime-capital ties.",
-        "aboutDe": "Ämter in der Kriegshauptstadt bedeuteten Macht. Chongqing 1937–45 war Bühne.",
-        "aboutEn": "Offices in the wartime capital meant power. Chongqing 1937–45 was the stage.",
-        "source": "https://en.wikipedia.org/wiki/Chongqing",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Chongqing"
+        "originDe": "He Guoguang (1885–1969) aus Puqi, Hubei; General und Stabschef des Chongqing-Hauptquartiers der Militärkommission (1935); 1939 Bürgermeister von Chongqing.",
+        "originEn": "He Guoguang (1885–1969) of Puqi, Hubei; general and chief of staff of the Military Commission’s Chongqing headquarters (1935); mayor of Chongqing in 1939.",
+        "aboutDe": "He Guoguang (30. November 1885–21. April 1969) aus Puqi in Hubei besuchte die Militärschule in Sichuan und diente später unter Wu Peifu. Im Dezember 1934 kam er als Leiter des Generalstabs-Komitees des Generalissimus nach Sichuan; im Oktober 1935 wurde er Stabschef des Chongqing-Hauptquartiers und im März 1937 dessen stellvertretender Direktor. Im Januar 1939 wurde er amtierender Direktor des Chengdu-Hauptquartiers und im Mai 1939 zusätzlich Bürgermeister von Chongqing; im September 1939 wurde er Generalsekretär der Provinzregierung Sichuan und führte die Regierungsgeschäfte für den Provinzvorsitzenden Chiang Kai-shek. 1941 übernahm er das Kommando der Militärpolizei; nach dem Krieg war er stellvertretender Direktor des Chongqing-Hauptquartiers.",
+        "aboutEn": "He Guoguang (30 November 1885 – 21 April 1969), from Puqi in Hubei, attended military school in Sichuan and later served under Wu Peifu. In December 1934 he entered Sichuan as director of the Generalissimo’s staff corps; in October 1935 he became chief of staff of the Chongqing headquarters, and in March 1937 its deputy director. In January 1939 he became acting director of the Chengdu headquarters and in May 1939 concurrently mayor of Chongqing; in September 1939 he became secretary-general of the Sichuan provincial government, running provincial affairs for the chairman, Chiang Kai-shek. In 1941 he took command of the military police, and after the war he was deputy director of the Chongqing field headquarters.",
+        "source": "https://zh.wikipedia.org/wiki/%E8%B3%80%E5%9C%8B%E5%85%89",
+        "sourceLabel": "Wikipedia (zh) — 賀國光"
       }
     ],
     "vocab": [
@@ -4056,12 +4029,12 @@
       },
       {
         "name": "邓锡侯 · Deng Xihou",
-        "originDe": "Deng Xihou war ein Sichuan-Militärpolitiker mit Chengdu als Bühne.",
-        "originEn": "Deng Xihou was a Sichuan military-political figure with Chengdu as stage.",
-        "aboutDe": "Deng Xihou war Sichuan-Militärpolitiker; Chengdu war Bühne der Kriegsherrenkonkurrenz mit Liu Xiang und anderen. Militärmacht trug Provinzeinfluss. Der Name steht für die Sichuan-Clique um Chengdu.",
-        "aboutEn": "Deng Xihou was a Sichuan military politician; Chengdu was the stage of warlord rivalry with Liu Xiang and others. Military power carried provincial influence. The name stands for the Sichuan clique around Chengdu.",
-        "source": "https://en.wikipedia.org/wiki/Deng_Xihou",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Deng_Xihou"
+        "originDe": "Deng Xihou (1889–1964) aus Yingshan, Sichuan; Kriegsherr der Sichuan-Armee, besetzte 1923 Chengdu; 1924 Provinzgouverneur von Sichuan; 1947–1948 erneut Gouverneur.",
+        "originEn": "Deng Xihou (1889–1964) of Yingshan, Sichuan; Sichuan army warlord who occupied Chengdu in 1923; civil governor of Sichuan in 1924; governor again 1947–1948.",
+        "aboutDe": "Deng Xihou (24. Mai 1889–30. März 1964) aus Yingshan in Sichuan trat 1906 in die Militär-Grundschule in Chengdu ein und diente später unter Liu Cunhou. Im Februar 1923 begann er einen Krieg gegen Xiong Kewu und Liu Chengxun, verbündete sich mit Yang Sen und besetzte im April 1923 Chengdu. Im Mai 1924 ernannte ihn die Pekinger Regierung zum Provinzgouverneur (Shengzhang) von Sichuan. In den Sichuan-Kriegen stand seine Macht an dritter Stelle hinter Liu Xiang und Liu Wenhui; seine Truppen kontrollierten die Münzstätte von Sichuan in Chengdu, was ihm eine stabile wirtschaftliche Basis verschaffte. 1947–1948 war er erneut Gouverneur von Sichuan; am 9.–11. Dezember 1949 ging er mit Liu Wenhui und Pan Wenhua zur Volksbefreiungsarmee über und starb 1964 in Chengdu.",
+        "aboutEn": "Deng Xihou (24 May 1889 – 30 March 1964), from Yingshan in Sichuan, entered the military primary school in Chengdu in 1906 and later served under Liu Cunhou. In February 1923 he went to war against Xiong Kewu and Liu Chengxun, allied with Yang Sen, and occupied Chengdu in April 1923. In May 1924 the Beijing government appointed him civil governor (shengzhang) of Sichuan. In the Sichuan wars his power ranked third behind Liu Xiang and Liu Wenhui, and his troops controlled the Sichuan mint in Chengdu, which gave him a stable economic base. He was again governor of Sichuan in 1947–1948; in December 1949 he went over to the Communists with Liu Wenhui and Pan Wenhua, and he died in Chengdu in 1964.",
+        "source": "https://zh.wikipedia.org/wiki/%E9%84%A7%E9%8C%AB%E4%BE%AF",
+        "sourceLabel": "Wikipedia (zh) — 鄧錫侯; Wikipedia (en) — Deng Xihou"
       },
       {
         "name": "杨森 · Yang Sen",
@@ -4256,12 +4229,12 @@
       },
       {
         "name": "谷正伦 · Gu Zhenglun",
-        "originDe": "Gu Zhenglun war ein nationalistischer Sicherheits- und Provinzführer mit Guiyang-Bezug.",
-        "originEn": "Gu Zhenglun was a Nationalist security and provincial leader with Guiyang ties.",
-        "aboutDe": "Amtsmacht in Guizhou band ihn an die Hauptstadt. Der Name erscheint in der Republikgeschichte. Guiyang war Wirkungsort.",
-        "aboutEn": "Office power in Guizhou tied him to the capital. The name appears in Republican history. Guiyang was the stage.",
-        "source": "https://en.wikipedia.org/wiki/Gu_Zhenglun",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Gu_Zhenglun"
+        "originDe": "Gu Zhenglun (1890–1953) aus Anshun, Guizhou; Kommandeur der Militärpolizei, „Vater der Militärpolizei der Republik China“; 1948 Gouverneur von Guizhou.",
+        "originEn": "Gu Zhenglun (1890–1953) of Anshun, Guizhou; commander of the military police, called the “father of the Republic of China military police”; governor of Guizhou in 1948.",
+        "aboutDe": "Gu Zhenglun (1890–1953) aus Anshun in Guizhou studierte an der japanischen Militärakademie Artillerie und diente danach in der Guizhou-Armee; 1928 wurde er Kommandeur der Militärpolizei und später als deren „Vater“ bezeichnet. 1932 war er amtierender Bürgermeister von Nanjing. 1940 wurde er Gouverneur von Gansu, wo er Landwirtschaft und Viehzucht förderte und den Bau der Eisenbahn Tianshui–Lanzhou vorantrieb. Im Mai 1948 kehrte er als Gouverneur von Guizhou zurück; im November 1949, als die Volksbefreiungsarmee auf Guiyang vorrückte, flog er über Kunming nach Hongkong und weiter nach Taiwan.",
+        "aboutEn": "Gu Zhenglun (1890–1953), from Anshun in Guizhou, studied artillery at the Japanese military academy and then served in the Guizhou army; in 1928 he became commander of the military police and was later called its “father”. In 1932 he was acting mayor of Nanjing. In 1940 he became governor of Gansu, where he promoted farming and livestock and pushed construction of the Tianshui–Lanzhou railway. In May 1948 he returned as governor of Guizhou; in November 1949, as the People’s Liberation Army closed on Guiyang, he flew via Kunming to Hong Kong and on to Taiwan.",
+        "source": "https://zh.wikipedia.org/wiki/%E8%B0%B7%E6%AD%A3%E4%BC%A6",
+        "sourceLabel": "Wikipedia (zh) — 谷正伦; Wikipedia (en) — Ku Cheng-lun"
       }
     ],
     "vocab": [
@@ -4411,12 +4384,12 @@
       },
       {
         "name": "唐继尧 · Tang Jiyao",
-        "originDe": "Tang Jiyao herrschte früher über Yunnan von Kunming aus.",
-        "originEn": "Tang Jiyao earlier ruled Yunnan from Kunming.",
-        "aboutDe": "Kriegsherrenmacht der 1910er/20er band ihn an die Stadt. Kunming war Zentrum.",
-        "aboutEn": "Warlord power of the 1910s/20s tied him to the city. Kunming was the centre.",
+        "originDe": "Tang Jiyao (1883–1927) aus Huize, Yunnan; Gründer der Yunnan-Armee, ab 1913 Militärgouverneur von Yunnan mit Sitz in Kunming; rief 1915 den Krieg zum Schutz der Republik aus.",
+        "originEn": "Tang Jiyao (1883–1927) of Huize, Yunnan; founder and leader of the Yunnan army, military governor of Yunnan based in Kunming from 1913; launched the National Protection War in 1915.",
+        "aboutDe": "Tang Jiyao (14. August 1883–23. Mai 1927) aus Huize in Yunnan studierte an der japanischen Heeresoffiziersschule und war nach seiner Rückkehr 1909 Ausbilder an der Militärakademie in Kunming. Im Oktober 1913 folgte er Cai E als Militärgouverneur von Yunnan; 1915 erklärte er Yunnan für unabhängig und begann den Krieg zum Schutz der Republik gegen Yuan Shikais Kaiserpläne. 1921 musste er vor Gu Pinzhen aus Kunming fliehen, kehrte aber am 24. März 1922 zurück und übernahm wieder die Macht in Yunnan. 1923 gründete er die Donglu-Universität, den Vorläufer der heutigen Yunnan-Universität; 1927 wurde er durch einen Putsch seiner Untergebenen Long Yun und Hu Ruoyu gestürzt und starb im Mai 1927 in Kunming.",
+        "aboutEn": "Tang Jiyao (14 August 1883 – 23 May 1927), from Huize in Yunnan, studied at the Imperial Japanese Army Academy and after returning in 1909 taught at the military academy in Kunming. In October 1913 he succeeded Cai E as military governor of Yunnan; in 1915 he declared Yunnan independent and launched the National Protection War against Yuan Shikai’s plans to restore the monarchy. In 1921 he had to flee Kunming before Gu Pinzhen, but returned on 24 March 1922 and regained power in Yunnan. In 1923 he founded Donglu University, the predecessor of today’s Yunnan University; in 1927 a coup by his subordinates Long Yun and Hu Ruoyu ousted him, and he died in Kunming in May 1927.",
         "source": "https://en.wikipedia.org/wiki/Tang_Jiyao",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Tang_Jiyao"
+        "sourceLabel": "Wikipedia — Tang Jiyao; Wikipedia (zh) — 唐繼堯"
       },
       {
         "name": "缪云台 · Miao Yuntai",
@@ -4584,30 +4557,30 @@
       },
       {
         "name": "桑颇 · Sampho",
-        "originDe": "Die Sampho waren eine dokumentierte tibetische Adelsfamilie mit Lhasa-Bezug.",
-        "originEn": "The Sampho were a documented Tibetan noble family with Lhasa ties.",
-        "aboutDe": "Adelsämter im Kashag-System banden sie an die Hauptstadt. Landrechte stützten Vermögen. Lhasa war ihr politischer Ort.",
-        "aboutEn": "Noble offices in the Kashag system tied them to the capital. Land rights supported wealth. Lhasa was their political place.",
-        "source": "https://en.wikipedia.org/wiki/Lhasa",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Lhasa"
+        "originDe": "Adelsfamilie Sampho (Samdrup Podrang), Familie des 7. Dalai Lama; ihr Begründer Sönam Dargye wurde 1729 zum Herzog (Fuguo gong) erhoben.",
+        "originEn": "Sampho (Samdrup Podrang) noble family, the family of the 7th Dalai Lama; its founder Sönam Dargye was made a duke (fuguo gong) in 1729.",
+        "aboutDe": "Die Familie Sampho, vollständig Samdrup Podrang, ist die Familie (Yabshi), aus der der 7. Dalai Lama stammte. Ihr Begründer war dessen Vater Sönam Dargye, den der Yongzheng-Kaiser 1729 zum Herzog (Fuguo gong) erhob; die Familie baute nahe Sangri den Palast Samdrup Podrang, nach dem sie benannt ist. Die Erben der Familie erhielten weiter den Titel eines Herzogs oder Taiji; Sönam Dargyes Sohn Kunga Danzin erbte 1744 den Herzogstitel und wurde 1763 Kalön, Minister des Kashag. Der letzte Träger des Taiji-Titels war Sampho Tsewang Rigzin (1905–1973), geboren in Lhasa, der 1957–1959 Kalön war und später stellvertretender Kommandeur des Militärbezirks Tibet wurde.",
+        "aboutEn": "The Sampho family, fully Samdrup Podrang, is the yabshi family into which the 7th Dalai Lama was born. Its founder was his father Sönam Dargye, whom the Yongzheng Emperor made a duke (fuguo gong) in 1729; the family built the Samdrup Podrang palace near Sangri, from which it took its name. The family’s heirs continued to receive the title of duke or taiji; Sönam Dargye’s son Kunga Danzin inherited the dukedom in 1744 and became a kalön, a Kashag minister, in 1763. The last holder of the taiji title was Sampho Tsewang Rigzin (1905–1973), a native of Lhasa, who was a kalön from 1957 to 1959 and later deputy commander of the Tibet Military District.",
+        "source": "https://zh.wikipedia.org/wiki/%E6%A1%91%E9%A2%87%E5%AE%B6%E6%97%8F",
+        "sourceLabel": "Wikipedia (zh) — 桑颇家族; Wikipedia (en) — Sampho Tsewang Rigzin"
       },
       {
         "name": "擦绒 · Tsarong",
-        "originDe": "Tsarong war eine einflussreiche Lhasa Adels- und Militärfamilie des frühen 20. Jahrhunderts.",
-        "originEn": "Tsarong was an influential Lhasa noble and military family of the early twentieth century.",
-        "aboutDe": "Modernisierungs- und Militärrollen banden den Namen an Lhasa. Vermögen und Ämter überschnitten sich. Die Familie ist in der Tibetgeschichte namentlich belegt.",
-        "aboutEn": "Modernising and military roles tied the name to Lhasa. Wealth and offices overlapped. The family is documented by name in Tibetan history.",
+        "originDe": "Adelsfamilie Tsarong; Tsarong Wangchuk Gyalpo, Kalön ab 1903, und sein Schwiegersohn Tsarong Dasang Dramdul (1888–1959), Oberbefehlshaber der tibetischen Armee.",
+        "originEn": "Tsarong noble family; Tsarong Wangchuk Gyalpo, kalön from 1903, and his son-in-law Tsarong Dasang Dramdul (1888–1959), commander-in-chief of the Tibetan army.",
+        "aboutDe": "Die Familie Tsarong war eine tibetische Adelsfamilie, deren Gut bei Sakya in Tsang lag. Tsarong Wangchuk Gyalpo (1866–1912) war zunächst Dapön und ab 1903 Kalön; 1912 wurde er zusammen mit seinem ältesten Sohn getötet. Sein Schwiegersohn Tsarong Dasang Dramdul (1888–1959), geboren in einer Bauernfamilie in Phenpo nördlich von Lhasa, war ein enger Vertrauter des 13. Dalai Lama, wurde Oberbefehlshaber der tibetischen Armee und Kalön und galt als führender Modernisierer Tibets. 1925 verlor er den Oberbefehl und wurde aus dem Kashag entfernt; 1947 leitete er die tibetische Handelsmission, die Tibets Währung stärken sollte. Nach dem Aufstand vom März 1959 in Lhasa nahm ihn die Volksbefreiungsarmee gefangen; er starb kurz darauf im Gefängnis.",
+        "aboutEn": "The Tsarong were a Tibetan noble family whose estate lay near Sakya in Tsang. Tsarong Wangchuk Gyalpo (1866–1912) was first a dapön and from 1903 a kalön; in 1912 he was killed together with his eldest son. His son-in-law Tsarong Dasang Dramdul (1888–1959), born into a peasant family in Phenpo north of Lhasa, was a close aide of the 13th Dalai Lama, became commander-in-chief of the Tibetan army and a kalön, and was regarded as a leading moderniser of Tibet. In 1925 he lost the commander-in-chief title and was removed from the Kashag; in 1947 he led the Tibetan trade mission that sought to strengthen Tibet’s currency. After the March 1959 uprising in Lhasa he was captured by the People’s Liberation Army and died in prison shortly afterwards.",
         "source": "https://en.wikipedia.org/wiki/Tsarong",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Tsarong"
+        "sourceLabel": "Wikipedia — Tsarong; Wikipedia (zh) — 擦绒家族"
       },
       {
         "name": "朗顿 · Langdun",
-        "originDe": "Langdun war eine tibetische Adelsfamilie mit hohen Ämtern in Lhasa.",
-        "originEn": "Langdun was a Tibetan noble family with high offices in Lhasa.",
-        "aboutDe": "Langdun (Langdon) war ein einflussreicher tibetischer Aristokrat und Kalön in Lhasa in der ersten Hälfte des 20. Jahrhunderts. Adels- und Regierungsämter banden den Namen an die Hauptstadt.",
-        "aboutEn": "Langdun (Langdon) was an influential Tibetan aristocrat and kalön in Lhasa in the first half of the twentieth century. Noble and government offices tied the name to the capital. The name belongs to Lhasa’s documented Republican-era elite.",
-        "source": "https://en.wikipedia.org/wiki/Lhasa",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Lhasa"
+        "originDe": "Adelsfamilie Langdun, Familie des 13. Dalai Lama; Langdün Kunga Wangchuk (1907–1985) war 1926–1939 Silon (leitender Minister) der tibetischen Regierung.",
+        "originEn": "Langdun noble family, the family of the 13th Dalai Lama; Langdün Künga Wangchuk (1907–1985) was silön (chief minister) of the Tibetan government 1926–1939.",
+        "aboutDe": "Die Familie Langdun ist die Familie (Yabshi), aus der der 13. Dalai Lama stammte; ihr Name geht auf das Gut Langdün zurück. Ihr Begründer war der Vater des 13. Dalai Lama, Kunga Rinchen, ein Bauer aus dem Dorf Langdun, dem der Guangxu-Kaiser 1879 den Herzogsrang verlieh; von seinen fünf Söhnen war der vierte der Dalai Lama Thubten Gyatso. Sein ältester Sohn Döndrub Dorje erhielt 1888 den Herzogsrang und floh 1904 zusammen mit dem Dalai Lama aus Lhasa. Langdün Kunga Wangchuk (1907–1985) war von 1926 bis 1939 Silon, leitender Minister der Kashag-Regierung; nach 1951 wurde er unter anderem Vizevorsitzender des Volksrats des Autonomen Gebiets Tibet.",
+        "aboutEn": "The Langdun family is the yabshi family into which the 13th Dalai Lama was born; its name comes from the Langdün estate. Its founder was the 13th Dalai Lama’s father Kunga Rinchen, a farmer from Langdun village, whom the Guangxu Emperor granted ducal rank in 1879; of his five sons, the fourth was the Dalai Lama Thubten Gyatso. His eldest son Döndrub Dorje received ducal rank in 1888 and in 1904 fled Lhasa together with the Dalai Lama. Langdün Künga Wangchuk (1907–1985) served from 1926 to 1939 as silön, chief minister of the Kashag government, and after 1951 became, among other posts, vice-chairman of the Tibet Autonomous Region people’s council.",
+        "source": "https://zh.wikipedia.org/wiki/%E6%9C%97%E9%A1%BF%E5%AE%B6%E6%97%8F",
+        "sourceLabel": "Wikipedia (zh) — 朗顿家族"
       }
     ],
     "vocab": [
@@ -4918,22 +4891,13 @@
         "aboutEn": "Xiang Army systems and self-strengthening enterprises left named traces. Lanzhou’s capital function inherits his administrative legacy. Empty “Northwest elite” labels are not used as padding."
       },
       {
-        "name": "彭英甲 · Peng Yingjia",
-        "originDe": "Peng Yingjia war spätqingzeitlicher Beamter mit Lanzhou-/Gansu-Bezug.",
-        "originEn": "Peng Yingjia was a late-Qing official with Lanzhou/Gansu ties.",
-        "aboutDe": "Amtsmacht band ihn an die Provinzhauptstadt. Lanzhou war Wirkungsort.",
-        "aboutEn": "Office power tied him to the provincial capital. Lanzhou was the stage.",
-        "source": "https://en.wikipedia.org/wiki/Lanzhou",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Lanzhou"
-      },
-      {
         "name": "邓宝珊 · Deng Baoshan",
-        "originDe": "Deng Baoshan war Militär-/Politikfigur mit Lanzhou-Bezug.",
-        "originEn": "Deng Baoshan was a military/political figure with Lanzhou ties.",
-        "aboutDe": "Republikzeit-Macht band ihn an die Hauptstadt Gansus. Lanzhou war Bühne.",
-        "aboutEn": "Republican-era power tied him to Gansu’s capital. Lanzhou was the stage.",
-        "source": "https://en.wikipedia.org/wiki/Deng_Baoshan",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Deng_Baoshan"
+        "originDe": "Deng Baoshan (1894–1968) aus Tianshui, Gansu; General der Nordwest-Armee; 1932 Leiter der Gansu-Dienststelle des Befriedungsamts Xi’an, später amtierender Provinzvorsitzender; nach 1949 erster Provinzgouverneur von Gansu mit Sitz in Lanzhou.",
+        "originEn": "Deng Baoshan (1894–1968) of Tianshui, Gansu; Northwest Army general; from 1932 head of the Gansu office of the Xi’an Pacification Headquarters, later acting provincial chairman; after 1949 first governor of Gansu, seated in Lanzhou.",
+        "aboutDe": "Deng Baoshan (1894–1968), geboren in Tianshui in Gansu, verlor mit 13 Jahren beide Eltern und ging nach Lanzhou, wo er etwa anderthalb Jahre Lehrling in einer Wasserpfeifen-Werkstatt war, bevor er sich dort der Armee anschloss. 1932 wurde er Leiter der Gansu-Dienststelle des Befriedungsamts Xi’an und später amtierender Vorsitzender der Provinzregierung Gansu. 1948 vermittelte er als bevollmächtigter Vertreter Fu Zuoyis die kampflose Übergabe Beipings. Nach 1949 war er Vorsitzender der Volksregierung und bis 1967 erster Provinzgouverneur von Gansu; sein Wohn- und Amtssitz, der Deng-Garten (Dengyuan) im Bezirk Chengguan von Lanzhou, wurde 1933 erworben und 2012 restauriert.",
+        "aboutEn": "Deng Baoshan (1894–1968), born in Tianshui, Gansu, lost both parents at 13 and went to Lanzhou, where he worked for about a year and a half as an apprentice in a water-pipe tobacco workshop before enlisting in the army there. In 1932 he became head of the Gansu office of the Xi’an Pacification Headquarters and later acting chairman of the Gansu provincial government. In 1948, as Fu Zuoyi’s plenipotentiary, he helped negotiate the peaceful handover of Beiping. After 1949 he chaired the Gansu people’s government and was the province’s first governor until 1967; his residence and office, Deng Garden (Dengyuan) in Lanzhou’s Chengguan district, was bought in 1933 and restored in 2012.",
+        "source": "https://zh.wikipedia.org/wiki/%E9%84%A7%E5%AF%B6%E7%8F%8A",
+        "sourceLabel": "Wikipedia (zh) — 鄧寶珊"
       },
       {
         "name": "马福祥 · Ma Fuxiang",
@@ -4946,12 +4910,12 @@
       },
       {
         "name": "刘尔炘 · Liu Erxin",
-        "originDe": "Liu Erxin war Gelehrter und öffentlicher Förderer in Lanzhou.",
-        "originEn": "Liu Erxin was a scholar and public patron in Lanzhou.",
-        "aboutDe": "Er gründete Schulen und prägte die Bildungselite der Gansu-Hauptstadt in der späten Qing- und frühen Republikzeit. Stiftungen und öffentliche Bauten banden den Namen an Lanzhou. Der Name steht für Bildungsprestige neben Beamten- und Militärfiguren.",
-        "aboutEn": "He founded schools and shaped the education elite of the Gansu capital in the late Qing and early Republic. Endowments and public buildings tied the name to Lanzhou. The name stands for educational prestige beside official and military figures.",
-        "source": "https://en.wikipedia.org/wiki/Lanzhou",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Lanzhou"
+        "originDe": "Liu Erxin (1864–1931) aus Lanzhou; Hanlin-Gelehrter, Lehrer an der Wuquan-Akademie und langjähriger Hauptlehrer der Gansu-Hochschule; nach 1911 Vizepräsident der provisorischen Provinzversammlung Gansu.",
+        "originEn": "Liu Erxin (1864–1931) of Lanzhou; Hanlin scholar, teacher at the Wuquan Academy and long-time head instructor of the Gansu Higher School; vice-president of the Gansu provisional assembly after 1911.",
+        "aboutDe": "Liu Erxin (1864–1931) aus Lanzhou bestand 1885 die Provinzprüfung und 1889 die Palastprüfung als Jinshi und wurde zum Hanlin-Bachelor ernannt; 1892 erhielt er das Amt eines Hanlin-Kompilators. Drei Jahre später gab er das Amt auf, kehrte nach Lanzhou zurück und lehrte an der Wuquan-Akademie; nach Gründung der Gansu-Hochschule, des Vorläufers der heutigen Lanzhou-Mittelschule Nr. 1, war er dort viele Jahre Hauptlehrer. Nach der Revolution von 1911 war er Vizepräsident der provisorischen Provinzversammlung von Gansu, 1928 Mitglied eines Hilfskomitees für Henan, Shaanxi und Gansu. Die private Zhiguo-Mittelschule, auf dem Gelände des alten Konfuziustempels der Präfektur Lanzhou gegründet und Vorläufer der heutigen Lanzhou-Mittelschule Nr. 2, wurde in der Republikzeit zu seinem Andenken benannt.",
+        "aboutEn": "Liu Erxin (1864–1931), a native of Lanzhou, passed the provincial examination in 1885 and the palace examination as jinshi in 1889, becoming a Hanlin bachelor; in 1892 he was appointed a Hanlin compiler. Three years later he resigned, returned to Lanzhou and taught at the Wuquan Academy; after the Gansu Higher School, forerunner of today’s Lanzhou No. 1 Middle School, was founded, he served as its head instructor for many years. After the 1911 Revolution he was vice-president of the Gansu provisional provincial assembly, and in 1928 a member of a relief committee for Henan, Shaanxi and Gansu. The private Zhiguo Middle School, founded on the site of the old Lanzhou prefectural Confucian temple and forerunner of today’s Lanzhou No. 2 Middle School, was named in his memory during the Republican era.",
+        "source": "https://zh.wikipedia.org/wiki/%E5%8A%89%E7%88%BE%E7%82%98",
+        "sourceLabel": "Wikipedia (zh) — 刘尔炘"
       }
     ],
     "vocab": [
@@ -5289,15 +5253,6 @@
         "aboutEn": "Qing military power in the Northwest shaped the region. Yinchuan as later capital inherits the spatial link. The name is historically attested.",
         "source": "https://en.wikipedia.org/wiki/Dong_Fuxiang",
         "sourceLabel": "https://en.wikipedia.org/wiki/Dong_Fuxiang"
-      },
-      {
-        "name": "刘华堂 · Liu Huatang",
-        "originDe": "Liu Huatang erscheint in der frühen republikanischen Geschichte Ningxias um Yinchuan.",
-        "originEn": "Liu Huatang appears in early Republican Ningxia history around Yinchuan.",
-        "aboutDe": "Liu Huatang erscheint in der frühen republikanischen Ningxia-Geschichte um Yinchuan als namentliche Militär-/Amtsfigur. Provinzkonflikte und Verwaltung banden den Namen an die Hauptstadt. Yinchuan war Bühne dieser Elite.",
-        "aboutEn": "Liu Huatang appears in early Republican Ningxia history around Yinchuan as a named military/office figure. Provincial conflicts and administration tied the name to the capital. Yinchuan was the stage of that elite.",
-        "source": "https://en.wikipedia.org/wiki/Yinchuan",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Yinchuan"
       }
     ],
     "vocab": [
@@ -5438,12 +5393,12 @@
       },
       {
         "name": "盛世才 · Sheng Shicai",
-        "originDe": "Sheng Shicai herrschte über Xinjiang mit Zentrum Dihua/Ürümqi.",
-        "originEn": "Sheng Shicai ruled Xinjiang with centre at Dihua/Ürümqi.",
-        "aboutDe": "Lange Militärherrschaft band seinen Namen an die Hauptstadt. Polizei und Wirtschaftskontrolle stützten die Macht. Ürümqi war die Bühne.",
-        "aboutEn": "Long military rule tied his name to the capital. Police and economic control propped power. Ürümqi was the stage.",
-        "source": "https://en.wikipedia.org/wiki/Sheng_Shicai",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Sheng_Shicai"
+        "originDe": "Sheng Shicai (1892–1970) aus Kaiyuan, Liaoning; 1933–1944 Militär- und Regierungschef Xinjiangs, „König von Xinjiang“; provisorischer Duban und Vorsitzender der Provinzregierung.",
+        "originEn": "Sheng Shicai (1892–1970) of Kaiyuan, Liaoning; military and political head of Xinjiang 1933–1944, the “King of Xinjiang”; provisional duban and provincial government chairman.",
+        "aboutDe": "Sheng Shicai (8. Januar 1892–13. Juli 1970) aus Kaiyuan in Liaoning diente zunächst in der Fengtian-Armee, trat dann in den Dienst des Xinjiang-Machthabers Jin Shuren und stieg durch militärische Erfolge auf. Als 1933 ein Putsch Jin Shuren vertrieb, nutzte Sheng die Lage und übernahm die Macht; er war provisorischer Duban (Militärgouverneur) und Vorsitzender der Provinzregierung von Xinjiang und herrschte von 1933 bis 1944 als Militär- und Regierungschef, weshalb er „König von Xinjiang“ genannt wurde. Xinjiang erklärte unter ihm zwar nicht die Unabhängigkeit, entzog sich aber der Kontrolle der Zentralregierung und hisste statt der Nationalflagge eine eigene Flagge mit sechs Sternen. 1943 trat er der Kuomintang bei; am 11. September 1944 verließ er Xinjiang, um in Chongqing das Amt des Landwirtschaftsministers anzutreten, womit seine elfeinhalbjährige Herrschaft endete.",
+        "aboutEn": "Sheng Shicai (8 January 1892 – 13 July 1970), from Kaiyuan in Liaoning, first served in the Fengtian army, then joined the service of the Xinjiang ruler Jin Shuren and rose through military successes. When a coup drove Jin Shuren out in 1933, Sheng seized the opportunity and took power; he served as provisional duban (military governor) and chairman of the Xinjiang provincial government and ruled as military and political head from 1933 to 1944, which earned him the name “King of Xinjiang”. Under him Xinjiang did not declare independence but escaped the central government’s control and flew its own six-star flag instead of the national flag. In 1943 he joined the Kuomintang; on 11 September 1944 he left Xinjiang to take up the post of agriculture minister in Chongqing, ending eleven and a half years of rule.",
+        "source": "https://zh.wikipedia.org/wiki/%E7%9B%9B%E4%B8%96%E6%89%8D",
+        "sourceLabel": "Wikipedia (zh) — 盛世才"
       },
       {
         "name": "包尔汉 · Burhan Shahidi",
@@ -5465,12 +5420,12 @@
       },
       {
         "name": "袁大化 · Yuan Dahua",
-        "originDe": "Yuan Dahua war Qing-Beamter und Xinjiang-Gouverneur mit Ürümqi-Sitz.",
-        "originEn": "Yuan Dahua was a Qing official and Xinjiang governor based in Ürümqi.",
-        "aboutDe": "Als Gouverneur führte er die Provinzverwaltung in Ürümqi in der späten Qing-Zeit. Amtsmacht band den Namen an die Hauptstadt.",
-        "aboutEn": "As governor he led provincial administration in Ürümqi in the late Qing. Office power tied the name to the capital.",
-        "source": "https://en.wikipedia.org/wiki/%C3%9Cr%C3%BCmqi",
-        "sourceLabel": "https://en.wikipedia.org/wiki/%C3%9Cr%C3%BCmqi"
+        "originDe": "Yuan Dahua (1851–1935) aus Guoyang, Anhui; letzter Gouverneur (Xunfu) von Gansu-Xinjiang in der Qing-Zeit, Amtssitz Dihua (Ürümqi).",
+        "originEn": "Yuan Dahua (1851–1935) of Guoyang, Anhui; last Qing governor (xunfu) of Gansu-Xinjiang, seated at Dihua (Ürümqi).",
+        "aboutDe": "Yuan Dahua (1851–1935) aus Guoyang in Anhui wuchs in armen Verhältnissen auf, bestand die Prüfung zum Xiucai und diente später unter anderem bei der Erschließung der Goldminen von Mohe, deren Leitung er 1890 übernahm. Danach war er unter anderem Shandong-Provinzrichter, Finanzkommissar von Henan und 1908 Gouverneur von Shandong. Im Oktober 1910 wurde er zum Gouverneur von Gansu-Xinjiang ernannt; am 11. Juni 1911 traf er am Amtssitz Dihua (heute Ürümqi) ein. Nach dem Wuchang-Aufstand verstärkte er die Verteidigung Xinjiangs; einen Aufstand von Revolutionären um Liu Xianjun in Dihua schlug er nieder, doch im November 1911 erhoben sich Feng Temin und Yang Zuanxu in Ili und töteten den Ili-General Zhi Rui.",
+        "aboutEn": "Yuan Dahua (1851–1935), from Guoyang in Anhui, grew up poor, passed the xiucai examination and later served, among other posts, in developing the Mohe gold mines, whose management he took over in 1890. He went on to serve as provincial judge of Shandong, financial commissioner of Henan and, in 1908, governor of Shandong. In October 1910 he was appointed governor of Gansu-Xinjiang, and on 11 June 1911 he arrived at the seat of office, Dihua (today Ürümqi). After the Wuchang uprising he strengthened Xinjiang’s defences; he put down a rising by revolutionaries around Liu Xianjun in Dihua, but in November 1911 Feng Temin and Yang Zuanxu rose in Ili and killed the Ili general Zhirui.",
+        "source": "https://zh.wikipedia.org/wiki/%E8%A2%81%E5%A4%A7%E5%8C%96",
+        "sourceLabel": "Wikipedia (zh) — 袁大化"
       }
     ],
     "vocab": [
@@ -5785,12 +5740,12 @@
       },
       {
         "name": "包玉刚 · Yue-Kong Pao",
-        "originDe": "Hongkong; World-Wide Shipping und Pao-Familie.",
-        "originEn": "Hong Kong; World-Wide Shipping and the Pao family.",
-        "aboutDe": "Yue-Kong Pao (1918–1991) baute World-Wide Shipping zu einer der größten Privatflotten der Welt auf und zählte zu Hongkongs „Schiffskönigen“. Familienkapital und Reederei banden den Namen an den Hafen. Hongkong bleibt der Sitz.",
-        "aboutEn": "Yue-Kong Pao (1918–1991) built World-Wide Shipping into one of the world’s largest private fleets and ranked among Hong Kong’s “shipping kings”. Family capital and the line tied the name to the port. Hong Kong remains the seat.",
-        "source": "https://en.wikipedia.org/wiki/Yue-Kong_Pao",
-        "sourceLabel": "Wikipedia — Yue-Kong Pao"
+        "originDe": "Sir Yue-kong Pao (Bao Yugang, 1918–1991) aus Ningbo; zog 1949 nach Hongkong, gründete die World-Wide-Shipping-Gruppe; 1977 „Welt-Schiffskönig“, 1980 Übernahme von Wharf; in den 1970er/80er Jahren reichster Mann Hongkongs.",
+        "originEn": "Sir Yue-kong Pao (1918–1991) of Ningbo; moved to Hong Kong in 1949 and founded the World-Wide Shipping group; “world’s shipping king” in 1977, took over Wharf in 1980; Hong Kong’s richest man in the 1970s–80s.",
+        "aboutDe": "Yue-kong Pao (16. November 1918–23. September 1991) aus Ningbo in Zhejiang war 1945 Manager und stellvertretender Generaldirektor der Shanghaier Stadtbank und zog im Frühjahr 1949 mit seiner Familie nach Hongkong. Dort betrieb er Im- und Export mit China und gründete die Reederei World-Wide Shipping; als Ägypten den Suezkanal verstaatlichte und die Frachtkosten stiegen, kaufte er weitere Schiffe. 1965 erschloss er den Öltransport und schloss Verträge mit Shell, Exxon und BP; 1977 war seine Gruppe mit 13,77 Millionen Tonnen Tragfähigkeit der größte private Reeder der Welt. 1980 übernahm er die Kowloon Wharf and Godown Company (Wharf) und wurde als erster Chinese Direktor der Hongkong and Shanghai Banking Corporation sowie Vizevorsitzender von Standard Chartered; im März 1980 gründete er mit chinesischen Ministerien das erste Joint Venture nach Beginn der Reformpolitik.",
+        "aboutEn": "Yue-kong Pao (16 November 1918 – 23 September 1991), from Ningbo in Zhejiang, was manager and deputy general manager of the Shanghai City Bank in 1945 and moved to Hong Kong with his family in spring 1949. There he traded imports and exports with China and founded the World-Wide Shipping company; when Egypt took back the Suez Canal and freight costs rose, he bought more ships. In 1965 he moved into oil transport and won contracts with Shell, Exxon and BP, and by 1977 his group, with 13.77 million deadweight tons, made him the world’s shipping king. In 1980 he took over Kowloon Wharf and Godown (Wharf) and became the first Chinese director of the Hongkong and Shanghai Banking Corporation and vice-chairman of Standard Chartered; in March 1980 he set up with Chinese ministries the first joint venture after the start of the reform policy.",
+        "source": "https://zh.wikipedia.org/wiki/%E5%8C%85%E7%8E%89%E5%89%9B",
+        "sourceLabel": "Wikipedia (zh) — 包玉剛"
       },
       {
         "name": "何东 · Hotung / Ho Tung",
@@ -5971,15 +5926,6 @@
         "aboutEn": "Office power concentrated in the SAR. The family name is publicly known.",
         "source": "https://en.wikipedia.org/wiki/Fernando_Chui",
         "sourceLabel": "https://en.wikipedia.org/wiki/Fernando_Chui"
-      },
-      {
-        "name": "傅德荫 · Fu Tak-iong",
-        "originDe": "Fu Tak-iong war früher Glücksspiel- und Unternehmername in Macao.",
-        "originEn": "Fu Tak-iong was an earlier gaming and business name in Macao.",
-        "aboutDe": "Konzessionen der Mid-century-Zeit sind dokumentiert. Spiel- und Unternehmensvermögen banden den Namen an Macao. Er gehört zu den Vorläufern späterer Casino-Dynastien.",
-        "aboutEn": "Mid-century concessions are documented. Gaming and business wealth tied the name to Macao. He belongs among precursors of later casino dynasties.",
-        "source": "https://en.wikipedia.org/wiki/History_of_Macau",
-        "sourceLabel": "https://en.wikipedia.org/wiki/History_of_Macau"
       }
     ],
     "vocab": [

@@ -1860,12 +1860,12 @@
       },
       {
         "name": "Aymerich",
-        "originDe": "Aymerich war ein sardisches Adelsgeschlecht mit Cagliari-Bezug.",
-        "originEn": "Aymerich was a Sardinian noble house with Cagliari ties.",
-        "aboutDe": "Die Aymerich waren ein führendes Adelsgeschlecht Cagliaris und Sardiniens; Festungs- und Stadtbesitz machten den Namen sichtbar. Spanische und piemontesische Herrschaftszeiten banden sie an die Hauptstadt.",
-        "aboutEn": "The Aymerich were a leading noble house of Cagliari and Sardinia; fortress and urban holdings made the name visible. Spanish and Piedmontese rule periods tied them to the capital.",
-        "source": "https://en.wikipedia.org/wiki/Cagliari",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Cagliari"
+        "originDe": "Aymerich (Aymerich di Laconi), sardisches Adelsgeschlecht katalanischer Herkunft, im 14. Jahrhundert nach Sardinien gekommen; Marchesi di Laconi; Palazzo Aymerich in Cagliari.",
+        "originEn": "Aymerich (Aymerich di Laconi), Sardinian noble house of Catalan origin that came to Sardinia in the 14th century; marquises of Laconi; Palazzo Aymerich in Cagliari.",
+        "aboutDe": "Die Familie Aymerich, auch Aymerich di Laconi, kam im 14. Jahrhundert aus Katalonien nach Sardinien; aus ihr gingen Gouverneure, Vizekönige, Bischöfe und Senatoren hervor. 1535 erlaubte Kaiser Karl V. Don Pietro, den doppelköpfigen Reichsadler zu führen. Ignazio Aymerich y Ripoll, 10. Marchese di Laconi, war Grande von Spanien und Erste Stimme des Stamento militare, des Adelsstands im sardischen Parlament. Ignazio Aymerich di Laconi (Cagliari 1808–Cagliari 1881), Marchese und Bürgermeister von Laconi sowie Gemeinde- und Provinzrat von Cagliari, wurde 1848 zum Senator des Königreichs Sardinien ernannt. Der Palazzo Aymerich in Cagliari, im 19. Jahrhundert von Gaetano Cima umgebaut, erstreckte sich über zwei Häuserblocks zwischen der Via dei Genovesi und der Via Lamarmora und wurde 1943 bombardiert.",
+        "aboutEn": "The Aymerich family, also Aymerich di Laconi, came from Catalonia to Sardinia in the 14th century and produced governors, viceroys, bishops and senators. In 1535 Emperor Charles V allowed Don Pietro to bear the double-headed imperial eagle. Ignazio Aymerich y Ripoll, 10th Marquis of Laconi, was a Grandee of Spain and First Voice of the Stamento militare, the noble estate in the Sardinian parliament. Ignazio Aymerich di Laconi (Cagliari 1808 – Cagliari 1881), marquis and mayor of Laconi and a municipal and provincial councillor of Cagliari, was appointed a senator of the Kingdom of Sardinia in 1848. Palazzo Aymerich in Cagliari, remodelled in the 19th century by Gaetano Cima, stretched across two blocks between Via dei Genovesi and Via Lamarmora and was bombed in 1943.",
+        "source": "https://it.wikipedia.org/wiki/Aymerich_(famiglia)",
+        "sourceLabel": "Wikipedia (it) — Aymerich (famiglia); Ignazio Aymerich di Laconi"
       },
       {
         "name": "Sanjust",
@@ -2033,12 +2033,12 @@
       },
       {
         "name": "Scaramangà",
-        "originDe": "Scaramangà war eine griechisch-triestinische Kaufmannsfamilie.",
-        "originEn": "Scaramangà was a Greek-Triestine merchant family.",
-        "aboutDe": "Levant-Handel trug das Vermögen in der Habsburgermetropole. Der Name erscheint in Triests Handelsgeschichte. Die Stadt war Wirkungsort.",
-        "aboutEn": "Levant trade built their fortune in the Habsburg port metropolis. The name appears in Trieste trade history. The city was the stage.",
-        "source": "https://en.wikipedia.org/wiki/Trieste",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Trieste"
+        "originDe": "Familie Scaramangà, griechische Kaufleute aus Chios, die nach Triest kamen; Giovanni Scaramangà di Altomonte, Präsident der Handelskammer und später des Lloyd Triestino; Museum in der Via Filzi 1.",
+        "originEn": "Scaramangà family, Greek merchants from Chios who settled in Trieste; Giovanni Scaramangà di Altomonte, president of the chamber of commerce and later of Lloyd Triestino; museum at Via Filzi 1.",
+        "aboutDe": "Die Scaramangà stammen von einer alten Adelsfamilie der Ägäisinsel Chios; sie kamen nach Triest, als sie während des griechischen Aufstands den Massakern der Osmanen entkamen, denen unter anderem der Urgroßvater von Giovanni Scaramangà zum Opfer fiel. Giovanni Scaramangà di Altomonte war Rat und später Präsident der Handelskammer und Industrie, während des Ersten Weltkriegs und danach vom italienischen Staat zum königlichen Kommissar der Kammer ernannt. Nach dem Krieg saß er in Vorständen von Banken, Versicherungen, Reedereien und Industrieunternehmen und stand nach dem Zweiten Weltkrieg dem Lloyd Triestino vor. Ab 1947 widmete er sich der Kultur; testamentarisch verfügte er die Gründung eines Museums in seiner Wohnung in einem Gebäude aus der zweiten Hälfte des 17. Jahrhunderts an der Piazza Sant’Antonio am Canal Grande (heute Via Filzi 1), das 1962 erstmals seine Sammlungen zeigte.",
+        "aboutEn": "The Scaramangà descend from an old noble family of the Aegean island of Chios; they came to Trieste after fleeing the Ottoman massacres during the Greek rising, in which Giovanni Scaramangà’s great-grandfather was among those killed. Giovanni Scaramangà di Altomonte was a councillor and later president of the chamber of commerce and industry, holding that office through the First World War and afterwards being appointed royal commissioner of the chamber by the Italian government. After the war he sat on boards of banks, insurers, shipping companies and industrial firms, and after the Second World War he chaired Lloyd Triestino. From 1947 he devoted himself to cultural work; by his will he founded a museum in his apartment in a late-seventeenth-century building on Piazza Sant’Antonio at the Canal Grande (today Via Filzi 1), which first showed his collections in 1962.",
+        "source": "https://www.discover-trieste.it/vivi/arte-e-cultura/musei/museo-fondazione-giovanni-scaramanga",
+        "sourceLabel": "Discover Trieste — Museo della Fondazione Giovanni Scaramangà di Altomonte"
       },
       {
         "name": "Sartorio",
@@ -3062,12 +3062,12 @@
       },
       {
         "name": "Mazzarotta",
-        "originDe": "Mazzarotta erscheint unter den dokumentierten Campobasso Familiennamen.",
-        "originEn": "Mazzarotta appears among documented Campobasso family names.",
-        "aboutDe": "Provinzhauptstadt-Bürgertum band Namen an die Stadt. Lokalquellen sind belegt. Campobasso ist Bezug.",
-        "aboutEn": "Provincial-capital burghers tied names to the city. Local sources are documented.",
-        "source": "https://en.wikipedia.org/wiki/Campobasso",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Campobasso"
+        "originDe": "Adelsfamilie Mazzarotta neapolitanischer Herkunft; seit dem 18. Jahrhundert im Palazzo Mazzarotta in der Altstadt von Campobasso ansässig.",
+        "originEn": "Noble Mazzarotta family of Neapolitan origin; resident from the 18th century in Palazzo Mazzarotta in the old town of Campobasso.",
+        "aboutDe": "Die Mazzarotta waren eine Adelsfamilie neapolitanischer Herkunft, die im 18. Jahrhundert den Palazzo Mazzarotta im historischen Zentrum von Campobasso zu ihrem Wohnsitz machte. Das Gebäude, an dem Via Chiarizia, Via Pennino und die Salita San Bartolomeo zusammentreffen, war im 16. Jahrhundert Sitz einer religiösen Bruderschaft gewesen. Unter den Bourbonen diente der Palast als Sitz der Intendenza; von 1825 bis 1970 beherbergte er das Staatsarchiv, 1916–1931 auch das Museum und die Provinzbibliothek. Heute sitzen dort die Denkmalbehörde für Molise und das Archäologische Nationalmuseum von Campobasso; über dem Museumseingang ist noch das Wappen der Familie Mazzarotta zu sehen.",
+        "aboutEn": "The Mazzarotta were a noble family of Neapolitan origin who in the 18th century made Palazzo Mazzarotta, in the historic centre of Campobasso, their residence. The building, where Via Chiarizia, Via Pennino and the Salita San Bartolomeo meet, had been the seat of a religious confraternity in the 16th century. Under the Bourbons the palace served as the seat of the Intendenza; from 1825 to 1970 it housed the State Archive, and from 1916 to 1931 also the museum and the provincial library. It now houses the heritage superintendency for Molise and the National Archaeological Museum of Campobasso; the Mazzarotta family coat of arms is still above the museum entrance.",
+        "source": "https://sabapmolise.cultura.gov.it/luoghi/sedi/palazzo-mazzarotta/",
+        "sourceLabel": "Soprintendenza Archeologia, Belle Arti e Paesaggio per il Molise — Palazzo Mazzarotta"
       },
       {
         "name": "Santoro",
@@ -3248,24 +3248,6 @@
         "originEn": "Bonito appears among Potenza/Basilicata noble names.",
         "aboutDe": "Die Bonito erscheinen in der Potenzaer Stadt- und Regionalelite. Bürgerliches Vermögen und Ämter trugen den Status in der Basilikata-Hauptstadt.",
         "aboutEn": "The Bonito appear in Potenza’s civic and regional elite. Burgher wealth and offices sustained their standing in the Basilicata capital.",
-        "source": "https://en.wikipedia.org/wiki/Potenza",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Potenza"
-      },
-      {
-        "name": "Salvatore",
-        "originDe": "Salvatore erscheint unter dokumentierten Potenza Familiennamen.",
-        "originEn": "Salvatore appears among documented Potenza family names.",
-        "aboutDe": "Stadtelite der Regionalhauptstadt nannte solche Häuser. Status war lokal.",
-        "aboutEn": "City elite of the regional capital named such houses. Status was local.",
-        "source": "https://en.wikipedia.org/wiki/Potenza",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Potenza"
-      },
-      {
-        "name": "Persiano",
-        "originDe": "Persiano erscheint in der Potenza Stadtgeschichte.",
-        "originEn": "Persiano appears in Potenza city history.",
-        "aboutDe": "Persiano erscheint in der Potenzaer Stadtgeschichte als namentliche Bürger-/Amtsfamilie. Vermögen und Ämter banden den Namen an die Basilikata-Hauptstadt.",
-        "aboutEn": "Persiano appears in Potenza city history as a named burgher/officeholding family. Wealth and offices tied the name to the Basilicata capital.",
         "source": "https://en.wikipedia.org/wiki/Potenza",
         "sourceLabel": "https://en.wikipedia.org/wiki/Potenza"
       }

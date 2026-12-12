@@ -667,12 +667,12 @@
       },
       {
         "name": "Verí",
-        "originDe": "Verí war eine Palma Patrizierfamilie.",
-        "originEn": "Verí was a Palma patrician family.",
-        "aboutDe": "Stadtelite Mallorcas bundelte Handel und Landrenten. Der Name erscheint in Palma. Status war lokal belegt.",
-        "aboutEn": "Majorca’s city elite pooled trade and land rents. The name appears in Palma. Status was locally documented.",
-        "source": "https://en.wikipedia.org/wiki/Palma_de_Mallorca",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Palma_de_Mallorca"
+        "originDe": "Casa de Veri, mallorquinisches Adelsgeschlecht, seit 1230 auf der Insel belegt; Tomás de Veri y Togores (1763–1838), geboren in Palma, Aufklärer und Militär.",
+        "originEn": "Casa de Veri, Majorcan noble house recorded on the island since 1230; Tomás de Veri y Togores (1763–1838), born in Palma, Enlightenment figure and soldier.",
+        "aboutDe": "Die Casa de Veri ist ein mallorquinisches Adelsgeschlecht, das schon im Jahrhundert der Eroberung auf die Insel kam; der Name ist dort seit 1230 belegt. Zu ihren bekanntesten Mitgliedern zählen Bartolomé de Veri, Großkanzler des Königreichs Aragón, dem Johann II. 1463 den Adelstitel für alle Nachkommen verlieh, und der Dichter Miquel de Verí. Tomás de Veri y Togores (Palma 1763–Palma 1838) studierte an der École des Ponts et Chaussées in Paris und übernahm nach seiner Rückkehr 1796 die Verwaltung des Familienbesitzes. Er war 1790–1798 und 1802–1808 Korrespondenzsekretär der aufgeklärten Sociedad Económica Mallorquina de Amigos del País und stand in enger Verbindung mit Jovellanos während dessen Haft auf Mallorca; 1808–1810 vertrat er Mallorca in der Junta Central Suprema.",
+        "aboutEn": "The Casa de Veri is a Majorcan noble house that came to the island in the century of the conquest; the name is recorded there from 1230. Its best-known members include Bartolomé de Veri, grand chancellor of the Crown of Aragon, whom John II granted nobility for all his descendants in 1463, and the poet Miquel de Verí. Tomás de Veri y Togores (Palma 1763 – Palma 1838) studied at the École des Ponts et Chaussées in Paris and after returning in 1796 took over management of the family estate. He was corresponding secretary of the Enlightenment society Sociedad Económica Mallorquina de Amigos del País in 1790–1798 and 1802–1808 and was close to Jovellanos during the latter’s captivity on Majorca; in 1808–1810 he represented Majorca on the Supreme Central Junta.",
+        "source": "https://es.wikipedia.org/wiki/Casa_de_Veri",
+        "sourceLabel": "Wikipedia (es) — Casa de Veri; Tomás de Veri y Togores"
       }
     ],
     "vocab": [
@@ -813,12 +813,12 @@
       },
       {
         "name": "Cairasco",
-        "originDe": "Cairasco de Figueroa steht für eine kanarische Gelehrten-/Einflussfamilie mit Las Palmas-Bezug.",
-        "originEn": "Cairasco de Figueroa stands for a Canarian scholarly/influence family with Las Palmas ties.",
-        "aboutDe": "Kulturelles Prestige band den Namen an die Stadt. Las Palmas ehrt ihn institutionell. Einfluss war öffentlich belegt.",
-        "aboutEn": "Cultural prestige tied the name to the city. Las Palmas honours him institutionally. Influence was publicly documented.",
-        "source": "https://en.wikipedia.org/wiki/Bartolom%C3%A9_Cairasco_de_Figueroa",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Bartolom%C3%A9_Cairasco_de_Figueroa"
+        "originDe": "Bartolomé Cairasco de Figueroa (1538–1610), geboren in Las Palmas; Dichter, Dramatiker und Musiker, Mitbegründer der kanarischen Literatur; Prior der Kathedrale von Canarias.",
+        "originEn": "Bartolomé Cairasco de Figueroa (1538–1610), born in Las Palmas; poet, playwright and musician, a founder of Canarian literature; prior of the Cathedral of Canarias.",
+        "aboutDe": "Bartolomé Cairasco de Figueroa (8. Oktober 1538–10. Oktober 1610) wurde in Las Palmas de Gran Canaria geboren und dort in der Kathedrale getauft; väterlicherseits stammte er von Italo-Nizzarden, mütterlicherseits von kanarischen Ureinwohnern ab. Mit nur 13 Jahren erhielt er ein Kanonikat an der Kathedrale von Canarias; später war er Sekretär des Domkapitels, Zeremonienmeister und schließlich Prior, ein Amt, von dem er 1605 zurücktrat. Er galt als Meister des Versmaßes mit Betonung auf der drittletzten Silbe (verso esdrújulo), wurde von Cervantes und Góngora bewundert und führte über zwanzig Jahre in seinem Haus einen humanistischen Gesprächskreis. 1595 beteiligte er sich an der Verteidigung Gran Canarias gegen Drake, 1599 verhandelte er beim Angriff des Niederländers Pieter van der Does, der Las Palmas verwüstete; er starb in seiner Heimatstadt.",
+        "aboutEn": "Bartolomé Cairasco de Figueroa (8 October 1538 – 10 October 1610) was born in Las Palmas de Gran Canaria and baptised in its cathedral; on his father’s side he descended from Italians of Nice and on his mother’s from indigenous Canarians. At only 13 he took up a canonry at the Cathedral of Canarias, later serving as chapter secretary, master of ceremonies and finally prior, retiring from that office in 1605. He was regarded as the foremost master of the verso esdrújulo, admired by Cervantes and Góngora, and for more than twenty years hosted a humanist literary circle in his house. In 1595 he helped defend Gran Canaria against Drake, and in 1599 he acted as negotiator during the attack by the Dutch corsair Pieter van der Does, who sacked Las Palmas; he died in his native city.",
+        "source": "https://es.wikipedia.org/wiki/Bartolom%C3%A9_Cairasco_de_Figueroa",
+        "sourceLabel": "Wikipedia (es) — Bartolomé Cairasco de Figueroa"
       },
       {
         "name": "Guanarteme",
@@ -831,12 +831,12 @@
       },
       {
         "name": "Miller",
-        "originDe": "Miller-Kaufleute erscheinen in der britisch-kanarischen Handelsgeschichte um Las Palmas.",
-        "originEn": "Miller merchants appear in British-Canarian trade history around Las Palmas.",
-        "aboutDe": "Atlantikhandel baute bürgerliches Vermögen auf. Der Name ist in der Hafenstadt belegt. Las Palmas war Wirkungsort.",
-        "aboutEn": "Atlantic trade built merchant wealth. Las Palmas was the stage.",
-        "source": "https://en.wikipedia.org/wiki/Las_Palmas",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Las_Palmas"
+        "originDe": "Thomas Miller (1805–1885) aus Schottland; kam 1824 nach Las Palmas und gründete 1854 Miller & Co. (Miller y Cía.), eine Schiffsagentur im Hafen.",
+        "originEn": "Thomas Miller (1805–1885) of Scotland; arrived in Las Palmas in 1824 and founded Miller & Co. (Miller y Cía.) as a shipping agency in the port in 1854.",
+        "aboutDe": "Thomas Miller (Schottland, 1805–1885) kam 1824 nach Las Palmas und gründete 1854 die Schiffsagentur Miller & Co., später Miller y Cía., mit Sitz im Hafen von Las Palmas. Die Agentur gehörte zu den britischen Handelshäusern, die die Kohleversorgung von Dampfschiffen auf den Routen nach Südamerika, in die USA und nach Afrika aufbauten und so den Aufstieg von Las Palmas zum Atlantikhafen mittrugen. Miller galt als Verteidiger der Inselwirtschaft und förderte Investitionen auf den Kanaren. Die spätere Unternehmensstruktur, in der mehrere britische Firmen zusammengeführt wurden, wurde 1994 von der Boluda Corporación Marítima übernommen; Miller y Cía. besteht als Schiffsagentur mit Sitz in Las Palmas fort.",
+        "aboutEn": "Thomas Miller (Scotland, 1805–1885) arrived in Las Palmas in 1824 and in 1854 founded the shipping agency Miller & Co., later Miller y Cía., based in the port of Las Palmas. The agency was among the British merchant houses that built up coal bunkering for steamships on routes to South America, the United States and Africa and so helped Las Palmas rise as an Atlantic port. Miller was a strong advocate of the island economy and promoted investment in the Canaries. The later company structure into which several British firms merged was acquired in 1994 by Boluda Corporación Marítima; Miller y Cía. continues as a shipping agency headquartered in Las Palmas.",
+        "source": "https://www.boluda.com.es/en/miller-y-cia-en/",
+        "sourceLabel": "Boluda Corporación Marítima — Miller y Cía."
       },
       {
         "name": "Swanston",
@@ -986,12 +986,12 @@
       },
       {
         "name": "Pereda",
-        "originDe": "Pereda ist eine bekannte Santander Familie (u. a. Literatur und Bürgertum).",
-        "originEn": "Pereda is a well-known Santander family (including literature and burghers).",
-        "aboutDe": "Bürgerliches Prestige band den Namen an die Stadt. José María de Pereda machte ihn literarisch bekannt. Santander bleibt Wirkungsort.",
-        "aboutEn": "Burgher prestige tied the name to the city. José María de Pereda made it literarily known. Santander remains the stage.",
-        "source": "https://en.wikipedia.org/wiki/Jos%C3%A9_Mar%C3%ADa_de_Pereda",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Jos%C3%A9_Mar%C3%ADa_de_Pereda"
+        "originDe": "José María de Pereda (1833–1906) aus Polanco; realistischer Romancier, vor allem bekannt für „Sotileza“ über die Fischer von Santander; starb in Santander.",
+        "originEn": "José María de Pereda (1833–1906) of Polanco; realist novelist best known for Sotileza, about the fishermen of Santander; died in Santander.",
+        "aboutDe": "José María de Pereda (6. Februar 1833–1. März 1906), geboren in Polanco in Kantabrien, zog als Kind mit seiner Familie nach Santander, um sich auf den Eintritt ins Instituto Cántabro vorzubereiten, das er ab 1843 besuchte. Er wurde vor allem durch Romane wie „Sotileza“ (1885), das das Leben der Fischer schildert, und „Peñas arriba“ (1895) bekannt und 1872 korrespondierendes Mitglied der Real Academia Española; 1897 hielt er dort seine Antrittsrede als ordentliches Mitglied. Politisch war er Karlist und kandidierte 1871 als karlistischer Abgeordneter für den Bezirk Cabuérniga. Seine Novelle „Pachín González“ beruht auf der Explosion des Dampfers Cabo Machichaco, der im November 1893 mit einer Dynamitladung im Hafen von Santander lag; Pereda starb 1906 in Santander.",
+        "aboutEn": "José María de Pereda (6 February 1833 – 1 March 1906), born in Polanco, Cantabria, moved as a child with his family to Santander to prepare for entry to the Instituto Cántabro, which he attended from 1843. He became known above all for novels such as Sotileza (1885), portraying the life of the fishermen, and Peñas arriba (1895), and in 1872 was named a corresponding member of the Real Academia Española, reading his address as a full member in 1897. Politically he was a Carlist and stood as a Carlist candidate for deputy for the Cabuérniga district in 1871. His novella Pachín González is based on the explosion of the steamer Cabo Machichaco, which lay in Santander harbour with a cargo of dynamite in November 1893; Pereda died in Santander in 1906.",
+        "source": "https://es.wikipedia.org/wiki/Jos%C3%A9_Mar%C3%ADa_de_Pereda",
+        "sourceLabel": "Wikipedia (es) — José María de Pereda"
       },
       {
         "name": "Pombo",
@@ -999,15 +999,6 @@
         "originEn": "Pombo was a Santander merchant and burgher family.",
         "aboutDe": "Die Pombo gehören zu Santanders dokumentierten Handels- und Amtseliten der Hafenstadt. Seehandel trug das Vermögen an der Kantabrischen Küste.",
         "aboutEn": "The Pombo rank among Santander’s documented trade and office elites of the port city. Sea trade built their fortune on the Cantabrian coast.",
-        "source": "https://en.wikipedia.org/wiki/Santander,_Spain",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Santander,_Spain"
-      },
-      {
-        "name": "Hume",
-        "originDe": "Hume-Kaufleute erscheinen in Santanders Atlantikhandelsgeschichte.",
-        "originEn": "Hume merchants appear in Santander’s Atlantic trade history.",
-        "aboutDe": "Export-Import über den Hafen schuf bürgerliches Vermögen. Der Name ist lokal belegt. Santander war Wirkungsort.",
-        "aboutEn": "Export-import through the port created burgher wealth. The name is locally attested. Santander was the stage.",
         "source": "https://en.wikipedia.org/wiki/Santander,_Spain",
         "sourceLabel": "https://en.wikipedia.org/wiki/Santander,_Spain"
       },
@@ -1325,8 +1316,8 @@
         "name": "Lerma (Francisco de Sandoval y Rojas)",
         "originDe": "Francisco de Sandoval y Rojas, 1. Herzog von Lerma; Valladolid-Paläste.",
         "originEn": "Francisco de Sandoval y Rojas, 1st Duke of Lerma; Valladolid palaces.",
-        "aboutDe": "Francisco de Sandoval y Rojas (1553–1625), 1. Herzog von Lerma und Günstling Philipps III., erwarb in Valladolid den ehemaligen Palast der Grafen von Fuensaldaña als Quartier der Lerma-Alcaldes und prägte die königliche Residenzzeit der Stadt. Hofpatronage und Herzogstitel trugen enormen Einfluss. Valladolid war Bühne seiner Macht.",
-        "aboutEn": "Francisco de Sandoval y Rojas (1553–1625), 1st Duke of Lerma and favourite of Philip III, acquired in Valladolid the former palace of the Counts of Fuensaldaña as quarters for the Lerma alcaldes and shaped the city’s royal-residence years. Court patronage and the ducal title carried huge influence. Valladolid was the stage of his power.",
+        "aboutDe": "Francisco de Sandoval y Rojas (1553–1625), 1. Herzog von Lerma und Günstling Philipps III., erwarb in Valladolid den ehemaligen Palast der Grafen von Fuensaldaña als Quartier der Lerma-Alcaldes und prägte die königliche Residenzzeit der Stadt. Hofpatronage und Herzogstitel trugen enormen Einfluss.",
+        "aboutEn": "Francisco de Sandoval y Rojas (1553–1625), 1st Duke of Lerma and favourite of Philip III, acquired in Valladolid the former palace of the Counts of Fuensaldaña as quarters for the Lerma alcaldes and shaped the city’s royal-residence years. Court patronage and the ducal title carried huge influence.",
         "source": "https://en.wikipedia.org/wiki/Francisco_G%C3%B3mez_de_Sandoval,_1st_Duke_of_Lerma",
         "sourceLabel": "Wikipedia — Duke of Lerma"
       },
@@ -1361,8 +1352,8 @@
         "name": "Benavente (Pimentel)",
         "originDe": "Grafen von Benavente; Palast in Valladolid.",
         "originEn": "Counts of Benavente; palace in Valladolid.",
-        "aboutDe": "Die Grafen von Benavente (Haus Pimentel) besaßen in Valladolid den Palacio de los Condes de Benavente, einen Renaissancebau, der später Cortes und königliche Räte beherbergte und heute öffentliche Bibliothek ist. Hof- und Landmacht banden den Namen an die Residenzstadt. Valladolid bleibt klarer Sitz.",
-        "aboutEn": "The Counts of Benavente (House of Pimentel) held in Valladolid the Palacio de los Condes de Benavente, a Renaissance palace that later housed Cortes and royal councils and is now a public library. Court and landed power tied the name to the residence city. Valladolid remains clearly the seat.",
+        "aboutDe": "Die Grafen von Benavente (Haus Pimentel) besaßen in Valladolid den Palacio de los Condes de Benavente, einen Renaissancebau, der später Cortes und königliche Räte beherbergte und heute öffentliche Bibliothek ist. Hof- und Landmacht banden den Namen an die Residenzstadt.",
+        "aboutEn": "The Counts of Benavente (House of Pimentel) held in Valladolid the Palacio de los Condes de Benavente, a Renaissance palace that later housed Cortes and royal councils and is now a public library. Court and landed power tied the name to the residence city.",
         "source": "https://www.elnortedecastilla.es/valladolid/el-cronista/palacio-siglo-sede-20201103213216-nt.html",
         "sourceLabel": "El Norte de Castilla — Palacio de los Condes de Benavente"
       }
@@ -2388,12 +2379,12 @@
       },
       {
         "name": "Beaumont",
-        "originDe": "Beaumont war eine mächtige navarresische Adelspartei/Familie.",
-        "originEn": "Beaumont was a powerful Navarrese noble party/family.",
-        "aboutDe": "Bürgerkriege Navarra banden den Namen an Pamplona. Landmacht stützte Einfluss.",
-        "aboutEn": "Navarrese civil wars tied the name to Pamplona. Landed power propped influence.",
-        "source": "https://en.wikipedia.org/wiki/Beaumont_family",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Beaumont_family"
+        "originDe": "Haus Beaumont (Beaumonteses); Luis de Beaumont (1412–1462), 1. Graf von Lerín und Condestable von Navarra; der Palacio del Condestable in Pamplona.",
+        "originEn": "House of Beaumont (Beaumonteses); Luis de Beaumont (1412–1462), 1st Count of Lerín and constable of Navarre; the Palacio del Condestable in Pamplona.",
+        "aboutDe": "Luis de Beaumont (1412–28. Mai 1462), geboren in Lerín, erbte 1432 die väterlichen Herrschaften in Navarra sowie den Titel des Condestable. 1424 heiratete er Juana de Navarra, eine uneheliche Tochter Karls III.; der König erhob für sie am 25. August 1424 die Grafschaft Lerín. Luis führte die Partei der Beaumonteses zugunsten des Prinzen von Viana in den Bürgerkriegen Navarras; 1451 geriet er in der Schlacht von Aibar in Gefangenschaft und blieb bis 1460 Geisel. Der Palacio del Condestable an der Calle Mayor 2 in Pamplona, einziges erhaltenes Beispiel ziviler Renaissancearchitektur der Stadt aus dem 16. Jahrhundert, ist nach dem Amt der Condestables benannt und heute Bürgerzentrum (Civivox).",
+        "aboutEn": "Luis de Beaumont (1412 – 28 May 1462), born in Lerín, inherited in 1432 his father’s Navarrese lordships and the title of constable (condestable). In 1424 he married Juana of Navarre, an illegitimate daughter of Charles III; the king created the county of Lerín for them on 25 August 1424. Luis led the Beaumontese faction for the Prince of Viana in Navarre’s civil wars; at the Battle of Aibar in 1451 he was taken prisoner and remained a hostage until 1460. The Palacio del Condestable at Calle Mayor 2 in Pamplona, the city’s only surviving example of sixteenth-century civic Renaissance architecture, is named for the constables’ office and is now a civic centre (Civivox).",
+        "source": "https://es.wikipedia.org/wiki/Luis_de_Beaumont",
+        "sourceLabel": "Wikipedia (es) — Luis de Beaumont; Palacio del Condestable (Pamplona)"
       },
       {
         "name": "Agramont",
@@ -3070,15 +3061,6 @@
         "sourceLabel": "https://en.wikipedia.org/wiki/Ceuta"
       },
       {
-        "name": "Gabarrón",
-        "originDe": "Gabarrón erscheint unter dokumentierten Ceuta Namen.",
-        "originEn": "Gabarrón appears among documented Ceuta names.",
-        "aboutDe": "Öffentliches Leben der Enklave nannte solche Familien. Status war lokal.",
-        "aboutEn": "Public life of the enclave named such families. Status was local.",
-        "source": "https://en.wikipedia.org/wiki/Ceuta",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Ceuta"
-      },
-      {
         "name": "O’Donnell",
         "originDe": "Das Haus O’Donnell stellte spanische Generale und Politiker mit starkem Ceuta-/Nordafrika-Bezug; Leopold O’Donnell war Premier.",
         "originEn": "The O’Donnell house produced Spanish generals and politicians with strong Ceuta/North Africa ties; Leopoldo O’Donnell was premier.",
@@ -3086,15 +3068,6 @@
         "aboutEn": "Military careers in North Africa fed national influence. Ceuta was a strategic stronghold of that space.",
         "source": "https://en.wikipedia.org/wiki/Leopoldo_O%27Donnell",
         "sourceLabel": "https://en.wikipedia.org/wiki/Leopoldo_O%27Donnell"
-      },
-      {
-        "name": "Frías",
-        "originDe": "Die Frías erscheinen in der Ceutaer Militär- und Amtselite der Plaza de soberanía.",
-        "originEn": "The Frías appear in Ceuta’s military and officeholding elite of the plaza de soberanía.",
-        "aboutDe": "Garnisons- und Verwaltungskarrieren banden den Namen Frías an die Plaza-Elite Ceutas. Mehrere Träger hielten Militär- oder Stadtämter in der nordafrikanischen Enklave. In der spanischen Vorpostengesellschaft Ceutas erwarb die Familie ihren Status.",
-        "aboutEn": "Garrison and administrative careers tied the Frías name to Ceuta’s plaza elite. Several bearers held military or civic posts in the North African enclave. Ceuta’s Spanish outpost society is where the family status was earned.",
-        "source": "https://en.wikipedia.org/wiki/Ceuta",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Ceuta"
       }
     ],
     "vocab": [
