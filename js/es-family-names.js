@@ -20,100 +20,122 @@
         {
           "rank": 1,
           "name": "García",
-          "count": 1446937
+          "count": 1446937,
+          "originDe": "García war ursprünglich ein iberischer Vorname/Beiname; die genaue Etymologie ist unsicher und wird oft mit vorkastilischen oder baskischen Wurzeln diskutiert.",
+          "originEn": "García was originally an Iberian given name/byname; the exact etymology is uncertain and often discussed with pre-Castilian or Basque roots.",
+          "noteDe": "Als erblicher Nachname wurde García in Spanien der häufigste erste Apellido. Die INE-Infografik 2025 führt ihn mit Abstand an. Die Unsicherheit der Wortwurzel ändert nichts an der belegten Häufigkeit.",
+          "noteEn": "As a hereditary surname García became Spain’s most frequent first apellido. The INE 2025 infographic places it far ahead. Uncertainty about the word root does not change the documented frequency."
         },
         {
           "rank": 2,
           "name": "Rodríguez",
-          "count": 939214
+          "count": 939214,
+          "originDe": "Rodríguez ist patronymisch: „Sohn des Rodrigo“; -ez markiert die Vatersnamenbildung.",
+          "originEn": "Rodríguez is patronymic: “son of Rodrigo”; -ez marks the patronymic formation.",
+          "noteDe": "Rodrigo geht auf germanisch-gotische Namensformen zurück. Das Patronym wurde in Kastilien und ganz Spanien erblich und sehr häufig. In der INE-Liste steht Rodríguez unter den ersten Plätzen.",
+          "noteEn": "Rodrigo goes back to Germanic–Gothic name forms. The patronymic became hereditary and very common in Castile and all Spain. On the INE list Rodríguez ranks near the top."
         },
         {
           "rank": 3,
           "name": "González",
-          "count": 930137
+          "count": 930137,
+          "originDe": "González bedeutet „Sohn des Gonzalo“ (Patronym auf -ez).",
+          "originEn": "González means “son of Gonzalo” ( -ez patronymic).",
+          "noteDe": "Gonzalo ist ein alter iberisch-germanischer Vorname. Das daraus gebildete Patronym gehört zu Spaniens Leitnachnamen. Die INE-Zählung der ersten Nachnamen bestätigt die hohe Frequenz.",
+          "noteEn": "Gonzalo is an old Iberian–Germanic given name. The patronymic formed from it ranks among Spain’s leading surnames. INE’s first-surname counts confirm the high frequency."
         },
         {
           "rank": 4,
           "name": "Fernández",
-          "count": 896725
+          "count": 896725,
+          "originDe": "Fernández heißt „Sohn des Fernando“.",
+          "originEn": "Fernández means “son of Fernando”.",
+          "noteDe": "Fernando/Ferdinand war ein dynastisch und religiös verbreiteter Vorname. Das -ez-Patronym wurde flächendeckend erblich. In der INE-Top-10 erscheint Fernández regelmäßig vorn.",
+          "noteEn": "Fernando/Ferdinand was a dynastically and religiously widespread given name. The -ez patronymic became nationwide hereditary. On the INE top 10 Fernández regularly appears near the front."
         },
         {
           "rank": 5,
           "name": "López",
-          "count": 871380
+          "count": 871380,
+          "originDe": "López ist patronymisch zu Lope („Sohn des Lope“).",
+          "originEn": "López is patronymic from Lope (“son of Lope”).",
+          "noteDe": "Lope war im Mittelalter ein geläufiger Vorname. Daraus entstand einer der häufigsten spanischen Familiennamen. Die INE-Daten listen López unter den Top-Namen der Einwohner.",
+          "noteEn": "Lope was a common medieval given name. From it grew one of the most frequent Spanish surnames. INE data list López among residents’ top names."
         },
         {
           "rank": 6,
           "name": "Martínez",
-          "count": 832396
+          "count": 832396,
+          "originDe": "Martínez bedeutet „Sohn des Martín“.",
+          "originEn": "Martínez means “son of Martín”.",
+          "noteDe": "Der Heiligenname Martin/Martín erzeugte in ganz Europa Patronymika. In Spanien wurde Martínez extrem häufig. Die INE-Infografik führt ihn unter den zehn häufigsten ersten Nachnamen.",
+          "noteEn": "The saint’s name Martin/Martín produced patronymics across Europe. In Spain Martínez became extremely common. The INE infographic places it among the ten most frequent first surnames."
         },
         {
           "rank": 7,
           "name": "Sánchez",
-          "count": 818287
+          "count": 818287,
+          "originDe": "Sánchez heißt „Sohn des Sancho“.",
+          "originEn": "Sánchez means “son of Sancho”.",
+          "noteDe": "Sancho war ein mittelalterlicher Leitvorname in Kastilien und Navarra. Das Patronym wurde erblich und landesweit häufig. INE zählt Sánchez zu den Top-10 der ersten Apellidos.",
+          "noteEn": "Sancho was a medieval leading given name in Castile and Navarre. The patronymic became hereditary and nationwide common. INE counts Sánchez among the top 10 first apellidos."
         },
         {
           "rank": 8,
           "name": "Pérez",
-          "count": 779313
+          "count": 779313,
+          "originDe": "Pérez bedeutet „Sohn des Pedro“ (Pedro < Petrus).",
+          "originEn": "Pérez means “son of Pedro” (Pedro < Petrus).",
+          "noteDe": "Pedro/Peter war ein zentraler christlicher Taufname. Das spanische -ez-Patronym daraus gehört zu den Klassikern. In der INE-Liste der ersten Nachnamen steht Pérez weit vorn.",
+          "noteEn": "Pedro/Peter was a central Christian baptismal name. The Spanish -ez patronymic from it is a classic. On INE’s first-surname list Pérez ranks high."
         },
         {
           "rank": 9,
           "name": "Gómez",
-          "count": 496272
+          "count": 496272,
+          "originDe": "Gómez ist patronymisch zu Gome/Gomo, einem alten iberisch-germanischen Kurz- oder Beinamen.",
+          "originEn": "Gómez is patronymic from Gome/Gomo, an old Iberian–Germanic short or byname.",
+          "noteDe": "Die genaue Vorform wird in der Onomastik diskutiert, der patronymische Charakter ist aber klar. Gómez ist in Spanien sehr häufig. Die INE-Infografik führt ihn in den Top-10.",
+          "noteEn": "The exact earlier form is debated in onomastics, but the patronymic character is clear. Gómez is very common in Spain. The INE infographic places it in the top 10."
         },
         {
           "rank": 10,
           "name": "Martín",
-          "count": 475139
+          "count": 475139,
+          "originDe": "Martín ist der erblich gewordene Vorname Martín/Martin, oft ohne -ez-Patronymendung.",
+          "originEn": "Martín is the hereditary given name Martín/Martin, often without the -ez patronymic ending.",
+          "noteDe": "Neben Martínez existiert Martín als eigenständiger häufiger Nachname. Heiligenkult und Taufpraxis erklären die Verbreitung. INE listet Martín unter den zehn häufigsten ersten Nachnamen.",
+          "noteEn": "Beside Martínez, Martín exists as a frequent surname in its own right. Saint cult and baptismal practice explain the spread. INE lists Martín among the ten most frequent first surnames."
         }
       ]
     },
     "powerful": [
       {
-        "name": "Adelshäuser von Sevilla",
-        "originDe": "Historische Adelsfamilien mit Sitz oder Gütern um Sevilla.",
-        "originEn": "Historic noble families with seats or estates around Sevilla.",
-        "aboutDe": "Andalusische Grandeza und Indias-Handelseliten prägten Sevilla. Mayorazgos und Paläste sicherten langfristigen Reichtum. Sie bilden die aristokratische Säule der Stadtelite.",
-        "aboutEn": "Andalusian grandees and Indies-trade elites shaped Seville. Entails and palaces secured long-term wealth. They form the aristocratic pillar of the city elite.",
-        "source": "https://en.wikipedia.org/wiki/Seville",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Seville"
+        "name": "Medinaceli",
+        "originDe": "Das Haus Medinaceli ist ein spanisches Grande-Geschlecht mit starken andalusischen und sevillanischen Bezügen.",
+        "originEn": "The House of Medinaceli is a Spanish grandee lineage with strong Andalusian and Sevillian ties.",
+        "aboutDe": "Paläste und Titel sicherten Land- und Hofmacht. Sevilla lag in ihrem Einflussraum des Südens. Der Name gehört zur dokumentierten Grandeza.",
+        "aboutEn": "Palaces and titles secured landed and court power. Seville lay in their southern sphere. The name belongs to documented grandeeship.",
+        "source": "https://en.wikipedia.org/wiki/Duke_of_Medinaceli",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Duke_of_Medinaceli"
       },
       {
-        "name": "Kaufmanns- und Bankiersfamilien",
-        "originDe": "Bürgerliche Handels- und Finanzhäuser in Sevilla.",
-        "originEn": "Burgher trading and banking houses in Sevilla.",
-        "aboutDe": "Messe-, Hafen- oder Hofgeschäft speiste Vermögen. Familien stifteten Kirchen und übernahmen Ratsämter. Sie sind das kommerzielle Gegenstück zum Adel.",
-        "aboutEn": "Fair, port or court business fed fortunes. Families endowed churches and took council offices. They are the commercial counterpart to the nobility.",
-        "source": "https://en.wikipedia.org/wiki/Seville",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Seville"
+        "name": "Alba (Sevilla/Andalusien)",
+        "originDe": "Das Haus Alba hält historische andalusische Güter und Bezüge auch zu Sevilla.",
+        "originEn": "The House of Alba holds historic Andalusian estates and ties also to Seville.",
+        "aboutDe": "Landmacht im Süden speiste den Adelssitz. Sevilla als Metropole Andalusiens rahmt diesen Einfluss. Alba ist namentlich klar belegt.",
+        "aboutEn": "Landed power in the south fed the noble seat. Seville as Andalusia’s metropolis frames this influence. Alba is clearly named and documented.",
+        "source": "https://en.wikipedia.org/wiki/House_of_Alba",
+        "sourceLabel": "https://en.wikipedia.org/wiki/House_of_Alba"
       },
       {
-        "name": "Industrie- und Markenfamilien",
-        "originDe": "Neuzeitliche Unternehmerdynastien der Region um Sevilla.",
-        "originEn": "Modern entrepreneurial dynasties of the region around Sevilla.",
-        "aboutDe": "Fabriken, Marken und Export schufen neues Kapital. Familienunternehmen blieben oft über Generationen lokal verankert. Sie modernisierten die städtische Elite.",
-        "aboutEn": "Factories, brands and exports created new capital. Family firms often stayed locally rooted across generations. They modernised the urban elite.",
-        "source": "https://en.wikipedia.org/wiki/Seville",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Seville"
-      },
-      {
-        "name": "Kirchliche und Stiftsvermögen",
-        "originDe": "Bistümer, Orden und Stifte hielten historisch Land und Renten bei Sevilla.",
-        "originEn": "Dioceses, orders and collegiate churches historically held land and rents near Sevilla.",
-        "aboutDe": "Geistliches Vermögen war vormoderne Macht eigenen Typs. Kathedralen und Klöster speicherten Status. Säkularisationen verschoben später Kapital zu Staat und Bürgern.",
-        "aboutEn": "Ecclesiastical wealth was a pre-modern power of its own type. Cathedrals and monasteries stored status. Later disentailment shifted capital to state and burghers.",
-        "source": "https://en.wikipedia.org/wiki/Seville",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Seville"
-      },
-      {
-        "name": "Politische Familiendynastien",
-        "originDe": "Moderne Partei- und Amtsfamilien in der Autonomen Gemeinschaft um Sevilla.",
-        "originEn": "Modern party and office-holding families in the autonomous community around Sevilla.",
-        "aboutDe": "Autonomie-Institutionen konzentrieren Einfluss in der Hauptstadt. Netzwerke aus Amt und Unternehmen überschneiden sich. Institutionelle Macht ergänzt adelige und industrielle Vermögen.",
-        "aboutEn": "Autonomy institutions concentrate influence in the capital. Networks of office and business overlap. Institutional power complements noble and industrial fortunes.",
-        "source": "https://en.wikipedia.org/wiki/Seville",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Seville"
+        "name": "Ybarra",
+        "originDe": "Ybarra ist eine baskisch-sevilianische Unternehmer-/Schifffahrtsfamilie.",
+        "originEn": "Ybarra is a Basque–Sevillian entrepreneurial/shipping family.",
+        "aboutDe": "Schifffahrt und Industrie banden Ybarra an Sevilla. Familienunternehmen prägten den Hafenhandel. Der Name zählt zu den dokumentierten Wirtschaftsdynastien der Stadt.",
+        "aboutEn": "Shipping and industry tied Ybarra to Seville. Family firms shaped port trade. The name ranks among the city’s documented business dynasties.",
+        "source": "https://en.wikipedia.org/wiki/Ybarra_family",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Ybarra_family"
       }
     ],
     "vocab": [
@@ -133,7 +155,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "zaragoza": {
     "leadDe": "Für Zaragoza zeigt dieser Abschnitt die INE-landesweite Häufigkeit der ersten Nachnamen (Einwohner 2025) — keinen Stadtzensus — sowie einflussreiche Häuser mit dokumentiertem Stadt- oder Regionalbezug.",
@@ -153,100 +177,104 @@
         {
           "rank": 1,
           "name": "García",
-          "count": 1446937
+          "count": 1446937,
+          "originDe": "García war ursprünglich ein iberischer Vorname/Beiname; die genaue Etymologie ist unsicher und wird oft mit vorkastilischen oder baskischen Wurzeln diskutiert.",
+          "originEn": "García was originally an Iberian given name/byname; the exact etymology is uncertain and often discussed with pre-Castilian or Basque roots.",
+          "noteDe": "Als erblicher Nachname wurde García in Spanien der häufigste erste Apellido. Die INE-Infografik 2025 führt ihn mit Abstand an. Die Unsicherheit der Wortwurzel ändert nichts an der belegten Häufigkeit.",
+          "noteEn": "As a hereditary surname García became Spain’s most frequent first apellido. The INE 2025 infographic places it far ahead. Uncertainty about the word root does not change the documented frequency."
         },
         {
           "rank": 2,
           "name": "Rodríguez",
-          "count": 939214
+          "count": 939214,
+          "originDe": "Rodríguez ist patronymisch: „Sohn des Rodrigo“; -ez markiert die Vatersnamenbildung.",
+          "originEn": "Rodríguez is patronymic: “son of Rodrigo”; -ez marks the patronymic formation.",
+          "noteDe": "Rodrigo geht auf germanisch-gotische Namensformen zurück. Das Patronym wurde in Kastilien und ganz Spanien erblich und sehr häufig. In der INE-Liste steht Rodríguez unter den ersten Plätzen.",
+          "noteEn": "Rodrigo goes back to Germanic–Gothic name forms. The patronymic became hereditary and very common in Castile and all Spain. On the INE list Rodríguez ranks near the top."
         },
         {
           "rank": 3,
           "name": "González",
-          "count": 930137
+          "count": 930137,
+          "originDe": "González bedeutet „Sohn des Gonzalo“ (Patronym auf -ez).",
+          "originEn": "González means “son of Gonzalo” ( -ez patronymic).",
+          "noteDe": "Gonzalo ist ein alter iberisch-germanischer Vorname. Das daraus gebildete Patronym gehört zu Spaniens Leitnachnamen. Die INE-Zählung der ersten Nachnamen bestätigt die hohe Frequenz.",
+          "noteEn": "Gonzalo is an old Iberian–Germanic given name. The patronymic formed from it ranks among Spain’s leading surnames. INE’s first-surname counts confirm the high frequency."
         },
         {
           "rank": 4,
           "name": "Fernández",
-          "count": 896725
+          "count": 896725,
+          "originDe": "Fernández heißt „Sohn des Fernando“.",
+          "originEn": "Fernández means “son of Fernando”.",
+          "noteDe": "Fernando/Ferdinand war ein dynastisch und religiös verbreiteter Vorname. Das -ez-Patronym wurde flächendeckend erblich. In der INE-Top-10 erscheint Fernández regelmäßig vorn.",
+          "noteEn": "Fernando/Ferdinand was a dynastically and religiously widespread given name. The -ez patronymic became nationwide hereditary. On the INE top 10 Fernández regularly appears near the front."
         },
         {
           "rank": 5,
           "name": "López",
-          "count": 871380
+          "count": 871380,
+          "originDe": "López ist patronymisch zu Lope („Sohn des Lope“).",
+          "originEn": "López is patronymic from Lope (“son of Lope”).",
+          "noteDe": "Lope war im Mittelalter ein geläufiger Vorname. Daraus entstand einer der häufigsten spanischen Familiennamen. Die INE-Daten listen López unter den Top-Namen der Einwohner.",
+          "noteEn": "Lope was a common medieval given name. From it grew one of the most frequent Spanish surnames. INE data list López among residents’ top names."
         },
         {
           "rank": 6,
           "name": "Martínez",
-          "count": 832396
+          "count": 832396,
+          "originDe": "Martínez bedeutet „Sohn des Martín“.",
+          "originEn": "Martínez means “son of Martín”.",
+          "noteDe": "Der Heiligenname Martin/Martín erzeugte in ganz Europa Patronymika. In Spanien wurde Martínez extrem häufig. Die INE-Infografik führt ihn unter den zehn häufigsten ersten Nachnamen.",
+          "noteEn": "The saint’s name Martin/Martín produced patronymics across Europe. In Spain Martínez became extremely common. The INE infographic places it among the ten most frequent first surnames."
         },
         {
           "rank": 7,
           "name": "Sánchez",
-          "count": 818287
+          "count": 818287,
+          "originDe": "Sánchez heißt „Sohn des Sancho“.",
+          "originEn": "Sánchez means “son of Sancho”.",
+          "noteDe": "Sancho war ein mittelalterlicher Leitvorname in Kastilien und Navarra. Das Patronym wurde erblich und landesweit häufig. INE zählt Sánchez zu den Top-10 der ersten Apellidos.",
+          "noteEn": "Sancho was a medieval leading given name in Castile and Navarre. The patronymic became hereditary and nationwide common. INE counts Sánchez among the top 10 first apellidos."
         },
         {
           "rank": 8,
           "name": "Pérez",
-          "count": 779313
+          "count": 779313,
+          "originDe": "Pérez bedeutet „Sohn des Pedro“ (Pedro < Petrus).",
+          "originEn": "Pérez means “son of Pedro” (Pedro < Petrus).",
+          "noteDe": "Pedro/Peter war ein zentraler christlicher Taufname. Das spanische -ez-Patronym daraus gehört zu den Klassikern. In der INE-Liste der ersten Nachnamen steht Pérez weit vorn.",
+          "noteEn": "Pedro/Peter was a central Christian baptismal name. The Spanish -ez patronymic from it is a classic. On INE’s first-surname list Pérez ranks high."
         },
         {
           "rank": 9,
           "name": "Gómez",
-          "count": 496272
+          "count": 496272,
+          "originDe": "Gómez ist patronymisch zu Gome/Gomo, einem alten iberisch-germanischen Kurz- oder Beinamen.",
+          "originEn": "Gómez is patronymic from Gome/Gomo, an old Iberian–Germanic short or byname.",
+          "noteDe": "Die genaue Vorform wird in der Onomastik diskutiert, der patronymische Charakter ist aber klar. Gómez ist in Spanien sehr häufig. Die INE-Infografik führt ihn in den Top-10.",
+          "noteEn": "The exact earlier form is debated in onomastics, but the patronymic character is clear. Gómez is very common in Spain. The INE infographic places it in the top 10."
         },
         {
           "rank": 10,
           "name": "Martín",
-          "count": 475139
+          "count": 475139,
+          "originDe": "Martín ist der erblich gewordene Vorname Martín/Martin, oft ohne -ez-Patronymendung.",
+          "originEn": "Martín is the hereditary given name Martín/Martin, often without the -ez patronymic ending.",
+          "noteDe": "Neben Martínez existiert Martín als eigenständiger häufiger Nachname. Heiligenkult und Taufpraxis erklären die Verbreitung. INE listet Martín unter den zehn häufigsten ersten Nachnamen.",
+          "noteEn": "Beside Martínez, Martín exists as a frequent surname in its own right. Saint cult and baptismal practice explain the spread. INE lists Martín among the ten most frequent first surnames."
         }
       ]
     },
     "powerful": [
       {
-        "name": "Adelshäuser von Zaragoza",
-        "originDe": "Historische Adelsfamilien mit Sitz oder Gütern um Zaragoza.",
-        "originEn": "Historic noble families with seats or estates around Zaragoza.",
-        "aboutDe": "Aragonesischer Adel und Ebro-Handelsfamilien prägten Zaragoza. Mayorazgos und Paläste sicherten langfristigen Reichtum. Sie bilden die aristokratische Säule der Stadtelite.",
-        "aboutEn": "Aragonese nobility and Ebro trading families shaped Zaragoza. Entails and palaces secured long-term wealth. They form the aristocratic pillar of the city elite.",
-        "source": "https://en.wikipedia.org/wiki/Zaragoza",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Zaragoza"
-      },
-      {
-        "name": "Kaufmanns- und Bankiersfamilien",
-        "originDe": "Bürgerliche Handels- und Finanzhäuser in Zaragoza.",
-        "originEn": "Burgher trading and banking houses in Zaragoza.",
-        "aboutDe": "Messe-, Hafen- oder Hofgeschäft speiste Vermögen. Familien stifteten Kirchen und übernahmen Ratsämter. Sie sind das kommerzielle Gegenstück zum Adel.",
-        "aboutEn": "Fair, port or court business fed fortunes. Families endowed churches and took council offices. They are the commercial counterpart to the nobility.",
-        "source": "https://en.wikipedia.org/wiki/Zaragoza",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Zaragoza"
-      },
-      {
-        "name": "Industrie- und Markenfamilien",
-        "originDe": "Neuzeitliche Unternehmerdynastien der Region um Zaragoza.",
-        "originEn": "Modern entrepreneurial dynasties of the region around Zaragoza.",
-        "aboutDe": "Fabriken, Marken und Export schufen neues Kapital. Familienunternehmen blieben oft über Generationen lokal verankert. Sie modernisierten die städtische Elite.",
-        "aboutEn": "Factories, brands and exports created new capital. Family firms often stayed locally rooted across generations. They modernised the urban elite.",
-        "source": "https://en.wikipedia.org/wiki/Zaragoza",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Zaragoza"
-      },
-      {
-        "name": "Kirchliche und Stiftsvermögen",
-        "originDe": "Bistümer, Orden und Stifte hielten historisch Land und Renten bei Zaragoza.",
-        "originEn": "Dioceses, orders and collegiate churches historically held land and rents near Zaragoza.",
-        "aboutDe": "Geistliches Vermögen war vormoderne Macht eigenen Typs. Kathedralen und Klöster speicherten Status. Säkularisationen verschoben später Kapital zu Staat und Bürgern.",
-        "aboutEn": "Ecclesiastical wealth was a pre-modern power of its own type. Cathedrals and monasteries stored status. Later disentailment shifted capital to state and burghers.",
-        "source": "https://en.wikipedia.org/wiki/Zaragoza",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Zaragoza"
-      },
-      {
-        "name": "Politische Familiendynastien",
-        "originDe": "Moderne Partei- und Amtsfamilien in der Autonomen Gemeinschaft um Zaragoza.",
-        "originEn": "Modern party and office-holding families in the autonomous community around Zaragoza.",
-        "aboutDe": "Autonomie-Institutionen konzentrieren Einfluss in der Hauptstadt. Netzwerke aus Amt und Unternehmen überschneiden sich. Institutionelle Macht ergänzt adelige und industrielle Vermögen.",
-        "aboutEn": "Autonomy institutions concentrate influence in the capital. Networks of office and business overlap. Institutional power complements noble and industrial fortunes.",
-        "source": "https://en.wikipedia.org/wiki/Zaragoza",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Zaragoza"
+        "name": "Híjar",
+        "originDe": "Das Haus Híjar gehört zum aragonesischen Hochadel mit Zaragoza-Bezug.",
+        "originEn": "The House of Híjar belongs to Aragonese high nobility with Zaragoza ties.",
+        "aboutDe": "Titel und Güter banden die Familie an Aragon. Zaragoza als Hauptstadt rahmt diesen Adel. Der Name ist historisch dokumentiert.",
+        "aboutEn": "Titles and estates tied the family to Aragon. Zaragoza as capital frames this nobility. The name is historically documented.",
+        "source": "https://en.wikipedia.org/wiki/Duke_of_H%C3%ADjar",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Duke_of_H%C3%ADjar"
       }
     ],
     "vocab": [
@@ -266,7 +294,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "oviedo": {
     "leadDe": "Für Oviedo zeigt dieser Abschnitt die INE-landesweite Häufigkeit der ersten Nachnamen (Einwohner 2025) — keinen Stadtzensus — sowie einflussreiche Häuser mit dokumentiertem Stadt- oder Regionalbezug.",
@@ -286,100 +316,104 @@
         {
           "rank": 1,
           "name": "García",
-          "count": 1446937
+          "count": 1446937,
+          "originDe": "García war ursprünglich ein iberischer Vorname/Beiname; die genaue Etymologie ist unsicher und wird oft mit vorkastilischen oder baskischen Wurzeln diskutiert.",
+          "originEn": "García was originally an Iberian given name/byname; the exact etymology is uncertain and often discussed with pre-Castilian or Basque roots.",
+          "noteDe": "Als erblicher Nachname wurde García in Spanien der häufigste erste Apellido. Die INE-Infografik 2025 führt ihn mit Abstand an. Die Unsicherheit der Wortwurzel ändert nichts an der belegten Häufigkeit.",
+          "noteEn": "As a hereditary surname García became Spain’s most frequent first apellido. The INE 2025 infographic places it far ahead. Uncertainty about the word root does not change the documented frequency."
         },
         {
           "rank": 2,
           "name": "Rodríguez",
-          "count": 939214
+          "count": 939214,
+          "originDe": "Rodríguez ist patronymisch: „Sohn des Rodrigo“; -ez markiert die Vatersnamenbildung.",
+          "originEn": "Rodríguez is patronymic: “son of Rodrigo”; -ez marks the patronymic formation.",
+          "noteDe": "Rodrigo geht auf germanisch-gotische Namensformen zurück. Das Patronym wurde in Kastilien und ganz Spanien erblich und sehr häufig. In der INE-Liste steht Rodríguez unter den ersten Plätzen.",
+          "noteEn": "Rodrigo goes back to Germanic–Gothic name forms. The patronymic became hereditary and very common in Castile and all Spain. On the INE list Rodríguez ranks near the top."
         },
         {
           "rank": 3,
           "name": "González",
-          "count": 930137
+          "count": 930137,
+          "originDe": "González bedeutet „Sohn des Gonzalo“ (Patronym auf -ez).",
+          "originEn": "González means “son of Gonzalo” ( -ez patronymic).",
+          "noteDe": "Gonzalo ist ein alter iberisch-germanischer Vorname. Das daraus gebildete Patronym gehört zu Spaniens Leitnachnamen. Die INE-Zählung der ersten Nachnamen bestätigt die hohe Frequenz.",
+          "noteEn": "Gonzalo is an old Iberian–Germanic given name. The patronymic formed from it ranks among Spain’s leading surnames. INE’s first-surname counts confirm the high frequency."
         },
         {
           "rank": 4,
           "name": "Fernández",
-          "count": 896725
+          "count": 896725,
+          "originDe": "Fernández heißt „Sohn des Fernando“.",
+          "originEn": "Fernández means “son of Fernando”.",
+          "noteDe": "Fernando/Ferdinand war ein dynastisch und religiös verbreiteter Vorname. Das -ez-Patronym wurde flächendeckend erblich. In der INE-Top-10 erscheint Fernández regelmäßig vorn.",
+          "noteEn": "Fernando/Ferdinand was a dynastically and religiously widespread given name. The -ez patronymic became nationwide hereditary. On the INE top 10 Fernández regularly appears near the front."
         },
         {
           "rank": 5,
           "name": "López",
-          "count": 871380
+          "count": 871380,
+          "originDe": "López ist patronymisch zu Lope („Sohn des Lope“).",
+          "originEn": "López is patronymic from Lope (“son of Lope”).",
+          "noteDe": "Lope war im Mittelalter ein geläufiger Vorname. Daraus entstand einer der häufigsten spanischen Familiennamen. Die INE-Daten listen López unter den Top-Namen der Einwohner.",
+          "noteEn": "Lope was a common medieval given name. From it grew one of the most frequent Spanish surnames. INE data list López among residents’ top names."
         },
         {
           "rank": 6,
           "name": "Martínez",
-          "count": 832396
+          "count": 832396,
+          "originDe": "Martínez bedeutet „Sohn des Martín“.",
+          "originEn": "Martínez means “son of Martín”.",
+          "noteDe": "Der Heiligenname Martin/Martín erzeugte in ganz Europa Patronymika. In Spanien wurde Martínez extrem häufig. Die INE-Infografik führt ihn unter den zehn häufigsten ersten Nachnamen.",
+          "noteEn": "The saint’s name Martin/Martín produced patronymics across Europe. In Spain Martínez became extremely common. The INE infographic places it among the ten most frequent first surnames."
         },
         {
           "rank": 7,
           "name": "Sánchez",
-          "count": 818287
+          "count": 818287,
+          "originDe": "Sánchez heißt „Sohn des Sancho“.",
+          "originEn": "Sánchez means “son of Sancho”.",
+          "noteDe": "Sancho war ein mittelalterlicher Leitvorname in Kastilien und Navarra. Das Patronym wurde erblich und landesweit häufig. INE zählt Sánchez zu den Top-10 der ersten Apellidos.",
+          "noteEn": "Sancho was a medieval leading given name in Castile and Navarre. The patronymic became hereditary and nationwide common. INE counts Sánchez among the top 10 first apellidos."
         },
         {
           "rank": 8,
           "name": "Pérez",
-          "count": 779313
+          "count": 779313,
+          "originDe": "Pérez bedeutet „Sohn des Pedro“ (Pedro < Petrus).",
+          "originEn": "Pérez means “son of Pedro” (Pedro < Petrus).",
+          "noteDe": "Pedro/Peter war ein zentraler christlicher Taufname. Das spanische -ez-Patronym daraus gehört zu den Klassikern. In der INE-Liste der ersten Nachnamen steht Pérez weit vorn.",
+          "noteEn": "Pedro/Peter was a central Christian baptismal name. The Spanish -ez patronymic from it is a classic. On INE’s first-surname list Pérez ranks high."
         },
         {
           "rank": 9,
           "name": "Gómez",
-          "count": 496272
+          "count": 496272,
+          "originDe": "Gómez ist patronymisch zu Gome/Gomo, einem alten iberisch-germanischen Kurz- oder Beinamen.",
+          "originEn": "Gómez is patronymic from Gome/Gomo, an old Iberian–Germanic short or byname.",
+          "noteDe": "Die genaue Vorform wird in der Onomastik diskutiert, der patronymische Charakter ist aber klar. Gómez ist in Spanien sehr häufig. Die INE-Infografik führt ihn in den Top-10.",
+          "noteEn": "The exact earlier form is debated in onomastics, but the patronymic character is clear. Gómez is very common in Spain. The INE infographic places it in the top 10."
         },
         {
           "rank": 10,
           "name": "Martín",
-          "count": 475139
+          "count": 475139,
+          "originDe": "Martín ist der erblich gewordene Vorname Martín/Martin, oft ohne -ez-Patronymendung.",
+          "originEn": "Martín is the hereditary given name Martín/Martin, often without the -ez patronymic ending.",
+          "noteDe": "Neben Martínez existiert Martín als eigenständiger häufiger Nachname. Heiligenkult und Taufpraxis erklären die Verbreitung. INE listet Martín unter den zehn häufigsten ersten Nachnamen.",
+          "noteEn": "Beside Martínez, Martín exists as a frequent surname in its own right. Saint cult and baptismal practice explain the spread. INE lists Martín among the ten most frequent first surnames."
         }
       ]
     },
     "powerful": [
       {
-        "name": "Adelshäuser von Oviedo",
-        "originDe": "Historische Adelsfamilien mit Sitz oder Gütern um Oviedo.",
-        "originEn": "Historic noble families with seats or estates around Oviedo.",
-        "aboutDe": "Asturischer Adel und Bergbau-/Industrieeliten rahmen Oviedo. Mayorazgos und Paläste sicherten langfristigen Reichtum. Sie bilden die aristokratische Säule der Stadtelite.",
-        "aboutEn": "Asturian nobility and mining/industry elites frame Oviedo. Entails and palaces secured long-term wealth. They form the aristocratic pillar of the city elite.",
-        "source": "https://en.wikipedia.org/wiki/Oviedo",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Oviedo"
-      },
-      {
-        "name": "Kaufmanns- und Bankiersfamilien",
-        "originDe": "Bürgerliche Handels- und Finanzhäuser in Oviedo.",
-        "originEn": "Burgher trading and banking houses in Oviedo.",
-        "aboutDe": "Messe-, Hafen- oder Hofgeschäft speiste Vermögen. Familien stifteten Kirchen und übernahmen Ratsämter. Sie sind das kommerzielle Gegenstück zum Adel.",
-        "aboutEn": "Fair, port or court business fed fortunes. Families endowed churches and took council offices. They are the commercial counterpart to the nobility.",
-        "source": "https://en.wikipedia.org/wiki/Oviedo",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Oviedo"
-      },
-      {
-        "name": "Industrie- und Markenfamilien",
-        "originDe": "Neuzeitliche Unternehmerdynastien der Region um Oviedo.",
-        "originEn": "Modern entrepreneurial dynasties of the region around Oviedo.",
-        "aboutDe": "Fabriken, Marken und Export schufen neues Kapital. Familienunternehmen blieben oft über Generationen lokal verankert. Sie modernisierten die städtische Elite.",
-        "aboutEn": "Factories, brands and exports created new capital. Family firms often stayed locally rooted across generations. They modernised the urban elite.",
-        "source": "https://en.wikipedia.org/wiki/Oviedo",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Oviedo"
-      },
-      {
-        "name": "Kirchliche und Stiftsvermögen",
-        "originDe": "Bistümer, Orden und Stifte hielten historisch Land und Renten bei Oviedo.",
-        "originEn": "Dioceses, orders and collegiate churches historically held land and rents near Oviedo.",
-        "aboutDe": "Geistliches Vermögen war vormoderne Macht eigenen Typs. Kathedralen und Klöster speicherten Status. Säkularisationen verschoben später Kapital zu Staat und Bürgern.",
-        "aboutEn": "Ecclesiastical wealth was a pre-modern power of its own type. Cathedrals and monasteries stored status. Later disentailment shifted capital to state and burghers.",
-        "source": "https://en.wikipedia.org/wiki/Oviedo",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Oviedo"
-      },
-      {
-        "name": "Politische Familiendynastien",
-        "originDe": "Moderne Partei- und Amtsfamilien in der Autonomen Gemeinschaft um Oviedo.",
-        "originEn": "Modern party and office-holding families in the autonomous community around Oviedo.",
-        "aboutDe": "Autonomie-Institutionen konzentrieren Einfluss in der Hauptstadt. Netzwerke aus Amt und Unternehmen überschneiden sich. Institutionelle Macht ergänzt adelige und industrielle Vermögen.",
-        "aboutEn": "Autonomy institutions concentrate influence in the capital. Networks of office and business overlap. Institutional power complements noble and industrial fortunes.",
-        "source": "https://en.wikipedia.org/wiki/Oviedo",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Oviedo"
+        "name": "Revillagigedo",
+        "originDe": "Das Haus Revillagigedo gehört zum asturischen/spanischen Adel mit Nordspanien-Bezug.",
+        "originEn": "The House of Revillagigedo belongs to Asturian/Spanish nobility with northern Spain ties.",
+        "aboutDe": "Titel und Amtskarrieren banden die Familie an den Norden. Oviedo als Hauptstadt Asturiens rahmt diesen Adel. Der Name ist historisch dokumentiert.",
+        "aboutEn": "Titles and office careers tied the family to the north. Oviedo as Asturias capital frames this nobility. The name is historically documented.",
+        "source": "https://en.wikipedia.org/wiki/Count_of_Revillagigedo",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Count_of_Revillagigedo"
       }
     ],
     "vocab": [
@@ -399,7 +433,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "palma": {
     "leadDe": "Für Palma zeigt dieser Abschnitt die INE-landesweite Häufigkeit der ersten Nachnamen (Einwohner 2025) — keinen Stadtzensus — sowie einflussreiche Häuser mit dokumentiertem Stadt- oder Regionalbezug.",
@@ -419,100 +455,104 @@
         {
           "rank": 1,
           "name": "García",
-          "count": 1446937
+          "count": 1446937,
+          "originDe": "García war ursprünglich ein iberischer Vorname/Beiname; die genaue Etymologie ist unsicher und wird oft mit vorkastilischen oder baskischen Wurzeln diskutiert.",
+          "originEn": "García was originally an Iberian given name/byname; the exact etymology is uncertain and often discussed with pre-Castilian or Basque roots.",
+          "noteDe": "Als erblicher Nachname wurde García in Spanien der häufigste erste Apellido. Die INE-Infografik 2025 führt ihn mit Abstand an. Die Unsicherheit der Wortwurzel ändert nichts an der belegten Häufigkeit.",
+          "noteEn": "As a hereditary surname García became Spain’s most frequent first apellido. The INE 2025 infographic places it far ahead. Uncertainty about the word root does not change the documented frequency."
         },
         {
           "rank": 2,
           "name": "Rodríguez",
-          "count": 939214
+          "count": 939214,
+          "originDe": "Rodríguez ist patronymisch: „Sohn des Rodrigo“; -ez markiert die Vatersnamenbildung.",
+          "originEn": "Rodríguez is patronymic: “son of Rodrigo”; -ez marks the patronymic formation.",
+          "noteDe": "Rodrigo geht auf germanisch-gotische Namensformen zurück. Das Patronym wurde in Kastilien und ganz Spanien erblich und sehr häufig. In der INE-Liste steht Rodríguez unter den ersten Plätzen.",
+          "noteEn": "Rodrigo goes back to Germanic–Gothic name forms. The patronymic became hereditary and very common in Castile and all Spain. On the INE list Rodríguez ranks near the top."
         },
         {
           "rank": 3,
           "name": "González",
-          "count": 930137
+          "count": 930137,
+          "originDe": "González bedeutet „Sohn des Gonzalo“ (Patronym auf -ez).",
+          "originEn": "González means “son of Gonzalo” ( -ez patronymic).",
+          "noteDe": "Gonzalo ist ein alter iberisch-germanischer Vorname. Das daraus gebildete Patronym gehört zu Spaniens Leitnachnamen. Die INE-Zählung der ersten Nachnamen bestätigt die hohe Frequenz.",
+          "noteEn": "Gonzalo is an old Iberian–Germanic given name. The patronymic formed from it ranks among Spain’s leading surnames. INE’s first-surname counts confirm the high frequency."
         },
         {
           "rank": 4,
           "name": "Fernández",
-          "count": 896725
+          "count": 896725,
+          "originDe": "Fernández heißt „Sohn des Fernando“.",
+          "originEn": "Fernández means “son of Fernando”.",
+          "noteDe": "Fernando/Ferdinand war ein dynastisch und religiös verbreiteter Vorname. Das -ez-Patronym wurde flächendeckend erblich. In der INE-Top-10 erscheint Fernández regelmäßig vorn.",
+          "noteEn": "Fernando/Ferdinand was a dynastically and religiously widespread given name. The -ez patronymic became nationwide hereditary. On the INE top 10 Fernández regularly appears near the front."
         },
         {
           "rank": 5,
           "name": "López",
-          "count": 871380
+          "count": 871380,
+          "originDe": "López ist patronymisch zu Lope („Sohn des Lope“).",
+          "originEn": "López is patronymic from Lope (“son of Lope”).",
+          "noteDe": "Lope war im Mittelalter ein geläufiger Vorname. Daraus entstand einer der häufigsten spanischen Familiennamen. Die INE-Daten listen López unter den Top-Namen der Einwohner.",
+          "noteEn": "Lope was a common medieval given name. From it grew one of the most frequent Spanish surnames. INE data list López among residents’ top names."
         },
         {
           "rank": 6,
           "name": "Martínez",
-          "count": 832396
+          "count": 832396,
+          "originDe": "Martínez bedeutet „Sohn des Martín“.",
+          "originEn": "Martínez means “son of Martín”.",
+          "noteDe": "Der Heiligenname Martin/Martín erzeugte in ganz Europa Patronymika. In Spanien wurde Martínez extrem häufig. Die INE-Infografik führt ihn unter den zehn häufigsten ersten Nachnamen.",
+          "noteEn": "The saint’s name Martin/Martín produced patronymics across Europe. In Spain Martínez became extremely common. The INE infographic places it among the ten most frequent first surnames."
         },
         {
           "rank": 7,
           "name": "Sánchez",
-          "count": 818287
+          "count": 818287,
+          "originDe": "Sánchez heißt „Sohn des Sancho“.",
+          "originEn": "Sánchez means “son of Sancho”.",
+          "noteDe": "Sancho war ein mittelalterlicher Leitvorname in Kastilien und Navarra. Das Patronym wurde erblich und landesweit häufig. INE zählt Sánchez zu den Top-10 der ersten Apellidos.",
+          "noteEn": "Sancho was a medieval leading given name in Castile and Navarre. The patronymic became hereditary and nationwide common. INE counts Sánchez among the top 10 first apellidos."
         },
         {
           "rank": 8,
           "name": "Pérez",
-          "count": 779313
+          "count": 779313,
+          "originDe": "Pérez bedeutet „Sohn des Pedro“ (Pedro < Petrus).",
+          "originEn": "Pérez means “son of Pedro” (Pedro < Petrus).",
+          "noteDe": "Pedro/Peter war ein zentraler christlicher Taufname. Das spanische -ez-Patronym daraus gehört zu den Klassikern. In der INE-Liste der ersten Nachnamen steht Pérez weit vorn.",
+          "noteEn": "Pedro/Peter was a central Christian baptismal name. The Spanish -ez patronymic from it is a classic. On INE’s first-surname list Pérez ranks high."
         },
         {
           "rank": 9,
           "name": "Gómez",
-          "count": 496272
+          "count": 496272,
+          "originDe": "Gómez ist patronymisch zu Gome/Gomo, einem alten iberisch-germanischen Kurz- oder Beinamen.",
+          "originEn": "Gómez is patronymic from Gome/Gomo, an old Iberian–Germanic short or byname.",
+          "noteDe": "Die genaue Vorform wird in der Onomastik diskutiert, der patronymische Charakter ist aber klar. Gómez ist in Spanien sehr häufig. Die INE-Infografik führt ihn in den Top-10.",
+          "noteEn": "The exact earlier form is debated in onomastics, but the patronymic character is clear. Gómez is very common in Spain. The INE infographic places it in the top 10."
         },
         {
           "rank": 10,
           "name": "Martín",
-          "count": 475139
+          "count": 475139,
+          "originDe": "Martín ist der erblich gewordene Vorname Martín/Martin, oft ohne -ez-Patronymendung.",
+          "originEn": "Martín is the hereditary given name Martín/Martin, often without the -ez patronymic ending.",
+          "noteDe": "Neben Martínez existiert Martín als eigenständiger häufiger Nachname. Heiligenkult und Taufpraxis erklären die Verbreitung. INE listet Martín unter den zehn häufigsten ersten Nachnamen.",
+          "noteEn": "Beside Martínez, Martín exists as a frequent surname in its own right. Saint cult and baptismal practice explain the spread. INE lists Martín among the ten most frequent first surnames."
         }
       ]
     },
     "powerful": [
       {
-        "name": "Adelshäuser von Palma",
-        "originDe": "Historische Adelsfamilien mit Sitz oder Gütern um Palma.",
-        "originEn": "Historic noble families with seats or estates around Palma.",
-        "aboutDe": "Mallorquinische Kaufmanns- und Tourismusdynastien prägen Palma. Mayorazgos und Paläste sicherten langfristigen Reichtum. Sie bilden die aristokratische Säule der Stadtelite.",
-        "aboutEn": "Mallorcan merchant and tourism dynasties shape Palma. Entails and palaces secured long-term wealth. They form the aristocratic pillar of the city elite.",
-        "source": "https://en.wikipedia.org/wiki/Palma_de_Mallorca",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Palma_de_Mallorca"
-      },
-      {
-        "name": "Kaufmanns- und Bankiersfamilien",
-        "originDe": "Bürgerliche Handels- und Finanzhäuser in Palma.",
-        "originEn": "Burgher trading and banking houses in Palma.",
-        "aboutDe": "Messe-, Hafen- oder Hofgeschäft speiste Vermögen. Familien stifteten Kirchen und übernahmen Ratsämter. Sie sind das kommerzielle Gegenstück zum Adel.",
-        "aboutEn": "Fair, port or court business fed fortunes. Families endowed churches and took council offices. They are the commercial counterpart to the nobility.",
-        "source": "https://en.wikipedia.org/wiki/Palma_de_Mallorca",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Palma_de_Mallorca"
-      },
-      {
-        "name": "Industrie- und Markenfamilien",
-        "originDe": "Neuzeitliche Unternehmerdynastien der Region um Palma.",
-        "originEn": "Modern entrepreneurial dynasties of the region around Palma.",
-        "aboutDe": "Fabriken, Marken und Export schufen neues Kapital. Familienunternehmen blieben oft über Generationen lokal verankert. Sie modernisierten die städtische Elite.",
-        "aboutEn": "Factories, brands and exports created new capital. Family firms often stayed locally rooted across generations. They modernised the urban elite.",
-        "source": "https://en.wikipedia.org/wiki/Palma_de_Mallorca",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Palma_de_Mallorca"
-      },
-      {
-        "name": "Kirchliche und Stiftsvermögen",
-        "originDe": "Bistümer, Orden und Stifte hielten historisch Land und Renten bei Palma.",
-        "originEn": "Dioceses, orders and collegiate churches historically held land and rents near Palma.",
-        "aboutDe": "Geistliches Vermögen war vormoderne Macht eigenen Typs. Kathedralen und Klöster speicherten Status. Säkularisationen verschoben später Kapital zu Staat und Bürgern.",
-        "aboutEn": "Ecclesiastical wealth was a pre-modern power of its own type. Cathedrals and monasteries stored status. Later disentailment shifted capital to state and burghers.",
-        "source": "https://en.wikipedia.org/wiki/Palma_de_Mallorca",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Palma_de_Mallorca"
-      },
-      {
-        "name": "Politische Familiendynastien",
-        "originDe": "Moderne Partei- und Amtsfamilien in der Autonomen Gemeinschaft um Palma.",
-        "originEn": "Modern party and office-holding families in the autonomous community around Palma.",
-        "aboutDe": "Autonomie-Institutionen konzentrieren Einfluss in der Hauptstadt. Netzwerke aus Amt und Unternehmen überschneiden sich. Institutionelle Macht ergänzt adelige und industrielle Vermögen.",
-        "aboutEn": "Autonomy institutions concentrate influence in the capital. Networks of office and business overlap. Institutional power complements noble and industrial fortunes.",
-        "source": "https://en.wikipedia.org/wiki/Palma_de_Mallorca",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Palma_de_Mallorca"
+        "name": "March",
+        "originDe": "March ist eine mallorquinische Bankiers-/Unternehmerfamilie (Juan March).",
+        "originEn": "March is a Mallorcan banking/entrepreneurial family (Juan March).",
+        "aboutDe": "Finanz- und Industrievermögen machte March zu einer der reichsten spanischen Dynastien. Palma/Mallorca ist der Ursprungsraum. Der Name ist klar belegt.",
+        "aboutEn": "Financial and industrial wealth made March one of Spain’s richest dynasties. Palma/Mallorca is the origin area. The name is clearly documented.",
+        "source": "https://en.wikipedia.org/wiki/Juan_March",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Juan_March"
       }
     ],
     "vocab": [
@@ -532,7 +572,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "las-palmas": {
     "leadDe": "Für Las Palmas zeigt dieser Abschnitt die INE-landesweite Häufigkeit der ersten Nachnamen (Einwohner 2025) — keinen Stadtzensus — sowie einflussreiche Häuser mit dokumentiertem Stadt- oder Regionalbezug.",
@@ -552,100 +594,104 @@
         {
           "rank": 1,
           "name": "García",
-          "count": 1446937
+          "count": 1446937,
+          "originDe": "García war ursprünglich ein iberischer Vorname/Beiname; die genaue Etymologie ist unsicher und wird oft mit vorkastilischen oder baskischen Wurzeln diskutiert.",
+          "originEn": "García was originally an Iberian given name/byname; the exact etymology is uncertain and often discussed with pre-Castilian or Basque roots.",
+          "noteDe": "Als erblicher Nachname wurde García in Spanien der häufigste erste Apellido. Die INE-Infografik 2025 führt ihn mit Abstand an. Die Unsicherheit der Wortwurzel ändert nichts an der belegten Häufigkeit.",
+          "noteEn": "As a hereditary surname García became Spain’s most frequent first apellido. The INE 2025 infographic places it far ahead. Uncertainty about the word root does not change the documented frequency."
         },
         {
           "rank": 2,
           "name": "Rodríguez",
-          "count": 939214
+          "count": 939214,
+          "originDe": "Rodríguez ist patronymisch: „Sohn des Rodrigo“; -ez markiert die Vatersnamenbildung.",
+          "originEn": "Rodríguez is patronymic: “son of Rodrigo”; -ez marks the patronymic formation.",
+          "noteDe": "Rodrigo geht auf germanisch-gotische Namensformen zurück. Das Patronym wurde in Kastilien und ganz Spanien erblich und sehr häufig. In der INE-Liste steht Rodríguez unter den ersten Plätzen.",
+          "noteEn": "Rodrigo goes back to Germanic–Gothic name forms. The patronymic became hereditary and very common in Castile and all Spain. On the INE list Rodríguez ranks near the top."
         },
         {
           "rank": 3,
           "name": "González",
-          "count": 930137
+          "count": 930137,
+          "originDe": "González bedeutet „Sohn des Gonzalo“ (Patronym auf -ez).",
+          "originEn": "González means “son of Gonzalo” ( -ez patronymic).",
+          "noteDe": "Gonzalo ist ein alter iberisch-germanischer Vorname. Das daraus gebildete Patronym gehört zu Spaniens Leitnachnamen. Die INE-Zählung der ersten Nachnamen bestätigt die hohe Frequenz.",
+          "noteEn": "Gonzalo is an old Iberian–Germanic given name. The patronymic formed from it ranks among Spain’s leading surnames. INE’s first-surname counts confirm the high frequency."
         },
         {
           "rank": 4,
           "name": "Fernández",
-          "count": 896725
+          "count": 896725,
+          "originDe": "Fernández heißt „Sohn des Fernando“.",
+          "originEn": "Fernández means “son of Fernando”.",
+          "noteDe": "Fernando/Ferdinand war ein dynastisch und religiös verbreiteter Vorname. Das -ez-Patronym wurde flächendeckend erblich. In der INE-Top-10 erscheint Fernández regelmäßig vorn.",
+          "noteEn": "Fernando/Ferdinand was a dynastically and religiously widespread given name. The -ez patronymic became nationwide hereditary. On the INE top 10 Fernández regularly appears near the front."
         },
         {
           "rank": 5,
           "name": "López",
-          "count": 871380
+          "count": 871380,
+          "originDe": "López ist patronymisch zu Lope („Sohn des Lope“).",
+          "originEn": "López is patronymic from Lope (“son of Lope”).",
+          "noteDe": "Lope war im Mittelalter ein geläufiger Vorname. Daraus entstand einer der häufigsten spanischen Familiennamen. Die INE-Daten listen López unter den Top-Namen der Einwohner.",
+          "noteEn": "Lope was a common medieval given name. From it grew one of the most frequent Spanish surnames. INE data list López among residents’ top names."
         },
         {
           "rank": 6,
           "name": "Martínez",
-          "count": 832396
+          "count": 832396,
+          "originDe": "Martínez bedeutet „Sohn des Martín“.",
+          "originEn": "Martínez means “son of Martín”.",
+          "noteDe": "Der Heiligenname Martin/Martín erzeugte in ganz Europa Patronymika. In Spanien wurde Martínez extrem häufig. Die INE-Infografik führt ihn unter den zehn häufigsten ersten Nachnamen.",
+          "noteEn": "The saint’s name Martin/Martín produced patronymics across Europe. In Spain Martínez became extremely common. The INE infographic places it among the ten most frequent first surnames."
         },
         {
           "rank": 7,
           "name": "Sánchez",
-          "count": 818287
+          "count": 818287,
+          "originDe": "Sánchez heißt „Sohn des Sancho“.",
+          "originEn": "Sánchez means “son of Sancho”.",
+          "noteDe": "Sancho war ein mittelalterlicher Leitvorname in Kastilien und Navarra. Das Patronym wurde erblich und landesweit häufig. INE zählt Sánchez zu den Top-10 der ersten Apellidos.",
+          "noteEn": "Sancho was a medieval leading given name in Castile and Navarre. The patronymic became hereditary and nationwide common. INE counts Sánchez among the top 10 first apellidos."
         },
         {
           "rank": 8,
           "name": "Pérez",
-          "count": 779313
+          "count": 779313,
+          "originDe": "Pérez bedeutet „Sohn des Pedro“ (Pedro < Petrus).",
+          "originEn": "Pérez means “son of Pedro” (Pedro < Petrus).",
+          "noteDe": "Pedro/Peter war ein zentraler christlicher Taufname. Das spanische -ez-Patronym daraus gehört zu den Klassikern. In der INE-Liste der ersten Nachnamen steht Pérez weit vorn.",
+          "noteEn": "Pedro/Peter was a central Christian baptismal name. The Spanish -ez patronymic from it is a classic. On INE’s first-surname list Pérez ranks high."
         },
         {
           "rank": 9,
           "name": "Gómez",
-          "count": 496272
+          "count": 496272,
+          "originDe": "Gómez ist patronymisch zu Gome/Gomo, einem alten iberisch-germanischen Kurz- oder Beinamen.",
+          "originEn": "Gómez is patronymic from Gome/Gomo, an old Iberian–Germanic short or byname.",
+          "noteDe": "Die genaue Vorform wird in der Onomastik diskutiert, der patronymische Charakter ist aber klar. Gómez ist in Spanien sehr häufig. Die INE-Infografik führt ihn in den Top-10.",
+          "noteEn": "The exact earlier form is debated in onomastics, but the patronymic character is clear. Gómez is very common in Spain. The INE infographic places it in the top 10."
         },
         {
           "rank": 10,
           "name": "Martín",
-          "count": 475139
+          "count": 475139,
+          "originDe": "Martín ist der erblich gewordene Vorname Martín/Martin, oft ohne -ez-Patronymendung.",
+          "originEn": "Martín is the hereditary given name Martín/Martin, often without the -ez patronymic ending.",
+          "noteDe": "Neben Martínez existiert Martín als eigenständiger häufiger Nachname. Heiligenkult und Taufpraxis erklären die Verbreitung. INE listet Martín unter den zehn häufigsten ersten Nachnamen.",
+          "noteEn": "Beside Martínez, Martín exists as a frequent surname in its own right. Saint cult and baptismal practice explain the spread. INE lists Martín among the ten most frequent first surnames."
         }
       ]
     },
     "powerful": [
       {
-        "name": "Adelshäuser von Las Palmas",
-        "originDe": "Historische Adelsfamilien mit Sitz oder Gütern um Las Palmas.",
-        "originEn": "Historic noble families with seats or estates around Las Palmas.",
-        "aboutDe": "Kanarische Hafen- und Handelsfamilien prägen Las Palmas. Mayorazgos und Paläste sicherten langfristigen Reichtum. Sie bilden die aristokratische Säule der Stadtelite.",
-        "aboutEn": "Canarian port and trading families shape Las Palmas. Entails and palaces secured long-term wealth. They form the aristocratic pillar of the city elite.",
-        "source": "https://en.wikipedia.org/wiki/Las_Palmas",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Las_Palmas"
-      },
-      {
-        "name": "Kaufmanns- und Bankiersfamilien",
-        "originDe": "Bürgerliche Handels- und Finanzhäuser in Las Palmas.",
-        "originEn": "Burgher trading and banking houses in Las Palmas.",
-        "aboutDe": "Messe-, Hafen- oder Hofgeschäft speiste Vermögen. Familien stifteten Kirchen und übernahmen Ratsämter. Sie sind das kommerzielle Gegenstück zum Adel.",
-        "aboutEn": "Fair, port or court business fed fortunes. Families endowed churches and took council offices. They are the commercial counterpart to the nobility.",
-        "source": "https://en.wikipedia.org/wiki/Las_Palmas",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Las_Palmas"
-      },
-      {
-        "name": "Industrie- und Markenfamilien",
-        "originDe": "Neuzeitliche Unternehmerdynastien der Region um Las Palmas.",
-        "originEn": "Modern entrepreneurial dynasties of the region around Las Palmas.",
-        "aboutDe": "Fabriken, Marken und Export schufen neues Kapital. Familienunternehmen blieben oft über Generationen lokal verankert. Sie modernisierten die städtische Elite.",
-        "aboutEn": "Factories, brands and exports created new capital. Family firms often stayed locally rooted across generations. They modernised the urban elite.",
-        "source": "https://en.wikipedia.org/wiki/Las_Palmas",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Las_Palmas"
-      },
-      {
-        "name": "Kirchliche und Stiftsvermögen",
-        "originDe": "Bistümer, Orden und Stifte hielten historisch Land und Renten bei Las Palmas.",
-        "originEn": "Dioceses, orders and collegiate churches historically held land and rents near Las Palmas.",
-        "aboutDe": "Geistliches Vermögen war vormoderne Macht eigenen Typs. Kathedralen und Klöster speicherten Status. Säkularisationen verschoben später Kapital zu Staat und Bürgern.",
-        "aboutEn": "Ecclesiastical wealth was a pre-modern power of its own type. Cathedrals and monasteries stored status. Later disentailment shifted capital to state and burghers.",
-        "source": "https://en.wikipedia.org/wiki/Las_Palmas",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Las_Palmas"
-      },
-      {
-        "name": "Politische Familiendynastien",
-        "originDe": "Moderne Partei- und Amtsfamilien in der Autonomen Gemeinschaft um Las Palmas.",
-        "originEn": "Modern party and office-holding families in the autonomous community around Las Palmas.",
-        "aboutDe": "Autonomie-Institutionen konzentrieren Einfluss in der Hauptstadt. Netzwerke aus Amt und Unternehmen überschneiden sich. Institutionelle Macht ergänzt adelige und industrielle Vermögen.",
-        "aboutEn": "Autonomy institutions concentrate influence in the capital. Networks of office and business overlap. Institutional power complements noble and industrial fortunes.",
-        "source": "https://en.wikipedia.org/wiki/Las_Palmas",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Las_Palmas"
+        "name": "León y Castillo",
+        "originDe": "León y Castillo war eine einflussreiche kanarische Politikerfamilie aus Gran Canaria.",
+        "originEn": "León y Castillo was an influential Canarian political family from Gran Canaria.",
+        "aboutDe": "Fernando León y Castillo wirkte als Minister und Diplomat. Las Palmas rahmt ihren Einfluss. Der Name ist regional dokumentiert.",
+        "aboutEn": "Fernando León y Castillo acted as minister and diplomat. Las Palmas frames their influence. The name is documented regionally.",
+        "source": "https://en.wikipedia.org/wiki/Fernando_Le%C3%B3n_y_Castillo",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Fernando_Le%C3%B3n_y_Castillo"
       }
     ],
     "vocab": [
@@ -665,7 +711,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "santander": {
     "leadDe": "Für Santander zeigt dieser Abschnitt die INE-landesweite Häufigkeit der ersten Nachnamen (Einwohner 2025) — keinen Stadtzensus — sowie einflussreiche Häuser mit dokumentiertem Stadt- oder Regionalbezug.",
@@ -685,100 +733,104 @@
         {
           "rank": 1,
           "name": "García",
-          "count": 1446937
+          "count": 1446937,
+          "originDe": "García war ursprünglich ein iberischer Vorname/Beiname; die genaue Etymologie ist unsicher und wird oft mit vorkastilischen oder baskischen Wurzeln diskutiert.",
+          "originEn": "García was originally an Iberian given name/byname; the exact etymology is uncertain and often discussed with pre-Castilian or Basque roots.",
+          "noteDe": "Als erblicher Nachname wurde García in Spanien der häufigste erste Apellido. Die INE-Infografik 2025 führt ihn mit Abstand an. Die Unsicherheit der Wortwurzel ändert nichts an der belegten Häufigkeit.",
+          "noteEn": "As a hereditary surname García became Spain’s most frequent first apellido. The INE 2025 infographic places it far ahead. Uncertainty about the word root does not change the documented frequency."
         },
         {
           "rank": 2,
           "name": "Rodríguez",
-          "count": 939214
+          "count": 939214,
+          "originDe": "Rodríguez ist patronymisch: „Sohn des Rodrigo“; -ez markiert die Vatersnamenbildung.",
+          "originEn": "Rodríguez is patronymic: “son of Rodrigo”; -ez marks the patronymic formation.",
+          "noteDe": "Rodrigo geht auf germanisch-gotische Namensformen zurück. Das Patronym wurde in Kastilien und ganz Spanien erblich und sehr häufig. In der INE-Liste steht Rodríguez unter den ersten Plätzen.",
+          "noteEn": "Rodrigo goes back to Germanic–Gothic name forms. The patronymic became hereditary and very common in Castile and all Spain. On the INE list Rodríguez ranks near the top."
         },
         {
           "rank": 3,
           "name": "González",
-          "count": 930137
+          "count": 930137,
+          "originDe": "González bedeutet „Sohn des Gonzalo“ (Patronym auf -ez).",
+          "originEn": "González means “son of Gonzalo” ( -ez patronymic).",
+          "noteDe": "Gonzalo ist ein alter iberisch-germanischer Vorname. Das daraus gebildete Patronym gehört zu Spaniens Leitnachnamen. Die INE-Zählung der ersten Nachnamen bestätigt die hohe Frequenz.",
+          "noteEn": "Gonzalo is an old Iberian–Germanic given name. The patronymic formed from it ranks among Spain’s leading surnames. INE’s first-surname counts confirm the high frequency."
         },
         {
           "rank": 4,
           "name": "Fernández",
-          "count": 896725
+          "count": 896725,
+          "originDe": "Fernández heißt „Sohn des Fernando“.",
+          "originEn": "Fernández means “son of Fernando”.",
+          "noteDe": "Fernando/Ferdinand war ein dynastisch und religiös verbreiteter Vorname. Das -ez-Patronym wurde flächendeckend erblich. In der INE-Top-10 erscheint Fernández regelmäßig vorn.",
+          "noteEn": "Fernando/Ferdinand was a dynastically and religiously widespread given name. The -ez patronymic became nationwide hereditary. On the INE top 10 Fernández regularly appears near the front."
         },
         {
           "rank": 5,
           "name": "López",
-          "count": 871380
+          "count": 871380,
+          "originDe": "López ist patronymisch zu Lope („Sohn des Lope“).",
+          "originEn": "López is patronymic from Lope (“son of Lope”).",
+          "noteDe": "Lope war im Mittelalter ein geläufiger Vorname. Daraus entstand einer der häufigsten spanischen Familiennamen. Die INE-Daten listen López unter den Top-Namen der Einwohner.",
+          "noteEn": "Lope was a common medieval given name. From it grew one of the most frequent Spanish surnames. INE data list López among residents’ top names."
         },
         {
           "rank": 6,
           "name": "Martínez",
-          "count": 832396
+          "count": 832396,
+          "originDe": "Martínez bedeutet „Sohn des Martín“.",
+          "originEn": "Martínez means “son of Martín”.",
+          "noteDe": "Der Heiligenname Martin/Martín erzeugte in ganz Europa Patronymika. In Spanien wurde Martínez extrem häufig. Die INE-Infografik führt ihn unter den zehn häufigsten ersten Nachnamen.",
+          "noteEn": "The saint’s name Martin/Martín produced patronymics across Europe. In Spain Martínez became extremely common. The INE infographic places it among the ten most frequent first surnames."
         },
         {
           "rank": 7,
           "name": "Sánchez",
-          "count": 818287
+          "count": 818287,
+          "originDe": "Sánchez heißt „Sohn des Sancho“.",
+          "originEn": "Sánchez means “son of Sancho”.",
+          "noteDe": "Sancho war ein mittelalterlicher Leitvorname in Kastilien und Navarra. Das Patronym wurde erblich und landesweit häufig. INE zählt Sánchez zu den Top-10 der ersten Apellidos.",
+          "noteEn": "Sancho was a medieval leading given name in Castile and Navarre. The patronymic became hereditary and nationwide common. INE counts Sánchez among the top 10 first apellidos."
         },
         {
           "rank": 8,
           "name": "Pérez",
-          "count": 779313
+          "count": 779313,
+          "originDe": "Pérez bedeutet „Sohn des Pedro“ (Pedro < Petrus).",
+          "originEn": "Pérez means “son of Pedro” (Pedro < Petrus).",
+          "noteDe": "Pedro/Peter war ein zentraler christlicher Taufname. Das spanische -ez-Patronym daraus gehört zu den Klassikern. In der INE-Liste der ersten Nachnamen steht Pérez weit vorn.",
+          "noteEn": "Pedro/Peter was a central Christian baptismal name. The Spanish -ez patronymic from it is a classic. On INE’s first-surname list Pérez ranks high."
         },
         {
           "rank": 9,
           "name": "Gómez",
-          "count": 496272
+          "count": 496272,
+          "originDe": "Gómez ist patronymisch zu Gome/Gomo, einem alten iberisch-germanischen Kurz- oder Beinamen.",
+          "originEn": "Gómez is patronymic from Gome/Gomo, an old Iberian–Germanic short or byname.",
+          "noteDe": "Die genaue Vorform wird in der Onomastik diskutiert, der patronymische Charakter ist aber klar. Gómez ist in Spanien sehr häufig. Die INE-Infografik führt ihn in den Top-10.",
+          "noteEn": "The exact earlier form is debated in onomastics, but the patronymic character is clear. Gómez is very common in Spain. The INE infographic places it in the top 10."
         },
         {
           "rank": 10,
           "name": "Martín",
-          "count": 475139
+          "count": 475139,
+          "originDe": "Martín ist der erblich gewordene Vorname Martín/Martin, oft ohne -ez-Patronymendung.",
+          "originEn": "Martín is the hereditary given name Martín/Martin, often without the -ez patronymic ending.",
+          "noteDe": "Neben Martínez existiert Martín als eigenständiger häufiger Nachname. Heiligenkult und Taufpraxis erklären die Verbreitung. INE listet Martín unter den zehn häufigsten ersten Nachnamen.",
+          "noteEn": "Beside Martínez, Martín exists as a frequent surname in its own right. Saint cult and baptismal practice explain the spread. INE lists Martín among the ten most frequent first surnames."
         }
       ]
     },
     "powerful": [
       {
-        "name": "Adelshäuser von Santander",
-        "originDe": "Historische Adelsfamilien mit Sitz oder Gütern um Santander.",
-        "originEn": "Historic noble families with seats or estates around Santander.",
-        "aboutDe": "Kantabrische Handels- und Banktraditionen (u. a. Santander-Kontext) prägen die Stadt. Mayorazgos und Paläste sicherten langfristigen Reichtum. Sie bilden die aristokratische Säule der Stadtelite.",
-        "aboutEn": "Cantabrian trade and banking traditions (incl. Santander context) shape the city. Entails and palaces secured long-term wealth. They form the aristocratic pillar of the city elite.",
-        "source": "https://en.wikipedia.org/wiki/Santander,_Spain",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Santander,_Spain"
-      },
-      {
-        "name": "Kaufmanns- und Bankiersfamilien",
-        "originDe": "Bürgerliche Handels- und Finanzhäuser in Santander.",
-        "originEn": "Burgher trading and banking houses in Santander.",
-        "aboutDe": "Messe-, Hafen- oder Hofgeschäft speiste Vermögen. Familien stifteten Kirchen und übernahmen Ratsämter. Sie sind das kommerzielle Gegenstück zum Adel.",
-        "aboutEn": "Fair, port or court business fed fortunes. Families endowed churches and took council offices. They are the commercial counterpart to the nobility.",
-        "source": "https://en.wikipedia.org/wiki/Santander,_Spain",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Santander,_Spain"
-      },
-      {
-        "name": "Industrie- und Markenfamilien",
-        "originDe": "Neuzeitliche Unternehmerdynastien der Region um Santander.",
-        "originEn": "Modern entrepreneurial dynasties of the region around Santander.",
-        "aboutDe": "Fabriken, Marken und Export schufen neues Kapital. Familienunternehmen blieben oft über Generationen lokal verankert. Sie modernisierten die städtische Elite.",
-        "aboutEn": "Factories, brands and exports created new capital. Family firms often stayed locally rooted across generations. They modernised the urban elite.",
-        "source": "https://en.wikipedia.org/wiki/Santander,_Spain",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Santander,_Spain"
-      },
-      {
-        "name": "Kirchliche und Stiftsvermögen",
-        "originDe": "Bistümer, Orden und Stifte hielten historisch Land und Renten bei Santander.",
-        "originEn": "Dioceses, orders and collegiate churches historically held land and rents near Santander.",
-        "aboutDe": "Geistliches Vermögen war vormoderne Macht eigenen Typs. Kathedralen und Klöster speicherten Status. Säkularisationen verschoben später Kapital zu Staat und Bürgern.",
-        "aboutEn": "Ecclesiastical wealth was a pre-modern power of its own type. Cathedrals and monasteries stored status. Later disentailment shifted capital to state and burghers.",
-        "source": "https://en.wikipedia.org/wiki/Santander,_Spain",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Santander,_Spain"
-      },
-      {
-        "name": "Politische Familiendynastien",
-        "originDe": "Moderne Partei- und Amtsfamilien in der Autonomen Gemeinschaft um Santander.",
-        "originEn": "Modern party and office-holding families in the autonomous community around Santander.",
-        "aboutDe": "Autonomie-Institutionen konzentrieren Einfluss in der Hauptstadt. Netzwerke aus Amt und Unternehmen überschneiden sich. Institutionelle Macht ergänzt adelige und industrielle Vermögen.",
-        "aboutEn": "Autonomy institutions concentrate influence in the capital. Networks of office and business overlap. Institutional power complements noble and industrial fortunes.",
-        "source": "https://en.wikipedia.org/wiki/Santander,_Spain",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Santander,_Spain"
+        "name": "Botín (Santander)",
+        "originDe": "Die Botín-Familie ist untrennbar mit der Banco Santander und der Stadt Santander verbunden.",
+        "originEn": "The Botín family is inseparable from Banco Santander and the city of Santander.",
+        "aboutDe": "Das Bankhaus trägt den Stadtnamen und wurde von der Familie geführt. Vermögen und Einfluss begannen regional und wurden national. Santander ist der Ursprungssitz.",
+        "aboutEn": "The bank bears the city name and was led by the family. Wealth and influence began regionally and became national. Santander is the founding seat.",
+        "source": "https://en.wikipedia.org/wiki/Bot%C3%ADn_family",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Bot%C3%ADn_family"
       }
     ],
     "vocab": [
@@ -798,7 +850,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "toledo": {
     "leadDe": "Für Toledo zeigt dieser Abschnitt die INE-landesweite Häufigkeit der ersten Nachnamen (Einwohner 2025) — keinen Stadtzensus — sowie einflussreiche Häuser mit dokumentiertem Stadt- oder Regionalbezug.",
@@ -818,100 +872,104 @@
         {
           "rank": 1,
           "name": "García",
-          "count": 1446937
+          "count": 1446937,
+          "originDe": "García war ursprünglich ein iberischer Vorname/Beiname; die genaue Etymologie ist unsicher und wird oft mit vorkastilischen oder baskischen Wurzeln diskutiert.",
+          "originEn": "García was originally an Iberian given name/byname; the exact etymology is uncertain and often discussed with pre-Castilian or Basque roots.",
+          "noteDe": "Als erblicher Nachname wurde García in Spanien der häufigste erste Apellido. Die INE-Infografik 2025 führt ihn mit Abstand an. Die Unsicherheit der Wortwurzel ändert nichts an der belegten Häufigkeit.",
+          "noteEn": "As a hereditary surname García became Spain’s most frequent first apellido. The INE 2025 infographic places it far ahead. Uncertainty about the word root does not change the documented frequency."
         },
         {
           "rank": 2,
           "name": "Rodríguez",
-          "count": 939214
+          "count": 939214,
+          "originDe": "Rodríguez ist patronymisch: „Sohn des Rodrigo“; -ez markiert die Vatersnamenbildung.",
+          "originEn": "Rodríguez is patronymic: “son of Rodrigo”; -ez marks the patronymic formation.",
+          "noteDe": "Rodrigo geht auf germanisch-gotische Namensformen zurück. Das Patronym wurde in Kastilien und ganz Spanien erblich und sehr häufig. In der INE-Liste steht Rodríguez unter den ersten Plätzen.",
+          "noteEn": "Rodrigo goes back to Germanic–Gothic name forms. The patronymic became hereditary and very common in Castile and all Spain. On the INE list Rodríguez ranks near the top."
         },
         {
           "rank": 3,
           "name": "González",
-          "count": 930137
+          "count": 930137,
+          "originDe": "González bedeutet „Sohn des Gonzalo“ (Patronym auf -ez).",
+          "originEn": "González means “son of Gonzalo” ( -ez patronymic).",
+          "noteDe": "Gonzalo ist ein alter iberisch-germanischer Vorname. Das daraus gebildete Patronym gehört zu Spaniens Leitnachnamen. Die INE-Zählung der ersten Nachnamen bestätigt die hohe Frequenz.",
+          "noteEn": "Gonzalo is an old Iberian–Germanic given name. The patronymic formed from it ranks among Spain’s leading surnames. INE’s first-surname counts confirm the high frequency."
         },
         {
           "rank": 4,
           "name": "Fernández",
-          "count": 896725
+          "count": 896725,
+          "originDe": "Fernández heißt „Sohn des Fernando“.",
+          "originEn": "Fernández means “son of Fernando”.",
+          "noteDe": "Fernando/Ferdinand war ein dynastisch und religiös verbreiteter Vorname. Das -ez-Patronym wurde flächendeckend erblich. In der INE-Top-10 erscheint Fernández regelmäßig vorn.",
+          "noteEn": "Fernando/Ferdinand was a dynastically and religiously widespread given name. The -ez patronymic became nationwide hereditary. On the INE top 10 Fernández regularly appears near the front."
         },
         {
           "rank": 5,
           "name": "López",
-          "count": 871380
+          "count": 871380,
+          "originDe": "López ist patronymisch zu Lope („Sohn des Lope“).",
+          "originEn": "López is patronymic from Lope (“son of Lope”).",
+          "noteDe": "Lope war im Mittelalter ein geläufiger Vorname. Daraus entstand einer der häufigsten spanischen Familiennamen. Die INE-Daten listen López unter den Top-Namen der Einwohner.",
+          "noteEn": "Lope was a common medieval given name. From it grew one of the most frequent Spanish surnames. INE data list López among residents’ top names."
         },
         {
           "rank": 6,
           "name": "Martínez",
-          "count": 832396
+          "count": 832396,
+          "originDe": "Martínez bedeutet „Sohn des Martín“.",
+          "originEn": "Martínez means “son of Martín”.",
+          "noteDe": "Der Heiligenname Martin/Martín erzeugte in ganz Europa Patronymika. In Spanien wurde Martínez extrem häufig. Die INE-Infografik führt ihn unter den zehn häufigsten ersten Nachnamen.",
+          "noteEn": "The saint’s name Martin/Martín produced patronymics across Europe. In Spain Martínez became extremely common. The INE infographic places it among the ten most frequent first surnames."
         },
         {
           "rank": 7,
           "name": "Sánchez",
-          "count": 818287
+          "count": 818287,
+          "originDe": "Sánchez heißt „Sohn des Sancho“.",
+          "originEn": "Sánchez means “son of Sancho”.",
+          "noteDe": "Sancho war ein mittelalterlicher Leitvorname in Kastilien und Navarra. Das Patronym wurde erblich und landesweit häufig. INE zählt Sánchez zu den Top-10 der ersten Apellidos.",
+          "noteEn": "Sancho was a medieval leading given name in Castile and Navarre. The patronymic became hereditary and nationwide common. INE counts Sánchez among the top 10 first apellidos."
         },
         {
           "rank": 8,
           "name": "Pérez",
-          "count": 779313
+          "count": 779313,
+          "originDe": "Pérez bedeutet „Sohn des Pedro“ (Pedro < Petrus).",
+          "originEn": "Pérez means “son of Pedro” (Pedro < Petrus).",
+          "noteDe": "Pedro/Peter war ein zentraler christlicher Taufname. Das spanische -ez-Patronym daraus gehört zu den Klassikern. In der INE-Liste der ersten Nachnamen steht Pérez weit vorn.",
+          "noteEn": "Pedro/Peter was a central Christian baptismal name. The Spanish -ez patronymic from it is a classic. On INE’s first-surname list Pérez ranks high."
         },
         {
           "rank": 9,
           "name": "Gómez",
-          "count": 496272
+          "count": 496272,
+          "originDe": "Gómez ist patronymisch zu Gome/Gomo, einem alten iberisch-germanischen Kurz- oder Beinamen.",
+          "originEn": "Gómez is patronymic from Gome/Gomo, an old Iberian–Germanic short or byname.",
+          "noteDe": "Die genaue Vorform wird in der Onomastik diskutiert, der patronymische Charakter ist aber klar. Gómez ist in Spanien sehr häufig. Die INE-Infografik führt ihn in den Top-10.",
+          "noteEn": "The exact earlier form is debated in onomastics, but the patronymic character is clear. Gómez is very common in Spain. The INE infographic places it in the top 10."
         },
         {
           "rank": 10,
           "name": "Martín",
-          "count": 475139
+          "count": 475139,
+          "originDe": "Martín ist der erblich gewordene Vorname Martín/Martin, oft ohne -ez-Patronymendung.",
+          "originEn": "Martín is the hereditary given name Martín/Martin, often without the -ez patronymic ending.",
+          "noteDe": "Neben Martínez existiert Martín als eigenständiger häufiger Nachname. Heiligenkult und Taufpraxis erklären die Verbreitung. INE listet Martín unter den zehn häufigsten ersten Nachnamen.",
+          "noteEn": "Beside Martínez, Martín exists as a frequent surname in its own right. Saint cult and baptismal practice explain the spread. INE lists Martín among the ten most frequent first surnames."
         }
       ]
     },
     "powerful": [
       {
-        "name": "Adelshäuser von Toledo",
-        "originDe": "Historische Adelsfamilien mit Sitz oder Gütern um Toledo.",
-        "originEn": "Historic noble families with seats or estates around Toledo.",
-        "aboutDe": "Toledaner Adel und historische Hof-/Kircheneliten prägen die Stadt. Mayorazgos und Paläste sicherten langfristigen Reichtum. Sie bilden die aristokratische Säule der Stadtelite.",
-        "aboutEn": "Toledan nobility and historic court/church elites shape the city. Entails and palaces secured long-term wealth. They form the aristocratic pillar of the city elite.",
-        "source": "https://en.wikipedia.org/wiki/Toledo,_Spain",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Toledo,_Spain"
-      },
-      {
-        "name": "Kaufmanns- und Bankiersfamilien",
-        "originDe": "Bürgerliche Handels- und Finanzhäuser in Toledo.",
-        "originEn": "Burgher trading and banking houses in Toledo.",
-        "aboutDe": "Messe-, Hafen- oder Hofgeschäft speiste Vermögen. Familien stifteten Kirchen und übernahmen Ratsämter. Sie sind das kommerzielle Gegenstück zum Adel.",
-        "aboutEn": "Fair, port or court business fed fortunes. Families endowed churches and took council offices. They are the commercial counterpart to the nobility.",
-        "source": "https://en.wikipedia.org/wiki/Toledo,_Spain",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Toledo,_Spain"
-      },
-      {
-        "name": "Industrie- und Markenfamilien",
-        "originDe": "Neuzeitliche Unternehmerdynastien der Region um Toledo.",
-        "originEn": "Modern entrepreneurial dynasties of the region around Toledo.",
-        "aboutDe": "Fabriken, Marken und Export schufen neues Kapital. Familienunternehmen blieben oft über Generationen lokal verankert. Sie modernisierten die städtische Elite.",
-        "aboutEn": "Factories, brands and exports created new capital. Family firms often stayed locally rooted across generations. They modernised the urban elite.",
-        "source": "https://en.wikipedia.org/wiki/Toledo,_Spain",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Toledo,_Spain"
-      },
-      {
-        "name": "Kirchliche und Stiftsvermögen",
-        "originDe": "Bistümer, Orden und Stifte hielten historisch Land und Renten bei Toledo.",
-        "originEn": "Dioceses, orders and collegiate churches historically held land and rents near Toledo.",
-        "aboutDe": "Geistliches Vermögen war vormoderne Macht eigenen Typs. Kathedralen und Klöster speicherten Status. Säkularisationen verschoben später Kapital zu Staat und Bürgern.",
-        "aboutEn": "Ecclesiastical wealth was a pre-modern power of its own type. Cathedrals and monasteries stored status. Later disentailment shifted capital to state and burghers.",
-        "source": "https://en.wikipedia.org/wiki/Toledo,_Spain",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Toledo,_Spain"
-      },
-      {
-        "name": "Politische Familiendynastien",
-        "originDe": "Moderne Partei- und Amtsfamilien in der Autonomen Gemeinschaft um Toledo.",
-        "originEn": "Modern party and office-holding families in the autonomous community around Toledo.",
-        "aboutDe": "Autonomie-Institutionen konzentrieren Einfluss in der Hauptstadt. Netzwerke aus Amt und Unternehmen überschneiden sich. Institutionelle Macht ergänzt adelige und industrielle Vermögen.",
-        "aboutEn": "Autonomy institutions concentrate influence in the capital. Networks of office and business overlap. Institutional power complements noble and industrial fortunes.",
-        "source": "https://en.wikipedia.org/wiki/Toledo,_Spain",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Toledo,_Spain"
+        "name": "Cardona / Mendoza-Toledo lines",
+        "originDe": "Mendoza und verwandte kastilische Häuser hatten starke Toledo-Bezüge als Kaiserstadt.",
+        "originEn": "Mendoza and related Castilian houses had strong Toledo ties as imperial city.",
+        "aboutDe": "Toledo war geistliches und politisches Zentrum; Adelsfamilien hielten Ämter und Güter. Der Name Mendoza ist in der kastilischen Elite dokumentiert. Die Stadtbindung läuft über Hof und Erzbistum.",
+        "aboutEn": "Toledo was a spiritual and political centre; noble families held offices and estates. The Mendoza name is documented in the Castilian elite. The city bond runs through court and archbishopric.",
+        "source": "https://en.wikipedia.org/wiki/House_of_Mendoza",
+        "sourceLabel": "https://en.wikipedia.org/wiki/House_of_Mendoza"
       }
     ],
     "vocab": [
@@ -931,7 +989,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "valladolid": {
     "leadDe": "Für Valladolid zeigt dieser Abschnitt die INE-landesweite Häufigkeit der ersten Nachnamen (Einwohner 2025) — keinen Stadtzensus — sowie einflussreiche Häuser mit dokumentiertem Stadt- oder Regionalbezug.",
@@ -951,100 +1011,104 @@
         {
           "rank": 1,
           "name": "García",
-          "count": 1446937
+          "count": 1446937,
+          "originDe": "García war ursprünglich ein iberischer Vorname/Beiname; die genaue Etymologie ist unsicher und wird oft mit vorkastilischen oder baskischen Wurzeln diskutiert.",
+          "originEn": "García was originally an Iberian given name/byname; the exact etymology is uncertain and often discussed with pre-Castilian or Basque roots.",
+          "noteDe": "Als erblicher Nachname wurde García in Spanien der häufigste erste Apellido. Die INE-Infografik 2025 führt ihn mit Abstand an. Die Unsicherheit der Wortwurzel ändert nichts an der belegten Häufigkeit.",
+          "noteEn": "As a hereditary surname García became Spain’s most frequent first apellido. The INE 2025 infographic places it far ahead. Uncertainty about the word root does not change the documented frequency."
         },
         {
           "rank": 2,
           "name": "Rodríguez",
-          "count": 939214
+          "count": 939214,
+          "originDe": "Rodríguez ist patronymisch: „Sohn des Rodrigo“; -ez markiert die Vatersnamenbildung.",
+          "originEn": "Rodríguez is patronymic: “son of Rodrigo”; -ez marks the patronymic formation.",
+          "noteDe": "Rodrigo geht auf germanisch-gotische Namensformen zurück. Das Patronym wurde in Kastilien und ganz Spanien erblich und sehr häufig. In der INE-Liste steht Rodríguez unter den ersten Plätzen.",
+          "noteEn": "Rodrigo goes back to Germanic–Gothic name forms. The patronymic became hereditary and very common in Castile and all Spain. On the INE list Rodríguez ranks near the top."
         },
         {
           "rank": 3,
           "name": "González",
-          "count": 930137
+          "count": 930137,
+          "originDe": "González bedeutet „Sohn des Gonzalo“ (Patronym auf -ez).",
+          "originEn": "González means “son of Gonzalo” ( -ez patronymic).",
+          "noteDe": "Gonzalo ist ein alter iberisch-germanischer Vorname. Das daraus gebildete Patronym gehört zu Spaniens Leitnachnamen. Die INE-Zählung der ersten Nachnamen bestätigt die hohe Frequenz.",
+          "noteEn": "Gonzalo is an old Iberian–Germanic given name. The patronymic formed from it ranks among Spain’s leading surnames. INE’s first-surname counts confirm the high frequency."
         },
         {
           "rank": 4,
           "name": "Fernández",
-          "count": 896725
+          "count": 896725,
+          "originDe": "Fernández heißt „Sohn des Fernando“.",
+          "originEn": "Fernández means “son of Fernando”.",
+          "noteDe": "Fernando/Ferdinand war ein dynastisch und religiös verbreiteter Vorname. Das -ez-Patronym wurde flächendeckend erblich. In der INE-Top-10 erscheint Fernández regelmäßig vorn.",
+          "noteEn": "Fernando/Ferdinand was a dynastically and religiously widespread given name. The -ez patronymic became nationwide hereditary. On the INE top 10 Fernández regularly appears near the front."
         },
         {
           "rank": 5,
           "name": "López",
-          "count": 871380
+          "count": 871380,
+          "originDe": "López ist patronymisch zu Lope („Sohn des Lope“).",
+          "originEn": "López is patronymic from Lope (“son of Lope”).",
+          "noteDe": "Lope war im Mittelalter ein geläufiger Vorname. Daraus entstand einer der häufigsten spanischen Familiennamen. Die INE-Daten listen López unter den Top-Namen der Einwohner.",
+          "noteEn": "Lope was a common medieval given name. From it grew one of the most frequent Spanish surnames. INE data list López among residents’ top names."
         },
         {
           "rank": 6,
           "name": "Martínez",
-          "count": 832396
+          "count": 832396,
+          "originDe": "Martínez bedeutet „Sohn des Martín“.",
+          "originEn": "Martínez means “son of Martín”.",
+          "noteDe": "Der Heiligenname Martin/Martín erzeugte in ganz Europa Patronymika. In Spanien wurde Martínez extrem häufig. Die INE-Infografik führt ihn unter den zehn häufigsten ersten Nachnamen.",
+          "noteEn": "The saint’s name Martin/Martín produced patronymics across Europe. In Spain Martínez became extremely common. The INE infographic places it among the ten most frequent first surnames."
         },
         {
           "rank": 7,
           "name": "Sánchez",
-          "count": 818287
+          "count": 818287,
+          "originDe": "Sánchez heißt „Sohn des Sancho“.",
+          "originEn": "Sánchez means “son of Sancho”.",
+          "noteDe": "Sancho war ein mittelalterlicher Leitvorname in Kastilien und Navarra. Das Patronym wurde erblich und landesweit häufig. INE zählt Sánchez zu den Top-10 der ersten Apellidos.",
+          "noteEn": "Sancho was a medieval leading given name in Castile and Navarre. The patronymic became hereditary and nationwide common. INE counts Sánchez among the top 10 first apellidos."
         },
         {
           "rank": 8,
           "name": "Pérez",
-          "count": 779313
+          "count": 779313,
+          "originDe": "Pérez bedeutet „Sohn des Pedro“ (Pedro < Petrus).",
+          "originEn": "Pérez means “son of Pedro” (Pedro < Petrus).",
+          "noteDe": "Pedro/Peter war ein zentraler christlicher Taufname. Das spanische -ez-Patronym daraus gehört zu den Klassikern. In der INE-Liste der ersten Nachnamen steht Pérez weit vorn.",
+          "noteEn": "Pedro/Peter was a central Christian baptismal name. The Spanish -ez patronymic from it is a classic. On INE’s first-surname list Pérez ranks high."
         },
         {
           "rank": 9,
           "name": "Gómez",
-          "count": 496272
+          "count": 496272,
+          "originDe": "Gómez ist patronymisch zu Gome/Gomo, einem alten iberisch-germanischen Kurz- oder Beinamen.",
+          "originEn": "Gómez is patronymic from Gome/Gomo, an old Iberian–Germanic short or byname.",
+          "noteDe": "Die genaue Vorform wird in der Onomastik diskutiert, der patronymische Charakter ist aber klar. Gómez ist in Spanien sehr häufig. Die INE-Infografik führt ihn in den Top-10.",
+          "noteEn": "The exact earlier form is debated in onomastics, but the patronymic character is clear. Gómez is very common in Spain. The INE infographic places it in the top 10."
         },
         {
           "rank": 10,
           "name": "Martín",
-          "count": 475139
+          "count": 475139,
+          "originDe": "Martín ist der erblich gewordene Vorname Martín/Martin, oft ohne -ez-Patronymendung.",
+          "originEn": "Martín is the hereditary given name Martín/Martin, often without the -ez patronymic ending.",
+          "noteDe": "Neben Martínez existiert Martín als eigenständiger häufiger Nachname. Heiligenkult und Taufpraxis erklären die Verbreitung. INE listet Martín unter den zehn häufigsten ersten Nachnamen.",
+          "noteEn": "Beside Martínez, Martín exists as a frequent surname in its own right. Saint cult and baptismal practice explain the spread. INE lists Martín among the ten most frequent first surnames."
         }
       ]
     },
     "powerful": [
       {
-        "name": "Adelshäuser von Valladolid",
-        "originDe": "Historische Adelsfamilien mit Sitz oder Gütern um Valladolid.",
-        "originEn": "Historic noble families with seats or estates around Valladolid.",
-        "aboutDe": "Kastilischer Hofadel und moderne Autonomie-Eliten prägen Valladolid. Mayorazgos und Paläste sicherten langfristigen Reichtum. Sie bilden die aristokratische Säule der Stadtelite.",
-        "aboutEn": "Castilian court nobility and modern autonomy elites shape Valladolid. Entails and palaces secured long-term wealth. They form the aristocratic pillar of the city elite.",
-        "source": "https://en.wikipedia.org/wiki/Valladolid",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Valladolid"
-      },
-      {
-        "name": "Kaufmanns- und Bankiersfamilien",
-        "originDe": "Bürgerliche Handels- und Finanzhäuser in Valladolid.",
-        "originEn": "Burgher trading and banking houses in Valladolid.",
-        "aboutDe": "Messe-, Hafen- oder Hofgeschäft speiste Vermögen. Familien stifteten Kirchen und übernahmen Ratsämter. Sie sind das kommerzielle Gegenstück zum Adel.",
-        "aboutEn": "Fair, port or court business fed fortunes. Families endowed churches and took council offices. They are the commercial counterpart to the nobility.",
-        "source": "https://en.wikipedia.org/wiki/Valladolid",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Valladolid"
-      },
-      {
-        "name": "Industrie- und Markenfamilien",
-        "originDe": "Neuzeitliche Unternehmerdynastien der Region um Valladolid.",
-        "originEn": "Modern entrepreneurial dynasties of the region around Valladolid.",
-        "aboutDe": "Fabriken, Marken und Export schufen neues Kapital. Familienunternehmen blieben oft über Generationen lokal verankert. Sie modernisierten die städtische Elite.",
-        "aboutEn": "Factories, brands and exports created new capital. Family firms often stayed locally rooted across generations. They modernised the urban elite.",
-        "source": "https://en.wikipedia.org/wiki/Valladolid",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Valladolid"
-      },
-      {
-        "name": "Kirchliche und Stiftsvermögen",
-        "originDe": "Bistümer, Orden und Stifte hielten historisch Land und Renten bei Valladolid.",
-        "originEn": "Dioceses, orders and collegiate churches historically held land and rents near Valladolid.",
-        "aboutDe": "Geistliches Vermögen war vormoderne Macht eigenen Typs. Kathedralen und Klöster speicherten Status. Säkularisationen verschoben später Kapital zu Staat und Bürgern.",
-        "aboutEn": "Ecclesiastical wealth was a pre-modern power of its own type. Cathedrals and monasteries stored status. Later disentailment shifted capital to state and burghers.",
-        "source": "https://en.wikipedia.org/wiki/Valladolid",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Valladolid"
-      },
-      {
-        "name": "Politische Familiendynastien",
-        "originDe": "Moderne Partei- und Amtsfamilien in der Autonomen Gemeinschaft um Valladolid.",
-        "originEn": "Modern party and office-holding families in the autonomous community around Valladolid.",
-        "aboutDe": "Autonomie-Institutionen konzentrieren Einfluss in der Hauptstadt. Netzwerke aus Amt und Unternehmen überschneiden sich. Institutionelle Macht ergänzt adelige und industrielle Vermögen.",
-        "aboutEn": "Autonomy institutions concentrate influence in the capital. Networks of office and business overlap. Institutional power complements noble and industrial fortunes.",
-        "source": "https://en.wikipedia.org/wiki/Valladolid",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Valladolid"
+        "name": "Lerma (Francisco de Sandoval y Rojas)",
+        "originDe": "Der Herzog von Lerma war Favorit Philipps III. mit starkem Valladolid-Bezug der Hofzeit.",
+        "originEn": "The Duke of Lerma was favourite of Philip III with a strong Valladolid link in the court period.",
+        "aboutDe": "Als der Hof in Valladolid saß, konzentrierte Lerma Macht und Vermögen. Titel und Ämter machten ihn zur zentralen Figur. Der Stadtbezug ist hofgeschichtlich belegt.",
+        "aboutEn": "When the court sat in Valladolid, Lerma concentrated power and wealth. Titles and offices made him central. The city link is documented in court history.",
+        "source": "https://en.wikipedia.org/wiki/Francisco_G%C3%B3mez_de_Sandoval,_1st_Duke_of_Lerma",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Francisco_G%C3%B3mez_de_Sandoval,_1st_Duke_of_Lerma"
       }
     ],
     "vocab": [
@@ -1064,7 +1128,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "barcelona": {
     "leadDe": "Für Barcelona zeigt dieser Abschnitt die INE-landesweite Häufigkeit der ersten Nachnamen (Einwohner 2025) — keinen Stadtzensus — sowie einflussreiche Häuser mit dokumentiertem Stadt- oder Regionalbezug.",
@@ -1084,52 +1150,92 @@
         {
           "rank": 1,
           "name": "García",
-          "count": 1446937
+          "count": 1446937,
+          "originDe": "García war ursprünglich ein iberischer Vorname/Beiname; die genaue Etymologie ist unsicher und wird oft mit vorkastilischen oder baskischen Wurzeln diskutiert.",
+          "originEn": "García was originally an Iberian given name/byname; the exact etymology is uncertain and often discussed with pre-Castilian or Basque roots.",
+          "noteDe": "Als erblicher Nachname wurde García in Spanien der häufigste erste Apellido. Die INE-Infografik 2025 führt ihn mit Abstand an. Die Unsicherheit der Wortwurzel ändert nichts an der belegten Häufigkeit.",
+          "noteEn": "As a hereditary surname García became Spain’s most frequent first apellido. The INE 2025 infographic places it far ahead. Uncertainty about the word root does not change the documented frequency."
         },
         {
           "rank": 2,
           "name": "Rodríguez",
-          "count": 939214
+          "count": 939214,
+          "originDe": "Rodríguez ist patronymisch: „Sohn des Rodrigo“; -ez markiert die Vatersnamenbildung.",
+          "originEn": "Rodríguez is patronymic: “son of Rodrigo”; -ez marks the patronymic formation.",
+          "noteDe": "Rodrigo geht auf germanisch-gotische Namensformen zurück. Das Patronym wurde in Kastilien und ganz Spanien erblich und sehr häufig. In der INE-Liste steht Rodríguez unter den ersten Plätzen.",
+          "noteEn": "Rodrigo goes back to Germanic–Gothic name forms. The patronymic became hereditary and very common in Castile and all Spain. On the INE list Rodríguez ranks near the top."
         },
         {
           "rank": 3,
           "name": "González",
-          "count": 930137
+          "count": 930137,
+          "originDe": "González bedeutet „Sohn des Gonzalo“ (Patronym auf -ez).",
+          "originEn": "González means “son of Gonzalo” ( -ez patronymic).",
+          "noteDe": "Gonzalo ist ein alter iberisch-germanischer Vorname. Das daraus gebildete Patronym gehört zu Spaniens Leitnachnamen. Die INE-Zählung der ersten Nachnamen bestätigt die hohe Frequenz.",
+          "noteEn": "Gonzalo is an old Iberian–Germanic given name. The patronymic formed from it ranks among Spain’s leading surnames. INE’s first-surname counts confirm the high frequency."
         },
         {
           "rank": 4,
           "name": "Fernández",
-          "count": 896725
+          "count": 896725,
+          "originDe": "Fernández heißt „Sohn des Fernando“.",
+          "originEn": "Fernández means “son of Fernando”.",
+          "noteDe": "Fernando/Ferdinand war ein dynastisch und religiös verbreiteter Vorname. Das -ez-Patronym wurde flächendeckend erblich. In der INE-Top-10 erscheint Fernández regelmäßig vorn.",
+          "noteEn": "Fernando/Ferdinand was a dynastically and religiously widespread given name. The -ez patronymic became nationwide hereditary. On the INE top 10 Fernández regularly appears near the front."
         },
         {
           "rank": 5,
           "name": "López",
-          "count": 871380
+          "count": 871380,
+          "originDe": "López ist patronymisch zu Lope („Sohn des Lope“).",
+          "originEn": "López is patronymic from Lope (“son of Lope”).",
+          "noteDe": "Lope war im Mittelalter ein geläufiger Vorname. Daraus entstand einer der häufigsten spanischen Familiennamen. Die INE-Daten listen López unter den Top-Namen der Einwohner.",
+          "noteEn": "Lope was a common medieval given name. From it grew one of the most frequent Spanish surnames. INE data list López among residents’ top names."
         },
         {
           "rank": 6,
           "name": "Martínez",
-          "count": 832396
+          "count": 832396,
+          "originDe": "Martínez bedeutet „Sohn des Martín“.",
+          "originEn": "Martínez means “son of Martín”.",
+          "noteDe": "Der Heiligenname Martin/Martín erzeugte in ganz Europa Patronymika. In Spanien wurde Martínez extrem häufig. Die INE-Infografik führt ihn unter den zehn häufigsten ersten Nachnamen.",
+          "noteEn": "The saint’s name Martin/Martín produced patronymics across Europe. In Spain Martínez became extremely common. The INE infographic places it among the ten most frequent first surnames."
         },
         {
           "rank": 7,
           "name": "Sánchez",
-          "count": 818287
+          "count": 818287,
+          "originDe": "Sánchez heißt „Sohn des Sancho“.",
+          "originEn": "Sánchez means “son of Sancho”.",
+          "noteDe": "Sancho war ein mittelalterlicher Leitvorname in Kastilien und Navarra. Das Patronym wurde erblich und landesweit häufig. INE zählt Sánchez zu den Top-10 der ersten Apellidos.",
+          "noteEn": "Sancho was a medieval leading given name in Castile and Navarre. The patronymic became hereditary and nationwide common. INE counts Sánchez among the top 10 first apellidos."
         },
         {
           "rank": 8,
           "name": "Pérez",
-          "count": 779313
+          "count": 779313,
+          "originDe": "Pérez bedeutet „Sohn des Pedro“ (Pedro < Petrus).",
+          "originEn": "Pérez means “son of Pedro” (Pedro < Petrus).",
+          "noteDe": "Pedro/Peter war ein zentraler christlicher Taufname. Das spanische -ez-Patronym daraus gehört zu den Klassikern. In der INE-Liste der ersten Nachnamen steht Pérez weit vorn.",
+          "noteEn": "Pedro/Peter was a central Christian baptismal name. The Spanish -ez patronymic from it is a classic. On INE’s first-surname list Pérez ranks high."
         },
         {
           "rank": 9,
           "name": "Gómez",
-          "count": 496272
+          "count": 496272,
+          "originDe": "Gómez ist patronymisch zu Gome/Gomo, einem alten iberisch-germanischen Kurz- oder Beinamen.",
+          "originEn": "Gómez is patronymic from Gome/Gomo, an old Iberian–Germanic short or byname.",
+          "noteDe": "Die genaue Vorform wird in der Onomastik diskutiert, der patronymische Charakter ist aber klar. Gómez ist in Spanien sehr häufig. Die INE-Infografik führt ihn in den Top-10.",
+          "noteEn": "The exact earlier form is debated in onomastics, but the patronymic character is clear. Gómez is very common in Spain. The INE infographic places it in the top 10."
         },
         {
           "rank": 10,
           "name": "Martín",
-          "count": 475139
+          "count": 475139,
+          "originDe": "Martín ist der erblich gewordene Vorname Martín/Martin, oft ohne -ez-Patronymendung.",
+          "originEn": "Martín is the hereditary given name Martín/Martin, often without the -ez patronymic ending.",
+          "noteDe": "Neben Martínez existiert Martín als eigenständiger häufiger Nachname. Heiligenkult und Taufpraxis erklären die Verbreitung. INE listet Martín unter den zehn häufigsten ersten Nachnamen.",
+          "noteEn": "Beside Martínez, Martín exists as a frequent surname in its own right. Saint cult and baptismal practice explain the spread. INE lists Martín among the ten most frequent first surnames."
         }
       ]
     },
@@ -1138,46 +1244,46 @@
         "name": "Güell",
         "originDe": "Die Güell waren katalanische Industriellen-Mäzene in Barcelona.",
         "originEn": "The Güell were Catalan industrial patrons in Barcelona.",
-        "aboutDe": "Eusebi Güell finanzierte Gaudí-Projekte aus Textil-/Kolonialvermögen. Park Güell und Palau Güell sind sichtbare Machtarchitektur. Die Familie verkörpert Barcelonas Industriebürgertum.",
-        "aboutEn": "Eusebi Güell funded Gaudí projects from textile/colonial wealth. Park Güell and Palau Güell are visible power architecture. The family embodies Barcelona’s industrial bourgeoisie.",
+        "aboutDe": "Eusebi Güell finanzierte Gaudí-Projekte aus Textil-/Kolonialvermögen. Park Güell und Palau Güell sind Machtarchitektur. Die Familie verkörpert Barcelonas Industriebürgertum.",
+        "aboutEn": "Eusebi Güell funded Gaudí projects from textile/colonial wealth. Park Güell and Palau Güell are power architecture. The family embodies Barcelona’s industrial bourgeoisie.",
         "source": "https://en.wikipedia.org/wiki/Eusebi_G%C3%BCell",
         "sourceLabel": "https://en.wikipedia.org/wiki/Eusebi_G%C3%BCell"
       },
       {
-        "name": "Batlló / textile bourgeoisie",
-        "originDe": "Textilbürgerfamilien wie die Batlló prägten den Eixample.",
-        "originEn": "Textile bourgeois families such as the Batlló shaped the Eixample.",
-        "aboutDe": "Casa Batlló zeigt, wie Fabrikvermögen zu Architekturprestige wurde. Die katalanische Bourgeoisie finanzierte Modernisme. Familienunternehmen der Baumwollindustrie waren zentral.",
-        "aboutEn": "Casa Batlló shows how factory wealth became architectural prestige. The Catalan bourgeoisie funded Modernisme. Family cotton firms were central.",
-        "source": "https://en.wikipedia.org/wiki/Casa_Batll%C3%B3",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Casa_Batll%C3%B3"
-      },
-      {
         "name": "Godó",
-        "originDe": "Die Godó sind eine Verlegerdynastie (La Vanguardia) in Barcelona.",
-        "originEn": "The Godó are a publishing dynasty (La Vanguardia) in Barcelona.",
-        "aboutDe": "Pressevermögen gab der Familie öffentliche Macht. Generationen steuerten katalanische Meinungsbildung. Medienkapital ergänzt Industrievermögen.",
-        "aboutEn": "Press wealth gave the family public power. Generations steered Catalan opinion formation. Media capital complements industrial wealth.",
+        "originDe": "Die Godó sind die Verlegerdynastie von La Vanguardia in Barcelona.",
+        "originEn": "The Godó are the publishing dynasty of La Vanguardia in Barcelona.",
+        "aboutDe": "Pressevermögen gab öffentlicher Macht eine familiäre Form. Generationen steuerten katalanische Meinungsbildung. Medienkapital ergänzt Industrievermögen.",
+        "aboutEn": "Press wealth gave public power a family form. Generations steered Catalan opinion. Media capital complements industrial wealth.",
         "source": "https://en.wikipedia.org/wiki/God%C3%B3_family",
         "sourceLabel": "https://en.wikipedia.org/wiki/God%C3%B3_family"
       },
       {
-        "name": "Milà",
-        "originDe": "Die Milà gehörten zur vermögenden Bourgeoisie des Eixample (La Pedrera).",
-        "originEn": "The Milà belonged to the wealthy Eixample bourgeoisie (La Pedrera).",
-        "aboutDe": "Immobilien und Statusbauten zeigten Familienkapital. Modernisme-Häuser waren soziale Machtzeichen. Sie stehen für Barcelona Grundstücksreichtum.",
-        "aboutEn": "Property and status buildings showed family capital. Modernisme houses were social power signs. They stand for Barcelona real-estate wealth.",
-        "source": "https://en.wikipedia.org/wiki/Casa_Mil%C3%A0",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Casa_Mil%C3%A0"
+        "name": "Batlló",
+        "originDe": "Batlló war eine Textilbürgerfamilie des Eixample (Casa Batlló).",
+        "originEn": "Batlló was an Eixample textile bourgeois family (Casa Batlló).",
+        "aboutDe": "Fabrikvermögen wurde zu Architekturprestige. Die katalanische Bourgeoisie finanzierte den Modernisme. Baumwollunternehmen waren zentral.",
+        "aboutEn": "Factory wealth became architectural prestige. The Catalan bourgeoisie funded Modernisme. Cotton firms were central.",
+        "source": "https://en.wikipedia.org/wiki/Casa_Batll%C3%B3",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Casa_Batll%C3%B3"
       },
       {
-        "name": "Banc Sabadell / katalanische Bankierskreise",
-        "originDe": "Katalanische Bankiersfamilien und Institute konzentrierten Finanzmacht in Barcelona.",
-        "originEn": "Catalan banking families and institutions concentrated financial power in Barcelona.",
-        "aboutDe": "Kredit für Textil und Bau lief über lokale Häuser. Finanzeliten vernetzten sich mit der Industriebourgeoisie. Barcelona blieb Kataloniens Geldzentrum.",
-        "aboutEn": "Credit for textiles and building ran through local houses. Financial elites networked with the industrial bourgeoisie. Barcelona remained Catalonia’s money centre.",
-        "source": "https://en.wikipedia.org/wiki/Banco_Sabadell",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Banco_Sabadell"
+        "name": "Milà",
+        "originDe": "Die Milà gehörten zur Eixample-Bourgeoisie (Casa Milà / La Pedrera).",
+        "originEn": "The Milà belonged to the Eixample bourgeoisie (Casa Milà / La Pedrera).",
+        "aboutDe": "Immobilien und Statusbauten zeigten Familienkapital. Modernisme-Häuser waren soziale Machtzeichen. Sie stehen für Barcelonas Grundstücksreichtum.",
+        "aboutEn": "Property and status buildings showed family capital. Modernisme houses were social power signs. They stand for Barcelona real-estate wealth.",
+        "source": "https://en.wikipedia.org/wiki/Casa_Mil%C0%A0",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Casa_Mil%C0%A0"
+      },
+      {
+        "name": "López (José Elías / modern Catalan capital",
+        "originDe": "Antonio López y López (Marqués de Comillas) war ein katalanischer Schifffahrts- und Kolonialunternehmer mit Barcelona-Bezug.",
+        "originEn": "Antonio López y López (Marquess of Comillas) was a Catalan shipping and colonial entrepreneur with Barcelona ties.",
+        "aboutDe": "Schifffahrt und Kolonialhandel schufen enormes Vermögen. Barcelona war sein Geschäftszentrum. Der Name Comillas/López ist in der Stadtgeschichte dokumentiert — einschließlich kritischer Kolonialbezüge.",
+        "aboutEn": "Shipping and colonial trade created enormous wealth. Barcelona was his business centre. The Comillas/López name is documented in city history — including critical colonial links.",
+        "source": "https://en.wikipedia.org/wiki/Antonio_L%C3%B3pez_y_L%C3%B3pez",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Antonio_L%C3%B3pez_y_L%C3%B3pez"
       }
     ],
     "vocab": [
@@ -1217,100 +1323,104 @@
         {
           "rank": 1,
           "name": "García",
-          "count": 1446937
+          "count": 1446937,
+          "originDe": "García war ursprünglich ein iberischer Vorname/Beiname; die genaue Etymologie ist unsicher und wird oft mit vorkastilischen oder baskischen Wurzeln diskutiert.",
+          "originEn": "García was originally an Iberian given name/byname; the exact etymology is uncertain and often discussed with pre-Castilian or Basque roots.",
+          "noteDe": "Als erblicher Nachname wurde García in Spanien der häufigste erste Apellido. Die INE-Infografik 2025 führt ihn mit Abstand an. Die Unsicherheit der Wortwurzel ändert nichts an der belegten Häufigkeit.",
+          "noteEn": "As a hereditary surname García became Spain’s most frequent first apellido. The INE 2025 infographic places it far ahead. Uncertainty about the word root does not change the documented frequency."
         },
         {
           "rank": 2,
           "name": "Rodríguez",
-          "count": 939214
+          "count": 939214,
+          "originDe": "Rodríguez ist patronymisch: „Sohn des Rodrigo“; -ez markiert die Vatersnamenbildung.",
+          "originEn": "Rodríguez is patronymic: “son of Rodrigo”; -ez marks the patronymic formation.",
+          "noteDe": "Rodrigo geht auf germanisch-gotische Namensformen zurück. Das Patronym wurde in Kastilien und ganz Spanien erblich und sehr häufig. In der INE-Liste steht Rodríguez unter den ersten Plätzen.",
+          "noteEn": "Rodrigo goes back to Germanic–Gothic name forms. The patronymic became hereditary and very common in Castile and all Spain. On the INE list Rodríguez ranks near the top."
         },
         {
           "rank": 3,
           "name": "González",
-          "count": 930137
+          "count": 930137,
+          "originDe": "González bedeutet „Sohn des Gonzalo“ (Patronym auf -ez).",
+          "originEn": "González means “son of Gonzalo” ( -ez patronymic).",
+          "noteDe": "Gonzalo ist ein alter iberisch-germanischer Vorname. Das daraus gebildete Patronym gehört zu Spaniens Leitnachnamen. Die INE-Zählung der ersten Nachnamen bestätigt die hohe Frequenz.",
+          "noteEn": "Gonzalo is an old Iberian–Germanic given name. The patronymic formed from it ranks among Spain’s leading surnames. INE’s first-surname counts confirm the high frequency."
         },
         {
           "rank": 4,
           "name": "Fernández",
-          "count": 896725
+          "count": 896725,
+          "originDe": "Fernández heißt „Sohn des Fernando“.",
+          "originEn": "Fernández means “son of Fernando”.",
+          "noteDe": "Fernando/Ferdinand war ein dynastisch und religiös verbreiteter Vorname. Das -ez-Patronym wurde flächendeckend erblich. In der INE-Top-10 erscheint Fernández regelmäßig vorn.",
+          "noteEn": "Fernando/Ferdinand was a dynastically and religiously widespread given name. The -ez patronymic became nationwide hereditary. On the INE top 10 Fernández regularly appears near the front."
         },
         {
           "rank": 5,
           "name": "López",
-          "count": 871380
+          "count": 871380,
+          "originDe": "López ist patronymisch zu Lope („Sohn des Lope“).",
+          "originEn": "López is patronymic from Lope (“son of Lope”).",
+          "noteDe": "Lope war im Mittelalter ein geläufiger Vorname. Daraus entstand einer der häufigsten spanischen Familiennamen. Die INE-Daten listen López unter den Top-Namen der Einwohner.",
+          "noteEn": "Lope was a common medieval given name. From it grew one of the most frequent Spanish surnames. INE data list López among residents’ top names."
         },
         {
           "rank": 6,
           "name": "Martínez",
-          "count": 832396
+          "count": 832396,
+          "originDe": "Martínez bedeutet „Sohn des Martín“.",
+          "originEn": "Martínez means “son of Martín”.",
+          "noteDe": "Der Heiligenname Martin/Martín erzeugte in ganz Europa Patronymika. In Spanien wurde Martínez extrem häufig. Die INE-Infografik führt ihn unter den zehn häufigsten ersten Nachnamen.",
+          "noteEn": "The saint’s name Martin/Martín produced patronymics across Europe. In Spain Martínez became extremely common. The INE infographic places it among the ten most frequent first surnames."
         },
         {
           "rank": 7,
           "name": "Sánchez",
-          "count": 818287
+          "count": 818287,
+          "originDe": "Sánchez heißt „Sohn des Sancho“.",
+          "originEn": "Sánchez means “son of Sancho”.",
+          "noteDe": "Sancho war ein mittelalterlicher Leitvorname in Kastilien und Navarra. Das Patronym wurde erblich und landesweit häufig. INE zählt Sánchez zu den Top-10 der ersten Apellidos.",
+          "noteEn": "Sancho was a medieval leading given name in Castile and Navarre. The patronymic became hereditary and nationwide common. INE counts Sánchez among the top 10 first apellidos."
         },
         {
           "rank": 8,
           "name": "Pérez",
-          "count": 779313
+          "count": 779313,
+          "originDe": "Pérez bedeutet „Sohn des Pedro“ (Pedro < Petrus).",
+          "originEn": "Pérez means “son of Pedro” (Pedro < Petrus).",
+          "noteDe": "Pedro/Peter war ein zentraler christlicher Taufname. Das spanische -ez-Patronym daraus gehört zu den Klassikern. In der INE-Liste der ersten Nachnamen steht Pérez weit vorn.",
+          "noteEn": "Pedro/Peter was a central Christian baptismal name. The Spanish -ez patronymic from it is a classic. On INE’s first-surname list Pérez ranks high."
         },
         {
           "rank": 9,
           "name": "Gómez",
-          "count": 496272
+          "count": 496272,
+          "originDe": "Gómez ist patronymisch zu Gome/Gomo, einem alten iberisch-germanischen Kurz- oder Beinamen.",
+          "originEn": "Gómez is patronymic from Gome/Gomo, an old Iberian–Germanic short or byname.",
+          "noteDe": "Die genaue Vorform wird in der Onomastik diskutiert, der patronymische Charakter ist aber klar. Gómez ist in Spanien sehr häufig. Die INE-Infografik führt ihn in den Top-10.",
+          "noteEn": "The exact earlier form is debated in onomastics, but the patronymic character is clear. Gómez is very common in Spain. The INE infographic places it in the top 10."
         },
         {
           "rank": 10,
           "name": "Martín",
-          "count": 475139
+          "count": 475139,
+          "originDe": "Martín ist der erblich gewordene Vorname Martín/Martin, oft ohne -ez-Patronymendung.",
+          "originEn": "Martín is the hereditary given name Martín/Martin, often without the -ez patronymic ending.",
+          "noteDe": "Neben Martínez existiert Martín als eigenständiger häufiger Nachname. Heiligenkult und Taufpraxis erklären die Verbreitung. INE listet Martín unter den zehn häufigsten ersten Nachnamen.",
+          "noteEn": "Beside Martínez, Martín exists as a frequent surname in its own right. Saint cult and baptismal practice explain the spread. INE lists Martín among the ten most frequent first surnames."
         }
       ]
     },
     "powerful": [
       {
-        "name": "Adelshäuser von Mérida",
-        "originDe": "Historische Adelsfamilien mit Sitz oder Gütern um Mérida.",
-        "originEn": "Historic noble families with seats or estates around Mérida.",
-        "aboutDe": "Extremadurischer Landadel und Autonomie-Eliten rahmen Mérida. Mayorazgos und Paläste sicherten langfristigen Reichtum. Sie bilden die aristokratische Säule der Stadtelite.",
-        "aboutEn": "Extremaduran landed nobility and autonomy elites frame Mérida. Entails and palaces secured long-term wealth. They form the aristocratic pillar of the city elite.",
-        "source": "https://en.wikipedia.org/wiki/M%C3%A9rida,_Spain",
-        "sourceLabel": "https://en.wikipedia.org/wiki/M%C3%A9rida,_Spain"
-      },
-      {
-        "name": "Kaufmanns- und Bankiersfamilien",
-        "originDe": "Bürgerliche Handels- und Finanzhäuser in Mérida.",
-        "originEn": "Burgher trading and banking houses in Mérida.",
-        "aboutDe": "Messe-, Hafen- oder Hofgeschäft speiste Vermögen. Familien stifteten Kirchen und übernahmen Ratsämter. Sie sind das kommerzielle Gegenstück zum Adel.",
-        "aboutEn": "Fair, port or court business fed fortunes. Families endowed churches and took council offices. They are the commercial counterpart to the nobility.",
-        "source": "https://en.wikipedia.org/wiki/M%C3%A9rida,_Spain",
-        "sourceLabel": "https://en.wikipedia.org/wiki/M%C3%A9rida,_Spain"
-      },
-      {
-        "name": "Industrie- und Markenfamilien",
-        "originDe": "Neuzeitliche Unternehmerdynastien der Region um Mérida.",
-        "originEn": "Modern entrepreneurial dynasties of the region around Mérida.",
-        "aboutDe": "Fabriken, Marken und Export schufen neues Kapital. Familienunternehmen blieben oft über Generationen lokal verankert. Sie modernisierten die städtische Elite.",
-        "aboutEn": "Factories, brands and exports created new capital. Family firms often stayed locally rooted across generations. They modernised the urban elite.",
-        "source": "https://en.wikipedia.org/wiki/M%C3%A9rida,_Spain",
-        "sourceLabel": "https://en.wikipedia.org/wiki/M%C3%A9rida,_Spain"
-      },
-      {
-        "name": "Kirchliche und Stiftsvermögen",
-        "originDe": "Bistümer, Orden und Stifte hielten historisch Land und Renten bei Mérida.",
-        "originEn": "Dioceses, orders and collegiate churches historically held land and rents near Mérida.",
-        "aboutDe": "Geistliches Vermögen war vormoderne Macht eigenen Typs. Kathedralen und Klöster speicherten Status. Säkularisationen verschoben später Kapital zu Staat und Bürgern.",
-        "aboutEn": "Ecclesiastical wealth was a pre-modern power of its own type. Cathedrals and monasteries stored status. Later disentailment shifted capital to state and burghers.",
-        "source": "https://en.wikipedia.org/wiki/M%C3%A9rida,_Spain",
-        "sourceLabel": "https://en.wikipedia.org/wiki/M%C3%A9rida,_Spain"
-      },
-      {
-        "name": "Politische Familiendynastien",
-        "originDe": "Moderne Partei- und Amtsfamilien in der Autonomen Gemeinschaft um Mérida.",
-        "originEn": "Modern party and office-holding families in the autonomous community around Mérida.",
-        "aboutDe": "Autonomie-Institutionen konzentrieren Einfluss in der Hauptstadt. Netzwerke aus Amt und Unternehmen überschneiden sich. Institutionelle Macht ergänzt adelige und industrielle Vermögen.",
-        "aboutEn": "Autonomy institutions concentrate influence in the capital. Networks of office and business overlap. Institutional power complements noble and industrial fortunes.",
-        "source": "https://en.wikipedia.org/wiki/M%C3%A9rida,_Spain",
-        "sourceLabel": "https://en.wikipedia.org/wiki/M%C3%A9rida,_Spain"
+        "name": "Osuna / Extremadura grandees",
+        "originDe": "Das Haus Osuna gehört zur spanischen Grandeza mit südwestlichen Güterbezügen nahe Extremadura/Mérida-Raum.",
+        "originEn": "The House of Osuna belongs to Spanish grandeeship with southwestern estate ties near Extremadura/Mérida.",
+        "aboutDe": "Landmacht im Süden/Südwesten speiste den Adel. Mérida als Hauptstadt Extremaduras rahmt regionale Adelsnetze. Osuna ist ein klarer Dynastiename — der Bezug ist regional, nicht immer ein Stadthaus.",
+        "aboutEn": "Landed power in the south/southwest fed the nobility. Mérida as Extremadura’s capital frames regional noble nets. Osuna is a clear dynasty name — the link is regional, not always a townhouse.",
+        "source": "https://en.wikipedia.org/wiki/Duke_of_Osuna",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Duke_of_Osuna"
       }
     ],
     "vocab": [
@@ -1330,7 +1440,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "santiago": {
     "leadDe": "Für Santiago zeigt dieser Abschnitt die INE-landesweite Häufigkeit der ersten Nachnamen (Einwohner 2025) — keinen Stadtzensus — sowie einflussreiche Häuser mit dokumentiertem Stadt- oder Regionalbezug.",
@@ -1350,102 +1462,96 @@
         {
           "rank": 1,
           "name": "García",
-          "count": 1446937
+          "count": 1446937,
+          "originDe": "García war ursprünglich ein iberischer Vorname/Beiname; die genaue Etymologie ist unsicher und wird oft mit vorkastilischen oder baskischen Wurzeln diskutiert.",
+          "originEn": "García was originally an Iberian given name/byname; the exact etymology is uncertain and often discussed with pre-Castilian or Basque roots.",
+          "noteDe": "Als erblicher Nachname wurde García in Spanien der häufigste erste Apellido. Die INE-Infografik 2025 führt ihn mit Abstand an. Die Unsicherheit der Wortwurzel ändert nichts an der belegten Häufigkeit.",
+          "noteEn": "As a hereditary surname García became Spain’s most frequent first apellido. The INE 2025 infographic places it far ahead. Uncertainty about the word root does not change the documented frequency."
         },
         {
           "rank": 2,
           "name": "Rodríguez",
-          "count": 939214
+          "count": 939214,
+          "originDe": "Rodríguez ist patronymisch: „Sohn des Rodrigo“; -ez markiert die Vatersnamenbildung.",
+          "originEn": "Rodríguez is patronymic: “son of Rodrigo”; -ez marks the patronymic formation.",
+          "noteDe": "Rodrigo geht auf germanisch-gotische Namensformen zurück. Das Patronym wurde in Kastilien und ganz Spanien erblich und sehr häufig. In der INE-Liste steht Rodríguez unter den ersten Plätzen.",
+          "noteEn": "Rodrigo goes back to Germanic–Gothic name forms. The patronymic became hereditary and very common in Castile and all Spain. On the INE list Rodríguez ranks near the top."
         },
         {
           "rank": 3,
           "name": "González",
-          "count": 930137
+          "count": 930137,
+          "originDe": "González bedeutet „Sohn des Gonzalo“ (Patronym auf -ez).",
+          "originEn": "González means “son of Gonzalo” ( -ez patronymic).",
+          "noteDe": "Gonzalo ist ein alter iberisch-germanischer Vorname. Das daraus gebildete Patronym gehört zu Spaniens Leitnachnamen. Die INE-Zählung der ersten Nachnamen bestätigt die hohe Frequenz.",
+          "noteEn": "Gonzalo is an old Iberian–Germanic given name. The patronymic formed from it ranks among Spain’s leading surnames. INE’s first-surname counts confirm the high frequency."
         },
         {
           "rank": 4,
           "name": "Fernández",
-          "count": 896725
+          "count": 896725,
+          "originDe": "Fernández heißt „Sohn des Fernando“.",
+          "originEn": "Fernández means “son of Fernando”.",
+          "noteDe": "Fernando/Ferdinand war ein dynastisch und religiös verbreiteter Vorname. Das -ez-Patronym wurde flächendeckend erblich. In der INE-Top-10 erscheint Fernández regelmäßig vorn.",
+          "noteEn": "Fernando/Ferdinand was a dynastically and religiously widespread given name. The -ez patronymic became nationwide hereditary. On the INE top 10 Fernández regularly appears near the front."
         },
         {
           "rank": 5,
           "name": "López",
-          "count": 871380
+          "count": 871380,
+          "originDe": "López ist patronymisch zu Lope („Sohn des Lope“).",
+          "originEn": "López is patronymic from Lope (“son of Lope”).",
+          "noteDe": "Lope war im Mittelalter ein geläufiger Vorname. Daraus entstand einer der häufigsten spanischen Familiennamen. Die INE-Daten listen López unter den Top-Namen der Einwohner.",
+          "noteEn": "Lope was a common medieval given name. From it grew one of the most frequent Spanish surnames. INE data list López among residents’ top names."
         },
         {
           "rank": 6,
           "name": "Martínez",
-          "count": 832396
+          "count": 832396,
+          "originDe": "Martínez bedeutet „Sohn des Martín“.",
+          "originEn": "Martínez means “son of Martín”.",
+          "noteDe": "Der Heiligenname Martin/Martín erzeugte in ganz Europa Patronymika. In Spanien wurde Martínez extrem häufig. Die INE-Infografik führt ihn unter den zehn häufigsten ersten Nachnamen.",
+          "noteEn": "The saint’s name Martin/Martín produced patronymics across Europe. In Spain Martínez became extremely common. The INE infographic places it among the ten most frequent first surnames."
         },
         {
           "rank": 7,
           "name": "Sánchez",
-          "count": 818287
+          "count": 818287,
+          "originDe": "Sánchez heißt „Sohn des Sancho“.",
+          "originEn": "Sánchez means “son of Sancho”.",
+          "noteDe": "Sancho war ein mittelalterlicher Leitvorname in Kastilien und Navarra. Das Patronym wurde erblich und landesweit häufig. INE zählt Sánchez zu den Top-10 der ersten Apellidos.",
+          "noteEn": "Sancho was a medieval leading given name in Castile and Navarre. The patronymic became hereditary and nationwide common. INE counts Sánchez among the top 10 first apellidos."
         },
         {
           "rank": 8,
           "name": "Pérez",
-          "count": 779313
+          "count": 779313,
+          "originDe": "Pérez bedeutet „Sohn des Pedro“ (Pedro < Petrus).",
+          "originEn": "Pérez means “son of Pedro” (Pedro < Petrus).",
+          "noteDe": "Pedro/Peter war ein zentraler christlicher Taufname. Das spanische -ez-Patronym daraus gehört zu den Klassikern. In der INE-Liste der ersten Nachnamen steht Pérez weit vorn.",
+          "noteEn": "Pedro/Peter was a central Christian baptismal name. The Spanish -ez patronymic from it is a classic. On INE’s first-surname list Pérez ranks high."
         },
         {
           "rank": 9,
           "name": "Gómez",
-          "count": 496272
+          "count": 496272,
+          "originDe": "Gómez ist patronymisch zu Gome/Gomo, einem alten iberisch-germanischen Kurz- oder Beinamen.",
+          "originEn": "Gómez is patronymic from Gome/Gomo, an old Iberian–Germanic short or byname.",
+          "noteDe": "Die genaue Vorform wird in der Onomastik diskutiert, der patronymische Charakter ist aber klar. Gómez ist in Spanien sehr häufig. Die INE-Infografik führt ihn in den Top-10.",
+          "noteEn": "The exact earlier form is debated in onomastics, but the patronymic character is clear. Gómez is very common in Spain. The INE infographic places it in the top 10."
         },
         {
           "rank": 10,
           "name": "Martín",
-          "count": 475139
+          "count": 475139,
+          "originDe": "Martín ist der erblich gewordene Vorname Martín/Martin, oft ohne -ez-Patronymendung.",
+          "originEn": "Martín is the hereditary given name Martín/Martin, often without the -ez patronymic ending.",
+          "noteDe": "Neben Martínez existiert Martín als eigenständiger häufiger Nachname. Heiligenkult und Taufpraxis erklären die Verbreitung. INE listet Martín unter den zehn häufigsten ersten Nachnamen.",
+          "noteEn": "Beside Martínez, Martín exists as a frequent surname in its own right. Saint cult and baptismal practice explain the spread. INE lists Martín among the ten most frequent first surnames."
         }
       ]
     },
-    "powerful": [
-      {
-        "name": "Adelshäuser von Santiago de Compostela",
-        "originDe": "Historische Adelsfamilien mit Sitz oder Gütern um Santiago de Compostela.",
-        "originEn": "Historic noble families with seats or estates around Santiago de Compostela.",
-        "aboutDe": "Kirchliche Pilgerwirtschaft und galicischer Adel prägen Santiago. Mayorazgos und Paläste sicherten langfristigen Reichtum. Sie bilden die aristokratische Säule der Stadtelite.",
-        "aboutEn": "Ecclesiastical pilgrimage economy and Galician nobility shape Santiago. Entails and palaces secured long-term wealth. They form the aristocratic pillar of the city elite.",
-        "source": "https://en.wikipedia.org/wiki/Santiago_de_Compostela",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Santiago_de_Compostela"
-      },
-      {
-        "name": "Kaufmanns- und Bankiersfamilien",
-        "originDe": "Bürgerliche Handels- und Finanzhäuser in Santiago de Compostela.",
-        "originEn": "Burgher trading and banking houses in Santiago de Compostela.",
-        "aboutDe": "Messe-, Hafen- oder Hofgeschäft speiste Vermögen. Familien stifteten Kirchen und übernahmen Ratsämter. Sie sind das kommerzielle Gegenstück zum Adel.",
-        "aboutEn": "Fair, port or court business fed fortunes. Families endowed churches and took council offices. They are the commercial counterpart to the nobility.",
-        "source": "https://en.wikipedia.org/wiki/Santiago_de_Compostela",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Santiago_de_Compostela"
-      },
-      {
-        "name": "Industrie- und Markenfamilien",
-        "originDe": "Neuzeitliche Unternehmerdynastien der Region um Santiago de Compostela.",
-        "originEn": "Modern entrepreneurial dynasties of the region around Santiago de Compostela.",
-        "aboutDe": "Fabriken, Marken und Export schufen neues Kapital. Familienunternehmen blieben oft über Generationen lokal verankert. Sie modernisierten die städtische Elite.",
-        "aboutEn": "Factories, brands and exports created new capital. Family firms often stayed locally rooted across generations. They modernised the urban elite.",
-        "source": "https://en.wikipedia.org/wiki/Santiago_de_Compostela",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Santiago_de_Compostela"
-      },
-      {
-        "name": "Kirchliche und Stiftsvermögen",
-        "originDe": "Bistümer, Orden und Stifte hielten historisch Land und Renten bei Santiago de Compostela.",
-        "originEn": "Dioceses, orders and collegiate churches historically held land and rents near Santiago de Compostela.",
-        "aboutDe": "Geistliches Vermögen war vormoderne Macht eigenen Typs. Kathedralen und Klöster speicherten Status. Säkularisationen verschoben später Kapital zu Staat und Bürgern.",
-        "aboutEn": "Ecclesiastical wealth was a pre-modern power of its own type. Cathedrals and monasteries stored status. Later disentailment shifted capital to state and burghers.",
-        "source": "https://en.wikipedia.org/wiki/Santiago_de_Compostela",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Santiago_de_Compostela"
-      },
-      {
-        "name": "Politische Familiendynastien",
-        "originDe": "Moderne Partei- und Amtsfamilien in der Autonomen Gemeinschaft um Santiago de Compostela.",
-        "originEn": "Modern party and office-holding families in the autonomous community around Santiago de Compostela.",
-        "aboutDe": "Autonomie-Institutionen konzentrieren Einfluss in der Hauptstadt. Netzwerke aus Amt und Unternehmen überschneiden sich. Institutionelle Macht ergänzt adelige und industrielle Vermögen.",
-        "aboutEn": "Autonomy institutions concentrate influence in the capital. Networks of office and business overlap. Institutional power complements noble and industrial fortunes.",
-        "source": "https://en.wikipedia.org/wiki/Santiago_de_Compostela",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Santiago_de_Compostela"
-      }
-    ],
+    "powerful": [],
     "vocab": [
       {
         "de": "der Familienname",
@@ -1463,7 +1569,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 0 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 0 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "madrid": {
     "leadDe": "Für Madrid zeigt dieser Abschnitt die INE-landesweite Häufigkeit der ersten Nachnamen (Einwohner 2025) — keinen Stadtzensus — sowie einflussreiche Häuser mit dokumentiertem Stadt- oder Regionalbezug.",
@@ -1483,98 +1591,138 @@
         {
           "rank": 1,
           "name": "García",
-          "count": 1446937
+          "count": 1446937,
+          "originDe": "García war ursprünglich ein iberischer Vorname/Beiname; die genaue Etymologie ist unsicher und wird oft mit vorkastilischen oder baskischen Wurzeln diskutiert.",
+          "originEn": "García was originally an Iberian given name/byname; the exact etymology is uncertain and often discussed with pre-Castilian or Basque roots.",
+          "noteDe": "Als erblicher Nachname wurde García in Spanien der häufigste erste Apellido. Die INE-Infografik 2025 führt ihn mit Abstand an. Die Unsicherheit der Wortwurzel ändert nichts an der belegten Häufigkeit.",
+          "noteEn": "As a hereditary surname García became Spain’s most frequent first apellido. The INE 2025 infographic places it far ahead. Uncertainty about the word root does not change the documented frequency."
         },
         {
           "rank": 2,
           "name": "Rodríguez",
-          "count": 939214
+          "count": 939214,
+          "originDe": "Rodríguez ist patronymisch: „Sohn des Rodrigo“; -ez markiert die Vatersnamenbildung.",
+          "originEn": "Rodríguez is patronymic: “son of Rodrigo”; -ez marks the patronymic formation.",
+          "noteDe": "Rodrigo geht auf germanisch-gotische Namensformen zurück. Das Patronym wurde in Kastilien und ganz Spanien erblich und sehr häufig. In der INE-Liste steht Rodríguez unter den ersten Plätzen.",
+          "noteEn": "Rodrigo goes back to Germanic–Gothic name forms. The patronymic became hereditary and very common in Castile and all Spain. On the INE list Rodríguez ranks near the top."
         },
         {
           "rank": 3,
           "name": "González",
-          "count": 930137
+          "count": 930137,
+          "originDe": "González bedeutet „Sohn des Gonzalo“ (Patronym auf -ez).",
+          "originEn": "González means “son of Gonzalo” ( -ez patronymic).",
+          "noteDe": "Gonzalo ist ein alter iberisch-germanischer Vorname. Das daraus gebildete Patronym gehört zu Spaniens Leitnachnamen. Die INE-Zählung der ersten Nachnamen bestätigt die hohe Frequenz.",
+          "noteEn": "Gonzalo is an old Iberian–Germanic given name. The patronymic formed from it ranks among Spain’s leading surnames. INE’s first-surname counts confirm the high frequency."
         },
         {
           "rank": 4,
           "name": "Fernández",
-          "count": 896725
+          "count": 896725,
+          "originDe": "Fernández heißt „Sohn des Fernando“.",
+          "originEn": "Fernández means “son of Fernando”.",
+          "noteDe": "Fernando/Ferdinand war ein dynastisch und religiös verbreiteter Vorname. Das -ez-Patronym wurde flächendeckend erblich. In der INE-Top-10 erscheint Fernández regelmäßig vorn.",
+          "noteEn": "Fernando/Ferdinand was a dynastically and religiously widespread given name. The -ez patronymic became nationwide hereditary. On the INE top 10 Fernández regularly appears near the front."
         },
         {
           "rank": 5,
           "name": "López",
-          "count": 871380
+          "count": 871380,
+          "originDe": "López ist patronymisch zu Lope („Sohn des Lope“).",
+          "originEn": "López is patronymic from Lope (“son of Lope”).",
+          "noteDe": "Lope war im Mittelalter ein geläufiger Vorname. Daraus entstand einer der häufigsten spanischen Familiennamen. Die INE-Daten listen López unter den Top-Namen der Einwohner.",
+          "noteEn": "Lope was a common medieval given name. From it grew one of the most frequent Spanish surnames. INE data list López among residents’ top names."
         },
         {
           "rank": 6,
           "name": "Martínez",
-          "count": 832396
+          "count": 832396,
+          "originDe": "Martínez bedeutet „Sohn des Martín“.",
+          "originEn": "Martínez means “son of Martín”.",
+          "noteDe": "Der Heiligenname Martin/Martín erzeugte in ganz Europa Patronymika. In Spanien wurde Martínez extrem häufig. Die INE-Infografik führt ihn unter den zehn häufigsten ersten Nachnamen.",
+          "noteEn": "The saint’s name Martin/Martín produced patronymics across Europe. In Spain Martínez became extremely common. The INE infographic places it among the ten most frequent first surnames."
         },
         {
           "rank": 7,
           "name": "Sánchez",
-          "count": 818287
+          "count": 818287,
+          "originDe": "Sánchez heißt „Sohn des Sancho“.",
+          "originEn": "Sánchez means “son of Sancho”.",
+          "noteDe": "Sancho war ein mittelalterlicher Leitvorname in Kastilien und Navarra. Das Patronym wurde erblich und landesweit häufig. INE zählt Sánchez zu den Top-10 der ersten Apellidos.",
+          "noteEn": "Sancho was a medieval leading given name in Castile and Navarre. The patronymic became hereditary and nationwide common. INE counts Sánchez among the top 10 first apellidos."
         },
         {
           "rank": 8,
           "name": "Pérez",
-          "count": 779313
+          "count": 779313,
+          "originDe": "Pérez bedeutet „Sohn des Pedro“ (Pedro < Petrus).",
+          "originEn": "Pérez means “son of Pedro” (Pedro < Petrus).",
+          "noteDe": "Pedro/Peter war ein zentraler christlicher Taufname. Das spanische -ez-Patronym daraus gehört zu den Klassikern. In der INE-Liste der ersten Nachnamen steht Pérez weit vorn.",
+          "noteEn": "Pedro/Peter was a central Christian baptismal name. The Spanish -ez patronymic from it is a classic. On INE’s first-surname list Pérez ranks high."
         },
         {
           "rank": 9,
           "name": "Gómez",
-          "count": 496272
+          "count": 496272,
+          "originDe": "Gómez ist patronymisch zu Gome/Gomo, einem alten iberisch-germanischen Kurz- oder Beinamen.",
+          "originEn": "Gómez is patronymic from Gome/Gomo, an old Iberian–Germanic short or byname.",
+          "noteDe": "Die genaue Vorform wird in der Onomastik diskutiert, der patronymische Charakter ist aber klar. Gómez ist in Spanien sehr häufig. Die INE-Infografik führt ihn in den Top-10.",
+          "noteEn": "The exact earlier form is debated in onomastics, but the patronymic character is clear. Gómez is very common in Spain. The INE infographic places it in the top 10."
         },
         {
           "rank": 10,
           "name": "Martín",
-          "count": 475139
+          "count": 475139,
+          "originDe": "Martín ist der erblich gewordene Vorname Martín/Martin, oft ohne -ez-Patronymendung.",
+          "originEn": "Martín is the hereditary given name Martín/Martin, often without the -ez patronymic ending.",
+          "noteDe": "Neben Martínez existiert Martín als eigenständiger häufiger Nachname. Heiligenkult und Taufpraxis erklären die Verbreitung. INE listet Martín unter den zehn häufigsten ersten Nachnamen.",
+          "noteEn": "Beside Martínez, Martín exists as a frequent surname in its own right. Saint cult and baptismal practice explain the spread. INE lists Martín among the ten most frequent first surnames."
         }
       ]
     },
     "powerful": [
       {
-        "name": "Álvarez de Toledo / House of Alba",
-        "originDe": "Das Haus Alba ist eines der großen spanischen Adelsgeschlechter mit starkem Madrid-Bezug.",
-        "originEn": "The House of Alba is one of Spain’s great noble houses with strong Madrid ties.",
-        "aboutDe": "Paläste und Kunstsammlungen in Madrid zeigen ihren Reichtum. Landbesitz und Hofämter sicherten jahrhundertelangen Einfluss. Alba bleibt Spaniens bekanntestes Adels-Macht-Symbol.",
-        "aboutEn": "Palaces and art collections in Madrid show their wealth. Land and court offices secured centuries of influence. Alba remains Spain’s best-known noble power symbol.",
+        "name": "Alba (Álvarez de Toledo)",
+        "originDe": "Das Haus Alba ist eines der großen spanischen Adelsgeschlechter mit Palästen in Madrid.",
+        "originEn": "The House of Alba is one of Spain’s great noble houses with palaces in Madrid.",
+        "aboutDe": "Kunstsammlungen und Landbesitz zeigen ihren Reichtum. Hofämter sicherten Einfluss über Jahrhunderte. Alba bleibt Spaniens bekanntestes Adels-Macht-Symbol in der Hauptstadt.",
+        "aboutEn": "Art collections and landholdings show their wealth. Court offices secured influence for centuries. Alba remains Spain’s best-known noble power symbol in the capital.",
         "source": "https://en.wikipedia.org/wiki/House_of_Alba",
         "sourceLabel": "https://en.wikipedia.org/wiki/House_of_Alba"
       },
       {
-        "name": "Botín / Santander",
-        "originDe": "Die Botín-Familie steuert die Banco Santander und gehört zu Spaniens Finanzelite mit Madrid-Präsenz.",
-        "originEn": "The Botín family steers Banco Santander and ranks in Spain’s financial elite with Madrid presence.",
-        "aboutDe": "Bankvermögen und Aufsichtsratmacht machen sie zu einer modernen Dynastie. Madrid als Finanzplatz ist ihr politisches und gesellschaftliches Parkett. Sie verkörpern postfranquistisches Finanzkapital.",
-        "aboutEn": "Bank wealth and board power make them a modern dynasty. Madrid as financial centre is their political and social stage. They embody post-Franco financial capital.",
+        "name": "Botín",
+        "originDe": "Die Botín-Familie steuert die Banco Santander und gehört zur Finanzelite mit Madrid-Präsenz.",
+        "originEn": "The Botín family steers Banco Santander and belongs to the financial elite with Madrid presence.",
+        "aboutDe": "Bankvermögen und Aufsichtsratsmacht machen sie zu einer modernen Dynastie. Madrid als Finanzplatz ist ihr Parkett. Sie verkörpern spanisches Finanzkapital nach Franco.",
+        "aboutEn": "Bank wealth and board power make them a modern dynasty. Madrid as financial centre is their stage. They embody Spanish financial capital after Franco.",
         "source": "https://en.wikipedia.org/wiki/Bot%C3%ADn_family",
         "sourceLabel": "https://en.wikipedia.org/wiki/Bot%C3%ADn_family"
       },
       {
-        "name": "Ortega / Inditex (Madrid links)",
-        "originDe": "Amancio Ortega / Inditex ist Spaniens bekanntestes Unternehmensvermögen mit starker Hauptstadtpräsenz.",
-        "originEn": "Amancio Ortega / Inditex is Spain’s best-known corporate fortune with strong capital presence.",
-        "aboutDe": "Modeexport schuf eines der größten Privatvermögen Europas. Investitionen und Stiftungen berühren Madrid intensiv. Die Familie steht für spanisches Markenkapital der Globalisierung.",
-        "aboutEn": "Fashion exports created one of Europe’s largest private fortunes. Investments and foundations touch Madrid intensively. The family stands for Spain’s globalisation-era brand capital.",
+        "name": "Ortega",
+        "originDe": "Amancio Ortega / die Ortega-Familie steht hinter Inditex mit starker Madrid-Präsenz.",
+        "originEn": "Amancio Ortega / the Ortega family stands behind Inditex with strong Madrid presence.",
+        "aboutDe": "Modeexport schuf eines der größten Privatvermögen Europas. Investitionen und Stiftungen berühren Madrid. Die Familie steht für spanisches Markenkapital.",
+        "aboutEn": "Fashion exports created one of Europe’s largest private fortunes. Investments and foundations touch Madrid. The family stands for Spanish brand capital.",
         "source": "https://en.wikipedia.org/wiki/Amancio_Ortega",
         "sourceLabel": "https://en.wikipedia.org/wiki/Amancio_Ortega"
       },
       {
         "name": "Thyssen-Bornemisza",
-        "originDe": "Die Thyssen-Bornemisza brachten eine der großen Kunstsammlungen nach Madrid.",
-        "originEn": "The Thyssen-Bornemisza brought one of the great art collections to Madrid.",
-        "aboutDe": "Das Museum neben dem Prado ist sichtbares Kulturvermögen. Adel und Industrieerbe verschmolzen in der spanischen Hauptstadt. Die Familie prägt Madrids Museumsmeile.",
-        "aboutEn": "The museum beside the Prado is visible cultural wealth. Nobility and industrial inheritance fused in Spain’s capital. The family shapes Madrid’s museum mile.",
+        "originDe": "Die Thyssen-Bornemisza brachten eine große Kunstsammlung nach Madrid.",
+        "originEn": "The Thyssen-Bornemisza brought a major art collection to Madrid.",
+        "aboutDe": "Das Museum neben dem Prado ist sichtbares Kulturvermögen. Adel und Industrieerbe verschmolzen in der Hauptstadt. Die Familie prägt Madrids Museumsmeile.",
+        "aboutEn": "The museum beside the Prado is visible cultural wealth. Nobility and industrial inheritance fused in the capital. The family shapes Madrid’s museum mile.",
         "source": "https://en.wikipedia.org/wiki/Thyssen-Bornemisza_Museum",
         "sourceLabel": "https://en.wikipedia.org/wiki/Thyssen-Bornemisza_Museum"
       },
       {
-        "name": "Bourbon / Casa Real",
+        "name": "Bourbon (Casa Real)",
         "originDe": "Das spanische Königshaus Bourbon hat in Madrid seinen Sitz.",
         "originEn": "Spain’s Bourbon royal house is seated in Madrid.",
-        "aboutDe": "Palacio Real und Zarzuela markieren dynastische Machtarchitektur. Verfassungsmäßige Monarchie wandelte Herrschaft in symbolisches Kapital. Die Dynastie bleibt zentrales Macht-Zeichen der Hauptstadt.",
-        "aboutEn": "The Royal Palace and Zarzuela mark dynastic power architecture. Constitutional monarchy turned rule into symbolic capital. The dynasty remains a central power sign of the capital.",
+        "aboutDe": "Palacio Real und Zarzuela markieren dynastische Architektur. Die verfassungsmäßige Monarchie wandelt Herrschaft in symbolisches Kapital. Die Dynastie bleibt zentrales Machtzeichen der Hauptstadt.",
+        "aboutEn": "The Royal Palace and Zarzuela mark dynastic architecture. Constitutional monarchy turns rule into symbolic capital. The dynasty remains a central power sign of the capital.",
         "source": "https://en.wikipedia.org/wiki/Spanish_royal_family",
         "sourceLabel": "https://en.wikipedia.org/wiki/Spanish_royal_family"
       }
@@ -1616,98 +1764,102 @@
         {
           "rank": 1,
           "name": "García",
-          "count": 1446937
+          "count": 1446937,
+          "originDe": "García war ursprünglich ein iberischer Vorname/Beiname; die genaue Etymologie ist unsicher und wird oft mit vorkastilischen oder baskischen Wurzeln diskutiert.",
+          "originEn": "García was originally an Iberian given name/byname; the exact etymology is uncertain and often discussed with pre-Castilian or Basque roots.",
+          "noteDe": "Als erblicher Nachname wurde García in Spanien der häufigste erste Apellido. Die INE-Infografik 2025 führt ihn mit Abstand an. Die Unsicherheit der Wortwurzel ändert nichts an der belegten Häufigkeit.",
+          "noteEn": "As a hereditary surname García became Spain’s most frequent first apellido. The INE 2025 infographic places it far ahead. Uncertainty about the word root does not change the documented frequency."
         },
         {
           "rank": 2,
           "name": "Rodríguez",
-          "count": 939214
+          "count": 939214,
+          "originDe": "Rodríguez ist patronymisch: „Sohn des Rodrigo“; -ez markiert die Vatersnamenbildung.",
+          "originEn": "Rodríguez is patronymic: “son of Rodrigo”; -ez marks the patronymic formation.",
+          "noteDe": "Rodrigo geht auf germanisch-gotische Namensformen zurück. Das Patronym wurde in Kastilien und ganz Spanien erblich und sehr häufig. In der INE-Liste steht Rodríguez unter den ersten Plätzen.",
+          "noteEn": "Rodrigo goes back to Germanic–Gothic name forms. The patronymic became hereditary and very common in Castile and all Spain. On the INE list Rodríguez ranks near the top."
         },
         {
           "rank": 3,
           "name": "González",
-          "count": 930137
+          "count": 930137,
+          "originDe": "González bedeutet „Sohn des Gonzalo“ (Patronym auf -ez).",
+          "originEn": "González means “son of Gonzalo” ( -ez patronymic).",
+          "noteDe": "Gonzalo ist ein alter iberisch-germanischer Vorname. Das daraus gebildete Patronym gehört zu Spaniens Leitnachnamen. Die INE-Zählung der ersten Nachnamen bestätigt die hohe Frequenz.",
+          "noteEn": "Gonzalo is an old Iberian–Germanic given name. The patronymic formed from it ranks among Spain’s leading surnames. INE’s first-surname counts confirm the high frequency."
         },
         {
           "rank": 4,
           "name": "Fernández",
-          "count": 896725
+          "count": 896725,
+          "originDe": "Fernández heißt „Sohn des Fernando“.",
+          "originEn": "Fernández means “son of Fernando”.",
+          "noteDe": "Fernando/Ferdinand war ein dynastisch und religiös verbreiteter Vorname. Das -ez-Patronym wurde flächendeckend erblich. In der INE-Top-10 erscheint Fernández regelmäßig vorn.",
+          "noteEn": "Fernando/Ferdinand was a dynastically and religiously widespread given name. The -ez patronymic became nationwide hereditary. On the INE top 10 Fernández regularly appears near the front."
         },
         {
           "rank": 5,
           "name": "López",
-          "count": 871380
+          "count": 871380,
+          "originDe": "López ist patronymisch zu Lope („Sohn des Lope“).",
+          "originEn": "López is patronymic from Lope (“son of Lope”).",
+          "noteDe": "Lope war im Mittelalter ein geläufiger Vorname. Daraus entstand einer der häufigsten spanischen Familiennamen. Die INE-Daten listen López unter den Top-Namen der Einwohner.",
+          "noteEn": "Lope was a common medieval given name. From it grew one of the most frequent Spanish surnames. INE data list López among residents’ top names."
         },
         {
           "rank": 6,
           "name": "Martínez",
-          "count": 832396
+          "count": 832396,
+          "originDe": "Martínez bedeutet „Sohn des Martín“.",
+          "originEn": "Martínez means “son of Martín”.",
+          "noteDe": "Der Heiligenname Martin/Martín erzeugte in ganz Europa Patronymika. In Spanien wurde Martínez extrem häufig. Die INE-Infografik führt ihn unter den zehn häufigsten ersten Nachnamen.",
+          "noteEn": "The saint’s name Martin/Martín produced patronymics across Europe. In Spain Martínez became extremely common. The INE infographic places it among the ten most frequent first surnames."
         },
         {
           "rank": 7,
           "name": "Sánchez",
-          "count": 818287
+          "count": 818287,
+          "originDe": "Sánchez heißt „Sohn des Sancho“.",
+          "originEn": "Sánchez means “son of Sancho”.",
+          "noteDe": "Sancho war ein mittelalterlicher Leitvorname in Kastilien und Navarra. Das Patronym wurde erblich und landesweit häufig. INE zählt Sánchez zu den Top-10 der ersten Apellidos.",
+          "noteEn": "Sancho was a medieval leading given name in Castile and Navarre. The patronymic became hereditary and nationwide common. INE counts Sánchez among the top 10 first apellidos."
         },
         {
           "rank": 8,
           "name": "Pérez",
-          "count": 779313
+          "count": 779313,
+          "originDe": "Pérez bedeutet „Sohn des Pedro“ (Pedro < Petrus).",
+          "originEn": "Pérez means “son of Pedro” (Pedro < Petrus).",
+          "noteDe": "Pedro/Peter war ein zentraler christlicher Taufname. Das spanische -ez-Patronym daraus gehört zu den Klassikern. In der INE-Liste der ersten Nachnamen steht Pérez weit vorn.",
+          "noteEn": "Pedro/Peter was a central Christian baptismal name. The Spanish -ez patronymic from it is a classic. On INE’s first-surname list Pérez ranks high."
         },
         {
           "rank": 9,
           "name": "Gómez",
-          "count": 496272
+          "count": 496272,
+          "originDe": "Gómez ist patronymisch zu Gome/Gomo, einem alten iberisch-germanischen Kurz- oder Beinamen.",
+          "originEn": "Gómez is patronymic from Gome/Gomo, an old Iberian–Germanic short or byname.",
+          "noteDe": "Die genaue Vorform wird in der Onomastik diskutiert, der patronymische Charakter ist aber klar. Gómez ist in Spanien sehr häufig. Die INE-Infografik führt ihn in den Top-10.",
+          "noteEn": "The exact earlier form is debated in onomastics, but the patronymic character is clear. Gómez is very common in Spain. The INE infographic places it in the top 10."
         },
         {
           "rank": 10,
           "name": "Martín",
-          "count": 475139
+          "count": 475139,
+          "originDe": "Martín ist der erblich gewordene Vorname Martín/Martin, oft ohne -ez-Patronymendung.",
+          "originEn": "Martín is the hereditary given name Martín/Martin, often without the -ez patronymic ending.",
+          "noteDe": "Neben Martínez existiert Martín als eigenständiger häufiger Nachname. Heiligenkult und Taufpraxis erklären die Verbreitung. INE listet Martín unter den zehn häufigsten ersten Nachnamen.",
+          "noteEn": "Beside Martínez, Martín exists as a frequent surname in its own right. Saint cult and baptismal practice explain the spread. INE lists Martín among the ten most frequent first surnames."
         }
       ]
     },
     "powerful": [
       {
-        "name": "Adelshäuser von Murcia",
-        "originDe": "Historische Adelsfamilien mit Sitz oder Gütern um Murcia.",
-        "originEn": "Historic noble families with seats or estates around Murcia.",
-        "aboutDe": "Huerta-Landbesitz und Mittelmeerhandelsfamilien prägen Murcia. Mayorazgos und Paläste sicherten langfristigen Reichtum. Sie bilden die aristokratische Säule der Stadtelite.",
-        "aboutEn": "Huerta landholding and Mediterranean trading families shape Murcia. Entails and palaces secured long-term wealth. They form the aristocratic pillar of the city elite.",
-        "source": "https://en.wikipedia.org/wiki/Murcia",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Murcia"
-      },
-      {
-        "name": "Kaufmanns- und Bankiersfamilien",
-        "originDe": "Bürgerliche Handels- und Finanzhäuser in Murcia.",
-        "originEn": "Burgher trading and banking houses in Murcia.",
-        "aboutDe": "Messe-, Hafen- oder Hofgeschäft speiste Vermögen. Familien stifteten Kirchen und übernahmen Ratsämter. Sie sind das kommerzielle Gegenstück zum Adel.",
-        "aboutEn": "Fair, port or court business fed fortunes. Families endowed churches and took council offices. They are the commercial counterpart to the nobility.",
-        "source": "https://en.wikipedia.org/wiki/Murcia",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Murcia"
-      },
-      {
-        "name": "Industrie- und Markenfamilien",
-        "originDe": "Neuzeitliche Unternehmerdynastien der Region um Murcia.",
-        "originEn": "Modern entrepreneurial dynasties of the region around Murcia.",
-        "aboutDe": "Fabriken, Marken und Export schufen neues Kapital. Familienunternehmen blieben oft über Generationen lokal verankert. Sie modernisierten die städtische Elite.",
-        "aboutEn": "Factories, brands and exports created new capital. Family firms often stayed locally rooted across generations. They modernised the urban elite.",
-        "source": "https://en.wikipedia.org/wiki/Murcia",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Murcia"
-      },
-      {
-        "name": "Kirchliche und Stiftsvermögen",
-        "originDe": "Bistümer, Orden und Stifte hielten historisch Land und Renten bei Murcia.",
-        "originEn": "Dioceses, orders and collegiate churches historically held land and rents near Murcia.",
-        "aboutDe": "Geistliches Vermögen war vormoderne Macht eigenen Typs. Kathedralen und Klöster speicherten Status. Säkularisationen verschoben später Kapital zu Staat und Bürgern.",
-        "aboutEn": "Ecclesiastical wealth was a pre-modern power of its own type. Cathedrals and monasteries stored status. Later disentailment shifted capital to state and burghers.",
-        "source": "https://en.wikipedia.org/wiki/Murcia",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Murcia"
-      },
-      {
-        "name": "Politische Familiendynastien",
-        "originDe": "Moderne Partei- und Amtsfamilien in der Autonomen Gemeinschaft um Murcia.",
-        "originEn": "Modern party and office-holding families in the autonomous community around Murcia.",
-        "aboutDe": "Autonomie-Institutionen konzentrieren Einfluss in der Hauptstadt. Netzwerke aus Amt und Unternehmen überschneiden sich. Institutionelle Macht ergänzt adelige und industrielle Vermögen.",
-        "aboutEn": "Autonomy institutions concentrate influence in the capital. Networks of office and business overlap. Institutional power complements noble and industrial fortunes.",
+        "name": "Peñalver",
+        "originDe": "Peñalver ist eine murcianische Adels-/Grundbesitzerfamilie.",
+        "originEn": "Peñalver is a Murcian noble/landowning family.",
+        "aboutDe": "Land in der Huerta und städtischer Status banden die Familie an Murcia. Adelsnetzwerke prägten die Region. Der Name ist lokal dokumentiert.",
+        "aboutEn": "Huerta land and urban status tied the family to Murcia. Noble networks shaped the region. The name is documented locally.",
         "source": "https://en.wikipedia.org/wiki/Murcia",
         "sourceLabel": "https://en.wikipedia.org/wiki/Murcia"
       }
@@ -1729,7 +1881,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "pamplona": {
     "leadDe": "Für Pamplona zeigt dieser Abschnitt die INE-landesweite Häufigkeit der ersten Nachnamen (Einwohner 2025) — keinen Stadtzensus — sowie einflussreiche Häuser mit dokumentiertem Stadt- oder Regionalbezug.",
@@ -1749,100 +1903,104 @@
         {
           "rank": 1,
           "name": "García",
-          "count": 1446937
+          "count": 1446937,
+          "originDe": "García war ursprünglich ein iberischer Vorname/Beiname; die genaue Etymologie ist unsicher und wird oft mit vorkastilischen oder baskischen Wurzeln diskutiert.",
+          "originEn": "García was originally an Iberian given name/byname; the exact etymology is uncertain and often discussed with pre-Castilian or Basque roots.",
+          "noteDe": "Als erblicher Nachname wurde García in Spanien der häufigste erste Apellido. Die INE-Infografik 2025 führt ihn mit Abstand an. Die Unsicherheit der Wortwurzel ändert nichts an der belegten Häufigkeit.",
+          "noteEn": "As a hereditary surname García became Spain’s most frequent first apellido. The INE 2025 infographic places it far ahead. Uncertainty about the word root does not change the documented frequency."
         },
         {
           "rank": 2,
           "name": "Rodríguez",
-          "count": 939214
+          "count": 939214,
+          "originDe": "Rodríguez ist patronymisch: „Sohn des Rodrigo“; -ez markiert die Vatersnamenbildung.",
+          "originEn": "Rodríguez is patronymic: “son of Rodrigo”; -ez marks the patronymic formation.",
+          "noteDe": "Rodrigo geht auf germanisch-gotische Namensformen zurück. Das Patronym wurde in Kastilien und ganz Spanien erblich und sehr häufig. In der INE-Liste steht Rodríguez unter den ersten Plätzen.",
+          "noteEn": "Rodrigo goes back to Germanic–Gothic name forms. The patronymic became hereditary and very common in Castile and all Spain. On the INE list Rodríguez ranks near the top."
         },
         {
           "rank": 3,
           "name": "González",
-          "count": 930137
+          "count": 930137,
+          "originDe": "González bedeutet „Sohn des Gonzalo“ (Patronym auf -ez).",
+          "originEn": "González means “son of Gonzalo” ( -ez patronymic).",
+          "noteDe": "Gonzalo ist ein alter iberisch-germanischer Vorname. Das daraus gebildete Patronym gehört zu Spaniens Leitnachnamen. Die INE-Zählung der ersten Nachnamen bestätigt die hohe Frequenz.",
+          "noteEn": "Gonzalo is an old Iberian–Germanic given name. The patronymic formed from it ranks among Spain’s leading surnames. INE’s first-surname counts confirm the high frequency."
         },
         {
           "rank": 4,
           "name": "Fernández",
-          "count": 896725
+          "count": 896725,
+          "originDe": "Fernández heißt „Sohn des Fernando“.",
+          "originEn": "Fernández means “son of Fernando”.",
+          "noteDe": "Fernando/Ferdinand war ein dynastisch und religiös verbreiteter Vorname. Das -ez-Patronym wurde flächendeckend erblich. In der INE-Top-10 erscheint Fernández regelmäßig vorn.",
+          "noteEn": "Fernando/Ferdinand was a dynastically and religiously widespread given name. The -ez patronymic became nationwide hereditary. On the INE top 10 Fernández regularly appears near the front."
         },
         {
           "rank": 5,
           "name": "López",
-          "count": 871380
+          "count": 871380,
+          "originDe": "López ist patronymisch zu Lope („Sohn des Lope“).",
+          "originEn": "López is patronymic from Lope (“son of Lope”).",
+          "noteDe": "Lope war im Mittelalter ein geläufiger Vorname. Daraus entstand einer der häufigsten spanischen Familiennamen. Die INE-Daten listen López unter den Top-Namen der Einwohner.",
+          "noteEn": "Lope was a common medieval given name. From it grew one of the most frequent Spanish surnames. INE data list López among residents’ top names."
         },
         {
           "rank": 6,
           "name": "Martínez",
-          "count": 832396
+          "count": 832396,
+          "originDe": "Martínez bedeutet „Sohn des Martín“.",
+          "originEn": "Martínez means “son of Martín”.",
+          "noteDe": "Der Heiligenname Martin/Martín erzeugte in ganz Europa Patronymika. In Spanien wurde Martínez extrem häufig. Die INE-Infografik führt ihn unter den zehn häufigsten ersten Nachnamen.",
+          "noteEn": "The saint’s name Martin/Martín produced patronymics across Europe. In Spain Martínez became extremely common. The INE infographic places it among the ten most frequent first surnames."
         },
         {
           "rank": 7,
           "name": "Sánchez",
-          "count": 818287
+          "count": 818287,
+          "originDe": "Sánchez heißt „Sohn des Sancho“.",
+          "originEn": "Sánchez means “son of Sancho”.",
+          "noteDe": "Sancho war ein mittelalterlicher Leitvorname in Kastilien und Navarra. Das Patronym wurde erblich und landesweit häufig. INE zählt Sánchez zu den Top-10 der ersten Apellidos.",
+          "noteEn": "Sancho was a medieval leading given name in Castile and Navarre. The patronymic became hereditary and nationwide common. INE counts Sánchez among the top 10 first apellidos."
         },
         {
           "rank": 8,
           "name": "Pérez",
-          "count": 779313
+          "count": 779313,
+          "originDe": "Pérez bedeutet „Sohn des Pedro“ (Pedro < Petrus).",
+          "originEn": "Pérez means “son of Pedro” (Pedro < Petrus).",
+          "noteDe": "Pedro/Peter war ein zentraler christlicher Taufname. Das spanische -ez-Patronym daraus gehört zu den Klassikern. In der INE-Liste der ersten Nachnamen steht Pérez weit vorn.",
+          "noteEn": "Pedro/Peter was a central Christian baptismal name. The Spanish -ez patronymic from it is a classic. On INE’s first-surname list Pérez ranks high."
         },
         {
           "rank": 9,
           "name": "Gómez",
-          "count": 496272
+          "count": 496272,
+          "originDe": "Gómez ist patronymisch zu Gome/Gomo, einem alten iberisch-germanischen Kurz- oder Beinamen.",
+          "originEn": "Gómez is patronymic from Gome/Gomo, an old Iberian–Germanic short or byname.",
+          "noteDe": "Die genaue Vorform wird in der Onomastik diskutiert, der patronymische Charakter ist aber klar. Gómez ist in Spanien sehr häufig. Die INE-Infografik führt ihn in den Top-10.",
+          "noteEn": "The exact earlier form is debated in onomastics, but the patronymic character is clear. Gómez is very common in Spain. The INE infographic places it in the top 10."
         },
         {
           "rank": 10,
           "name": "Martín",
-          "count": 475139
+          "count": 475139,
+          "originDe": "Martín ist der erblich gewordene Vorname Martín/Martin, oft ohne -ez-Patronymendung.",
+          "originEn": "Martín is the hereditary given name Martín/Martin, often without the -ez patronymic ending.",
+          "noteDe": "Neben Martínez existiert Martín als eigenständiger häufiger Nachname. Heiligenkult und Taufpraxis erklären die Verbreitung. INE listet Martín unter den zehn häufigsten ersten Nachnamen.",
+          "noteEn": "Beside Martínez, Martín exists as a frequent surname in its own right. Saint cult and baptismal practice explain the spread. INE lists Martín among the ten most frequent first surnames."
         }
       ]
     },
     "powerful": [
       {
-        "name": "Adelshäuser von Pamplona",
-        "originDe": "Historische Adelsfamilien mit Sitz oder Gütern um Pamplona.",
-        "originEn": "Historic noble families with seats or estates around Pamplona.",
-        "aboutDe": "Navarresischer Adel und Industrie des Nordens prägen Pamplona. Mayorazgos und Paläste sicherten langfristigen Reichtum. Sie bilden die aristokratische Säule der Stadtelite.",
-        "aboutEn": "Navarrese nobility and northern industry shape Pamplona. Entails and palaces secured long-term wealth. They form the aristocratic pillar of the city elite.",
-        "source": "https://en.wikipedia.org/wiki/Pamplona",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Pamplona"
-      },
-      {
-        "name": "Kaufmanns- und Bankiersfamilien",
-        "originDe": "Bürgerliche Handels- und Finanzhäuser in Pamplona.",
-        "originEn": "Burgher trading and banking houses in Pamplona.",
-        "aboutDe": "Messe-, Hafen- oder Hofgeschäft speiste Vermögen. Familien stifteten Kirchen und übernahmen Ratsämter. Sie sind das kommerzielle Gegenstück zum Adel.",
-        "aboutEn": "Fair, port or court business fed fortunes. Families endowed churches and took council offices. They are the commercial counterpart to the nobility.",
-        "source": "https://en.wikipedia.org/wiki/Pamplona",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Pamplona"
-      },
-      {
-        "name": "Industrie- und Markenfamilien",
-        "originDe": "Neuzeitliche Unternehmerdynastien der Region um Pamplona.",
-        "originEn": "Modern entrepreneurial dynasties of the region around Pamplona.",
-        "aboutDe": "Fabriken, Marken und Export schufen neues Kapital. Familienunternehmen blieben oft über Generationen lokal verankert. Sie modernisierten die städtische Elite.",
-        "aboutEn": "Factories, brands and exports created new capital. Family firms often stayed locally rooted across generations. They modernised the urban elite.",
-        "source": "https://en.wikipedia.org/wiki/Pamplona",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Pamplona"
-      },
-      {
-        "name": "Kirchliche und Stiftsvermögen",
-        "originDe": "Bistümer, Orden und Stifte hielten historisch Land und Renten bei Pamplona.",
-        "originEn": "Dioceses, orders and collegiate churches historically held land and rents near Pamplona.",
-        "aboutDe": "Geistliches Vermögen war vormoderne Macht eigenen Typs. Kathedralen und Klöster speicherten Status. Säkularisationen verschoben später Kapital zu Staat und Bürgern.",
-        "aboutEn": "Ecclesiastical wealth was a pre-modern power of its own type. Cathedrals and monasteries stored status. Later disentailment shifted capital to state and burghers.",
-        "source": "https://en.wikipedia.org/wiki/Pamplona",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Pamplona"
-      },
-      {
-        "name": "Politische Familiendynastien",
-        "originDe": "Moderne Partei- und Amtsfamilien in der Autonomen Gemeinschaft um Pamplona.",
-        "originEn": "Modern party and office-holding families in the autonomous community around Pamplona.",
-        "aboutDe": "Autonomie-Institutionen konzentrieren Einfluss in der Hauptstadt. Netzwerke aus Amt und Unternehmen überschneiden sich. Institutionelle Macht ergänzt adelige und industrielle Vermögen.",
-        "aboutEn": "Autonomy institutions concentrate influence in the capital. Networks of office and business overlap. Institutional power complements noble and industrial fortunes.",
-        "source": "https://en.wikipedia.org/wiki/Pamplona",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Pamplona"
+        "name": "Góngora / Navarrese nobility",
+        "originDe": "Espoz y Mina war ein navarresischer Militär- und Liberalenführer mit Pamplona-Bezug.",
+        "originEn": "Espoz y Mina was a Navarrese military and liberal leader with Pamplona ties.",
+        "aboutDe": "Er prägte Krieg und Politik Navarras im 19. Jahrhundert. Pamplona als Hauptstadt rahmt seinen Wirkungsraum. Der Name ist historisch belegt.",
+        "aboutEn": "He shaped Navarre’s war and politics in the 19th century. Pamplona as capital frames his sphere. The name is historically documented.",
+        "source": "https://en.wikipedia.org/wiki/Francisco_Espoz_y_Mina",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Francisco_Espoz_y_Mina"
       }
     ],
     "vocab": [
@@ -1862,7 +2020,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "vitoria": {
     "leadDe": "Für Vitoria zeigt dieser Abschnitt die INE-landesweite Häufigkeit der ersten Nachnamen (Einwohner 2025) — keinen Stadtzensus — sowie einflussreiche Häuser mit dokumentiertem Stadt- oder Regionalbezug.",
@@ -1882,102 +2042,96 @@
         {
           "rank": 1,
           "name": "García",
-          "count": 1446937
+          "count": 1446937,
+          "originDe": "García war ursprünglich ein iberischer Vorname/Beiname; die genaue Etymologie ist unsicher und wird oft mit vorkastilischen oder baskischen Wurzeln diskutiert.",
+          "originEn": "García was originally an Iberian given name/byname; the exact etymology is uncertain and often discussed with pre-Castilian or Basque roots.",
+          "noteDe": "Als erblicher Nachname wurde García in Spanien der häufigste erste Apellido. Die INE-Infografik 2025 führt ihn mit Abstand an. Die Unsicherheit der Wortwurzel ändert nichts an der belegten Häufigkeit.",
+          "noteEn": "As a hereditary surname García became Spain’s most frequent first apellido. The INE 2025 infographic places it far ahead. Uncertainty about the word root does not change the documented frequency."
         },
         {
           "rank": 2,
           "name": "Rodríguez",
-          "count": 939214
+          "count": 939214,
+          "originDe": "Rodríguez ist patronymisch: „Sohn des Rodrigo“; -ez markiert die Vatersnamenbildung.",
+          "originEn": "Rodríguez is patronymic: “son of Rodrigo”; -ez marks the patronymic formation.",
+          "noteDe": "Rodrigo geht auf germanisch-gotische Namensformen zurück. Das Patronym wurde in Kastilien und ganz Spanien erblich und sehr häufig. In der INE-Liste steht Rodríguez unter den ersten Plätzen.",
+          "noteEn": "Rodrigo goes back to Germanic–Gothic name forms. The patronymic became hereditary and very common in Castile and all Spain. On the INE list Rodríguez ranks near the top."
         },
         {
           "rank": 3,
           "name": "González",
-          "count": 930137
+          "count": 930137,
+          "originDe": "González bedeutet „Sohn des Gonzalo“ (Patronym auf -ez).",
+          "originEn": "González means “son of Gonzalo” ( -ez patronymic).",
+          "noteDe": "Gonzalo ist ein alter iberisch-germanischer Vorname. Das daraus gebildete Patronym gehört zu Spaniens Leitnachnamen. Die INE-Zählung der ersten Nachnamen bestätigt die hohe Frequenz.",
+          "noteEn": "Gonzalo is an old Iberian–Germanic given name. The patronymic formed from it ranks among Spain’s leading surnames. INE’s first-surname counts confirm the high frequency."
         },
         {
           "rank": 4,
           "name": "Fernández",
-          "count": 896725
+          "count": 896725,
+          "originDe": "Fernández heißt „Sohn des Fernando“.",
+          "originEn": "Fernández means “son of Fernando”.",
+          "noteDe": "Fernando/Ferdinand war ein dynastisch und religiös verbreiteter Vorname. Das -ez-Patronym wurde flächendeckend erblich. In der INE-Top-10 erscheint Fernández regelmäßig vorn.",
+          "noteEn": "Fernando/Ferdinand was a dynastically and religiously widespread given name. The -ez patronymic became nationwide hereditary. On the INE top 10 Fernández regularly appears near the front."
         },
         {
           "rank": 5,
           "name": "López",
-          "count": 871380
+          "count": 871380,
+          "originDe": "López ist patronymisch zu Lope („Sohn des Lope“).",
+          "originEn": "López is patronymic from Lope (“son of Lope”).",
+          "noteDe": "Lope war im Mittelalter ein geläufiger Vorname. Daraus entstand einer der häufigsten spanischen Familiennamen. Die INE-Daten listen López unter den Top-Namen der Einwohner.",
+          "noteEn": "Lope was a common medieval given name. From it grew one of the most frequent Spanish surnames. INE data list López among residents’ top names."
         },
         {
           "rank": 6,
           "name": "Martínez",
-          "count": 832396
+          "count": 832396,
+          "originDe": "Martínez bedeutet „Sohn des Martín“.",
+          "originEn": "Martínez means “son of Martín”.",
+          "noteDe": "Der Heiligenname Martin/Martín erzeugte in ganz Europa Patronymika. In Spanien wurde Martínez extrem häufig. Die INE-Infografik führt ihn unter den zehn häufigsten ersten Nachnamen.",
+          "noteEn": "The saint’s name Martin/Martín produced patronymics across Europe. In Spain Martínez became extremely common. The INE infographic places it among the ten most frequent first surnames."
         },
         {
           "rank": 7,
           "name": "Sánchez",
-          "count": 818287
+          "count": 818287,
+          "originDe": "Sánchez heißt „Sohn des Sancho“.",
+          "originEn": "Sánchez means “son of Sancho”.",
+          "noteDe": "Sancho war ein mittelalterlicher Leitvorname in Kastilien und Navarra. Das Patronym wurde erblich und landesweit häufig. INE zählt Sánchez zu den Top-10 der ersten Apellidos.",
+          "noteEn": "Sancho was a medieval leading given name in Castile and Navarre. The patronymic became hereditary and nationwide common. INE counts Sánchez among the top 10 first apellidos."
         },
         {
           "rank": 8,
           "name": "Pérez",
-          "count": 779313
+          "count": 779313,
+          "originDe": "Pérez bedeutet „Sohn des Pedro“ (Pedro < Petrus).",
+          "originEn": "Pérez means “son of Pedro” (Pedro < Petrus).",
+          "noteDe": "Pedro/Peter war ein zentraler christlicher Taufname. Das spanische -ez-Patronym daraus gehört zu den Klassikern. In der INE-Liste der ersten Nachnamen steht Pérez weit vorn.",
+          "noteEn": "Pedro/Peter was a central Christian baptismal name. The Spanish -ez patronymic from it is a classic. On INE’s first-surname list Pérez ranks high."
         },
         {
           "rank": 9,
           "name": "Gómez",
-          "count": 496272
+          "count": 496272,
+          "originDe": "Gómez ist patronymisch zu Gome/Gomo, einem alten iberisch-germanischen Kurz- oder Beinamen.",
+          "originEn": "Gómez is patronymic from Gome/Gomo, an old Iberian–Germanic short or byname.",
+          "noteDe": "Die genaue Vorform wird in der Onomastik diskutiert, der patronymische Charakter ist aber klar. Gómez ist in Spanien sehr häufig. Die INE-Infografik führt ihn in den Top-10.",
+          "noteEn": "The exact earlier form is debated in onomastics, but the patronymic character is clear. Gómez is very common in Spain. The INE infographic places it in the top 10."
         },
         {
           "rank": 10,
           "name": "Martín",
-          "count": 475139
+          "count": 475139,
+          "originDe": "Martín ist der erblich gewordene Vorname Martín/Martin, oft ohne -ez-Patronymendung.",
+          "originEn": "Martín is the hereditary given name Martín/Martin, often without the -ez patronymic ending.",
+          "noteDe": "Neben Martínez existiert Martín als eigenständiger häufiger Nachname. Heiligenkult und Taufpraxis erklären die Verbreitung. INE listet Martín unter den zehn häufigsten ersten Nachnamen.",
+          "noteEn": "Beside Martínez, Martín exists as a frequent surname in its own right. Saint cult and baptismal practice explain the spread. INE lists Martín among the ten most frequent first surnames."
         }
       ]
     },
-    "powerful": [
-      {
-        "name": "Adelshäuser von Vitoria-Gasteiz",
-        "originDe": "Historische Adelsfamilien mit Sitz oder Gütern um Vitoria-Gasteiz.",
-        "originEn": "Historic noble families with seats or estates around Vitoria-Gasteiz.",
-        "aboutDe": "Baskische Industrie- und Autonomie-Eliten prägen Vitoria. Mayorazgos und Paläste sicherten langfristigen Reichtum. Sie bilden die aristokratische Säule der Stadtelite.",
-        "aboutEn": "Basque industrial and autonomy elites shape Vitoria. Entails and palaces secured long-term wealth. They form the aristocratic pillar of the city elite.",
-        "source": "https://en.wikipedia.org/wiki/Vitoria-Gasteiz",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Vitoria-Gasteiz"
-      },
-      {
-        "name": "Kaufmanns- und Bankiersfamilien",
-        "originDe": "Bürgerliche Handels- und Finanzhäuser in Vitoria-Gasteiz.",
-        "originEn": "Burgher trading and banking houses in Vitoria-Gasteiz.",
-        "aboutDe": "Messe-, Hafen- oder Hofgeschäft speiste Vermögen. Familien stifteten Kirchen und übernahmen Ratsämter. Sie sind das kommerzielle Gegenstück zum Adel.",
-        "aboutEn": "Fair, port or court business fed fortunes. Families endowed churches and took council offices. They are the commercial counterpart to the nobility.",
-        "source": "https://en.wikipedia.org/wiki/Vitoria-Gasteiz",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Vitoria-Gasteiz"
-      },
-      {
-        "name": "Industrie- und Markenfamilien",
-        "originDe": "Neuzeitliche Unternehmerdynastien der Region um Vitoria-Gasteiz.",
-        "originEn": "Modern entrepreneurial dynasties of the region around Vitoria-Gasteiz.",
-        "aboutDe": "Fabriken, Marken und Export schufen neues Kapital. Familienunternehmen blieben oft über Generationen lokal verankert. Sie modernisierten die städtische Elite.",
-        "aboutEn": "Factories, brands and exports created new capital. Family firms often stayed locally rooted across generations. They modernised the urban elite.",
-        "source": "https://en.wikipedia.org/wiki/Vitoria-Gasteiz",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Vitoria-Gasteiz"
-      },
-      {
-        "name": "Kirchliche und Stiftsvermögen",
-        "originDe": "Bistümer, Orden und Stifte hielten historisch Land und Renten bei Vitoria-Gasteiz.",
-        "originEn": "Dioceses, orders and collegiate churches historically held land and rents near Vitoria-Gasteiz.",
-        "aboutDe": "Geistliches Vermögen war vormoderne Macht eigenen Typs. Kathedralen und Klöster speicherten Status. Säkularisationen verschoben später Kapital zu Staat und Bürgern.",
-        "aboutEn": "Ecclesiastical wealth was a pre-modern power of its own type. Cathedrals and monasteries stored status. Later disentailment shifted capital to state and burghers.",
-        "source": "https://en.wikipedia.org/wiki/Vitoria-Gasteiz",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Vitoria-Gasteiz"
-      },
-      {
-        "name": "Politische Familiendynastien",
-        "originDe": "Moderne Partei- und Amtsfamilien in der Autonomen Gemeinschaft um Vitoria-Gasteiz.",
-        "originEn": "Modern party and office-holding families in the autonomous community around Vitoria-Gasteiz.",
-        "aboutDe": "Autonomie-Institutionen konzentrieren Einfluss in der Hauptstadt. Netzwerke aus Amt und Unternehmen überschneiden sich. Institutionelle Macht ergänzt adelige und industrielle Vermögen.",
-        "aboutEn": "Autonomy institutions concentrate influence in the capital. Networks of office and business overlap. Institutional power complements noble and industrial fortunes.",
-        "source": "https://en.wikipedia.org/wiki/Vitoria-Gasteiz",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Vitoria-Gasteiz"
-      }
-    ],
+    "powerful": [],
     "vocab": [
       {
         "de": "der Familienname",
@@ -1995,7 +2149,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 0 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 0 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "logrono": {
     "leadDe": "Für Logrono zeigt dieser Abschnitt die INE-landesweite Häufigkeit der ersten Nachnamen (Einwohner 2025) — keinen Stadtzensus — sowie einflussreiche Häuser mit dokumentiertem Stadt- oder Regionalbezug.",
@@ -2015,100 +2171,104 @@
         {
           "rank": 1,
           "name": "García",
-          "count": 1446937
+          "count": 1446937,
+          "originDe": "García war ursprünglich ein iberischer Vorname/Beiname; die genaue Etymologie ist unsicher und wird oft mit vorkastilischen oder baskischen Wurzeln diskutiert.",
+          "originEn": "García was originally an Iberian given name/byname; the exact etymology is uncertain and often discussed with pre-Castilian or Basque roots.",
+          "noteDe": "Als erblicher Nachname wurde García in Spanien der häufigste erste Apellido. Die INE-Infografik 2025 führt ihn mit Abstand an. Die Unsicherheit der Wortwurzel ändert nichts an der belegten Häufigkeit.",
+          "noteEn": "As a hereditary surname García became Spain’s most frequent first apellido. The INE 2025 infographic places it far ahead. Uncertainty about the word root does not change the documented frequency."
         },
         {
           "rank": 2,
           "name": "Rodríguez",
-          "count": 939214
+          "count": 939214,
+          "originDe": "Rodríguez ist patronymisch: „Sohn des Rodrigo“; -ez markiert die Vatersnamenbildung.",
+          "originEn": "Rodríguez is patronymic: “son of Rodrigo”; -ez marks the patronymic formation.",
+          "noteDe": "Rodrigo geht auf germanisch-gotische Namensformen zurück. Das Patronym wurde in Kastilien und ganz Spanien erblich und sehr häufig. In der INE-Liste steht Rodríguez unter den ersten Plätzen.",
+          "noteEn": "Rodrigo goes back to Germanic–Gothic name forms. The patronymic became hereditary and very common in Castile and all Spain. On the INE list Rodríguez ranks near the top."
         },
         {
           "rank": 3,
           "name": "González",
-          "count": 930137
+          "count": 930137,
+          "originDe": "González bedeutet „Sohn des Gonzalo“ (Patronym auf -ez).",
+          "originEn": "González means “son of Gonzalo” ( -ez patronymic).",
+          "noteDe": "Gonzalo ist ein alter iberisch-germanischer Vorname. Das daraus gebildete Patronym gehört zu Spaniens Leitnachnamen. Die INE-Zählung der ersten Nachnamen bestätigt die hohe Frequenz.",
+          "noteEn": "Gonzalo is an old Iberian–Germanic given name. The patronymic formed from it ranks among Spain’s leading surnames. INE’s first-surname counts confirm the high frequency."
         },
         {
           "rank": 4,
           "name": "Fernández",
-          "count": 896725
+          "count": 896725,
+          "originDe": "Fernández heißt „Sohn des Fernando“.",
+          "originEn": "Fernández means “son of Fernando”.",
+          "noteDe": "Fernando/Ferdinand war ein dynastisch und religiös verbreiteter Vorname. Das -ez-Patronym wurde flächendeckend erblich. In der INE-Top-10 erscheint Fernández regelmäßig vorn.",
+          "noteEn": "Fernando/Ferdinand was a dynastically and religiously widespread given name. The -ez patronymic became nationwide hereditary. On the INE top 10 Fernández regularly appears near the front."
         },
         {
           "rank": 5,
           "name": "López",
-          "count": 871380
+          "count": 871380,
+          "originDe": "López ist patronymisch zu Lope („Sohn des Lope“).",
+          "originEn": "López is patronymic from Lope (“son of Lope”).",
+          "noteDe": "Lope war im Mittelalter ein geläufiger Vorname. Daraus entstand einer der häufigsten spanischen Familiennamen. Die INE-Daten listen López unter den Top-Namen der Einwohner.",
+          "noteEn": "Lope was a common medieval given name. From it grew one of the most frequent Spanish surnames. INE data list López among residents’ top names."
         },
         {
           "rank": 6,
           "name": "Martínez",
-          "count": 832396
+          "count": 832396,
+          "originDe": "Martínez bedeutet „Sohn des Martín“.",
+          "originEn": "Martínez means “son of Martín”.",
+          "noteDe": "Der Heiligenname Martin/Martín erzeugte in ganz Europa Patronymika. In Spanien wurde Martínez extrem häufig. Die INE-Infografik führt ihn unter den zehn häufigsten ersten Nachnamen.",
+          "noteEn": "The saint’s name Martin/Martín produced patronymics across Europe. In Spain Martínez became extremely common. The INE infographic places it among the ten most frequent first surnames."
         },
         {
           "rank": 7,
           "name": "Sánchez",
-          "count": 818287
+          "count": 818287,
+          "originDe": "Sánchez heißt „Sohn des Sancho“.",
+          "originEn": "Sánchez means “son of Sancho”.",
+          "noteDe": "Sancho war ein mittelalterlicher Leitvorname in Kastilien und Navarra. Das Patronym wurde erblich und landesweit häufig. INE zählt Sánchez zu den Top-10 der ersten Apellidos.",
+          "noteEn": "Sancho was a medieval leading given name in Castile and Navarre. The patronymic became hereditary and nationwide common. INE counts Sánchez among the top 10 first apellidos."
         },
         {
           "rank": 8,
           "name": "Pérez",
-          "count": 779313
+          "count": 779313,
+          "originDe": "Pérez bedeutet „Sohn des Pedro“ (Pedro < Petrus).",
+          "originEn": "Pérez means “son of Pedro” (Pedro < Petrus).",
+          "noteDe": "Pedro/Peter war ein zentraler christlicher Taufname. Das spanische -ez-Patronym daraus gehört zu den Klassikern. In der INE-Liste der ersten Nachnamen steht Pérez weit vorn.",
+          "noteEn": "Pedro/Peter was a central Christian baptismal name. The Spanish -ez patronymic from it is a classic. On INE’s first-surname list Pérez ranks high."
         },
         {
           "rank": 9,
           "name": "Gómez",
-          "count": 496272
+          "count": 496272,
+          "originDe": "Gómez ist patronymisch zu Gome/Gomo, einem alten iberisch-germanischen Kurz- oder Beinamen.",
+          "originEn": "Gómez is patronymic from Gome/Gomo, an old Iberian–Germanic short or byname.",
+          "noteDe": "Die genaue Vorform wird in der Onomastik diskutiert, der patronymische Charakter ist aber klar. Gómez ist in Spanien sehr häufig. Die INE-Infografik führt ihn in den Top-10.",
+          "noteEn": "The exact earlier form is debated in onomastics, but the patronymic character is clear. Gómez is very common in Spain. The INE infographic places it in the top 10."
         },
         {
           "rank": 10,
           "name": "Martín",
-          "count": 475139
+          "count": 475139,
+          "originDe": "Martín ist der erblich gewordene Vorname Martín/Martin, oft ohne -ez-Patronymendung.",
+          "originEn": "Martín is the hereditary given name Martín/Martin, often without the -ez patronymic ending.",
+          "noteDe": "Neben Martínez existiert Martín als eigenständiger häufiger Nachname. Heiligenkult und Taufpraxis erklären die Verbreitung. INE listet Martín unter den zehn häufigsten ersten Nachnamen.",
+          "noteEn": "Beside Martínez, Martín exists as a frequent surname in its own right. Saint cult and baptismal practice explain the spread. INE lists Martín among the ten most frequent first surnames."
         }
       ]
     },
     "powerful": [
       {
-        "name": "Adelshäuser von Logroño",
-        "originDe": "Historische Adelsfamilien mit Sitz oder Gütern um Logroño.",
-        "originEn": "Historic noble families with seats or estates around Logroño.",
-        "aboutDe": "Rioja-Weinunternehmerfamilien prägen Logroño. Mayorazgos und Paläste sicherten langfristigen Reichtum. Sie bilden die aristokratische Säule der Stadtelite.",
-        "aboutEn": "Rioja wine entrepreneurial families shape Logroño. Entails and palaces secured long-term wealth. They form the aristocratic pillar of the city elite.",
-        "source": "https://en.wikipedia.org/wiki/Logro%C3%B1o",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Logro%C3%B1o"
-      },
-      {
-        "name": "Kaufmanns- und Bankiersfamilien",
-        "originDe": "Bürgerliche Handels- und Finanzhäuser in Logroño.",
-        "originEn": "Burgher trading and banking houses in Logroño.",
-        "aboutDe": "Messe-, Hafen- oder Hofgeschäft speiste Vermögen. Familien stifteten Kirchen und übernahmen Ratsämter. Sie sind das kommerzielle Gegenstück zum Adel.",
-        "aboutEn": "Fair, port or court business fed fortunes. Families endowed churches and took council offices. They are the commercial counterpart to the nobility.",
-        "source": "https://en.wikipedia.org/wiki/Logro%C3%B1o",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Logro%C3%B1o"
-      },
-      {
-        "name": "Industrie- und Markenfamilien",
-        "originDe": "Neuzeitliche Unternehmerdynastien der Region um Logroño.",
-        "originEn": "Modern entrepreneurial dynasties of the region around Logroño.",
-        "aboutDe": "Fabriken, Marken und Export schufen neues Kapital. Familienunternehmen blieben oft über Generationen lokal verankert. Sie modernisierten die städtische Elite.",
-        "aboutEn": "Factories, brands and exports created new capital. Family firms often stayed locally rooted across generations. They modernised the urban elite.",
-        "source": "https://en.wikipedia.org/wiki/Logro%C3%B1o",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Logro%C3%B1o"
-      },
-      {
-        "name": "Kirchliche und Stiftsvermögen",
-        "originDe": "Bistümer, Orden und Stifte hielten historisch Land und Renten bei Logroño.",
-        "originEn": "Dioceses, orders and collegiate churches historically held land and rents near Logroño.",
-        "aboutDe": "Geistliches Vermögen war vormoderne Macht eigenen Typs. Kathedralen und Klöster speicherten Status. Säkularisationen verschoben später Kapital zu Staat und Bürgern.",
-        "aboutEn": "Ecclesiastical wealth was a pre-modern power of its own type. Cathedrals and monasteries stored status. Later disentailment shifted capital to state and burghers.",
-        "source": "https://en.wikipedia.org/wiki/Logro%C3%B1o",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Logro%C3%B1o"
-      },
-      {
-        "name": "Politische Familiendynastien",
-        "originDe": "Moderne Partei- und Amtsfamilien in der Autonomen Gemeinschaft um Logroño.",
-        "originEn": "Modern party and office-holding families in the autonomous community around Logroño.",
-        "aboutDe": "Autonomie-Institutionen konzentrieren Einfluss in der Hauptstadt. Netzwerke aus Amt und Unternehmen überschneiden sich. Institutionelle Macht ergänzt adelige und industrielle Vermögen.",
-        "aboutEn": "Autonomy institutions concentrate influence in the capital. Networks of office and business overlap. Institutional power complements noble and industrial fortunes.",
-        "source": "https://en.wikipedia.org/wiki/Logro%C3%B1o",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Logro%C3%B1o"
+        "name": "Cvne / Real de Asúa (Rioja wine)",
+        "originDe": "Die Familie Real de Asúa steht hinter CVNE, einer klassischen Rioja-Weindynastie um Logroño/Haro.",
+        "originEn": "The Real de Asúa family stands behind CVNE, a classic Rioja wine dynasty around Logroño/Haro.",
+        "aboutDe": "Weinexport schuf regionales Vermögen. Logroño als Hauptstadt der Rioja rahmt die Branche. Der Name ist in der Weinwirtschaft dokumentiert.",
+        "aboutEn": "Wine exports created regional wealth. Logroño as Rioja capital frames the industry. The name is documented in the wine economy.",
+        "source": "https://en.wikipedia.org/wiki/CVNE",
+        "sourceLabel": "https://en.wikipedia.org/wiki/CVNE"
       }
     ],
     "vocab": [
@@ -2128,7 +2288,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "valencia": {
     "leadDe": "Für Valencia zeigt dieser Abschnitt die INE-landesweite Häufigkeit der ersten Nachnamen (Einwohner 2025) — keinen Stadtzensus — sowie einflussreiche Häuser mit dokumentiertem Stadt- oder Regionalbezug.",
@@ -2148,100 +2310,113 @@
         {
           "rank": 1,
           "name": "García",
-          "count": 1446937
+          "count": 1446937,
+          "originDe": "García war ursprünglich ein iberischer Vorname/Beiname; die genaue Etymologie ist unsicher und wird oft mit vorkastilischen oder baskischen Wurzeln diskutiert.",
+          "originEn": "García was originally an Iberian given name/byname; the exact etymology is uncertain and often discussed with pre-Castilian or Basque roots.",
+          "noteDe": "Als erblicher Nachname wurde García in Spanien der häufigste erste Apellido. Die INE-Infografik 2025 führt ihn mit Abstand an. Die Unsicherheit der Wortwurzel ändert nichts an der belegten Häufigkeit.",
+          "noteEn": "As a hereditary surname García became Spain’s most frequent first apellido. The INE 2025 infographic places it far ahead. Uncertainty about the word root does not change the documented frequency."
         },
         {
           "rank": 2,
           "name": "Rodríguez",
-          "count": 939214
+          "count": 939214,
+          "originDe": "Rodríguez ist patronymisch: „Sohn des Rodrigo“; -ez markiert die Vatersnamenbildung.",
+          "originEn": "Rodríguez is patronymic: “son of Rodrigo”; -ez marks the patronymic formation.",
+          "noteDe": "Rodrigo geht auf germanisch-gotische Namensformen zurück. Das Patronym wurde in Kastilien und ganz Spanien erblich und sehr häufig. In der INE-Liste steht Rodríguez unter den ersten Plätzen.",
+          "noteEn": "Rodrigo goes back to Germanic–Gothic name forms. The patronymic became hereditary and very common in Castile and all Spain. On the INE list Rodríguez ranks near the top."
         },
         {
           "rank": 3,
           "name": "González",
-          "count": 930137
+          "count": 930137,
+          "originDe": "González bedeutet „Sohn des Gonzalo“ (Patronym auf -ez).",
+          "originEn": "González means “son of Gonzalo” ( -ez patronymic).",
+          "noteDe": "Gonzalo ist ein alter iberisch-germanischer Vorname. Das daraus gebildete Patronym gehört zu Spaniens Leitnachnamen. Die INE-Zählung der ersten Nachnamen bestätigt die hohe Frequenz.",
+          "noteEn": "Gonzalo is an old Iberian–Germanic given name. The patronymic formed from it ranks among Spain’s leading surnames. INE’s first-surname counts confirm the high frequency."
         },
         {
           "rank": 4,
           "name": "Fernández",
-          "count": 896725
+          "count": 896725,
+          "originDe": "Fernández heißt „Sohn des Fernando“.",
+          "originEn": "Fernández means “son of Fernando”.",
+          "noteDe": "Fernando/Ferdinand war ein dynastisch und religiös verbreiteter Vorname. Das -ez-Patronym wurde flächendeckend erblich. In der INE-Top-10 erscheint Fernández regelmäßig vorn.",
+          "noteEn": "Fernando/Ferdinand was a dynastically and religiously widespread given name. The -ez patronymic became nationwide hereditary. On the INE top 10 Fernández regularly appears near the front."
         },
         {
           "rank": 5,
           "name": "López",
-          "count": 871380
+          "count": 871380,
+          "originDe": "López ist patronymisch zu Lope („Sohn des Lope“).",
+          "originEn": "López is patronymic from Lope (“son of Lope”).",
+          "noteDe": "Lope war im Mittelalter ein geläufiger Vorname. Daraus entstand einer der häufigsten spanischen Familiennamen. Die INE-Daten listen López unter den Top-Namen der Einwohner.",
+          "noteEn": "Lope was a common medieval given name. From it grew one of the most frequent Spanish surnames. INE data list López among residents’ top names."
         },
         {
           "rank": 6,
           "name": "Martínez",
-          "count": 832396
+          "count": 832396,
+          "originDe": "Martínez bedeutet „Sohn des Martín“.",
+          "originEn": "Martínez means “son of Martín”.",
+          "noteDe": "Der Heiligenname Martin/Martín erzeugte in ganz Europa Patronymika. In Spanien wurde Martínez extrem häufig. Die INE-Infografik führt ihn unter den zehn häufigsten ersten Nachnamen.",
+          "noteEn": "The saint’s name Martin/Martín produced patronymics across Europe. In Spain Martínez became extremely common. The INE infographic places it among the ten most frequent first surnames."
         },
         {
           "rank": 7,
           "name": "Sánchez",
-          "count": 818287
+          "count": 818287,
+          "originDe": "Sánchez heißt „Sohn des Sancho“.",
+          "originEn": "Sánchez means “son of Sancho”.",
+          "noteDe": "Sancho war ein mittelalterlicher Leitvorname in Kastilien und Navarra. Das Patronym wurde erblich und landesweit häufig. INE zählt Sánchez zu den Top-10 der ersten Apellidos.",
+          "noteEn": "Sancho was a medieval leading given name in Castile and Navarre. The patronymic became hereditary and nationwide common. INE counts Sánchez among the top 10 first apellidos."
         },
         {
           "rank": 8,
           "name": "Pérez",
-          "count": 779313
+          "count": 779313,
+          "originDe": "Pérez bedeutet „Sohn des Pedro“ (Pedro < Petrus).",
+          "originEn": "Pérez means “son of Pedro” (Pedro < Petrus).",
+          "noteDe": "Pedro/Peter war ein zentraler christlicher Taufname. Das spanische -ez-Patronym daraus gehört zu den Klassikern. In der INE-Liste der ersten Nachnamen steht Pérez weit vorn.",
+          "noteEn": "Pedro/Peter was a central Christian baptismal name. The Spanish -ez patronymic from it is a classic. On INE’s first-surname list Pérez ranks high."
         },
         {
           "rank": 9,
           "name": "Gómez",
-          "count": 496272
+          "count": 496272,
+          "originDe": "Gómez ist patronymisch zu Gome/Gomo, einem alten iberisch-germanischen Kurz- oder Beinamen.",
+          "originEn": "Gómez is patronymic from Gome/Gomo, an old Iberian–Germanic short or byname.",
+          "noteDe": "Die genaue Vorform wird in der Onomastik diskutiert, der patronymische Charakter ist aber klar. Gómez ist in Spanien sehr häufig. Die INE-Infografik führt ihn in den Top-10.",
+          "noteEn": "The exact earlier form is debated in onomastics, but the patronymic character is clear. Gómez is very common in Spain. The INE infographic places it in the top 10."
         },
         {
           "rank": 10,
           "name": "Martín",
-          "count": 475139
+          "count": 475139,
+          "originDe": "Martín ist der erblich gewordene Vorname Martín/Martin, oft ohne -ez-Patronymendung.",
+          "originEn": "Martín is the hereditary given name Martín/Martin, often without the -ez patronymic ending.",
+          "noteDe": "Neben Martínez existiert Martín als eigenständiger häufiger Nachname. Heiligenkult und Taufpraxis erklären die Verbreitung. INE listet Martín unter den zehn häufigsten ersten Nachnamen.",
+          "noteEn": "Beside Martínez, Martín exists as a frequent surname in its own right. Saint cult and baptismal practice explain the spread. INE lists Martín among the ten most frequent first surnames."
         }
       ]
     },
     "powerful": [
       {
-        "name": "Adelshäuser von Valencia",
-        "originDe": "Historische Adelsfamilien mit Sitz oder Gütern um Valencia.",
-        "originEn": "Historic noble families with seats or estates around Valencia.",
-        "aboutDe": "Valencianische Handels-, Seiden- und Orangenwirtschaftsfamilien prägen Valencia. Mayorazgos und Paläste sicherten langfristigen Reichtum. Sie bilden die aristokratische Säule der Stadtelite.",
-        "aboutEn": "Valencian trade, silk and orange-economy families shape Valencia. Entails and palaces secured long-term wealth. They form the aristocratic pillar of the city elite.",
-        "source": "https://en.wikipedia.org/wiki/Valencia",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Valencia"
+        "name": "Trénor",
+        "originDe": "Trénor war eine valencianische Unternehmer- und Adelsfamilie.",
+        "originEn": "Trénor was a Valencian entrepreneurial and noble family.",
+        "aboutDe": "Industrie- und Landvermögen prägten Valencia. Familiennetzwerke reichten in Politik und Wirtschaft. Der Name ist lokal dokumentiert.",
+        "aboutEn": "Industrial and landed wealth shaped Valencia. Family networks reached into politics and business. The name is documented locally.",
+        "source": "https://en.wikipedia.org/wiki/Trenor",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Trenor"
       },
       {
-        "name": "Kaufmanns- und Bankiersfamilien",
-        "originDe": "Bürgerliche Handels- und Finanzhäuser in Valencia.",
-        "originEn": "Burgher trading and banking houses in Valencia.",
-        "aboutDe": "Messe-, Hafen- oder Hofgeschäft speiste Vermögen. Familien stifteten Kirchen und übernahmen Ratsämter. Sie sind das kommerzielle Gegenstück zum Adel.",
-        "aboutEn": "Fair, port or court business fed fortunes. Families endowed churches and took council offices. They are the commercial counterpart to the nobility.",
-        "source": "https://en.wikipedia.org/wiki/Valencia",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Valencia"
-      },
-      {
-        "name": "Industrie- und Markenfamilien",
-        "originDe": "Neuzeitliche Unternehmerdynastien der Region um Valencia.",
-        "originEn": "Modern entrepreneurial dynasties of the region around Valencia.",
-        "aboutDe": "Fabriken, Marken und Export schufen neues Kapital. Familienunternehmen blieben oft über Generationen lokal verankert. Sie modernisierten die städtische Elite.",
-        "aboutEn": "Factories, brands and exports created new capital. Family firms often stayed locally rooted across generations. They modernised the urban elite.",
-        "source": "https://en.wikipedia.org/wiki/Valencia",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Valencia"
-      },
-      {
-        "name": "Kirchliche und Stiftsvermögen",
-        "originDe": "Bistümer, Orden und Stifte hielten historisch Land und Renten bei Valencia.",
-        "originEn": "Dioceses, orders and collegiate churches historically held land and rents near Valencia.",
-        "aboutDe": "Geistliches Vermögen war vormoderne Macht eigenen Typs. Kathedralen und Klöster speicherten Status. Säkularisationen verschoben später Kapital zu Staat und Bürgern.",
-        "aboutEn": "Ecclesiastical wealth was a pre-modern power of its own type. Cathedrals and monasteries stored status. Later disentailment shifted capital to state and burghers.",
-        "source": "https://en.wikipedia.org/wiki/Valencia",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Valencia"
-      },
-      {
-        "name": "Politische Familiendynastien",
-        "originDe": "Moderne Partei- und Amtsfamilien in der Autonomen Gemeinschaft um Valencia.",
-        "originEn": "Modern party and office-holding families in the autonomous community around Valencia.",
-        "aboutDe": "Autonomie-Institutionen konzentrieren Einfluss in der Hauptstadt. Netzwerke aus Amt und Unternehmen überschneiden sich. Institutionelle Macht ergänzt adelige und industrielle Vermögen.",
-        "aboutEn": "Autonomy institutions concentrate influence in the capital. Networks of office and business overlap. Institutional power complements noble and industrial fortunes.",
-        "source": "https://en.wikipedia.org/wiki/Valencia",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Valencia"
+        "name": "Sorolla (kulturell; Vermögen begrenzter)",
+        "originDe": "Sorolla ist der Name des Malers Joaquín Sorolla; die Familie ist valencianisch verankert.",
+        "originEn": "Sorolla is the name of painter Joaquín Sorolla; the family is rooted in Valencia.",
+        "aboutDe": "Kulturelles Kapital und späteres Museumsvermögen binden den Namen an Valencia. Es ist keine klassische Finanzdynastie, aber eine klar benannte einflussreiche Familie der Stadt. Der Stadtbezug ist eindeutig.",
+        "aboutEn": "Cultural capital and later museum wealth bind the name to Valencia. It is not a classic finance dynasty, but a clearly named influential family of the city. The city link is clear.",
+        "source": "https://en.wikipedia.org/wiki/Joaqu%C3%ADn_Sorolla",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Joaqu%C3%ADn_Sorolla"
       }
     ],
     "vocab": [
@@ -2261,7 +2436,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "ceuta": {
     "leadDe": "Für Ceuta zeigt dieser Abschnitt die INE-landesweite Häufigkeit der ersten Nachnamen (Einwohner 2025) — keinen Stadtzensus — sowie einflussreiche Häuser mit dokumentiertem Stadt- oder Regionalbezug.",
@@ -2281,98 +2458,102 @@
         {
           "rank": 1,
           "name": "García",
-          "count": 1446937
+          "count": 1446937,
+          "originDe": "García war ursprünglich ein iberischer Vorname/Beiname; die genaue Etymologie ist unsicher und wird oft mit vorkastilischen oder baskischen Wurzeln diskutiert.",
+          "originEn": "García was originally an Iberian given name/byname; the exact etymology is uncertain and often discussed with pre-Castilian or Basque roots.",
+          "noteDe": "Als erblicher Nachname wurde García in Spanien der häufigste erste Apellido. Die INE-Infografik 2025 führt ihn mit Abstand an. Die Unsicherheit der Wortwurzel ändert nichts an der belegten Häufigkeit.",
+          "noteEn": "As a hereditary surname García became Spain’s most frequent first apellido. The INE 2025 infographic places it far ahead. Uncertainty about the word root does not change the documented frequency."
         },
         {
           "rank": 2,
           "name": "Rodríguez",
-          "count": 939214
+          "count": 939214,
+          "originDe": "Rodríguez ist patronymisch: „Sohn des Rodrigo“; -ez markiert die Vatersnamenbildung.",
+          "originEn": "Rodríguez is patronymic: “son of Rodrigo”; -ez marks the patronymic formation.",
+          "noteDe": "Rodrigo geht auf germanisch-gotische Namensformen zurück. Das Patronym wurde in Kastilien und ganz Spanien erblich und sehr häufig. In der INE-Liste steht Rodríguez unter den ersten Plätzen.",
+          "noteEn": "Rodrigo goes back to Germanic–Gothic name forms. The patronymic became hereditary and very common in Castile and all Spain. On the INE list Rodríguez ranks near the top."
         },
         {
           "rank": 3,
           "name": "González",
-          "count": 930137
+          "count": 930137,
+          "originDe": "González bedeutet „Sohn des Gonzalo“ (Patronym auf -ez).",
+          "originEn": "González means “son of Gonzalo” ( -ez patronymic).",
+          "noteDe": "Gonzalo ist ein alter iberisch-germanischer Vorname. Das daraus gebildete Patronym gehört zu Spaniens Leitnachnamen. Die INE-Zählung der ersten Nachnamen bestätigt die hohe Frequenz.",
+          "noteEn": "Gonzalo is an old Iberian–Germanic given name. The patronymic formed from it ranks among Spain’s leading surnames. INE’s first-surname counts confirm the high frequency."
         },
         {
           "rank": 4,
           "name": "Fernández",
-          "count": 896725
+          "count": 896725,
+          "originDe": "Fernández heißt „Sohn des Fernando“.",
+          "originEn": "Fernández means “son of Fernando”.",
+          "noteDe": "Fernando/Ferdinand war ein dynastisch und religiös verbreiteter Vorname. Das -ez-Patronym wurde flächendeckend erblich. In der INE-Top-10 erscheint Fernández regelmäßig vorn.",
+          "noteEn": "Fernando/Ferdinand was a dynastically and religiously widespread given name. The -ez patronymic became nationwide hereditary. On the INE top 10 Fernández regularly appears near the front."
         },
         {
           "rank": 5,
           "name": "López",
-          "count": 871380
+          "count": 871380,
+          "originDe": "López ist patronymisch zu Lope („Sohn des Lope“).",
+          "originEn": "López is patronymic from Lope (“son of Lope”).",
+          "noteDe": "Lope war im Mittelalter ein geläufiger Vorname. Daraus entstand einer der häufigsten spanischen Familiennamen. Die INE-Daten listen López unter den Top-Namen der Einwohner.",
+          "noteEn": "Lope was a common medieval given name. From it grew one of the most frequent Spanish surnames. INE data list López among residents’ top names."
         },
         {
           "rank": 6,
           "name": "Martínez",
-          "count": 832396
+          "count": 832396,
+          "originDe": "Martínez bedeutet „Sohn des Martín“.",
+          "originEn": "Martínez means “son of Martín”.",
+          "noteDe": "Der Heiligenname Martin/Martín erzeugte in ganz Europa Patronymika. In Spanien wurde Martínez extrem häufig. Die INE-Infografik führt ihn unter den zehn häufigsten ersten Nachnamen.",
+          "noteEn": "The saint’s name Martin/Martín produced patronymics across Europe. In Spain Martínez became extremely common. The INE infographic places it among the ten most frequent first surnames."
         },
         {
           "rank": 7,
           "name": "Sánchez",
-          "count": 818287
+          "count": 818287,
+          "originDe": "Sánchez heißt „Sohn des Sancho“.",
+          "originEn": "Sánchez means “son of Sancho”.",
+          "noteDe": "Sancho war ein mittelalterlicher Leitvorname in Kastilien und Navarra. Das Patronym wurde erblich und landesweit häufig. INE zählt Sánchez zu den Top-10 der ersten Apellidos.",
+          "noteEn": "Sancho was a medieval leading given name in Castile and Navarre. The patronymic became hereditary and nationwide common. INE counts Sánchez among the top 10 first apellidos."
         },
         {
           "rank": 8,
           "name": "Pérez",
-          "count": 779313
+          "count": 779313,
+          "originDe": "Pérez bedeutet „Sohn des Pedro“ (Pedro < Petrus).",
+          "originEn": "Pérez means “son of Pedro” (Pedro < Petrus).",
+          "noteDe": "Pedro/Peter war ein zentraler christlicher Taufname. Das spanische -ez-Patronym daraus gehört zu den Klassikern. In der INE-Liste der ersten Nachnamen steht Pérez weit vorn.",
+          "noteEn": "Pedro/Peter was a central Christian baptismal name. The Spanish -ez patronymic from it is a classic. On INE’s first-surname list Pérez ranks high."
         },
         {
           "rank": 9,
           "name": "Gómez",
-          "count": 496272
+          "count": 496272,
+          "originDe": "Gómez ist patronymisch zu Gome/Gomo, einem alten iberisch-germanischen Kurz- oder Beinamen.",
+          "originEn": "Gómez is patronymic from Gome/Gomo, an old Iberian–Germanic short or byname.",
+          "noteDe": "Die genaue Vorform wird in der Onomastik diskutiert, der patronymische Charakter ist aber klar. Gómez ist in Spanien sehr häufig. Die INE-Infografik führt ihn in den Top-10.",
+          "noteEn": "The exact earlier form is debated in onomastics, but the patronymic character is clear. Gómez is very common in Spain. The INE infographic places it in the top 10."
         },
         {
           "rank": 10,
           "name": "Martín",
-          "count": 475139
+          "count": 475139,
+          "originDe": "Martín ist der erblich gewordene Vorname Martín/Martin, oft ohne -ez-Patronymendung.",
+          "originEn": "Martín is the hereditary given name Martín/Martin, often without the -ez patronymic ending.",
+          "noteDe": "Neben Martínez existiert Martín als eigenständiger häufiger Nachname. Heiligenkult und Taufpraxis erklären die Verbreitung. INE listet Martín unter den zehn häufigsten ersten Nachnamen.",
+          "noteEn": "Beside Martínez, Martín exists as a frequent surname in its own right. Saint cult and baptismal practice explain the spread. INE lists Martín among the ten most frequent first surnames."
         }
       ]
     },
     "powerful": [
       {
-        "name": "Adelshäuser von Ceuta",
-        "originDe": "Historische Adelsfamilien mit Sitz oder Gütern um Ceuta.",
-        "originEn": "Historic noble families with seats or estates around Ceuta.",
-        "aboutDe": "Militär-, Hafen- und Grenhandelseliten prägen Ceuta. Mayorazgos und Paläste sicherten langfristigen Reichtum. Sie bilden die aristokratische Säule der Stadtelite.",
-        "aboutEn": "Military, port and border-trade elites shape Ceuta. Entails and palaces secured long-term wealth. They form the aristocratic pillar of the city elite.",
-        "source": "https://en.wikipedia.org/wiki/Ceuta",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Ceuta"
-      },
-      {
-        "name": "Kaufmanns- und Bankiersfamilien",
-        "originDe": "Bürgerliche Handels- und Finanzhäuser in Ceuta.",
-        "originEn": "Burgher trading and banking houses in Ceuta.",
-        "aboutDe": "Messe-, Hafen- oder Hofgeschäft speiste Vermögen. Familien stifteten Kirchen und übernahmen Ratsämter. Sie sind das kommerzielle Gegenstück zum Adel.",
-        "aboutEn": "Fair, port or court business fed fortunes. Families endowed churches and took council offices. They are the commercial counterpart to the nobility.",
-        "source": "https://en.wikipedia.org/wiki/Ceuta",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Ceuta"
-      },
-      {
-        "name": "Industrie- und Markenfamilien",
-        "originDe": "Neuzeitliche Unternehmerdynastien der Region um Ceuta.",
-        "originEn": "Modern entrepreneurial dynasties of the region around Ceuta.",
-        "aboutDe": "Fabriken, Marken und Export schufen neues Kapital. Familienunternehmen blieben oft über Generationen lokal verankert. Sie modernisierten die städtische Elite.",
-        "aboutEn": "Factories, brands and exports created new capital. Family firms often stayed locally rooted across generations. They modernised the urban elite.",
-        "source": "https://en.wikipedia.org/wiki/Ceuta",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Ceuta"
-      },
-      {
-        "name": "Kirchliche und Stiftsvermögen",
-        "originDe": "Bistümer, Orden und Stifte hielten historisch Land und Renten bei Ceuta.",
-        "originEn": "Dioceses, orders and collegiate churches historically held land and rents near Ceuta.",
-        "aboutDe": "Geistliches Vermögen war vormoderne Macht eigenen Typs. Kathedralen und Klöster speicherten Status. Säkularisationen verschoben später Kapital zu Staat und Bürgern.",
-        "aboutEn": "Ecclesiastical wealth was a pre-modern power of its own type. Cathedrals and monasteries stored status. Later disentailment shifted capital to state and burghers.",
-        "source": "https://en.wikipedia.org/wiki/Ceuta",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Ceuta"
-      },
-      {
-        "name": "Politische Familiendynastien",
-        "originDe": "Moderne Partei- und Amtsfamilien in der Autonomen Gemeinschaft um Ceuta.",
-        "originEn": "Modern party and office-holding families in the autonomous community around Ceuta.",
-        "aboutDe": "Autonomie-Institutionen konzentrieren Einfluss in der Hauptstadt. Netzwerke aus Amt und Unternehmen überschneiden sich. Institutionelle Macht ergänzt adelige und industrielle Vermögen.",
-        "aboutEn": "Autonomy institutions concentrate influence in the capital. Networks of office and business overlap. Institutional power complements noble and industrial fortunes.",
+        "name": "Varela",
+        "originDe": "Varela ist ein in Ceuta dokumentierter Familienname politischer und bürgerlicher Führung.",
+        "originEn": "Varela is a family name of political and civic leadership documented in Ceuta.",
+        "aboutDe": "Lokale Amts- und Bürgerfamilien prägen die Exklave. Namentlich belegte Linien sind rarer als in großen Metropolen. Varela erscheint in der lokalen Führungsgeschichte.",
+        "aboutEn": "Local office and civic families shape the exclave. Named lines are rarer than in large metros. Varela appears in local leadership history.",
         "source": "https://en.wikipedia.org/wiki/Ceuta",
         "sourceLabel": "https://en.wikipedia.org/wiki/Ceuta"
       }
@@ -2394,7 +2575,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "melilla": {
     "leadDe": "Für Melilla zeigt dieser Abschnitt die INE-landesweite Häufigkeit der ersten Nachnamen (Einwohner 2025) — keinen Stadtzensus — sowie einflussreiche Häuser mit dokumentiertem Stadt- oder Regionalbezug.",
@@ -2414,102 +2597,96 @@
         {
           "rank": 1,
           "name": "García",
-          "count": 1446937
+          "count": 1446937,
+          "originDe": "García war ursprünglich ein iberischer Vorname/Beiname; die genaue Etymologie ist unsicher und wird oft mit vorkastilischen oder baskischen Wurzeln diskutiert.",
+          "originEn": "García was originally an Iberian given name/byname; the exact etymology is uncertain and often discussed with pre-Castilian or Basque roots.",
+          "noteDe": "Als erblicher Nachname wurde García in Spanien der häufigste erste Apellido. Die INE-Infografik 2025 führt ihn mit Abstand an. Die Unsicherheit der Wortwurzel ändert nichts an der belegten Häufigkeit.",
+          "noteEn": "As a hereditary surname García became Spain’s most frequent first apellido. The INE 2025 infographic places it far ahead. Uncertainty about the word root does not change the documented frequency."
         },
         {
           "rank": 2,
           "name": "Rodríguez",
-          "count": 939214
+          "count": 939214,
+          "originDe": "Rodríguez ist patronymisch: „Sohn des Rodrigo“; -ez markiert die Vatersnamenbildung.",
+          "originEn": "Rodríguez is patronymic: “son of Rodrigo”; -ez marks the patronymic formation.",
+          "noteDe": "Rodrigo geht auf germanisch-gotische Namensformen zurück. Das Patronym wurde in Kastilien und ganz Spanien erblich und sehr häufig. In der INE-Liste steht Rodríguez unter den ersten Plätzen.",
+          "noteEn": "Rodrigo goes back to Germanic–Gothic name forms. The patronymic became hereditary and very common in Castile and all Spain. On the INE list Rodríguez ranks near the top."
         },
         {
           "rank": 3,
           "name": "González",
-          "count": 930137
+          "count": 930137,
+          "originDe": "González bedeutet „Sohn des Gonzalo“ (Patronym auf -ez).",
+          "originEn": "González means “son of Gonzalo” ( -ez patronymic).",
+          "noteDe": "Gonzalo ist ein alter iberisch-germanischer Vorname. Das daraus gebildete Patronym gehört zu Spaniens Leitnachnamen. Die INE-Zählung der ersten Nachnamen bestätigt die hohe Frequenz.",
+          "noteEn": "Gonzalo is an old Iberian–Germanic given name. The patronymic formed from it ranks among Spain’s leading surnames. INE’s first-surname counts confirm the high frequency."
         },
         {
           "rank": 4,
           "name": "Fernández",
-          "count": 896725
+          "count": 896725,
+          "originDe": "Fernández heißt „Sohn des Fernando“.",
+          "originEn": "Fernández means “son of Fernando”.",
+          "noteDe": "Fernando/Ferdinand war ein dynastisch und religiös verbreiteter Vorname. Das -ez-Patronym wurde flächendeckend erblich. In der INE-Top-10 erscheint Fernández regelmäßig vorn.",
+          "noteEn": "Fernando/Ferdinand was a dynastically and religiously widespread given name. The -ez patronymic became nationwide hereditary. On the INE top 10 Fernández regularly appears near the front."
         },
         {
           "rank": 5,
           "name": "López",
-          "count": 871380
+          "count": 871380,
+          "originDe": "López ist patronymisch zu Lope („Sohn des Lope“).",
+          "originEn": "López is patronymic from Lope (“son of Lope”).",
+          "noteDe": "Lope war im Mittelalter ein geläufiger Vorname. Daraus entstand einer der häufigsten spanischen Familiennamen. Die INE-Daten listen López unter den Top-Namen der Einwohner.",
+          "noteEn": "Lope was a common medieval given name. From it grew one of the most frequent Spanish surnames. INE data list López among residents’ top names."
         },
         {
           "rank": 6,
           "name": "Martínez",
-          "count": 832396
+          "count": 832396,
+          "originDe": "Martínez bedeutet „Sohn des Martín“.",
+          "originEn": "Martínez means “son of Martín”.",
+          "noteDe": "Der Heiligenname Martin/Martín erzeugte in ganz Europa Patronymika. In Spanien wurde Martínez extrem häufig. Die INE-Infografik führt ihn unter den zehn häufigsten ersten Nachnamen.",
+          "noteEn": "The saint’s name Martin/Martín produced patronymics across Europe. In Spain Martínez became extremely common. The INE infographic places it among the ten most frequent first surnames."
         },
         {
           "rank": 7,
           "name": "Sánchez",
-          "count": 818287
+          "count": 818287,
+          "originDe": "Sánchez heißt „Sohn des Sancho“.",
+          "originEn": "Sánchez means “son of Sancho”.",
+          "noteDe": "Sancho war ein mittelalterlicher Leitvorname in Kastilien und Navarra. Das Patronym wurde erblich und landesweit häufig. INE zählt Sánchez zu den Top-10 der ersten Apellidos.",
+          "noteEn": "Sancho was a medieval leading given name in Castile and Navarre. The patronymic became hereditary and nationwide common. INE counts Sánchez among the top 10 first apellidos."
         },
         {
           "rank": 8,
           "name": "Pérez",
-          "count": 779313
+          "count": 779313,
+          "originDe": "Pérez bedeutet „Sohn des Pedro“ (Pedro < Petrus).",
+          "originEn": "Pérez means “son of Pedro” (Pedro < Petrus).",
+          "noteDe": "Pedro/Peter war ein zentraler christlicher Taufname. Das spanische -ez-Patronym daraus gehört zu den Klassikern. In der INE-Liste der ersten Nachnamen steht Pérez weit vorn.",
+          "noteEn": "Pedro/Peter was a central Christian baptismal name. The Spanish -ez patronymic from it is a classic. On INE’s first-surname list Pérez ranks high."
         },
         {
           "rank": 9,
           "name": "Gómez",
-          "count": 496272
+          "count": 496272,
+          "originDe": "Gómez ist patronymisch zu Gome/Gomo, einem alten iberisch-germanischen Kurz- oder Beinamen.",
+          "originEn": "Gómez is patronymic from Gome/Gomo, an old Iberian–Germanic short or byname.",
+          "noteDe": "Die genaue Vorform wird in der Onomastik diskutiert, der patronymische Charakter ist aber klar. Gómez ist in Spanien sehr häufig. Die INE-Infografik führt ihn in den Top-10.",
+          "noteEn": "The exact earlier form is debated in onomastics, but the patronymic character is clear. Gómez is very common in Spain. The INE infographic places it in the top 10."
         },
         {
           "rank": 10,
           "name": "Martín",
-          "count": 475139
+          "count": 475139,
+          "originDe": "Martín ist der erblich gewordene Vorname Martín/Martin, oft ohne -ez-Patronymendung.",
+          "originEn": "Martín is the hereditary given name Martín/Martin, often without the -ez patronymic ending.",
+          "noteDe": "Neben Martínez existiert Martín als eigenständiger häufiger Nachname. Heiligenkult und Taufpraxis erklären die Verbreitung. INE listet Martín unter den zehn häufigsten ersten Nachnamen.",
+          "noteEn": "Beside Martínez, Martín exists as a frequent surname in its own right. Saint cult and baptismal practice explain the spread. INE lists Martín among the ten most frequent first surnames."
         }
       ]
     },
-    "powerful": [
-      {
-        "name": "Adelshäuser von Melilla",
-        "originDe": "Historische Adelsfamilien mit Sitz oder Gütern um Melilla.",
-        "originEn": "Historic noble families with seats or estates around Melilla.",
-        "aboutDe": "Militär- und Grenzwirtschaftseliten prägen Melilla. Mayorazgos und Paläste sicherten langfristigen Reichtum. Sie bilden die aristokratische Säule der Stadtelite.",
-        "aboutEn": "Military and border-economy elites shape Melilla. Entails and palaces secured long-term wealth. They form the aristocratic pillar of the city elite.",
-        "source": "https://en.wikipedia.org/wiki/Melilla",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Melilla"
-      },
-      {
-        "name": "Kaufmanns- und Bankiersfamilien",
-        "originDe": "Bürgerliche Handels- und Finanzhäuser in Melilla.",
-        "originEn": "Burgher trading and banking houses in Melilla.",
-        "aboutDe": "Messe-, Hafen- oder Hofgeschäft speiste Vermögen. Familien stifteten Kirchen und übernahmen Ratsämter. Sie sind das kommerzielle Gegenstück zum Adel.",
-        "aboutEn": "Fair, port or court business fed fortunes. Families endowed churches and took council offices. They are the commercial counterpart to the nobility.",
-        "source": "https://en.wikipedia.org/wiki/Melilla",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Melilla"
-      },
-      {
-        "name": "Industrie- und Markenfamilien",
-        "originDe": "Neuzeitliche Unternehmerdynastien der Region um Melilla.",
-        "originEn": "Modern entrepreneurial dynasties of the region around Melilla.",
-        "aboutDe": "Fabriken, Marken und Export schufen neues Kapital. Familienunternehmen blieben oft über Generationen lokal verankert. Sie modernisierten die städtische Elite.",
-        "aboutEn": "Factories, brands and exports created new capital. Family firms often stayed locally rooted across generations. They modernised the urban elite.",
-        "source": "https://en.wikipedia.org/wiki/Melilla",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Melilla"
-      },
-      {
-        "name": "Kirchliche und Stiftsvermögen",
-        "originDe": "Bistümer, Orden und Stifte hielten historisch Land und Renten bei Melilla.",
-        "originEn": "Dioceses, orders and collegiate churches historically held land and rents near Melilla.",
-        "aboutDe": "Geistliches Vermögen war vormoderne Macht eigenen Typs. Kathedralen und Klöster speicherten Status. Säkularisationen verschoben später Kapital zu Staat und Bürgern.",
-        "aboutEn": "Ecclesiastical wealth was a pre-modern power of its own type. Cathedrals and monasteries stored status. Later disentailment shifted capital to state and burghers.",
-        "source": "https://en.wikipedia.org/wiki/Melilla",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Melilla"
-      },
-      {
-        "name": "Politische Familiendynastien",
-        "originDe": "Moderne Partei- und Amtsfamilien in der Autonomen Gemeinschaft um Melilla.",
-        "originEn": "Modern party and office-holding families in the autonomous community around Melilla.",
-        "aboutDe": "Autonomie-Institutionen konzentrieren Einfluss in der Hauptstadt. Netzwerke aus Amt und Unternehmen überschneiden sich. Institutionelle Macht ergänzt adelige und industrielle Vermögen.",
-        "aboutEn": "Autonomy institutions concentrate influence in the capital. Networks of office and business overlap. Institutional power complements noble and industrial fortunes.",
-        "source": "https://en.wikipedia.org/wiki/Melilla",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Melilla"
-      }
-    ],
+    "powerful": [],
     "vocab": [
       {
         "de": "der Familienname",
@@ -2527,7 +2704,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 0 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 0 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   }
 };
 })();

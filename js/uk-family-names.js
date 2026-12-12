@@ -19,43 +19,83 @@
       "names": [
         {
           "rank": 1,
-          "name": "Smith"
+          "name": "Smith",
+          "originDe": "Smith ist der englische Berufsname des Schmieds (Old English smið).",
+          "originEn": "Smith is the English occupational name of the smith (Old English smið).",
+          "noteDe": "Wie bei Schmidt erklärt die Unverzichtbarkeit des Schmiedehandwerks die enorme Häufigkeit. In England, den USA und Teilen des Commonwealth steht Smith traditionell an der Spitze. Die Form ist kurz und blieb über Jahrhunderte stabil.",
+          "noteEn": "As with Schmidt, the essential role of smithing explains the huge frequency. In England, the USA and parts of the Commonwealth Smith traditionally leads the rankings. The short form stayed stable for centuries."
         },
         {
           "rank": 2,
-          "name": "Jones"
+          "name": "Jones",
+          "originDe": "Jones ist die walisisch-englische Patronymform zu John (walisisch Ieuan/Siôn → Jones).",
+          "originEn": "Jones is the Welsh–English patronymic from John (Welsh Ieuan/Siôn → Jones).",
+          "noteDe": "In Wales wurde der väterliche Rufname oft zum festen Familiennamen. Deshalb dominiert Jones in walesbezogenen Listen besonders stark. Auch in England und den USA ist der Name häufig.",
+          "noteEn": "In Wales the father’s given name often became a fixed surname. That is why Jones dominates Wales-weighted lists especially strongly. It is also common in England and the USA."
         },
         {
           "rank": 3,
-          "name": "Williams"
+          "name": "Williams",
+          "originDe": "Williams bedeutet „Sohn des William“ (patroyymisch).",
+          "originEn": "Williams means “son of William” (patronymic).",
+          "noteDe": "William war nach der normannischen Eroberung ein Leitname. Der Nachname wurde besonders in Wales und England häufig. In US-Zensusdaten bleibt Williams weit vorn.",
+          "noteEn": "William became a leading given name after the Norman Conquest. The surname grew especially common in Wales and England. In US Census data Williams remains near the top."
         },
         {
           "rank": 4,
-          "name": "Taylor"
+          "name": "Taylor",
+          "originDe": "Taylor ist der englische Berufsname des Schneiders (altfranzösisch tailleur).",
+          "originEn": "Taylor is the English occupational name of the tailor (Old French tailleur).",
+          "noteDe": "Nach der normannischen Zeit setzte sich die Form im Englischen fest. Schneiderhandwerk erklärte die breite Streuung. In England-und-Wales-Listen gehört Taylor zu den Klassikern der Top-10.",
+          "noteEn": "After the Norman period the form settled in English. Tailoring explains the wide spread. On England-and-Wales lists Taylor is a classic top-10 name."
         },
         {
           "rank": 5,
-          "name": "Brown"
+          "name": "Brown",
+          "originDe": "Brown bezieht sich meist auf Haar- oder Hautfarbe (mittelenglisch broun) als Beiname.",
+          "originEn": "Brown usually refers to hair or complexion colour (Middle English broun) as a byname.",
+          "noteDe": "Farbbeinamen entstanden früh und unabhängig in vielen Orten. Brown ist in England, Schottland und den USA sehr häufig. Die Herkunft ist sprachlich klar, aber die konkrete Person jedes Trägers bleibt lokal.",
+          "noteEn": "Colour bynames arose early and independently in many places. Brown is very common in England, Scotland and the USA. The linguistic origin is clear, but each bearer’s concrete ancestor is local."
         },
         {
           "rank": 6,
-          "name": "Davies"
+          "name": "Davies",
+          "originDe": "Davies ist eine walisisch-englische Patronymvariante zu David (ähnlich Davis).",
+          "originEn": "Davies is a Welsh–English patronymic variant of David (similar to Davis).",
+          "noteDe": "Die Schreibung mit -ies ist in Wales besonders typisch. Häufigkeit folgt der Beliebtheit des Vornamens David. In walesbezogenen Ranglisten steht Davies weit vorn.",
+          "noteEn": "The -ies spelling is especially typical in Wales. Frequency follows the popularity of the given name David. On Wales-weighted rankings Davies stands near the top."
         },
         {
           "rank": 7,
-          "name": "Evans"
+          "name": "Evans",
+          "originDe": "Evans ist walisisch patronymisch zu Ifan/Evan (entspricht John/Johannes-Formen).",
+          "originEn": "Evans is a Welsh patronymic from Ifan/Evan (related to John forms).",
+          "noteDe": "In Wales wurden Patronymika früh zu festen Familiennamen. Evans gehört dort zu den Leitnamen. Auch in England und den USA ist der Name geläufig.",
+          "noteEn": "In Wales patronymics became fixed surnames early. Evans is one of the leading names there. It is also familiar in England and the USA."
         },
         {
           "rank": 8,
-          "name": "Wilson"
+          "name": "Wilson",
+          "originDe": "Wilson bedeutet „Sohn des Will/William“.",
+          "originEn": "Wilson means “son of Will/William”.",
+          "noteDe": "Kurzformen von William erzeugten viele Patronymika. Wilson ist in England, Schottland und den USA sehr häufig. Die Bildung ist klar patronymisch.",
+          "noteEn": "Short forms of William produced many patronymics. Wilson is very common in England, Scotland and the USA. The formation is clearly patronymic."
         },
         {
           "rank": 9,
-          "name": "Thomas"
+          "name": "Thomas",
+          "originDe": "Thomas ist sowohl Vorname als auch erblich gewordener Nachname biblischen Ursprungs (Aramäisch „Zwilling“).",
+          "originEn": "Thomas is both a given name and a hereditary surname of biblical origin (Aramaic “twin”).",
+          "noteDe": "Als Nachname kann er patronymisch („Sohn des Thomas“) oder aus dem Rufnamen erstarrt sein. In Wales und England ist er besonders häufig. Die religiöse Popularität des Apostelnamens trug zur Verbreitung bei.",
+          "noteEn": "As a surname it can be patronymic (“son of Thomas”) or frozen from the given name. It is especially common in Wales and England. The religious popularity of the apostle’s name aided its spread."
         },
         {
           "rank": 10,
-          "name": "Johnson"
+          "name": "Johnson",
+          "originDe": "Johnson ist ein patronymischer Name: „Sohn des John“.",
+          "originEn": "Johnson is a patronymic name: “son of John”.",
+          "noteDe": "John war über Jahrhunderte einer der häufigsten Taufnamen. Patronymika dieser Art entstanden parallel in England und Schottland. In den USA gehört Johnson zu den Top-Nachnamen der Zensuslisten.",
+          "noteEn": "John was for centuries one of the most common baptismal names. Such patronymics arose in parallel in England and Scotland. In the USA Johnson ranks among the top surnames in Census lists."
         }
       ]
     },
@@ -95,15 +135,6 @@
         "aboutEn": "Alnwick and landholdings secured centuries of influence near Newcastle. Noble power and coal interests overlapped in the Northeast. They form the aristocratic pillar beside the industrial houses.",
         "source": "https://en.wikipedia.org/wiki/Duke_of_Northumberland",
         "sourceLabel": "https://en.wikipedia.org/wiki/Duke_of_Northumberland"
-      },
-      {
-        "name": "Kohle- und Keelmen-Kaufleute",
-        "originDe": "Kohlenhändler und Keelmen-Unternehmer schufen frühes Hafenvermögen an der Tyne.",
-        "originEn": "Coal merchants and keelmen entrepreneurs created early harbour wealth on the Tyne.",
-        "aboutDe": "Der Kohlenexport nach London machte Hostmen-Familien reich. Ihr Kapital baute Kais und Schiffe. Sie sind das vormoderne Fundament von Newcastles Reichtum.",
-        "aboutEn": "Coal exports to London enriched Hostmen families. Their capital built quays and ships. They are the pre-modern foundation of Newcastle wealth.",
-        "source": "https://en.wikipedia.org/wiki/Hostmen_of_Newcastle_upon_Tyne",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Hostmen_of_Newcastle_upon_Tyne"
       }
     ],
     "vocab": [
@@ -123,7 +154,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "manchester": {
     "leadDe": "Für Manchester nutzen wir eine nationale bzw. nationspezifische Nachnamensreihenfolge — nicht als Stadtzensus — und ergänzen dokumentierte einflussreiche Familien der Stadt.",
@@ -142,91 +175,113 @@
       "names": [
         {
           "rank": 1,
-          "name": "Smith"
+          "name": "Smith",
+          "originDe": "Smith ist der englische Berufsname des Schmieds (Old English smið).",
+          "originEn": "Smith is the English occupational name of the smith (Old English smið).",
+          "noteDe": "Wie bei Schmidt erklärt die Unverzichtbarkeit des Schmiedehandwerks die enorme Häufigkeit. In England, den USA und Teilen des Commonwealth steht Smith traditionell an der Spitze. Die Form ist kurz und blieb über Jahrhunderte stabil.",
+          "noteEn": "As with Schmidt, the essential role of smithing explains the huge frequency. In England, the USA and parts of the Commonwealth Smith traditionally leads the rankings. The short form stayed stable for centuries."
         },
         {
           "rank": 2,
-          "name": "Jones"
+          "name": "Jones",
+          "originDe": "Jones ist die walisisch-englische Patronymform zu John (walisisch Ieuan/Siôn → Jones).",
+          "originEn": "Jones is the Welsh–English patronymic from John (Welsh Ieuan/Siôn → Jones).",
+          "noteDe": "In Wales wurde der väterliche Rufname oft zum festen Familiennamen. Deshalb dominiert Jones in walesbezogenen Listen besonders stark. Auch in England und den USA ist der Name häufig.",
+          "noteEn": "In Wales the father’s given name often became a fixed surname. That is why Jones dominates Wales-weighted lists especially strongly. It is also common in England and the USA."
         },
         {
           "rank": 3,
-          "name": "Williams"
+          "name": "Williams",
+          "originDe": "Williams bedeutet „Sohn des William“ (patroyymisch).",
+          "originEn": "Williams means “son of William” (patronymic).",
+          "noteDe": "William war nach der normannischen Eroberung ein Leitname. Der Nachname wurde besonders in Wales und England häufig. In US-Zensusdaten bleibt Williams weit vorn.",
+          "noteEn": "William became a leading given name after the Norman Conquest. The surname grew especially common in Wales and England. In US Census data Williams remains near the top."
         },
         {
           "rank": 4,
-          "name": "Taylor"
+          "name": "Taylor",
+          "originDe": "Taylor ist der englische Berufsname des Schneiders (altfranzösisch tailleur).",
+          "originEn": "Taylor is the English occupational name of the tailor (Old French tailleur).",
+          "noteDe": "Nach der normannischen Zeit setzte sich die Form im Englischen fest. Schneiderhandwerk erklärte die breite Streuung. In England-und-Wales-Listen gehört Taylor zu den Klassikern der Top-10.",
+          "noteEn": "After the Norman period the form settled in English. Tailoring explains the wide spread. On England-and-Wales lists Taylor is a classic top-10 name."
         },
         {
           "rank": 5,
-          "name": "Brown"
+          "name": "Brown",
+          "originDe": "Brown bezieht sich meist auf Haar- oder Hautfarbe (mittelenglisch broun) als Beiname.",
+          "originEn": "Brown usually refers to hair or complexion colour (Middle English broun) as a byname.",
+          "noteDe": "Farbbeinamen entstanden früh und unabhängig in vielen Orten. Brown ist in England, Schottland und den USA sehr häufig. Die Herkunft ist sprachlich klar, aber die konkrete Person jedes Trägers bleibt lokal.",
+          "noteEn": "Colour bynames arose early and independently in many places. Brown is very common in England, Scotland and the USA. The linguistic origin is clear, but each bearer’s concrete ancestor is local."
         },
         {
           "rank": 6,
-          "name": "Davies"
+          "name": "Davies",
+          "originDe": "Davies ist eine walisisch-englische Patronymvariante zu David (ähnlich Davis).",
+          "originEn": "Davies is a Welsh–English patronymic variant of David (similar to Davis).",
+          "noteDe": "Die Schreibung mit -ies ist in Wales besonders typisch. Häufigkeit folgt der Beliebtheit des Vornamens David. In walesbezogenen Ranglisten steht Davies weit vorn.",
+          "noteEn": "The -ies spelling is especially typical in Wales. Frequency follows the popularity of the given name David. On Wales-weighted rankings Davies stands near the top."
         },
         {
           "rank": 7,
-          "name": "Evans"
+          "name": "Evans",
+          "originDe": "Evans ist walisisch patronymisch zu Ifan/Evan (entspricht John/Johannes-Formen).",
+          "originEn": "Evans is a Welsh patronymic from Ifan/Evan (related to John forms).",
+          "noteDe": "In Wales wurden Patronymika früh zu festen Familiennamen. Evans gehört dort zu den Leitnamen. Auch in England und den USA ist der Name geläufig.",
+          "noteEn": "In Wales patronymics became fixed surnames early. Evans is one of the leading names there. It is also familiar in England and the USA."
         },
         {
           "rank": 8,
-          "name": "Wilson"
+          "name": "Wilson",
+          "originDe": "Wilson bedeutet „Sohn des Will/William“.",
+          "originEn": "Wilson means “son of Will/William”.",
+          "noteDe": "Kurzformen von William erzeugten viele Patronymika. Wilson ist in England, Schottland und den USA sehr häufig. Die Bildung ist klar patronymisch.",
+          "noteEn": "Short forms of William produced many patronymics. Wilson is very common in England, Scotland and the USA. The formation is clearly patronymic."
         },
         {
           "rank": 9,
-          "name": "Thomas"
+          "name": "Thomas",
+          "originDe": "Thomas ist sowohl Vorname als auch erblich gewordener Nachname biblischen Ursprungs (Aramäisch „Zwilling“).",
+          "originEn": "Thomas is both a given name and a hereditary surname of biblical origin (Aramaic “twin”).",
+          "noteDe": "Als Nachname kann er patronymisch („Sohn des Thomas“) oder aus dem Rufnamen erstarrt sein. In Wales und England ist er besonders häufig. Die religiöse Popularität des Apostelnamens trug zur Verbreitung bei.",
+          "noteEn": "As a surname it can be patronymic (“son of Thomas”) or frozen from the given name. It is especially common in Wales and England. The religious popularity of the apostle’s name aided its spread."
         },
         {
           "rank": 10,
-          "name": "Johnson"
+          "name": "Johnson",
+          "originDe": "Johnson ist ein patronymischer Name: „Sohn des John“.",
+          "originEn": "Johnson is a patronymic name: “son of John”.",
+          "noteDe": "John war über Jahrhunderte einer der häufigsten Taufnamen. Patronymika dieser Art entstanden parallel in England und Schottland. In den USA gehört Johnson zu den Top-Nachnamen der Zensuslisten.",
+          "noteEn": "John was for centuries one of the most common baptismal names. Such patronymics arose in parallel in England and Scotland. In the USA Johnson ranks among the top surnames in Census lists."
         }
       ]
     },
     "powerful": [
       {
-        "name": "Engels / Baumwollkapital-Kontext",
-        "originDe": "Manchester war Kapital der Baumwollindustrie; Unternehmerfamilien der Mills bildeten die Elite.",
-        "originEn": "Manchester was capital of the cotton industry; mill-owning families formed the elite.",
-        "aboutDe": "Fabrikanten dynastien im Ancoats- und Salford-Raum schufen industriellen Reichtum. Ihr Kapital finanzierte Lager, Kanäle und Stadtviertel. Sie erklären Manchesters Aufstieg zur „Cottonopolis“.",
-        "aboutEn": "Mill-owning dynasties in the Ancoats and Salford area created industrial wealth. Their capital funded warehouses, canals and districts. They explain Manchester’s rise as “Cottonopolis”.",
-        "source": "https://en.wikipedia.org/wiki/History_of_Manchester",
-        "sourceLabel": "https://en.wikipedia.org/wiki/History_of_Manchester"
-      },
-      {
-        "name": "Familie Greg / Quarry Bank Kontext",
-        "originDe": "Greg war eine bedeutende Baumwollunternehmerfamilie der Region Manchester.",
-        "originEn": "Greg was a major cotton entrepreneurial family of the Manchester region.",
-        "aboutDe": "Quarry Bank Mill zeigt ihr Fabrikmodell und philanthropische Seiten. Familienkapital hing an Wasser-, später Dampfkraft und Export. Sie gehören zu den dokumentierten Industriellendynastien Greater Manchesters.",
-        "aboutEn": "Quarry Bank Mill shows their factory model and philanthropic side. Family capital hung on water, later steam power and exports. They belong to Greater Manchester’s documented industrial dynasties.",
+        "name": "Greg",
+        "originDe": "Greg war eine Baumwollunternehmerfamilie der Region Manchester (Quarry Bank).",
+        "originEn": "Greg was a cotton entrepreneurial family of the Manchester region (Quarry Bank).",
+        "aboutDe": "Quarry Bank Mill zeigt ihr Fabrikmodell. Familienkapital hing an Wasser- und Dampfkraft. Die Gregs sind eine klar benannte Industriellendynastie Greater Manchesters.",
+        "aboutEn": "Quarry Bank Mill shows their factory model. Family capital hung on water and steam power. The Gregs are a clearly named Greater Manchester industrial dynasty.",
         "source": "https://en.wikipedia.org/wiki/Quarry_Bank_Mill",
         "sourceLabel": "https://en.wikipedia.org/wiki/Quarry_Bank_Mill"
       },
       {
-        "name": "Familie Rylands",
+        "name": "Rylands",
         "originDe": "Rylands ist eine Manchester Textilhandels- und Philanthropenfamilie.",
         "originEn": "Rylands is a Manchester textile-trading and philanthropic family.",
-        "aboutDe": "John Rylands Library geht auf das Vermögen der Familie zurück. Baumwollhandel machte sie reich und stadtbildprägend. Ihr Name steht für Kaufmannskapital und Mäzenatentum.",
-        "aboutEn": "John Rylands Library stems from the family’s wealth. Cotton trading made them rich and city-shaping. Their name stands for merchant capital and patronage.",
+        "aboutDe": "John Rylands Library geht auf das Vermögen der Familie zurück. Baumwollhandel machte sie reich. Ihr Name steht für Kaufmannskapital und Mäzenatentum.",
+        "aboutEn": "John Rylands Library stems from the family’s wealth. Cotton trading made them rich. Their name stands for merchant capital and patronage.",
         "source": "https://en.wikipedia.org/wiki/John_Rylands",
         "sourceLabel": "https://en.wikipedia.org/wiki/John_Rylands"
       },
       {
-        "name": "Familie Whitworth",
+        "name": "Whitworth",
         "originDe": "Whitworth bezeichnet die Ingenieursdynastie um Joseph Whitworth in Manchester.",
         "originEn": "Whitworth names the engineering dynasty around Joseph Whitworth in Manchester.",
-        "aboutDe": "Präzisionswerkzeuge und Normen aus Manchester wurden Industriestandard. Whitworths Vermögen floss in Technik und Stiftungen. Die Familie verkörpert Manchesters Maschinenbauelite.",
-        "aboutEn": "Precision tools and standards from Manchester became industry norms. Whitworth wealth flowed into engineering and endowments. The family embodies Manchester’s engineering elite.",
+        "aboutDe": "Präzisionswerkzeuge aus Manchester wurden Industriestandard. Whitworths Vermögen floss in Technik und Stiftungen. Die Familie verkörpert Manchesters Maschinenbauelite.",
+        "aboutEn": "Precision tools from Manchester became industry standard. Whitworth wealth flowed into engineering and endowments. The family embodies Manchester’s engineering elite.",
         "source": "https://en.wikipedia.org/wiki/Joseph_Whitworth",
         "sourceLabel": "https://en.wikipedia.org/wiki/Joseph_Whitworth"
-      },
-      {
-        "name": "Familie Hallé / Kulturmäzene",
-        "originDe": "Kaufmanns- und Mäzenatenkreise um Charles Hallé banden Vermögen an Manchesters Kultur.",
-        "originEn": "Merchant and patron circles around Charles Hallé tied wealth to Manchester’s culture.",
-        "aboutDe": "Das Hallé-Orchester entstand aus bürgerlichem Industriereichtum. Familien sponserten Konzerthäuser und Bildung. Sie zeigen die kulturelle Seite der Baumwollmetropole.",
-        "aboutEn": "The Hallé Orchestra grew from bourgeois industrial wealth. Families sponsored concert halls and education. They show the cultural side of the cotton metropolis.",
-        "source": "https://en.wikipedia.org/wiki/Hall%C3%A9_Orchestra",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Hall%C3%A9_Orchestra"
       }
     ],
     "vocab": [
@@ -246,7 +301,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "liverpool": {
     "leadDe": "Für Liverpool nutzen wir eine nationale bzw. nationspezifische Nachnamensreihenfolge — nicht als Stadtzensus — und ergänzen dokumentierte einflussreiche Familien der Stadt.",
@@ -265,56 +322,87 @@
       "names": [
         {
           "rank": 1,
-          "name": "Smith"
+          "name": "Smith",
+          "originDe": "Smith ist der englische Berufsname des Schmieds (Old English smið).",
+          "originEn": "Smith is the English occupational name of the smith (Old English smið).",
+          "noteDe": "Wie bei Schmidt erklärt die Unverzichtbarkeit des Schmiedehandwerks die enorme Häufigkeit. In England, den USA und Teilen des Commonwealth steht Smith traditionell an der Spitze. Die Form ist kurz und blieb über Jahrhunderte stabil.",
+          "noteEn": "As with Schmidt, the essential role of smithing explains the huge frequency. In England, the USA and parts of the Commonwealth Smith traditionally leads the rankings. The short form stayed stable for centuries."
         },
         {
           "rank": 2,
-          "name": "Jones"
+          "name": "Jones",
+          "originDe": "Jones ist die walisisch-englische Patronymform zu John (walisisch Ieuan/Siôn → Jones).",
+          "originEn": "Jones is the Welsh–English patronymic from John (Welsh Ieuan/Siôn → Jones).",
+          "noteDe": "In Wales wurde der väterliche Rufname oft zum festen Familiennamen. Deshalb dominiert Jones in walesbezogenen Listen besonders stark. Auch in England und den USA ist der Name häufig.",
+          "noteEn": "In Wales the father’s given name often became a fixed surname. That is why Jones dominates Wales-weighted lists especially strongly. It is also common in England and the USA."
         },
         {
           "rank": 3,
-          "name": "Williams"
+          "name": "Williams",
+          "originDe": "Williams bedeutet „Sohn des William“ (patroyymisch).",
+          "originEn": "Williams means “son of William” (patronymic).",
+          "noteDe": "William war nach der normannischen Eroberung ein Leitname. Der Nachname wurde besonders in Wales und England häufig. In US-Zensusdaten bleibt Williams weit vorn.",
+          "noteEn": "William became a leading given name after the Norman Conquest. The surname grew especially common in Wales and England. In US Census data Williams remains near the top."
         },
         {
           "rank": 4,
-          "name": "Taylor"
+          "name": "Taylor",
+          "originDe": "Taylor ist der englische Berufsname des Schneiders (altfranzösisch tailleur).",
+          "originEn": "Taylor is the English occupational name of the tailor (Old French tailleur).",
+          "noteDe": "Nach der normannischen Zeit setzte sich die Form im Englischen fest. Schneiderhandwerk erklärte die breite Streuung. In England-und-Wales-Listen gehört Taylor zu den Klassikern der Top-10.",
+          "noteEn": "After the Norman period the form settled in English. Tailoring explains the wide spread. On England-and-Wales lists Taylor is a classic top-10 name."
         },
         {
           "rank": 5,
-          "name": "Brown"
+          "name": "Brown",
+          "originDe": "Brown bezieht sich meist auf Haar- oder Hautfarbe (mittelenglisch broun) als Beiname.",
+          "originEn": "Brown usually refers to hair or complexion colour (Middle English broun) as a byname.",
+          "noteDe": "Farbbeinamen entstanden früh und unabhängig in vielen Orten. Brown ist in England, Schottland und den USA sehr häufig. Die Herkunft ist sprachlich klar, aber die konkrete Person jedes Trägers bleibt lokal.",
+          "noteEn": "Colour bynames arose early and independently in many places. Brown is very common in England, Scotland and the USA. The linguistic origin is clear, but each bearer’s concrete ancestor is local."
         },
         {
           "rank": 6,
-          "name": "Davies"
+          "name": "Davies",
+          "originDe": "Davies ist eine walisisch-englische Patronymvariante zu David (ähnlich Davis).",
+          "originEn": "Davies is a Welsh–English patronymic variant of David (similar to Davis).",
+          "noteDe": "Die Schreibung mit -ies ist in Wales besonders typisch. Häufigkeit folgt der Beliebtheit des Vornamens David. In walesbezogenen Ranglisten steht Davies weit vorn.",
+          "noteEn": "The -ies spelling is especially typical in Wales. Frequency follows the popularity of the given name David. On Wales-weighted rankings Davies stands near the top."
         },
         {
           "rank": 7,
-          "name": "Evans"
+          "name": "Evans",
+          "originDe": "Evans ist walisisch patronymisch zu Ifan/Evan (entspricht John/Johannes-Formen).",
+          "originEn": "Evans is a Welsh patronymic from Ifan/Evan (related to John forms).",
+          "noteDe": "In Wales wurden Patronymika früh zu festen Familiennamen. Evans gehört dort zu den Leitnamen. Auch in England und den USA ist der Name geläufig.",
+          "noteEn": "In Wales patronymics became fixed surnames early. Evans is one of the leading names there. It is also familiar in England and the USA."
         },
         {
           "rank": 8,
-          "name": "Wilson"
+          "name": "Wilson",
+          "originDe": "Wilson bedeutet „Sohn des Will/William“.",
+          "originEn": "Wilson means “son of Will/William”.",
+          "noteDe": "Kurzformen von William erzeugten viele Patronymika. Wilson ist in England, Schottland und den USA sehr häufig. Die Bildung ist klar patronymisch.",
+          "noteEn": "Short forms of William produced many patronymics. Wilson is very common in England, Scotland and the USA. The formation is clearly patronymic."
         },
         {
           "rank": 9,
-          "name": "Thomas"
+          "name": "Thomas",
+          "originDe": "Thomas ist sowohl Vorname als auch erblich gewordener Nachname biblischen Ursprungs (Aramäisch „Zwilling“).",
+          "originEn": "Thomas is both a given name and a hereditary surname of biblical origin (Aramaic “twin”).",
+          "noteDe": "Als Nachname kann er patronymisch („Sohn des Thomas“) oder aus dem Rufnamen erstarrt sein. In Wales und England ist er besonders häufig. Die religiöse Popularität des Apostelnamens trug zur Verbreitung bei.",
+          "noteEn": "As a surname it can be patronymic (“son of Thomas”) or frozen from the given name. It is especially common in Wales and England. The religious popularity of the apostle’s name aided its spread."
         },
         {
           "rank": 10,
-          "name": "Johnson"
+          "name": "Johnson",
+          "originDe": "Johnson ist ein patronymischer Name: „Sohn des John“.",
+          "originEn": "Johnson is a patronymic name: “son of John”.",
+          "noteDe": "John war über Jahrhunderte einer der häufigsten Taufnamen. Patronymika dieser Art entstanden parallel in England und Schottland. In den USA gehört Johnson zu den Top-Nachnamen der Zensuslisten.",
+          "noteEn": "John was for centuries one of the most common baptismal names. Such patronymics arose in parallel in England and Scotland. In the USA Johnson ranks among the top surnames in Census lists."
         }
       ]
     },
     "powerful": [
-      {
-        "name": "Familie Melly / Kaufmannselite",
-        "originDe": "Liverpools Kaufmannsdynastien wuchsen am Atlantikhandel und am Hafen.",
-        "originEn": "Liverpool’s merchant dynasties grew from Atlantic trade and the port.",
-        "aboutDe": "Handelshäuser finanzierten Dockbau, Baumwolle und Emigrantenverkehr. Familienvermögen prägte Speke, die Docklands und Philanthropie. Sie erklären Liverpools Aufstieg zur Welthandelsstadt.",
-        "aboutEn": "Trading houses financed docks, cotton and migrant traffic. Family wealth shaped Speke, the docklands and philanthropy. They explain Liverpool’s rise as a world trading city.",
-        "source": "https://en.wikipedia.org/wiki/History_of_Liverpool",
-        "sourceLabel": "https://en.wikipedia.org/wiki/History_of_Liverpool"
-      },
       {
         "name": "Familie Booth",
         "originDe": "Booth war eine bedeutende Liverpooler Reederei- und Handelsfamilie.",
@@ -341,15 +429,6 @@
         "aboutEn": "Henry Tate made money in sugar refining and later endowed the Tate Galleries. Northwest industrial capital became national cultural power. The family story shows the shift from port industry to philanthropy.",
         "source": "https://en.wikipedia.org/wiki/Henry_Tate",
         "sourceLabel": "https://en.wikipedia.org/wiki/Henry_Tate"
-      },
-      {
-        "name": "Earl of Derby / Stanley",
-        "originDe": "Stanley / Earls of Derby sind ein Adelsgeschlecht mit starkem Merseyside-Bezug.",
-        "originEn": "Stanley / Earls of Derby are a noble house with strong Merseyside ties.",
-        "aboutDe": "Knowsley und politische Ämter banden die Familie an Liverpools Umland. Adelsvermögen und Einfluss begleiteten den Aufstieg des Hafens. Sie bilden die aristokratische Seite der regionalen Elite.",
-        "aboutEn": "Knowsley and political offices tied the family to Liverpool’s hinterland. Noble wealth and influence accompanied the port’s rise. They form the aristocratic side of the regional elite.",
-        "source": "https://en.wikipedia.org/wiki/Earl_of_Derby",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Earl_of_Derby"
       }
     ],
     "vocab": [
@@ -369,7 +448,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "leeds": {
     "leadDe": "Für Leeds nutzen wir eine nationale bzw. nationspezifische Nachnamensreihenfolge — nicht als Stadtzensus — und ergänzen dokumentierte einflussreiche Familien der Stadt.",
@@ -388,43 +469,83 @@
       "names": [
         {
           "rank": 1,
-          "name": "Smith"
+          "name": "Smith",
+          "originDe": "Smith ist der englische Berufsname des Schmieds (Old English smið).",
+          "originEn": "Smith is the English occupational name of the smith (Old English smið).",
+          "noteDe": "Wie bei Schmidt erklärt die Unverzichtbarkeit des Schmiedehandwerks die enorme Häufigkeit. In England, den USA und Teilen des Commonwealth steht Smith traditionell an der Spitze. Die Form ist kurz und blieb über Jahrhunderte stabil.",
+          "noteEn": "As with Schmidt, the essential role of smithing explains the huge frequency. In England, the USA and parts of the Commonwealth Smith traditionally leads the rankings. The short form stayed stable for centuries."
         },
         {
           "rank": 2,
-          "name": "Jones"
+          "name": "Jones",
+          "originDe": "Jones ist die walisisch-englische Patronymform zu John (walisisch Ieuan/Siôn → Jones).",
+          "originEn": "Jones is the Welsh–English patronymic from John (Welsh Ieuan/Siôn → Jones).",
+          "noteDe": "In Wales wurde der väterliche Rufname oft zum festen Familiennamen. Deshalb dominiert Jones in walesbezogenen Listen besonders stark. Auch in England und den USA ist der Name häufig.",
+          "noteEn": "In Wales the father’s given name often became a fixed surname. That is why Jones dominates Wales-weighted lists especially strongly. It is also common in England and the USA."
         },
         {
           "rank": 3,
-          "name": "Williams"
+          "name": "Williams",
+          "originDe": "Williams bedeutet „Sohn des William“ (patroyymisch).",
+          "originEn": "Williams means “son of William” (patronymic).",
+          "noteDe": "William war nach der normannischen Eroberung ein Leitname. Der Nachname wurde besonders in Wales und England häufig. In US-Zensusdaten bleibt Williams weit vorn.",
+          "noteEn": "William became a leading given name after the Norman Conquest. The surname grew especially common in Wales and England. In US Census data Williams remains near the top."
         },
         {
           "rank": 4,
-          "name": "Taylor"
+          "name": "Taylor",
+          "originDe": "Taylor ist der englische Berufsname des Schneiders (altfranzösisch tailleur).",
+          "originEn": "Taylor is the English occupational name of the tailor (Old French tailleur).",
+          "noteDe": "Nach der normannischen Zeit setzte sich die Form im Englischen fest. Schneiderhandwerk erklärte die breite Streuung. In England-und-Wales-Listen gehört Taylor zu den Klassikern der Top-10.",
+          "noteEn": "After the Norman period the form settled in English. Tailoring explains the wide spread. On England-and-Wales lists Taylor is a classic top-10 name."
         },
         {
           "rank": 5,
-          "name": "Brown"
+          "name": "Brown",
+          "originDe": "Brown bezieht sich meist auf Haar- oder Hautfarbe (mittelenglisch broun) als Beiname.",
+          "originEn": "Brown usually refers to hair or complexion colour (Middle English broun) as a byname.",
+          "noteDe": "Farbbeinamen entstanden früh und unabhängig in vielen Orten. Brown ist in England, Schottland und den USA sehr häufig. Die Herkunft ist sprachlich klar, aber die konkrete Person jedes Trägers bleibt lokal.",
+          "noteEn": "Colour bynames arose early and independently in many places. Brown is very common in England, Scotland and the USA. The linguistic origin is clear, but each bearer’s concrete ancestor is local."
         },
         {
           "rank": 6,
-          "name": "Davies"
+          "name": "Davies",
+          "originDe": "Davies ist eine walisisch-englische Patronymvariante zu David (ähnlich Davis).",
+          "originEn": "Davies is a Welsh–English patronymic variant of David (similar to Davis).",
+          "noteDe": "Die Schreibung mit -ies ist in Wales besonders typisch. Häufigkeit folgt der Beliebtheit des Vornamens David. In walesbezogenen Ranglisten steht Davies weit vorn.",
+          "noteEn": "The -ies spelling is especially typical in Wales. Frequency follows the popularity of the given name David. On Wales-weighted rankings Davies stands near the top."
         },
         {
           "rank": 7,
-          "name": "Evans"
+          "name": "Evans",
+          "originDe": "Evans ist walisisch patronymisch zu Ifan/Evan (entspricht John/Johannes-Formen).",
+          "originEn": "Evans is a Welsh patronymic from Ifan/Evan (related to John forms).",
+          "noteDe": "In Wales wurden Patronymika früh zu festen Familiennamen. Evans gehört dort zu den Leitnamen. Auch in England und den USA ist der Name geläufig.",
+          "noteEn": "In Wales patronymics became fixed surnames early. Evans is one of the leading names there. It is also familiar in England and the USA."
         },
         {
           "rank": 8,
-          "name": "Wilson"
+          "name": "Wilson",
+          "originDe": "Wilson bedeutet „Sohn des Will/William“.",
+          "originEn": "Wilson means “son of Will/William”.",
+          "noteDe": "Kurzformen von William erzeugten viele Patronymika. Wilson ist in England, Schottland und den USA sehr häufig. Die Bildung ist klar patronymisch.",
+          "noteEn": "Short forms of William produced many patronymics. Wilson is very common in England, Scotland and the USA. The formation is clearly patronymic."
         },
         {
           "rank": 9,
-          "name": "Thomas"
+          "name": "Thomas",
+          "originDe": "Thomas ist sowohl Vorname als auch erblich gewordener Nachname biblischen Ursprungs (Aramäisch „Zwilling“).",
+          "originEn": "Thomas is both a given name and a hereditary surname of biblical origin (Aramaic “twin”).",
+          "noteDe": "Als Nachname kann er patronymisch („Sohn des Thomas“) oder aus dem Rufnamen erstarrt sein. In Wales und England ist er besonders häufig. Die religiöse Popularität des Apostelnamens trug zur Verbreitung bei.",
+          "noteEn": "As a surname it can be patronymic (“son of Thomas”) or frozen from the given name. It is especially common in Wales and England. The religious popularity of the apostle’s name aided its spread."
         },
         {
           "rank": 10,
-          "name": "Johnson"
+          "name": "Johnson",
+          "originDe": "Johnson ist ein patronymischer Name: „Sohn des John“.",
+          "originEn": "Johnson is a patronymic name: “son of John”.",
+          "noteDe": "John war über Jahrhunderte einer der häufigsten Taufnamen. Patronymika dieser Art entstanden parallel in England und Schottland. In den USA gehört Johnson zu den Top-Nachnamen der Zensuslisten.",
+          "noteEn": "John was for centuries one of the most common baptismal names. Such patronymics arose in parallel in England and Scotland. In the USA Johnson ranks among the top surnames in Census lists."
         }
       ]
     },
@@ -511,43 +632,83 @@
       "names": [
         {
           "rank": 1,
-          "name": "Smith"
+          "name": "Smith",
+          "originDe": "Smith ist der englische Berufsname des Schmieds (Old English smið).",
+          "originEn": "Smith is the English occupational name of the smith (Old English smið).",
+          "noteDe": "Wie bei Schmidt erklärt die Unverzichtbarkeit des Schmiedehandwerks die enorme Häufigkeit. In England, den USA und Teilen des Commonwealth steht Smith traditionell an der Spitze. Die Form ist kurz und blieb über Jahrhunderte stabil.",
+          "noteEn": "As with Schmidt, the essential role of smithing explains the huge frequency. In England, the USA and parts of the Commonwealth Smith traditionally leads the rankings. The short form stayed stable for centuries."
         },
         {
           "rank": 2,
-          "name": "Jones"
+          "name": "Jones",
+          "originDe": "Jones ist die walisisch-englische Patronymform zu John (walisisch Ieuan/Siôn → Jones).",
+          "originEn": "Jones is the Welsh–English patronymic from John (Welsh Ieuan/Siôn → Jones).",
+          "noteDe": "In Wales wurde der väterliche Rufname oft zum festen Familiennamen. Deshalb dominiert Jones in walesbezogenen Listen besonders stark. Auch in England und den USA ist der Name häufig.",
+          "noteEn": "In Wales the father’s given name often became a fixed surname. That is why Jones dominates Wales-weighted lists especially strongly. It is also common in England and the USA."
         },
         {
           "rank": 3,
-          "name": "Williams"
+          "name": "Williams",
+          "originDe": "Williams bedeutet „Sohn des William“ (patroyymisch).",
+          "originEn": "Williams means “son of William” (patronymic).",
+          "noteDe": "William war nach der normannischen Eroberung ein Leitname. Der Nachname wurde besonders in Wales und England häufig. In US-Zensusdaten bleibt Williams weit vorn.",
+          "noteEn": "William became a leading given name after the Norman Conquest. The surname grew especially common in Wales and England. In US Census data Williams remains near the top."
         },
         {
           "rank": 4,
-          "name": "Taylor"
+          "name": "Taylor",
+          "originDe": "Taylor ist der englische Berufsname des Schneiders (altfranzösisch tailleur).",
+          "originEn": "Taylor is the English occupational name of the tailor (Old French tailleur).",
+          "noteDe": "Nach der normannischen Zeit setzte sich die Form im Englischen fest. Schneiderhandwerk erklärte die breite Streuung. In England-und-Wales-Listen gehört Taylor zu den Klassikern der Top-10.",
+          "noteEn": "After the Norman period the form settled in English. Tailoring explains the wide spread. On England-and-Wales lists Taylor is a classic top-10 name."
         },
         {
           "rank": 5,
-          "name": "Brown"
+          "name": "Brown",
+          "originDe": "Brown bezieht sich meist auf Haar- oder Hautfarbe (mittelenglisch broun) als Beiname.",
+          "originEn": "Brown usually refers to hair or complexion colour (Middle English broun) as a byname.",
+          "noteDe": "Farbbeinamen entstanden früh und unabhängig in vielen Orten. Brown ist in England, Schottland und den USA sehr häufig. Die Herkunft ist sprachlich klar, aber die konkrete Person jedes Trägers bleibt lokal.",
+          "noteEn": "Colour bynames arose early and independently in many places. Brown is very common in England, Scotland and the USA. The linguistic origin is clear, but each bearer’s concrete ancestor is local."
         },
         {
           "rank": 6,
-          "name": "Davies"
+          "name": "Davies",
+          "originDe": "Davies ist eine walisisch-englische Patronymvariante zu David (ähnlich Davis).",
+          "originEn": "Davies is a Welsh–English patronymic variant of David (similar to Davis).",
+          "noteDe": "Die Schreibung mit -ies ist in Wales besonders typisch. Häufigkeit folgt der Beliebtheit des Vornamens David. In walesbezogenen Ranglisten steht Davies weit vorn.",
+          "noteEn": "The -ies spelling is especially typical in Wales. Frequency follows the popularity of the given name David. On Wales-weighted rankings Davies stands near the top."
         },
         {
           "rank": 7,
-          "name": "Evans"
+          "name": "Evans",
+          "originDe": "Evans ist walisisch patronymisch zu Ifan/Evan (entspricht John/Johannes-Formen).",
+          "originEn": "Evans is a Welsh patronymic from Ifan/Evan (related to John forms).",
+          "noteDe": "In Wales wurden Patronymika früh zu festen Familiennamen. Evans gehört dort zu den Leitnamen. Auch in England und den USA ist der Name geläufig.",
+          "noteEn": "In Wales patronymics became fixed surnames early. Evans is one of the leading names there. It is also familiar in England and the USA."
         },
         {
           "rank": 8,
-          "name": "Wilson"
+          "name": "Wilson",
+          "originDe": "Wilson bedeutet „Sohn des Will/William“.",
+          "originEn": "Wilson means “son of Will/William”.",
+          "noteDe": "Kurzformen von William erzeugten viele Patronymika. Wilson ist in England, Schottland und den USA sehr häufig. Die Bildung ist klar patronymisch.",
+          "noteEn": "Short forms of William produced many patronymics. Wilson is very common in England, Scotland and the USA. The formation is clearly patronymic."
         },
         {
           "rank": 9,
-          "name": "Thomas"
+          "name": "Thomas",
+          "originDe": "Thomas ist sowohl Vorname als auch erblich gewordener Nachname biblischen Ursprungs (Aramäisch „Zwilling“).",
+          "originEn": "Thomas is both a given name and a hereditary surname of biblical origin (Aramaic “twin”).",
+          "noteDe": "Als Nachname kann er patronymisch („Sohn des Thomas“) oder aus dem Rufnamen erstarrt sein. In Wales und England ist er besonders häufig. Die religiöse Popularität des Apostelnamens trug zur Verbreitung bei.",
+          "noteEn": "As a surname it can be patronymic (“son of Thomas”) or frozen from the given name. It is especially common in Wales and England. The religious popularity of the apostle’s name aided its spread."
         },
         {
           "rank": 10,
-          "name": "Johnson"
+          "name": "Johnson",
+          "originDe": "Johnson ist ein patronymischer Name: „Sohn des John“.",
+          "originEn": "Johnson is a patronymic name: “son of John”.",
+          "noteDe": "John war über Jahrhunderte einer der häufigsten Taufnamen. Patronymika dieser Art entstanden parallel in England und Schottland. In den USA gehört Johnson zu den Top-Nachnamen der Zensuslisten.",
+          "noteEn": "John was for centuries one of the most common baptismal names. Such patronymics arose in parallel in England and Scotland. In the USA Johnson ranks among the top surnames in Census lists."
         }
       ]
     },
@@ -578,24 +739,6 @@
         "aboutEn": "The lace industry enriched Nottingham in the 19th century. Families such as the Birkins funded factories and townhouses. They stand for the Lace Market elite.",
         "source": "https://en.wikipedia.org/wiki/Lace_Market",
         "sourceLabel": "https://en.wikipedia.org/wiki/Lace_Market"
-      },
-      {
-        "name": "Familie Torvill-Kontext / lokale Unternehmer",
-        "originDe": "Neben Spitze und Tabak wuchsen Fahrrad-, Pharma- und Handelsfamilien.",
-        "originEn": "Beside lace and tobacco, bicycle, pharma and trading families grew.",
-        "aboutDe": "Diversifizierte Familienunternehmen hielten Beschäftigung in der Stadt. Ihr Kapital ergänzte die großen Marken dynastien. Zusammen bilden sie Nottinghams Wirtschaftselite.",
-        "aboutEn": "Diversified family firms kept employment in the city. Their capital complemented the great brand dynasties. Together they form Nottingham’s business elite.",
-        "source": "https://en.wikipedia.org/wiki/History_of_Nottingham",
-        "sourceLabel": "https://en.wikipedia.org/wiki/History_of_Nottingham"
-      },
-      {
-        "name": "Herzöge von Newcastle / Clumber-Bezug",
-        "originDe": "Adelsfamilien wie die Dukes of Newcastle hatten Landmacht im Nottinghamshire-Umland.",
-        "originEn": "Noble families such as the Dukes of Newcastle held landed power in Nottinghamshire.",
-        "aboutDe": "Gutsbesitz und politische Ämter banden Aristokratie an die Grafschaftshauptstadt. Adelsvermögen rahmte die industrielle Mittelschicht ein. Sie sind die ländlich-aristokratische Säule der Region.",
-        "aboutEn": "Estates and political offices tied aristocracy to the county town. Noble wealth framed the industrial middle class. They are the rural-aristocratic pillar of the region.",
-        "source": "https://en.wikipedia.org/wiki/Duke_of_Newcastle",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Duke_of_Newcastle"
       }
     ],
     "vocab": [
@@ -615,7 +758,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "birmingham": {
     "leadDe": "Für Birmingham nutzen wir eine nationale bzw. nationspezifische Nachnamensreihenfolge — nicht als Stadtzensus — und ergänzen dokumentierte einflussreiche Familien der Stadt.",
@@ -634,43 +779,83 @@
       "names": [
         {
           "rank": 1,
-          "name": "Smith"
+          "name": "Smith",
+          "originDe": "Smith ist der englische Berufsname des Schmieds (Old English smið).",
+          "originEn": "Smith is the English occupational name of the smith (Old English smið).",
+          "noteDe": "Wie bei Schmidt erklärt die Unverzichtbarkeit des Schmiedehandwerks die enorme Häufigkeit. In England, den USA und Teilen des Commonwealth steht Smith traditionell an der Spitze. Die Form ist kurz und blieb über Jahrhunderte stabil.",
+          "noteEn": "As with Schmidt, the essential role of smithing explains the huge frequency. In England, the USA and parts of the Commonwealth Smith traditionally leads the rankings. The short form stayed stable for centuries."
         },
         {
           "rank": 2,
-          "name": "Jones"
+          "name": "Jones",
+          "originDe": "Jones ist die walisisch-englische Patronymform zu John (walisisch Ieuan/Siôn → Jones).",
+          "originEn": "Jones is the Welsh–English patronymic from John (Welsh Ieuan/Siôn → Jones).",
+          "noteDe": "In Wales wurde der väterliche Rufname oft zum festen Familiennamen. Deshalb dominiert Jones in walesbezogenen Listen besonders stark. Auch in England und den USA ist der Name häufig.",
+          "noteEn": "In Wales the father’s given name often became a fixed surname. That is why Jones dominates Wales-weighted lists especially strongly. It is also common in England and the USA."
         },
         {
           "rank": 3,
-          "name": "Williams"
+          "name": "Williams",
+          "originDe": "Williams bedeutet „Sohn des William“ (patroyymisch).",
+          "originEn": "Williams means “son of William” (patronymic).",
+          "noteDe": "William war nach der normannischen Eroberung ein Leitname. Der Nachname wurde besonders in Wales und England häufig. In US-Zensusdaten bleibt Williams weit vorn.",
+          "noteEn": "William became a leading given name after the Norman Conquest. The surname grew especially common in Wales and England. In US Census data Williams remains near the top."
         },
         {
           "rank": 4,
-          "name": "Taylor"
+          "name": "Taylor",
+          "originDe": "Taylor ist der englische Berufsname des Schneiders (altfranzösisch tailleur).",
+          "originEn": "Taylor is the English occupational name of the tailor (Old French tailleur).",
+          "noteDe": "Nach der normannischen Zeit setzte sich die Form im Englischen fest. Schneiderhandwerk erklärte die breite Streuung. In England-und-Wales-Listen gehört Taylor zu den Klassikern der Top-10.",
+          "noteEn": "After the Norman period the form settled in English. Tailoring explains the wide spread. On England-and-Wales lists Taylor is a classic top-10 name."
         },
         {
           "rank": 5,
-          "name": "Brown"
+          "name": "Brown",
+          "originDe": "Brown bezieht sich meist auf Haar- oder Hautfarbe (mittelenglisch broun) als Beiname.",
+          "originEn": "Brown usually refers to hair or complexion colour (Middle English broun) as a byname.",
+          "noteDe": "Farbbeinamen entstanden früh und unabhängig in vielen Orten. Brown ist in England, Schottland und den USA sehr häufig. Die Herkunft ist sprachlich klar, aber die konkrete Person jedes Trägers bleibt lokal.",
+          "noteEn": "Colour bynames arose early and independently in many places. Brown is very common in England, Scotland and the USA. The linguistic origin is clear, but each bearer’s concrete ancestor is local."
         },
         {
           "rank": 6,
-          "name": "Davies"
+          "name": "Davies",
+          "originDe": "Davies ist eine walisisch-englische Patronymvariante zu David (ähnlich Davis).",
+          "originEn": "Davies is a Welsh–English patronymic variant of David (similar to Davis).",
+          "noteDe": "Die Schreibung mit -ies ist in Wales besonders typisch. Häufigkeit folgt der Beliebtheit des Vornamens David. In walesbezogenen Ranglisten steht Davies weit vorn.",
+          "noteEn": "The -ies spelling is especially typical in Wales. Frequency follows the popularity of the given name David. On Wales-weighted rankings Davies stands near the top."
         },
         {
           "rank": 7,
-          "name": "Evans"
+          "name": "Evans",
+          "originDe": "Evans ist walisisch patronymisch zu Ifan/Evan (entspricht John/Johannes-Formen).",
+          "originEn": "Evans is a Welsh patronymic from Ifan/Evan (related to John forms).",
+          "noteDe": "In Wales wurden Patronymika früh zu festen Familiennamen. Evans gehört dort zu den Leitnamen. Auch in England und den USA ist der Name geläufig.",
+          "noteEn": "In Wales patronymics became fixed surnames early. Evans is one of the leading names there. It is also familiar in England and the USA."
         },
         {
           "rank": 8,
-          "name": "Wilson"
+          "name": "Wilson",
+          "originDe": "Wilson bedeutet „Sohn des Will/William“.",
+          "originEn": "Wilson means “son of Will/William”.",
+          "noteDe": "Kurzformen von William erzeugten viele Patronymika. Wilson ist in England, Schottland und den USA sehr häufig. Die Bildung ist klar patronymisch.",
+          "noteEn": "Short forms of William produced many patronymics. Wilson is very common in England, Scotland and the USA. The formation is clearly patronymic."
         },
         {
           "rank": 9,
-          "name": "Thomas"
+          "name": "Thomas",
+          "originDe": "Thomas ist sowohl Vorname als auch erblich gewordener Nachname biblischen Ursprungs (Aramäisch „Zwilling“).",
+          "originEn": "Thomas is both a given name and a hereditary surname of biblical origin (Aramaic “twin”).",
+          "noteDe": "Als Nachname kann er patronymisch („Sohn des Thomas“) oder aus dem Rufnamen erstarrt sein. In Wales und England ist er besonders häufig. Die religiöse Popularität des Apostelnamens trug zur Verbreitung bei.",
+          "noteEn": "As a surname it can be patronymic (“son of Thomas”) or frozen from the given name. It is especially common in Wales and England. The religious popularity of the apostle’s name aided its spread."
         },
         {
           "rank": 10,
-          "name": "Johnson"
+          "name": "Johnson",
+          "originDe": "Johnson ist ein patronymischer Name: „Sohn des John“.",
+          "originEn": "Johnson is a patronymic name: “son of John”.",
+          "noteDe": "John war über Jahrhunderte einer der häufigsten Taufnamen. Patronymika dieser Art entstanden parallel in England und Schottland. In den USA gehört Johnson zu den Top-Nachnamen der Zensuslisten.",
+          "noteEn": "John was for centuries one of the most common baptismal names. Such patronymics arose in parallel in England and Scotland. In the USA Johnson ranks among the top surnames in Census lists."
         }
       ]
     },
@@ -692,15 +877,6 @@
         "aboutEn": "Joseph Chamberlain shaped the city and Empire politics as mayor and minister. Family firms and local influence created status. The dynasty links Birmingham to British power politics.",
         "source": "https://en.wikipedia.org/wiki/Chamberlain_(surname)",
         "sourceLabel": "https://en.wikipedia.org/wiki/Chamberlain_(surname)"
-      },
-      {
-        "name": "Familie Boulton / Watt-Kontext",
-        "originDe": "Boulton & Watt standen für Birminghams frühe Industriemacht.",
-        "originEn": "Boulton & Watt stood for Birmingham’s early industrial power.",
-        "aboutDe": "Matthew Boulton finanzierte und organisierte Dampfmaschinenproduktion in Soho. Unternehmerkapital machte Birmingham zur „City of a Thousand Trades“. Die Partnerfamilien sind Gründungsmythen der Midlands-Industrie.",
-        "aboutEn": "Matthew Boulton financed and organised steam-engine production at Soho. Entrepreneurial capital made Birmingham the “City of a Thousand Trades”. The partner families are foundation myths of Midlands industry.",
-        "source": "https://en.wikipedia.org/wiki/Matthew_Boulton",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Matthew_Boulton"
       },
       {
         "name": "Familie Lloyds (banking roots)",
@@ -738,7 +914,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "cambridge": {
     "leadDe": "Für Cambridge nutzen wir eine nationale bzw. nationspezifische Nachnamensreihenfolge — nicht als Stadtzensus — und ergänzen dokumentierte einflussreiche Familien der Stadt.",
@@ -757,56 +935,87 @@
       "names": [
         {
           "rank": 1,
-          "name": "Smith"
+          "name": "Smith",
+          "originDe": "Smith ist der englische Berufsname des Schmieds (Old English smið).",
+          "originEn": "Smith is the English occupational name of the smith (Old English smið).",
+          "noteDe": "Wie bei Schmidt erklärt die Unverzichtbarkeit des Schmiedehandwerks die enorme Häufigkeit. In England, den USA und Teilen des Commonwealth steht Smith traditionell an der Spitze. Die Form ist kurz und blieb über Jahrhunderte stabil.",
+          "noteEn": "As with Schmidt, the essential role of smithing explains the huge frequency. In England, the USA and parts of the Commonwealth Smith traditionally leads the rankings. The short form stayed stable for centuries."
         },
         {
           "rank": 2,
-          "name": "Jones"
+          "name": "Jones",
+          "originDe": "Jones ist die walisisch-englische Patronymform zu John (walisisch Ieuan/Siôn → Jones).",
+          "originEn": "Jones is the Welsh–English patronymic from John (Welsh Ieuan/Siôn → Jones).",
+          "noteDe": "In Wales wurde der väterliche Rufname oft zum festen Familiennamen. Deshalb dominiert Jones in walesbezogenen Listen besonders stark. Auch in England und den USA ist der Name häufig.",
+          "noteEn": "In Wales the father’s given name often became a fixed surname. That is why Jones dominates Wales-weighted lists especially strongly. It is also common in England and the USA."
         },
         {
           "rank": 3,
-          "name": "Williams"
+          "name": "Williams",
+          "originDe": "Williams bedeutet „Sohn des William“ (patroyymisch).",
+          "originEn": "Williams means “son of William” (patronymic).",
+          "noteDe": "William war nach der normannischen Eroberung ein Leitname. Der Nachname wurde besonders in Wales und England häufig. In US-Zensusdaten bleibt Williams weit vorn.",
+          "noteEn": "William became a leading given name after the Norman Conquest. The surname grew especially common in Wales and England. In US Census data Williams remains near the top."
         },
         {
           "rank": 4,
-          "name": "Taylor"
+          "name": "Taylor",
+          "originDe": "Taylor ist der englische Berufsname des Schneiders (altfranzösisch tailleur).",
+          "originEn": "Taylor is the English occupational name of the tailor (Old French tailleur).",
+          "noteDe": "Nach der normannischen Zeit setzte sich die Form im Englischen fest. Schneiderhandwerk erklärte die breite Streuung. In England-und-Wales-Listen gehört Taylor zu den Klassikern der Top-10.",
+          "noteEn": "After the Norman period the form settled in English. Tailoring explains the wide spread. On England-and-Wales lists Taylor is a classic top-10 name."
         },
         {
           "rank": 5,
-          "name": "Brown"
+          "name": "Brown",
+          "originDe": "Brown bezieht sich meist auf Haar- oder Hautfarbe (mittelenglisch broun) als Beiname.",
+          "originEn": "Brown usually refers to hair or complexion colour (Middle English broun) as a byname.",
+          "noteDe": "Farbbeinamen entstanden früh und unabhängig in vielen Orten. Brown ist in England, Schottland und den USA sehr häufig. Die Herkunft ist sprachlich klar, aber die konkrete Person jedes Trägers bleibt lokal.",
+          "noteEn": "Colour bynames arose early and independently in many places. Brown is very common in England, Scotland and the USA. The linguistic origin is clear, but each bearer’s concrete ancestor is local."
         },
         {
           "rank": 6,
-          "name": "Davies"
+          "name": "Davies",
+          "originDe": "Davies ist eine walisisch-englische Patronymvariante zu David (ähnlich Davis).",
+          "originEn": "Davies is a Welsh–English patronymic variant of David (similar to Davis).",
+          "noteDe": "Die Schreibung mit -ies ist in Wales besonders typisch. Häufigkeit folgt der Beliebtheit des Vornamens David. In walesbezogenen Ranglisten steht Davies weit vorn.",
+          "noteEn": "The -ies spelling is especially typical in Wales. Frequency follows the popularity of the given name David. On Wales-weighted rankings Davies stands near the top."
         },
         {
           "rank": 7,
-          "name": "Evans"
+          "name": "Evans",
+          "originDe": "Evans ist walisisch patronymisch zu Ifan/Evan (entspricht John/Johannes-Formen).",
+          "originEn": "Evans is a Welsh patronymic from Ifan/Evan (related to John forms).",
+          "noteDe": "In Wales wurden Patronymika früh zu festen Familiennamen. Evans gehört dort zu den Leitnamen. Auch in England und den USA ist der Name geläufig.",
+          "noteEn": "In Wales patronymics became fixed surnames early. Evans is one of the leading names there. It is also familiar in England and the USA."
         },
         {
           "rank": 8,
-          "name": "Wilson"
+          "name": "Wilson",
+          "originDe": "Wilson bedeutet „Sohn des Will/William“.",
+          "originEn": "Wilson means “son of Will/William”.",
+          "noteDe": "Kurzformen von William erzeugten viele Patronymika. Wilson ist in England, Schottland und den USA sehr häufig. Die Bildung ist klar patronymisch.",
+          "noteEn": "Short forms of William produced many patronymics. Wilson is very common in England, Scotland and the USA. The formation is clearly patronymic."
         },
         {
           "rank": 9,
-          "name": "Thomas"
+          "name": "Thomas",
+          "originDe": "Thomas ist sowohl Vorname als auch erblich gewordener Nachname biblischen Ursprungs (Aramäisch „Zwilling“).",
+          "originEn": "Thomas is both a given name and a hereditary surname of biblical origin (Aramaic “twin”).",
+          "noteDe": "Als Nachname kann er patronymisch („Sohn des Thomas“) oder aus dem Rufnamen erstarrt sein. In Wales und England ist er besonders häufig. Die religiöse Popularität des Apostelnamens trug zur Verbreitung bei.",
+          "noteEn": "As a surname it can be patronymic (“son of Thomas”) or frozen from the given name. It is especially common in Wales and England. The religious popularity of the apostle’s name aided its spread."
         },
         {
           "rank": 10,
-          "name": "Johnson"
+          "name": "Johnson",
+          "originDe": "Johnson ist ein patronymischer Name: „Sohn des John“.",
+          "originEn": "Johnson is a patronymic name: “son of John”.",
+          "noteDe": "John war über Jahrhunderte einer der häufigsten Taufnamen. Patronymika dieser Art entstanden parallel in England und Schottland. In den USA gehört Johnson zu den Top-Nachnamen der Zensuslisten.",
+          "noteEn": "John was for centuries one of the most common baptismal names. Such patronymics arose in parallel in England and Scotland. In the USA Johnson ranks among the top surnames in Census lists."
         }
       ]
     },
     "powerful": [
-      {
-        "name": "Cambridge University Colleges als Stiftungsvermögen",
-        "originDe": "Die Colleges verwalten jahrhundertealtes Stiftungs- und Landvermögen in Cambridge.",
-        "originEn": "The colleges manage centuries-old endowment and land wealth in Cambridge.",
-        "aboutDe": "Trinity, St John’s und andere Häuser gehören zu den reichsten Bildungsinstitutionen Europas. Familien von Stiftern und Alumni speisten dieses Kapital. Institutionelles Vermögen ist hier mächtiger als einzelne Kaufmannsdynastien.",
-        "aboutEn": "Trinity, St John’s and other houses rank among Europe’s richest educational institutions. Donor and alumni families fed this capital. Institutional wealth here outranks single merchant dynasties.",
-        "source": "https://en.wikipedia.org/wiki/Colleges_of_the_University_of_Cambridge",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Colleges_of_the_University_of_Cambridge"
-      },
       {
         "name": "Familie Cavendish / Devonshire",
         "originDe": "Cavendish / Dukes of Devonshire förderten Wissenschaft in Cambridge (Cavendish Laboratory).",
@@ -815,33 +1024,6 @@
         "aboutEn": "Noble patronage created one of the world’s most famous physics labs. Family name and laboratory link aristocracy to university power. The influence is culturally and scientifically huge.",
         "source": "https://en.wikipedia.org/wiki/Cavendish_Laboratory",
         "sourceLabel": "https://en.wikipedia.org/wiki/Cavendish_Laboratory"
-      },
-      {
-        "name": "Familie Sainsbury (Cambridge philanthropy)",
-        "originDe": "Sainsbury-Stiftungen förderten Kunst und Wissenschaft auch in Cambridge-Kreisen.",
-        "originEn": "Sainsbury foundations also backed arts and science in Cambridge circles.",
-        "aboutDe": "Einzelhandelsvermögen floss in Hochschul- und Kulturprojekte. Die Familie zeigt, wie nationales Markenkapital Universitätsstädte prägt. Cambridge profitierte von diesem Mäzenatennetz.",
-        "aboutEn": "Retail wealth flowed into university and cultural projects. The family shows how national brand capital shapes university towns. Cambridge benefited from this patronage network.",
-        "source": "https://en.wikipedia.org/wiki/Sainsbury_family",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Sainsbury_family"
-      },
-      {
-        "name": "Tech-Unternehmer des Silicon Fen",
-        "originDe": "Seit dem späten 20. Jahrhundert wuchsen Spin-off-Unternehmerfamilien um Cambridge.",
-        "originEn": "Since the late 20th century, spin-off entrepreneurial families grew around Cambridge.",
-        "aboutDe": "Arm-, Chip- und Biotech-Firmen schufen neues Vermögen in der Region. Gründerdynastien und Investorennetzwerke bilden eine moderne Elite. Sie ergänzen Colleges und Adel um Hightech-Kapital.",
-        "aboutEn": "Arm, chip and biotech firms created new regional wealth. Founder dynasties and investor networks form a modern elite. They add high-tech capital beside colleges and nobility.",
-        "source": "https://en.wikipedia.org/wiki/Silicon_Fen",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Silicon_Fen"
-      },
-      {
-        "name": "Bischöfe von Ely / kirchliche Landmacht",
-        "originDe": "Kirchliche Institutionen um Ely und Cambridge hielten historisch Land und Einkünfte.",
-        "originEn": "Ecclesiastical institutions around Ely and Cambridge historically held land and revenues.",
-        "aboutDe": "Bischöfliche Güter rahmten die mittelalterliche Wirtschaft der Region. Stiftungsvermögen ging später teils in College-Hände über. Geistliche Elite ist Teil der langen Machtgeschichte Cambridges.",
-        "aboutEn": "Episcopal estates framed the region’s medieval economy. Endowment wealth later partly passed into college hands. Clerical elites are part of Cambridge’s long power history.",
-        "source": "https://en.wikipedia.org/wiki/Bishop_of_Ely",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Bishop_of_Ely"
       }
     ],
     "vocab": [
@@ -861,7 +1043,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "london": {
     "leadDe": "Für London nutzen wir eine nationale bzw. nationspezifische Nachnamensreihenfolge — nicht als Stadtzensus — und ergänzen dokumentierte einflussreiche Familien der Stadt.",
@@ -880,43 +1064,83 @@
       "names": [
         {
           "rank": 1,
-          "name": "Smith"
+          "name": "Smith",
+          "originDe": "Smith ist der englische Berufsname des Schmieds (Old English smið).",
+          "originEn": "Smith is the English occupational name of the smith (Old English smið).",
+          "noteDe": "Wie bei Schmidt erklärt die Unverzichtbarkeit des Schmiedehandwerks die enorme Häufigkeit. In England, den USA und Teilen des Commonwealth steht Smith traditionell an der Spitze. Die Form ist kurz und blieb über Jahrhunderte stabil.",
+          "noteEn": "As with Schmidt, the essential role of smithing explains the huge frequency. In England, the USA and parts of the Commonwealth Smith traditionally leads the rankings. The short form stayed stable for centuries."
         },
         {
           "rank": 2,
-          "name": "Jones"
+          "name": "Jones",
+          "originDe": "Jones ist die walisisch-englische Patronymform zu John (walisisch Ieuan/Siôn → Jones).",
+          "originEn": "Jones is the Welsh–English patronymic from John (Welsh Ieuan/Siôn → Jones).",
+          "noteDe": "In Wales wurde der väterliche Rufname oft zum festen Familiennamen. Deshalb dominiert Jones in walesbezogenen Listen besonders stark. Auch in England und den USA ist der Name häufig.",
+          "noteEn": "In Wales the father’s given name often became a fixed surname. That is why Jones dominates Wales-weighted lists especially strongly. It is also common in England and the USA."
         },
         {
           "rank": 3,
-          "name": "Williams"
+          "name": "Williams",
+          "originDe": "Williams bedeutet „Sohn des William“ (patroyymisch).",
+          "originEn": "Williams means “son of William” (patronymic).",
+          "noteDe": "William war nach der normannischen Eroberung ein Leitname. Der Nachname wurde besonders in Wales und England häufig. In US-Zensusdaten bleibt Williams weit vorn.",
+          "noteEn": "William became a leading given name after the Norman Conquest. The surname grew especially common in Wales and England. In US Census data Williams remains near the top."
         },
         {
           "rank": 4,
-          "name": "Taylor"
+          "name": "Taylor",
+          "originDe": "Taylor ist der englische Berufsname des Schneiders (altfranzösisch tailleur).",
+          "originEn": "Taylor is the English occupational name of the tailor (Old French tailleur).",
+          "noteDe": "Nach der normannischen Zeit setzte sich die Form im Englischen fest. Schneiderhandwerk erklärte die breite Streuung. In England-und-Wales-Listen gehört Taylor zu den Klassikern der Top-10.",
+          "noteEn": "After the Norman period the form settled in English. Tailoring explains the wide spread. On England-and-Wales lists Taylor is a classic top-10 name."
         },
         {
           "rank": 5,
-          "name": "Brown"
+          "name": "Brown",
+          "originDe": "Brown bezieht sich meist auf Haar- oder Hautfarbe (mittelenglisch broun) als Beiname.",
+          "originEn": "Brown usually refers to hair or complexion colour (Middle English broun) as a byname.",
+          "noteDe": "Farbbeinamen entstanden früh und unabhängig in vielen Orten. Brown ist in England, Schottland und den USA sehr häufig. Die Herkunft ist sprachlich klar, aber die konkrete Person jedes Trägers bleibt lokal.",
+          "noteEn": "Colour bynames arose early and independently in many places. Brown is very common in England, Scotland and the USA. The linguistic origin is clear, but each bearer’s concrete ancestor is local."
         },
         {
           "rank": 6,
-          "name": "Davies"
+          "name": "Davies",
+          "originDe": "Davies ist eine walisisch-englische Patronymvariante zu David (ähnlich Davis).",
+          "originEn": "Davies is a Welsh–English patronymic variant of David (similar to Davis).",
+          "noteDe": "Die Schreibung mit -ies ist in Wales besonders typisch. Häufigkeit folgt der Beliebtheit des Vornamens David. In walesbezogenen Ranglisten steht Davies weit vorn.",
+          "noteEn": "The -ies spelling is especially typical in Wales. Frequency follows the popularity of the given name David. On Wales-weighted rankings Davies stands near the top."
         },
         {
           "rank": 7,
-          "name": "Evans"
+          "name": "Evans",
+          "originDe": "Evans ist walisisch patronymisch zu Ifan/Evan (entspricht John/Johannes-Formen).",
+          "originEn": "Evans is a Welsh patronymic from Ifan/Evan (related to John forms).",
+          "noteDe": "In Wales wurden Patronymika früh zu festen Familiennamen. Evans gehört dort zu den Leitnamen. Auch in England und den USA ist der Name geläufig.",
+          "noteEn": "In Wales patronymics became fixed surnames early. Evans is one of the leading names there. It is also familiar in England and the USA."
         },
         {
           "rank": 8,
-          "name": "Wilson"
+          "name": "Wilson",
+          "originDe": "Wilson bedeutet „Sohn des Will/William“.",
+          "originEn": "Wilson means “son of Will/William”.",
+          "noteDe": "Kurzformen von William erzeugten viele Patronymika. Wilson ist in England, Schottland und den USA sehr häufig. Die Bildung ist klar patronymisch.",
+          "noteEn": "Short forms of William produced many patronymics. Wilson is very common in England, Scotland and the USA. The formation is clearly patronymic."
         },
         {
           "rank": 9,
-          "name": "Thomas"
+          "name": "Thomas",
+          "originDe": "Thomas ist sowohl Vorname als auch erblich gewordener Nachname biblischen Ursprungs (Aramäisch „Zwilling“).",
+          "originEn": "Thomas is both a given name and a hereditary surname of biblical origin (Aramaic “twin”).",
+          "noteDe": "Als Nachname kann er patronymisch („Sohn des Thomas“) oder aus dem Rufnamen erstarrt sein. In Wales und England ist er besonders häufig. Die religiöse Popularität des Apostelnamens trug zur Verbreitung bei.",
+          "noteEn": "As a surname it can be patronymic (“son of Thomas”) or frozen from the given name. It is especially common in Wales and England. The religious popularity of the apostle’s name aided its spread."
         },
         {
           "rank": 10,
-          "name": "Johnson"
+          "name": "Johnson",
+          "originDe": "Johnson ist ein patronymischer Name: „Sohn des John“.",
+          "originEn": "Johnson is a patronymic name: “son of John”.",
+          "noteDe": "John war über Jahrhunderte einer der häufigsten Taufnamen. Patronymika dieser Art entstanden parallel in England und Schottland. In den USA gehört Johnson zu den Top-Nachnamen der Zensuslisten.",
+          "noteEn": "John was for centuries one of the most common baptismal names. Such patronymics arose in parallel in England and Scotland. In the USA Johnson ranks among the top surnames in Census lists."
         }
       ]
     },
@@ -1003,56 +1227,87 @@
       "names": [
         {
           "rank": 1,
-          "name": "Smith"
+          "name": "Smith",
+          "originDe": "Smith ist der englische Berufsname des Schmieds (Old English smið).",
+          "originEn": "Smith is the English occupational name of the smith (Old English smið).",
+          "noteDe": "Wie bei Schmidt erklärt die Unverzichtbarkeit des Schmiedehandwerks die enorme Häufigkeit. In England, den USA und Teilen des Commonwealth steht Smith traditionell an der Spitze. Die Form ist kurz und blieb über Jahrhunderte stabil.",
+          "noteEn": "As with Schmidt, the essential role of smithing explains the huge frequency. In England, the USA and parts of the Commonwealth Smith traditionally leads the rankings. The short form stayed stable for centuries."
         },
         {
           "rank": 2,
-          "name": "Jones"
+          "name": "Jones",
+          "originDe": "Jones ist die walisisch-englische Patronymform zu John (walisisch Ieuan/Siôn → Jones).",
+          "originEn": "Jones is the Welsh–English patronymic from John (Welsh Ieuan/Siôn → Jones).",
+          "noteDe": "In Wales wurde der väterliche Rufname oft zum festen Familiennamen. Deshalb dominiert Jones in walesbezogenen Listen besonders stark. Auch in England und den USA ist der Name häufig.",
+          "noteEn": "In Wales the father’s given name often became a fixed surname. That is why Jones dominates Wales-weighted lists especially strongly. It is also common in England and the USA."
         },
         {
           "rank": 3,
-          "name": "Williams"
+          "name": "Williams",
+          "originDe": "Williams bedeutet „Sohn des William“ (patroyymisch).",
+          "originEn": "Williams means “son of William” (patronymic).",
+          "noteDe": "William war nach der normannischen Eroberung ein Leitname. Der Nachname wurde besonders in Wales und England häufig. In US-Zensusdaten bleibt Williams weit vorn.",
+          "noteEn": "William became a leading given name after the Norman Conquest. The surname grew especially common in Wales and England. In US Census data Williams remains near the top."
         },
         {
           "rank": 4,
-          "name": "Taylor"
+          "name": "Taylor",
+          "originDe": "Taylor ist der englische Berufsname des Schneiders (altfranzösisch tailleur).",
+          "originEn": "Taylor is the English occupational name of the tailor (Old French tailleur).",
+          "noteDe": "Nach der normannischen Zeit setzte sich die Form im Englischen fest. Schneiderhandwerk erklärte die breite Streuung. In England-und-Wales-Listen gehört Taylor zu den Klassikern der Top-10.",
+          "noteEn": "After the Norman period the form settled in English. Tailoring explains the wide spread. On England-and-Wales lists Taylor is a classic top-10 name."
         },
         {
           "rank": 5,
-          "name": "Brown"
+          "name": "Brown",
+          "originDe": "Brown bezieht sich meist auf Haar- oder Hautfarbe (mittelenglisch broun) als Beiname.",
+          "originEn": "Brown usually refers to hair or complexion colour (Middle English broun) as a byname.",
+          "noteDe": "Farbbeinamen entstanden früh und unabhängig in vielen Orten. Brown ist in England, Schottland und den USA sehr häufig. Die Herkunft ist sprachlich klar, aber die konkrete Person jedes Trägers bleibt lokal.",
+          "noteEn": "Colour bynames arose early and independently in many places. Brown is very common in England, Scotland and the USA. The linguistic origin is clear, but each bearer’s concrete ancestor is local."
         },
         {
           "rank": 6,
-          "name": "Davies"
+          "name": "Davies",
+          "originDe": "Davies ist eine walisisch-englische Patronymvariante zu David (ähnlich Davis).",
+          "originEn": "Davies is a Welsh–English patronymic variant of David (similar to Davis).",
+          "noteDe": "Die Schreibung mit -ies ist in Wales besonders typisch. Häufigkeit folgt der Beliebtheit des Vornamens David. In walesbezogenen Ranglisten steht Davies weit vorn.",
+          "noteEn": "The -ies spelling is especially typical in Wales. Frequency follows the popularity of the given name David. On Wales-weighted rankings Davies stands near the top."
         },
         {
           "rank": 7,
-          "name": "Evans"
+          "name": "Evans",
+          "originDe": "Evans ist walisisch patronymisch zu Ifan/Evan (entspricht John/Johannes-Formen).",
+          "originEn": "Evans is a Welsh patronymic from Ifan/Evan (related to John forms).",
+          "noteDe": "In Wales wurden Patronymika früh zu festen Familiennamen. Evans gehört dort zu den Leitnamen. Auch in England und den USA ist der Name geläufig.",
+          "noteEn": "In Wales patronymics became fixed surnames early. Evans is one of the leading names there. It is also familiar in England and the USA."
         },
         {
           "rank": 8,
-          "name": "Wilson"
+          "name": "Wilson",
+          "originDe": "Wilson bedeutet „Sohn des Will/William“.",
+          "originEn": "Wilson means “son of Will/William”.",
+          "noteDe": "Kurzformen von William erzeugten viele Patronymika. Wilson ist in England, Schottland und den USA sehr häufig. Die Bildung ist klar patronymisch.",
+          "noteEn": "Short forms of William produced many patronymics. Wilson is very common in England, Scotland and the USA. The formation is clearly patronymic."
         },
         {
           "rank": 9,
-          "name": "Thomas"
+          "name": "Thomas",
+          "originDe": "Thomas ist sowohl Vorname als auch erblich gewordener Nachname biblischen Ursprungs (Aramäisch „Zwilling“).",
+          "originEn": "Thomas is both a given name and a hereditary surname of biblical origin (Aramaic “twin”).",
+          "noteDe": "Als Nachname kann er patronymisch („Sohn des Thomas“) oder aus dem Rufnamen erstarrt sein. In Wales und England ist er besonders häufig. Die religiöse Popularität des Apostelnamens trug zur Verbreitung bei.",
+          "noteEn": "As a surname it can be patronymic (“son of Thomas”) or frozen from the given name. It is especially common in Wales and England. The religious popularity of the apostle’s name aided its spread."
         },
         {
           "rank": 10,
-          "name": "Johnson"
+          "name": "Johnson",
+          "originDe": "Johnson ist ein patronymischer Name: „Sohn des John“.",
+          "originEn": "Johnson is a patronymic name: “son of John”.",
+          "noteDe": "John war über Jahrhunderte einer der häufigsten Taufnamen. Patronymika dieser Art entstanden parallel in England und Schottland. In den USA gehört Johnson zu den Top-Nachnamen der Zensuslisten.",
+          "noteEn": "John was for centuries one of the most common baptismal names. Such patronymics arose in parallel in England and Scotland. In the USA Johnson ranks among the top surnames in Census lists."
         }
       ]
     },
     "powerful": [
-      {
-        "name": "Georg IV. / Royal Pavilion Kontext",
-        "originDe": "Königliche Förderung unter dem Prince Regent machte Brighton zur Mode- und Badestadt.",
-        "originEn": "Royal patronage under the Prince Regent made Brighton a fashionable seaside town.",
-        "aboutDe": "Der Royal Pavilion symbolisiert höfisches Kapital an der Südküste. Adel und Hofkreise zogen Vermögen und Tourismus nach Brighton. Königliche Präsenz ist die Gründungsmacht der modernen Stadt.",
-        "aboutEn": "The Royal Pavilion symbolises court capital on the south coast. Nobility and court circles drew wealth and tourism to Brighton. Royal presence is the founding power of the modern town.",
-        "source": "https://en.wikipedia.org/wiki/Royal_Pavilion",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Royal_Pavilion"
-      },
       {
         "name": "Familie Sassoon",
         "originDe": "Sassoon ist eine jüdische Kaufmanns- und Mäzenatenfamilie mit Brighton-Bezügen.",
@@ -1063,15 +1318,6 @@
         "sourceLabel": "https://en.wikipedia.org/wiki/Sassoon_family"
       },
       {
-        "name": "Seebad-Unternehmer und Hotelierfamilien",
-        "originDe": "Hoteliers und Bäderunternehmer schufen im 19. Jahrhundert Tourismusvermögen.",
-        "originEn": "Hoteliers and spa entrepreneurs created tourism wealth in the 19th century.",
-        "aboutDe": "Piers, Hotels und Eisenbahnanschluss hingen an privaten Investorenfamilien. Ihr Kapital formte die Promenade und das Entertainment. Sie sind die bürgerliche Wirtschaftselite Brightons.",
-        "aboutEn": "Piers, hotels and rail links hung on private investor families. Their capital shaped the promenade and entertainment. They are Brighton’s bourgeois business elite.",
-        "source": "https://en.wikipedia.org/wiki/History_of_Brighton",
-        "sourceLabel": "https://en.wikipedia.org/wiki/History_of_Brighton"
-      },
-      {
         "name": "Familie Kemp",
         "originDe": "Kemp war eine Entwicklerfamilie hinter Kemp Town in Brighton.",
         "originEn": "Kemp was a developer family behind Kemp Town in Brighton.",
@@ -1079,15 +1325,6 @@
         "aboutEn": "Thomas Read Kemp speculated in urban extension and elegant housing. The district still bears the family name. Land wealth made them locally powerful.",
         "source": "https://en.wikipedia.org/wiki/Kemp_Town",
         "sourceLabel": "https://en.wikipedia.org/wiki/Kemp_Town"
-      },
-      {
-        "name": "Maria Fitzherbert / Hofnetzwerke",
-        "originDe": "Hofnahe Netzwerke um Maria Fitzherbert banden aristokratisches Kapital an Brighton.",
-        "originEn": "Court-linked networks around Maria Fitzherbert tied aristocratic capital to Brighton.",
-        "aboutDe": "Persönliche Verbindungen zum Prince Regent zogen Elite und Geld an die Küste. Gesellschaftliche Macht wirkte ohne klassische Fabrikdynamik. Brightons frühe Elite war höfisch-touristisch geprägt.",
-        "aboutEn": "Personal links to the Prince Regent drew elite and money to the coast. Social power worked without classic factory dynamics. Brighton’s early elite was courtly-touristic in character.",
-        "source": "https://en.wikipedia.org/wiki/Maria_Fitzherbert",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Maria_Fitzherbert"
       }
     ],
     "vocab": [
@@ -1107,7 +1344,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "bristol": {
     "leadDe": "Für Bristol nutzen wir eine nationale bzw. nationspezifische Nachnamensreihenfolge — nicht als Stadtzensus — und ergänzen dokumentierte einflussreiche Familien der Stadt.",
@@ -1126,93 +1365,87 @@
       "names": [
         {
           "rank": 1,
-          "name": "Smith"
+          "name": "Smith",
+          "originDe": "Smith ist der englische Berufsname des Schmieds (Old English smið).",
+          "originEn": "Smith is the English occupational name of the smith (Old English smið).",
+          "noteDe": "Wie bei Schmidt erklärt die Unverzichtbarkeit des Schmiedehandwerks die enorme Häufigkeit. In England, den USA und Teilen des Commonwealth steht Smith traditionell an der Spitze. Die Form ist kurz und blieb über Jahrhunderte stabil.",
+          "noteEn": "As with Schmidt, the essential role of smithing explains the huge frequency. In England, the USA and parts of the Commonwealth Smith traditionally leads the rankings. The short form stayed stable for centuries."
         },
         {
           "rank": 2,
-          "name": "Jones"
+          "name": "Jones",
+          "originDe": "Jones ist die walisisch-englische Patronymform zu John (walisisch Ieuan/Siôn → Jones).",
+          "originEn": "Jones is the Welsh–English patronymic from John (Welsh Ieuan/Siôn → Jones).",
+          "noteDe": "In Wales wurde der väterliche Rufname oft zum festen Familiennamen. Deshalb dominiert Jones in walesbezogenen Listen besonders stark. Auch in England und den USA ist der Name häufig.",
+          "noteEn": "In Wales the father’s given name often became a fixed surname. That is why Jones dominates Wales-weighted lists especially strongly. It is also common in England and the USA."
         },
         {
           "rank": 3,
-          "name": "Williams"
+          "name": "Williams",
+          "originDe": "Williams bedeutet „Sohn des William“ (patroyymisch).",
+          "originEn": "Williams means “son of William” (patronymic).",
+          "noteDe": "William war nach der normannischen Eroberung ein Leitname. Der Nachname wurde besonders in Wales und England häufig. In US-Zensusdaten bleibt Williams weit vorn.",
+          "noteEn": "William became a leading given name after the Norman Conquest. The surname grew especially common in Wales and England. In US Census data Williams remains near the top."
         },
         {
           "rank": 4,
-          "name": "Taylor"
+          "name": "Taylor",
+          "originDe": "Taylor ist der englische Berufsname des Schneiders (altfranzösisch tailleur).",
+          "originEn": "Taylor is the English occupational name of the tailor (Old French tailleur).",
+          "noteDe": "Nach der normannischen Zeit setzte sich die Form im Englischen fest. Schneiderhandwerk erklärte die breite Streuung. In England-und-Wales-Listen gehört Taylor zu den Klassikern der Top-10.",
+          "noteEn": "After the Norman period the form settled in English. Tailoring explains the wide spread. On England-and-Wales lists Taylor is a classic top-10 name."
         },
         {
           "rank": 5,
-          "name": "Brown"
+          "name": "Brown",
+          "originDe": "Brown bezieht sich meist auf Haar- oder Hautfarbe (mittelenglisch broun) als Beiname.",
+          "originEn": "Brown usually refers to hair or complexion colour (Middle English broun) as a byname.",
+          "noteDe": "Farbbeinamen entstanden früh und unabhängig in vielen Orten. Brown ist in England, Schottland und den USA sehr häufig. Die Herkunft ist sprachlich klar, aber die konkrete Person jedes Trägers bleibt lokal.",
+          "noteEn": "Colour bynames arose early and independently in many places. Brown is very common in England, Scotland and the USA. The linguistic origin is clear, but each bearer’s concrete ancestor is local."
         },
         {
           "rank": 6,
-          "name": "Davies"
+          "name": "Davies",
+          "originDe": "Davies ist eine walisisch-englische Patronymvariante zu David (ähnlich Davis).",
+          "originEn": "Davies is a Welsh–English patronymic variant of David (similar to Davis).",
+          "noteDe": "Die Schreibung mit -ies ist in Wales besonders typisch. Häufigkeit folgt der Beliebtheit des Vornamens David. In walesbezogenen Ranglisten steht Davies weit vorn.",
+          "noteEn": "The -ies spelling is especially typical in Wales. Frequency follows the popularity of the given name David. On Wales-weighted rankings Davies stands near the top."
         },
         {
           "rank": 7,
-          "name": "Evans"
+          "name": "Evans",
+          "originDe": "Evans ist walisisch patronymisch zu Ifan/Evan (entspricht John/Johannes-Formen).",
+          "originEn": "Evans is a Welsh patronymic from Ifan/Evan (related to John forms).",
+          "noteDe": "In Wales wurden Patronymika früh zu festen Familiennamen. Evans gehört dort zu den Leitnamen. Auch in England und den USA ist der Name geläufig.",
+          "noteEn": "In Wales patronymics became fixed surnames early. Evans is one of the leading names there. It is also familiar in England and the USA."
         },
         {
           "rank": 8,
-          "name": "Wilson"
+          "name": "Wilson",
+          "originDe": "Wilson bedeutet „Sohn des Will/William“.",
+          "originEn": "Wilson means “son of Will/William”.",
+          "noteDe": "Kurzformen von William erzeugten viele Patronymika. Wilson ist in England, Schottland und den USA sehr häufig. Die Bildung ist klar patronymisch.",
+          "noteEn": "Short forms of William produced many patronymics. Wilson is very common in England, Scotland and the USA. The formation is clearly patronymic."
         },
         {
           "rank": 9,
-          "name": "Thomas"
+          "name": "Thomas",
+          "originDe": "Thomas ist sowohl Vorname als auch erblich gewordener Nachname biblischen Ursprungs (Aramäisch „Zwilling“).",
+          "originEn": "Thomas is both a given name and a hereditary surname of biblical origin (Aramaic “twin”).",
+          "noteDe": "Als Nachname kann er patronymisch („Sohn des Thomas“) oder aus dem Rufnamen erstarrt sein. In Wales und England ist er besonders häufig. Die religiöse Popularität des Apostelnamens trug zur Verbreitung bei.",
+          "noteEn": "As a surname it can be patronymic (“son of Thomas”) or frozen from the given name. It is especially common in Wales and England. The religious popularity of the apostle’s name aided its spread."
         },
         {
           "rank": 10,
-          "name": "Johnson"
+          "name": "Johnson",
+          "originDe": "Johnson ist ein patronymischer Name: „Sohn des John“.",
+          "originEn": "Johnson is a patronymic name: “son of John”.",
+          "noteDe": "John war über Jahrhunderte einer der häufigsten Taufnamen. Patronymika dieser Art entstanden parallel in England und Schottland. In den USA gehört Johnson zu den Top-Nachnamen der Zensuslisten.",
+          "noteEn": "John was for centuries one of the most common baptismal names. Such patronymics arose in parallel in England and Scotland. In the USA Johnson ranks among the top surnames in Census lists."
         }
       ]
     },
-    "powerful": [
-      {
-        "name": "Familie Wills",
-        "originDe": "Wills ist die Bristol Tabakdynastie hinter Imperial Tobacco-Wurzeln.",
-        "originEn": "Wills is the Bristol tobacco dynasty behind Imperial Tobacco roots.",
-        "aboutDe": "W.D. & H.O. Wills machte Bristol zu einem Tabakindustrie-Zentrum. Familienvermögen floss in die Universität Bristol und Stadtmäzenatentum. Die Wills gehören zu den mächtigsten Unternehmerhäusern der Stadt.",
-        "aboutEn": "W.D. & H.O. Wills made Bristol a tobacco-industry centre. Family wealth flowed into the University of Bristol and civic patronage. The Wills rank among the city’s most powerful business houses.",
-        "source": "https://en.wikipedia.org/wiki/W._D._%26_H._O._Wills",
-        "sourceLabel": "https://en.wikipedia.org/wiki/W._D._%26_H._O._Wills"
-      },
-      {
-        "name": "Familie Fry",
-        "originDe": "Fry ist die Quäker-Schokoladendynastie aus Bristol.",
-        "originEn": "Fry is the Quaker chocolate dynasty from Bristol.",
-        "aboutDe": "J.S. Fry & Sons zählt zu den frühesten Schokoladenindustrien Britains. Familienkapital und Reformethik prägten die Stadt. Fry steht neben Cadbury für westenglisches Markenvermögen.",
-        "aboutEn": "J.S. Fry & Sons ranks among Britain’s earliest chocolate industries. Family capital and reform ethics shaped the city. Fry stands with Cadbury for West Country brand wealth.",
-        "source": "https://en.wikipedia.org/wiki/J._S._Fry_%26_Sons",
-        "sourceLabel": "https://en.wikipedia.org/wiki/J._S._Fry_%26_Sons"
-      },
-      {
-        "name": "Familie Pinney",
-        "originDe": "Pinney war eine Bristol Kaufmannsfamilie im Atlantik- und Plantagenhandel.",
-        "originEn": "Pinney was a Bristol merchant family in Atlantic and plantation trade.",
-        "aboutDe": "Briefe und Konten der Pinneys dokumentieren Wohlstand aus Karibikhandel. Hafenkapital finanzierte Stadthäuser und Einfluss. Sie stehen für die ambivalente Handelselite Bristols.",
-        "aboutEn": "Pinney letters and accounts document wealth from Caribbean trade. Port capital funded townhouses and influence. They stand for Bristol’s ambivalent trading elite.",
-        "source": "https://en.wikipedia.org/wiki/John_Pinney",
-        "sourceLabel": "https://en.wikipedia.org/wiki/John_Pinney"
-      },
-      {
-        "name": "Familie Colston-Kontext / Merchant Venturers",
-        "originDe": "Die Society of Merchant Venturers bündelte Bristol Kaufmannsmacht über Jahrhunderte.",
-        "originEn": "The Society of Merchant Venturers pooled Bristol merchant power for centuries.",
-        "aboutDe": "Mitgliedsfamilien kontrollierten Handel, Wohltätigkeit und lokale Politik. Vermögen hing historisch auch am atlantischen Sklavenhandel — heute kritisch aufgearbeitet. Die Institution erklärt Bristols alte Handelsoligarchie.",
-        "aboutEn": "Member families controlled trade, charity and local politics. Wealth historically also hung on the Atlantic slave trade — now critically reappraised. The institution explains Bristol’s old trading oligarchy.",
-        "source": "https://en.wikipedia.org/wiki/Society_of_Merchant_Venturers",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Society_of_Merchant_Venturers"
-      },
-      {
-        "name": "Familie Harford",
-        "originDe": "Harford war eine Bristol Bankiers- und Quäkerfamilie.",
-        "originEn": "Harford was a Bristol banking and Quaker family.",
-        "aboutDe": "Bankhäuser der Harfords finanzierten Industrie und Handel der Region. Familiennetzwerke verbanden Geld- mit Reformkreisen. Sie ergänzen Tabak- und Schokoladendynastien um Finanzkapital.",
-        "aboutEn": "Harford banks financed regional industry and trade. Family networks linked money to reform circles. They add financial capital beside tobacco and chocolate dynasties.",
-        "source": "https://en.wikipedia.org/wiki/History_of_Bristol",
-        "sourceLabel": "https://en.wikipedia.org/wiki/History_of_Bristol"
-      }
-    ],
+    "powerful": [],
     "vocab": [
       {
         "de": "der Familienname",
@@ -1230,7 +1463,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 0 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 0 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "edinburgh": {
     "leadDe": "Für Edinburgh nutzen wir eine nationale bzw. nationspezifische Nachnamensreihenfolge — nicht als Stadtzensus — und ergänzen dokumentierte einflussreiche Familien der Stadt.",
@@ -1249,93 +1484,87 @@
       "names": [
         {
           "rank": 1,
-          "name": "Smith"
+          "name": "Smith",
+          "originDe": "Smith ist der englische Berufsname des Schmieds (Old English smið).",
+          "originEn": "Smith is the English occupational name of the smith (Old English smið).",
+          "noteDe": "Wie bei Schmidt erklärt die Unverzichtbarkeit des Schmiedehandwerks die enorme Häufigkeit. In England, den USA und Teilen des Commonwealth steht Smith traditionell an der Spitze. Die Form ist kurz und blieb über Jahrhunderte stabil.",
+          "noteEn": "As with Schmidt, the essential role of smithing explains the huge frequency. In England, the USA and parts of the Commonwealth Smith traditionally leads the rankings. The short form stayed stable for centuries."
         },
         {
           "rank": 2,
-          "name": "Brown"
+          "name": "Brown",
+          "originDe": "Brown bezieht sich meist auf Haar- oder Hautfarbe (mittelenglisch broun) als Beiname.",
+          "originEn": "Brown usually refers to hair or complexion colour (Middle English broun) as a byname.",
+          "noteDe": "Farbbeinamen entstanden früh und unabhängig in vielen Orten. Brown ist in England, Schottland und den USA sehr häufig. Die Herkunft ist sprachlich klar, aber die konkrete Person jedes Trägers bleibt lokal.",
+          "noteEn": "Colour bynames arose early and independently in many places. Brown is very common in England, Scotland and the USA. The linguistic origin is clear, but each bearer’s concrete ancestor is local."
         },
         {
           "rank": 3,
-          "name": "Wilson"
+          "name": "Wilson",
+          "originDe": "Wilson bedeutet „Sohn des Will/William“.",
+          "originEn": "Wilson means “son of Will/William”.",
+          "noteDe": "Kurzformen von William erzeugten viele Patronymika. Wilson ist in England, Schottland und den USA sehr häufig. Die Bildung ist klar patronymisch.",
+          "noteEn": "Short forms of William produced many patronymics. Wilson is very common in England, Scotland and the USA. The formation is clearly patronymic."
         },
         {
           "rank": 4,
-          "name": "Robertson"
+          "name": "Robertson",
+          "originDe": "Robertson bedeutet „Sohn des Robert“ und ist in Schottland besonders typisch.",
+          "originEn": "Robertson means “son of Robert” and is especially typical in Scotland.",
+          "noteDe": "Schottische Clan- und Patronymtraditionen festigten solche Formen. Robertson erscheint regelmäßig in schottischen Häufigkeitslisten. Die Bildung ist klar patronymisch.",
+          "noteEn": "Scottish clan and patronymic traditions fixed such forms. Robertson appears regularly on Scottish frequency lists. The formation is clearly patronymic."
         },
         {
           "rank": 5,
-          "name": "Thomson"
+          "name": "Thomson",
+          "originDe": "Thomson (auch Thompson) heißt „Sohn des Thom/Thomas“; die Schreibung ohne p ist in Schottland üblich.",
+          "originEn": "Thomson (also Thompson) means “son of Thom/Thomas”; the spelling without p is common in Scotland.",
+          "noteDe": "In schottischen Listen zählt Thomson zu den Leitnamen. Die Variante Thompson dominiert eher in England/USA. Beide teilen dieselbe Patronymwurzel.",
+          "noteEn": "On Scottish lists Thomson ranks among leading names. The Thompson variant dominates more in England/USA. Both share the same patronymic root."
         },
         {
           "rank": 6,
-          "name": "Campbell"
+          "name": "Campbell",
+          "originDe": "Campbell ist ein schottischer Clan-Name; gälisch oft als cam beul „schiefer Mund“ gedeutet — die Etymologie wird so traditionell erklärt.",
+          "originEn": "Campbell is a Scottish clan name; Gaelic is traditionally explained as cam beul “crooked mouth” — that etymology is the conventional account.",
+          "noteDe": "Als Clanname wurde Campbell in den Highlands und Lowlands erblich und häufig. In schottischen Nachnamenslisten steht er weit vorn. Die Clanbindung erklärt die regionale Konzentration.",
+          "noteEn": "As a clan name Campbell became hereditary and common in Highlands and Lowlands. On Scottish surname lists it ranks high. The clan tie explains the regional concentration."
         },
         {
           "rank": 7,
-          "name": "Stewart"
+          "name": "Stewart",
+          "originDe": "Stewart (auch Stuart) kommt vom Amt des Steward/Hofverwalters und wurde Dynastie- und Familienname.",
+          "originEn": "Stewart (also Stuart) comes from the office of steward and became a dynasty and family name.",
+          "noteDe": "Das Amt wurde erblich und namensgebend für ein Königshaus. In Schottland bleibt Stewart ein häufiger Nachname. Die Schreibvariante Stuart ist historisch eng verwandt.",
+          "noteEn": "The office became hereditary and named a royal house. In Scotland Stewart remains a common surname. The Stuart spelling is historically closely related."
         },
         {
           "rank": 8,
-          "name": "Anderson"
+          "name": "Anderson",
+          "originDe": "Anderson bedeutet „Sohn des Andrew“ und ist in Schottland sehr häufig.",
+          "originEn": "Anderson means “son of Andrew” and is very common in Scotland.",
+          "noteDe": "Andrew/Andreas war als Heiliger Schottlands besonders präsent. Das Patronym wurde zu einem Leitnamen. In schottischen Top-Listen erscheint Anderson regelmäßig.",
+          "noteEn": "Andrew was especially present as Scotland’s patron saint. The patronymic became a leading surname. On Scottish top lists Anderson appears regularly."
         },
         {
           "rank": 9,
-          "name": "Scott"
+          "name": "Scott",
+          "originDe": "Scott bezeichnete ursprünglich einen Schotten bzw. jemanden aus Schottland (Ethnonym als Beiname).",
+          "originEn": "Scott originally denoted a Scot or someone from Scotland (ethnonym as byname).",
+          "noteDe": "Ethnische Beinamen wurden zu erblichen Familiennamen. Scott ist in Schottland und Nordengland häufig. Die Bedeutung „der Schotte“ ist die übliche Erklärung.",
+          "noteEn": "Ethnic bynames became hereditary surnames. Scott is common in Scotland and northern England. The sense “the Scot” is the usual explanation."
         },
         {
           "rank": 10,
-          "name": "Murray"
+          "name": "Murray",
+          "originDe": "Murray geht auf den Orts-/Regionnamen Moray in Schottland zurück (habitativ/clanbezogen).",
+          "originEn": "Murray goes back to the place/region name Moray in Scotland (habitational/clan-related).",
+          "noteDe": "Als Territorial- und Clanname verbreitete sich Murray über Schottland. In nationalen schottischen Listen bleibt er präsent. Die Ortsbindung ist die Standarddeutung.",
+          "noteEn": "As a territorial and clan name Murray spread across Scotland. On national Scottish lists it remains present. The place link is the standard reading."
         }
       ]
     },
-    "powerful": [
-      {
-        "name": "Familie Dundas",
-        "originDe": "Dundas war eine mächtige schottische Juristen- und Politikerfamilie mit Edinburgh-Zentrum.",
-        "originEn": "Dundas was a powerful Scottish legal and political family centred on Edinburgh.",
-        "aboutDe": "Henry Dundas beeinflusste britische Regierungspolitik von Edinburgh/London aus. Familienämter und Landbesitz sicherten Einfluss in der Hauptstadt Schottlands. Sie verkörpern vormoderne Verwaltungsaristokratie.",
-        "aboutEn": "Henry Dundas shaped British government policy from Edinburgh/London. Family offices and land secured influence in Scotland’s capital. They embody pre-modern administrative aristocracy.",
-        "source": "https://en.wikipedia.org/wiki/Henry_Dundas,_1st_Viscount_Melville",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Henry_Dundas,_1st_Viscount_Melville"
-      },
-      {
-        "name": "Familie Scott / Buccleuch",
-        "originDe": "Die Dukes of Buccleuch / Scott halten riesigen Landbesitz und Edinburgh-Bezüge.",
-        "originEn": "The Dukes of Buccleuch / Scott hold vast land and Edinburgh ties.",
-        "aboutDe": "Adelsvermögen der Scotts zählt zu den größten in Großbritannien. Politische und höfische Netzwerke liefen über Edinburgh. Sie sind aristokratische Macht neben dem New Town-Bürgertum.",
-        "aboutEn": "Scott noble wealth ranks among the largest in Britain. Political and court networks ran through Edinburgh. They are aristocratic power beside New Town burghers.",
-        "source": "https://en.wikipedia.org/wiki/Duke_of_Buccleuch",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Duke_of_Buccleuch"
-      },
-      {
-        "name": "Familie Haig",
-        "originDe": "Haig ist eine schottische Whisky- und Unternehmerfamilie mit Edinburgh-Präsenz.",
-        "originEn": "Haig is a Scottish whisky and entrepreneurial family with Edinburgh presence.",
-        "aboutDe": "Destilleriekapital und Markenexport schufen Vermögen. Familienmitglieder bewegten sich in Militär- und Wirtschaftseliten. Der Name verbindet Spirituosenreichtum mit der Hauptstadt.",
-        "aboutEn": "Distillery capital and brand exports created wealth. Family members moved in military and business elites. The name links spirits wealth to the capital.",
-        "source": "https://en.wikipedia.org/wiki/Haig_(whisky)",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Haig_(whisky)"
-      },
-      {
-        "name": "Bank of Scotland / Bankiersfamilien",
-        "originDe": "Edinburghs Bankiersfamilien bauten den schottischen Finanzplatz auf.",
-        "originEn": "Edinburgh banking families built Scotland’s financial centre.",
-        "aboutDe": "Institute wie Bank of Scotland und spätere Häuser hielten Kreditmacht in der New Town. Familienpartner finanzierten Empire- und Landwirtschaftsprojekte. Finanzvermögen ist Kern von Edinburghs Elite.",
-        "aboutEn": "Institutions such as Bank of Scotland and later houses held credit power in the New Town. Family partners financed Empire and agricultural projects. Financial wealth is core to Edinburgh’s elite.",
-        "source": "https://en.wikipedia.org/wiki/Bank_of_Scotland",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Bank_of_Scotland"
-      },
-      {
-        "name": "Familie Stevenson (engineering/lighthouses)",
-        "originDe": "Stevenson war eine Dynastie von Leuchtturm-Ingenieuren mit Edinburgh-Sitz.",
-        "originEn": "Stevenson was a dynasty of lighthouse engineers based in Edinburgh.",
-        "aboutDe": "Mehrere Generationen bauten Schottlands Küstenbefeuerung auf. Technisches Familienkapital verband Behörde und Unternehmertum. Literarisch berühmt durch Robert Louis Stevenson, wirtschaftlich durch Ingenieursaufträge.",
-        "aboutEn": "Several generations built Scotland’s coastal lighting. Technical family capital linked official boards and enterprise. Literarily famous via Robert Louis Stevenson, economically via engineering contracts.",
-        "source": "https://en.wikipedia.org/wiki/Stevenson_family",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Stevenson_family"
-      }
-    ],
+    "powerful": [],
     "vocab": [
       {
         "de": "der Familienname",
@@ -1353,7 +1582,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 0 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 0 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "glasgow": {
     "leadDe": "Für Glasgow nutzen wir eine nationale bzw. nationspezifische Nachnamensreihenfolge — nicht als Stadtzensus — und ergänzen dokumentierte einflussreiche Familien der Stadt.",
@@ -1372,93 +1603,87 @@
       "names": [
         {
           "rank": 1,
-          "name": "Smith"
+          "name": "Smith",
+          "originDe": "Smith ist der englische Berufsname des Schmieds (Old English smið).",
+          "originEn": "Smith is the English occupational name of the smith (Old English smið).",
+          "noteDe": "Wie bei Schmidt erklärt die Unverzichtbarkeit des Schmiedehandwerks die enorme Häufigkeit. In England, den USA und Teilen des Commonwealth steht Smith traditionell an der Spitze. Die Form ist kurz und blieb über Jahrhunderte stabil.",
+          "noteEn": "As with Schmidt, the essential role of smithing explains the huge frequency. In England, the USA and parts of the Commonwealth Smith traditionally leads the rankings. The short form stayed stable for centuries."
         },
         {
           "rank": 2,
-          "name": "Brown"
+          "name": "Brown",
+          "originDe": "Brown bezieht sich meist auf Haar- oder Hautfarbe (mittelenglisch broun) als Beiname.",
+          "originEn": "Brown usually refers to hair or complexion colour (Middle English broun) as a byname.",
+          "noteDe": "Farbbeinamen entstanden früh und unabhängig in vielen Orten. Brown ist in England, Schottland und den USA sehr häufig. Die Herkunft ist sprachlich klar, aber die konkrete Person jedes Trägers bleibt lokal.",
+          "noteEn": "Colour bynames arose early and independently in many places. Brown is very common in England, Scotland and the USA. The linguistic origin is clear, but each bearer’s concrete ancestor is local."
         },
         {
           "rank": 3,
-          "name": "Wilson"
+          "name": "Wilson",
+          "originDe": "Wilson bedeutet „Sohn des Will/William“.",
+          "originEn": "Wilson means “son of Will/William”.",
+          "noteDe": "Kurzformen von William erzeugten viele Patronymika. Wilson ist in England, Schottland und den USA sehr häufig. Die Bildung ist klar patronymisch.",
+          "noteEn": "Short forms of William produced many patronymics. Wilson is very common in England, Scotland and the USA. The formation is clearly patronymic."
         },
         {
           "rank": 4,
-          "name": "Robertson"
+          "name": "Robertson",
+          "originDe": "Robertson bedeutet „Sohn des Robert“ und ist in Schottland besonders typisch.",
+          "originEn": "Robertson means “son of Robert” and is especially typical in Scotland.",
+          "noteDe": "Schottische Clan- und Patronymtraditionen festigten solche Formen. Robertson erscheint regelmäßig in schottischen Häufigkeitslisten. Die Bildung ist klar patronymisch.",
+          "noteEn": "Scottish clan and patronymic traditions fixed such forms. Robertson appears regularly on Scottish frequency lists. The formation is clearly patronymic."
         },
         {
           "rank": 5,
-          "name": "Thomson"
+          "name": "Thomson",
+          "originDe": "Thomson (auch Thompson) heißt „Sohn des Thom/Thomas“; die Schreibung ohne p ist in Schottland üblich.",
+          "originEn": "Thomson (also Thompson) means “son of Thom/Thomas”; the spelling without p is common in Scotland.",
+          "noteDe": "In schottischen Listen zählt Thomson zu den Leitnamen. Die Variante Thompson dominiert eher in England/USA. Beide teilen dieselbe Patronymwurzel.",
+          "noteEn": "On Scottish lists Thomson ranks among leading names. The Thompson variant dominates more in England/USA. Both share the same patronymic root."
         },
         {
           "rank": 6,
-          "name": "Campbell"
+          "name": "Campbell",
+          "originDe": "Campbell ist ein schottischer Clan-Name; gälisch oft als cam beul „schiefer Mund“ gedeutet — die Etymologie wird so traditionell erklärt.",
+          "originEn": "Campbell is a Scottish clan name; Gaelic is traditionally explained as cam beul “crooked mouth” — that etymology is the conventional account.",
+          "noteDe": "Als Clanname wurde Campbell in den Highlands und Lowlands erblich und häufig. In schottischen Nachnamenslisten steht er weit vorn. Die Clanbindung erklärt die regionale Konzentration.",
+          "noteEn": "As a clan name Campbell became hereditary and common in Highlands and Lowlands. On Scottish surname lists it ranks high. The clan tie explains the regional concentration."
         },
         {
           "rank": 7,
-          "name": "Stewart"
+          "name": "Stewart",
+          "originDe": "Stewart (auch Stuart) kommt vom Amt des Steward/Hofverwalters und wurde Dynastie- und Familienname.",
+          "originEn": "Stewart (also Stuart) comes from the office of steward and became a dynasty and family name.",
+          "noteDe": "Das Amt wurde erblich und namensgebend für ein Königshaus. In Schottland bleibt Stewart ein häufiger Nachname. Die Schreibvariante Stuart ist historisch eng verwandt.",
+          "noteEn": "The office became hereditary and named a royal house. In Scotland Stewart remains a common surname. The Stuart spelling is historically closely related."
         },
         {
           "rank": 8,
-          "name": "Anderson"
+          "name": "Anderson",
+          "originDe": "Anderson bedeutet „Sohn des Andrew“ und ist in Schottland sehr häufig.",
+          "originEn": "Anderson means “son of Andrew” and is very common in Scotland.",
+          "noteDe": "Andrew/Andreas war als Heiliger Schottlands besonders präsent. Das Patronym wurde zu einem Leitnamen. In schottischen Top-Listen erscheint Anderson regelmäßig.",
+          "noteEn": "Andrew was especially present as Scotland’s patron saint. The patronymic became a leading surname. On Scottish top lists Anderson appears regularly."
         },
         {
           "rank": 9,
-          "name": "Scott"
+          "name": "Scott",
+          "originDe": "Scott bezeichnete ursprünglich einen Schotten bzw. jemanden aus Schottland (Ethnonym als Beiname).",
+          "originEn": "Scott originally denoted a Scot or someone from Scotland (ethnonym as byname).",
+          "noteDe": "Ethnische Beinamen wurden zu erblichen Familiennamen. Scott ist in Schottland und Nordengland häufig. Die Bedeutung „der Schotte“ ist die übliche Erklärung.",
+          "noteEn": "Ethnic bynames became hereditary surnames. Scott is common in Scotland and northern England. The sense “the Scot” is the usual explanation."
         },
         {
           "rank": 10,
-          "name": "Murray"
+          "name": "Murray",
+          "originDe": "Murray geht auf den Orts-/Regionnamen Moray in Schottland zurück (habitativ/clanbezogen).",
+          "originEn": "Murray goes back to the place/region name Moray in Scotland (habitational/clan-related).",
+          "noteDe": "Als Territorial- und Clanname verbreitete sich Murray über Schottland. In nationalen schottischen Listen bleibt er präsent. Die Ortsbindung ist die Standarddeutung.",
+          "noteEn": "As a territorial and clan name Murray spread across Scotland. On national Scottish lists it remains present. The place link is the standard reading."
         }
       ]
     },
-    "powerful": [
-      {
-        "name": "Familie Lipton",
-        "originDe": "Lipton ist die Tee- und Handelsdynastie mit Glasgow-Wurzeln.",
-        "originEn": "Lipton is the tea and trading dynasty with Glasgow roots.",
-        "aboutDe": "Thomas Lipton begann in Glasgow und baute eine globale Teemarke auf. Einzelhandelsvermögen machte ihn zu einem der bekanntesten schottischen Unternehmer. Der Name verbindet Glasgow mit Markenexport.",
-        "aboutEn": "Thomas Lipton began in Glasgow and built a global tea brand. Retail wealth made him one of Scotland’s best-known entrepreneurs. The name links Glasgow to brand exports.",
-        "source": "https://en.wikipedia.org/wiki/Thomas_Lipton",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Thomas_Lipton"
-      },
-      {
-        "name": "Familie Elder / Fairfield",
-        "originDe": "Elder und verwandte Werftfamilien prägten Glasgows Schiffbau am Clyde.",
-        "originEn": "Elder and related yard families shaped Glasgow shipbuilding on the Clyde.",
-        "aboutDe": "John Elder & Co. und Fairfield lieferten Dampftechnik und Ozeanriesen. Werftvermögen industrialisierte Govan und Clydebank. Sie sind das Rückgrat der Clyde-Industrieelite.",
-        "aboutEn": "John Elder & Co. and Fairfield delivered steam tech and ocean liners. Yard wealth industrialised Govan and Clydebank. They are the backbone of the Clyde industrial elite.",
-        "source": "https://en.wikipedia.org/wiki/John_Elder_(marine_engineer)",
-        "sourceLabel": "https://en.wikipedia.org/wiki/John_Elder_(marine_engineer)"
-      },
-      {
-        "name": "Familie Cunard-Kontext / Clyde shipping",
-        "originDe": "Reederei- und Maschinenbaukapital am Clyde speiste globale Linien.",
-        "originEn": "Shipping and engineering capital on the Clyde fed global lines.",
-        "aboutDe": "Obwohl Cunard in Halifax/Liverpool firmierte, hing der Bau oft an Clyde-Werften und Glasgow-Kapital. Familien und Investoren der Stadt finanzierten Schiffsanteile. Glasgow wurde dadurch zur Schiffbau-Weltstadt.",
-        "aboutEn": "Though Cunard was based in Halifax/Liverpool, building often hung on Clyde yards and Glasgow capital. City families and investors funded ship shares. Glasgow thus became a world shipbuilding city.",
-        "source": "https://en.wikipedia.org/wiki/History_of_the_Clyde",
-        "sourceLabel": "https://en.wikipedia.org/wiki/History_of_the_Clyde"
-      },
-      {
-        "name": "Familie Templeton",
-        "originDe": "Templeton war eine Glasgow Teppich- und Industriellenfamilie.",
-        "originEn": "Templeton was a Glasgow carpet and industrial family.",
-        "aboutDe": "James Templeton & Co. exportierte Teppiche weltweit von Glasgow aus. Fabrikarchitektur an der Green hinterließ sichtbares Vermögen. Die Familie gehört zur Textilindustrie-Elite der Stadt.",
-        "aboutEn": "James Templeton & Co. exported carpets worldwide from Glasgow. Factory architecture on the Green left visible wealth. The family belongs to the city’s textile-industry elite.",
-        "source": "https://en.wikipedia.org/wiki/James_Templeton_%26_Co",
-        "sourceLabel": "https://en.wikipedia.org/wiki/James_Templeton_%26_Co"
-      },
-      {
-        "name": "Tobacco Lords",
-        "originDe": "Die Tobacco Lords waren Glasgows Kaufmannsoligarchie des 18. Jahrhunderts.",
-        "originEn": "The Tobacco Lords were Glasgow’s 18th-century merchant oligarchy.",
-        "aboutDe": "Familien wie Glassford und Buchanan verdienten am Atlantikhandel mit Tabak. Ihr Kapital baute das Merchant City-Viertel. Sie sind das klassische Symbol Glasgowschen Handelsreichtums — einschließlich der Verflechtung mit Sklaverei.",
-        "aboutEn": "Families such as Glassford and Buchanan made money in Atlantic tobacco trade. Their capital built the Merchant City district. They are the classic symbol of Glasgow trading wealth — including entanglement with slavery.",
-        "source": "https://en.wikipedia.org/wiki/Tobacco_Lords",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Tobacco_Lords"
-      }
-    ],
+    "powerful": [],
     "vocab": [
       {
         "de": "der Familienname",
@@ -1476,7 +1701,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 0 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 0 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "cardiff": {
     "leadDe": "Für Cardiff nutzen wir eine nationale bzw. nationspezifische Nachnamensreihenfolge — nicht als Stadtzensus — und ergänzen dokumentierte einflussreiche Familien der Stadt.",
@@ -1495,93 +1722,87 @@
       "names": [
         {
           "rank": 1,
-          "name": "Jones"
+          "name": "Jones",
+          "originDe": "Jones ist die walisisch-englische Patronymform zu John (walisisch Ieuan/Siôn → Jones).",
+          "originEn": "Jones is the Welsh–English patronymic from John (Welsh Ieuan/Siôn → Jones).",
+          "noteDe": "In Wales wurde der väterliche Rufname oft zum festen Familiennamen. Deshalb dominiert Jones in walesbezogenen Listen besonders stark. Auch in England und den USA ist der Name häufig.",
+          "noteEn": "In Wales the father’s given name often became a fixed surname. That is why Jones dominates Wales-weighted lists especially strongly. It is also common in England and the USA."
         },
         {
           "rank": 2,
-          "name": "Williams"
+          "name": "Williams",
+          "originDe": "Williams bedeutet „Sohn des William“ (patroyymisch).",
+          "originEn": "Williams means “son of William” (patronymic).",
+          "noteDe": "William war nach der normannischen Eroberung ein Leitname. Der Nachname wurde besonders in Wales und England häufig. In US-Zensusdaten bleibt Williams weit vorn.",
+          "noteEn": "William became a leading given name after the Norman Conquest. The surname grew especially common in Wales and England. In US Census data Williams remains near the top."
         },
         {
           "rank": 3,
-          "name": "Davies"
+          "name": "Davies",
+          "originDe": "Davies ist eine walisisch-englische Patronymvariante zu David (ähnlich Davis).",
+          "originEn": "Davies is a Welsh–English patronymic variant of David (similar to Davis).",
+          "noteDe": "Die Schreibung mit -ies ist in Wales besonders typisch. Häufigkeit folgt der Beliebtheit des Vornamens David. In walesbezogenen Ranglisten steht Davies weit vorn.",
+          "noteEn": "The -ies spelling is especially typical in Wales. Frequency follows the popularity of the given name David. On Wales-weighted rankings Davies stands near the top."
         },
         {
           "rank": 4,
-          "name": "Evans"
+          "name": "Evans",
+          "originDe": "Evans ist walisisch patronymisch zu Ifan/Evan (entspricht John/Johannes-Formen).",
+          "originEn": "Evans is a Welsh patronymic from Ifan/Evan (related to John forms).",
+          "noteDe": "In Wales wurden Patronymika früh zu festen Familiennamen. Evans gehört dort zu den Leitnamen. Auch in England und den USA ist der Name geläufig.",
+          "noteEn": "In Wales patronymics became fixed surnames early. Evans is one of the leading names there. It is also familiar in England and the USA."
         },
         {
           "rank": 5,
-          "name": "Thomas"
+          "name": "Thomas",
+          "originDe": "Thomas ist sowohl Vorname als auch erblich gewordener Nachname biblischen Ursprungs (Aramäisch „Zwilling“).",
+          "originEn": "Thomas is both a given name and a hereditary surname of biblical origin (Aramaic “twin”).",
+          "noteDe": "Als Nachname kann er patronymisch („Sohn des Thomas“) oder aus dem Rufnamen erstarrt sein. In Wales und England ist er besonders häufig. Die religiöse Popularität des Apostelnamens trug zur Verbreitung bei.",
+          "noteEn": "As a surname it can be patronymic (“son of Thomas”) or frozen from the given name. It is especially common in Wales and England. The religious popularity of the apostle’s name aided its spread."
         },
         {
           "rank": 6,
-          "name": "Roberts"
+          "name": "Roberts",
+          "originDe": "Roberts ist patronymisch: „Sohn des Robert“.",
+          "originEn": "Roberts is patronymic: “son of Robert”.",
+          "noteDe": "Robert war ein verbreiteter germanisch-normannischer Vorname. In Wales erscheint Roberts besonders oft. Die Bildung entspricht anderen -s-Patronymika des Raums.",
+          "noteEn": "Robert was a common Germanic–Norman given name. In Wales Roberts appears especially often. The formation matches other -s patronymics of the area."
         },
         {
           "rank": 7,
-          "name": "Lewis"
+          "name": "Lewis",
+          "originDe": "Lewis kann auf den Vornamen Louis/Lewis zurückgehen oder anglisierte Formen walisischer Namen darstellen.",
+          "originEn": "Lewis may derive from the given name Louis/Lewis or from anglicised Welsh name forms.",
+          "noteDe": "In Wales ist Lewis ein häufiger erblicher Nachname. Die genaue Einzelherkunft kann je Linie differieren. Er zählt zu den typischen Top-Namen walesbezogener Listen.",
+          "noteEn": "In Wales Lewis is a frequent hereditary surname. Exact individual origins can differ by lineage. It ranks among typical top names on Wales-weighted lists."
         },
         {
           "rank": 8,
-          "name": "Hughes"
+          "name": "Hughes",
+          "originDe": "Hughes ist patronymisch zu Hugh (walisisch oft Huw).",
+          "originEn": "Hughes is a patronymic from Hugh (Welsh often Huw).",
+          "noteDe": "Hugh/Huw war ein geläufiger Vorname; daraus wurde der Familienname Hughes. In Wales gehört er zu den häufigsten Namen. Die -es/-s-Endung markiert die Patronymbildung.",
+          "noteEn": "Hugh/Huw was a common given name; from it came the surname Hughes. In Wales it ranks among the most frequent names. The -es/-s ending marks the patronymic formation."
         },
         {
           "rank": 9,
-          "name": "Morgan"
+          "name": "Morgan",
+          "originDe": "Morgan ist ein walisisch-bretonischer Personenname unsicherer genauer Etymologie, früh als Nachname erblich geworden.",
+          "originEn": "Morgan is a Welsh–Breton personal name of uncertain exact etymology that became hereditary early.",
+          "noteDe": "In Wales ist Morgan ein klassischer Leitname. Ob die Wurzel „Meer“ oder andere Elemente meint, bleibt diskutiert. Die Häufigkeit in walesbezogenen Listen ist unbestritten.",
+          "noteEn": "In Wales Morgan is a classic leading surname. Whether the root means “sea” or other elements remains debated. Its frequency on Wales-weighted lists is undisputed."
         },
         {
           "rank": 10,
-          "name": "Smith"
+          "name": "Smith",
+          "originDe": "Smith ist der englische Berufsname des Schmieds (Old English smið).",
+          "originEn": "Smith is the English occupational name of the smith (Old English smið).",
+          "noteDe": "Wie bei Schmidt erklärt die Unverzichtbarkeit des Schmiedehandwerks die enorme Häufigkeit. In England, den USA und Teilen des Commonwealth steht Smith traditionell an der Spitze. Die Form ist kurz und blieb über Jahrhunderte stabil.",
+          "noteEn": "As with Schmidt, the essential role of smithing explains the huge frequency. In England, the USA and parts of the Commonwealth Smith traditionally leads the rankings. The short form stayed stable for centuries."
         }
       ]
     },
-    "powerful": [
-      {
-        "name": "Familie Bute / Marquesses of Bute",
-        "originDe": "Die Marquesses of Bute entwickelten Cardiff Docks und hielten riesigen Landbesitz.",
-        "originEn": "The Marquesses of Bute developed Cardiff Docks and held vast land.",
-        "aboutDe": "John Crichton-Stuart, 2nd Marquess of Bute, machte Cardiff zum Kohlehafen. Familienvermögen aus Dockgebühren und Land formte die Stadt. Bute ist das zentrale Macht-Symbol von Cardiff.",
-        "aboutEn": "John Crichton-Stuart, 2nd Marquess of Bute, made Cardiff a coal port. Family wealth from dock dues and land shaped the city. Bute is Cardiff’s central power symbol.",
-        "source": "https://en.wikipedia.org/wiki/John_Crichton-Stuart,_2nd_Marquess_of_Bute",
-        "sourceLabel": "https://en.wikipedia.org/wiki/John_Crichton-Stuart,_2nd_Marquess_of_Bute"
-      },
-      {
-        "name": "Kohle-Unternehmer der South Wales Valleys",
-        "originDe": "Kohlenbarone der Täler banden ihr Vermögen an Cardiff als Exportstadt.",
-        "originEn": "Coal barons of the valleys tied their wealth to Cardiff as export city.",
-        "aboutDe": "Familien der Rhondda- und anderen Reviere verschifften Kohle über Cardiff. Dock- und Bahnkapital verdichtete sich in der Stadt. Sie erklären Cardiffs rapides 19.-Jahrhundert-Wachstum.",
-        "aboutEn": "Families of the Rhondda and other coalfields shipped coal via Cardiff. Dock and rail capital concentrated in the city. They explain Cardiff’s rapid 19th-century growth.",
-        "source": "https://en.wikipedia.org/wiki/History_of_Cardiff",
-        "sourceLabel": "https://en.wikipedia.org/wiki/History_of_Cardiff"
-      },
-      {
-        "name": "Familie Cory",
-        "originDe": "Cory war eine bedeutende Kohle- und Schifffahrtsfamilie in Cardiff.",
-        "originEn": "Cory was a major coal and shipping family in Cardiff.",
-        "aboutDe": "Cory Brothers exportierten Kohle und betrieben Schiffe von Cardiff aus. Familienvermögen prägte die Dockwirtschaft. Sie gehören zu den dokumentierten Unternehmerdynastien der Stadt.",
-        "aboutEn": "Cory Brothers exported coal and ran ships from Cardiff. Family wealth shaped the dock economy. They belong to the city’s documented entrepreneurial dynasties.",
-        "source": "https://en.wikipedia.org/wiki/Cory_Brothers",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Cory_Brothers"
-      },
-      {
-        "name": "Familie Morel",
-        "originDe": "Morel war eine Cardiff Reederfamilie.",
-        "originEn": "Morel was a Cardiff shipowning family.",
-        "aboutDe": "Reedereiunternehmen der Morels hingen am Kohleexport. Schiffsanteile und Chartering schufen Hafenvermögen. Sie ergänzen Bute um bürgerliches Schiffskapital.",
-        "aboutEn": "Morel shipping firms hung on coal exports. Ship shares and chartering created harbour wealth. They add bourgeois shipping capital beside Bute.",
-        "source": "https://en.wikipedia.org/wiki/History_of_Cardiff",
-        "sourceLabel": "https://en.wikipedia.org/wiki/History_of_Cardiff"
-      },
-      {
-        "name": "National Assembly / politische Eliten",
-        "originDe": "Seit der Devolution ist Cardiff Sitz walischer politischer Macht.",
-        "originEn": "Since devolution Cardiff has been the seat of Welsh political power.",
-        "aboutDe": "Senedd und Regierung ziehen Institutioneneliten in die Hauptstadt. Politische Familiennetzwerke ergänzen die alten Dockdynastien. Moderne Macht in Cardiff ist stark institutionell.",
-        "aboutEn": "Senedd and government draw institutional elites to the capital. Political family networks complement the old dock dynasties. Modern power in Cardiff is strongly institutional.",
-        "source": "https://en.wikipedia.org/wiki/Senedd",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Senedd"
-      }
-    ],
+    "powerful": [],
     "vocab": [
       {
         "de": "der Familienname",
@@ -1599,7 +1820,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 0 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 0 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "belfast": {
     "leadDe": "Für Belfast nutzen wir eine nationale bzw. nationspezifische Nachnamensreihenfolge — nicht als Stadtzensus — und ergänzen dokumentierte einflussreiche Familien der Stadt.",
@@ -1618,93 +1841,87 @@
       "names": [
         {
           "rank": 1,
-          "name": "Murphy"
+          "name": "Murphy",
+          "originDe": "Murphy ist die anglisierte Form irischer Namen wie Ó Murchadha („Nachkomme des Murchadh“).",
+          "originEn": "Murphy is the anglicised form of Irish names such as Ó Murchadha (“descendant of Murchadh”).",
+          "noteDe": "In Irland und Nordirland gehört Murphy zu den häufigsten Nachnamen. Die irische Patronym-/Clantradition erklärt die Dichte. Die englische Schreibform setzte sich in Amtslisten durch.",
+          "noteEn": "In Ireland and Northern Ireland Murphy ranks among the most common surnames. Irish patronymic/clan tradition explains the density. The English spelling prevailed in official lists."
         },
         {
           "rank": 2,
-          "name": "Kelly"
+          "name": "Kelly",
+          "originDe": "Kelly anglisiert mehrere irische Namen, vor allem Ó Ceallaigh („Nachkomme des Ceallach“).",
+          "originEn": "Kelly anglicises several Irish names, especially Ó Ceallaigh (“descendant of Ceallach”).",
+          "noteDe": "Der Name ist in Irland und Nordirland sehr häufig. Mehrere ursprungsverschiedene irische Formen können hinter Kelly stehen. In nordirischen Ranglisten erscheint er typischerweise weit vorn.",
+          "noteEn": "The name is very common in Ireland and Northern Ireland. Several originally distinct Irish forms can stand behind Kelly. On Northern Ireland rankings it typically appears near the top."
         },
         {
           "rank": 3,
-          "name": "Jones"
+          "name": "Jones",
+          "originDe": "Jones ist die walisisch-englische Patronymform zu John (walisisch Ieuan/Siôn → Jones).",
+          "originEn": "Jones is the Welsh–English patronymic from John (Welsh Ieuan/Siôn → Jones).",
+          "noteDe": "In Wales wurde der väterliche Rufname oft zum festen Familiennamen. Deshalb dominiert Jones in walesbezogenen Listen besonders stark. Auch in England und den USA ist der Name häufig.",
+          "noteEn": "In Wales the father’s given name often became a fixed surname. That is why Jones dominates Wales-weighted lists especially strongly. It is also common in England and the USA."
         },
         {
           "rank": 4,
-          "name": "Smith"
+          "name": "Smith",
+          "originDe": "Smith ist der englische Berufsname des Schmieds (Old English smið).",
+          "originEn": "Smith is the English occupational name of the smith (Old English smið).",
+          "noteDe": "Wie bei Schmidt erklärt die Unverzichtbarkeit des Schmiedehandwerks die enorme Häufigkeit. In England, den USA und Teilen des Commonwealth steht Smith traditionell an der Spitze. Die Form ist kurz und blieb über Jahrhunderte stabil.",
+          "noteEn": "As with Schmidt, the essential role of smithing explains the huge frequency. In England, the USA and parts of the Commonwealth Smith traditionally leads the rankings. The short form stayed stable for centuries."
         },
         {
           "rank": 5,
-          "name": "Johnston"
+          "name": "Johnston",
+          "originDe": "Johnston ist oft habitativ („John’s town“) oder eine schottisch-nordirische Variante zu Johnson.",
+          "originEn": "Johnston is often habitational (“John’s town”) or a Scottish–Ulster variant of Johnson.",
+          "noteDe": "In Ulster und Südwestschottland ist Johnston besonders geläufig. Die genaue Linie kann Orts- oder Patronymursprung haben. In nordirischen Listen zählt er zu den häufigen britisch-schottischen Namen.",
+          "noteEn": "In Ulster and southwest Scotland Johnston is especially familiar. A given line may be place- or patronymic in origin. On Northern Ireland lists it ranks among common British–Scottish names."
         },
         {
           "rank": 6,
-          "name": "Williams"
+          "name": "Williams",
+          "originDe": "Williams bedeutet „Sohn des William“ (patroyymisch).",
+          "originEn": "Williams means “son of William” (patronymic).",
+          "noteDe": "William war nach der normannischen Eroberung ein Leitname. Der Nachname wurde besonders in Wales und England häufig. In US-Zensusdaten bleibt Williams weit vorn.",
+          "noteEn": "William became a leading given name after the Norman Conquest. The surname grew especially common in Wales and England. In US Census data Williams remains near the top."
         },
         {
           "rank": 7,
-          "name": "Brown"
+          "name": "Brown",
+          "originDe": "Brown bezieht sich meist auf Haar- oder Hautfarbe (mittelenglisch broun) als Beiname.",
+          "originEn": "Brown usually refers to hair or complexion colour (Middle English broun) as a byname.",
+          "noteDe": "Farbbeinamen entstanden früh und unabhängig in vielen Orten. Brown ist in England, Schottland und den USA sehr häufig. Die Herkunft ist sprachlich klar, aber die konkrete Person jedes Trägers bleibt lokal.",
+          "noteEn": "Colour bynames arose early and independently in many places. Brown is very common in England, Scotland and the USA. The linguistic origin is clear, but each bearer’s concrete ancestor is local."
         },
         {
           "rank": 8,
-          "name": "Doherty"
+          "name": "Doherty",
+          "originDe": "Doherty anglisiert Ó Dochartaigh, einen irischen Geschlechternamen aus Donegal/Ulster.",
+          "originEn": "Doherty anglicises Ó Dochartaigh, an Irish sept name from Donegal/Ulster.",
+          "noteDe": "Der Name ist in Nordirland deutlich häufiger als in England. Clan- und Septtraditionen erklären die regionale Dichte. Schreibvarianten wie Dougherty kommen vor.",
+          "noteEn": "The name is far more common in Northern Ireland than in England. Clan and sept traditions explain the regional density. Variants such as Dougherty occur."
         },
         {
           "rank": 9,
-          "name": "Stewart"
+          "name": "Stewart",
+          "originDe": "Stewart (auch Stuart) kommt vom Amt des Steward/Hofverwalters und wurde Dynastie- und Familienname.",
+          "originEn": "Stewart (also Stuart) comes from the office of steward and became a dynasty and family name.",
+          "noteDe": "Das Amt wurde erblich und namensgebend für ein Königshaus. In Schottland bleibt Stewart ein häufiger Nachname. Die Schreibvariante Stuart ist historisch eng verwandt.",
+          "noteEn": "The office became hereditary and named a royal house. In Scotland Stewart remains a common surname. The Stuart spelling is historically closely related."
         },
         {
           "rank": 10,
-          "name": "Wilson"
+          "name": "Wilson",
+          "originDe": "Wilson bedeutet „Sohn des Will/William“.",
+          "originEn": "Wilson means “son of Will/William”.",
+          "noteDe": "Kurzformen von William erzeugten viele Patronymika. Wilson ist in England, Schottland und den USA sehr häufig. Die Bildung ist klar patronymisch.",
+          "noteEn": "Short forms of William produced many patronymics. Wilson is very common in England, Scotland and the USA. The formation is clearly patronymic."
         }
       ]
     },
-    "powerful": [
-      {
-        "name": "Familie Harland / Wolff-Kontext",
-        "originDe": "Harland & Wolff machte Belfast zur Großwerftstadt; Gründer und Investoren bildeten die Elite.",
-        "originEn": "Harland & Wolff made Belfast a great shipyard city; founders and investors formed the elite.",
-        "aboutDe": "Edward Harland und Gustav Wilhelm Wolff bauten eine der größten Werften der Welt. Titanic-Ära-Vermögen und Beschäftigung prägten East Belfast. Die Werftdynastie definiert Belfasts Industrieidentität.",
-        "aboutEn": "Edward Harland and Gustav Wilhelm Wolff built one of the world’s largest yards. Titanic-era wealth and jobs shaped East Belfast. The yard dynasty defines Belfast’s industrial identity.",
-        "source": "https://en.wikipedia.org/wiki/Harland_%26_Wolff",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Harland_%26_Wolff"
-      },
-      {
-        "name": "Familie Pirrie",
-        "originDe": "Pirrie (Viscount Pirrie) leitete Harland & Wolff und war Belfast Machtfigur.",
-        "originEn": "Pirrie (Viscount Pirrie) ran Harland & Wolff and was a Belfast power figure.",
-        "aboutDe": "William Pirrie steuerte die Werft in ihrer globalen Hochphase. Politischer und unternehmerischer Einfluss überschnitten sich. Er verkörpert die Verschmelzung von Industrie- und Stadtmacht.",
-        "aboutEn": "William Pirrie steered the yard in its global heyday. Political and business influence overlapped. He embodies the fusion of industrial and civic power.",
-        "source": "https://en.wikipedia.org/wiki/William_Pirrie,_1st_Viscount_Pirrie",
-        "sourceLabel": "https://en.wikipedia.org/wiki/William_Pirrie,_1st_Viscount_Pirrie"
-      },
-      {
-        "name": "Familie Guinness (Ireland links)",
-        "originDe": "Guinness ist die irische Brauereidynastie mit Einfluss auch auf Belfast/Nordirland-Wirtschaftskreise.",
-        "originEn": "Guinness is the Irish brewing dynasty with influence also on Belfast/Northern Ireland business circles.",
-        "aboutDe": "Brauereivermögen machte die Familie zu einer der reichsten Irlands. Politische und philanthropische Netzwerke reichten in den Norden. Der Name steht für atlantisch-irisches Markenkapital.",
-        "aboutEn": "Brewery wealth made the family one of Ireland’s richest. Political and philanthropic networks reached into the North. The name stands for Atlantic-Irish brand capital.",
-        "source": "https://en.wikipedia.org/wiki/Guinness_family",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Guinness_family"
-      },
-      {
-        "name": "Leinen- und Leinenkaufleute",
-        "originDe": "Belfast Leinenhändler schufen vormodernes Exportvermögen.",
-        "originEn": "Belfast linen merchants created pre-modern export wealth.",
-        "aboutDe": "White Linen Hall und Kaufmannsfamilien organisierten den Flachsexport. Ihr Kapital baute georgianische Straßen und Institutionen. Sie sind das bürgerliche Fundament vor der Werftära.",
-        "aboutEn": "White Linen Hall and merchant families organised flax exports. Their capital built Georgian streets and institutions. They are the bourgeois foundation before the yard era.",
-        "source": "https://en.wikipedia.org/wiki/History_of_Belfast",
-        "sourceLabel": "https://en.wikipedia.org/wiki/History_of_Belfast"
-      },
-      {
-        "name": "Familie Brookeborough / unionistische Landelite",
-        "originDe": "Adlige und gentry Familien der unionistischen Elite hielten Land- und politische Macht rund um Belfast.",
-        "originEn": "Noble and gentry families of the unionist elite held land and political power around Belfast.",
-        "aboutDe": "Namen wie Brooke prägten nordirische Politik des 20. Jahrhunderts. Landbesitz und Parteiämter sicherten Einfluss in der Hauptstadt. Sie bilden die politisch-aristokratische Säule Belfasts.",
-        "aboutEn": "Names such as Brooke shaped 20th-century Northern Ireland politics. Land and party offices secured influence in the capital. They form Belfast’s political-aristocratic pillar.",
-        "source": "https://en.wikipedia.org/wiki/Basil_Brooke,_1st_Viscount_Brookeborough",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Basil_Brooke,_1st_Viscount_Brookeborough"
-      }
-    ],
+    "powerful": [],
     "vocab": [
       {
         "de": "der Familienname",
@@ -1722,7 +1939,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 0 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 0 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   }
 };
 })();

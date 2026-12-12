@@ -20,100 +20,130 @@
         {
           "rank": 1,
           "name": "王",
-          "nameEn": "Wang"
+          "nameEn": "Wang",
+          "originDe": "王 bedeutet wörtlich „König“; als Familienname geht er auf alte Adelstitel und mehrfach entstandene Linien zurück.",
+          "originEn": "Wang literally means “king”; as a surname it goes back to ancient noble titles and multiple lineages.",
+          "noteDe": "Mehrere historische Gruppen nahmen den Namen Wang an, daher die enorme Häufigkeit. Der MPS-Bericht 2020 nennt Wang als häufigsten Nachnamen des Festlands. Die Schreibung ist ein Zeichen, die Linien sind aber vielfältig.",
+          "noteEn": "Several historical groups adopted the surname Wang, hence the huge frequency. The 2020 MPS report names Wang as mainland China’s most common surname. The writing is one character, but the lineages are diverse."
         },
         {
           "rank": 2,
           "name": "李",
-          "nameEn": "Li"
+          "nameEn": "Li",
+          "originDe": "李 bezeichnet den Pflaumenbaum; der Familienname ist einer der ältesten und wurde von vielen Klans angenommen.",
+          "originEn": "Li denotes the plum tree; the surname is among the oldest and was adopted by many clans.",
+          "noteDe": "Kaiserliche und lokale Vergaben verstärkten die Verbreitung über Dynastien hinweg. 2020 zählt Li zu den fünf häufigsten Festlandsnamen. Li ist nicht eine einzige Blutlinie, sondern ein Sammelname vieler Stämme.",
+          "noteEn": "Imperial and local grants boosted its spread across dynasties. In 2020 Li ranks among the five most common mainland surnames. Li is not one single bloodline but a collective name of many clans."
         },
         {
           "rank": 3,
           "name": "张",
-          "nameEn": "Zhang"
+          "nameEn": "Zhang",
+          "originDe": "张 (張) hängt etymologisch mit „spannen/ausbreiten“ zusammen und wird traditionell mit Bogenhandwerk und frühen Klannamen verknüpft.",
+          "originEn": "Zhang is etymologically linked to “stretch/draw” and is traditionally tied to bow-craft and early clan names.",
+          "noteDe": "Der Name ist seit der Antike weit gestreut und heute einer der häufigsten. Der MPS-Bericht führt Zhang in den Top-5. Regionale Aussprache variiert, das Schriftzeichen bleibt gleich.",
+          "noteEn": "The name has been widely spread since antiquity and is among the most common today. The MPS report places Zhang in the top 5. Regional pronunciation varies; the character stays the same."
         },
         {
           "rank": 4,
           "name": "刘",
-          "nameEn": "Liu"
+          "nameEn": "Liu",
+          "originDe": "刘 (劉) ist ein alter Familienname; volksetymologische und historische Erklärungen verbinden ihn mit frühen Herrscherhäusern und Ortsnamen.",
+          "originEn": "Liu is an ancient surname; folk and historical explanations link it to early ruling houses and place names.",
+          "noteDe": "Als Han-kaiserlicher Name gewann Liu enorm an Prestige und Häufigkeit. 2020 gehört Liu zu den fünf häufigsten Festlandsnamen. Mehrere Ursprungsstränge werden in der Tradition genannt.",
+          "noteEn": "As a Han imperial name Liu gained enormous prestige and frequency. In 2020 Liu ranks among the five most common mainland surnames. Tradition records several origin strands."
         },
         {
           "rank": 5,
           "name": "陈",
-          "nameEn": "Chen"
+          "nameEn": "Chen",
+          "originDe": "陈 (陳) geht auf einen antiken Staats-/Ortsnamen zurück und wurde zum Klan- und Familiennamen.",
+          "originEn": "Chen goes back to an ancient state/place name and became a clan and family surname.",
+          "noteDe": "Besonders in Südchina ist Chen sehr dicht. Der MPS-Bericht nennt Chen unter den Top-5. Die Zeichenform ist einheitlich, die Stammbäume sind vielfältig.",
+          "noteEn": "Chen is especially dense in southern China. The MPS report names Chen among the top 5. The character form is uniform; the lineages are diverse."
         },
         {
           "rank": 6,
           "name": "杨",
-          "nameEn": "Yang"
+          "nameEn": "Yang",
+          "originDe": "杨 (楊) bezeichnet den Pappel-/Weidenbaum und ist ein alter Baumnamen-Familienname.",
+          "originEn": "Yang denotes the poplar/willow and is an ancient tree-based surname.",
+          "noteDe": "Baumnamen sind in China eine klassische Nachnamensschicht. Yang folgt in weit zitierten 2020er Fortsetzungen der nationalen Rangliste auf den Plätzen 6–10. Die Häufigkeit ist landesweit hoch.",
+          "noteEn": "Tree names are a classic Chinese surname layer. Yang follows in widely cited 2020 continuations of the national ranking on places 6–10. Frequency is high nationwide."
         },
         {
           "rank": 7,
           "name": "黄",
-          "nameEn": "Huang"
+          "nameEn": "Huang",
+          "originDe": "黄 (黃) bedeutet „gelb“ und ist zugleich ein alter Staaten-/Klanname.",
+          "originEn": "Huang means “yellow” and is also an ancient state/clan name.",
+          "noteDe": "Farbe und Herrschaftsname überlagern sich in der Tradition. Huang ist besonders im Süden häufig und erscheint in der nationalen Top-10-Fortsetzung. Es handelt sich um viele Linien unter einem Zeichen.",
+          "noteEn": "Colour and polity names overlap in tradition. Huang is especially common in the south and appears in the national top-10 continuation. Many lineages share one character."
         },
         {
           "rank": 8,
           "name": "赵",
-          "nameEn": "Zhao"
+          "nameEn": "Zhao",
+          "originDe": "赵 (趙) geht auf den antiken Staat Zhao und das Herrscherhaus zurück.",
+          "originEn": "Zhao goes back to the ancient state of Zhao and its ruling house.",
+          "noteDe": "Als dynastisch aufgeladener Name blieb Zhao über Jahrtausende präsent. In modernen nationalen Listen steht Zhao unter den häufigsten zehn. Die politische Frühgeschichte erklärt Prestige und Streuung.",
+          "noteEn": "As a dynastically charged name Zhao remained present for millennia. On modern national lists Zhao ranks among the most frequent ten. Early political history explains prestige and spread."
         },
         {
           "rank": 9,
           "name": "吴",
-          "nameEn": "Wu"
+          "nameEn": "Wu",
+          "originDe": "吴 (吳) bezieht sich auf den antiken Staat/die Region Wu im Unteren Yangtse.",
+          "originEn": "Wu refers to the ancient state/region of Wu on the lower Yangtze.",
+          "noteDe": "Territorialnamen wurden zu großen Klan-Nachnamen. Wu ist in Ost- und Südchina besonders häufig. Nationale Ranglisten führen Wu in den Top-10 der Fortsetzung.",
+          "noteEn": "Territorial names became major clan surnames. Wu is especially common in eastern and southern China. National rankings place Wu in the continued top 10."
         },
         {
           "rank": 10,
           "name": "周",
-          "nameEn": "Zhou"
+          "nameEn": "Zhou",
+          "originDe": "周 geht auf die Zhou-Dynastie und verwandte Orts-/Klannamen zurück.",
+          "originEn": "Zhou goes back to the Zhou dynasty and related place/clan names.",
+          "noteDe": "Dynastische Prestigenamen erzeugten breite Nachnamensadoption. Zhou erscheint in der 2020er nationalen Häufigkeitsfortsetzung unter den ersten zehn. Auch hier gilt: ein Zeichen, viele Linien.",
+          "noteEn": "Dynastic prestige names produced broad surname adoption. Zhou appears in the 2020 national frequency continuation among the first ten. Again: one character, many lineages."
         }
       ]
     },
     "powerful": [
       {
         "name": "爱新觉罗 · Aisin-Gioro",
-        "originDe": "满洲氏族姓，清朝皇族；北京为都城。",
-        "originEn": "Manchu clan name of the Qing imperial house; Beijing was the capital.",
-        "aboutDe": "皇族以紫禁城为权力中心，塑造北京的都城格局。 八旗与宗室俸禄体系构成传统上层。 北京的历史政治象征仍与该家族相连。",
-        "aboutEn": "The imperial clan centred power on the Forbidden City and shaped Beijing’s capital layout. Banner and imperial-clan stipend systems formed the traditional upper tier. Beijing’s historic political symbol remains tied to this house.",
-        "source": "https://en.wikipedia.org/wiki/Aisin-Gioro",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Aisin-Gioro"
+        "originDe": "Aisin-Gioro ist der Clan-Name der Qing-Dynastie; Peking war ihre Hauptstadt.",
+        "originEn": "Aisin-Gioro is the Qing imperial clan surname; Beijing was its capital.",
+        "aboutDe": "Der Kaiserclan zentrierte die Macht auf die Verbotene Stadt und prägte Pekings Hauptstadtgrundriss. Banner- und Clan-Stipendien bildeten die traditionelle Oberschicht. Die historische politische Symbolik Pekings bleibt mit diesem Namen verbunden.",
+        "aboutEn": "The imperial clan centred power on the Forbidden City and shaped Beijing’s capital layout. Banner and imperial-clan stipends formed the traditional upper tier. Beijing’s historical political symbolism remains tied to this name."
       },
       {
-        "name": "同仁堂乐氏 · Yue of Tongrentang",
-        "originDe": "乐氏为北京中药名门，创办同仁堂。",
-        "originEn": "The Yue are a Beijing Chinese-medicine house that founded Tongrentang.",
-        "aboutDe": "乐氏在北京经营同仁堂数百年，服务宫廷与市民。 老字号品牌成为家族持续影响力的载体。 他们是京城最著名的商业世族之一。",
-        "aboutEn": "The Yue ran Tongrentang in Beijing for centuries, serving court and citizens. The time-honoured brand carries the family’s lasting influence. They are among the capital’s most famous commercial lineages.",
-        "source": "https://en.wikipedia.org/wiki/Tongrentang",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Tongrentang"
+        "name": "同仁堂乐氏 · Yue (Tongrentang)",
+        "originDe": "Die Familie Yue ist das Pekinger Tongrentang-Haus der chinesischen Pharmazie.",
+        "originEn": "The Yue are the Beijing Tongrentang Chinese-medicine house.",
+        "aboutDe": "Die Yue führten Tongrentang in Peking über Jahrhunderte. Die alte Marke trägt anhaltenden Einfluss. Sie gehören zu den bekanntesten kommerziellen Linien der Hauptstadt.",
+        "aboutEn": "The Yue ran Tongrentang in Beijing for centuries. The time-honoured brand carries lasting influence. They are among the capital’s most famous commercial lineages."
       },
       {
-        "name": "京商会馆家族网络",
-        "originDe": "会馆与票号商人以北京为全国枢纽。",
-        "originEn": "Guild-hall and draft-bank merchants used Beijing as a national hub.",
-        "aboutDe": "各省会馆把地方商帮资本汇集到京城。 票号与京货贸易创造传统金融影响力。 这一网络是帝制晚期北京商绅权力的基础。",
-        "aboutEn": "Provincial guild halls pooled regional merchant capital in the capital. Draft banks and capital-goods trade created traditional financial influence. This network underpinned late-imperial Beijing merchant-gentry power.",
-        "source": "https://en.wikipedia.org/wiki/Huiguan",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Huiguan"
-      },
-      {
-        "name": "孔氏后裔 · Kong lineage",
-        "originDe": "孔姓源出孔子；北京孔庙/国子监强化其文化权威。",
+        "name": "孔氏 · Kong",
+        "originDe": "Kong stammt von Konfuzius ab; Tempel und Akademie in Peking verstärkten die kulturelle Autorität.",
         "originEn": "Kong descends from Confucius; Beijing’s temple/academy reinforced cultural authority.",
-        "aboutDe": "孔氏后裔在礼制与科举文化中享有特殊地位。 都城放大了这一文化资本。 其影响偏重象征与教育，而非近代工厂财富。",
-        "aboutEn": "Kong descendants held special status in ritual and examination culture. The capital amplified that cultural capital. Influence leaned symbolic and educational rather than modern factory wealth.",
-        "source": "https://en.wikipedia.org/wiki/Kong_family",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Kong_family"
+        "aboutDe": "Kong-Nachfahren hatten Sonderstatus in Ritual und Prüfungswesen. Die Hauptstadt verstärkte dieses kulturelle Kapital. Der Einfluss war vor allem symbolisch und bildungsbezogen.",
+        "aboutEn": "Kong descendants held special status in ritual and examinations. The capital amplified that cultural capital. Influence leaned symbolic and educational."
       },
       {
-        "name": "中关村科技创始人群体",
-        "originDe": "改革开放后北京形成科技与资本新富网络。",
-        "originEn": "After reform Beijing formed new tech-and-capital wealth networks.",
-        "aboutDe": "互联网与创投总部使创始人—投资人网络以北京为中心。 这是制度与市场共同塑造的现代精英层。 它补充而非取代古典姓氏王朝叙事。",
-        "aboutEn": "Internet and VC HQs centred founder–investor networks on Beijing. This is a modern elite shaped by institutions and markets. It supplements rather than replaces classical surname-dynasty narratives.",
-        "source": "https://en.wikipedia.org/wiki/Zhongguancun",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Zhongguancun"
+        "name": "那桐 · Natong",
+        "originDe": "Natong gehörte zum einflussreichen mandschurischen Beamtenmilieu des späten Qing-Peking.",
+        "originEn": "Natong belonged to the eminent Manchu official milieu active in late-Qing Beijing.",
+        "aboutDe": "Als Großratsminister und in ähnlichen Ämtern steht Natong für die Macht hoher mandschurischer Beamtenfamilien in der Hauptstadt. Residenzen und Archive bewahren Spuren. Solche Beamtenhäuser sind namentlich belegbar.",
+        "aboutEn": "As a Grand Council minister and in similar posts, Natong represents capital Manchu high-official family power. Mansions and archives preserve traces. Such official houses are nameable in the sources."
+      },
+      {
+        "name": "奕劻 · Yikuang (庆亲王)",
+        "originDe": "Yikuang (奕劻) war ein naher Zweig der Aisin-Gioro und trug den Titel Prinz Qing (庆亲王) in der späten Qing-Zeit.",
+        "originEn": "Yikuang (奕劻) was a near branch of the Aisin-Gioro and held the title Prince Qing in the late Qing period.",
+        "aboutDe": "Er leitete unter anderem das Zongli Yamen und besaß großen politischen sowie wirtschaftlichen Einfluss in Peking. Die Wirtschaft der Prinzenhöfe war typisch für die Hauptstadt-Aristokratie. Diese Linie verlängerte die Macht des Kaiserclans bis in die Politik der späten Qing-Zeit.",
+        "aboutEn": "He directed the Zongli Yamen among other organs and held great political and economic influence in Beijing. Princely-household economies were typical of the capital aristocracy. This branch extended imperial-clan power into late-Qing politics."
       }
     ],
     "vocab": [
@@ -153,100 +183,123 @@
         {
           "rank": 1,
           "name": "王",
-          "nameEn": "Wang"
+          "nameEn": "Wang",
+          "originDe": "王 bedeutet wörtlich „König“; als Familienname geht er auf alte Adelstitel und mehrfach entstandene Linien zurück.",
+          "originEn": "Wang literally means “king”; as a surname it goes back to ancient noble titles and multiple lineages.",
+          "noteDe": "Mehrere historische Gruppen nahmen den Namen Wang an, daher die enorme Häufigkeit. Der MPS-Bericht 2020 nennt Wang als häufigsten Nachnamen des Festlands. Die Schreibung ist ein Zeichen, die Linien sind aber vielfältig.",
+          "noteEn": "Several historical groups adopted the surname Wang, hence the huge frequency. The 2020 MPS report names Wang as mainland China’s most common surname. The writing is one character, but the lineages are diverse."
         },
         {
           "rank": 2,
           "name": "李",
-          "nameEn": "Li"
+          "nameEn": "Li",
+          "originDe": "李 bezeichnet den Pflaumenbaum; der Familienname ist einer der ältesten und wurde von vielen Klans angenommen.",
+          "originEn": "Li denotes the plum tree; the surname is among the oldest and was adopted by many clans.",
+          "noteDe": "Kaiserliche und lokale Vergaben verstärkten die Verbreitung über Dynastien hinweg. 2020 zählt Li zu den fünf häufigsten Festlandsnamen. Li ist nicht eine einzige Blutlinie, sondern ein Sammelname vieler Stämme.",
+          "noteEn": "Imperial and local grants boosted its spread across dynasties. In 2020 Li ranks among the five most common mainland surnames. Li is not one single bloodline but a collective name of many clans."
         },
         {
           "rank": 3,
           "name": "张",
-          "nameEn": "Zhang"
+          "nameEn": "Zhang",
+          "originDe": "张 (張) hängt etymologisch mit „spannen/ausbreiten“ zusammen und wird traditionell mit Bogenhandwerk und frühen Klannamen verknüpft.",
+          "originEn": "Zhang is etymologically linked to “stretch/draw” and is traditionally tied to bow-craft and early clan names.",
+          "noteDe": "Der Name ist seit der Antike weit gestreut und heute einer der häufigsten. Der MPS-Bericht führt Zhang in den Top-5. Regionale Aussprache variiert, das Schriftzeichen bleibt gleich.",
+          "noteEn": "The name has been widely spread since antiquity and is among the most common today. The MPS report places Zhang in the top 5. Regional pronunciation varies; the character stays the same."
         },
         {
           "rank": 4,
           "name": "刘",
-          "nameEn": "Liu"
+          "nameEn": "Liu",
+          "originDe": "刘 (劉) ist ein alter Familienname; volksetymologische und historische Erklärungen verbinden ihn mit frühen Herrscherhäusern und Ortsnamen.",
+          "originEn": "Liu is an ancient surname; folk and historical explanations link it to early ruling houses and place names.",
+          "noteDe": "Als Han-kaiserlicher Name gewann Liu enorm an Prestige und Häufigkeit. 2020 gehört Liu zu den fünf häufigsten Festlandsnamen. Mehrere Ursprungsstränge werden in der Tradition genannt.",
+          "noteEn": "As a Han imperial name Liu gained enormous prestige and frequency. In 2020 Liu ranks among the five most common mainland surnames. Tradition records several origin strands."
         },
         {
           "rank": 5,
           "name": "陈",
-          "nameEn": "Chen"
+          "nameEn": "Chen",
+          "originDe": "陈 (陳) geht auf einen antiken Staats-/Ortsnamen zurück und wurde zum Klan- und Familiennamen.",
+          "originEn": "Chen goes back to an ancient state/place name and became a clan and family surname.",
+          "noteDe": "Besonders in Südchina ist Chen sehr dicht. Der MPS-Bericht nennt Chen unter den Top-5. Die Zeichenform ist einheitlich, die Stammbäume sind vielfältig.",
+          "noteEn": "Chen is especially dense in southern China. The MPS report names Chen among the top 5. The character form is uniform; the lineages are diverse."
         },
         {
           "rank": 6,
           "name": "杨",
-          "nameEn": "Yang"
+          "nameEn": "Yang",
+          "originDe": "杨 (楊) bezeichnet den Pappel-/Weidenbaum und ist ein alter Baumnamen-Familienname.",
+          "originEn": "Yang denotes the poplar/willow and is an ancient tree-based surname.",
+          "noteDe": "Baumnamen sind in China eine klassische Nachnamensschicht. Yang folgt in weit zitierten 2020er Fortsetzungen der nationalen Rangliste auf den Plätzen 6–10. Die Häufigkeit ist landesweit hoch.",
+          "noteEn": "Tree names are a classic Chinese surname layer. Yang follows in widely cited 2020 continuations of the national ranking on places 6–10. Frequency is high nationwide."
         },
         {
           "rank": 7,
           "name": "黄",
-          "nameEn": "Huang"
+          "nameEn": "Huang",
+          "originDe": "黄 (黃) bedeutet „gelb“ und ist zugleich ein alter Staaten-/Klanname.",
+          "originEn": "Huang means “yellow” and is also an ancient state/clan name.",
+          "noteDe": "Farbe und Herrschaftsname überlagern sich in der Tradition. Huang ist besonders im Süden häufig und erscheint in der nationalen Top-10-Fortsetzung. Es handelt sich um viele Linien unter einem Zeichen.",
+          "noteEn": "Colour and polity names overlap in tradition. Huang is especially common in the south and appears in the national top-10 continuation. Many lineages share one character."
         },
         {
           "rank": 8,
           "name": "赵",
-          "nameEn": "Zhao"
+          "nameEn": "Zhao",
+          "originDe": "赵 (趙) geht auf den antiken Staat Zhao und das Herrscherhaus zurück.",
+          "originEn": "Zhao goes back to the ancient state of Zhao and its ruling house.",
+          "noteDe": "Als dynastisch aufgeladener Name blieb Zhao über Jahrtausende präsent. In modernen nationalen Listen steht Zhao unter den häufigsten zehn. Die politische Frühgeschichte erklärt Prestige und Streuung.",
+          "noteEn": "As a dynastically charged name Zhao remained present for millennia. On modern national lists Zhao ranks among the most frequent ten. Early political history explains prestige and spread."
         },
         {
           "rank": 9,
           "name": "吴",
-          "nameEn": "Wu"
+          "nameEn": "Wu",
+          "originDe": "吴 (吳) bezieht sich auf den antiken Staat/die Region Wu im Unteren Yangtse.",
+          "originEn": "Wu refers to the ancient state/region of Wu on the lower Yangtze.",
+          "noteDe": "Territorialnamen wurden zu großen Klan-Nachnamen. Wu ist in Ost- und Südchina besonders häufig. Nationale Ranglisten führen Wu in den Top-10 der Fortsetzung.",
+          "noteEn": "Territorial names became major clan surnames. Wu is especially common in eastern and southern China. National rankings place Wu in the continued top 10."
         },
         {
           "rank": 10,
           "name": "周",
-          "nameEn": "Zhou"
+          "nameEn": "Zhou",
+          "originDe": "周 geht auf die Zhou-Dynastie und verwandte Orts-/Klannamen zurück.",
+          "originEn": "Zhou goes back to the Zhou dynasty and related place/clan names.",
+          "noteDe": "Dynastische Prestigenamen erzeugten breite Nachnamensadoption. Zhou erscheint in der 2020er nationalen Häufigkeitsfortsetzung unter den ersten zehn. Auch hier gilt: ein Zeichen, viele Linien.",
+          "noteEn": "Dynastic prestige names produced broad surname adoption. Zhou appears in the 2020 national frequency continuation among the first ten. Again: one character, many lineages."
         }
       ]
     },
     "powerful": [
       {
-        "name": "天津口岸商帮与北洋绅商",
-        "originDe": "商帮/绅商名称，与天津及省内市场相关。",
-        "originEn": "Merchant-bang/gentry-merchant name linked to Tianjin and provincial markets.",
-        "aboutDe": "天津作为北方口岸孕育盐商、买办与军政财富网络。 天津作为省会放大了这一商业网络的政治可见度。 会馆、码头与地方银行是其常见权力工具。",
-        "aboutEn": "As a northern port Tianjin bred salt-merchant, comprador and Beiyang wealth networks. Tianjin as provincial capital amplified the network’s political visibility. Guild halls, wharves and local banks were common tools of power.",
-        "source": "https://en.wikipedia.org/wiki/History_of_Tianjin",
-        "sourceLabel": "https://en.wikipedia.org/wiki/History_of_Tianjin"
+        "name": "李纯 · Li Chun",
+        "originDe": "Li Chun war eine Beiyang-Militär- und Politikfigur mit Bezug zu Tianjin-/Jiangsu-Netzwerken; Tianjin war ein Beiyang-Knoten.",
+        "originEn": "Li Chun was a Beiyang-era military-political figure linked to Tianjin/Jiangsu networks; Tianjin was a Beiyang hub.",
+        "aboutDe": "Beiyang-Häuser nutzten Tianjin als nördlichen Machtknoten. Karrieren und Vermögen von Figuren wie Li Chun hingen an dieser Hafenstadt. Namentliche Militärpolitik ersetzt vage Netzwerk-Labels.",
+        "aboutEn": "Beiyang military-political houses used Tianjin as a northern power node. Careers and wealth of figures such as Li Chun attached to this port city. Named military politics replaces vague network labels."
       },
       {
-        "name": "天津官商与近代实业家族",
-        "originDe": "晚清到民国的官督商办与工厂主家族。",
-        "originEn": "Late-Qing to Republican official-merchant and factory-owner families.",
-        "aboutDe": "开滦等工矿与航运利润流向天津金融圈。 他们把省会变成区域资本结算地。 宅第与企业档案是主要史料痕迹。",
-        "aboutEn": "Kailuan and related mining/shipping profits flowed into Tianjin’s finance circle. They turned the provincial capital into a regional capital-settlement place. Mansions and firm archives are the main documentary traces.",
-        "source": "https://en.wikipedia.org/wiki/History_of_Tianjin",
-        "sourceLabel": "https://en.wikipedia.org/wiki/History_of_Tianjin"
+        "name": "周学熙 · Zhou Xuexi",
+        "originDe": "Zhou Xuexi war ein Beiyang-Industrieller, der Industrie und Finanzen in Tianjin aufbaute.",
+        "originEn": "Zhou Xuexi was a Beiyang industrialist who built industry and finance in Tianjin.",
+        "aboutDe": "Qixin-Zement, Luanzhou-Bergbau und verwandte Firmen binden ihn an Tianjin. Beamten-Kaufmanns-Kapital landete im Vertragshafen. Zhou ist eine namentliche Kernfigur der Industriegeschichte Tianjins.",
+        "aboutEn": "Qixin cement, Luanzhou mining and related firms bind him to Tianjin. Official-merchant capital landed in the treaty port. Zhou is a named core figure of Tianjin industrial history."
       },
       {
-        "name": "会馆与同乡网络精英",
-        "originDe": "同乡会馆把移民商人组织成城市上层。",
-        "originEn": "Native-place guild halls organised migrant merchants into an urban upper tier.",
-        "aboutDe": "在天津，会馆调解贸易纠纷并集资公益。 领袖家族借此获得地方声望。 这是中国省会城市反复出现的权力形式。",
-        "aboutEn": "In Tianjin, guild halls mediated trade disputes and funded public works. Leader families gained local prestige this way. This is a recurring power form in Chinese provincial capitals.",
-        "source": "https://en.wikipedia.org/wiki/Huiguan",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Huiguan"
+        "name": "严修 · Yan Xiu",
+        "originDe": "Yan Xiu war ein bekannter Tianjiner Bildungsreformer und Gentry-Kaufmann, wichtiger Förderer der Nankai-Schulen.",
+        "originEn": "Yan Xiu was a famed Tianjin educator and gentry-merchant, key promoter of the Nankai schools.",
+        "aboutDe": "Er finanzierte moderne Schulen mit lokalem Kapital. Die Yan stehen für namentliche Tianjiner Gentry-Kaufleute statt anonymer „Gildennetzwerke“. Bildung und Philanthropie prägten ihren Ruf.",
+        "aboutEn": "He backed modern schooling with local capital. The Yan represent named Tianjin gentry-merchants rather than anonymous “guild networks”. Education and philanthropy shaped their reputation."
       },
       {
-        "name": "当代省会企业与地产创始人层",
-        "originDe": "改革开放后省会聚集国企高管与民营企业家族。",
-        "originEn": "After reform, provincial capitals gathered SOE executives and private-firm families.",
-        "aboutDe": "天津的总部经济与城建投资造就新财富。 其结构常呈公司化，而非单一古典姓氏王朝。 仍构成今日最可见的财富精英。",
-        "aboutEn": "Tianjin’s HQ economy and urban investment created new wealth. Structure is often corporate rather than one classical surname dynasty. It still forms today’s most visible wealth elite.",
-        "source": "https://en.wikipedia.org/wiki/History_of_Tianjin",
-        "sourceLabel": "https://en.wikipedia.org/wiki/History_of_Tianjin"
-      },
-      {
-        "name": "科举—士绅传统家族",
-        "originDe": "士绅家族靠功名、土地与地方公益维持地位。",
-        "originEn": "Gentry families maintained status via degrees, land and local philanthropy.",
-        "aboutDe": "在天津周边州县，士绅是传统治理中介。 省城书院与试馆强化其文化资本。 近代工商业兴起后他们部分转型为商绅。",
-        "aboutEn": "Around Tianjin’s counties, gentry were traditional governance intermediaries. Provincial academies and examination lodgings reinforced cultural capital. After modern industry rose, some transformed into merchant-gentry.",
-        "source": "https://en.wikipedia.org/wiki/History_of_Tianjin",
-        "sourceLabel": "https://en.wikipedia.org/wiki/History_of_Tianjin"
+        "name": "徐世昌 · Xu Shichang",
+        "originDe": "Xu Shichang war ein führender Beamter und Präsident der Beiyang-Republik; Tianjin diente ihm als Wohn- und Netzwerkort.",
+        "originEn": "Xu Shichang was a leading Beiyang-republic official and president; Tianjin served him as a residence and network hub.",
+        "aboutDe": "Viele hohe Beiyang-Funktionäre nutzten die Konzessionen Tianjins als sicheren Wohnsitz mit Banken und Immobilien. Xu ist ein dokumentierter, namentlich bekannter Fall dieses Musters. Das ersetzt vage Labels wie „Militär-Vermögensnetzwerke“.",
+        "aboutEn": "Many senior Beiyang figures used Tianjin’s concessions as a safe residence with banks and property. Xu is a documented, named case of this pattern. That replaces vague labels such as “military wealth networks”."
       }
     ],
     "vocab": [
@@ -266,7 +319,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "shijiazhuang": {
     "leadDe": "Für Shijiazhuang liegt selten eine öffentlich belegte städtische Nachnamen-Top-10 vor. Dieser Abschnitt zeigt die landesweite 2020er Rangliste (Festland-Haushaltsregister) und nennt einflussreiche Familien/Dynastien mit dokumentiertem Stadt- oder Regionsbezug.",
@@ -286,102 +341,96 @@
         {
           "rank": 1,
           "name": "王",
-          "nameEn": "Wang"
+          "nameEn": "Wang",
+          "originDe": "王 bedeutet wörtlich „König“; als Familienname geht er auf alte Adelstitel und mehrfach entstandene Linien zurück.",
+          "originEn": "Wang literally means “king”; as a surname it goes back to ancient noble titles and multiple lineages.",
+          "noteDe": "Mehrere historische Gruppen nahmen den Namen Wang an, daher die enorme Häufigkeit. Der MPS-Bericht 2020 nennt Wang als häufigsten Nachnamen des Festlands. Die Schreibung ist ein Zeichen, die Linien sind aber vielfältig.",
+          "noteEn": "Several historical groups adopted the surname Wang, hence the huge frequency. The 2020 MPS report names Wang as mainland China’s most common surname. The writing is one character, but the lineages are diverse."
         },
         {
           "rank": 2,
           "name": "李",
-          "nameEn": "Li"
+          "nameEn": "Li",
+          "originDe": "李 bezeichnet den Pflaumenbaum; der Familienname ist einer der ältesten und wurde von vielen Klans angenommen.",
+          "originEn": "Li denotes the plum tree; the surname is among the oldest and was adopted by many clans.",
+          "noteDe": "Kaiserliche und lokale Vergaben verstärkten die Verbreitung über Dynastien hinweg. 2020 zählt Li zu den fünf häufigsten Festlandsnamen. Li ist nicht eine einzige Blutlinie, sondern ein Sammelname vieler Stämme.",
+          "noteEn": "Imperial and local grants boosted its spread across dynasties. In 2020 Li ranks among the five most common mainland surnames. Li is not one single bloodline but a collective name of many clans."
         },
         {
           "rank": 3,
           "name": "张",
-          "nameEn": "Zhang"
+          "nameEn": "Zhang",
+          "originDe": "张 (張) hängt etymologisch mit „spannen/ausbreiten“ zusammen und wird traditionell mit Bogenhandwerk und frühen Klannamen verknüpft.",
+          "originEn": "Zhang is etymologically linked to “stretch/draw” and is traditionally tied to bow-craft and early clan names.",
+          "noteDe": "Der Name ist seit der Antike weit gestreut und heute einer der häufigsten. Der MPS-Bericht führt Zhang in den Top-5. Regionale Aussprache variiert, das Schriftzeichen bleibt gleich.",
+          "noteEn": "The name has been widely spread since antiquity and is among the most common today. The MPS report places Zhang in the top 5. Regional pronunciation varies; the character stays the same."
         },
         {
           "rank": 4,
           "name": "刘",
-          "nameEn": "Liu"
+          "nameEn": "Liu",
+          "originDe": "刘 (劉) ist ein alter Familienname; volksetymologische und historische Erklärungen verbinden ihn mit frühen Herrscherhäusern und Ortsnamen.",
+          "originEn": "Liu is an ancient surname; folk and historical explanations link it to early ruling houses and place names.",
+          "noteDe": "Als Han-kaiserlicher Name gewann Liu enorm an Prestige und Häufigkeit. 2020 gehört Liu zu den fünf häufigsten Festlandsnamen. Mehrere Ursprungsstränge werden in der Tradition genannt.",
+          "noteEn": "As a Han imperial name Liu gained enormous prestige and frequency. In 2020 Liu ranks among the five most common mainland surnames. Tradition records several origin strands."
         },
         {
           "rank": 5,
           "name": "陈",
-          "nameEn": "Chen"
+          "nameEn": "Chen",
+          "originDe": "陈 (陳) geht auf einen antiken Staats-/Ortsnamen zurück und wurde zum Klan- und Familiennamen.",
+          "originEn": "Chen goes back to an ancient state/place name and became a clan and family surname.",
+          "noteDe": "Besonders in Südchina ist Chen sehr dicht. Der MPS-Bericht nennt Chen unter den Top-5. Die Zeichenform ist einheitlich, die Stammbäume sind vielfältig.",
+          "noteEn": "Chen is especially dense in southern China. The MPS report names Chen among the top 5. The character form is uniform; the lineages are diverse."
         },
         {
           "rank": 6,
           "name": "杨",
-          "nameEn": "Yang"
+          "nameEn": "Yang",
+          "originDe": "杨 (楊) bezeichnet den Pappel-/Weidenbaum und ist ein alter Baumnamen-Familienname.",
+          "originEn": "Yang denotes the poplar/willow and is an ancient tree-based surname.",
+          "noteDe": "Baumnamen sind in China eine klassische Nachnamensschicht. Yang folgt in weit zitierten 2020er Fortsetzungen der nationalen Rangliste auf den Plätzen 6–10. Die Häufigkeit ist landesweit hoch.",
+          "noteEn": "Tree names are a classic Chinese surname layer. Yang follows in widely cited 2020 continuations of the national ranking on places 6–10. Frequency is high nationwide."
         },
         {
           "rank": 7,
           "name": "黄",
-          "nameEn": "Huang"
+          "nameEn": "Huang",
+          "originDe": "黄 (黃) bedeutet „gelb“ und ist zugleich ein alter Staaten-/Klanname.",
+          "originEn": "Huang means “yellow” and is also an ancient state/clan name.",
+          "noteDe": "Farbe und Herrschaftsname überlagern sich in der Tradition. Huang ist besonders im Süden häufig und erscheint in der nationalen Top-10-Fortsetzung. Es handelt sich um viele Linien unter einem Zeichen.",
+          "noteEn": "Colour and polity names overlap in tradition. Huang is especially common in the south and appears in the national top-10 continuation. Many lineages share one character."
         },
         {
           "rank": 8,
           "name": "赵",
-          "nameEn": "Zhao"
+          "nameEn": "Zhao",
+          "originDe": "赵 (趙) geht auf den antiken Staat Zhao und das Herrscherhaus zurück.",
+          "originEn": "Zhao goes back to the ancient state of Zhao and its ruling house.",
+          "noteDe": "Als dynastisch aufgeladener Name blieb Zhao über Jahrtausende präsent. In modernen nationalen Listen steht Zhao unter den häufigsten zehn. Die politische Frühgeschichte erklärt Prestige und Streuung.",
+          "noteEn": "As a dynastically charged name Zhao remained present for millennia. On modern national lists Zhao ranks among the most frequent ten. Early political history explains prestige and spread."
         },
         {
           "rank": 9,
           "name": "吴",
-          "nameEn": "Wu"
+          "nameEn": "Wu",
+          "originDe": "吴 (吳) bezieht sich auf den antiken Staat/die Region Wu im Unteren Yangtse.",
+          "originEn": "Wu refers to the ancient state/region of Wu on the lower Yangtze.",
+          "noteDe": "Territorialnamen wurden zu großen Klan-Nachnamen. Wu ist in Ost- und Südchina besonders häufig. Nationale Ranglisten führen Wu in den Top-10 der Fortsetzung.",
+          "noteEn": "Territorial names became major clan surnames. Wu is especially common in eastern and southern China. National rankings place Wu in the continued top 10."
         },
         {
           "rank": 10,
           "name": "周",
-          "nameEn": "Zhou"
+          "nameEn": "Zhou",
+          "originDe": "周 geht auf die Zhou-Dynastie und verwandte Orts-/Klannamen zurück.",
+          "originEn": "Zhou goes back to the Zhou dynasty and related place/clan names.",
+          "noteDe": "Dynastische Prestigenamen erzeugten breite Nachnamensadoption. Zhou erscheint in der 2020er nationalen Häufigkeitsfortsetzung unter den ersten zehn. Auch hier gilt: ein Zeichen, viele Linien.",
+          "noteEn": "Dynastic prestige names produced broad surname adoption. Zhou appears in the 2020 national frequency continuation among the first ten. Again: one character, many lineages."
         }
       ]
     },
-    "powerful": [
-      {
-        "name": "石家庄铁路—商业移民网络",
-        "originDe": "商帮/绅商名称，与石家庄及省内市场相关。",
-        "originEn": "Merchant-bang/gentry-merchant name linked to Shijiazhuang and provincial markets.",
-        "aboutDe": "石家庄因铁路枢纽迅速城市化，商帮随铁路迁入。 石家庄作为省会放大了这一商业网络的政治可见度。 会馆、码头与地方银行是其常见权力工具。",
-        "aboutEn": "Shijiazhuang urbanised rapidly as a rail hub; merchant bangs arrived with the railway. Shijiazhuang as provincial capital amplified the network’s political visibility. Guild halls, wharves and local banks were common tools of power.",
-        "source": "https://en.wikipedia.org/wiki/Shijiazhuang",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Shijiazhuang"
-      },
-      {
-        "name": "石家庄官商与近代实业家族",
-        "originDe": "晚清到民国的官督商办与工厂主家族。",
-        "originEn": "Late-Qing to Republican official-merchant and factory-owner families.",
-        "aboutDe": "纺织与制药等近代工业造就本地实业家族。 他们把省会变成区域资本结算地。 宅第与企业档案是主要史料痕迹。",
-        "aboutEn": "Modern textile and pharma industries created local industrial families. They turned the provincial capital into a regional capital-settlement place. Mansions and firm archives are the main documentary traces.",
-        "source": "https://en.wikipedia.org/wiki/Shijiazhuang",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Shijiazhuang"
-      },
-      {
-        "name": "会馆与同乡网络精英",
-        "originDe": "同乡会馆把移民商人组织成城市上层。",
-        "originEn": "Native-place guild halls organised migrant merchants into an urban upper tier.",
-        "aboutDe": "在石家庄，会馆调解贸易纠纷并集资公益。 领袖家族借此获得地方声望。 这是中国省会城市反复出现的权力形式。",
-        "aboutEn": "In Shijiazhuang, guild halls mediated trade disputes and funded public works. Leader families gained local prestige this way. This is a recurring power form in Chinese provincial capitals.",
-        "source": "https://en.wikipedia.org/wiki/Huiguan",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Huiguan"
-      },
-      {
-        "name": "当代省会企业与地产创始人层",
-        "originDe": "改革开放后省会聚集国企高管与民营企业家族。",
-        "originEn": "After reform, provincial capitals gathered SOE executives and private-firm families.",
-        "aboutDe": "石家庄的总部经济与城建投资造就新财富。 其结构常呈公司化，而非单一古典姓氏王朝。 仍构成今日最可见的财富精英。",
-        "aboutEn": "Shijiazhuang’s HQ economy and urban investment created new wealth. Structure is often corporate rather than one classical surname dynasty. It still forms today’s most visible wealth elite.",
-        "source": "https://en.wikipedia.org/wiki/Shijiazhuang",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Shijiazhuang"
-      },
-      {
-        "name": "科举—士绅传统家族",
-        "originDe": "士绅家族靠功名、土地与地方公益维持地位。",
-        "originEn": "Gentry families maintained status via degrees, land and local philanthropy.",
-        "aboutDe": "在石家庄周边州县，士绅是传统治理中介。 省城书院与试馆强化其文化资本。 近代工商业兴起后他们部分转型为商绅。",
-        "aboutEn": "Around Shijiazhuang’s counties, gentry were traditional governance intermediaries. Provincial academies and examination lodgings reinforced cultural capital. After modern industry rose, some transformed into merchant-gentry.",
-        "source": "https://en.wikipedia.org/wiki/Shijiazhuang",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Shijiazhuang"
-      }
-    ],
+    "powerful": [],
     "vocab": [
       {
         "de": "der Familienname",
@@ -399,7 +448,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 0 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 0 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "taiyuan": {
     "leadDe": "Für Taiyuan liegt selten eine öffentlich belegte städtische Nachnamen-Top-10 vor. Dieser Abschnitt zeigt die landesweite 2020er Rangliste (Festland-Haushaltsregister) und nennt einflussreiche Familien/Dynastien mit dokumentiertem Stadt- oder Regionsbezug.",
@@ -419,100 +470,102 @@
         {
           "rank": 1,
           "name": "王",
-          "nameEn": "Wang"
+          "nameEn": "Wang",
+          "originDe": "王 bedeutet wörtlich „König“; als Familienname geht er auf alte Adelstitel und mehrfach entstandene Linien zurück.",
+          "originEn": "Wang literally means “king”; as a surname it goes back to ancient noble titles and multiple lineages.",
+          "noteDe": "Mehrere historische Gruppen nahmen den Namen Wang an, daher die enorme Häufigkeit. Der MPS-Bericht 2020 nennt Wang als häufigsten Nachnamen des Festlands. Die Schreibung ist ein Zeichen, die Linien sind aber vielfältig.",
+          "noteEn": "Several historical groups adopted the surname Wang, hence the huge frequency. The 2020 MPS report names Wang as mainland China’s most common surname. The writing is one character, but the lineages are diverse."
         },
         {
           "rank": 2,
           "name": "李",
-          "nameEn": "Li"
+          "nameEn": "Li",
+          "originDe": "李 bezeichnet den Pflaumenbaum; der Familienname ist einer der ältesten und wurde von vielen Klans angenommen.",
+          "originEn": "Li denotes the plum tree; the surname is among the oldest and was adopted by many clans.",
+          "noteDe": "Kaiserliche und lokale Vergaben verstärkten die Verbreitung über Dynastien hinweg. 2020 zählt Li zu den fünf häufigsten Festlandsnamen. Li ist nicht eine einzige Blutlinie, sondern ein Sammelname vieler Stämme.",
+          "noteEn": "Imperial and local grants boosted its spread across dynasties. In 2020 Li ranks among the five most common mainland surnames. Li is not one single bloodline but a collective name of many clans."
         },
         {
           "rank": 3,
           "name": "张",
-          "nameEn": "Zhang"
+          "nameEn": "Zhang",
+          "originDe": "张 (張) hängt etymologisch mit „spannen/ausbreiten“ zusammen und wird traditionell mit Bogenhandwerk und frühen Klannamen verknüpft.",
+          "originEn": "Zhang is etymologically linked to “stretch/draw” and is traditionally tied to bow-craft and early clan names.",
+          "noteDe": "Der Name ist seit der Antike weit gestreut und heute einer der häufigsten. Der MPS-Bericht führt Zhang in den Top-5. Regionale Aussprache variiert, das Schriftzeichen bleibt gleich.",
+          "noteEn": "The name has been widely spread since antiquity and is among the most common today. The MPS report places Zhang in the top 5. Regional pronunciation varies; the character stays the same."
         },
         {
           "rank": 4,
           "name": "刘",
-          "nameEn": "Liu"
+          "nameEn": "Liu",
+          "originDe": "刘 (劉) ist ein alter Familienname; volksetymologische und historische Erklärungen verbinden ihn mit frühen Herrscherhäusern und Ortsnamen.",
+          "originEn": "Liu is an ancient surname; folk and historical explanations link it to early ruling houses and place names.",
+          "noteDe": "Als Han-kaiserlicher Name gewann Liu enorm an Prestige und Häufigkeit. 2020 gehört Liu zu den fünf häufigsten Festlandsnamen. Mehrere Ursprungsstränge werden in der Tradition genannt.",
+          "noteEn": "As a Han imperial name Liu gained enormous prestige and frequency. In 2020 Liu ranks among the five most common mainland surnames. Tradition records several origin strands."
         },
         {
           "rank": 5,
           "name": "陈",
-          "nameEn": "Chen"
+          "nameEn": "Chen",
+          "originDe": "陈 (陳) geht auf einen antiken Staats-/Ortsnamen zurück und wurde zum Klan- und Familiennamen.",
+          "originEn": "Chen goes back to an ancient state/place name and became a clan and family surname.",
+          "noteDe": "Besonders in Südchina ist Chen sehr dicht. Der MPS-Bericht nennt Chen unter den Top-5. Die Zeichenform ist einheitlich, die Stammbäume sind vielfältig.",
+          "noteEn": "Chen is especially dense in southern China. The MPS report names Chen among the top 5. The character form is uniform; the lineages are diverse."
         },
         {
           "rank": 6,
           "name": "杨",
-          "nameEn": "Yang"
+          "nameEn": "Yang",
+          "originDe": "杨 (楊) bezeichnet den Pappel-/Weidenbaum und ist ein alter Baumnamen-Familienname.",
+          "originEn": "Yang denotes the poplar/willow and is an ancient tree-based surname.",
+          "noteDe": "Baumnamen sind in China eine klassische Nachnamensschicht. Yang folgt in weit zitierten 2020er Fortsetzungen der nationalen Rangliste auf den Plätzen 6–10. Die Häufigkeit ist landesweit hoch.",
+          "noteEn": "Tree names are a classic Chinese surname layer. Yang follows in widely cited 2020 continuations of the national ranking on places 6–10. Frequency is high nationwide."
         },
         {
           "rank": 7,
           "name": "黄",
-          "nameEn": "Huang"
+          "nameEn": "Huang",
+          "originDe": "黄 (黃) bedeutet „gelb“ und ist zugleich ein alter Staaten-/Klanname.",
+          "originEn": "Huang means “yellow” and is also an ancient state/clan name.",
+          "noteDe": "Farbe und Herrschaftsname überlagern sich in der Tradition. Huang ist besonders im Süden häufig und erscheint in der nationalen Top-10-Fortsetzung. Es handelt sich um viele Linien unter einem Zeichen.",
+          "noteEn": "Colour and polity names overlap in tradition. Huang is especially common in the south and appears in the national top-10 continuation. Many lineages share one character."
         },
         {
           "rank": 8,
           "name": "赵",
-          "nameEn": "Zhao"
+          "nameEn": "Zhao",
+          "originDe": "赵 (趙) geht auf den antiken Staat Zhao und das Herrscherhaus zurück.",
+          "originEn": "Zhao goes back to the ancient state of Zhao and its ruling house.",
+          "noteDe": "Als dynastisch aufgeladener Name blieb Zhao über Jahrtausende präsent. In modernen nationalen Listen steht Zhao unter den häufigsten zehn. Die politische Frühgeschichte erklärt Prestige und Streuung.",
+          "noteEn": "As a dynastically charged name Zhao remained present for millennia. On modern national lists Zhao ranks among the most frequent ten. Early political history explains prestige and spread."
         },
         {
           "rank": 9,
           "name": "吴",
-          "nameEn": "Wu"
+          "nameEn": "Wu",
+          "originDe": "吴 (吳) bezieht sich auf den antiken Staat/die Region Wu im Unteren Yangtse.",
+          "originEn": "Wu refers to the ancient state/region of Wu on the lower Yangtze.",
+          "noteDe": "Territorialnamen wurden zu großen Klan-Nachnamen. Wu ist in Ost- und Südchina besonders häufig. Nationale Ranglisten führen Wu in den Top-10 der Fortsetzung.",
+          "noteEn": "Territorial names became major clan surnames. Wu is especially common in eastern and southern China. National rankings place Wu in the continued top 10."
         },
         {
           "rank": 10,
           "name": "周",
-          "nameEn": "Zhou"
+          "nameEn": "Zhou",
+          "originDe": "周 geht auf die Zhou-Dynastie und verwandte Orts-/Klannamen zurück.",
+          "originEn": "Zhou goes back to the Zhou dynasty and related place/clan names.",
+          "noteDe": "Dynastische Prestigenamen erzeugten breite Nachnamensadoption. Zhou erscheint in der 2020er nationalen Häufigkeitsfortsetzung unter den ersten zehn. Auch hier gilt: ein Zeichen, viele Linien.",
+          "noteEn": "Dynastic prestige names produced broad surname adoption. Zhou appears in the 2020 national frequency continuation among the first ten. Again: one character, many lineages."
         }
       ]
     },
     "powerful": [
       {
-        "name": "晋商票号传统（太原节点）",
-        "originDe": "商帮/绅商名称，与太原及省内市场相关。",
-        "originEn": "Merchant-bang/gentry-merchant name linked to Taiyuan and provincial markets.",
-        "aboutDe": "晋商以票号闻名，太原作为省城是重要政治节点。 太原作为省会放大了这一商业网络的政治可见度。 会馆、码头与地方银行是其常见权力工具。",
-        "aboutEn": "Shanxi merchants are famed for draft banks; Taiyuan as capital was a key political node. Taiyuan as provincial capital amplified the network’s political visibility. Guild halls, wharves and local banks were common tools of power.",
-        "source": "https://en.wikipedia.org/wiki/Shanxi_merchants",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Shanxi_merchants"
-      },
-      {
-        "name": "太原官商与近代实业家族",
-        "originDe": "晚清到民国的官督商办与工厂主家族。",
-        "originEn": "Late-Qing to Republican official-merchant and factory-owner families.",
-        "aboutDe": "煤铁实业在近代继续塑造省城精英。 他们把省会变成区域资本结算地。 宅第与企业档案是主要史料痕迹。",
-        "aboutEn": "Coal and iron industries continued to shape the capital’s elite in modern times. They turned the provincial capital into a regional capital-settlement place. Mansions and firm archives are the main documentary traces.",
-        "source": "https://en.wikipedia.org/wiki/Shanxi_merchants",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Shanxi_merchants"
-      },
-      {
-        "name": "会馆与同乡网络精英",
-        "originDe": "同乡会馆把移民商人组织成城市上层。",
-        "originEn": "Native-place guild halls organised migrant merchants into an urban upper tier.",
-        "aboutDe": "在太原，会馆调解贸易纠纷并集资公益。 领袖家族借此获得地方声望。 这是中国省会城市反复出现的权力形式。",
-        "aboutEn": "In Taiyuan, guild halls mediated trade disputes and funded public works. Leader families gained local prestige this way. This is a recurring power form in Chinese provincial capitals.",
-        "source": "https://en.wikipedia.org/wiki/Huiguan",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Huiguan"
-      },
-      {
-        "name": "当代省会企业与地产创始人层",
-        "originDe": "改革开放后省会聚集国企高管与民营企业家族。",
-        "originEn": "After reform, provincial capitals gathered SOE executives and private-firm families.",
-        "aboutDe": "太原的总部经济与城建投资造就新财富。 其结构常呈公司化，而非单一古典姓氏王朝。 仍构成今日最可见的财富精英。",
-        "aboutEn": "Taiyuan’s HQ economy and urban investment created new wealth. Structure is often corporate rather than one classical surname dynasty. It still forms today’s most visible wealth elite.",
-        "source": "https://en.wikipedia.org/wiki/Shanxi_merchants",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Shanxi_merchants"
-      },
-      {
-        "name": "科举—士绅传统家族",
-        "originDe": "士绅家族靠功名、土地与地方公益维持地位。",
-        "originEn": "Gentry families maintained status via degrees, land and local philanthropy.",
-        "aboutDe": "在太原周边州县，士绅是传统治理中介。 省城书院与试馆强化其文化资本。 近代工商业兴起后他们部分转型为商绅。",
-        "aboutEn": "Around Taiyuan’s counties, gentry were traditional governance intermediaries. Provincial academies and examination lodgings reinforced cultural capital. After modern industry rose, some transformed into merchant-gentry.",
-        "source": "https://en.wikipedia.org/wiki/Shanxi_merchants",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Shanxi_merchants"
+        "name": "阎锡山 · Yan Xishan",
+        "originDe": "Yan Xishan beherrschte lange Shanxi; Taiyuan war die Hauptstadt.",
+        "originEn": "Yan Xishan long ruled Shanxi; Taiyuan was the capital.",
+        "aboutDe": "Die Yan gehören zu den bekanntesten namentlichen Provinzkriegsherren-Häusern des modernen China. Taiyuan war ihr Machtzentrum. Das ersetzt vage „Shanxi-Wechselstuben-Traditionen“.",
+        "aboutEn": "The Yan are among modern China’s most famous named provincial-warlord houses. Taiyuan was their power centre. This replaces a vague “Shanxi draft-bank tradition”."
       }
     ],
     "vocab": [
@@ -532,7 +585,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "hohhot": {
     "leadDe": "Für Hohhot liegt selten eine öffentlich belegte städtische Nachnamen-Top-10 vor. Dieser Abschnitt zeigt die landesweite 2020er Rangliste (Festland-Haushaltsregister) und nennt einflussreiche Familien/Dynastien mit dokumentiertem Stadt- oder Regionsbezug.",
@@ -552,100 +607,102 @@
         {
           "rank": 1,
           "name": "王",
-          "nameEn": "Wang"
+          "nameEn": "Wang",
+          "originDe": "王 bedeutet wörtlich „König“; als Familienname geht er auf alte Adelstitel und mehrfach entstandene Linien zurück.",
+          "originEn": "Wang literally means “king”; as a surname it goes back to ancient noble titles and multiple lineages.",
+          "noteDe": "Mehrere historische Gruppen nahmen den Namen Wang an, daher die enorme Häufigkeit. Der MPS-Bericht 2020 nennt Wang als häufigsten Nachnamen des Festlands. Die Schreibung ist ein Zeichen, die Linien sind aber vielfältig.",
+          "noteEn": "Several historical groups adopted the surname Wang, hence the huge frequency. The 2020 MPS report names Wang as mainland China’s most common surname. The writing is one character, but the lineages are diverse."
         },
         {
           "rank": 2,
           "name": "李",
-          "nameEn": "Li"
+          "nameEn": "Li",
+          "originDe": "李 bezeichnet den Pflaumenbaum; der Familienname ist einer der ältesten und wurde von vielen Klans angenommen.",
+          "originEn": "Li denotes the plum tree; the surname is among the oldest and was adopted by many clans.",
+          "noteDe": "Kaiserliche und lokale Vergaben verstärkten die Verbreitung über Dynastien hinweg. 2020 zählt Li zu den fünf häufigsten Festlandsnamen. Li ist nicht eine einzige Blutlinie, sondern ein Sammelname vieler Stämme.",
+          "noteEn": "Imperial and local grants boosted its spread across dynasties. In 2020 Li ranks among the five most common mainland surnames. Li is not one single bloodline but a collective name of many clans."
         },
         {
           "rank": 3,
           "name": "张",
-          "nameEn": "Zhang"
+          "nameEn": "Zhang",
+          "originDe": "张 (張) hängt etymologisch mit „spannen/ausbreiten“ zusammen und wird traditionell mit Bogenhandwerk und frühen Klannamen verknüpft.",
+          "originEn": "Zhang is etymologically linked to “stretch/draw” and is traditionally tied to bow-craft and early clan names.",
+          "noteDe": "Der Name ist seit der Antike weit gestreut und heute einer der häufigsten. Der MPS-Bericht führt Zhang in den Top-5. Regionale Aussprache variiert, das Schriftzeichen bleibt gleich.",
+          "noteEn": "The name has been widely spread since antiquity and is among the most common today. The MPS report places Zhang in the top 5. Regional pronunciation varies; the character stays the same."
         },
         {
           "rank": 4,
           "name": "刘",
-          "nameEn": "Liu"
+          "nameEn": "Liu",
+          "originDe": "刘 (劉) ist ein alter Familienname; volksetymologische und historische Erklärungen verbinden ihn mit frühen Herrscherhäusern und Ortsnamen.",
+          "originEn": "Liu is an ancient surname; folk and historical explanations link it to early ruling houses and place names.",
+          "noteDe": "Als Han-kaiserlicher Name gewann Liu enorm an Prestige und Häufigkeit. 2020 gehört Liu zu den fünf häufigsten Festlandsnamen. Mehrere Ursprungsstränge werden in der Tradition genannt.",
+          "noteEn": "As a Han imperial name Liu gained enormous prestige and frequency. In 2020 Liu ranks among the five most common mainland surnames. Tradition records several origin strands."
         },
         {
           "rank": 5,
           "name": "陈",
-          "nameEn": "Chen"
+          "nameEn": "Chen",
+          "originDe": "陈 (陳) geht auf einen antiken Staats-/Ortsnamen zurück und wurde zum Klan- und Familiennamen.",
+          "originEn": "Chen goes back to an ancient state/place name and became a clan and family surname.",
+          "noteDe": "Besonders in Südchina ist Chen sehr dicht. Der MPS-Bericht nennt Chen unter den Top-5. Die Zeichenform ist einheitlich, die Stammbäume sind vielfältig.",
+          "noteEn": "Chen is especially dense in southern China. The MPS report names Chen among the top 5. The character form is uniform; the lineages are diverse."
         },
         {
           "rank": 6,
           "name": "杨",
-          "nameEn": "Yang"
+          "nameEn": "Yang",
+          "originDe": "杨 (楊) bezeichnet den Pappel-/Weidenbaum und ist ein alter Baumnamen-Familienname.",
+          "originEn": "Yang denotes the poplar/willow and is an ancient tree-based surname.",
+          "noteDe": "Baumnamen sind in China eine klassische Nachnamensschicht. Yang folgt in weit zitierten 2020er Fortsetzungen der nationalen Rangliste auf den Plätzen 6–10. Die Häufigkeit ist landesweit hoch.",
+          "noteEn": "Tree names are a classic Chinese surname layer. Yang follows in widely cited 2020 continuations of the national ranking on places 6–10. Frequency is high nationwide."
         },
         {
           "rank": 7,
           "name": "黄",
-          "nameEn": "Huang"
+          "nameEn": "Huang",
+          "originDe": "黄 (黃) bedeutet „gelb“ und ist zugleich ein alter Staaten-/Klanname.",
+          "originEn": "Huang means “yellow” and is also an ancient state/clan name.",
+          "noteDe": "Farbe und Herrschaftsname überlagern sich in der Tradition. Huang ist besonders im Süden häufig und erscheint in der nationalen Top-10-Fortsetzung. Es handelt sich um viele Linien unter einem Zeichen.",
+          "noteEn": "Colour and polity names overlap in tradition. Huang is especially common in the south and appears in the national top-10 continuation. Many lineages share one character."
         },
         {
           "rank": 8,
           "name": "赵",
-          "nameEn": "Zhao"
+          "nameEn": "Zhao",
+          "originDe": "赵 (趙) geht auf den antiken Staat Zhao und das Herrscherhaus zurück.",
+          "originEn": "Zhao goes back to the ancient state of Zhao and its ruling house.",
+          "noteDe": "Als dynastisch aufgeladener Name blieb Zhao über Jahrtausende präsent. In modernen nationalen Listen steht Zhao unter den häufigsten zehn. Die politische Frühgeschichte erklärt Prestige und Streuung.",
+          "noteEn": "As a dynastically charged name Zhao remained present for millennia. On modern national lists Zhao ranks among the most frequent ten. Early political history explains prestige and spread."
         },
         {
           "rank": 9,
           "name": "吴",
-          "nameEn": "Wu"
+          "nameEn": "Wu",
+          "originDe": "吴 (吳) bezieht sich auf den antiken Staat/die Region Wu im Unteren Yangtse.",
+          "originEn": "Wu refers to the ancient state/region of Wu on the lower Yangtze.",
+          "noteDe": "Territorialnamen wurden zu großen Klan-Nachnamen. Wu ist in Ost- und Südchina besonders häufig. Nationale Ranglisten führen Wu in den Top-10 der Fortsetzung.",
+          "noteEn": "Territorial names became major clan surnames. Wu is especially common in eastern and southern China. National rankings place Wu in the continued top 10."
         },
         {
           "rank": 10,
           "name": "周",
-          "nameEn": "Zhou"
+          "nameEn": "Zhou",
+          "originDe": "周 geht auf die Zhou-Dynastie und verwandte Orts-/Klannamen zurück.",
+          "originEn": "Zhou goes back to the Zhou dynasty and related place/clan names.",
+          "noteDe": "Dynastische Prestigenamen erzeugten breite Nachnamensadoption. Zhou erscheint in der 2020er nationalen Häufigkeitsfortsetzung unter den ersten zehn. Auch hier gilt: ein Zeichen, viele Linien.",
+          "noteEn": "Dynastic prestige names produced broad surname adoption. Zhou appears in the 2020 national frequency continuation among the first ten. Again: one character, many lineages."
         }
       ]
     },
     "powerful": [
       {
-        "name": "旅蒙商与召庙经济网络",
-        "originDe": "商帮/绅商名称，与呼和浩特及省内市场相关。",
-        "originEn": "Merchant-bang/gentry-merchant name linked to Hohhot and provincial markets.",
-        "aboutDe": "旅蒙商以呼和浩特为对蒙贸易节点。 呼和浩特作为省会放大了这一商业网络的政治可见度。 会馆、码头与地方银行是其常见权力工具。",
-        "aboutEn": "Travelling Mongolia merchants used Hohhot as a trade node with Mongol markets. Hohhot as provincial capital amplified the network’s political visibility. Guild halls, wharves and local banks were common tools of power.",
-        "source": "https://en.wikipedia.org/wiki/Hohhot",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Hohhot"
-      },
-      {
-        "name": "呼和浩特官商与近代实业家族",
-        "originDe": "晚清到民国的官督商办与工厂主家族。",
-        "originEn": "Late-Qing to Republican official-merchant and factory-owner families.",
-        "aboutDe": "寺院经济与毛皮粮茶贸易支撑地方富族。 他们把省会变成区域资本结算地。 宅第与企业档案是主要史料痕迹。",
-        "aboutEn": "Monastery economies and fur–grain–tea trades supported local wealthy houses. They turned the provincial capital into a regional capital-settlement place. Mansions and firm archives are the main documentary traces.",
-        "source": "https://en.wikipedia.org/wiki/Hohhot",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Hohhot"
-      },
-      {
-        "name": "会馆与同乡网络精英",
-        "originDe": "同乡会馆把移民商人组织成城市上层。",
-        "originEn": "Native-place guild halls organised migrant merchants into an urban upper tier.",
-        "aboutDe": "在呼和浩特，会馆调解贸易纠纷并集资公益。 领袖家族借此获得地方声望。 这是中国省会城市反复出现的权力形式。",
-        "aboutEn": "In Hohhot, guild halls mediated trade disputes and funded public works. Leader families gained local prestige this way. This is a recurring power form in Chinese provincial capitals.",
-        "source": "https://en.wikipedia.org/wiki/Huiguan",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Huiguan"
-      },
-      {
-        "name": "当代省会企业与地产创始人层",
-        "originDe": "改革开放后省会聚集国企高管与民营企业家族。",
-        "originEn": "After reform, provincial capitals gathered SOE executives and private-firm families.",
-        "aboutDe": "呼和浩特的总部经济与城建投资造就新财富。 其结构常呈公司化，而非单一古典姓氏王朝。 仍构成今日最可见的财富精英。",
-        "aboutEn": "Hohhot’s HQ economy and urban investment created new wealth. Structure is often corporate rather than one classical surname dynasty. It still forms today’s most visible wealth elite.",
-        "source": "https://en.wikipedia.org/wiki/Hohhot",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Hohhot"
-      },
-      {
-        "name": "科举—士绅传统家族",
-        "originDe": "士绅家族靠功名、土地与地方公益维持地位。",
-        "originEn": "Gentry families maintained status via degrees, land and local philanthropy.",
-        "aboutDe": "在呼和浩特周边州县，士绅是传统治理中介。 省城书院与试馆强化其文化资本。 近代工商业兴起后他们部分转型为商绅。",
-        "aboutEn": "Around Hohhot’s counties, gentry were traditional governance intermediaries. Provincial academies and examination lodgings reinforced cultural capital. After modern industry rose, some transformed into merchant-gentry.",
-        "source": "https://en.wikipedia.org/wiki/Hohhot",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Hohhot"
+        "name": "德穆楚克栋鲁普 · Demchugdongrub (德王)",
+        "originDe": "Demchugdongrub (Prinz De) war ein namentlich bekannter politischer Führer der modernen Inneren Mongolei mit Bezug zum Raum Guihua/Hohhot.",
+        "originEn": "Demchugdongrub (Prince De) was a named modern Inner Mongolian political leader linked to the Guihua/Hohhot area.",
+        "aboutDe": "Seine Politik verband Adelstitel mit der Funktion einer regionalen Hauptstadt. Ein dokumentierter Personenname ist aussagekräftiger als anonyme „Handelsnetzwerke“. Die Geschichte ist komplex und wird hier knapp und ohne Ausschmückung festgehalten.",
+        "aboutEn": "His politics linked noble titles to regional-capital functions. A documented personal name is clearer than anonymous “trade networks”. The history is complex and is recorded here briefly without embellishment."
       }
     ],
     "vocab": [
@@ -665,7 +722,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "shenyang": {
     "leadDe": "Für Shenyang liegt selten eine öffentlich belegte städtische Nachnamen-Top-10 vor. Dieser Abschnitt zeigt die landesweite 2020er Rangliste (Festland-Haushaltsregister) und nennt einflussreiche Familien/Dynastien mit dokumentiertem Stadt- oder Regionsbezug.",
@@ -685,100 +744,102 @@
         {
           "rank": 1,
           "name": "王",
-          "nameEn": "Wang"
+          "nameEn": "Wang",
+          "originDe": "王 bedeutet wörtlich „König“; als Familienname geht er auf alte Adelstitel und mehrfach entstandene Linien zurück.",
+          "originEn": "Wang literally means “king”; as a surname it goes back to ancient noble titles and multiple lineages.",
+          "noteDe": "Mehrere historische Gruppen nahmen den Namen Wang an, daher die enorme Häufigkeit. Der MPS-Bericht 2020 nennt Wang als häufigsten Nachnamen des Festlands. Die Schreibung ist ein Zeichen, die Linien sind aber vielfältig.",
+          "noteEn": "Several historical groups adopted the surname Wang, hence the huge frequency. The 2020 MPS report names Wang as mainland China’s most common surname. The writing is one character, but the lineages are diverse."
         },
         {
           "rank": 2,
           "name": "李",
-          "nameEn": "Li"
+          "nameEn": "Li",
+          "originDe": "李 bezeichnet den Pflaumenbaum; der Familienname ist einer der ältesten und wurde von vielen Klans angenommen.",
+          "originEn": "Li denotes the plum tree; the surname is among the oldest and was adopted by many clans.",
+          "noteDe": "Kaiserliche und lokale Vergaben verstärkten die Verbreitung über Dynastien hinweg. 2020 zählt Li zu den fünf häufigsten Festlandsnamen. Li ist nicht eine einzige Blutlinie, sondern ein Sammelname vieler Stämme.",
+          "noteEn": "Imperial and local grants boosted its spread across dynasties. In 2020 Li ranks among the five most common mainland surnames. Li is not one single bloodline but a collective name of many clans."
         },
         {
           "rank": 3,
           "name": "张",
-          "nameEn": "Zhang"
+          "nameEn": "Zhang",
+          "originDe": "张 (張) hängt etymologisch mit „spannen/ausbreiten“ zusammen und wird traditionell mit Bogenhandwerk und frühen Klannamen verknüpft.",
+          "originEn": "Zhang is etymologically linked to “stretch/draw” and is traditionally tied to bow-craft and early clan names.",
+          "noteDe": "Der Name ist seit der Antike weit gestreut und heute einer der häufigsten. Der MPS-Bericht führt Zhang in den Top-5. Regionale Aussprache variiert, das Schriftzeichen bleibt gleich.",
+          "noteEn": "The name has been widely spread since antiquity and is among the most common today. The MPS report places Zhang in the top 5. Regional pronunciation varies; the character stays the same."
         },
         {
           "rank": 4,
           "name": "刘",
-          "nameEn": "Liu"
+          "nameEn": "Liu",
+          "originDe": "刘 (劉) ist ein alter Familienname; volksetymologische und historische Erklärungen verbinden ihn mit frühen Herrscherhäusern und Ortsnamen.",
+          "originEn": "Liu is an ancient surname; folk and historical explanations link it to early ruling houses and place names.",
+          "noteDe": "Als Han-kaiserlicher Name gewann Liu enorm an Prestige und Häufigkeit. 2020 gehört Liu zu den fünf häufigsten Festlandsnamen. Mehrere Ursprungsstränge werden in der Tradition genannt.",
+          "noteEn": "As a Han imperial name Liu gained enormous prestige and frequency. In 2020 Liu ranks among the five most common mainland surnames. Tradition records several origin strands."
         },
         {
           "rank": 5,
           "name": "陈",
-          "nameEn": "Chen"
+          "nameEn": "Chen",
+          "originDe": "陈 (陳) geht auf einen antiken Staats-/Ortsnamen zurück und wurde zum Klan- und Familiennamen.",
+          "originEn": "Chen goes back to an ancient state/place name and became a clan and family surname.",
+          "noteDe": "Besonders in Südchina ist Chen sehr dicht. Der MPS-Bericht nennt Chen unter den Top-5. Die Zeichenform ist einheitlich, die Stammbäume sind vielfältig.",
+          "noteEn": "Chen is especially dense in southern China. The MPS report names Chen among the top 5. The character form is uniform; the lineages are diverse."
         },
         {
           "rank": 6,
           "name": "杨",
-          "nameEn": "Yang"
+          "nameEn": "Yang",
+          "originDe": "杨 (楊) bezeichnet den Pappel-/Weidenbaum und ist ein alter Baumnamen-Familienname.",
+          "originEn": "Yang denotes the poplar/willow and is an ancient tree-based surname.",
+          "noteDe": "Baumnamen sind in China eine klassische Nachnamensschicht. Yang folgt in weit zitierten 2020er Fortsetzungen der nationalen Rangliste auf den Plätzen 6–10. Die Häufigkeit ist landesweit hoch.",
+          "noteEn": "Tree names are a classic Chinese surname layer. Yang follows in widely cited 2020 continuations of the national ranking on places 6–10. Frequency is high nationwide."
         },
         {
           "rank": 7,
           "name": "黄",
-          "nameEn": "Huang"
+          "nameEn": "Huang",
+          "originDe": "黄 (黃) bedeutet „gelb“ und ist zugleich ein alter Staaten-/Klanname.",
+          "originEn": "Huang means “yellow” and is also an ancient state/clan name.",
+          "noteDe": "Farbe und Herrschaftsname überlagern sich in der Tradition. Huang ist besonders im Süden häufig und erscheint in der nationalen Top-10-Fortsetzung. Es handelt sich um viele Linien unter einem Zeichen.",
+          "noteEn": "Colour and polity names overlap in tradition. Huang is especially common in the south and appears in the national top-10 continuation. Many lineages share one character."
         },
         {
           "rank": 8,
           "name": "赵",
-          "nameEn": "Zhao"
+          "nameEn": "Zhao",
+          "originDe": "赵 (趙) geht auf den antiken Staat Zhao und das Herrscherhaus zurück.",
+          "originEn": "Zhao goes back to the ancient state of Zhao and its ruling house.",
+          "noteDe": "Als dynastisch aufgeladener Name blieb Zhao über Jahrtausende präsent. In modernen nationalen Listen steht Zhao unter den häufigsten zehn. Die politische Frühgeschichte erklärt Prestige und Streuung.",
+          "noteEn": "As a dynastically charged name Zhao remained present for millennia. On modern national lists Zhao ranks among the most frequent ten. Early political history explains prestige and spread."
         },
         {
           "rank": 9,
           "name": "吴",
-          "nameEn": "Wu"
+          "nameEn": "Wu",
+          "originDe": "吴 (吳) bezieht sich auf den antiken Staat/die Region Wu im Unteren Yangtse.",
+          "originEn": "Wu refers to the ancient state/region of Wu on the lower Yangtze.",
+          "noteDe": "Territorialnamen wurden zu großen Klan-Nachnamen. Wu ist in Ost- und Südchina besonders häufig. Nationale Ranglisten führen Wu in den Top-10 der Fortsetzung.",
+          "noteEn": "Territorial names became major clan surnames. Wu is especially common in eastern and southern China. National rankings place Wu in the continued top 10."
         },
         {
           "rank": 10,
           "name": "周",
-          "nameEn": "Zhou"
+          "nameEn": "Zhou",
+          "originDe": "周 geht auf die Zhou-Dynastie und verwandte Orts-/Klannamen zurück.",
+          "originEn": "Zhou goes back to the Zhou dynasty and related place/clan names.",
+          "noteDe": "Dynastische Prestigenamen erzeugten breite Nachnamensadoption. Zhou erscheint in der 2020er nationalen Häufigkeitsfortsetzung unter den ersten zehn. Auch hier gilt: ein Zeichen, viele Linien.",
+          "noteEn": "Dynastic prestige names produced broad surname adoption. Zhou appears in the 2020 national frequency continuation among the first ten. Again: one character, many lineages."
         }
       ]
     },
     "powerful": [
       {
-        "name": "奉系—沈阳军政与工业家族",
-        "originDe": "商帮/绅商名称，与沈阳及省内市场相关。",
-        "originEn": "Merchant-bang/gentry-merchant name linked to Shenyang and provincial markets.",
-        "aboutDe": "奉系时期沈阳聚集军政与兵工财富。 沈阳作为省会放大了这一商业网络的政治可见度。 会馆、码头与地方银行是其常见权力工具。",
-        "aboutEn": "In the Fengtian clique era Shenyang pooled military-political and arsenal wealth. Shenyang as provincial capital amplified the network’s political visibility. Guild halls, wharves and local banks were common tools of power.",
-        "source": "https://en.wikipedia.org/wiki/Shenyang",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Shenyang"
-      },
-      {
-        "name": "沈阳官商与近代实业家族",
-        "originDe": "晚清到民国的官督商办与工厂主家族。",
-        "originEn": "Late-Qing to Republican official-merchant and factory-owner families.",
-        "aboutDe": "重工业基地传统继续塑造企业精英。 他们把省会变成区域资本结算地。 宅第与企业档案是主要史料痕迹。",
-        "aboutEn": "The heavy-industry base tradition continued to shape enterprise elites. They turned the provincial capital into a regional capital-settlement place. Mansions and firm archives are the main documentary traces.",
-        "source": "https://en.wikipedia.org/wiki/Shenyang",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Shenyang"
-      },
-      {
-        "name": "会馆与同乡网络精英",
-        "originDe": "同乡会馆把移民商人组织成城市上层。",
-        "originEn": "Native-place guild halls organised migrant merchants into an urban upper tier.",
-        "aboutDe": "在沈阳，会馆调解贸易纠纷并集资公益。 领袖家族借此获得地方声望。 这是中国省会城市反复出现的权力形式。",
-        "aboutEn": "In Shenyang, guild halls mediated trade disputes and funded public works. Leader families gained local prestige this way. This is a recurring power form in Chinese provincial capitals.",
-        "source": "https://en.wikipedia.org/wiki/Huiguan",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Huiguan"
-      },
-      {
-        "name": "当代省会企业与地产创始人层",
-        "originDe": "改革开放后省会聚集国企高管与民营企业家族。",
-        "originEn": "After reform, provincial capitals gathered SOE executives and private-firm families.",
-        "aboutDe": "沈阳的总部经济与城建投资造就新财富。 其结构常呈公司化，而非单一古典姓氏王朝。 仍构成今日最可见的财富精英。",
-        "aboutEn": "Shenyang’s HQ economy and urban investment created new wealth. Structure is often corporate rather than one classical surname dynasty. It still forms today’s most visible wealth elite.",
-        "source": "https://en.wikipedia.org/wiki/Shenyang",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Shenyang"
-      },
-      {
-        "name": "科举—士绅传统家族",
-        "originDe": "士绅家族靠功名、土地与地方公益维持地位。",
-        "originEn": "Gentry families maintained status via degrees, land and local philanthropy.",
-        "aboutDe": "在沈阳周边州县，士绅是传统治理中介。 省城书院与试馆强化其文化资本。 近代工商业兴起后他们部分转型为商绅。",
-        "aboutEn": "Around Shenyang’s counties, gentry were traditional governance intermediaries. Provincial academies and examination lodgings reinforced cultural capital. After modern industry rose, some transformed into merchant-gentry.",
-        "source": "https://en.wikipedia.org/wiki/Shenyang",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Shenyang"
+        "name": "张作霖 · Zhang Zuolin",
+        "originDe": "Zhang Zuolin war der Führer der Fengtian-Clique mit Basis in Mukden/Shenyang.",
+        "originEn": "Zhang Zuolin was the Fengtian clique leader based in Mukden/Shenyang.",
+        "aboutDe": "Militärpolitische und fiskalische Kontrolle machten die Zhang zu einer der namentlich klarsten Machtfamilien des Nordostens. Shenyang war ihre hauptstadtähnliche Basis. Ein namentliches Kriegsherren-Haus schlägt Gruppenlabels.",
+        "aboutEn": "Military-political and fiscal control made the Zhang among the Northeast’s most named power families. Shenyang was their capital-like base. A named warlord house beats group labels."
       }
     ],
     "vocab": [
@@ -798,7 +859,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "changchun": {
     "leadDe": "Für Changchun liegt selten eine öffentlich belegte städtische Nachnamen-Top-10 vor. Dieser Abschnitt zeigt die landesweite 2020er Rangliste (Festland-Haushaltsregister) und nennt einflussreiche Familien/Dynastien mit dokumentiertem Stadt- oder Regionsbezug.",
@@ -818,100 +881,102 @@
         {
           "rank": 1,
           "name": "王",
-          "nameEn": "Wang"
+          "nameEn": "Wang",
+          "originDe": "王 bedeutet wörtlich „König“; als Familienname geht er auf alte Adelstitel und mehrfach entstandene Linien zurück.",
+          "originEn": "Wang literally means “king”; as a surname it goes back to ancient noble titles and multiple lineages.",
+          "noteDe": "Mehrere historische Gruppen nahmen den Namen Wang an, daher die enorme Häufigkeit. Der MPS-Bericht 2020 nennt Wang als häufigsten Nachnamen des Festlands. Die Schreibung ist ein Zeichen, die Linien sind aber vielfältig.",
+          "noteEn": "Several historical groups adopted the surname Wang, hence the huge frequency. The 2020 MPS report names Wang as mainland China’s most common surname. The writing is one character, but the lineages are diverse."
         },
         {
           "rank": 2,
           "name": "李",
-          "nameEn": "Li"
+          "nameEn": "Li",
+          "originDe": "李 bezeichnet den Pflaumenbaum; der Familienname ist einer der ältesten und wurde von vielen Klans angenommen.",
+          "originEn": "Li denotes the plum tree; the surname is among the oldest and was adopted by many clans.",
+          "noteDe": "Kaiserliche und lokale Vergaben verstärkten die Verbreitung über Dynastien hinweg. 2020 zählt Li zu den fünf häufigsten Festlandsnamen. Li ist nicht eine einzige Blutlinie, sondern ein Sammelname vieler Stämme.",
+          "noteEn": "Imperial and local grants boosted its spread across dynasties. In 2020 Li ranks among the five most common mainland surnames. Li is not one single bloodline but a collective name of many clans."
         },
         {
           "rank": 3,
           "name": "张",
-          "nameEn": "Zhang"
+          "nameEn": "Zhang",
+          "originDe": "张 (張) hängt etymologisch mit „spannen/ausbreiten“ zusammen und wird traditionell mit Bogenhandwerk und frühen Klannamen verknüpft.",
+          "originEn": "Zhang is etymologically linked to “stretch/draw” and is traditionally tied to bow-craft and early clan names.",
+          "noteDe": "Der Name ist seit der Antike weit gestreut und heute einer der häufigsten. Der MPS-Bericht führt Zhang in den Top-5. Regionale Aussprache variiert, das Schriftzeichen bleibt gleich.",
+          "noteEn": "The name has been widely spread since antiquity and is among the most common today. The MPS report places Zhang in the top 5. Regional pronunciation varies; the character stays the same."
         },
         {
           "rank": 4,
           "name": "刘",
-          "nameEn": "Liu"
+          "nameEn": "Liu",
+          "originDe": "刘 (劉) ist ein alter Familienname; volksetymologische und historische Erklärungen verbinden ihn mit frühen Herrscherhäusern und Ortsnamen.",
+          "originEn": "Liu is an ancient surname; folk and historical explanations link it to early ruling houses and place names.",
+          "noteDe": "Als Han-kaiserlicher Name gewann Liu enorm an Prestige und Häufigkeit. 2020 gehört Liu zu den fünf häufigsten Festlandsnamen. Mehrere Ursprungsstränge werden in der Tradition genannt.",
+          "noteEn": "As a Han imperial name Liu gained enormous prestige and frequency. In 2020 Liu ranks among the five most common mainland surnames. Tradition records several origin strands."
         },
         {
           "rank": 5,
           "name": "陈",
-          "nameEn": "Chen"
+          "nameEn": "Chen",
+          "originDe": "陈 (陳) geht auf einen antiken Staats-/Ortsnamen zurück und wurde zum Klan- und Familiennamen.",
+          "originEn": "Chen goes back to an ancient state/place name and became a clan and family surname.",
+          "noteDe": "Besonders in Südchina ist Chen sehr dicht. Der MPS-Bericht nennt Chen unter den Top-5. Die Zeichenform ist einheitlich, die Stammbäume sind vielfältig.",
+          "noteEn": "Chen is especially dense in southern China. The MPS report names Chen among the top 5. The character form is uniform; the lineages are diverse."
         },
         {
           "rank": 6,
           "name": "杨",
-          "nameEn": "Yang"
+          "nameEn": "Yang",
+          "originDe": "杨 (楊) bezeichnet den Pappel-/Weidenbaum und ist ein alter Baumnamen-Familienname.",
+          "originEn": "Yang denotes the poplar/willow and is an ancient tree-based surname.",
+          "noteDe": "Baumnamen sind in China eine klassische Nachnamensschicht. Yang folgt in weit zitierten 2020er Fortsetzungen der nationalen Rangliste auf den Plätzen 6–10. Die Häufigkeit ist landesweit hoch.",
+          "noteEn": "Tree names are a classic Chinese surname layer. Yang follows in widely cited 2020 continuations of the national ranking on places 6–10. Frequency is high nationwide."
         },
         {
           "rank": 7,
           "name": "黄",
-          "nameEn": "Huang"
+          "nameEn": "Huang",
+          "originDe": "黄 (黃) bedeutet „gelb“ und ist zugleich ein alter Staaten-/Klanname.",
+          "originEn": "Huang means “yellow” and is also an ancient state/clan name.",
+          "noteDe": "Farbe und Herrschaftsname überlagern sich in der Tradition. Huang ist besonders im Süden häufig und erscheint in der nationalen Top-10-Fortsetzung. Es handelt sich um viele Linien unter einem Zeichen.",
+          "noteEn": "Colour and polity names overlap in tradition. Huang is especially common in the south and appears in the national top-10 continuation. Many lineages share one character."
         },
         {
           "rank": 8,
           "name": "赵",
-          "nameEn": "Zhao"
+          "nameEn": "Zhao",
+          "originDe": "赵 (趙) geht auf den antiken Staat Zhao und das Herrscherhaus zurück.",
+          "originEn": "Zhao goes back to the ancient state of Zhao and its ruling house.",
+          "noteDe": "Als dynastisch aufgeladener Name blieb Zhao über Jahrtausende präsent. In modernen nationalen Listen steht Zhao unter den häufigsten zehn. Die politische Frühgeschichte erklärt Prestige und Streuung.",
+          "noteEn": "As a dynastically charged name Zhao remained present for millennia. On modern national lists Zhao ranks among the most frequent ten. Early political history explains prestige and spread."
         },
         {
           "rank": 9,
           "name": "吴",
-          "nameEn": "Wu"
+          "nameEn": "Wu",
+          "originDe": "吴 (吳) bezieht sich auf den antiken Staat/die Region Wu im Unteren Yangtse.",
+          "originEn": "Wu refers to the ancient state/region of Wu on the lower Yangtze.",
+          "noteDe": "Territorialnamen wurden zu großen Klan-Nachnamen. Wu ist in Ost- und Südchina besonders häufig. Nationale Ranglisten führen Wu in den Top-10 der Fortsetzung.",
+          "noteEn": "Territorial names became major clan surnames. Wu is especially common in eastern and southern China. National rankings place Wu in the continued top 10."
         },
         {
           "rank": 10,
           "name": "周",
-          "nameEn": "Zhou"
+          "nameEn": "Zhou",
+          "originDe": "周 geht auf die Zhou-Dynastie und verwandte Orts-/Klannamen zurück.",
+          "originEn": "Zhou goes back to the Zhou dynasty and related place/clan names.",
+          "noteDe": "Dynastische Prestigenamen erzeugten breite Nachnamensadoption. Zhou erscheint in der 2020er nationalen Häufigkeitsfortsetzung unter den ersten zehn. Auch hier gilt: ein Zeichen, viele Linien.",
+          "noteEn": "Dynastic prestige names produced broad surname adoption. Zhou appears in the 2020 national frequency continuation among the first ten. Again: one character, many lineages."
         }
       ]
     },
     "powerful": [
       {
-        "name": "伪满—汽车工业相关精英",
-        "originDe": "商帮/绅商名称，与长春及省内市场相关。",
-        "originEn": "Merchant-bang/gentry-merchant name linked to Changchun and provincial markets.",
-        "aboutDe": "长春因伪满首都与后来一汽成为权力与工业双中心。 长春作为省会放大了这一商业网络的政治可见度。 会馆、码头与地方银行是其常见权力工具。",
-        "aboutEn": "Changchun became a dual centre of power and industry as Manchukuo capital and later FAW base. Changchun as provincial capital amplified the network’s political visibility. Guild halls, wharves and local banks were common tools of power.",
-        "source": "https://en.wikipedia.org/wiki/Changchun",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Changchun"
-      },
-      {
-        "name": "长春官商与近代实业家族",
-        "originDe": "晚清到民国的官督商办与工厂主家族。",
-        "originEn": "Late-Qing to Republican official-merchant and factory-owner families.",
-        "aboutDe": "汽车与轨道工业孕育企业管理者精英。 他们把省会变成区域资本结算地。 宅第与企业档案是主要史料痕迹。",
-        "aboutEn": "Auto and rail industries bred enterprise-manager elites. They turned the provincial capital into a regional capital-settlement place. Mansions and firm archives are the main documentary traces.",
-        "source": "https://en.wikipedia.org/wiki/Changchun",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Changchun"
-      },
-      {
-        "name": "会馆与同乡网络精英",
-        "originDe": "同乡会馆把移民商人组织成城市上层。",
-        "originEn": "Native-place guild halls organised migrant merchants into an urban upper tier.",
-        "aboutDe": "在长春，会馆调解贸易纠纷并集资公益。 领袖家族借此获得地方声望。 这是中国省会城市反复出现的权力形式。",
-        "aboutEn": "In Changchun, guild halls mediated trade disputes and funded public works. Leader families gained local prestige this way. This is a recurring power form in Chinese provincial capitals.",
-        "source": "https://en.wikipedia.org/wiki/Huiguan",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Huiguan"
-      },
-      {
-        "name": "当代省会企业与地产创始人层",
-        "originDe": "改革开放后省会聚集国企高管与民营企业家族。",
-        "originEn": "After reform, provincial capitals gathered SOE executives and private-firm families.",
-        "aboutDe": "长春的总部经济与城建投资造就新财富。 其结构常呈公司化，而非单一古典姓氏王朝。 仍构成今日最可见的财富精英。",
-        "aboutEn": "Changchun’s HQ economy and urban investment created new wealth. Structure is often corporate rather than one classical surname dynasty. It still forms today’s most visible wealth elite.",
-        "source": "https://en.wikipedia.org/wiki/Changchun",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Changchun"
-      },
-      {
-        "name": "科举—士绅传统家族",
-        "originDe": "士绅家族靠功名、土地与地方公益维持地位。",
-        "originEn": "Gentry families maintained status via degrees, land and local philanthropy.",
-        "aboutDe": "在长春周边州县，士绅是传统治理中介。 省城书院与试馆强化其文化资本。 近代工商业兴起后他们部分转型为商绅。",
-        "aboutEn": "Around Changchun’s counties, gentry were traditional governance intermediaries. Provincial academies and examination lodgings reinforced cultural capital. After modern industry rose, some transformed into merchant-gentry.",
-        "source": "https://en.wikipedia.org/wiki/Changchun",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Changchun"
+        "name": "溥仪 · Puyi (Mandschukuo)",
+        "originDe": "Puyi war in Changchun als Kaiser von Mandschukuo ein namentlicher marionettenartiger Kolonialherrscher.",
+        "originEn": "Puyi in Changchun as Manchukuo emperor was a named colonial puppet ruler.",
+        "aboutDe": "Die Hauptstadtfunktion Mandschukuos bindet den letzten Aisin-Gioro-Kaiser an Changchun. Das ist tragische, aber namentliche Macht — nicht abstrakte „Autoindustrie-Eliten“. Der Stadtbezug ist klar.",
+        "aboutEn": "Manchukuo capital functions bind the last Aisin-Gioro emperor to Changchun. This is tragic named power, not abstract “auto-industry elites”. The city link is clear."
       }
     ],
     "vocab": [
@@ -931,7 +996,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "harbin": {
     "leadDe": "Für Harbin liegt selten eine öffentlich belegte städtische Nachnamen-Top-10 vor. Dieser Abschnitt zeigt die landesweite 2020er Rangliste (Festland-Haushaltsregister) und nennt einflussreiche Familien/Dynastien mit dokumentiertem Stadt- oder Regionsbezug.",
@@ -951,100 +1018,102 @@
         {
           "rank": 1,
           "name": "王",
-          "nameEn": "Wang"
+          "nameEn": "Wang",
+          "originDe": "王 bedeutet wörtlich „König“; als Familienname geht er auf alte Adelstitel und mehrfach entstandene Linien zurück.",
+          "originEn": "Wang literally means “king”; as a surname it goes back to ancient noble titles and multiple lineages.",
+          "noteDe": "Mehrere historische Gruppen nahmen den Namen Wang an, daher die enorme Häufigkeit. Der MPS-Bericht 2020 nennt Wang als häufigsten Nachnamen des Festlands. Die Schreibung ist ein Zeichen, die Linien sind aber vielfältig.",
+          "noteEn": "Several historical groups adopted the surname Wang, hence the huge frequency. The 2020 MPS report names Wang as mainland China’s most common surname. The writing is one character, but the lineages are diverse."
         },
         {
           "rank": 2,
           "name": "李",
-          "nameEn": "Li"
+          "nameEn": "Li",
+          "originDe": "李 bezeichnet den Pflaumenbaum; der Familienname ist einer der ältesten und wurde von vielen Klans angenommen.",
+          "originEn": "Li denotes the plum tree; the surname is among the oldest and was adopted by many clans.",
+          "noteDe": "Kaiserliche und lokale Vergaben verstärkten die Verbreitung über Dynastien hinweg. 2020 zählt Li zu den fünf häufigsten Festlandsnamen. Li ist nicht eine einzige Blutlinie, sondern ein Sammelname vieler Stämme.",
+          "noteEn": "Imperial and local grants boosted its spread across dynasties. In 2020 Li ranks among the five most common mainland surnames. Li is not one single bloodline but a collective name of many clans."
         },
         {
           "rank": 3,
           "name": "张",
-          "nameEn": "Zhang"
+          "nameEn": "Zhang",
+          "originDe": "张 (張) hängt etymologisch mit „spannen/ausbreiten“ zusammen und wird traditionell mit Bogenhandwerk und frühen Klannamen verknüpft.",
+          "originEn": "Zhang is etymologically linked to “stretch/draw” and is traditionally tied to bow-craft and early clan names.",
+          "noteDe": "Der Name ist seit der Antike weit gestreut und heute einer der häufigsten. Der MPS-Bericht führt Zhang in den Top-5. Regionale Aussprache variiert, das Schriftzeichen bleibt gleich.",
+          "noteEn": "The name has been widely spread since antiquity and is among the most common today. The MPS report places Zhang in the top 5. Regional pronunciation varies; the character stays the same."
         },
         {
           "rank": 4,
           "name": "刘",
-          "nameEn": "Liu"
+          "nameEn": "Liu",
+          "originDe": "刘 (劉) ist ein alter Familienname; volksetymologische und historische Erklärungen verbinden ihn mit frühen Herrscherhäusern und Ortsnamen.",
+          "originEn": "Liu is an ancient surname; folk and historical explanations link it to early ruling houses and place names.",
+          "noteDe": "Als Han-kaiserlicher Name gewann Liu enorm an Prestige und Häufigkeit. 2020 gehört Liu zu den fünf häufigsten Festlandsnamen. Mehrere Ursprungsstränge werden in der Tradition genannt.",
+          "noteEn": "As a Han imperial name Liu gained enormous prestige and frequency. In 2020 Liu ranks among the five most common mainland surnames. Tradition records several origin strands."
         },
         {
           "rank": 5,
           "name": "陈",
-          "nameEn": "Chen"
+          "nameEn": "Chen",
+          "originDe": "陈 (陳) geht auf einen antiken Staats-/Ortsnamen zurück und wurde zum Klan- und Familiennamen.",
+          "originEn": "Chen goes back to an ancient state/place name and became a clan and family surname.",
+          "noteDe": "Besonders in Südchina ist Chen sehr dicht. Der MPS-Bericht nennt Chen unter den Top-5. Die Zeichenform ist einheitlich, die Stammbäume sind vielfältig.",
+          "noteEn": "Chen is especially dense in southern China. The MPS report names Chen among the top 5. The character form is uniform; the lineages are diverse."
         },
         {
           "rank": 6,
           "name": "杨",
-          "nameEn": "Yang"
+          "nameEn": "Yang",
+          "originDe": "杨 (楊) bezeichnet den Pappel-/Weidenbaum und ist ein alter Baumnamen-Familienname.",
+          "originEn": "Yang denotes the poplar/willow and is an ancient tree-based surname.",
+          "noteDe": "Baumnamen sind in China eine klassische Nachnamensschicht. Yang folgt in weit zitierten 2020er Fortsetzungen der nationalen Rangliste auf den Plätzen 6–10. Die Häufigkeit ist landesweit hoch.",
+          "noteEn": "Tree names are a classic Chinese surname layer. Yang follows in widely cited 2020 continuations of the national ranking on places 6–10. Frequency is high nationwide."
         },
         {
           "rank": 7,
           "name": "黄",
-          "nameEn": "Huang"
+          "nameEn": "Huang",
+          "originDe": "黄 (黃) bedeutet „gelb“ und ist zugleich ein alter Staaten-/Klanname.",
+          "originEn": "Huang means “yellow” and is also an ancient state/clan name.",
+          "noteDe": "Farbe und Herrschaftsname überlagern sich in der Tradition. Huang ist besonders im Süden häufig und erscheint in der nationalen Top-10-Fortsetzung. Es handelt sich um viele Linien unter einem Zeichen.",
+          "noteEn": "Colour and polity names overlap in tradition. Huang is especially common in the south and appears in the national top-10 continuation. Many lineages share one character."
         },
         {
           "rank": 8,
           "name": "赵",
-          "nameEn": "Zhao"
+          "nameEn": "Zhao",
+          "originDe": "赵 (趙) geht auf den antiken Staat Zhao und das Herrscherhaus zurück.",
+          "originEn": "Zhao goes back to the ancient state of Zhao and its ruling house.",
+          "noteDe": "Als dynastisch aufgeladener Name blieb Zhao über Jahrtausende präsent. In modernen nationalen Listen steht Zhao unter den häufigsten zehn. Die politische Frühgeschichte erklärt Prestige und Streuung.",
+          "noteEn": "As a dynastically charged name Zhao remained present for millennia. On modern national lists Zhao ranks among the most frequent ten. Early political history explains prestige and spread."
         },
         {
           "rank": 9,
           "name": "吴",
-          "nameEn": "Wu"
+          "nameEn": "Wu",
+          "originDe": "吴 (吳) bezieht sich auf den antiken Staat/die Region Wu im Unteren Yangtse.",
+          "originEn": "Wu refers to the ancient state/region of Wu on the lower Yangtze.",
+          "noteDe": "Territorialnamen wurden zu großen Klan-Nachnamen. Wu ist in Ost- und Südchina besonders häufig. Nationale Ranglisten führen Wu in den Top-10 der Fortsetzung.",
+          "noteEn": "Territorial names became major clan surnames. Wu is especially common in eastern and southern China. National rankings place Wu in the continued top 10."
         },
         {
           "rank": 10,
           "name": "周",
-          "nameEn": "Zhou"
+          "nameEn": "Zhou",
+          "originDe": "周 geht auf die Zhou-Dynastie und verwandte Orts-/Klannamen zurück.",
+          "originEn": "Zhou goes back to the Zhou dynasty and related place/clan names.",
+          "noteDe": "Dynastische Prestigenamen erzeugten breite Nachnamensadoption. Zhou erscheint in der 2020er nationalen Häufigkeitsfortsetzung unter den ersten zehn. Auch hier gilt: ein Zeichen, viele Linien.",
+          "noteEn": "Dynastic prestige names produced broad surname adoption. Zhou appears in the 2020 national frequency continuation among the first ten. Again: one character, many lineages."
         }
       ]
     },
     "powerful": [
       {
-        "name": "中东铁路与侨商家族",
-        "originDe": "商帮/绅商名称，与哈尔滨及省内市场相关。",
-        "originEn": "Merchant-bang/gentry-merchant name linked to Harbin and provincial markets.",
-        "aboutDe": "中东铁路使哈尔滨成为侨商与粮食贸易都市。 哈尔滨作为省会放大了这一商业网络的政治可见度。 会馆、码头与地方银行是其常见权力工具。",
-        "aboutEn": "The Chinese Eastern Railway made Harbin a city of expatriate merchants and grain trade. Harbin as provincial capital amplified the network’s political visibility. Guild halls, wharves and local banks were common tools of power.",
-        "source": "https://en.wikipedia.org/wiki/Harbin",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Harbin"
-      },
-      {
-        "name": "哈尔滨官商与近代实业家族",
-        "originDe": "晚清到民国的官督商办与工厂主家族。",
-        "originEn": "Late-Qing to Republican official-merchant and factory-owner families.",
-        "aboutDe": "俄侨、犹太商人和华商共同塑造早期财富结构。 他们把省会变成区域资本结算地。 宅第与企业档案是主要史料痕迹。",
-        "aboutEn": "Russian, Jewish and Chinese merchants jointly shaped early wealth structures. They turned the provincial capital into a regional capital-settlement place. Mansions and firm archives are the main documentary traces.",
-        "source": "https://en.wikipedia.org/wiki/Harbin",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Harbin"
-      },
-      {
-        "name": "会馆与同乡网络精英",
-        "originDe": "同乡会馆把移民商人组织成城市上层。",
-        "originEn": "Native-place guild halls organised migrant merchants into an urban upper tier.",
-        "aboutDe": "在哈尔滨，会馆调解贸易纠纷并集资公益。 领袖家族借此获得地方声望。 这是中国省会城市反复出现的权力形式。",
-        "aboutEn": "In Harbin, guild halls mediated trade disputes and funded public works. Leader families gained local prestige this way. This is a recurring power form in Chinese provincial capitals.",
-        "source": "https://en.wikipedia.org/wiki/Huiguan",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Huiguan"
-      },
-      {
-        "name": "当代省会企业与地产创始人层",
-        "originDe": "改革开放后省会聚集国企高管与民营企业家族。",
-        "originEn": "After reform, provincial capitals gathered SOE executives and private-firm families.",
-        "aboutDe": "哈尔滨的总部经济与城建投资造就新财富。 其结构常呈公司化，而非单一古典姓氏王朝。 仍构成今日最可见的财富精英。",
-        "aboutEn": "Harbin’s HQ economy and urban investment created new wealth. Structure is often corporate rather than one classical surname dynasty. It still forms today’s most visible wealth elite.",
-        "source": "https://en.wikipedia.org/wiki/Harbin",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Harbin"
-      },
-      {
-        "name": "科举—士绅传统家族",
-        "originDe": "士绅家族靠功名、土地与地方公益维持地位。",
-        "originEn": "Gentry families maintained status via degrees, land and local philanthropy.",
-        "aboutDe": "在哈尔滨周边州县，士绅是传统治理中介。 省城书院与试馆强化其文化资本。 近代工商业兴起后他们部分转型为商绅。",
-        "aboutEn": "Around Harbin’s counties, gentry were traditional governance intermediaries. Provincial academies and examination lodgings reinforced cultural capital. After modern industry rose, some transformed into merchant-gentry.",
-        "source": "https://en.wikipedia.org/wiki/Harbin",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Harbin"
+        "name": "张廷阁 · Zhang Tingge",
+        "originDe": "Zhang Tingge war ein bekannter nationaler Kapitalist Harbins in der Mehlmüllerei.",
+        "originEn": "Zhang Tingge was a famed Harbin national capitalist in flour milling.",
+        "aboutDe": "Industriekapital in der CER-Stadt hinterließ namentliche Unternehmer. Harbin hatte russische und chinesische Kaufleute nebeneinander. Ein Personenname ersetzt generische „Auslandsnetzwerke“.",
+        "aboutEn": "Industrial capital in the CER city left named entrepreneurs. Harbin had Russian and Chinese merchants side by side. A personal name replaces generic “expatriate networks”."
       }
     ],
     "vocab": [
@@ -1064,7 +1133,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "shanghai": {
     "leadDe": "Für Shanghai liegt selten eine öffentlich belegte städtische Nachnamen-Top-10 vor. Dieser Abschnitt zeigt die landesweite 2020er Rangliste (Festland-Haushaltsregister) und nennt einflussreiche Familien/Dynastien mit dokumentiertem Stadt- oder Regionsbezug.",
@@ -1084,100 +1155,130 @@
         {
           "rank": 1,
           "name": "王",
-          "nameEn": "Wang"
+          "nameEn": "Wang",
+          "originDe": "王 bedeutet wörtlich „König“; als Familienname geht er auf alte Adelstitel und mehrfach entstandene Linien zurück.",
+          "originEn": "Wang literally means “king”; as a surname it goes back to ancient noble titles and multiple lineages.",
+          "noteDe": "Mehrere historische Gruppen nahmen den Namen Wang an, daher die enorme Häufigkeit. Der MPS-Bericht 2020 nennt Wang als häufigsten Nachnamen des Festlands. Die Schreibung ist ein Zeichen, die Linien sind aber vielfältig.",
+          "noteEn": "Several historical groups adopted the surname Wang, hence the huge frequency. The 2020 MPS report names Wang as mainland China’s most common surname. The writing is one character, but the lineages are diverse."
         },
         {
           "rank": 2,
           "name": "李",
-          "nameEn": "Li"
+          "nameEn": "Li",
+          "originDe": "李 bezeichnet den Pflaumenbaum; der Familienname ist einer der ältesten und wurde von vielen Klans angenommen.",
+          "originEn": "Li denotes the plum tree; the surname is among the oldest and was adopted by many clans.",
+          "noteDe": "Kaiserliche und lokale Vergaben verstärkten die Verbreitung über Dynastien hinweg. 2020 zählt Li zu den fünf häufigsten Festlandsnamen. Li ist nicht eine einzige Blutlinie, sondern ein Sammelname vieler Stämme.",
+          "noteEn": "Imperial and local grants boosted its spread across dynasties. In 2020 Li ranks among the five most common mainland surnames. Li is not one single bloodline but a collective name of many clans."
         },
         {
           "rank": 3,
           "name": "张",
-          "nameEn": "Zhang"
+          "nameEn": "Zhang",
+          "originDe": "张 (張) hängt etymologisch mit „spannen/ausbreiten“ zusammen und wird traditionell mit Bogenhandwerk und frühen Klannamen verknüpft.",
+          "originEn": "Zhang is etymologically linked to “stretch/draw” and is traditionally tied to bow-craft and early clan names.",
+          "noteDe": "Der Name ist seit der Antike weit gestreut und heute einer der häufigsten. Der MPS-Bericht führt Zhang in den Top-5. Regionale Aussprache variiert, das Schriftzeichen bleibt gleich.",
+          "noteEn": "The name has been widely spread since antiquity and is among the most common today. The MPS report places Zhang in the top 5. Regional pronunciation varies; the character stays the same."
         },
         {
           "rank": 4,
           "name": "刘",
-          "nameEn": "Liu"
+          "nameEn": "Liu",
+          "originDe": "刘 (劉) ist ein alter Familienname; volksetymologische und historische Erklärungen verbinden ihn mit frühen Herrscherhäusern und Ortsnamen.",
+          "originEn": "Liu is an ancient surname; folk and historical explanations link it to early ruling houses and place names.",
+          "noteDe": "Als Han-kaiserlicher Name gewann Liu enorm an Prestige und Häufigkeit. 2020 gehört Liu zu den fünf häufigsten Festlandsnamen. Mehrere Ursprungsstränge werden in der Tradition genannt.",
+          "noteEn": "As a Han imperial name Liu gained enormous prestige and frequency. In 2020 Liu ranks among the five most common mainland surnames. Tradition records several origin strands."
         },
         {
           "rank": 5,
           "name": "陈",
-          "nameEn": "Chen"
+          "nameEn": "Chen",
+          "originDe": "陈 (陳) geht auf einen antiken Staats-/Ortsnamen zurück und wurde zum Klan- und Familiennamen.",
+          "originEn": "Chen goes back to an ancient state/place name and became a clan and family surname.",
+          "noteDe": "Besonders in Südchina ist Chen sehr dicht. Der MPS-Bericht nennt Chen unter den Top-5. Die Zeichenform ist einheitlich, die Stammbäume sind vielfältig.",
+          "noteEn": "Chen is especially dense in southern China. The MPS report names Chen among the top 5. The character form is uniform; the lineages are diverse."
         },
         {
           "rank": 6,
           "name": "杨",
-          "nameEn": "Yang"
+          "nameEn": "Yang",
+          "originDe": "杨 (楊) bezeichnet den Pappel-/Weidenbaum und ist ein alter Baumnamen-Familienname.",
+          "originEn": "Yang denotes the poplar/willow and is an ancient tree-based surname.",
+          "noteDe": "Baumnamen sind in China eine klassische Nachnamensschicht. Yang folgt in weit zitierten 2020er Fortsetzungen der nationalen Rangliste auf den Plätzen 6–10. Die Häufigkeit ist landesweit hoch.",
+          "noteEn": "Tree names are a classic Chinese surname layer. Yang follows in widely cited 2020 continuations of the national ranking on places 6–10. Frequency is high nationwide."
         },
         {
           "rank": 7,
           "name": "黄",
-          "nameEn": "Huang"
+          "nameEn": "Huang",
+          "originDe": "黄 (黃) bedeutet „gelb“ und ist zugleich ein alter Staaten-/Klanname.",
+          "originEn": "Huang means “yellow” and is also an ancient state/clan name.",
+          "noteDe": "Farbe und Herrschaftsname überlagern sich in der Tradition. Huang ist besonders im Süden häufig und erscheint in der nationalen Top-10-Fortsetzung. Es handelt sich um viele Linien unter einem Zeichen.",
+          "noteEn": "Colour and polity names overlap in tradition. Huang is especially common in the south and appears in the national top-10 continuation. Many lineages share one character."
         },
         {
           "rank": 8,
           "name": "赵",
-          "nameEn": "Zhao"
+          "nameEn": "Zhao",
+          "originDe": "赵 (趙) geht auf den antiken Staat Zhao und das Herrscherhaus zurück.",
+          "originEn": "Zhao goes back to the ancient state of Zhao and its ruling house.",
+          "noteDe": "Als dynastisch aufgeladener Name blieb Zhao über Jahrtausende präsent. In modernen nationalen Listen steht Zhao unter den häufigsten zehn. Die politische Frühgeschichte erklärt Prestige und Streuung.",
+          "noteEn": "As a dynastically charged name Zhao remained present for millennia. On modern national lists Zhao ranks among the most frequent ten. Early political history explains prestige and spread."
         },
         {
           "rank": 9,
           "name": "吴",
-          "nameEn": "Wu"
+          "nameEn": "Wu",
+          "originDe": "吴 (吳) bezieht sich auf den antiken Staat/die Region Wu im Unteren Yangtse.",
+          "originEn": "Wu refers to the ancient state/region of Wu on the lower Yangtze.",
+          "noteDe": "Territorialnamen wurden zu großen Klan-Nachnamen. Wu ist in Ost- und Südchina besonders häufig. Nationale Ranglisten führen Wu in den Top-10 der Fortsetzung.",
+          "noteEn": "Territorial names became major clan surnames. Wu is especially common in eastern and southern China. National rankings place Wu in the continued top 10."
         },
         {
           "rank": 10,
           "name": "周",
-          "nameEn": "Zhou"
+          "nameEn": "Zhou",
+          "originDe": "周 geht auf die Zhou-Dynastie und verwandte Orts-/Klannamen zurück.",
+          "originEn": "Zhou goes back to the Zhou dynasty and related place/clan names.",
+          "noteDe": "Dynastische Prestigenamen erzeugten breite Nachnamensadoption. Zhou erscheint in der 2020er nationalen Häufigkeitsfortsetzung unter den ersten zehn. Auch hier gilt: ein Zeichen, viele Linien.",
+          "noteEn": "Dynastic prestige names produced broad surname adoption. Zhou appears in the 2020 national frequency continuation among the first ten. Again: one character, many lineages."
         }
       ]
     },
     "powerful": [
       {
-        "name": "荣氏 · Rong family",
-        "originDe": "荣宗敬、荣德生开创的面粉/纺织工业家族。",
+        "name": "荣氏 · Rong",
+        "originDe": "Die Industriellenfamilie wurde von Rong Zongjing und Rong Desheng in Mehl und Textilien begründet.",
         "originEn": "Industrial family founded by Rong Zongjing and Rong Desheng in flour/textiles.",
-        "aboutDe": "荣氏在上海建成庞大的轻工企业群。 “面粉大王”等称号反映其财富规模。 荣毅仁等后人仍与上海工商业史相连。",
-        "aboutEn": "The Rongs built a vast light-industry cluster in Shanghai. Titles like “flour king” reflect their scale of wealth. Later figures such as Rong Yiren remain tied to Shanghai’s industrial history.",
-        "source": "https://en.wikipedia.org/wiki/Rong_Yiren",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Rong_Yiren"
+        "aboutDe": "Die Rong bauten in Shanghai ein großes Leichtindustrie-Cluster auf. Titel wie „Mehlkönig“ spiegeln den Reichtum. Spätere Figuren wie Rong Yiren bleiben mit Shanghai verbunden.",
+        "aboutEn": "The Rongs built a vast light-industry cluster in Shanghai. Titles like “flour king” reflect wealth scale. Later figures such as Rong Yiren remain tied to Shanghai."
       },
       {
-        "name": "盛宣怀家族 · Sheng",
-        "originDe": "盛宣怀推动洋务实业，以上海为枢纽。",
+        "name": "盛宣怀 · Sheng Xuanhuai",
+        "originDe": "Sheng Xuanhuai trieb die Selbststärkungs-Industrie voran, mit Shanghai als Knoten.",
         "originEn": "Sheng Xuanhuai advanced Self-Strengthening industry with Shanghai as hub.",
-        "aboutDe": "轮船、电报、铁路与银行事业带来官商资本。 家族成为晚清上海显赫力量。 其模式体现官督商办的财富路径。",
-        "aboutEn": "Shipping, telegraph, rail and banking ventures brought official-merchant capital. The family became a late-Qing Shanghai force. Their model shows the official-supervised path to wealth.",
-        "source": "https://en.wikipedia.org/wiki/Sheng_Xuanhuai",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Sheng_Xuanhuai"
+        "aboutDe": "Schifffahrt, Telegraf, Bahn und Banken brachten Beamten-Kaufmanns-Kapital. Die Familie wurde zu einer Kraft des späten Qing-Shanghai. Ihr Modell zeigt beaufsichtigtes Unternehmerkapital.",
+        "aboutEn": "Shipping, telegraph, rail and banking brought official-merchant capital. The family became a late-Qing Shanghai force. Their model shows supervised entrepreneurial capital."
       },
       {
-        "name": "沙逊家族 · Sassoon",
-        "originDe": "塞法迪犹太商贾家族，外滩地产与贸易巨头。",
-        "originEn": "Bagphardi Jewish merchant family; Bund property and trade giants.",
-        "aboutDe": "沙逊洋行在租界上海积累巨额财富。 外滩建筑与金融网络是其权力可见符号。 他们把上海接入全球资本。",
-        "aboutEn": "Sassoon firms amassed huge wealth in treaty-port Shanghai. Bund buildings and financial networks were visible signs of power. They plugged Shanghai into global capital.",
-        "source": "https://en.wikipedia.org/wiki/Sassoon_family",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Sassoon_family"
+        "name": "沙逊 · Sassoon",
+        "originDe": "Baghdadi-jüdische Kaufmannsfamilie; Giganten von Bund-Immobilien und Handel.",
+        "originEn": "Baghdadi Jewish merchant family; Bund property and trade giants.",
+        "aboutDe": "Sassoon-Firmen häuften im Vertragshafen Shanghai enormen Reichtum an. Bund-Gebäude sind sichtbare Machtzeichen. Sie schlossen Shanghai an globales Kapital an.",
+        "aboutEn": "Sassoon firms amassed huge wealth in treaty-port Shanghai. Bund buildings are visible power signs. They plugged Shanghai into global capital."
       },
       {
-        "name": "宁波帮 · Ningbo clique",
-        "originDe": "以宁波籍商人为主的上海商帮网络。",
-        "originEn": "Shanghai merchant-bang network of mainly Ningbo-origin traders.",
-        "aboutDe": "航运、银行与同乡组织支撑其影响力。 商会政治中常见宁波帮领袖。 它是近代上海最强商帮之一。",
-        "aboutEn": "Shipping, banking and native-place organisations underpinned influence. Ningbo-clique leaders were common in chamber politics. It was one of modern Shanghai’s strongest merchant groups.",
-        "source": "https://en.wikipedia.org/wiki/Ningbo_Gang",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Ningbo_Gang"
-      },
-      {
-        "name": "嘉道理家族 · Kadoorie",
-        "originDe": "犹太商贾家族，电力与地产巨擘。",
+        "name": "嘉道理 · Kadoorie",
+        "originDe": "Jüdische Kaufmannsfamilie; Macht- und Immobiliengröße in Shanghai und Hongkong.",
         "originEn": "Jewish merchant family; power and property giants.",
-        "aboutDe": "嘉道理在上海与香港的公用事业与地产中积累财富。 其网络横跨租界商业与后来的香港资本。 上海时期是其崛起关键节点。",
-        "aboutEn": "The Kadoories built wealth in Shanghai and Hong Kong utilities and property. Their network spanned concession commerce and later Hong Kong capital. The Shanghai period was a key rise node.",
-        "source": "https://en.wikipedia.org/wiki/Kadoorie_family",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Kadoorie_family"
+        "aboutDe": "Die Kadoories bauten Vermögen in Versorgungs- und Immobilienunternehmen in Shanghai und Hongkong auf. Die Shanghaier Zeit war ein wichtiger Aufstiegsknoten. Ihr Netzwerk umspannte den Konzessionshandel.",
+        "aboutEn": "The Kadoories built wealth in Shanghai and Hong Kong utilities and property. The Shanghai period was a key rise node. Their network spanned concession commerce."
+      },
+      {
+        "name": "虞洽卿 · Yu Qiaqing",
+        "originDe": "Yu Qiaqing war ein Führer der Ningbo-Clique und Shanghaier Geschäftsmagnat.",
+        "originEn": "Yu Qiaqing was a Ningbo-clique leader and Shanghai business magnate.",
+        "aboutDe": "Schifffahrt und Kammerpolitik trugen seinen Einfluss. Er steht für die namentliche Führungsschicht zugewanderter Shanghaier Kaufmannsbänge. Die Ningbo-Clique war eine der prägenden Gruppen.",
+        "aboutEn": "Shipping and chamber politics underpinned his influence. He represents Shanghai migrant merchant bangs’ named leadership layer. The Ningbo clique was one of the defining groups."
       }
     ],
     "vocab": [
@@ -1217,100 +1318,109 @@
         {
           "rank": 1,
           "name": "王",
-          "nameEn": "Wang"
+          "nameEn": "Wang",
+          "originDe": "王 bedeutet wörtlich „König“; als Familienname geht er auf alte Adelstitel und mehrfach entstandene Linien zurück.",
+          "originEn": "Wang literally means “king”; as a surname it goes back to ancient noble titles and multiple lineages.",
+          "noteDe": "Mehrere historische Gruppen nahmen den Namen Wang an, daher die enorme Häufigkeit. Der MPS-Bericht 2020 nennt Wang als häufigsten Nachnamen des Festlands. Die Schreibung ist ein Zeichen, die Linien sind aber vielfältig.",
+          "noteEn": "Several historical groups adopted the surname Wang, hence the huge frequency. The 2020 MPS report names Wang as mainland China’s most common surname. The writing is one character, but the lineages are diverse."
         },
         {
           "rank": 2,
           "name": "李",
-          "nameEn": "Li"
+          "nameEn": "Li",
+          "originDe": "李 bezeichnet den Pflaumenbaum; der Familienname ist einer der ältesten und wurde von vielen Klans angenommen.",
+          "originEn": "Li denotes the plum tree; the surname is among the oldest and was adopted by many clans.",
+          "noteDe": "Kaiserliche und lokale Vergaben verstärkten die Verbreitung über Dynastien hinweg. 2020 zählt Li zu den fünf häufigsten Festlandsnamen. Li ist nicht eine einzige Blutlinie, sondern ein Sammelname vieler Stämme.",
+          "noteEn": "Imperial and local grants boosted its spread across dynasties. In 2020 Li ranks among the five most common mainland surnames. Li is not one single bloodline but a collective name of many clans."
         },
         {
           "rank": 3,
           "name": "张",
-          "nameEn": "Zhang"
+          "nameEn": "Zhang",
+          "originDe": "张 (張) hängt etymologisch mit „spannen/ausbreiten“ zusammen und wird traditionell mit Bogenhandwerk und frühen Klannamen verknüpft.",
+          "originEn": "Zhang is etymologically linked to “stretch/draw” and is traditionally tied to bow-craft and early clan names.",
+          "noteDe": "Der Name ist seit der Antike weit gestreut und heute einer der häufigsten. Der MPS-Bericht führt Zhang in den Top-5. Regionale Aussprache variiert, das Schriftzeichen bleibt gleich.",
+          "noteEn": "The name has been widely spread since antiquity and is among the most common today. The MPS report places Zhang in the top 5. Regional pronunciation varies; the character stays the same."
         },
         {
           "rank": 4,
           "name": "刘",
-          "nameEn": "Liu"
+          "nameEn": "Liu",
+          "originDe": "刘 (劉) ist ein alter Familienname; volksetymologische und historische Erklärungen verbinden ihn mit frühen Herrscherhäusern und Ortsnamen.",
+          "originEn": "Liu is an ancient surname; folk and historical explanations link it to early ruling houses and place names.",
+          "noteDe": "Als Han-kaiserlicher Name gewann Liu enorm an Prestige und Häufigkeit. 2020 gehört Liu zu den fünf häufigsten Festlandsnamen. Mehrere Ursprungsstränge werden in der Tradition genannt.",
+          "noteEn": "As a Han imperial name Liu gained enormous prestige and frequency. In 2020 Liu ranks among the five most common mainland surnames. Tradition records several origin strands."
         },
         {
           "rank": 5,
           "name": "陈",
-          "nameEn": "Chen"
+          "nameEn": "Chen",
+          "originDe": "陈 (陳) geht auf einen antiken Staats-/Ortsnamen zurück und wurde zum Klan- und Familiennamen.",
+          "originEn": "Chen goes back to an ancient state/place name and became a clan and family surname.",
+          "noteDe": "Besonders in Südchina ist Chen sehr dicht. Der MPS-Bericht nennt Chen unter den Top-5. Die Zeichenform ist einheitlich, die Stammbäume sind vielfältig.",
+          "noteEn": "Chen is especially dense in southern China. The MPS report names Chen among the top 5. The character form is uniform; the lineages are diverse."
         },
         {
           "rank": 6,
           "name": "杨",
-          "nameEn": "Yang"
+          "nameEn": "Yang",
+          "originDe": "杨 (楊) bezeichnet den Pappel-/Weidenbaum und ist ein alter Baumnamen-Familienname.",
+          "originEn": "Yang denotes the poplar/willow and is an ancient tree-based surname.",
+          "noteDe": "Baumnamen sind in China eine klassische Nachnamensschicht. Yang folgt in weit zitierten 2020er Fortsetzungen der nationalen Rangliste auf den Plätzen 6–10. Die Häufigkeit ist landesweit hoch.",
+          "noteEn": "Tree names are a classic Chinese surname layer. Yang follows in widely cited 2020 continuations of the national ranking on places 6–10. Frequency is high nationwide."
         },
         {
           "rank": 7,
           "name": "黄",
-          "nameEn": "Huang"
+          "nameEn": "Huang",
+          "originDe": "黄 (黃) bedeutet „gelb“ und ist zugleich ein alter Staaten-/Klanname.",
+          "originEn": "Huang means “yellow” and is also an ancient state/clan name.",
+          "noteDe": "Farbe und Herrschaftsname überlagern sich in der Tradition. Huang ist besonders im Süden häufig und erscheint in der nationalen Top-10-Fortsetzung. Es handelt sich um viele Linien unter einem Zeichen.",
+          "noteEn": "Colour and polity names overlap in tradition. Huang is especially common in the south and appears in the national top-10 continuation. Many lineages share one character."
         },
         {
           "rank": 8,
           "name": "赵",
-          "nameEn": "Zhao"
+          "nameEn": "Zhao",
+          "originDe": "赵 (趙) geht auf den antiken Staat Zhao und das Herrscherhaus zurück.",
+          "originEn": "Zhao goes back to the ancient state of Zhao and its ruling house.",
+          "noteDe": "Als dynastisch aufgeladener Name blieb Zhao über Jahrtausende präsent. In modernen nationalen Listen steht Zhao unter den häufigsten zehn. Die politische Frühgeschichte erklärt Prestige und Streuung.",
+          "noteEn": "As a dynastically charged name Zhao remained present for millennia. On modern national lists Zhao ranks among the most frequent ten. Early political history explains prestige and spread."
         },
         {
           "rank": 9,
           "name": "吴",
-          "nameEn": "Wu"
+          "nameEn": "Wu",
+          "originDe": "吴 (吳) bezieht sich auf den antiken Staat/die Region Wu im Unteren Yangtse.",
+          "originEn": "Wu refers to the ancient state/region of Wu on the lower Yangtze.",
+          "noteDe": "Territorialnamen wurden zu großen Klan-Nachnamen. Wu ist in Ost- und Südchina besonders häufig. Nationale Ranglisten führen Wu in den Top-10 der Fortsetzung.",
+          "noteEn": "Territorial names became major clan surnames. Wu is especially common in eastern and southern China. National rankings place Wu in the continued top 10."
         },
         {
           "rank": 10,
           "name": "周",
-          "nameEn": "Zhou"
+          "nameEn": "Zhou",
+          "originDe": "周 geht auf die Zhou-Dynastie und verwandte Orts-/Klannamen zurück.",
+          "originEn": "Zhou goes back to the Zhou dynasty and related place/clan names.",
+          "noteDe": "Dynastische Prestigenamen erzeugten breite Nachnamensadoption. Zhou erscheint in der 2020er nationalen Häufigkeitsfortsetzung unter den ersten zehn. Auch hier gilt: ein Zeichen, viele Linien.",
+          "noteEn": "Dynastic prestige names produced broad surname adoption. Zhou appears in the 2020 national frequency continuation among the first ten. Again: one character, many lineages."
         }
       ]
     },
     "powerful": [
       {
-        "name": "金陵绅商与民国首都精英",
-        "originDe": "商帮/绅商名称，与南京及省内市场相关。",
-        "originEn": "Merchant-bang/gentry-merchant name linked to Nanjing and provincial markets.",
-        "aboutDe": "南京作为历代都城/民国首都吸引官商家族。 南京作为省会放大了这一商业网络的政治可见度。 会馆、码头与地方银行是其常见权力工具。",
-        "aboutEn": "Nanjing as dynastic and Republican capital attracted official-merchant families. Nanjing as provincial capital amplified the network’s political visibility. Guild halls, wharves and local banks were common tools of power.",
-        "source": "https://en.wikipedia.org/wiki/Nanjing",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Nanjing"
+        "name": "曾国藩 · Zeng Guofan",
+        "originDe": "Zeng Guofan war der führende Qing-Staatsmann der Xiang-Armee; Nanjing war einer seiner zentralen politischen Schauplätze.",
+        "originEn": "Zeng Guofan was the leading Qing statesman of the Xiang Army; Nanjing was one of his central political stages.",
+        "aboutDe": "Als Generalgouverneur von Liangjiang saß die Macht um das Yamen in Nanjing. Sein Name steht für eine konkret belegte Beamten- und Militärdynastie der späten Qing-Zeit. Das ist spezifischer als das Label „Jinling-Kaufleute“.",
+        "aboutEn": "As Liangjiang governor-general, power sat around the yamen in Nanjing. His name stands for a concretely attested late-Qing official and military house. That is more specific than the label “Jinling merchants”."
       },
       {
-        "name": "南京官商与近代实业家族",
-        "originDe": "晚清到民国的官督商办与工厂主家族。",
-        "originEn": "Late-Qing to Republican official-merchant and factory-owner families.",
-        "aboutDe": "丝绸、教育与军政机构构成复合精英。 他们把省会变成区域资本结算地。 宅第与企业档案是主要史料痕迹。",
-        "aboutEn": "Silk, education and military-political institutions formed a composite elite. They turned the provincial capital into a regional capital-settlement place. Mansions and firm archives are the main documentary traces.",
-        "source": "https://en.wikipedia.org/wiki/Nanjing",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Nanjing"
-      },
-      {
-        "name": "会馆与同乡网络精英",
-        "originDe": "同乡会馆把移民商人组织成城市上层。",
-        "originEn": "Native-place guild halls organised migrant merchants into an urban upper tier.",
-        "aboutDe": "在南京，会馆调解贸易纠纷并集资公益。 领袖家族借此获得地方声望。 这是中国省会城市反复出现的权力形式。",
-        "aboutEn": "In Nanjing, guild halls mediated trade disputes and funded public works. Leader families gained local prestige this way. This is a recurring power form in Chinese provincial capitals.",
-        "source": "https://en.wikipedia.org/wiki/Huiguan",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Huiguan"
-      },
-      {
-        "name": "当代省会企业与地产创始人层",
-        "originDe": "改革开放后省会聚集国企高管与民营企业家族。",
-        "originEn": "After reform, provincial capitals gathered SOE executives and private-firm families.",
-        "aboutDe": "南京的总部经济与城建投资造就新财富。 其结构常呈公司化，而非单一古典姓氏王朝。 仍构成今日最可见的财富精英。",
-        "aboutEn": "Nanjing’s HQ economy and urban investment created new wealth. Structure is often corporate rather than one classical surname dynasty. It still forms today’s most visible wealth elite.",
-        "source": "https://en.wikipedia.org/wiki/Nanjing",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Nanjing"
-      },
-      {
-        "name": "科举—士绅传统家族",
-        "originDe": "士绅家族靠功名、土地与地方公益维持地位。",
-        "originEn": "Gentry families maintained status via degrees, land and local philanthropy.",
-        "aboutDe": "在南京周边州县，士绅是传统治理中介。 省城书院与试馆强化其文化资本。 近代工商业兴起后他们部分转型为商绅。",
-        "aboutEn": "Around Nanjing’s counties, gentry were traditional governance intermediaries. Provincial academies and examination lodgings reinforced cultural capital. After modern industry rose, some transformed into merchant-gentry.",
-        "source": "https://en.wikipedia.org/wiki/Nanjing",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Nanjing"
+        "name": "蒋氏 · Chiang",
+        "originDe": "Chiang Kai-shek nutzte Nanjing als Machtzentrum in der republikzeitlichen Hauptstadtphase.",
+        "originEn": "Chiang Kai-shek used Nanjing as the power centre in the Republic’s capital period.",
+        "aboutDe": "Die Chiang-Familienpolitik band sich an die Hauptstadtfunktion. Das ist eine namentliche moderne Machtfamilie, keine abstrakte Eliteschicht. Die Hauptstadtjahre Nanjings sind der Schlüsselbezug.",
+        "aboutEn": "Chiang family politics bound to capital functions. This is a named modern power family, not an abstract elite layer. Nanjing’s capital years are the key city link."
       }
     ],
     "vocab": [
@@ -1330,7 +1440,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "hangzhou": {
     "leadDe": "Für Hangzhou liegt selten eine öffentlich belegte städtische Nachnamen-Top-10 vor. Dieser Abschnitt zeigt die landesweite 2020er Rangliste (Festland-Haushaltsregister) und nennt einflussreiche Familien/Dynastien mit dokumentiertem Stadt- oder Regionsbezug.",
@@ -1350,100 +1462,102 @@
         {
           "rank": 1,
           "name": "王",
-          "nameEn": "Wang"
+          "nameEn": "Wang",
+          "originDe": "王 bedeutet wörtlich „König“; als Familienname geht er auf alte Adelstitel und mehrfach entstandene Linien zurück.",
+          "originEn": "Wang literally means “king”; as a surname it goes back to ancient noble titles and multiple lineages.",
+          "noteDe": "Mehrere historische Gruppen nahmen den Namen Wang an, daher die enorme Häufigkeit. Der MPS-Bericht 2020 nennt Wang als häufigsten Nachnamen des Festlands. Die Schreibung ist ein Zeichen, die Linien sind aber vielfältig.",
+          "noteEn": "Several historical groups adopted the surname Wang, hence the huge frequency. The 2020 MPS report names Wang as mainland China’s most common surname. The writing is one character, but the lineages are diverse."
         },
         {
           "rank": 2,
           "name": "李",
-          "nameEn": "Li"
+          "nameEn": "Li",
+          "originDe": "李 bezeichnet den Pflaumenbaum; der Familienname ist einer der ältesten und wurde von vielen Klans angenommen.",
+          "originEn": "Li denotes the plum tree; the surname is among the oldest and was adopted by many clans.",
+          "noteDe": "Kaiserliche und lokale Vergaben verstärkten die Verbreitung über Dynastien hinweg. 2020 zählt Li zu den fünf häufigsten Festlandsnamen. Li ist nicht eine einzige Blutlinie, sondern ein Sammelname vieler Stämme.",
+          "noteEn": "Imperial and local grants boosted its spread across dynasties. In 2020 Li ranks among the five most common mainland surnames. Li is not one single bloodline but a collective name of many clans."
         },
         {
           "rank": 3,
           "name": "张",
-          "nameEn": "Zhang"
+          "nameEn": "Zhang",
+          "originDe": "张 (張) hängt etymologisch mit „spannen/ausbreiten“ zusammen und wird traditionell mit Bogenhandwerk und frühen Klannamen verknüpft.",
+          "originEn": "Zhang is etymologically linked to “stretch/draw” and is traditionally tied to bow-craft and early clan names.",
+          "noteDe": "Der Name ist seit der Antike weit gestreut und heute einer der häufigsten. Der MPS-Bericht führt Zhang in den Top-5. Regionale Aussprache variiert, das Schriftzeichen bleibt gleich.",
+          "noteEn": "The name has been widely spread since antiquity and is among the most common today. The MPS report places Zhang in the top 5. Regional pronunciation varies; the character stays the same."
         },
         {
           "rank": 4,
           "name": "刘",
-          "nameEn": "Liu"
+          "nameEn": "Liu",
+          "originDe": "刘 (劉) ist ein alter Familienname; volksetymologische und historische Erklärungen verbinden ihn mit frühen Herrscherhäusern und Ortsnamen.",
+          "originEn": "Liu is an ancient surname; folk and historical explanations link it to early ruling houses and place names.",
+          "noteDe": "Als Han-kaiserlicher Name gewann Liu enorm an Prestige und Häufigkeit. 2020 gehört Liu zu den fünf häufigsten Festlandsnamen. Mehrere Ursprungsstränge werden in der Tradition genannt.",
+          "noteEn": "As a Han imperial name Liu gained enormous prestige and frequency. In 2020 Liu ranks among the five most common mainland surnames. Tradition records several origin strands."
         },
         {
           "rank": 5,
           "name": "陈",
-          "nameEn": "Chen"
+          "nameEn": "Chen",
+          "originDe": "陈 (陳) geht auf einen antiken Staats-/Ortsnamen zurück und wurde zum Klan- und Familiennamen.",
+          "originEn": "Chen goes back to an ancient state/place name and became a clan and family surname.",
+          "noteDe": "Besonders in Südchina ist Chen sehr dicht. Der MPS-Bericht nennt Chen unter den Top-5. Die Zeichenform ist einheitlich, die Stammbäume sind vielfältig.",
+          "noteEn": "Chen is especially dense in southern China. The MPS report names Chen among the top 5. The character form is uniform; the lineages are diverse."
         },
         {
           "rank": 6,
           "name": "杨",
-          "nameEn": "Yang"
+          "nameEn": "Yang",
+          "originDe": "杨 (楊) bezeichnet den Pappel-/Weidenbaum und ist ein alter Baumnamen-Familienname.",
+          "originEn": "Yang denotes the poplar/willow and is an ancient tree-based surname.",
+          "noteDe": "Baumnamen sind in China eine klassische Nachnamensschicht. Yang folgt in weit zitierten 2020er Fortsetzungen der nationalen Rangliste auf den Plätzen 6–10. Die Häufigkeit ist landesweit hoch.",
+          "noteEn": "Tree names are a classic Chinese surname layer. Yang follows in widely cited 2020 continuations of the national ranking on places 6–10. Frequency is high nationwide."
         },
         {
           "rank": 7,
           "name": "黄",
-          "nameEn": "Huang"
+          "nameEn": "Huang",
+          "originDe": "黄 (黃) bedeutet „gelb“ und ist zugleich ein alter Staaten-/Klanname.",
+          "originEn": "Huang means “yellow” and is also an ancient state/clan name.",
+          "noteDe": "Farbe und Herrschaftsname überlagern sich in der Tradition. Huang ist besonders im Süden häufig und erscheint in der nationalen Top-10-Fortsetzung. Es handelt sich um viele Linien unter einem Zeichen.",
+          "noteEn": "Colour and polity names overlap in tradition. Huang is especially common in the south and appears in the national top-10 continuation. Many lineages share one character."
         },
         {
           "rank": 8,
           "name": "赵",
-          "nameEn": "Zhao"
+          "nameEn": "Zhao",
+          "originDe": "赵 (趙) geht auf den antiken Staat Zhao und das Herrscherhaus zurück.",
+          "originEn": "Zhao goes back to the ancient state of Zhao and its ruling house.",
+          "noteDe": "Als dynastisch aufgeladener Name blieb Zhao über Jahrtausende präsent. In modernen nationalen Listen steht Zhao unter den häufigsten zehn. Die politische Frühgeschichte erklärt Prestige und Streuung.",
+          "noteEn": "As a dynastically charged name Zhao remained present for millennia. On modern national lists Zhao ranks among the most frequent ten. Early political history explains prestige and spread."
         },
         {
           "rank": 9,
           "name": "吴",
-          "nameEn": "Wu"
+          "nameEn": "Wu",
+          "originDe": "吴 (吳) bezieht sich auf den antiken Staat/die Region Wu im Unteren Yangtse.",
+          "originEn": "Wu refers to the ancient state/region of Wu on the lower Yangtze.",
+          "noteDe": "Territorialnamen wurden zu großen Klan-Nachnamen. Wu ist in Ost- und Südchina besonders häufig. Nationale Ranglisten führen Wu in den Top-10 der Fortsetzung.",
+          "noteEn": "Territorial names became major clan surnames. Wu is especially common in eastern and southern China. National rankings place Wu in the continued top 10."
         },
         {
           "rank": 10,
           "name": "周",
-          "nameEn": "Zhou"
+          "nameEn": "Zhou",
+          "originDe": "周 geht auf die Zhou-Dynastie und verwandte Orts-/Klannamen zurück.",
+          "originEn": "Zhou goes back to the Zhou dynasty and related place/clan names.",
+          "noteDe": "Dynastische Prestigenamen erzeugten breite Nachnamensadoption. Zhou erscheint in der 2020er nationalen Häufigkeitsfortsetzung unter den ersten zehn. Auch hier gilt: ein Zeichen, viele Linien.",
+          "noteEn": "Dynastic prestige names produced broad surname adoption. Zhou appears in the 2020 national frequency continuation among the first ten. Again: one character, many lineages."
         }
       ]
     },
     "powerful": [
       {
-        "name": "江南士绅与胡庆余堂等药商传统",
-        "originDe": "商帮/绅商名称，与杭州及省内市场相关。",
-        "originEn": "Merchant-bang/gentry-merchant name linked to Hangzhou and provincial markets.",
-        "aboutDe": "杭州士绅与药商（如胡雪岩相关传统）代表江南财富。 杭州作为省会放大了这一商业网络的政治可见度。 会馆、码头与地方银行是其常见权力工具。",
-        "aboutEn": "Hangzhou gentry and medicine merchants (traditions linked to Hu Xueyan) represent Jiangnan wealth. Hangzhou as provincial capital amplified the network’s political visibility. Guild halls, wharves and local banks were common tools of power.",
-        "source": "https://en.wikipedia.org/wiki/Hu_Xueyan",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Hu_Xueyan"
-      },
-      {
-        "name": "杭州官商与近代实业家族",
-        "originDe": "晚清到民国的官督商办与工厂主家族。",
-        "originEn": "Late-Qing to Republican official-merchant and factory-owner families.",
-        "aboutDe": "西湖地产与丝绸茶业延续商业精英。 他们把省会变成区域资本结算地。 宅第与企业档案是主要史料痕迹。",
-        "aboutEn": "West Lake property and silk/tea trades continued commercial elites. They turned the provincial capital into a regional capital-settlement place. Mansions and firm archives are the main documentary traces.",
-        "source": "https://en.wikipedia.org/wiki/Hu_Xueyan",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Hu_Xueyan"
-      },
-      {
-        "name": "会馆与同乡网络精英",
-        "originDe": "同乡会馆把移民商人组织成城市上层。",
-        "originEn": "Native-place guild halls organised migrant merchants into an urban upper tier.",
-        "aboutDe": "在杭州，会馆调解贸易纠纷并集资公益。 领袖家族借此获得地方声望。 这是中国省会城市反复出现的权力形式。",
-        "aboutEn": "In Hangzhou, guild halls mediated trade disputes and funded public works. Leader families gained local prestige this way. This is a recurring power form in Chinese provincial capitals.",
-        "source": "https://en.wikipedia.org/wiki/Huiguan",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Huiguan"
-      },
-      {
-        "name": "当代省会企业与地产创始人层",
-        "originDe": "改革开放后省会聚集国企高管与民营企业家族。",
-        "originEn": "After reform, provincial capitals gathered SOE executives and private-firm families.",
-        "aboutDe": "杭州的总部经济与城建投资造就新财富。 其结构常呈公司化，而非单一古典姓氏王朝。 仍构成今日最可见的财富精英。",
-        "aboutEn": "Hangzhou’s HQ economy and urban investment created new wealth. Structure is often corporate rather than one classical surname dynasty. It still forms today’s most visible wealth elite.",
-        "source": "https://en.wikipedia.org/wiki/Hu_Xueyan",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Hu_Xueyan"
-      },
-      {
-        "name": "科举—士绅传统家族",
-        "originDe": "士绅家族靠功名、土地与地方公益维持地位。",
-        "originEn": "Gentry families maintained status via degrees, land and local philanthropy.",
-        "aboutDe": "在杭州周边州县，士绅是传统治理中介。 省城书院与试馆强化其文化资本。 近代工商业兴起后他们部分转型为商绅。",
-        "aboutEn": "Around Hangzhou’s counties, gentry were traditional governance intermediaries. Provincial academies and examination lodgings reinforced cultural capital. After modern industry rose, some transformed into merchant-gentry.",
-        "source": "https://en.wikipedia.org/wiki/Hu_Xueyan",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Hu_Xueyan"
+        "name": "胡雪岩 · Hu Xueyan",
+        "originDe": "Hu Xueyan war ein bekannter spätqingzeitlicher Kaufmann aus Hangzhou/Jiangnan mit Beamtenrang.",
+        "originEn": "Hu Xueyan was a famed late-Qing Hangzhou/Jiangnan merchant with official rank.",
+        "aboutDe": "Wechselstuben und die Apotheke Hu Qing Yu Tang binden ihn an Hangzhou. Die Beamten-Kaufmanns-Kombination brachte enormen Reichtum und einen dramatischen Fall. Er ist Hangzhous namentlicher Kaufmanns-Inbegriff.",
+        "aboutEn": "Banks and the Hu Qing Yu Tang pharmacy bind him to Hangzhou. Official-merchant combination brought huge wealth and a dramatic collapse. He is Hangzhou’s named merchant exemplar."
       }
     ],
     "vocab": [
@@ -1463,7 +1577,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "hefei": {
     "leadDe": "Für Hefei liegt selten eine öffentlich belegte städtische Nachnamen-Top-10 vor. Dieser Abschnitt zeigt die landesweite 2020er Rangliste (Festland-Haushaltsregister) und nennt einflussreiche Familien/Dynastien mit dokumentiertem Stadt- oder Regionsbezug.",
@@ -1483,100 +1599,102 @@
         {
           "rank": 1,
           "name": "王",
-          "nameEn": "Wang"
+          "nameEn": "Wang",
+          "originDe": "王 bedeutet wörtlich „König“; als Familienname geht er auf alte Adelstitel und mehrfach entstandene Linien zurück.",
+          "originEn": "Wang literally means “king”; as a surname it goes back to ancient noble titles and multiple lineages.",
+          "noteDe": "Mehrere historische Gruppen nahmen den Namen Wang an, daher die enorme Häufigkeit. Der MPS-Bericht 2020 nennt Wang als häufigsten Nachnamen des Festlands. Die Schreibung ist ein Zeichen, die Linien sind aber vielfältig.",
+          "noteEn": "Several historical groups adopted the surname Wang, hence the huge frequency. The 2020 MPS report names Wang as mainland China’s most common surname. The writing is one character, but the lineages are diverse."
         },
         {
           "rank": 2,
           "name": "李",
-          "nameEn": "Li"
+          "nameEn": "Li",
+          "originDe": "李 bezeichnet den Pflaumenbaum; der Familienname ist einer der ältesten und wurde von vielen Klans angenommen.",
+          "originEn": "Li denotes the plum tree; the surname is among the oldest and was adopted by many clans.",
+          "noteDe": "Kaiserliche und lokale Vergaben verstärkten die Verbreitung über Dynastien hinweg. 2020 zählt Li zu den fünf häufigsten Festlandsnamen. Li ist nicht eine einzige Blutlinie, sondern ein Sammelname vieler Stämme.",
+          "noteEn": "Imperial and local grants boosted its spread across dynasties. In 2020 Li ranks among the five most common mainland surnames. Li is not one single bloodline but a collective name of many clans."
         },
         {
           "rank": 3,
           "name": "张",
-          "nameEn": "Zhang"
+          "nameEn": "Zhang",
+          "originDe": "张 (張) hängt etymologisch mit „spannen/ausbreiten“ zusammen und wird traditionell mit Bogenhandwerk und frühen Klannamen verknüpft.",
+          "originEn": "Zhang is etymologically linked to “stretch/draw” and is traditionally tied to bow-craft and early clan names.",
+          "noteDe": "Der Name ist seit der Antike weit gestreut und heute einer der häufigsten. Der MPS-Bericht führt Zhang in den Top-5. Regionale Aussprache variiert, das Schriftzeichen bleibt gleich.",
+          "noteEn": "The name has been widely spread since antiquity and is among the most common today. The MPS report places Zhang in the top 5. Regional pronunciation varies; the character stays the same."
         },
         {
           "rank": 4,
           "name": "刘",
-          "nameEn": "Liu"
+          "nameEn": "Liu",
+          "originDe": "刘 (劉) ist ein alter Familienname; volksetymologische und historische Erklärungen verbinden ihn mit frühen Herrscherhäusern und Ortsnamen.",
+          "originEn": "Liu is an ancient surname; folk and historical explanations link it to early ruling houses and place names.",
+          "noteDe": "Als Han-kaiserlicher Name gewann Liu enorm an Prestige und Häufigkeit. 2020 gehört Liu zu den fünf häufigsten Festlandsnamen. Mehrere Ursprungsstränge werden in der Tradition genannt.",
+          "noteEn": "As a Han imperial name Liu gained enormous prestige and frequency. In 2020 Liu ranks among the five most common mainland surnames. Tradition records several origin strands."
         },
         {
           "rank": 5,
           "name": "陈",
-          "nameEn": "Chen"
+          "nameEn": "Chen",
+          "originDe": "陈 (陳) geht auf einen antiken Staats-/Ortsnamen zurück und wurde zum Klan- und Familiennamen.",
+          "originEn": "Chen goes back to an ancient state/place name and became a clan and family surname.",
+          "noteDe": "Besonders in Südchina ist Chen sehr dicht. Der MPS-Bericht nennt Chen unter den Top-5. Die Zeichenform ist einheitlich, die Stammbäume sind vielfältig.",
+          "noteEn": "Chen is especially dense in southern China. The MPS report names Chen among the top 5. The character form is uniform; the lineages are diverse."
         },
         {
           "rank": 6,
           "name": "杨",
-          "nameEn": "Yang"
+          "nameEn": "Yang",
+          "originDe": "杨 (楊) bezeichnet den Pappel-/Weidenbaum und ist ein alter Baumnamen-Familienname.",
+          "originEn": "Yang denotes the poplar/willow and is an ancient tree-based surname.",
+          "noteDe": "Baumnamen sind in China eine klassische Nachnamensschicht. Yang folgt in weit zitierten 2020er Fortsetzungen der nationalen Rangliste auf den Plätzen 6–10. Die Häufigkeit ist landesweit hoch.",
+          "noteEn": "Tree names are a classic Chinese surname layer. Yang follows in widely cited 2020 continuations of the national ranking on places 6–10. Frequency is high nationwide."
         },
         {
           "rank": 7,
           "name": "黄",
-          "nameEn": "Huang"
+          "nameEn": "Huang",
+          "originDe": "黄 (黃) bedeutet „gelb“ und ist zugleich ein alter Staaten-/Klanname.",
+          "originEn": "Huang means “yellow” and is also an ancient state/clan name.",
+          "noteDe": "Farbe und Herrschaftsname überlagern sich in der Tradition. Huang ist besonders im Süden häufig und erscheint in der nationalen Top-10-Fortsetzung. Es handelt sich um viele Linien unter einem Zeichen.",
+          "noteEn": "Colour and polity names overlap in tradition. Huang is especially common in the south and appears in the national top-10 continuation. Many lineages share one character."
         },
         {
           "rank": 8,
           "name": "赵",
-          "nameEn": "Zhao"
+          "nameEn": "Zhao",
+          "originDe": "赵 (趙) geht auf den antiken Staat Zhao und das Herrscherhaus zurück.",
+          "originEn": "Zhao goes back to the ancient state of Zhao and its ruling house.",
+          "noteDe": "Als dynastisch aufgeladener Name blieb Zhao über Jahrtausende präsent. In modernen nationalen Listen steht Zhao unter den häufigsten zehn. Die politische Frühgeschichte erklärt Prestige und Streuung.",
+          "noteEn": "As a dynastically charged name Zhao remained present for millennia. On modern national lists Zhao ranks among the most frequent ten. Early political history explains prestige and spread."
         },
         {
           "rank": 9,
           "name": "吴",
-          "nameEn": "Wu"
+          "nameEn": "Wu",
+          "originDe": "吴 (吳) bezieht sich auf den antiken Staat/die Region Wu im Unteren Yangtse.",
+          "originEn": "Wu refers to the ancient state/region of Wu on the lower Yangtze.",
+          "noteDe": "Territorialnamen wurden zu großen Klan-Nachnamen. Wu ist in Ost- und Südchina besonders häufig. Nationale Ranglisten führen Wu in den Top-10 der Fortsetzung.",
+          "noteEn": "Territorial names became major clan surnames. Wu is especially common in eastern and southern China. National rankings place Wu in the continued top 10."
         },
         {
           "rank": 10,
           "name": "周",
-          "nameEn": "Zhou"
+          "nameEn": "Zhou",
+          "originDe": "周 geht auf die Zhou-Dynastie und verwandte Orts-/Klannamen zurück.",
+          "originEn": "Zhou goes back to the Zhou dynasty and related place/clan names.",
+          "noteDe": "Dynastische Prestigenamen erzeugten breite Nachnamensadoption. Zhou erscheint in der 2020er nationalen Häufigkeitsfortsetzung unter den ersten zehn. Auch hier gilt: ein Zeichen, viele Linien.",
+          "noteEn": "Dynastic prestige names produced broad surname adoption. Zhou appears in the 2020 national frequency continuation among the first ten. Again: one character, many lineages."
         }
       ]
     },
     "powerful": [
       {
-        "name": "江淮商绅与当代家电产业精英",
-        "originDe": "商帮/绅商名称，与合肥及省内市场相关。",
-        "originEn": "Merchant-bang/gentry-merchant name linked to Hefei and provincial markets.",
-        "aboutDe": "合肥传统商绅加上当代制造业总部形成新富。 合肥作为省会放大了这一商业网络的政治可见度。 会馆、码头与地方银行是其常见权力工具。",
-        "aboutEn": "Hefei’s traditional merchant-gentry plus modern manufacturing HQs formed new wealth. Hefei as provincial capital amplified the network’s political visibility. Guild halls, wharves and local banks were common tools of power.",
-        "source": "https://en.wikipedia.org/wiki/Hefei",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Hefei"
-      },
-      {
-        "name": "合肥官商与近代实业家族",
-        "originDe": "晚清到民国的官督商办与工厂主家族。",
-        "originEn": "Late-Qing to Republican official-merchant and factory-owner families.",
-        "aboutDe": "家电与新能源产业链造就企业家族/创始人层。 他们把省会变成区域资本结算地。 宅第与企业档案是主要史料痕迹。",
-        "aboutEn": "Appliance and new-energy chains created firm-family/founder layers. They turned the provincial capital into a regional capital-settlement place. Mansions and firm archives are the main documentary traces.",
-        "source": "https://en.wikipedia.org/wiki/Hefei",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Hefei"
-      },
-      {
-        "name": "会馆与同乡网络精英",
-        "originDe": "同乡会馆把移民商人组织成城市上层。",
-        "originEn": "Native-place guild halls organised migrant merchants into an urban upper tier.",
-        "aboutDe": "在合肥，会馆调解贸易纠纷并集资公益。 领袖家族借此获得地方声望。 这是中国省会城市反复出现的权力形式。",
-        "aboutEn": "In Hefei, guild halls mediated trade disputes and funded public works. Leader families gained local prestige this way. This is a recurring power form in Chinese provincial capitals.",
-        "source": "https://en.wikipedia.org/wiki/Huiguan",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Huiguan"
-      },
-      {
-        "name": "当代省会企业与地产创始人层",
-        "originDe": "改革开放后省会聚集国企高管与民营企业家族。",
-        "originEn": "After reform, provincial capitals gathered SOE executives and private-firm families.",
-        "aboutDe": "合肥的总部经济与城建投资造就新财富。 其结构常呈公司化，而非单一古典姓氏王朝。 仍构成今日最可见的财富精英。",
-        "aboutEn": "Hefei’s HQ economy and urban investment created new wealth. Structure is often corporate rather than one classical surname dynasty. It still forms today’s most visible wealth elite.",
-        "source": "https://en.wikipedia.org/wiki/Hefei",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Hefei"
-      },
-      {
-        "name": "科举—士绅传统家族",
-        "originDe": "士绅家族靠功名、土地与地方公益维持地位。",
-        "originEn": "Gentry families maintained status via degrees, land and local philanthropy.",
-        "aboutDe": "在合肥周边州县，士绅是传统治理中介。 省城书院与试馆强化其文化资本。 近代工商业兴起后他们部分转型为商绅。",
-        "aboutEn": "Around Hefei’s counties, gentry were traditional governance intermediaries. Provincial academies and examination lodgings reinforced cultural capital. After modern industry rose, some transformed into merchant-gentry.",
-        "source": "https://en.wikipedia.org/wiki/Hefei",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Hefei"
+        "name": "李鸿章 · Li Hongzhang",
+        "originDe": "Li Hongzhang war ein Großbeamter der späten Qing-Zeit aus Hefei.",
+        "originEn": "Li Hongzhang was a late-Qing grand official from Hefei.",
+        "aboutDe": "Die Li-Familie und die Huai-Armee wurzelten heimatlich in Hefei/Anhui. Nationale Macht knüpft hier an den lokalen Herkunftsort. Ein Personenname schlägt „Jianghuai-Kaufleute“.",
+        "aboutEn": "The Li family and Huai Army group rooted native place in Hefei/Anhui. National power links to local native place. Named beats “Jianghuai merchant-gentry”."
       }
     ],
     "vocab": [
@@ -1596,7 +1714,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "fuzhou": {
     "leadDe": "Für Fuzhou liegt selten eine öffentlich belegte städtische Nachnamen-Top-10 vor. Dieser Abschnitt zeigt die landesweite 2020er Rangliste (Festland-Haushaltsregister) und nennt einflussreiche Familien/Dynastien mit dokumentiertem Stadt- oder Regionsbezug.",
@@ -1616,100 +1736,102 @@
         {
           "rank": 1,
           "name": "王",
-          "nameEn": "Wang"
+          "nameEn": "Wang",
+          "originDe": "王 bedeutet wörtlich „König“; als Familienname geht er auf alte Adelstitel und mehrfach entstandene Linien zurück.",
+          "originEn": "Wang literally means “king”; as a surname it goes back to ancient noble titles and multiple lineages.",
+          "noteDe": "Mehrere historische Gruppen nahmen den Namen Wang an, daher die enorme Häufigkeit. Der MPS-Bericht 2020 nennt Wang als häufigsten Nachnamen des Festlands. Die Schreibung ist ein Zeichen, die Linien sind aber vielfältig.",
+          "noteEn": "Several historical groups adopted the surname Wang, hence the huge frequency. The 2020 MPS report names Wang as mainland China’s most common surname. The writing is one character, but the lineages are diverse."
         },
         {
           "rank": 2,
           "name": "李",
-          "nameEn": "Li"
+          "nameEn": "Li",
+          "originDe": "李 bezeichnet den Pflaumenbaum; der Familienname ist einer der ältesten und wurde von vielen Klans angenommen.",
+          "originEn": "Li denotes the plum tree; the surname is among the oldest and was adopted by many clans.",
+          "noteDe": "Kaiserliche und lokale Vergaben verstärkten die Verbreitung über Dynastien hinweg. 2020 zählt Li zu den fünf häufigsten Festlandsnamen. Li ist nicht eine einzige Blutlinie, sondern ein Sammelname vieler Stämme.",
+          "noteEn": "Imperial and local grants boosted its spread across dynasties. In 2020 Li ranks among the five most common mainland surnames. Li is not one single bloodline but a collective name of many clans."
         },
         {
           "rank": 3,
           "name": "张",
-          "nameEn": "Zhang"
+          "nameEn": "Zhang",
+          "originDe": "张 (張) hängt etymologisch mit „spannen/ausbreiten“ zusammen und wird traditionell mit Bogenhandwerk und frühen Klannamen verknüpft.",
+          "originEn": "Zhang is etymologically linked to “stretch/draw” and is traditionally tied to bow-craft and early clan names.",
+          "noteDe": "Der Name ist seit der Antike weit gestreut und heute einer der häufigsten. Der MPS-Bericht führt Zhang in den Top-5. Regionale Aussprache variiert, das Schriftzeichen bleibt gleich.",
+          "noteEn": "The name has been widely spread since antiquity and is among the most common today. The MPS report places Zhang in the top 5. Regional pronunciation varies; the character stays the same."
         },
         {
           "rank": 4,
           "name": "刘",
-          "nameEn": "Liu"
+          "nameEn": "Liu",
+          "originDe": "刘 (劉) ist ein alter Familienname; volksetymologische und historische Erklärungen verbinden ihn mit frühen Herrscherhäusern und Ortsnamen.",
+          "originEn": "Liu is an ancient surname; folk and historical explanations link it to early ruling houses and place names.",
+          "noteDe": "Als Han-kaiserlicher Name gewann Liu enorm an Prestige und Häufigkeit. 2020 gehört Liu zu den fünf häufigsten Festlandsnamen. Mehrere Ursprungsstränge werden in der Tradition genannt.",
+          "noteEn": "As a Han imperial name Liu gained enormous prestige and frequency. In 2020 Liu ranks among the five most common mainland surnames. Tradition records several origin strands."
         },
         {
           "rank": 5,
           "name": "陈",
-          "nameEn": "Chen"
+          "nameEn": "Chen",
+          "originDe": "陈 (陳) geht auf einen antiken Staats-/Ortsnamen zurück und wurde zum Klan- und Familiennamen.",
+          "originEn": "Chen goes back to an ancient state/place name and became a clan and family surname.",
+          "noteDe": "Besonders in Südchina ist Chen sehr dicht. Der MPS-Bericht nennt Chen unter den Top-5. Die Zeichenform ist einheitlich, die Stammbäume sind vielfältig.",
+          "noteEn": "Chen is especially dense in southern China. The MPS report names Chen among the top 5. The character form is uniform; the lineages are diverse."
         },
         {
           "rank": 6,
           "name": "杨",
-          "nameEn": "Yang"
+          "nameEn": "Yang",
+          "originDe": "杨 (楊) bezeichnet den Pappel-/Weidenbaum und ist ein alter Baumnamen-Familienname.",
+          "originEn": "Yang denotes the poplar/willow and is an ancient tree-based surname.",
+          "noteDe": "Baumnamen sind in China eine klassische Nachnamensschicht. Yang folgt in weit zitierten 2020er Fortsetzungen der nationalen Rangliste auf den Plätzen 6–10. Die Häufigkeit ist landesweit hoch.",
+          "noteEn": "Tree names are a classic Chinese surname layer. Yang follows in widely cited 2020 continuations of the national ranking on places 6–10. Frequency is high nationwide."
         },
         {
           "rank": 7,
           "name": "黄",
-          "nameEn": "Huang"
+          "nameEn": "Huang",
+          "originDe": "黄 (黃) bedeutet „gelb“ und ist zugleich ein alter Staaten-/Klanname.",
+          "originEn": "Huang means “yellow” and is also an ancient state/clan name.",
+          "noteDe": "Farbe und Herrschaftsname überlagern sich in der Tradition. Huang ist besonders im Süden häufig und erscheint in der nationalen Top-10-Fortsetzung. Es handelt sich um viele Linien unter einem Zeichen.",
+          "noteEn": "Colour and polity names overlap in tradition. Huang is especially common in the south and appears in the national top-10 continuation. Many lineages share one character."
         },
         {
           "rank": 8,
           "name": "赵",
-          "nameEn": "Zhao"
+          "nameEn": "Zhao",
+          "originDe": "赵 (趙) geht auf den antiken Staat Zhao und das Herrscherhaus zurück.",
+          "originEn": "Zhao goes back to the ancient state of Zhao and its ruling house.",
+          "noteDe": "Als dynastisch aufgeladener Name blieb Zhao über Jahrtausende präsent. In modernen nationalen Listen steht Zhao unter den häufigsten zehn. Die politische Frühgeschichte erklärt Prestige und Streuung.",
+          "noteEn": "As a dynastically charged name Zhao remained present for millennia. On modern national lists Zhao ranks among the most frequent ten. Early political history explains prestige and spread."
         },
         {
           "rank": 9,
           "name": "吴",
-          "nameEn": "Wu"
+          "nameEn": "Wu",
+          "originDe": "吴 (吳) bezieht sich auf den antiken Staat/die Region Wu im Unteren Yangtse.",
+          "originEn": "Wu refers to the ancient state/region of Wu on the lower Yangtze.",
+          "noteDe": "Territorialnamen wurden zu großen Klan-Nachnamen. Wu ist in Ost- und Südchina besonders häufig. Nationale Ranglisten führen Wu in den Top-10 der Fortsetzung.",
+          "noteEn": "Territorial names became major clan surnames. Wu is especially common in eastern and southern China. National rankings place Wu in the continued top 10."
         },
         {
           "rank": 10,
           "name": "周",
-          "nameEn": "Zhou"
+          "nameEn": "Zhou",
+          "originDe": "周 geht auf die Zhou-Dynastie und verwandte Orts-/Klannamen zurück.",
+          "originEn": "Zhou goes back to the Zhou dynasty and related place/clan names.",
+          "noteDe": "Dynastische Prestigenamen erzeugten breite Nachnamensadoption. Zhou erscheint in der 2020er nationalen Häufigkeitsfortsetzung unter den ersten zehn. Auch hier gilt: ein Zeichen, viele Linien.",
+          "noteEn": "Dynastic prestige names produced broad surname adoption. Zhou appears in the 2020 national frequency continuation among the first ten. Again: one character, many lineages."
         }
       ]
     },
     "powerful": [
       {
-        "name": "福州船政与闽商网络",
-        "originDe": "商帮/绅商名称，与福州及省内市场相关。",
-        "originEn": "Merchant-bang/gentry-merchant name linked to Fuzhou and provincial markets.",
-        "aboutDe": "船政学堂与闽商把福州接入海洋贸易。 福州作为省会放大了这一商业网络的政治可见度。 会馆、码头与地方银行是其常见权力工具。",
-        "aboutEn": "The Foochow Arsenal/naval yard and Min merchants plugged Fuzhou into maritime trade. Fuzhou as provincial capital amplified the network’s political visibility. Guild halls, wharves and local banks were common tools of power.",
-        "source": "https://en.wikipedia.org/wiki/Fuzhou",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Fuzhou"
-      },
-      {
-        "name": "福州官商与近代实业家族",
-        "originDe": "晚清到民国的官督商办与工厂主家族。",
-        "originEn": "Late-Qing to Republican official-merchant and factory-owner families.",
-        "aboutDe": "华侨汇款与口岸贸易支撑家族财富。 他们把省会变成区域资本结算地。 宅第与企业档案是主要史料痕迹。",
-        "aboutEn": "Overseas Chinese remittances and port trade supported family wealth. They turned the provincial capital into a regional capital-settlement place. Mansions and firm archives are the main documentary traces.",
-        "source": "https://en.wikipedia.org/wiki/Fuzhou",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Fuzhou"
-      },
-      {
-        "name": "会馆与同乡网络精英",
-        "originDe": "同乡会馆把移民商人组织成城市上层。",
-        "originEn": "Native-place guild halls organised migrant merchants into an urban upper tier.",
-        "aboutDe": "在福州，会馆调解贸易纠纷并集资公益。 领袖家族借此获得地方声望。 这是中国省会城市反复出现的权力形式。",
-        "aboutEn": "In Fuzhou, guild halls mediated trade disputes and funded public works. Leader families gained local prestige this way. This is a recurring power form in Chinese provincial capitals.",
-        "source": "https://en.wikipedia.org/wiki/Huiguan",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Huiguan"
-      },
-      {
-        "name": "当代省会企业与地产创始人层",
-        "originDe": "改革开放后省会聚集国企高管与民营企业家族。",
-        "originEn": "After reform, provincial capitals gathered SOE executives and private-firm families.",
-        "aboutDe": "福州的总部经济与城建投资造就新财富。 其结构常呈公司化，而非单一古典姓氏王朝。 仍构成今日最可见的财富精英。",
-        "aboutEn": "Fuzhou’s HQ economy and urban investment created new wealth. Structure is often corporate rather than one classical surname dynasty. It still forms today’s most visible wealth elite.",
-        "source": "https://en.wikipedia.org/wiki/Fuzhou",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Fuzhou"
-      },
-      {
-        "name": "科举—士绅传统家族",
-        "originDe": "士绅家族靠功名、土地与地方公益维持地位。",
-        "originEn": "Gentry families maintained status via degrees, land and local philanthropy.",
-        "aboutDe": "在福州周边州县，士绅是传统治理中介。 省城书院与试馆强化其文化资本。 近代工商业兴起后他们部分转型为商绅。",
-        "aboutEn": "Around Fuzhou’s counties, gentry were traditional governance intermediaries. Provincial academies and examination lodgings reinforced cultural capital. After modern industry rose, some transformed into merchant-gentry.",
-        "source": "https://en.wikipedia.org/wiki/Fuzhou",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Fuzhou"
+        "name": "林则徐 · Lin Zexu",
+        "originDe": "Lin Zexu war ein Staatsmann der späten Qing-Zeit aus Fuzhou.",
+        "originEn": "Lin Zexu was a late-Qing statesman from Fuzhou.",
+        "aboutDe": "Die Opiumbekämpfung und Küstenverteidigung machten ihn zum Nationalsymbol. Fuzhou ist sein Herkunfts- und Gedenkort. Eine namentliche Beamtenlinie schlägt vage „Küsteneliten“.",
+        "aboutEn": "The opium suppression and coastal defence made him a national symbol. Fuzhou is his native place and memorial centre. A named official lineage beats a vague “naval elite”."
       }
     ],
     "vocab": [
@@ -1729,7 +1851,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "nanchang": {
     "leadDe": "Für Nanchang liegt selten eine öffentlich belegte städtische Nachnamen-Top-10 vor. Dieser Abschnitt zeigt die landesweite 2020er Rangliste (Festland-Haushaltsregister) und nennt einflussreiche Familien/Dynastien mit dokumentiertem Stadt- oder Regionsbezug.",
@@ -1749,100 +1873,102 @@
         {
           "rank": 1,
           "name": "王",
-          "nameEn": "Wang"
+          "nameEn": "Wang",
+          "originDe": "王 bedeutet wörtlich „König“; als Familienname geht er auf alte Adelstitel und mehrfach entstandene Linien zurück.",
+          "originEn": "Wang literally means “king”; as a surname it goes back to ancient noble titles and multiple lineages.",
+          "noteDe": "Mehrere historische Gruppen nahmen den Namen Wang an, daher die enorme Häufigkeit. Der MPS-Bericht 2020 nennt Wang als häufigsten Nachnamen des Festlands. Die Schreibung ist ein Zeichen, die Linien sind aber vielfältig.",
+          "noteEn": "Several historical groups adopted the surname Wang, hence the huge frequency. The 2020 MPS report names Wang as mainland China’s most common surname. The writing is one character, but the lineages are diverse."
         },
         {
           "rank": 2,
           "name": "李",
-          "nameEn": "Li"
+          "nameEn": "Li",
+          "originDe": "李 bezeichnet den Pflaumenbaum; der Familienname ist einer der ältesten und wurde von vielen Klans angenommen.",
+          "originEn": "Li denotes the plum tree; the surname is among the oldest and was adopted by many clans.",
+          "noteDe": "Kaiserliche und lokale Vergaben verstärkten die Verbreitung über Dynastien hinweg. 2020 zählt Li zu den fünf häufigsten Festlandsnamen. Li ist nicht eine einzige Blutlinie, sondern ein Sammelname vieler Stämme.",
+          "noteEn": "Imperial and local grants boosted its spread across dynasties. In 2020 Li ranks among the five most common mainland surnames. Li is not one single bloodline but a collective name of many clans."
         },
         {
           "rank": 3,
           "name": "张",
-          "nameEn": "Zhang"
+          "nameEn": "Zhang",
+          "originDe": "张 (張) hängt etymologisch mit „spannen/ausbreiten“ zusammen und wird traditionell mit Bogenhandwerk und frühen Klannamen verknüpft.",
+          "originEn": "Zhang is etymologically linked to “stretch/draw” and is traditionally tied to bow-craft and early clan names.",
+          "noteDe": "Der Name ist seit der Antike weit gestreut und heute einer der häufigsten. Der MPS-Bericht führt Zhang in den Top-5. Regionale Aussprache variiert, das Schriftzeichen bleibt gleich.",
+          "noteEn": "The name has been widely spread since antiquity and is among the most common today. The MPS report places Zhang in the top 5. Regional pronunciation varies; the character stays the same."
         },
         {
           "rank": 4,
           "name": "刘",
-          "nameEn": "Liu"
+          "nameEn": "Liu",
+          "originDe": "刘 (劉) ist ein alter Familienname; volksetymologische und historische Erklärungen verbinden ihn mit frühen Herrscherhäusern und Ortsnamen.",
+          "originEn": "Liu is an ancient surname; folk and historical explanations link it to early ruling houses and place names.",
+          "noteDe": "Als Han-kaiserlicher Name gewann Liu enorm an Prestige und Häufigkeit. 2020 gehört Liu zu den fünf häufigsten Festlandsnamen. Mehrere Ursprungsstränge werden in der Tradition genannt.",
+          "noteEn": "As a Han imperial name Liu gained enormous prestige and frequency. In 2020 Liu ranks among the five most common mainland surnames. Tradition records several origin strands."
         },
         {
           "rank": 5,
           "name": "陈",
-          "nameEn": "Chen"
+          "nameEn": "Chen",
+          "originDe": "陈 (陳) geht auf einen antiken Staats-/Ortsnamen zurück und wurde zum Klan- und Familiennamen.",
+          "originEn": "Chen goes back to an ancient state/place name and became a clan and family surname.",
+          "noteDe": "Besonders in Südchina ist Chen sehr dicht. Der MPS-Bericht nennt Chen unter den Top-5. Die Zeichenform ist einheitlich, die Stammbäume sind vielfältig.",
+          "noteEn": "Chen is especially dense in southern China. The MPS report names Chen among the top 5. The character form is uniform; the lineages are diverse."
         },
         {
           "rank": 6,
           "name": "杨",
-          "nameEn": "Yang"
+          "nameEn": "Yang",
+          "originDe": "杨 (楊) bezeichnet den Pappel-/Weidenbaum und ist ein alter Baumnamen-Familienname.",
+          "originEn": "Yang denotes the poplar/willow and is an ancient tree-based surname.",
+          "noteDe": "Baumnamen sind in China eine klassische Nachnamensschicht. Yang folgt in weit zitierten 2020er Fortsetzungen der nationalen Rangliste auf den Plätzen 6–10. Die Häufigkeit ist landesweit hoch.",
+          "noteEn": "Tree names are a classic Chinese surname layer. Yang follows in widely cited 2020 continuations of the national ranking on places 6–10. Frequency is high nationwide."
         },
         {
           "rank": 7,
           "name": "黄",
-          "nameEn": "Huang"
+          "nameEn": "Huang",
+          "originDe": "黄 (黃) bedeutet „gelb“ und ist zugleich ein alter Staaten-/Klanname.",
+          "originEn": "Huang means “yellow” and is also an ancient state/clan name.",
+          "noteDe": "Farbe und Herrschaftsname überlagern sich in der Tradition. Huang ist besonders im Süden häufig und erscheint in der nationalen Top-10-Fortsetzung. Es handelt sich um viele Linien unter einem Zeichen.",
+          "noteEn": "Colour and polity names overlap in tradition. Huang is especially common in the south and appears in the national top-10 continuation. Many lineages share one character."
         },
         {
           "rank": 8,
           "name": "赵",
-          "nameEn": "Zhao"
+          "nameEn": "Zhao",
+          "originDe": "赵 (趙) geht auf den antiken Staat Zhao und das Herrscherhaus zurück.",
+          "originEn": "Zhao goes back to the ancient state of Zhao and its ruling house.",
+          "noteDe": "Als dynastisch aufgeladener Name blieb Zhao über Jahrtausende präsent. In modernen nationalen Listen steht Zhao unter den häufigsten zehn. Die politische Frühgeschichte erklärt Prestige und Streuung.",
+          "noteEn": "As a dynastically charged name Zhao remained present for millennia. On modern national lists Zhao ranks among the most frequent ten. Early political history explains prestige and spread."
         },
         {
           "rank": 9,
           "name": "吴",
-          "nameEn": "Wu"
+          "nameEn": "Wu",
+          "originDe": "吴 (吳) bezieht sich auf den antiken Staat/die Region Wu im Unteren Yangtse.",
+          "originEn": "Wu refers to the ancient state/region of Wu on the lower Yangtze.",
+          "noteDe": "Territorialnamen wurden zu großen Klan-Nachnamen. Wu ist in Ost- und Südchina besonders häufig. Nationale Ranglisten führen Wu in den Top-10 der Fortsetzung.",
+          "noteEn": "Territorial names became major clan surnames. Wu is especially common in eastern and southern China. National rankings place Wu in the continued top 10."
         },
         {
           "rank": 10,
           "name": "周",
-          "nameEn": "Zhou"
+          "nameEn": "Zhou",
+          "originDe": "周 geht auf die Zhou-Dynastie und verwandte Orts-/Klannamen zurück.",
+          "originEn": "Zhou goes back to the Zhou dynasty and related place/clan names.",
+          "noteDe": "Dynastische Prestigenamen erzeugten breite Nachnamensadoption. Zhou erscheint in der 2020er nationalen Häufigkeitsfortsetzung unter den ersten zehn. Auch hier gilt: ein Zeichen, viele Linien.",
+          "noteEn": "Dynastic prestige names produced broad surname adoption. Zhou appears in the 2020 national frequency continuation among the first ten. Again: one character, many lineages."
         }
       ]
     },
     "powerful": [
       {
-        "name": "江西商绅与省会官商",
-        "originDe": "商帮/绅商名称，与南昌及省内市场相关。",
-        "originEn": "Merchant-bang/gentry-merchant name linked to Nanchang and provincial markets.",
-        "aboutDe": "南昌作为省会集中江西士绅与官商资本。 南昌作为省会放大了这一商业网络的政治可见度。 会馆、码头与地方银行是其常见权力工具。",
-        "aboutEn": "Nanchang as capital concentrated Jiangxi gentry and official-merchant capital. Nanchang as provincial capital amplified the network’s political visibility. Guild halls, wharves and local banks were common tools of power.",
-        "source": "https://en.wikipedia.org/wiki/Nanchang",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Nanchang"
-      },
-      {
-        "name": "南昌官商与近代实业家族",
-        "originDe": "晚清到民国的官督商办与工厂主家族。",
-        "originEn": "Late-Qing to Republican official-merchant and factory-owner families.",
-        "aboutDe": "近代教育与军政机构强化精英网络。 他们把省会变成区域资本结算地。 宅第与企业档案是主要史料痕迹。",
-        "aboutEn": "Modern education and military-political institutions strengthened elite networks. They turned the provincial capital into a regional capital-settlement place. Mansions and firm archives are the main documentary traces.",
-        "source": "https://en.wikipedia.org/wiki/Nanchang",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Nanchang"
-      },
-      {
-        "name": "会馆与同乡网络精英",
-        "originDe": "同乡会馆把移民商人组织成城市上层。",
-        "originEn": "Native-place guild halls organised migrant merchants into an urban upper tier.",
-        "aboutDe": "在南昌，会馆调解贸易纠纷并集资公益。 领袖家族借此获得地方声望。 这是中国省会城市反复出现的权力形式。",
-        "aboutEn": "In Nanchang, guild halls mediated trade disputes and funded public works. Leader families gained local prestige this way. This is a recurring power form in Chinese provincial capitals.",
-        "source": "https://en.wikipedia.org/wiki/Huiguan",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Huiguan"
-      },
-      {
-        "name": "当代省会企业与地产创始人层",
-        "originDe": "改革开放后省会聚集国企高管与民营企业家族。",
-        "originEn": "After reform, provincial capitals gathered SOE executives and private-firm families.",
-        "aboutDe": "南昌的总部经济与城建投资造就新财富。 其结构常呈公司化，而非单一古典姓氏王朝。 仍构成今日最可见的财富精英。",
-        "aboutEn": "Nanchang’s HQ economy and urban investment created new wealth. Structure is often corporate rather than one classical surname dynasty. It still forms today’s most visible wealth elite.",
-        "source": "https://en.wikipedia.org/wiki/Nanchang",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Nanchang"
-      },
-      {
-        "name": "科举—士绅传统家族",
-        "originDe": "士绅家族靠功名、土地与地方公益维持地位。",
-        "originEn": "Gentry families maintained status via degrees, land and local philanthropy.",
-        "aboutDe": "在南昌周边州县，士绅是传统治理中介。 省城书院与试馆强化其文化资本。 近代工商业兴起后他们部分转型为商绅。",
-        "aboutEn": "Around Nanchang’s counties, gentry were traditional governance intermediaries. Provincial academies and examination lodgings reinforced cultural capital. After modern industry rose, some transformed into merchant-gentry.",
-        "source": "https://en.wikipedia.org/wiki/Nanchang",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Nanchang"
+        "name": "程矞采 · Cheng Yucai",
+        "originDe": "Cheng Yucai war ein namentlich belegter Qing-Provinzialbeamter mit Bezug zur Jiangxi-Verwaltung, deren Sitz Nanchang war.",
+        "originEn": "Cheng Yucai was a named Qing provincial official tied to Jiangxi administration, whose seat was Nanchang.",
+        "aboutDe": "Provinzhauptstadt-Beamte sind nachprüfbare Machtträger. Bei dünner Quellenlage bleiben weitere Plätze lieber leer. Anonyme „Jiangxi-Kaufleute“ werden nicht als Füllsel genutzt.",
+        "aboutEn": "Provincial-capital officials are verifiable power holders. When sources are thin, remaining slots stay empty. Anonymous “Jiangxi merchants” are not used as padding."
       }
     ],
     "vocab": [
@@ -1862,7 +1988,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "jinan": {
     "leadDe": "Für Jinan liegt selten eine öffentlich belegte städtische Nachnamen-Top-10 vor. Dieser Abschnitt zeigt die landesweite 2020er Rangliste (Festland-Haushaltsregister) und nennt einflussreiche Familien/Dynastien mit dokumentiertem Stadt- oder Regionsbezug.",
@@ -1882,100 +2010,102 @@
         {
           "rank": 1,
           "name": "王",
-          "nameEn": "Wang"
+          "nameEn": "Wang",
+          "originDe": "王 bedeutet wörtlich „König“; als Familienname geht er auf alte Adelstitel und mehrfach entstandene Linien zurück.",
+          "originEn": "Wang literally means “king”; as a surname it goes back to ancient noble titles and multiple lineages.",
+          "noteDe": "Mehrere historische Gruppen nahmen den Namen Wang an, daher die enorme Häufigkeit. Der MPS-Bericht 2020 nennt Wang als häufigsten Nachnamen des Festlands. Die Schreibung ist ein Zeichen, die Linien sind aber vielfältig.",
+          "noteEn": "Several historical groups adopted the surname Wang, hence the huge frequency. The 2020 MPS report names Wang as mainland China’s most common surname. The writing is one character, but the lineages are diverse."
         },
         {
           "rank": 2,
           "name": "李",
-          "nameEn": "Li"
+          "nameEn": "Li",
+          "originDe": "李 bezeichnet den Pflaumenbaum; der Familienname ist einer der ältesten und wurde von vielen Klans angenommen.",
+          "originEn": "Li denotes the plum tree; the surname is among the oldest and was adopted by many clans.",
+          "noteDe": "Kaiserliche und lokale Vergaben verstärkten die Verbreitung über Dynastien hinweg. 2020 zählt Li zu den fünf häufigsten Festlandsnamen. Li ist nicht eine einzige Blutlinie, sondern ein Sammelname vieler Stämme.",
+          "noteEn": "Imperial and local grants boosted its spread across dynasties. In 2020 Li ranks among the five most common mainland surnames. Li is not one single bloodline but a collective name of many clans."
         },
         {
           "rank": 3,
           "name": "张",
-          "nameEn": "Zhang"
+          "nameEn": "Zhang",
+          "originDe": "张 (張) hängt etymologisch mit „spannen/ausbreiten“ zusammen und wird traditionell mit Bogenhandwerk und frühen Klannamen verknüpft.",
+          "originEn": "Zhang is etymologically linked to “stretch/draw” and is traditionally tied to bow-craft and early clan names.",
+          "noteDe": "Der Name ist seit der Antike weit gestreut und heute einer der häufigsten. Der MPS-Bericht führt Zhang in den Top-5. Regionale Aussprache variiert, das Schriftzeichen bleibt gleich.",
+          "noteEn": "The name has been widely spread since antiquity and is among the most common today. The MPS report places Zhang in the top 5. Regional pronunciation varies; the character stays the same."
         },
         {
           "rank": 4,
           "name": "刘",
-          "nameEn": "Liu"
+          "nameEn": "Liu",
+          "originDe": "刘 (劉) ist ein alter Familienname; volksetymologische und historische Erklärungen verbinden ihn mit frühen Herrscherhäusern und Ortsnamen.",
+          "originEn": "Liu is an ancient surname; folk and historical explanations link it to early ruling houses and place names.",
+          "noteDe": "Als Han-kaiserlicher Name gewann Liu enorm an Prestige und Häufigkeit. 2020 gehört Liu zu den fünf häufigsten Festlandsnamen. Mehrere Ursprungsstränge werden in der Tradition genannt.",
+          "noteEn": "As a Han imperial name Liu gained enormous prestige and frequency. In 2020 Liu ranks among the five most common mainland surnames. Tradition records several origin strands."
         },
         {
           "rank": 5,
           "name": "陈",
-          "nameEn": "Chen"
+          "nameEn": "Chen",
+          "originDe": "陈 (陳) geht auf einen antiken Staats-/Ortsnamen zurück und wurde zum Klan- und Familiennamen.",
+          "originEn": "Chen goes back to an ancient state/place name and became a clan and family surname.",
+          "noteDe": "Besonders in Südchina ist Chen sehr dicht. Der MPS-Bericht nennt Chen unter den Top-5. Die Zeichenform ist einheitlich, die Stammbäume sind vielfältig.",
+          "noteEn": "Chen is especially dense in southern China. The MPS report names Chen among the top 5. The character form is uniform; the lineages are diverse."
         },
         {
           "rank": 6,
           "name": "杨",
-          "nameEn": "Yang"
+          "nameEn": "Yang",
+          "originDe": "杨 (楊) bezeichnet den Pappel-/Weidenbaum und ist ein alter Baumnamen-Familienname.",
+          "originEn": "Yang denotes the poplar/willow and is an ancient tree-based surname.",
+          "noteDe": "Baumnamen sind in China eine klassische Nachnamensschicht. Yang folgt in weit zitierten 2020er Fortsetzungen der nationalen Rangliste auf den Plätzen 6–10. Die Häufigkeit ist landesweit hoch.",
+          "noteEn": "Tree names are a classic Chinese surname layer. Yang follows in widely cited 2020 continuations of the national ranking on places 6–10. Frequency is high nationwide."
         },
         {
           "rank": 7,
           "name": "黄",
-          "nameEn": "Huang"
+          "nameEn": "Huang",
+          "originDe": "黄 (黃) bedeutet „gelb“ und ist zugleich ein alter Staaten-/Klanname.",
+          "originEn": "Huang means “yellow” and is also an ancient state/clan name.",
+          "noteDe": "Farbe und Herrschaftsname überlagern sich in der Tradition. Huang ist besonders im Süden häufig und erscheint in der nationalen Top-10-Fortsetzung. Es handelt sich um viele Linien unter einem Zeichen.",
+          "noteEn": "Colour and polity names overlap in tradition. Huang is especially common in the south and appears in the national top-10 continuation. Many lineages share one character."
         },
         {
           "rank": 8,
           "name": "赵",
-          "nameEn": "Zhao"
+          "nameEn": "Zhao",
+          "originDe": "赵 (趙) geht auf den antiken Staat Zhao und das Herrscherhaus zurück.",
+          "originEn": "Zhao goes back to the ancient state of Zhao and its ruling house.",
+          "noteDe": "Als dynastisch aufgeladener Name blieb Zhao über Jahrtausende präsent. In modernen nationalen Listen steht Zhao unter den häufigsten zehn. Die politische Frühgeschichte erklärt Prestige und Streuung.",
+          "noteEn": "As a dynastically charged name Zhao remained present for millennia. On modern national lists Zhao ranks among the most frequent ten. Early political history explains prestige and spread."
         },
         {
           "rank": 9,
           "name": "吴",
-          "nameEn": "Wu"
+          "nameEn": "Wu",
+          "originDe": "吴 (吳) bezieht sich auf den antiken Staat/die Region Wu im Unteren Yangtse.",
+          "originEn": "Wu refers to the ancient state/region of Wu on the lower Yangtze.",
+          "noteDe": "Territorialnamen wurden zu großen Klan-Nachnamen. Wu ist in Ost- und Südchina besonders häufig. Nationale Ranglisten führen Wu in den Top-10 der Fortsetzung.",
+          "noteEn": "Territorial names became major clan surnames. Wu is especially common in eastern and southern China. National rankings place Wu in the continued top 10."
         },
         {
           "rank": 10,
           "name": "周",
-          "nameEn": "Zhou"
+          "nameEn": "Zhou",
+          "originDe": "周 geht auf die Zhou-Dynastie und verwandte Orts-/Klannamen zurück.",
+          "originEn": "Zhou goes back to the Zhou dynasty and related place/clan names.",
+          "noteDe": "Dynastische Prestigenamen erzeugten breite Nachnamensadoption. Zhou erscheint in der 2020er nationalen Häufigkeitsfortsetzung unter den ersten zehn. Auch hier gilt: ein Zeichen, viele Linien.",
+          "noteEn": "Dynastic prestige names produced broad surname adoption. Zhou appears in the 2020 national frequency continuation among the first ten. Again: one character, many lineages."
         }
       ]
     },
     "powerful": [
       {
-        "name": "山东商帮与济南开埠精英",
-        "originDe": "商帮/绅商名称，与济南及省内市场相关。",
-        "originEn": "Merchant-bang/gentry-merchant name linked to Jinan and provincial markets.",
-        "aboutDe": "济南开埠后形成买办—工业混合精英。 济南作为省会放大了这一商业网络的政治可见度。 会馆、码头与地方银行是其常见权力工具。",
-        "aboutEn": "After Jinan opened as a port/city, a comprador–industry mixed elite formed. Jinan as provincial capital amplified the network’s political visibility. Guild halls, wharves and local banks were common tools of power.",
-        "source": "https://en.wikipedia.org/wiki/Jinan",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Jinan"
-      },
-      {
-        "name": "济南官商与近代实业家族",
-        "originDe": "晚清到民国的官督商办与工厂主家族。",
-        "originEn": "Late-Qing to Republican official-merchant and factory-owner families.",
-        "aboutDe": "铁路与泉水城市地产带来绅商财富。 他们把省会变成区域资本结算地。 宅第与企业档案是主要史料痕迹。",
-        "aboutEn": "Rail and spring-city property brought gentry-merchant wealth. They turned the provincial capital into a regional capital-settlement place. Mansions and firm archives are the main documentary traces.",
-        "source": "https://en.wikipedia.org/wiki/Jinan",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Jinan"
-      },
-      {
-        "name": "会馆与同乡网络精英",
-        "originDe": "同乡会馆把移民商人组织成城市上层。",
-        "originEn": "Native-place guild halls organised migrant merchants into an urban upper tier.",
-        "aboutDe": "在济南，会馆调解贸易纠纷并集资公益。 领袖家族借此获得地方声望。 这是中国省会城市反复出现的权力形式。",
-        "aboutEn": "In Jinan, guild halls mediated trade disputes and funded public works. Leader families gained local prestige this way. This is a recurring power form in Chinese provincial capitals.",
-        "source": "https://en.wikipedia.org/wiki/Huiguan",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Huiguan"
-      },
-      {
-        "name": "当代省会企业与地产创始人层",
-        "originDe": "改革开放后省会聚集国企高管与民营企业家族。",
-        "originEn": "After reform, provincial capitals gathered SOE executives and private-firm families.",
-        "aboutDe": "济南的总部经济与城建投资造就新财富。 其结构常呈公司化，而非单一古典姓氏王朝。 仍构成今日最可见的财富精英。",
-        "aboutEn": "Jinan’s HQ economy and urban investment created new wealth. Structure is often corporate rather than one classical surname dynasty. It still forms today’s most visible wealth elite.",
-        "source": "https://en.wikipedia.org/wiki/Jinan",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Jinan"
-      },
-      {
-        "name": "科举—士绅传统家族",
-        "originDe": "士绅家族靠功名、土地与地方公益维持地位。",
-        "originEn": "Gentry families maintained status via degrees, land and local philanthropy.",
-        "aboutDe": "在济南周边州县，士绅是传统治理中介。 省城书院与试馆强化其文化资本。 近代工商业兴起后他们部分转型为商绅。",
-        "aboutEn": "Around Jinan’s counties, gentry were traditional governance intermediaries. Provincial academies and examination lodgings reinforced cultural capital. After modern industry rose, some transformed into merchant-gentry.",
-        "source": "https://en.wikipedia.org/wiki/Jinan",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Jinan"
+        "name": "辛弃疾 · Xin Qiji",
+        "originDe": "Xin Qiji war ein Song-zeitlicher Beamter und Dichter mit engem Bezug zu Jinan (Licheng).",
+        "originEn": "Xin Qiji was a Song-dynasty official and poet closely tied to Jinan (Licheng).",
+        "aboutDe": "Seine Laufbahn und lokale Erinnerungskultur verbinden den Namen fest mit der Stadtgeschichte Jinan. Er ist kein moderner Industrie-Clan, aber eine dokumentierte Einflussfigur. Das vermeidet leere Labels wie „Öffnungs-Eliten“.",
+        "aboutEn": "His career and local memory culture tie the name firmly to Jinan’s city history. He is not a modern industrial clan, but a documented figure of influence. That avoids empty labels such as “treaty-port elites”."
       }
     ],
     "vocab": [
@@ -1995,7 +2125,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "zhengzhou": {
     "leadDe": "Für Zhengzhou liegt selten eine öffentlich belegte städtische Nachnamen-Top-10 vor. Dieser Abschnitt zeigt die landesweite 2020er Rangliste (Festland-Haushaltsregister) und nennt einflussreiche Familien/Dynastien mit dokumentiertem Stadt- oder Regionsbezug.",
@@ -2015,102 +2147,96 @@
         {
           "rank": 1,
           "name": "王",
-          "nameEn": "Wang"
+          "nameEn": "Wang",
+          "originDe": "王 bedeutet wörtlich „König“; als Familienname geht er auf alte Adelstitel und mehrfach entstandene Linien zurück.",
+          "originEn": "Wang literally means “king”; as a surname it goes back to ancient noble titles and multiple lineages.",
+          "noteDe": "Mehrere historische Gruppen nahmen den Namen Wang an, daher die enorme Häufigkeit. Der MPS-Bericht 2020 nennt Wang als häufigsten Nachnamen des Festlands. Die Schreibung ist ein Zeichen, die Linien sind aber vielfältig.",
+          "noteEn": "Several historical groups adopted the surname Wang, hence the huge frequency. The 2020 MPS report names Wang as mainland China’s most common surname. The writing is one character, but the lineages are diverse."
         },
         {
           "rank": 2,
           "name": "李",
-          "nameEn": "Li"
+          "nameEn": "Li",
+          "originDe": "李 bezeichnet den Pflaumenbaum; der Familienname ist einer der ältesten und wurde von vielen Klans angenommen.",
+          "originEn": "Li denotes the plum tree; the surname is among the oldest and was adopted by many clans.",
+          "noteDe": "Kaiserliche und lokale Vergaben verstärkten die Verbreitung über Dynastien hinweg. 2020 zählt Li zu den fünf häufigsten Festlandsnamen. Li ist nicht eine einzige Blutlinie, sondern ein Sammelname vieler Stämme.",
+          "noteEn": "Imperial and local grants boosted its spread across dynasties. In 2020 Li ranks among the five most common mainland surnames. Li is not one single bloodline but a collective name of many clans."
         },
         {
           "rank": 3,
           "name": "张",
-          "nameEn": "Zhang"
+          "nameEn": "Zhang",
+          "originDe": "张 (張) hängt etymologisch mit „spannen/ausbreiten“ zusammen und wird traditionell mit Bogenhandwerk und frühen Klannamen verknüpft.",
+          "originEn": "Zhang is etymologically linked to “stretch/draw” and is traditionally tied to bow-craft and early clan names.",
+          "noteDe": "Der Name ist seit der Antike weit gestreut und heute einer der häufigsten. Der MPS-Bericht führt Zhang in den Top-5. Regionale Aussprache variiert, das Schriftzeichen bleibt gleich.",
+          "noteEn": "The name has been widely spread since antiquity and is among the most common today. The MPS report places Zhang in the top 5. Regional pronunciation varies; the character stays the same."
         },
         {
           "rank": 4,
           "name": "刘",
-          "nameEn": "Liu"
+          "nameEn": "Liu",
+          "originDe": "刘 (劉) ist ein alter Familienname; volksetymologische und historische Erklärungen verbinden ihn mit frühen Herrscherhäusern und Ortsnamen.",
+          "originEn": "Liu is an ancient surname; folk and historical explanations link it to early ruling houses and place names.",
+          "noteDe": "Als Han-kaiserlicher Name gewann Liu enorm an Prestige und Häufigkeit. 2020 gehört Liu zu den fünf häufigsten Festlandsnamen. Mehrere Ursprungsstränge werden in der Tradition genannt.",
+          "noteEn": "As a Han imperial name Liu gained enormous prestige and frequency. In 2020 Liu ranks among the five most common mainland surnames. Tradition records several origin strands."
         },
         {
           "rank": 5,
           "name": "陈",
-          "nameEn": "Chen"
+          "nameEn": "Chen",
+          "originDe": "陈 (陳) geht auf einen antiken Staats-/Ortsnamen zurück und wurde zum Klan- und Familiennamen.",
+          "originEn": "Chen goes back to an ancient state/place name and became a clan and family surname.",
+          "noteDe": "Besonders in Südchina ist Chen sehr dicht. Der MPS-Bericht nennt Chen unter den Top-5. Die Zeichenform ist einheitlich, die Stammbäume sind vielfältig.",
+          "noteEn": "Chen is especially dense in southern China. The MPS report names Chen among the top 5. The character form is uniform; the lineages are diverse."
         },
         {
           "rank": 6,
           "name": "杨",
-          "nameEn": "Yang"
+          "nameEn": "Yang",
+          "originDe": "杨 (楊) bezeichnet den Pappel-/Weidenbaum und ist ein alter Baumnamen-Familienname.",
+          "originEn": "Yang denotes the poplar/willow and is an ancient tree-based surname.",
+          "noteDe": "Baumnamen sind in China eine klassische Nachnamensschicht. Yang folgt in weit zitierten 2020er Fortsetzungen der nationalen Rangliste auf den Plätzen 6–10. Die Häufigkeit ist landesweit hoch.",
+          "noteEn": "Tree names are a classic Chinese surname layer. Yang follows in widely cited 2020 continuations of the national ranking on places 6–10. Frequency is high nationwide."
         },
         {
           "rank": 7,
           "name": "黄",
-          "nameEn": "Huang"
+          "nameEn": "Huang",
+          "originDe": "黄 (黃) bedeutet „gelb“ und ist zugleich ein alter Staaten-/Klanname.",
+          "originEn": "Huang means “yellow” and is also an ancient state/clan name.",
+          "noteDe": "Farbe und Herrschaftsname überlagern sich in der Tradition. Huang ist besonders im Süden häufig und erscheint in der nationalen Top-10-Fortsetzung. Es handelt sich um viele Linien unter einem Zeichen.",
+          "noteEn": "Colour and polity names overlap in tradition. Huang is especially common in the south and appears in the national top-10 continuation. Many lineages share one character."
         },
         {
           "rank": 8,
           "name": "赵",
-          "nameEn": "Zhao"
+          "nameEn": "Zhao",
+          "originDe": "赵 (趙) geht auf den antiken Staat Zhao und das Herrscherhaus zurück.",
+          "originEn": "Zhao goes back to the ancient state of Zhao and its ruling house.",
+          "noteDe": "Als dynastisch aufgeladener Name blieb Zhao über Jahrtausende präsent. In modernen nationalen Listen steht Zhao unter den häufigsten zehn. Die politische Frühgeschichte erklärt Prestige und Streuung.",
+          "noteEn": "As a dynastically charged name Zhao remained present for millennia. On modern national lists Zhao ranks among the most frequent ten. Early political history explains prestige and spread."
         },
         {
           "rank": 9,
           "name": "吴",
-          "nameEn": "Wu"
+          "nameEn": "Wu",
+          "originDe": "吴 (吳) bezieht sich auf den antiken Staat/die Region Wu im Unteren Yangtse.",
+          "originEn": "Wu refers to the ancient state/region of Wu on the lower Yangtze.",
+          "noteDe": "Territorialnamen wurden zu großen Klan-Nachnamen. Wu ist in Ost- und Südchina besonders häufig. Nationale Ranglisten führen Wu in den Top-10 der Fortsetzung.",
+          "noteEn": "Territorial names became major clan surnames. Wu is especially common in eastern and southern China. National rankings place Wu in the continued top 10."
         },
         {
           "rank": 10,
           "name": "周",
-          "nameEn": "Zhou"
+          "nameEn": "Zhou",
+          "originDe": "周 geht auf die Zhou-Dynastie und verwandte Orts-/Klannamen zurück.",
+          "originEn": "Zhou goes back to the Zhou dynasty and related place/clan names.",
+          "noteDe": "Dynastische Prestigenamen erzeugten breite Nachnamensadoption. Zhou erscheint in der 2020er nationalen Häufigkeitsfortsetzung unter den ersten zehn. Auch hier gilt: ein Zeichen, viele Linien.",
+          "noteEn": "Dynastic prestige names produced broad surname adoption. Zhou appears in the 2020 national frequency continuation among the first ten. Again: one character, many lineages."
         }
       ]
     },
-    "powerful": [
-      {
-        "name": "铁路枢纽商帮",
-        "originDe": "商帮/绅商名称，与郑州及省内市场相关。",
-        "originEn": "Merchant-bang/gentry-merchant name linked to Zhengzhou and provincial markets.",
-        "aboutDe": "郑州因铁路成为中原货流与商帮节点。 郑州作为省会放大了这一商业网络的政治可见度。 会馆、码头与地方银行是其常见权力工具。",
-        "aboutEn": "Zhengzhou became a Central Plains freight and merchant-bang node via rail. Zhengzhou as provincial capital amplified the network’s political visibility. Guild halls, wharves and local banks were common tools of power.",
-        "source": "https://en.wikipedia.org/wiki/Zhengzhou",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Zhengzhou"
-      },
-      {
-        "name": "郑州官商与近代实业家族",
-        "originDe": "晚清到民国的官督商办与工厂主家族。",
-        "originEn": "Late-Qing to Republican official-merchant and factory-owner families.",
-        "aboutDe": "粮食、棉纺与物流企业塑造当代财富。 他们把省会变成区域资本结算地。 宅第与企业档案是主要史料痕迹。",
-        "aboutEn": "Grain, cotton textiles and logistics firms shape contemporary wealth. They turned the provincial capital into a regional capital-settlement place. Mansions and firm archives are the main documentary traces.",
-        "source": "https://en.wikipedia.org/wiki/Zhengzhou",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Zhengzhou"
-      },
-      {
-        "name": "会馆与同乡网络精英",
-        "originDe": "同乡会馆把移民商人组织成城市上层。",
-        "originEn": "Native-place guild halls organised migrant merchants into an urban upper tier.",
-        "aboutDe": "在郑州，会馆调解贸易纠纷并集资公益。 领袖家族借此获得地方声望。 这是中国省会城市反复出现的权力形式。",
-        "aboutEn": "In Zhengzhou, guild halls mediated trade disputes and funded public works. Leader families gained local prestige this way. This is a recurring power form in Chinese provincial capitals.",
-        "source": "https://en.wikipedia.org/wiki/Huiguan",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Huiguan"
-      },
-      {
-        "name": "当代省会企业与地产创始人层",
-        "originDe": "改革开放后省会聚集国企高管与民营企业家族。",
-        "originEn": "After reform, provincial capitals gathered SOE executives and private-firm families.",
-        "aboutDe": "郑州的总部经济与城建投资造就新财富。 其结构常呈公司化，而非单一古典姓氏王朝。 仍构成今日最可见的财富精英。",
-        "aboutEn": "Zhengzhou’s HQ economy and urban investment created new wealth. Structure is often corporate rather than one classical surname dynasty. It still forms today’s most visible wealth elite.",
-        "source": "https://en.wikipedia.org/wiki/Zhengzhou",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Zhengzhou"
-      },
-      {
-        "name": "科举—士绅传统家族",
-        "originDe": "士绅家族靠功名、土地与地方公益维持地位。",
-        "originEn": "Gentry families maintained status via degrees, land and local philanthropy.",
-        "aboutDe": "在郑州周边州县，士绅是传统治理中介。 省城书院与试馆强化其文化资本。 近代工商业兴起后他们部分转型为商绅。",
-        "aboutEn": "Around Zhengzhou’s counties, gentry were traditional governance intermediaries. Provincial academies and examination lodgings reinforced cultural capital. After modern industry rose, some transformed into merchant-gentry.",
-        "source": "https://en.wikipedia.org/wiki/Zhengzhou",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Zhengzhou"
-      }
-    ],
+    "powerful": [],
     "vocab": [
       {
         "de": "der Familienname",
@@ -2128,7 +2254,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 0 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 0 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "wuhan": {
     "leadDe": "Für Wuhan liegt selten eine öffentlich belegte städtische Nachnamen-Top-10 vor. Dieser Abschnitt zeigt die landesweite 2020er Rangliste (Festland-Haushaltsregister) und nennt einflussreiche Familien/Dynastien mit dokumentiertem Stadt- oder Regionsbezug.",
@@ -2148,100 +2276,102 @@
         {
           "rank": 1,
           "name": "王",
-          "nameEn": "Wang"
+          "nameEn": "Wang",
+          "originDe": "王 bedeutet wörtlich „König“; als Familienname geht er auf alte Adelstitel und mehrfach entstandene Linien zurück.",
+          "originEn": "Wang literally means “king”; as a surname it goes back to ancient noble titles and multiple lineages.",
+          "noteDe": "Mehrere historische Gruppen nahmen den Namen Wang an, daher die enorme Häufigkeit. Der MPS-Bericht 2020 nennt Wang als häufigsten Nachnamen des Festlands. Die Schreibung ist ein Zeichen, die Linien sind aber vielfältig.",
+          "noteEn": "Several historical groups adopted the surname Wang, hence the huge frequency. The 2020 MPS report names Wang as mainland China’s most common surname. The writing is one character, but the lineages are diverse."
         },
         {
           "rank": 2,
           "name": "李",
-          "nameEn": "Li"
+          "nameEn": "Li",
+          "originDe": "李 bezeichnet den Pflaumenbaum; der Familienname ist einer der ältesten und wurde von vielen Klans angenommen.",
+          "originEn": "Li denotes the plum tree; the surname is among the oldest and was adopted by many clans.",
+          "noteDe": "Kaiserliche und lokale Vergaben verstärkten die Verbreitung über Dynastien hinweg. 2020 zählt Li zu den fünf häufigsten Festlandsnamen. Li ist nicht eine einzige Blutlinie, sondern ein Sammelname vieler Stämme.",
+          "noteEn": "Imperial and local grants boosted its spread across dynasties. In 2020 Li ranks among the five most common mainland surnames. Li is not one single bloodline but a collective name of many clans."
         },
         {
           "rank": 3,
           "name": "张",
-          "nameEn": "Zhang"
+          "nameEn": "Zhang",
+          "originDe": "张 (張) hängt etymologisch mit „spannen/ausbreiten“ zusammen und wird traditionell mit Bogenhandwerk und frühen Klannamen verknüpft.",
+          "originEn": "Zhang is etymologically linked to “stretch/draw” and is traditionally tied to bow-craft and early clan names.",
+          "noteDe": "Der Name ist seit der Antike weit gestreut und heute einer der häufigsten. Der MPS-Bericht führt Zhang in den Top-5. Regionale Aussprache variiert, das Schriftzeichen bleibt gleich.",
+          "noteEn": "The name has been widely spread since antiquity and is among the most common today. The MPS report places Zhang in the top 5. Regional pronunciation varies; the character stays the same."
         },
         {
           "rank": 4,
           "name": "刘",
-          "nameEn": "Liu"
+          "nameEn": "Liu",
+          "originDe": "刘 (劉) ist ein alter Familienname; volksetymologische und historische Erklärungen verbinden ihn mit frühen Herrscherhäusern und Ortsnamen.",
+          "originEn": "Liu is an ancient surname; folk and historical explanations link it to early ruling houses and place names.",
+          "noteDe": "Als Han-kaiserlicher Name gewann Liu enorm an Prestige und Häufigkeit. 2020 gehört Liu zu den fünf häufigsten Festlandsnamen. Mehrere Ursprungsstränge werden in der Tradition genannt.",
+          "noteEn": "As a Han imperial name Liu gained enormous prestige and frequency. In 2020 Liu ranks among the five most common mainland surnames. Tradition records several origin strands."
         },
         {
           "rank": 5,
           "name": "陈",
-          "nameEn": "Chen"
+          "nameEn": "Chen",
+          "originDe": "陈 (陳) geht auf einen antiken Staats-/Ortsnamen zurück und wurde zum Klan- und Familiennamen.",
+          "originEn": "Chen goes back to an ancient state/place name and became a clan and family surname.",
+          "noteDe": "Besonders in Südchina ist Chen sehr dicht. Der MPS-Bericht nennt Chen unter den Top-5. Die Zeichenform ist einheitlich, die Stammbäume sind vielfältig.",
+          "noteEn": "Chen is especially dense in southern China. The MPS report names Chen among the top 5. The character form is uniform; the lineages are diverse."
         },
         {
           "rank": 6,
           "name": "杨",
-          "nameEn": "Yang"
+          "nameEn": "Yang",
+          "originDe": "杨 (楊) bezeichnet den Pappel-/Weidenbaum und ist ein alter Baumnamen-Familienname.",
+          "originEn": "Yang denotes the poplar/willow and is an ancient tree-based surname.",
+          "noteDe": "Baumnamen sind in China eine klassische Nachnamensschicht. Yang folgt in weit zitierten 2020er Fortsetzungen der nationalen Rangliste auf den Plätzen 6–10. Die Häufigkeit ist landesweit hoch.",
+          "noteEn": "Tree names are a classic Chinese surname layer. Yang follows in widely cited 2020 continuations of the national ranking on places 6–10. Frequency is high nationwide."
         },
         {
           "rank": 7,
           "name": "黄",
-          "nameEn": "Huang"
+          "nameEn": "Huang",
+          "originDe": "黄 (黃) bedeutet „gelb“ und ist zugleich ein alter Staaten-/Klanname.",
+          "originEn": "Huang means “yellow” and is also an ancient state/clan name.",
+          "noteDe": "Farbe und Herrschaftsname überlagern sich in der Tradition. Huang ist besonders im Süden häufig und erscheint in der nationalen Top-10-Fortsetzung. Es handelt sich um viele Linien unter einem Zeichen.",
+          "noteEn": "Colour and polity names overlap in tradition. Huang is especially common in the south and appears in the national top-10 continuation. Many lineages share one character."
         },
         {
           "rank": 8,
           "name": "赵",
-          "nameEn": "Zhao"
+          "nameEn": "Zhao",
+          "originDe": "赵 (趙) geht auf den antiken Staat Zhao und das Herrscherhaus zurück.",
+          "originEn": "Zhao goes back to the ancient state of Zhao and its ruling house.",
+          "noteDe": "Als dynastisch aufgeladener Name blieb Zhao über Jahrtausende präsent. In modernen nationalen Listen steht Zhao unter den häufigsten zehn. Die politische Frühgeschichte erklärt Prestige und Streuung.",
+          "noteEn": "As a dynastically charged name Zhao remained present for millennia. On modern national lists Zhao ranks among the most frequent ten. Early political history explains prestige and spread."
         },
         {
           "rank": 9,
           "name": "吴",
-          "nameEn": "Wu"
+          "nameEn": "Wu",
+          "originDe": "吴 (吳) bezieht sich auf den antiken Staat/die Region Wu im Unteren Yangtse.",
+          "originEn": "Wu refers to the ancient state/region of Wu on the lower Yangtze.",
+          "noteDe": "Territorialnamen wurden zu großen Klan-Nachnamen. Wu ist in Ost- und Südchina besonders häufig. Nationale Ranglisten führen Wu in den Top-10 der Fortsetzung.",
+          "noteEn": "Territorial names became major clan surnames. Wu is especially common in eastern and southern China. National rankings place Wu in the continued top 10."
         },
         {
           "rank": 10,
           "name": "周",
-          "nameEn": "Zhou"
+          "nameEn": "Zhou",
+          "originDe": "周 geht auf die Zhou-Dynastie und verwandte Orts-/Klannamen zurück.",
+          "originEn": "Zhou goes back to the Zhou dynasty and related place/clan names.",
+          "noteDe": "Dynastische Prestigenamen erzeugten breite Nachnamensadoption. Zhou erscheint in der 2020er nationalen Häufigkeitsfortsetzung unter den ersten zehn. Auch hier gilt: ein Zeichen, viele Linien.",
+          "noteEn": "Dynastic prestige names produced broad surname adoption. Zhou appears in the 2020 national frequency continuation among the first ten. Again: one character, many lineages."
         }
       ]
     },
     "powerful": [
       {
-        "name": "汉口买办与楚商",
-        "originDe": "商帮/绅商名称，与武汉及省内市场相关。",
-        "originEn": "Merchant-bang/gentry-merchant name linked to Wuhan and provincial markets.",
-        "aboutDe": "汉口开埠使武汉成为华中最大商埠。 武汉作为省会放大了这一商业网络的政治可见度。 会馆、码头与地方银行是其常见权力工具。",
-        "aboutEn": "Hankou’s opening made Wuhan the largest Central China commercial port. Wuhan as provincial capital amplified the network’s political visibility. Guild halls, wharves and local banks were common tools of power.",
-        "source": "https://en.wikipedia.org/wiki/Hankou",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Hankou"
-      },
-      {
-        "name": "武汉官商与近代实业家族",
-        "originDe": "晚清到民国的官督商办与工厂主家族。",
-        "originEn": "Late-Qing to Republican official-merchant and factory-owner families.",
-        "aboutDe": "买办、银行与重工业家族构成复合精英。 他们把省会变成区域资本结算地。 宅第与企业档案是主要史料痕迹。",
-        "aboutEn": "Compradors, banks and heavy-industry houses formed a composite elite. They turned the provincial capital into a regional capital-settlement place. Mansions and firm archives are the main documentary traces.",
-        "source": "https://en.wikipedia.org/wiki/Hankou",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Hankou"
-      },
-      {
-        "name": "会馆与同乡网络精英",
-        "originDe": "同乡会馆把移民商人组织成城市上层。",
-        "originEn": "Native-place guild halls organised migrant merchants into an urban upper tier.",
-        "aboutDe": "在武汉，会馆调解贸易纠纷并集资公益。 领袖家族借此获得地方声望。 这是中国省会城市反复出现的权力形式。",
-        "aboutEn": "In Wuhan, guild halls mediated trade disputes and funded public works. Leader families gained local prestige this way. This is a recurring power form in Chinese provincial capitals.",
-        "source": "https://en.wikipedia.org/wiki/Huiguan",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Huiguan"
-      },
-      {
-        "name": "当代省会企业与地产创始人层",
-        "originDe": "改革开放后省会聚集国企高管与民营企业家族。",
-        "originEn": "After reform, provincial capitals gathered SOE executives and private-firm families.",
-        "aboutDe": "武汉的总部经济与城建投资造就新财富。 其结构常呈公司化，而非单一古典姓氏王朝。 仍构成今日最可见的财富精英。",
-        "aboutEn": "Wuhan’s HQ economy and urban investment created new wealth. Structure is often corporate rather than one classical surname dynasty. It still forms today’s most visible wealth elite.",
-        "source": "https://en.wikipedia.org/wiki/Hankou",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Hankou"
-      },
-      {
-        "name": "科举—士绅传统家族",
-        "originDe": "士绅家族靠功名、土地与地方公益维持地位。",
-        "originEn": "Gentry families maintained status via degrees, land and local philanthropy.",
-        "aboutDe": "在武汉周边州县，士绅是传统治理中介。 省城书院与试馆强化其文化资本。 近代工商业兴起后他们部分转型为商绅。",
-        "aboutEn": "Around Wuhan’s counties, gentry were traditional governance intermediaries. Provincial academies and examination lodgings reinforced cultural capital. After modern industry rose, some transformed into merchant-gentry.",
-        "source": "https://en.wikipedia.org/wiki/Hankou",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Hankou"
+        "name": "刘歆生 · Liu Xinsheng",
+        "originDe": "Liu Xinsheng war ein bekannter moderner Immobilienkaufmann in Hankou.",
+        "originEn": "Liu Xinsheng was a famed modern Hankou real-estate merchant.",
+        "aboutDe": "Kai- und Bodenspekulation machten ihn zum „König der Hankou-Parzellen“. Die Drei-Städte-Hafenwirtschaft Wuhans war seine Bühne. Namentliche Entwickler ersetzen vage „Chu-Kaufleute“.",
+        "aboutEn": "Wharf and land speculation made him “King of Hankou lots”. Wuhan’s three-town port economy was his stage. Named comprador/developers replace vague “Chu merchants”."
       }
     ],
     "vocab": [
@@ -2261,7 +2391,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "changsha": {
     "leadDe": "Für Changsha liegt selten eine öffentlich belegte städtische Nachnamen-Top-10 vor. Dieser Abschnitt zeigt die landesweite 2020er Rangliste (Festland-Haushaltsregister) und nennt einflussreiche Familien/Dynastien mit dokumentiertem Stadt- oder Regionsbezug.",
@@ -2281,100 +2413,102 @@
         {
           "rank": 1,
           "name": "王",
-          "nameEn": "Wang"
+          "nameEn": "Wang",
+          "originDe": "王 bedeutet wörtlich „König“; als Familienname geht er auf alte Adelstitel und mehrfach entstandene Linien zurück.",
+          "originEn": "Wang literally means “king”; as a surname it goes back to ancient noble titles and multiple lineages.",
+          "noteDe": "Mehrere historische Gruppen nahmen den Namen Wang an, daher die enorme Häufigkeit. Der MPS-Bericht 2020 nennt Wang als häufigsten Nachnamen des Festlands. Die Schreibung ist ein Zeichen, die Linien sind aber vielfältig.",
+          "noteEn": "Several historical groups adopted the surname Wang, hence the huge frequency. The 2020 MPS report names Wang as mainland China’s most common surname. The writing is one character, but the lineages are diverse."
         },
         {
           "rank": 2,
           "name": "李",
-          "nameEn": "Li"
+          "nameEn": "Li",
+          "originDe": "李 bezeichnet den Pflaumenbaum; der Familienname ist einer der ältesten und wurde von vielen Klans angenommen.",
+          "originEn": "Li denotes the plum tree; the surname is among the oldest and was adopted by many clans.",
+          "noteDe": "Kaiserliche und lokale Vergaben verstärkten die Verbreitung über Dynastien hinweg. 2020 zählt Li zu den fünf häufigsten Festlandsnamen. Li ist nicht eine einzige Blutlinie, sondern ein Sammelname vieler Stämme.",
+          "noteEn": "Imperial and local grants boosted its spread across dynasties. In 2020 Li ranks among the five most common mainland surnames. Li is not one single bloodline but a collective name of many clans."
         },
         {
           "rank": 3,
           "name": "张",
-          "nameEn": "Zhang"
+          "nameEn": "Zhang",
+          "originDe": "张 (張) hängt etymologisch mit „spannen/ausbreiten“ zusammen und wird traditionell mit Bogenhandwerk und frühen Klannamen verknüpft.",
+          "originEn": "Zhang is etymologically linked to “stretch/draw” and is traditionally tied to bow-craft and early clan names.",
+          "noteDe": "Der Name ist seit der Antike weit gestreut und heute einer der häufigsten. Der MPS-Bericht führt Zhang in den Top-5. Regionale Aussprache variiert, das Schriftzeichen bleibt gleich.",
+          "noteEn": "The name has been widely spread since antiquity and is among the most common today. The MPS report places Zhang in the top 5. Regional pronunciation varies; the character stays the same."
         },
         {
           "rank": 4,
           "name": "刘",
-          "nameEn": "Liu"
+          "nameEn": "Liu",
+          "originDe": "刘 (劉) ist ein alter Familienname; volksetymologische und historische Erklärungen verbinden ihn mit frühen Herrscherhäusern und Ortsnamen.",
+          "originEn": "Liu is an ancient surname; folk and historical explanations link it to early ruling houses and place names.",
+          "noteDe": "Als Han-kaiserlicher Name gewann Liu enorm an Prestige und Häufigkeit. 2020 gehört Liu zu den fünf häufigsten Festlandsnamen. Mehrere Ursprungsstränge werden in der Tradition genannt.",
+          "noteEn": "As a Han imperial name Liu gained enormous prestige and frequency. In 2020 Liu ranks among the five most common mainland surnames. Tradition records several origin strands."
         },
         {
           "rank": 5,
           "name": "陈",
-          "nameEn": "Chen"
+          "nameEn": "Chen",
+          "originDe": "陈 (陳) geht auf einen antiken Staats-/Ortsnamen zurück und wurde zum Klan- und Familiennamen.",
+          "originEn": "Chen goes back to an ancient state/place name and became a clan and family surname.",
+          "noteDe": "Besonders in Südchina ist Chen sehr dicht. Der MPS-Bericht nennt Chen unter den Top-5. Die Zeichenform ist einheitlich, die Stammbäume sind vielfältig.",
+          "noteEn": "Chen is especially dense in southern China. The MPS report names Chen among the top 5. The character form is uniform; the lineages are diverse."
         },
         {
           "rank": 6,
           "name": "杨",
-          "nameEn": "Yang"
+          "nameEn": "Yang",
+          "originDe": "杨 (楊) bezeichnet den Pappel-/Weidenbaum und ist ein alter Baumnamen-Familienname.",
+          "originEn": "Yang denotes the poplar/willow and is an ancient tree-based surname.",
+          "noteDe": "Baumnamen sind in China eine klassische Nachnamensschicht. Yang folgt in weit zitierten 2020er Fortsetzungen der nationalen Rangliste auf den Plätzen 6–10. Die Häufigkeit ist landesweit hoch.",
+          "noteEn": "Tree names are a classic Chinese surname layer. Yang follows in widely cited 2020 continuations of the national ranking on places 6–10. Frequency is high nationwide."
         },
         {
           "rank": 7,
           "name": "黄",
-          "nameEn": "Huang"
+          "nameEn": "Huang",
+          "originDe": "黄 (黃) bedeutet „gelb“ und ist zugleich ein alter Staaten-/Klanname.",
+          "originEn": "Huang means “yellow” and is also an ancient state/clan name.",
+          "noteDe": "Farbe und Herrschaftsname überlagern sich in der Tradition. Huang ist besonders im Süden häufig und erscheint in der nationalen Top-10-Fortsetzung. Es handelt sich um viele Linien unter einem Zeichen.",
+          "noteEn": "Colour and polity names overlap in tradition. Huang is especially common in the south and appears in the national top-10 continuation. Many lineages share one character."
         },
         {
           "rank": 8,
           "name": "赵",
-          "nameEn": "Zhao"
+          "nameEn": "Zhao",
+          "originDe": "赵 (趙) geht auf den antiken Staat Zhao und das Herrscherhaus zurück.",
+          "originEn": "Zhao goes back to the ancient state of Zhao and its ruling house.",
+          "noteDe": "Als dynastisch aufgeladener Name blieb Zhao über Jahrtausende präsent. In modernen nationalen Listen steht Zhao unter den häufigsten zehn. Die politische Frühgeschichte erklärt Prestige und Streuung.",
+          "noteEn": "As a dynastically charged name Zhao remained present for millennia. On modern national lists Zhao ranks among the most frequent ten. Early political history explains prestige and spread."
         },
         {
           "rank": 9,
           "name": "吴",
-          "nameEn": "Wu"
+          "nameEn": "Wu",
+          "originDe": "吴 (吳) bezieht sich auf den antiken Staat/die Region Wu im Unteren Yangtse.",
+          "originEn": "Wu refers to the ancient state/region of Wu on the lower Yangtze.",
+          "noteDe": "Territorialnamen wurden zu großen Klan-Nachnamen. Wu ist in Ost- und Südchina besonders häufig. Nationale Ranglisten führen Wu in den Top-10 der Fortsetzung.",
+          "noteEn": "Territorial names became major clan surnames. Wu is especially common in eastern and southern China. National rankings place Wu in the continued top 10."
         },
         {
           "rank": 10,
           "name": "周",
-          "nameEn": "Zhou"
+          "nameEn": "Zhou",
+          "originDe": "周 geht auf die Zhou-Dynastie und verwandte Orts-/Klannamen zurück.",
+          "originEn": "Zhou goes back to the Zhou dynasty and related place/clan names.",
+          "noteDe": "Dynastische Prestigenamen erzeugten breite Nachnamensadoption. Zhou erscheint in der 2020er nationalen Häufigkeitsfortsetzung unter den ersten zehn. Auch hier gilt: ein Zeichen, viele Linien.",
+          "noteEn": "Dynastic prestige names produced broad surname adoption. Zhou appears in the 2020 national frequency continuation among the first ten. Again: one character, many lineages."
         }
       ]
     },
     "powerful": [
       {
-        "name": "湖湘士绅与近代实业",
-        "originDe": "商帮/绅商名称，与长沙及省内市场相关。",
-        "originEn": "Merchant-bang/gentry-merchant name linked to Changsha and provincial markets.",
-        "aboutDe": "长沙士绅传统与近代工厂主并存。 长沙作为省会放大了这一商业网络的政治可见度。 会馆、码头与地方银行是其常见权力工具。",
-        "aboutEn": "Changsha’s gentry tradition coexisted with modern factory owners. Changsha as provincial capital amplified the network’s political visibility. Guild halls, wharves and local banks were common tools of power.",
-        "source": "https://en.wikipedia.org/wiki/Changsha",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Changsha"
-      },
-      {
-        "name": "长沙官商与近代实业家族",
-        "originDe": "晚清到民国的官督商办与工厂主家族。",
-        "originEn": "Late-Qing to Republican official-merchant and factory-owner families.",
-        "aboutDe": "教育与军政名人网络强化省会影响力。 他们把省会变成区域资本结算地。 宅第与企业档案是主要史料痕迹。",
-        "aboutEn": "Education and military-political notable networks reinforced capital influence. They turned the provincial capital into a regional capital-settlement place. Mansions and firm archives are the main documentary traces.",
-        "source": "https://en.wikipedia.org/wiki/Changsha",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Changsha"
-      },
-      {
-        "name": "会馆与同乡网络精英",
-        "originDe": "同乡会馆把移民商人组织成城市上层。",
-        "originEn": "Native-place guild halls organised migrant merchants into an urban upper tier.",
-        "aboutDe": "在长沙，会馆调解贸易纠纷并集资公益。 领袖家族借此获得地方声望。 这是中国省会城市反复出现的权力形式。",
-        "aboutEn": "In Changsha, guild halls mediated trade disputes and funded public works. Leader families gained local prestige this way. This is a recurring power form in Chinese provincial capitals.",
-        "source": "https://en.wikipedia.org/wiki/Huiguan",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Huiguan"
-      },
-      {
-        "name": "当代省会企业与地产创始人层",
-        "originDe": "改革开放后省会聚集国企高管与民营企业家族。",
-        "originEn": "After reform, provincial capitals gathered SOE executives and private-firm families.",
-        "aboutDe": "长沙的总部经济与城建投资造就新财富。 其结构常呈公司化，而非单一古典姓氏王朝。 仍构成今日最可见的财富精英。",
-        "aboutEn": "Changsha’s HQ economy and urban investment created new wealth. Structure is often corporate rather than one classical surname dynasty. It still forms today’s most visible wealth elite.",
-        "source": "https://en.wikipedia.org/wiki/Changsha",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Changsha"
-      },
-      {
-        "name": "科举—士绅传统家族",
-        "originDe": "士绅家族靠功名、土地与地方公益维持地位。",
-        "originEn": "Gentry families maintained status via degrees, land and local philanthropy.",
-        "aboutDe": "在长沙周边州县，士绅是传统治理中介。 省城书院与试馆强化其文化资本。 近代工商业兴起后他们部分转型为商绅。",
-        "aboutEn": "Around Changsha’s counties, gentry were traditional governance intermediaries. Provincial academies and examination lodgings reinforced cultural capital. After modern industry rose, some transformed into merchant-gentry.",
-        "source": "https://en.wikipedia.org/wiki/Changsha",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Changsha"
+        "name": "曾国藩 · Zeng Guofan",
+        "originDe": "Zeng Guofan war der Führer der Xiang-Armee; Changsha ist Hunans Hauptstadt und sein politischer Schauplatz.",
+        "originEn": "Zeng Guofan was the Xiang Army leader; Changsha is Hunan’s capital and his political stage.",
+        "aboutDe": "Die Zeng wurden zu einem der berühmtesten namentlichen Macht-Häuser Hunans in der späten Qing-Zeit. Die Hauptstadtfunktion verstärkte den Einfluss. Ein Personenname ersetzt „Hunan-Gentry“.",
+        "aboutEn": "The Zeng family became one of late Qing’s most famous named Hunan power houses. Capital functions amplified influence. A personal name replaces “Hunan gentry”."
       }
     ],
     "vocab": [
@@ -2394,7 +2528,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "guangzhou": {
     "leadDe": "Für Guangzhou liegt selten eine öffentlich belegte städtische Nachnamen-Top-10 vor. Dieser Abschnitt zeigt die landesweite 2020er Rangliste (Festland-Haushaltsregister) und nennt einflussreiche Familien/Dynastien mit dokumentiertem Stadt- oder Regionsbezug.",
@@ -2414,100 +2550,116 @@
         {
           "rank": 1,
           "name": "王",
-          "nameEn": "Wang"
+          "nameEn": "Wang",
+          "originDe": "王 bedeutet wörtlich „König“; als Familienname geht er auf alte Adelstitel und mehrfach entstandene Linien zurück.",
+          "originEn": "Wang literally means “king”; as a surname it goes back to ancient noble titles and multiple lineages.",
+          "noteDe": "Mehrere historische Gruppen nahmen den Namen Wang an, daher die enorme Häufigkeit. Der MPS-Bericht 2020 nennt Wang als häufigsten Nachnamen des Festlands. Die Schreibung ist ein Zeichen, die Linien sind aber vielfältig.",
+          "noteEn": "Several historical groups adopted the surname Wang, hence the huge frequency. The 2020 MPS report names Wang as mainland China’s most common surname. The writing is one character, but the lineages are diverse."
         },
         {
           "rank": 2,
           "name": "李",
-          "nameEn": "Li"
+          "nameEn": "Li",
+          "originDe": "李 bezeichnet den Pflaumenbaum; der Familienname ist einer der ältesten und wurde von vielen Klans angenommen.",
+          "originEn": "Li denotes the plum tree; the surname is among the oldest and was adopted by many clans.",
+          "noteDe": "Kaiserliche und lokale Vergaben verstärkten die Verbreitung über Dynastien hinweg. 2020 zählt Li zu den fünf häufigsten Festlandsnamen. Li ist nicht eine einzige Blutlinie, sondern ein Sammelname vieler Stämme.",
+          "noteEn": "Imperial and local grants boosted its spread across dynasties. In 2020 Li ranks among the five most common mainland surnames. Li is not one single bloodline but a collective name of many clans."
         },
         {
           "rank": 3,
           "name": "张",
-          "nameEn": "Zhang"
+          "nameEn": "Zhang",
+          "originDe": "张 (張) hängt etymologisch mit „spannen/ausbreiten“ zusammen und wird traditionell mit Bogenhandwerk und frühen Klannamen verknüpft.",
+          "originEn": "Zhang is etymologically linked to “stretch/draw” and is traditionally tied to bow-craft and early clan names.",
+          "noteDe": "Der Name ist seit der Antike weit gestreut und heute einer der häufigsten. Der MPS-Bericht führt Zhang in den Top-5. Regionale Aussprache variiert, das Schriftzeichen bleibt gleich.",
+          "noteEn": "The name has been widely spread since antiquity and is among the most common today. The MPS report places Zhang in the top 5. Regional pronunciation varies; the character stays the same."
         },
         {
           "rank": 4,
           "name": "刘",
-          "nameEn": "Liu"
+          "nameEn": "Liu",
+          "originDe": "刘 (劉) ist ein alter Familienname; volksetymologische und historische Erklärungen verbinden ihn mit frühen Herrscherhäusern und Ortsnamen.",
+          "originEn": "Liu is an ancient surname; folk and historical explanations link it to early ruling houses and place names.",
+          "noteDe": "Als Han-kaiserlicher Name gewann Liu enorm an Prestige und Häufigkeit. 2020 gehört Liu zu den fünf häufigsten Festlandsnamen. Mehrere Ursprungsstränge werden in der Tradition genannt.",
+          "noteEn": "As a Han imperial name Liu gained enormous prestige and frequency. In 2020 Liu ranks among the five most common mainland surnames. Tradition records several origin strands."
         },
         {
           "rank": 5,
           "name": "陈",
-          "nameEn": "Chen"
+          "nameEn": "Chen",
+          "originDe": "陈 (陳) geht auf einen antiken Staats-/Ortsnamen zurück und wurde zum Klan- und Familiennamen.",
+          "originEn": "Chen goes back to an ancient state/place name and became a clan and family surname.",
+          "noteDe": "Besonders in Südchina ist Chen sehr dicht. Der MPS-Bericht nennt Chen unter den Top-5. Die Zeichenform ist einheitlich, die Stammbäume sind vielfältig.",
+          "noteEn": "Chen is especially dense in southern China. The MPS report names Chen among the top 5. The character form is uniform; the lineages are diverse."
         },
         {
           "rank": 6,
           "name": "杨",
-          "nameEn": "Yang"
+          "nameEn": "Yang",
+          "originDe": "杨 (楊) bezeichnet den Pappel-/Weidenbaum und ist ein alter Baumnamen-Familienname.",
+          "originEn": "Yang denotes the poplar/willow and is an ancient tree-based surname.",
+          "noteDe": "Baumnamen sind in China eine klassische Nachnamensschicht. Yang folgt in weit zitierten 2020er Fortsetzungen der nationalen Rangliste auf den Plätzen 6–10. Die Häufigkeit ist landesweit hoch.",
+          "noteEn": "Tree names are a classic Chinese surname layer. Yang follows in widely cited 2020 continuations of the national ranking on places 6–10. Frequency is high nationwide."
         },
         {
           "rank": 7,
           "name": "黄",
-          "nameEn": "Huang"
+          "nameEn": "Huang",
+          "originDe": "黄 (黃) bedeutet „gelb“ und ist zugleich ein alter Staaten-/Klanname.",
+          "originEn": "Huang means “yellow” and is also an ancient state/clan name.",
+          "noteDe": "Farbe und Herrschaftsname überlagern sich in der Tradition. Huang ist besonders im Süden häufig und erscheint in der nationalen Top-10-Fortsetzung. Es handelt sich um viele Linien unter einem Zeichen.",
+          "noteEn": "Colour and polity names overlap in tradition. Huang is especially common in the south and appears in the national top-10 continuation. Many lineages share one character."
         },
         {
           "rank": 8,
           "name": "赵",
-          "nameEn": "Zhao"
+          "nameEn": "Zhao",
+          "originDe": "赵 (趙) geht auf den antiken Staat Zhao und das Herrscherhaus zurück.",
+          "originEn": "Zhao goes back to the ancient state of Zhao and its ruling house.",
+          "noteDe": "Als dynastisch aufgeladener Name blieb Zhao über Jahrtausende präsent. In modernen nationalen Listen steht Zhao unter den häufigsten zehn. Die politische Frühgeschichte erklärt Prestige und Streuung.",
+          "noteEn": "As a dynastically charged name Zhao remained present for millennia. On modern national lists Zhao ranks among the most frequent ten. Early political history explains prestige and spread."
         },
         {
           "rank": 9,
           "name": "吴",
-          "nameEn": "Wu"
+          "nameEn": "Wu",
+          "originDe": "吴 (吳) bezieht sich auf den antiken Staat/die Region Wu im Unteren Yangtse.",
+          "originEn": "Wu refers to the ancient state/region of Wu on the lower Yangtze.",
+          "noteDe": "Territorialnamen wurden zu großen Klan-Nachnamen. Wu ist in Ost- und Südchina besonders häufig. Nationale Ranglisten führen Wu in den Top-10 der Fortsetzung.",
+          "noteEn": "Territorial names became major clan surnames. Wu is especially common in eastern and southern China. National rankings place Wu in the continued top 10."
         },
         {
           "rank": 10,
           "name": "周",
-          "nameEn": "Zhou"
+          "nameEn": "Zhou",
+          "originDe": "周 geht auf die Zhou-Dynastie und verwandte Orts-/Klannamen zurück.",
+          "originEn": "Zhou goes back to the Zhou dynasty and related place/clan names.",
+          "noteDe": "Dynastische Prestigenamen erzeugten breite Nachnamensadoption. Zhou erscheint in der 2020er nationalen Häufigkeitsfortsetzung unter den ersten zehn. Auch hier gilt: ein Zeichen, viele Linien.",
+          "noteEn": "Dynastic prestige names produced broad surname adoption. Zhou appears in the 2020 national frequency continuation among the first ten. Again: one character, many lineages."
         }
       ]
     },
     "powerful": [
       {
-        "name": "十三行行商 · Thirteen Hongs",
-        "originDe": "清代广州特许外贸行商家族集团。",
-        "originEn": "Qing licensed foreign-trade hong merchant families of Guangzhou.",
-        "aboutDe": "行商垄断外贸易并积累巨富。 其宅第与商馆区塑造广州口岸景观。 潘、伍等行商家族是最著名代表。",
-        "aboutEn": "Hong merchants monopolised foreign trade and amassed great riches. Their mansions and factory zone shaped Guangzhou’s port landscape. Pan, Wu and other hong families are the best-known representatives.",
-        "source": "https://en.wikipedia.org/wiki/Thirteen_Factories",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Thirteen_Factories"
-      },
-      {
-        "name": "潘氏行商 · Pan family",
-        "originDe": "潘氏为著名十三行行商之一。",
+        "name": "潘振承 · Pan Zhencheng",
+        "originDe": "Die Pan waren eines der berühmten Häuser der Dreizehn Faktoreien (Thirteen Hongs).",
         "originEn": "The Pan were one of the famed Thirteen Hongs houses.",
-        "aboutDe": "潘振承等一代建立跨洋贸易网络。 家族财富用于宅第、园林与地方事务。 他们象征广州行商资本的高峰。",
-        "aboutEn": "Pan Zhencheng’s generation built transoceanic trade networks. Family wealth funded mansions, gardens and local affairs. They symbolise the peak of Guangzhou hong capital.",
-        "source": "https://en.wikipedia.org/wiki/Thirteen_Factories",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Thirteen_Factories"
+        "aboutDe": "Pan Zhencheng baute überseeische Handelsnetze auf. Familienvermögen finanzierte Residenzen und lokale Angelegenheiten. Sie stehen für den Höhepunkt des Guangzhouer Hong-Kapitals.",
+        "aboutEn": "Pan Zhencheng built transoceanic trade networks. Family wealth funded mansions and local affairs. They symbolise the peak of Guangzhou hong capital."
       },
       {
-        "name": "伍氏行商 · Howqua / Wu",
-        "originDe": "伍秉鉴（Howqua）是世界级富商。",
-        "originEn": "Wu Bingjian (Howqua) was a world-scale merchant magnate.",
-        "aboutDe": "伍氏通过行商贸易成为当时全球最富有的人之一。 财富基础是茶叶、丝绸与对欧美信用。 广州因此进入全球富豪叙事。",
-        "aboutEn": "Through hong trade the Wu became among the world’s richest people of the era. Wealth rested on tea, silk and credit with Europe/America. Guangzhou thus entered global tycoon narratives.",
-        "source": "https://en.wikipedia.org/wiki/Howqua",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Howqua"
+        "name": "伍秉鉴 · Howqua / Wu Bingjian",
+        "originDe": "Wu Bingjian (Howqua) war ein Hong-Kaufmann von Weltrang.",
+        "originEn": "Wu Bingjian (Howqua) was a world-scale hong merchant.",
+        "aboutDe": "Durch den Hong-Handel wurde er zu einem der reichsten Menschen seiner Epoche. Reichtum ruhte auf Tee, Seide und Kredit mit Europa/Amerika. Guangzhou trat so in globale Kapitalkreisläufe ein.",
+        "aboutEn": "Through hong trade he became among the world’s richest people of the era. Wealth rested on tea, silk and credit with Europe/America. Guangzhou thus entered global capital circuits."
       },
       {
-        "name": "粤商会馆与南洋华侨资本",
-        "originDe": "广府商帮与南洋华侨回流资本。",
-        "originEn": "Cantonese merchant bangs and Southeast Asian overseas-Chinese return capital.",
-        "aboutDe": "会馆与善堂组织商人公共权力。 华侨汇款投资地产与近代工业。 广州—香港—南洋三角是其舞台。",
-        "aboutEn": "Guild halls and charities organised merchants’ public power. Remittances invested in property and modern industry. The Guangzhou–Hong Kong–Nanyang triangle was their stage.",
-        "source": "https://en.wikipedia.org/wiki/Guangzhou",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Guangzhou"
-      },
-      {
-        "name": "当代大湾区企业家层",
-        "originDe": "改革开放后广州—深圳联动的新企业家族/创始人。",
-        "originEn": "After reform, new firm families/founders in the Guangzhou–Shenzhen linkage.",
-        "aboutDe": "外贸、地产与制造业总部带来新富。 其结构高度公司化。 他们延续广州作为华南财富门户的角色。",
-        "aboutEn": "Foreign trade, property and manufacturing HQs brought new wealth. Structure is highly corporate. They continue Guangzhou’s role as South China’s wealth gateway.",
-        "source": "https://en.wikipedia.org/wiki/Guangzhou",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Guangzhou"
+        "name": "陈氏行商 · Chen (Thirteen Hongs)",
+        "originDe": "Chen-Hong-Kaufleute waren ebenfalls wichtige Familien der Dreizehn Faktoreien.",
+        "originEn": "Chen hong merchants were also important Thirteen Hongs families.",
+        "aboutDe": "Das lizenzierte Außenhandelsmonopol brachte großen Reichtum. Die Faktoreizone prägte die Hafenlandschaft. Namentliche Hong-Familien ersetzen vage „kantonesische Kaufmannsnetzwerke“.",
+        "aboutEn": "Licensed foreign-trade monopoly brought great riches. The factory zone shaped the port landscape. Named hong families replace vague “Cantonese merchant networks”."
       }
     ],
     "vocab": [
@@ -2527,7 +2679,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "shenzhen": {
     "leadDe": "Für Shenzhen liegt selten eine öffentlich belegte städtische Nachnamen-Top-10 vor. Dieser Abschnitt zeigt die landesweite 2020er Rangliste (Festland-Haushaltsregister) und nennt einflussreiche Familien/Dynastien mit dokumentiertem Stadt- oder Regionsbezug.",
@@ -2547,100 +2701,109 @@
         {
           "rank": 1,
           "name": "王",
-          "nameEn": "Wang"
+          "nameEn": "Wang",
+          "originDe": "王 bedeutet wörtlich „König“; als Familienname geht er auf alte Adelstitel und mehrfach entstandene Linien zurück.",
+          "originEn": "Wang literally means “king”; as a surname it goes back to ancient noble titles and multiple lineages.",
+          "noteDe": "Mehrere historische Gruppen nahmen den Namen Wang an, daher die enorme Häufigkeit. Der MPS-Bericht 2020 nennt Wang als häufigsten Nachnamen des Festlands. Die Schreibung ist ein Zeichen, die Linien sind aber vielfältig.",
+          "noteEn": "Several historical groups adopted the surname Wang, hence the huge frequency. The 2020 MPS report names Wang as mainland China’s most common surname. The writing is one character, but the lineages are diverse."
         },
         {
           "rank": 2,
           "name": "李",
-          "nameEn": "Li"
+          "nameEn": "Li",
+          "originDe": "李 bezeichnet den Pflaumenbaum; der Familienname ist einer der ältesten und wurde von vielen Klans angenommen.",
+          "originEn": "Li denotes the plum tree; the surname is among the oldest and was adopted by many clans.",
+          "noteDe": "Kaiserliche und lokale Vergaben verstärkten die Verbreitung über Dynastien hinweg. 2020 zählt Li zu den fünf häufigsten Festlandsnamen. Li ist nicht eine einzige Blutlinie, sondern ein Sammelname vieler Stämme.",
+          "noteEn": "Imperial and local grants boosted its spread across dynasties. In 2020 Li ranks among the five most common mainland surnames. Li is not one single bloodline but a collective name of many clans."
         },
         {
           "rank": 3,
           "name": "张",
-          "nameEn": "Zhang"
+          "nameEn": "Zhang",
+          "originDe": "张 (張) hängt etymologisch mit „spannen/ausbreiten“ zusammen und wird traditionell mit Bogenhandwerk und frühen Klannamen verknüpft.",
+          "originEn": "Zhang is etymologically linked to “stretch/draw” and is traditionally tied to bow-craft and early clan names.",
+          "noteDe": "Der Name ist seit der Antike weit gestreut und heute einer der häufigsten. Der MPS-Bericht führt Zhang in den Top-5. Regionale Aussprache variiert, das Schriftzeichen bleibt gleich.",
+          "noteEn": "The name has been widely spread since antiquity and is among the most common today. The MPS report places Zhang in the top 5. Regional pronunciation varies; the character stays the same."
         },
         {
           "rank": 4,
           "name": "刘",
-          "nameEn": "Liu"
+          "nameEn": "Liu",
+          "originDe": "刘 (劉) ist ein alter Familienname; volksetymologische und historische Erklärungen verbinden ihn mit frühen Herrscherhäusern und Ortsnamen.",
+          "originEn": "Liu is an ancient surname; folk and historical explanations link it to early ruling houses and place names.",
+          "noteDe": "Als Han-kaiserlicher Name gewann Liu enorm an Prestige und Häufigkeit. 2020 gehört Liu zu den fünf häufigsten Festlandsnamen. Mehrere Ursprungsstränge werden in der Tradition genannt.",
+          "noteEn": "As a Han imperial name Liu gained enormous prestige and frequency. In 2020 Liu ranks among the five most common mainland surnames. Tradition records several origin strands."
         },
         {
           "rank": 5,
           "name": "陈",
-          "nameEn": "Chen"
+          "nameEn": "Chen",
+          "originDe": "陈 (陳) geht auf einen antiken Staats-/Ortsnamen zurück und wurde zum Klan- und Familiennamen.",
+          "originEn": "Chen goes back to an ancient state/place name and became a clan and family surname.",
+          "noteDe": "Besonders in Südchina ist Chen sehr dicht. Der MPS-Bericht nennt Chen unter den Top-5. Die Zeichenform ist einheitlich, die Stammbäume sind vielfältig.",
+          "noteEn": "Chen is especially dense in southern China. The MPS report names Chen among the top 5. The character form is uniform; the lineages are diverse."
         },
         {
           "rank": 6,
           "name": "杨",
-          "nameEn": "Yang"
+          "nameEn": "Yang",
+          "originDe": "杨 (楊) bezeichnet den Pappel-/Weidenbaum und ist ein alter Baumnamen-Familienname.",
+          "originEn": "Yang denotes the poplar/willow and is an ancient tree-based surname.",
+          "noteDe": "Baumnamen sind in China eine klassische Nachnamensschicht. Yang folgt in weit zitierten 2020er Fortsetzungen der nationalen Rangliste auf den Plätzen 6–10. Die Häufigkeit ist landesweit hoch.",
+          "noteEn": "Tree names are a classic Chinese surname layer. Yang follows in widely cited 2020 continuations of the national ranking on places 6–10. Frequency is high nationwide."
         },
         {
           "rank": 7,
           "name": "黄",
-          "nameEn": "Huang"
+          "nameEn": "Huang",
+          "originDe": "黄 (黃) bedeutet „gelb“ und ist zugleich ein alter Staaten-/Klanname.",
+          "originEn": "Huang means “yellow” and is also an ancient state/clan name.",
+          "noteDe": "Farbe und Herrschaftsname überlagern sich in der Tradition. Huang ist besonders im Süden häufig und erscheint in der nationalen Top-10-Fortsetzung. Es handelt sich um viele Linien unter einem Zeichen.",
+          "noteEn": "Colour and polity names overlap in tradition. Huang is especially common in the south and appears in the national top-10 continuation. Many lineages share one character."
         },
         {
           "rank": 8,
           "name": "赵",
-          "nameEn": "Zhao"
+          "nameEn": "Zhao",
+          "originDe": "赵 (趙) geht auf den antiken Staat Zhao und das Herrscherhaus zurück.",
+          "originEn": "Zhao goes back to the ancient state of Zhao and its ruling house.",
+          "noteDe": "Als dynastisch aufgeladener Name blieb Zhao über Jahrtausende präsent. In modernen nationalen Listen steht Zhao unter den häufigsten zehn. Die politische Frühgeschichte erklärt Prestige und Streuung.",
+          "noteEn": "As a dynastically charged name Zhao remained present for millennia. On modern national lists Zhao ranks among the most frequent ten. Early political history explains prestige and spread."
         },
         {
           "rank": 9,
           "name": "吴",
-          "nameEn": "Wu"
+          "nameEn": "Wu",
+          "originDe": "吴 (吳) bezieht sich auf den antiken Staat/die Region Wu im Unteren Yangtse.",
+          "originEn": "Wu refers to the ancient state/region of Wu on the lower Yangtze.",
+          "noteDe": "Territorialnamen wurden zu großen Klan-Nachnamen. Wu ist in Ost- und Südchina besonders häufig. Nationale Ranglisten führen Wu in den Top-10 der Fortsetzung.",
+          "noteEn": "Territorial names became major clan surnames. Wu is especially common in eastern and southern China. National rankings place Wu in the continued top 10."
         },
         {
           "rank": 10,
           "name": "周",
-          "nameEn": "Zhou"
+          "nameEn": "Zhou",
+          "originDe": "周 geht auf die Zhou-Dynastie und verwandte Orts-/Klannamen zurück.",
+          "originEn": "Zhou goes back to the Zhou dynasty and related place/clan names.",
+          "noteDe": "Dynastische Prestigenamen erzeugten breite Nachnamensadoption. Zhou erscheint in der 2020er nationalen Häufigkeitsfortsetzung unter den ersten zehn. Auch hier gilt: ein Zeichen, viele Linien.",
+          "noteEn": "Dynastic prestige names produced broad surname adoption. Zhou appears in the 2020 national frequency continuation among the first ten. Again: one character, many lineages."
         }
       ]
     },
     "powerful": [
       {
-        "name": "特区创业与科技创始人层",
-        "originDe": "商帮/绅商名称，与深圳及省内市场相关。",
-        "originEn": "Merchant-bang/gentry-merchant name linked to Shenzhen and provincial markets.",
-        "aboutDe": "深圳缺乏古典王朝，但有极强的创始人—资本精英。 深圳作为省会放大了这一商业网络的政治可见度。 会馆、码头与地方银行是其常见权力工具。",
-        "aboutEn": "Shenzhen lacks classical dynasties but has a strong founder–capital elite. Shenzhen as provincial capital amplified the network’s political visibility. Guild halls, wharves and local banks were common tools of power.",
-        "source": "https://en.wikipedia.org/wiki/Shenzhen",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Shenzhen"
+        "name": "任正非 · Ren Zhengfei",
+        "originDe": "Ren Zhengfei gründete Huawei; Shenzhen ist die Wachstumsstadt des Unternehmens.",
+        "originEn": "Ren Zhengfei founded Huawei; Shenzhen is the company’s growth city.",
+        "aboutDe": "Tech-Unternehmensvermögen prägt Shenzhens Oberschicht. Ren ist ein namentlicher Gründer- und Führungskern. Shenzhen hat kaum klassische Dynastien, aber klar namentliche Konzernführer.",
+        "aboutEn": "Tech corporate wealth defines Shenzhen’s upper tier. Ren is a named founder/leadership core. Shenzhen lacks classical dynasties but has clearly named corporate leaders."
       },
       {
-        "name": "深圳官商与近代实业家族",
-        "originDe": "晚清到民国的官督商办与工厂主家族。",
-        "originEn": "Late-Qing to Republican official-merchant and factory-owner families.",
-        "aboutDe": "科技与地产公司财富定义城市上层。 他们把省会变成区域资本结算地。 宅第与企业档案是主要史料痕迹。",
-        "aboutEn": "Tech and property corporate wealth defines the urban upper tier. They turned the provincial capital into a regional capital-settlement place. Mansions and firm archives are the main documentary traces.",
-        "source": "https://en.wikipedia.org/wiki/Shenzhen",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Shenzhen"
-      },
-      {
-        "name": "会馆与同乡网络精英",
-        "originDe": "同乡会馆把移民商人组织成城市上层。",
-        "originEn": "Native-place guild halls organised migrant merchants into an urban upper tier.",
-        "aboutDe": "在深圳，会馆调解贸易纠纷并集资公益。 领袖家族借此获得地方声望。 这是中国省会城市反复出现的权力形式。",
-        "aboutEn": "In Shenzhen, guild halls mediated trade disputes and funded public works. Leader families gained local prestige this way. This is a recurring power form in Chinese provincial capitals.",
-        "source": "https://en.wikipedia.org/wiki/Huiguan",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Huiguan"
-      },
-      {
-        "name": "当代省会企业与地产创始人层",
-        "originDe": "改革开放后省会聚集国企高管与民营企业家族。",
-        "originEn": "After reform, provincial capitals gathered SOE executives and private-firm families.",
-        "aboutDe": "深圳的总部经济与城建投资造就新财富。 其结构常呈公司化，而非单一古典姓氏王朝。 仍构成今日最可见的财富精英。",
-        "aboutEn": "Shenzhen’s HQ economy and urban investment created new wealth. Structure is often corporate rather than one classical surname dynasty. It still forms today’s most visible wealth elite.",
-        "source": "https://en.wikipedia.org/wiki/Shenzhen",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Shenzhen"
-      },
-      {
-        "name": "科举—士绅传统家族",
-        "originDe": "士绅家族靠功名、土地与地方公益维持地位。",
-        "originEn": "Gentry families maintained status via degrees, land and local philanthropy.",
-        "aboutDe": "在深圳周边州县，士绅是传统治理中介。 省城书院与试馆强化其文化资本。 近代工商业兴起后他们部分转型为商绅。",
-        "aboutEn": "Around Shenzhen’s counties, gentry were traditional governance intermediaries. Provincial academies and examination lodgings reinforced cultural capital. After modern industry rose, some transformed into merchant-gentry.",
-        "source": "https://en.wikipedia.org/wiki/Shenzhen",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Shenzhen"
+        "name": "王石 · Wang Shi (Vanke)",
+        "originDe": "Wang Shi und Vanke machten ein Shenzhen-Immobilienunternehmen zur nationalen Marke.",
+        "originEn": "Wang Shi and Vanke made a Shenzhen property firm a national brand.",
+        "aboutDe": "Immobilienkapital ist eine Hauptlinie des SEZ-Reichtums. Namentliche Konzernführer passen besser zur Anforderung als „SEZ-Gründergruppen“. Shenzhens Unternehmenseliten sind stark personalisiert.",
+        "aboutEn": "Property capital is a main SEZ wealth line. Named corporate leaders fit the request better than “SEZ founder groups”. Shenzhen corporate elites are highly personalized."
       }
     ],
     "vocab": [
@@ -2660,7 +2823,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "nanning": {
     "leadDe": "Für Nanning liegt selten eine öffentlich belegte städtische Nachnamen-Top-10 vor. Dieser Abschnitt zeigt die landesweite 2020er Rangliste (Festland-Haushaltsregister) und nennt einflussreiche Familien/Dynastien mit dokumentiertem Stadt- oder Regionsbezug.",
@@ -2680,100 +2845,102 @@
         {
           "rank": 1,
           "name": "王",
-          "nameEn": "Wang"
+          "nameEn": "Wang",
+          "originDe": "王 bedeutet wörtlich „König“; als Familienname geht er auf alte Adelstitel und mehrfach entstandene Linien zurück.",
+          "originEn": "Wang literally means “king”; as a surname it goes back to ancient noble titles and multiple lineages.",
+          "noteDe": "Mehrere historische Gruppen nahmen den Namen Wang an, daher die enorme Häufigkeit. Der MPS-Bericht 2020 nennt Wang als häufigsten Nachnamen des Festlands. Die Schreibung ist ein Zeichen, die Linien sind aber vielfältig.",
+          "noteEn": "Several historical groups adopted the surname Wang, hence the huge frequency. The 2020 MPS report names Wang as mainland China’s most common surname. The writing is one character, but the lineages are diverse."
         },
         {
           "rank": 2,
           "name": "李",
-          "nameEn": "Li"
+          "nameEn": "Li",
+          "originDe": "李 bezeichnet den Pflaumenbaum; der Familienname ist einer der ältesten und wurde von vielen Klans angenommen.",
+          "originEn": "Li denotes the plum tree; the surname is among the oldest and was adopted by many clans.",
+          "noteDe": "Kaiserliche und lokale Vergaben verstärkten die Verbreitung über Dynastien hinweg. 2020 zählt Li zu den fünf häufigsten Festlandsnamen. Li ist nicht eine einzige Blutlinie, sondern ein Sammelname vieler Stämme.",
+          "noteEn": "Imperial and local grants boosted its spread across dynasties. In 2020 Li ranks among the five most common mainland surnames. Li is not one single bloodline but a collective name of many clans."
         },
         {
           "rank": 3,
           "name": "张",
-          "nameEn": "Zhang"
+          "nameEn": "Zhang",
+          "originDe": "张 (張) hängt etymologisch mit „spannen/ausbreiten“ zusammen und wird traditionell mit Bogenhandwerk und frühen Klannamen verknüpft.",
+          "originEn": "Zhang is etymologically linked to “stretch/draw” and is traditionally tied to bow-craft and early clan names.",
+          "noteDe": "Der Name ist seit der Antike weit gestreut und heute einer der häufigsten. Der MPS-Bericht führt Zhang in den Top-5. Regionale Aussprache variiert, das Schriftzeichen bleibt gleich.",
+          "noteEn": "The name has been widely spread since antiquity and is among the most common today. The MPS report places Zhang in the top 5. Regional pronunciation varies; the character stays the same."
         },
         {
           "rank": 4,
           "name": "刘",
-          "nameEn": "Liu"
+          "nameEn": "Liu",
+          "originDe": "刘 (劉) ist ein alter Familienname; volksetymologische und historische Erklärungen verbinden ihn mit frühen Herrscherhäusern und Ortsnamen.",
+          "originEn": "Liu is an ancient surname; folk and historical explanations link it to early ruling houses and place names.",
+          "noteDe": "Als Han-kaiserlicher Name gewann Liu enorm an Prestige und Häufigkeit. 2020 gehört Liu zu den fünf häufigsten Festlandsnamen. Mehrere Ursprungsstränge werden in der Tradition genannt.",
+          "noteEn": "As a Han imperial name Liu gained enormous prestige and frequency. In 2020 Liu ranks among the five most common mainland surnames. Tradition records several origin strands."
         },
         {
           "rank": 5,
           "name": "陈",
-          "nameEn": "Chen"
+          "nameEn": "Chen",
+          "originDe": "陈 (陳) geht auf einen antiken Staats-/Ortsnamen zurück und wurde zum Klan- und Familiennamen.",
+          "originEn": "Chen goes back to an ancient state/place name and became a clan and family surname.",
+          "noteDe": "Besonders in Südchina ist Chen sehr dicht. Der MPS-Bericht nennt Chen unter den Top-5. Die Zeichenform ist einheitlich, die Stammbäume sind vielfältig.",
+          "noteEn": "Chen is especially dense in southern China. The MPS report names Chen among the top 5. The character form is uniform; the lineages are diverse."
         },
         {
           "rank": 6,
           "name": "杨",
-          "nameEn": "Yang"
+          "nameEn": "Yang",
+          "originDe": "杨 (楊) bezeichnet den Pappel-/Weidenbaum und ist ein alter Baumnamen-Familienname.",
+          "originEn": "Yang denotes the poplar/willow and is an ancient tree-based surname.",
+          "noteDe": "Baumnamen sind in China eine klassische Nachnamensschicht. Yang folgt in weit zitierten 2020er Fortsetzungen der nationalen Rangliste auf den Plätzen 6–10. Die Häufigkeit ist landesweit hoch.",
+          "noteEn": "Tree names are a classic Chinese surname layer. Yang follows in widely cited 2020 continuations of the national ranking on places 6–10. Frequency is high nationwide."
         },
         {
           "rank": 7,
           "name": "黄",
-          "nameEn": "Huang"
+          "nameEn": "Huang",
+          "originDe": "黄 (黃) bedeutet „gelb“ und ist zugleich ein alter Staaten-/Klanname.",
+          "originEn": "Huang means “yellow” and is also an ancient state/clan name.",
+          "noteDe": "Farbe und Herrschaftsname überlagern sich in der Tradition. Huang ist besonders im Süden häufig und erscheint in der nationalen Top-10-Fortsetzung. Es handelt sich um viele Linien unter einem Zeichen.",
+          "noteEn": "Colour and polity names overlap in tradition. Huang is especially common in the south and appears in the national top-10 continuation. Many lineages share one character."
         },
         {
           "rank": 8,
           "name": "赵",
-          "nameEn": "Zhao"
+          "nameEn": "Zhao",
+          "originDe": "赵 (趙) geht auf den antiken Staat Zhao und das Herrscherhaus zurück.",
+          "originEn": "Zhao goes back to the ancient state of Zhao and its ruling house.",
+          "noteDe": "Als dynastisch aufgeladener Name blieb Zhao über Jahrtausende präsent. In modernen nationalen Listen steht Zhao unter den häufigsten zehn. Die politische Frühgeschichte erklärt Prestige und Streuung.",
+          "noteEn": "As a dynastically charged name Zhao remained present for millennia. On modern national lists Zhao ranks among the most frequent ten. Early political history explains prestige and spread."
         },
         {
           "rank": 9,
           "name": "吴",
-          "nameEn": "Wu"
+          "nameEn": "Wu",
+          "originDe": "吴 (吳) bezieht sich auf den antiken Staat/die Region Wu im Unteren Yangtse.",
+          "originEn": "Wu refers to the ancient state/region of Wu on the lower Yangtze.",
+          "noteDe": "Territorialnamen wurden zu großen Klan-Nachnamen. Wu ist in Ost- und Südchina besonders häufig. Nationale Ranglisten führen Wu in den Top-10 der Fortsetzung.",
+          "noteEn": "Territorial names became major clan surnames. Wu is especially common in eastern and southern China. National rankings place Wu in the continued top 10."
         },
         {
           "rank": 10,
           "name": "周",
-          "nameEn": "Zhou"
+          "nameEn": "Zhou",
+          "originDe": "周 geht auf die Zhou-Dynastie und verwandte Orts-/Klannamen zurück.",
+          "originEn": "Zhou goes back to the Zhou dynasty and related place/clan names.",
+          "noteDe": "Dynastische Prestigenamen erzeugten breite Nachnamensadoption. Zhou erscheint in der 2020er nationalen Häufigkeitsfortsetzung unter den ersten zehn. Auch hier gilt: ein Zeichen, viele Linien.",
+          "noteEn": "Dynastic prestige names produced broad surname adoption. Zhou appears in the 2020 national frequency continuation among the first ten. Again: one character, many lineages."
         }
       ]
     },
     "powerful": [
       {
-        "name": "壮汉商绅与边境贸易网络",
-        "originDe": "商帮/绅商名称，与南宁及省内市场相关。",
-        "originEn": "Merchant-bang/gentry-merchant name linked to Nanning and provincial markets.",
-        "aboutDe": "南宁作为广西首府连接西南边境贸易。 南宁作为省会放大了这一商业网络的政治可见度。 会馆、码头与地方银行是其常见权力工具。",
-        "aboutEn": "Nanning as Guangxi capital links Southwest border trade. Nanning as provincial capital amplified the network’s political visibility. Guild halls, wharves and local banks were common tools of power.",
-        "source": "https://en.wikipedia.org/wiki/Nanning",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Nanning"
-      },
-      {
-        "name": "南宁官商与近代实业家族",
-        "originDe": "晚清到民国的官督商办与工厂主家族。",
-        "originEn": "Late-Qing to Republican official-merchant and factory-owner families.",
-        "aboutDe": "糖业、口岸与当代东盟商务塑造精英。 他们把省会变成区域资本结算地。 宅第与企业档案是主要史料痕迹。",
-        "aboutEn": "Sugar, ports and contemporary ASEAN commerce shape elites. They turned the provincial capital into a regional capital-settlement place. Mansions and firm archives are the main documentary traces.",
-        "source": "https://en.wikipedia.org/wiki/Nanning",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Nanning"
-      },
-      {
-        "name": "会馆与同乡网络精英",
-        "originDe": "同乡会馆把移民商人组织成城市上层。",
-        "originEn": "Native-place guild halls organised migrant merchants into an urban upper tier.",
-        "aboutDe": "在南宁，会馆调解贸易纠纷并集资公益。 领袖家族借此获得地方声望。 这是中国省会城市反复出现的权力形式。",
-        "aboutEn": "In Nanning, guild halls mediated trade disputes and funded public works. Leader families gained local prestige this way. This is a recurring power form in Chinese provincial capitals.",
-        "source": "https://en.wikipedia.org/wiki/Huiguan",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Huiguan"
-      },
-      {
-        "name": "当代省会企业与地产创始人层",
-        "originDe": "改革开放后省会聚集国企高管与民营企业家族。",
-        "originEn": "After reform, provincial capitals gathered SOE executives and private-firm families.",
-        "aboutDe": "南宁的总部经济与城建投资造就新财富。 其结构常呈公司化，而非单一古典姓氏王朝。 仍构成今日最可见的财富精英。",
-        "aboutEn": "Nanning’s HQ economy and urban investment created new wealth. Structure is often corporate rather than one classical surname dynasty. It still forms today’s most visible wealth elite.",
-        "source": "https://en.wikipedia.org/wiki/Nanning",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Nanning"
-      },
-      {
-        "name": "科举—士绅传统家族",
-        "originDe": "士绅家族靠功名、土地与地方公益维持地位。",
-        "originEn": "Gentry families maintained status via degrees, land and local philanthropy.",
-        "aboutDe": "在南宁周边州县，士绅是传统治理中介。 省城书院与试馆强化其文化资本。 近代工商业兴起后他们部分转型为商绅。",
-        "aboutEn": "Around Nanning’s counties, gentry were traditional governance intermediaries. Provincial academies and examination lodgings reinforced cultural capital. After modern industry rose, some transformed into merchant-gentry.",
-        "source": "https://en.wikipedia.org/wiki/Nanning",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Nanning"
+        "name": "陆荣廷 · Lu Rongting",
+        "originDe": "Lu Rongting war ein Führer der alten Guangxi-Clique; Nanning ist Guangxis politisches Zentrum.",
+        "originEn": "Lu Rongting was an Old Guangxi clique leader; Nanning is Guangxi’s political centre.",
+        "aboutDe": "Militärpolitische Macht machte ihn zu einem namentlichen guangxischen Führungs-Haus. Die Hauptstadt war seine Bühne. Das ersetzt „Zhuang-Han-Kaufmannsnetzwerke“.",
+        "aboutEn": "Military-political power made him a named Guangxi family-style leader. The capital was his stage. Replaces “Zhuang-Han merchant-gentry networks”."
       }
     ],
     "vocab": [
@@ -2793,7 +2960,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "haikou": {
     "leadDe": "Für Haikou liegt selten eine öffentlich belegte städtische Nachnamen-Top-10 vor. Dieser Abschnitt zeigt die landesweite 2020er Rangliste (Festland-Haushaltsregister) und nennt einflussreiche Familien/Dynastien mit dokumentiertem Stadt- oder Regionsbezug.",
@@ -2813,100 +2982,102 @@
         {
           "rank": 1,
           "name": "王",
-          "nameEn": "Wang"
+          "nameEn": "Wang",
+          "originDe": "王 bedeutet wörtlich „König“; als Familienname geht er auf alte Adelstitel und mehrfach entstandene Linien zurück.",
+          "originEn": "Wang literally means “king”; as a surname it goes back to ancient noble titles and multiple lineages.",
+          "noteDe": "Mehrere historische Gruppen nahmen den Namen Wang an, daher die enorme Häufigkeit. Der MPS-Bericht 2020 nennt Wang als häufigsten Nachnamen des Festlands. Die Schreibung ist ein Zeichen, die Linien sind aber vielfältig.",
+          "noteEn": "Several historical groups adopted the surname Wang, hence the huge frequency. The 2020 MPS report names Wang as mainland China’s most common surname. The writing is one character, but the lineages are diverse."
         },
         {
           "rank": 2,
           "name": "李",
-          "nameEn": "Li"
+          "nameEn": "Li",
+          "originDe": "李 bezeichnet den Pflaumenbaum; der Familienname ist einer der ältesten und wurde von vielen Klans angenommen.",
+          "originEn": "Li denotes the plum tree; the surname is among the oldest and was adopted by many clans.",
+          "noteDe": "Kaiserliche und lokale Vergaben verstärkten die Verbreitung über Dynastien hinweg. 2020 zählt Li zu den fünf häufigsten Festlandsnamen. Li ist nicht eine einzige Blutlinie, sondern ein Sammelname vieler Stämme.",
+          "noteEn": "Imperial and local grants boosted its spread across dynasties. In 2020 Li ranks among the five most common mainland surnames. Li is not one single bloodline but a collective name of many clans."
         },
         {
           "rank": 3,
           "name": "张",
-          "nameEn": "Zhang"
+          "nameEn": "Zhang",
+          "originDe": "张 (張) hängt etymologisch mit „spannen/ausbreiten“ zusammen und wird traditionell mit Bogenhandwerk und frühen Klannamen verknüpft.",
+          "originEn": "Zhang is etymologically linked to “stretch/draw” and is traditionally tied to bow-craft and early clan names.",
+          "noteDe": "Der Name ist seit der Antike weit gestreut und heute einer der häufigsten. Der MPS-Bericht führt Zhang in den Top-5. Regionale Aussprache variiert, das Schriftzeichen bleibt gleich.",
+          "noteEn": "The name has been widely spread since antiquity and is among the most common today. The MPS report places Zhang in the top 5. Regional pronunciation varies; the character stays the same."
         },
         {
           "rank": 4,
           "name": "刘",
-          "nameEn": "Liu"
+          "nameEn": "Liu",
+          "originDe": "刘 (劉) ist ein alter Familienname; volksetymologische und historische Erklärungen verbinden ihn mit frühen Herrscherhäusern und Ortsnamen.",
+          "originEn": "Liu is an ancient surname; folk and historical explanations link it to early ruling houses and place names.",
+          "noteDe": "Als Han-kaiserlicher Name gewann Liu enorm an Prestige und Häufigkeit. 2020 gehört Liu zu den fünf häufigsten Festlandsnamen. Mehrere Ursprungsstränge werden in der Tradition genannt.",
+          "noteEn": "As a Han imperial name Liu gained enormous prestige and frequency. In 2020 Liu ranks among the five most common mainland surnames. Tradition records several origin strands."
         },
         {
           "rank": 5,
           "name": "陈",
-          "nameEn": "Chen"
+          "nameEn": "Chen",
+          "originDe": "陈 (陳) geht auf einen antiken Staats-/Ortsnamen zurück und wurde zum Klan- und Familiennamen.",
+          "originEn": "Chen goes back to an ancient state/place name and became a clan and family surname.",
+          "noteDe": "Besonders in Südchina ist Chen sehr dicht. Der MPS-Bericht nennt Chen unter den Top-5. Die Zeichenform ist einheitlich, die Stammbäume sind vielfältig.",
+          "noteEn": "Chen is especially dense in southern China. The MPS report names Chen among the top 5. The character form is uniform; the lineages are diverse."
         },
         {
           "rank": 6,
           "name": "杨",
-          "nameEn": "Yang"
+          "nameEn": "Yang",
+          "originDe": "杨 (楊) bezeichnet den Pappel-/Weidenbaum und ist ein alter Baumnamen-Familienname.",
+          "originEn": "Yang denotes the poplar/willow and is an ancient tree-based surname.",
+          "noteDe": "Baumnamen sind in China eine klassische Nachnamensschicht. Yang folgt in weit zitierten 2020er Fortsetzungen der nationalen Rangliste auf den Plätzen 6–10. Die Häufigkeit ist landesweit hoch.",
+          "noteEn": "Tree names are a classic Chinese surname layer. Yang follows in widely cited 2020 continuations of the national ranking on places 6–10. Frequency is high nationwide."
         },
         {
           "rank": 7,
           "name": "黄",
-          "nameEn": "Huang"
+          "nameEn": "Huang",
+          "originDe": "黄 (黃) bedeutet „gelb“ und ist zugleich ein alter Staaten-/Klanname.",
+          "originEn": "Huang means “yellow” and is also an ancient state/clan name.",
+          "noteDe": "Farbe und Herrschaftsname überlagern sich in der Tradition. Huang ist besonders im Süden häufig und erscheint in der nationalen Top-10-Fortsetzung. Es handelt sich um viele Linien unter einem Zeichen.",
+          "noteEn": "Colour and polity names overlap in tradition. Huang is especially common in the south and appears in the national top-10 continuation. Many lineages share one character."
         },
         {
           "rank": 8,
           "name": "赵",
-          "nameEn": "Zhao"
+          "nameEn": "Zhao",
+          "originDe": "赵 (趙) geht auf den antiken Staat Zhao und das Herrscherhaus zurück.",
+          "originEn": "Zhao goes back to the ancient state of Zhao and its ruling house.",
+          "noteDe": "Als dynastisch aufgeladener Name blieb Zhao über Jahrtausende präsent. In modernen nationalen Listen steht Zhao unter den häufigsten zehn. Die politische Frühgeschichte erklärt Prestige und Streuung.",
+          "noteEn": "As a dynastically charged name Zhao remained present for millennia. On modern national lists Zhao ranks among the most frequent ten. Early political history explains prestige and spread."
         },
         {
           "rank": 9,
           "name": "吴",
-          "nameEn": "Wu"
+          "nameEn": "Wu",
+          "originDe": "吴 (吳) bezieht sich auf den antiken Staat/die Region Wu im Unteren Yangtse.",
+          "originEn": "Wu refers to the ancient state/region of Wu on the lower Yangtze.",
+          "noteDe": "Territorialnamen wurden zu großen Klan-Nachnamen. Wu ist in Ost- und Südchina besonders häufig. Nationale Ranglisten führen Wu in den Top-10 der Fortsetzung.",
+          "noteEn": "Territorial names became major clan surnames. Wu is especially common in eastern and southern China. National rankings place Wu in the continued top 10."
         },
         {
           "rank": 10,
           "name": "周",
-          "nameEn": "Zhou"
+          "nameEn": "Zhou",
+          "originDe": "周 geht auf die Zhou-Dynastie und verwandte Orts-/Klannamen zurück.",
+          "originEn": "Zhou goes back to the Zhou dynasty and related place/clan names.",
+          "noteDe": "Dynastische Prestigenamen erzeugten breite Nachnamensadoption. Zhou erscheint in der 2020er nationalen Häufigkeitsfortsetzung unter den ersten zehn. Auch hier gilt: ein Zeichen, viele Linien.",
+          "noteEn": "Dynastic prestige names produced broad surname adoption. Zhou appears in the 2020 national frequency continuation among the first ten. Again: one character, many lineages."
         }
       ]
     },
     "powerful": [
       {
-        "name": "琼商与口岸家族",
-        "originDe": "商帮/绅商名称，与海口及省内市场相关。",
-        "originEn": "Merchant-bang/gentry-merchant name linked to Haikou and provincial markets.",
-        "aboutDe": "海口聚集海南商帮与南海贸易资本。 海口作为省会放大了这一商业网络的政治可见度。 会馆、码头与地方银行是其常见权力工具。",
-        "aboutEn": "Haikou gathered Hainan merchant bangs and South China Sea trade capital. Haikou as provincial capital amplified the network’s political visibility. Guild halls, wharves and local banks were common tools of power.",
-        "source": "https://en.wikipedia.org/wiki/Haikou",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Haikou"
-      },
-      {
-        "name": "海口官商与近代实业家族",
-        "originDe": "晚清到民国的官督商办与工厂主家族。",
-        "originEn": "Late-Qing to Republican official-merchant and factory-owner families.",
-        "aboutDe": "橡胶、港口与自贸试验区带来新富。 他们把省会变成区域资本结算地。 宅第与企业档案是主要史料痕迹。",
-        "aboutEn": "Rubber, ports and the FTZ brought new wealth. They turned the provincial capital into a regional capital-settlement place. Mansions and firm archives are the main documentary traces.",
-        "source": "https://en.wikipedia.org/wiki/Haikou",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Haikou"
-      },
-      {
-        "name": "会馆与同乡网络精英",
-        "originDe": "同乡会馆把移民商人组织成城市上层。",
-        "originEn": "Native-place guild halls organised migrant merchants into an urban upper tier.",
-        "aboutDe": "在海口，会馆调解贸易纠纷并集资公益。 领袖家族借此获得地方声望。 这是中国省会城市反复出现的权力形式。",
-        "aboutEn": "In Haikou, guild halls mediated trade disputes and funded public works. Leader families gained local prestige this way. This is a recurring power form in Chinese provincial capitals.",
-        "source": "https://en.wikipedia.org/wiki/Huiguan",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Huiguan"
-      },
-      {
-        "name": "当代省会企业与地产创始人层",
-        "originDe": "改革开放后省会聚集国企高管与民营企业家族。",
-        "originEn": "After reform, provincial capitals gathered SOE executives and private-firm families.",
-        "aboutDe": "海口的总部经济与城建投资造就新财富。 其结构常呈公司化，而非单一古典姓氏王朝。 仍构成今日最可见的财富精英。",
-        "aboutEn": "Haikou’s HQ economy and urban investment created new wealth. Structure is often corporate rather than one classical surname dynasty. It still forms today’s most visible wealth elite.",
-        "source": "https://en.wikipedia.org/wiki/Haikou",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Haikou"
-      },
-      {
-        "name": "科举—士绅传统家族",
-        "originDe": "士绅家族靠功名、土地与地方公益维持地位。",
-        "originEn": "Gentry families maintained status via degrees, land and local philanthropy.",
-        "aboutDe": "在海口周边州县，士绅是传统治理中介。 省城书院与试馆强化其文化资本。 近代工商业兴起后他们部分转型为商绅。",
-        "aboutEn": "Around Haikou’s counties, gentry were traditional governance intermediaries. Provincial academies and examination lodgings reinforced cultural capital. After modern industry rose, some transformed into merchant-gentry.",
-        "source": "https://en.wikipedia.org/wiki/Haikou",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Haikou"
+        "name": "宋氏 · Soong (Hainan-Herkunft)",
+        "originDe": "Charlie Soong / die Soong-Familie hat Wurzeln in Wenchang (heute Hainan); Haikou ist die Provinzhauptstadt.",
+        "originEn": "Charlie Soong / the Soong family has Wenchang (today Hainan) native-place roots; Haikou is the provincial capital.",
+        "aboutDe": "Die Soongs sind in der nationalen politischen Vermögensgeschichte äußerst bekannt. Die hainanische Herkunft bindet die Familie an die Inselprovinz. Haikou als Hauptstadt ist der administrative Bezugspunkt.",
+        "aboutEn": "The Soongs are extremely famous in national political wealth. Hainan native place links the family to the island province. Haikou as capital is the administrative reference point."
       }
     ],
     "vocab": [
@@ -2926,7 +3097,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "chongqing": {
     "leadDe": "Für Chongqing liegt selten eine öffentlich belegte städtische Nachnamen-Top-10 vor. Dieser Abschnitt zeigt die landesweite 2020er Rangliste (Festland-Haushaltsregister) und nennt einflussreiche Familien/Dynastien mit dokumentiertem Stadt- oder Regionsbezug.",
@@ -2946,100 +3119,102 @@
         {
           "rank": 1,
           "name": "王",
-          "nameEn": "Wang"
+          "nameEn": "Wang",
+          "originDe": "王 bedeutet wörtlich „König“; als Familienname geht er auf alte Adelstitel und mehrfach entstandene Linien zurück.",
+          "originEn": "Wang literally means “king”; as a surname it goes back to ancient noble titles and multiple lineages.",
+          "noteDe": "Mehrere historische Gruppen nahmen den Namen Wang an, daher die enorme Häufigkeit. Der MPS-Bericht 2020 nennt Wang als häufigsten Nachnamen des Festlands. Die Schreibung ist ein Zeichen, die Linien sind aber vielfältig.",
+          "noteEn": "Several historical groups adopted the surname Wang, hence the huge frequency. The 2020 MPS report names Wang as mainland China’s most common surname. The writing is one character, but the lineages are diverse."
         },
         {
           "rank": 2,
           "name": "李",
-          "nameEn": "Li"
+          "nameEn": "Li",
+          "originDe": "李 bezeichnet den Pflaumenbaum; der Familienname ist einer der ältesten und wurde von vielen Klans angenommen.",
+          "originEn": "Li denotes the plum tree; the surname is among the oldest and was adopted by many clans.",
+          "noteDe": "Kaiserliche und lokale Vergaben verstärkten die Verbreitung über Dynastien hinweg. 2020 zählt Li zu den fünf häufigsten Festlandsnamen. Li ist nicht eine einzige Blutlinie, sondern ein Sammelname vieler Stämme.",
+          "noteEn": "Imperial and local grants boosted its spread across dynasties. In 2020 Li ranks among the five most common mainland surnames. Li is not one single bloodline but a collective name of many clans."
         },
         {
           "rank": 3,
           "name": "张",
-          "nameEn": "Zhang"
+          "nameEn": "Zhang",
+          "originDe": "张 (張) hängt etymologisch mit „spannen/ausbreiten“ zusammen und wird traditionell mit Bogenhandwerk und frühen Klannamen verknüpft.",
+          "originEn": "Zhang is etymologically linked to “stretch/draw” and is traditionally tied to bow-craft and early clan names.",
+          "noteDe": "Der Name ist seit der Antike weit gestreut und heute einer der häufigsten. Der MPS-Bericht führt Zhang in den Top-5. Regionale Aussprache variiert, das Schriftzeichen bleibt gleich.",
+          "noteEn": "The name has been widely spread since antiquity and is among the most common today. The MPS report places Zhang in the top 5. Regional pronunciation varies; the character stays the same."
         },
         {
           "rank": 4,
           "name": "刘",
-          "nameEn": "Liu"
+          "nameEn": "Liu",
+          "originDe": "刘 (劉) ist ein alter Familienname; volksetymologische und historische Erklärungen verbinden ihn mit frühen Herrscherhäusern und Ortsnamen.",
+          "originEn": "Liu is an ancient surname; folk and historical explanations link it to early ruling houses and place names.",
+          "noteDe": "Als Han-kaiserlicher Name gewann Liu enorm an Prestige und Häufigkeit. 2020 gehört Liu zu den fünf häufigsten Festlandsnamen. Mehrere Ursprungsstränge werden in der Tradition genannt.",
+          "noteEn": "As a Han imperial name Liu gained enormous prestige and frequency. In 2020 Liu ranks among the five most common mainland surnames. Tradition records several origin strands."
         },
         {
           "rank": 5,
           "name": "陈",
-          "nameEn": "Chen"
+          "nameEn": "Chen",
+          "originDe": "陈 (陳) geht auf einen antiken Staats-/Ortsnamen zurück und wurde zum Klan- und Familiennamen.",
+          "originEn": "Chen goes back to an ancient state/place name and became a clan and family surname.",
+          "noteDe": "Besonders in Südchina ist Chen sehr dicht. Der MPS-Bericht nennt Chen unter den Top-5. Die Zeichenform ist einheitlich, die Stammbäume sind vielfältig.",
+          "noteEn": "Chen is especially dense in southern China. The MPS report names Chen among the top 5. The character form is uniform; the lineages are diverse."
         },
         {
           "rank": 6,
           "name": "杨",
-          "nameEn": "Yang"
+          "nameEn": "Yang",
+          "originDe": "杨 (楊) bezeichnet den Pappel-/Weidenbaum und ist ein alter Baumnamen-Familienname.",
+          "originEn": "Yang denotes the poplar/willow and is an ancient tree-based surname.",
+          "noteDe": "Baumnamen sind in China eine klassische Nachnamensschicht. Yang folgt in weit zitierten 2020er Fortsetzungen der nationalen Rangliste auf den Plätzen 6–10. Die Häufigkeit ist landesweit hoch.",
+          "noteEn": "Tree names are a classic Chinese surname layer. Yang follows in widely cited 2020 continuations of the national ranking on places 6–10. Frequency is high nationwide."
         },
         {
           "rank": 7,
           "name": "黄",
-          "nameEn": "Huang"
+          "nameEn": "Huang",
+          "originDe": "黄 (黃) bedeutet „gelb“ und ist zugleich ein alter Staaten-/Klanname.",
+          "originEn": "Huang means “yellow” and is also an ancient state/clan name.",
+          "noteDe": "Farbe und Herrschaftsname überlagern sich in der Tradition. Huang ist besonders im Süden häufig und erscheint in der nationalen Top-10-Fortsetzung. Es handelt sich um viele Linien unter einem Zeichen.",
+          "noteEn": "Colour and polity names overlap in tradition. Huang is especially common in the south and appears in the national top-10 continuation. Many lineages share one character."
         },
         {
           "rank": 8,
           "name": "赵",
-          "nameEn": "Zhao"
+          "nameEn": "Zhao",
+          "originDe": "赵 (趙) geht auf den antiken Staat Zhao und das Herrscherhaus zurück.",
+          "originEn": "Zhao goes back to the ancient state of Zhao and its ruling house.",
+          "noteDe": "Als dynastisch aufgeladener Name blieb Zhao über Jahrtausende präsent. In modernen nationalen Listen steht Zhao unter den häufigsten zehn. Die politische Frühgeschichte erklärt Prestige und Streuung.",
+          "noteEn": "As a dynastically charged name Zhao remained present for millennia. On modern national lists Zhao ranks among the most frequent ten. Early political history explains prestige and spread."
         },
         {
           "rank": 9,
           "name": "吴",
-          "nameEn": "Wu"
+          "nameEn": "Wu",
+          "originDe": "吴 (吳) bezieht sich auf den antiken Staat/die Region Wu im Unteren Yangtse.",
+          "originEn": "Wu refers to the ancient state/region of Wu on the lower Yangtze.",
+          "noteDe": "Territorialnamen wurden zu großen Klan-Nachnamen. Wu ist in Ost- und Südchina besonders häufig. Nationale Ranglisten führen Wu in den Top-10 der Fortsetzung.",
+          "noteEn": "Territorial names became major clan surnames. Wu is especially common in eastern and southern China. National rankings place Wu in the continued top 10."
         },
         {
           "rank": 10,
           "name": "周",
-          "nameEn": "Zhou"
+          "nameEn": "Zhou",
+          "originDe": "周 geht auf die Zhou-Dynastie und verwandte Orts-/Klannamen zurück.",
+          "originEn": "Zhou goes back to the Zhou dynasty and related place/clan names.",
+          "noteDe": "Dynastische Prestigenamen erzeugten breite Nachnamensadoption. Zhou erscheint in der 2020er nationalen Häufigkeitsfortsetzung unter den ersten zehn. Auch hier gilt: ein Zeichen, viele Linien.",
+          "noteEn": "Dynastic prestige names produced broad surname adoption. Zhou appears in the 2020 national frequency continuation among the first ten. Again: one character, many lineages."
         }
       ]
     },
     "powerful": [
       {
-        "name": "川商与陪都内迁工业家族",
-        "originDe": "商帮/绅商名称，与重庆及省内市场相关。",
-        "originEn": "Merchant-bang/gentry-merchant name linked to Chongqing and provincial markets.",
-        "aboutDe": "重庆作为陪都与沿江口岸吸引川商与内迁工厂主。 重庆作为省会放大了这一商业网络的政治可见度。 会馆、码头与地方银行是其常见权力工具。",
-        "aboutEn": "Chongqing as wartime capital and river port attracted Sichuan merchants and relocated factory owners. Chongqing as provincial capital amplified the network’s political visibility. Guild halls, wharves and local banks were common tools of power.",
-        "source": "https://en.wikipedia.org/wiki/Chongqing",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Chongqing"
-      },
-      {
-        "name": "重庆官商与近代实业家族",
-        "originDe": "晚清到民国的官督商办与工厂主家族。",
-        "originEn": "Late-Qing to Republican official-merchant and factory-owner families.",
-        "aboutDe": "航运与军火/轻重工业塑造财富结构。 他们把省会变成区域资本结算地。 宅第与企业档案是主要史料痕迹。",
-        "aboutEn": "Shipping and munitions/light–heavy industry shaped wealth structures. They turned the provincial capital into a regional capital-settlement place. Mansions and firm archives are the main documentary traces.",
-        "source": "https://en.wikipedia.org/wiki/Chongqing",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Chongqing"
-      },
-      {
-        "name": "会馆与同乡网络精英",
-        "originDe": "同乡会馆把移民商人组织成城市上层。",
-        "originEn": "Native-place guild halls organised migrant merchants into an urban upper tier.",
-        "aboutDe": "在重庆，会馆调解贸易纠纷并集资公益。 领袖家族借此获得地方声望。 这是中国省会城市反复出现的权力形式。",
-        "aboutEn": "In Chongqing, guild halls mediated trade disputes and funded public works. Leader families gained local prestige this way. This is a recurring power form in Chinese provincial capitals.",
-        "source": "https://en.wikipedia.org/wiki/Huiguan",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Huiguan"
-      },
-      {
-        "name": "当代省会企业与地产创始人层",
-        "originDe": "改革开放后省会聚集国企高管与民营企业家族。",
-        "originEn": "After reform, provincial capitals gathered SOE executives and private-firm families.",
-        "aboutDe": "重庆的总部经济与城建投资造就新财富。 其结构常呈公司化，而非单一古典姓氏王朝。 仍构成今日最可见的财富精英。",
-        "aboutEn": "Chongqing’s HQ economy and urban investment created new wealth. Structure is often corporate rather than one classical surname dynasty. It still forms today’s most visible wealth elite.",
-        "source": "https://en.wikipedia.org/wiki/Chongqing",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Chongqing"
-      },
-      {
-        "name": "科举—士绅传统家族",
-        "originDe": "士绅家族靠功名、土地与地方公益维持地位。",
-        "originEn": "Gentry families maintained status via degrees, land and local philanthropy.",
-        "aboutDe": "在重庆周边州县，士绅是传统治理中介。 省城书院与试馆强化其文化资本。 近代工商业兴起后他们部分转型为商绅。",
-        "aboutEn": "Around Chongqing’s counties, gentry were traditional governance intermediaries. Provincial academies and examination lodgings reinforced cultural capital. After modern industry rose, some transformed into merchant-gentry.",
-        "source": "https://en.wikipedia.org/wiki/Chongqing",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Chongqing"
+        "name": "卢作孚 · Lu Zuofu",
+        "originDe": "Lu Zuofu gründete die Minsheng-Gesellschaft; Chongqing war eine Schlüsselbasis.",
+        "originEn": "Lu Zuofu founded Minsheng Company; Chongqing was a key base.",
+        "aboutDe": "Schifffahrtsunternehmen machten ihn zum namentlichen Unternehmer Chongqings/Sichuans. Die Jangtse-Hafenwirtschaft war seine Bühne. Ein Personenname ersetzt „Sichuan-Kaufmannsnetzwerke“.",
+        "aboutEn": "Shipping enterprise made him a named Chongqing/Sichuan entrepreneur. Yangtze port economy was his stage. A personal name replaces “Sichuan merchant networks”."
       }
     ],
     "vocab": [
@@ -3059,7 +3234,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "chengdu": {
     "leadDe": "Für Chengdu liegt selten eine öffentlich belegte städtische Nachnamen-Top-10 vor. Dieser Abschnitt zeigt die landesweite 2020er Rangliste (Festland-Haushaltsregister) und nennt einflussreiche Familien/Dynastien mit dokumentiertem Stadt- oder Regionsbezug.",
@@ -3079,100 +3256,102 @@
         {
           "rank": 1,
           "name": "王",
-          "nameEn": "Wang"
+          "nameEn": "Wang",
+          "originDe": "王 bedeutet wörtlich „König“; als Familienname geht er auf alte Adelstitel und mehrfach entstandene Linien zurück.",
+          "originEn": "Wang literally means “king”; as a surname it goes back to ancient noble titles and multiple lineages.",
+          "noteDe": "Mehrere historische Gruppen nahmen den Namen Wang an, daher die enorme Häufigkeit. Der MPS-Bericht 2020 nennt Wang als häufigsten Nachnamen des Festlands. Die Schreibung ist ein Zeichen, die Linien sind aber vielfältig.",
+          "noteEn": "Several historical groups adopted the surname Wang, hence the huge frequency. The 2020 MPS report names Wang as mainland China’s most common surname. The writing is one character, but the lineages are diverse."
         },
         {
           "rank": 2,
           "name": "李",
-          "nameEn": "Li"
+          "nameEn": "Li",
+          "originDe": "李 bezeichnet den Pflaumenbaum; der Familienname ist einer der ältesten und wurde von vielen Klans angenommen.",
+          "originEn": "Li denotes the plum tree; the surname is among the oldest and was adopted by many clans.",
+          "noteDe": "Kaiserliche und lokale Vergaben verstärkten die Verbreitung über Dynastien hinweg. 2020 zählt Li zu den fünf häufigsten Festlandsnamen. Li ist nicht eine einzige Blutlinie, sondern ein Sammelname vieler Stämme.",
+          "noteEn": "Imperial and local grants boosted its spread across dynasties. In 2020 Li ranks among the five most common mainland surnames. Li is not one single bloodline but a collective name of many clans."
         },
         {
           "rank": 3,
           "name": "张",
-          "nameEn": "Zhang"
+          "nameEn": "Zhang",
+          "originDe": "张 (張) hängt etymologisch mit „spannen/ausbreiten“ zusammen und wird traditionell mit Bogenhandwerk und frühen Klannamen verknüpft.",
+          "originEn": "Zhang is etymologically linked to “stretch/draw” and is traditionally tied to bow-craft and early clan names.",
+          "noteDe": "Der Name ist seit der Antike weit gestreut und heute einer der häufigsten. Der MPS-Bericht führt Zhang in den Top-5. Regionale Aussprache variiert, das Schriftzeichen bleibt gleich.",
+          "noteEn": "The name has been widely spread since antiquity and is among the most common today. The MPS report places Zhang in the top 5. Regional pronunciation varies; the character stays the same."
         },
         {
           "rank": 4,
           "name": "刘",
-          "nameEn": "Liu"
+          "nameEn": "Liu",
+          "originDe": "刘 (劉) ist ein alter Familienname; volksetymologische und historische Erklärungen verbinden ihn mit frühen Herrscherhäusern und Ortsnamen.",
+          "originEn": "Liu is an ancient surname; folk and historical explanations link it to early ruling houses and place names.",
+          "noteDe": "Als Han-kaiserlicher Name gewann Liu enorm an Prestige und Häufigkeit. 2020 gehört Liu zu den fünf häufigsten Festlandsnamen. Mehrere Ursprungsstränge werden in der Tradition genannt.",
+          "noteEn": "As a Han imperial name Liu gained enormous prestige and frequency. In 2020 Liu ranks among the five most common mainland surnames. Tradition records several origin strands."
         },
         {
           "rank": 5,
           "name": "陈",
-          "nameEn": "Chen"
+          "nameEn": "Chen",
+          "originDe": "陈 (陳) geht auf einen antiken Staats-/Ortsnamen zurück und wurde zum Klan- und Familiennamen.",
+          "originEn": "Chen goes back to an ancient state/place name and became a clan and family surname.",
+          "noteDe": "Besonders in Südchina ist Chen sehr dicht. Der MPS-Bericht nennt Chen unter den Top-5. Die Zeichenform ist einheitlich, die Stammbäume sind vielfältig.",
+          "noteEn": "Chen is especially dense in southern China. The MPS report names Chen among the top 5. The character form is uniform; the lineages are diverse."
         },
         {
           "rank": 6,
           "name": "杨",
-          "nameEn": "Yang"
+          "nameEn": "Yang",
+          "originDe": "杨 (楊) bezeichnet den Pappel-/Weidenbaum und ist ein alter Baumnamen-Familienname.",
+          "originEn": "Yang denotes the poplar/willow and is an ancient tree-based surname.",
+          "noteDe": "Baumnamen sind in China eine klassische Nachnamensschicht. Yang folgt in weit zitierten 2020er Fortsetzungen der nationalen Rangliste auf den Plätzen 6–10. Die Häufigkeit ist landesweit hoch.",
+          "noteEn": "Tree names are a classic Chinese surname layer. Yang follows in widely cited 2020 continuations of the national ranking on places 6–10. Frequency is high nationwide."
         },
         {
           "rank": 7,
           "name": "黄",
-          "nameEn": "Huang"
+          "nameEn": "Huang",
+          "originDe": "黄 (黃) bedeutet „gelb“ und ist zugleich ein alter Staaten-/Klanname.",
+          "originEn": "Huang means “yellow” and is also an ancient state/clan name.",
+          "noteDe": "Farbe und Herrschaftsname überlagern sich in der Tradition. Huang ist besonders im Süden häufig und erscheint in der nationalen Top-10-Fortsetzung. Es handelt sich um viele Linien unter einem Zeichen.",
+          "noteEn": "Colour and polity names overlap in tradition. Huang is especially common in the south and appears in the national top-10 continuation. Many lineages share one character."
         },
         {
           "rank": 8,
           "name": "赵",
-          "nameEn": "Zhao"
+          "nameEn": "Zhao",
+          "originDe": "赵 (趙) geht auf den antiken Staat Zhao und das Herrscherhaus zurück.",
+          "originEn": "Zhao goes back to the ancient state of Zhao and its ruling house.",
+          "noteDe": "Als dynastisch aufgeladener Name blieb Zhao über Jahrtausende präsent. In modernen nationalen Listen steht Zhao unter den häufigsten zehn. Die politische Frühgeschichte erklärt Prestige und Streuung.",
+          "noteEn": "As a dynastically charged name Zhao remained present for millennia. On modern national lists Zhao ranks among the most frequent ten. Early political history explains prestige and spread."
         },
         {
           "rank": 9,
           "name": "吴",
-          "nameEn": "Wu"
+          "nameEn": "Wu",
+          "originDe": "吴 (吳) bezieht sich auf den antiken Staat/die Region Wu im Unteren Yangtse.",
+          "originEn": "Wu refers to the ancient state/region of Wu on the lower Yangtze.",
+          "noteDe": "Territorialnamen wurden zu großen Klan-Nachnamen. Wu ist in Ost- und Südchina besonders häufig. Nationale Ranglisten führen Wu in den Top-10 der Fortsetzung.",
+          "noteEn": "Territorial names became major clan surnames. Wu is especially common in eastern and southern China. National rankings place Wu in the continued top 10."
         },
         {
           "rank": 10,
           "name": "周",
-          "nameEn": "Zhou"
+          "nameEn": "Zhou",
+          "originDe": "周 geht auf die Zhou-Dynastie und verwandte Orts-/Klannamen zurück.",
+          "originEn": "Zhou goes back to the Zhou dynasty and related place/clan names.",
+          "noteDe": "Dynastische Prestigenamen erzeugten breite Nachnamensadoption. Zhou erscheint in der 2020er nationalen Häufigkeitsfortsetzung unter den ersten zehn. Auch hier gilt: ein Zeichen, viele Linien.",
+          "noteEn": "Dynastic prestige names produced broad surname adoption. Zhou appears in the 2020 national frequency continuation among the first ten. Again: one character, many lineages."
         }
       ]
     },
     "powerful": [
       {
-        "name": "川西士绅与当代科技精英",
-        "originDe": "商帮/绅商名称，与成都及省内市场相关。",
-        "originEn": "Merchant-bang/gentry-merchant name linked to Chengdu and provincial markets.",
-        "aboutDe": "成都平原士绅传统深厚，当代又有科技新富。 成都作为省会放大了这一商业网络的政治可见度。 会馆、码头与地方银行是其常见权力工具。",
-        "aboutEn": "Chengdu Plain gentry traditions are deep; contemporary tech new-wealth also rose. Chengdu as provincial capital amplified the network’s political visibility. Guild halls, wharves and local banks were common tools of power.",
-        "source": "https://en.wikipedia.org/wiki/Chengdu",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Chengdu"
-      },
-      {
-        "name": "成都官商与近代实业家族",
-        "originDe": "晚清到民国的官督商办与工厂主家族。",
-        "originEn": "Late-Qing to Republican official-merchant and factory-owner families.",
-        "aboutDe": "茶盐商路与军政机构长期支撑精英。 他们把省会变成区域资本结算地。 宅第与企业档案是主要史料痕迹。",
-        "aboutEn": "Tea–salt routes and military-political institutions long supported elites. They turned the provincial capital into a regional capital-settlement place. Mansions and firm archives are the main documentary traces.",
-        "source": "https://en.wikipedia.org/wiki/Chengdu",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Chengdu"
-      },
-      {
-        "name": "会馆与同乡网络精英",
-        "originDe": "同乡会馆把移民商人组织成城市上层。",
-        "originEn": "Native-place guild halls organised migrant merchants into an urban upper tier.",
-        "aboutDe": "在成都，会馆调解贸易纠纷并集资公益。 领袖家族借此获得地方声望。 这是中国省会城市反复出现的权力形式。",
-        "aboutEn": "In Chengdu, guild halls mediated trade disputes and funded public works. Leader families gained local prestige this way. This is a recurring power form in Chinese provincial capitals.",
-        "source": "https://en.wikipedia.org/wiki/Huiguan",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Huiguan"
-      },
-      {
-        "name": "当代省会企业与地产创始人层",
-        "originDe": "改革开放后省会聚集国企高管与民营企业家族。",
-        "originEn": "After reform, provincial capitals gathered SOE executives and private-firm families.",
-        "aboutDe": "成都的总部经济与城建投资造就新财富。 其结构常呈公司化，而非单一古典姓氏王朝。 仍构成今日最可见的财富精英。",
-        "aboutEn": "Chengdu’s HQ economy and urban investment created new wealth. Structure is often corporate rather than one classical surname dynasty. It still forms today’s most visible wealth elite.",
-        "source": "https://en.wikipedia.org/wiki/Chengdu",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Chengdu"
-      },
-      {
-        "name": "科举—士绅传统家族",
-        "originDe": "士绅家族靠功名、土地与地方公益维持地位。",
-        "originEn": "Gentry families maintained status via degrees, land and local philanthropy.",
-        "aboutDe": "在成都周边州县，士绅是传统治理中介。 省城书院与试馆强化其文化资本。 近代工商业兴起后他们部分转型为商绅。",
-        "aboutEn": "Around Chengdu’s counties, gentry were traditional governance intermediaries. Provincial academies and examination lodgings reinforced cultural capital. After modern industry rose, some transformed into merchant-gentry.",
-        "source": "https://en.wikipedia.org/wiki/Chengdu",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Chengdu"
+        "name": "刘湘 · Liu Xiang",
+        "originDe": "Kriegsherren wie Liu Xiang nutzten Chengdu als politisch-militärisches Zentrum.",
+        "originEn": "Warlords such as Liu Xiang used Chengdu as a political-military centre.",
+        "aboutDe": "Die Provinzhauptstadtfunktion ließ namentliche Militärpolitik-Häuser Ressourcen kontrollieren. Das ist keine abstrakte „westsichuanische Gentry-Schicht“. Chengdus Hauptstadtstatus ist der Stadtbezug.",
+        "aboutEn": "Provincial-capital functions let named military-political houses control resources. This is not an abstract “western Sichuan gentry layer”. Chengdu’s capital status is the city link."
       }
     ],
     "vocab": [
@@ -3192,7 +3371,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "guiyang": {
     "leadDe": "Für Guiyang liegt selten eine öffentlich belegte städtische Nachnamen-Top-10 vor. Dieser Abschnitt zeigt die landesweite 2020er Rangliste (Festland-Haushaltsregister) und nennt einflussreiche Familien/Dynastien mit dokumentiertem Stadt- oder Regionsbezug.",
@@ -3212,100 +3393,102 @@
         {
           "rank": 1,
           "name": "王",
-          "nameEn": "Wang"
+          "nameEn": "Wang",
+          "originDe": "王 bedeutet wörtlich „König“; als Familienname geht er auf alte Adelstitel und mehrfach entstandene Linien zurück.",
+          "originEn": "Wang literally means “king”; as a surname it goes back to ancient noble titles and multiple lineages.",
+          "noteDe": "Mehrere historische Gruppen nahmen den Namen Wang an, daher die enorme Häufigkeit. Der MPS-Bericht 2020 nennt Wang als häufigsten Nachnamen des Festlands. Die Schreibung ist ein Zeichen, die Linien sind aber vielfältig.",
+          "noteEn": "Several historical groups adopted the surname Wang, hence the huge frequency. The 2020 MPS report names Wang as mainland China’s most common surname. The writing is one character, but the lineages are diverse."
         },
         {
           "rank": 2,
           "name": "李",
-          "nameEn": "Li"
+          "nameEn": "Li",
+          "originDe": "李 bezeichnet den Pflaumenbaum; der Familienname ist einer der ältesten und wurde von vielen Klans angenommen.",
+          "originEn": "Li denotes the plum tree; the surname is among the oldest and was adopted by many clans.",
+          "noteDe": "Kaiserliche und lokale Vergaben verstärkten die Verbreitung über Dynastien hinweg. 2020 zählt Li zu den fünf häufigsten Festlandsnamen. Li ist nicht eine einzige Blutlinie, sondern ein Sammelname vieler Stämme.",
+          "noteEn": "Imperial and local grants boosted its spread across dynasties. In 2020 Li ranks among the five most common mainland surnames. Li is not one single bloodline but a collective name of many clans."
         },
         {
           "rank": 3,
           "name": "张",
-          "nameEn": "Zhang"
+          "nameEn": "Zhang",
+          "originDe": "张 (張) hängt etymologisch mit „spannen/ausbreiten“ zusammen und wird traditionell mit Bogenhandwerk und frühen Klannamen verknüpft.",
+          "originEn": "Zhang is etymologically linked to “stretch/draw” and is traditionally tied to bow-craft and early clan names.",
+          "noteDe": "Der Name ist seit der Antike weit gestreut und heute einer der häufigsten. Der MPS-Bericht führt Zhang in den Top-5. Regionale Aussprache variiert, das Schriftzeichen bleibt gleich.",
+          "noteEn": "The name has been widely spread since antiquity and is among the most common today. The MPS report places Zhang in the top 5. Regional pronunciation varies; the character stays the same."
         },
         {
           "rank": 4,
           "name": "刘",
-          "nameEn": "Liu"
+          "nameEn": "Liu",
+          "originDe": "刘 (劉) ist ein alter Familienname; volksetymologische und historische Erklärungen verbinden ihn mit frühen Herrscherhäusern und Ortsnamen.",
+          "originEn": "Liu is an ancient surname; folk and historical explanations link it to early ruling houses and place names.",
+          "noteDe": "Als Han-kaiserlicher Name gewann Liu enorm an Prestige und Häufigkeit. 2020 gehört Liu zu den fünf häufigsten Festlandsnamen. Mehrere Ursprungsstränge werden in der Tradition genannt.",
+          "noteEn": "As a Han imperial name Liu gained enormous prestige and frequency. In 2020 Liu ranks among the five most common mainland surnames. Tradition records several origin strands."
         },
         {
           "rank": 5,
           "name": "陈",
-          "nameEn": "Chen"
+          "nameEn": "Chen",
+          "originDe": "陈 (陳) geht auf einen antiken Staats-/Ortsnamen zurück und wurde zum Klan- und Familiennamen.",
+          "originEn": "Chen goes back to an ancient state/place name and became a clan and family surname.",
+          "noteDe": "Besonders in Südchina ist Chen sehr dicht. Der MPS-Bericht nennt Chen unter den Top-5. Die Zeichenform ist einheitlich, die Stammbäume sind vielfältig.",
+          "noteEn": "Chen is especially dense in southern China. The MPS report names Chen among the top 5. The character form is uniform; the lineages are diverse."
         },
         {
           "rank": 6,
           "name": "杨",
-          "nameEn": "Yang"
+          "nameEn": "Yang",
+          "originDe": "杨 (楊) bezeichnet den Pappel-/Weidenbaum und ist ein alter Baumnamen-Familienname.",
+          "originEn": "Yang denotes the poplar/willow and is an ancient tree-based surname.",
+          "noteDe": "Baumnamen sind in China eine klassische Nachnamensschicht. Yang folgt in weit zitierten 2020er Fortsetzungen der nationalen Rangliste auf den Plätzen 6–10. Die Häufigkeit ist landesweit hoch.",
+          "noteEn": "Tree names are a classic Chinese surname layer. Yang follows in widely cited 2020 continuations of the national ranking on places 6–10. Frequency is high nationwide."
         },
         {
           "rank": 7,
           "name": "黄",
-          "nameEn": "Huang"
+          "nameEn": "Huang",
+          "originDe": "黄 (黃) bedeutet „gelb“ und ist zugleich ein alter Staaten-/Klanname.",
+          "originEn": "Huang means “yellow” and is also an ancient state/clan name.",
+          "noteDe": "Farbe und Herrschaftsname überlagern sich in der Tradition. Huang ist besonders im Süden häufig und erscheint in der nationalen Top-10-Fortsetzung. Es handelt sich um viele Linien unter einem Zeichen.",
+          "noteEn": "Colour and polity names overlap in tradition. Huang is especially common in the south and appears in the national top-10 continuation. Many lineages share one character."
         },
         {
           "rank": 8,
           "name": "赵",
-          "nameEn": "Zhao"
+          "nameEn": "Zhao",
+          "originDe": "赵 (趙) geht auf den antiken Staat Zhao und das Herrscherhaus zurück.",
+          "originEn": "Zhao goes back to the ancient state of Zhao and its ruling house.",
+          "noteDe": "Als dynastisch aufgeladener Name blieb Zhao über Jahrtausende präsent. In modernen nationalen Listen steht Zhao unter den häufigsten zehn. Die politische Frühgeschichte erklärt Prestige und Streuung.",
+          "noteEn": "As a dynastically charged name Zhao remained present for millennia. On modern national lists Zhao ranks among the most frequent ten. Early political history explains prestige and spread."
         },
         {
           "rank": 9,
           "name": "吴",
-          "nameEn": "Wu"
+          "nameEn": "Wu",
+          "originDe": "吴 (吳) bezieht sich auf den antiken Staat/die Region Wu im Unteren Yangtse.",
+          "originEn": "Wu refers to the ancient state/region of Wu on the lower Yangtze.",
+          "noteDe": "Territorialnamen wurden zu großen Klan-Nachnamen. Wu ist in Ost- und Südchina besonders häufig. Nationale Ranglisten führen Wu in den Top-10 der Fortsetzung.",
+          "noteEn": "Territorial names became major clan surnames. Wu is especially common in eastern and southern China. National rankings place Wu in the continued top 10."
         },
         {
           "rank": 10,
           "name": "周",
-          "nameEn": "Zhou"
+          "nameEn": "Zhou",
+          "originDe": "周 geht auf die Zhou-Dynastie und verwandte Orts-/Klannamen zurück.",
+          "originEn": "Zhou goes back to the Zhou dynasty and related place/clan names.",
+          "noteDe": "Dynastische Prestigenamen erzeugten breite Nachnamensadoption. Zhou erscheint in der 2020er nationalen Häufigkeitsfortsetzung unter den ersten zehn. Auch hier gilt: ein Zeichen, viele Linien.",
+          "noteEn": "Dynastic prestige names produced broad surname adoption. Zhou appears in the 2020 national frequency continuation among the first ten. Again: one character, many lineages."
         }
       ]
     },
     "powerful": [
       {
-        "name": "黔中商绅与山地贸易家族",
-        "originDe": "商帮/绅商名称，与贵阳及省内市场相关。",
-        "originEn": "Merchant-bang/gentry-merchant name linked to Guiyang and provincial markets.",
-        "aboutDe": "贵阳商绅依托省会地位与山地贸易。 贵阳作为省会放大了这一商业网络的政治可见度。 会馆、码头与地方银行是其常见权力工具。",
-        "aboutEn": "Guiyang merchant-gentry rested on capital status and mountain trade. Guiyang as provincial capital amplified the network’s political visibility. Guild halls, wharves and local banks were common tools of power.",
-        "source": "https://en.wikipedia.org/wiki/Guiyang",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Guiyang"
-      },
-      {
-        "name": "贵阳官商与近代实业家族",
-        "originDe": "晚清到民国的官督商办与工厂主家族。",
-        "originEn": "Late-Qing to Republican official-merchant and factory-owner families.",
-        "aboutDe": "烟草、矿产与当代大数据产业带来新层。 他们把省会变成区域资本结算地。 宅第与企业档案是主要史料痕迹。",
-        "aboutEn": "Tobacco, mining and contemporary big-data industry brought new layers. They turned the provincial capital into a regional capital-settlement place. Mansions and firm archives are the main documentary traces.",
-        "source": "https://en.wikipedia.org/wiki/Guiyang",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Guiyang"
-      },
-      {
-        "name": "会馆与同乡网络精英",
-        "originDe": "同乡会馆把移民商人组织成城市上层。",
-        "originEn": "Native-place guild halls organised migrant merchants into an urban upper tier.",
-        "aboutDe": "在贵阳，会馆调解贸易纠纷并集资公益。 领袖家族借此获得地方声望。 这是中国省会城市反复出现的权力形式。",
-        "aboutEn": "In Guiyang, guild halls mediated trade disputes and funded public works. Leader families gained local prestige this way. This is a recurring power form in Chinese provincial capitals.",
-        "source": "https://en.wikipedia.org/wiki/Huiguan",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Huiguan"
-      },
-      {
-        "name": "当代省会企业与地产创始人层",
-        "originDe": "改革开放后省会聚集国企高管与民营企业家族。",
-        "originEn": "After reform, provincial capitals gathered SOE executives and private-firm families.",
-        "aboutDe": "贵阳的总部经济与城建投资造就新财富。 其结构常呈公司化，而非单一古典姓氏王朝。 仍构成今日最可见的财富精英。",
-        "aboutEn": "Guiyang’s HQ economy and urban investment created new wealth. Structure is often corporate rather than one classical surname dynasty. It still forms today’s most visible wealth elite.",
-        "source": "https://en.wikipedia.org/wiki/Guiyang",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Guiyang"
-      },
-      {
-        "name": "科举—士绅传统家族",
-        "originDe": "士绅家族靠功名、土地与地方公益维持地位。",
-        "originEn": "Gentry families maintained status via degrees, land and local philanthropy.",
-        "aboutDe": "在贵阳周边州县，士绅是传统治理中介。 省城书院与试馆强化其文化资本。 近代工商业兴起后他们部分转型为商绅。",
-        "aboutEn": "Around Guiyang’s counties, gentry were traditional governance intermediaries. Provincial academies and examination lodgings reinforced cultural capital. After modern industry rose, some transformed into merchant-gentry.",
-        "source": "https://en.wikipedia.org/wiki/Guiyang",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Guiyang"
+        "name": "周西成 · Zhou Xicheng",
+        "originDe": "Zhou Xicheng war ein republikanischer Militärpolitiker Guizhous; Guiyang ist die Hauptstadt.",
+        "originEn": "Zhou Xicheng was a Republican Guizhou military-political leader; Guiyang is the capital.",
+        "aboutDe": "Als er Guizhou regierte, war Guiyang das Zentrum. Namentliche Militärpolitiker schlagen „zentrale Guizhou-Kaufleute“. Bei dünner Quellenlage werden keine fünf Plätze erzwungen.",
+        "aboutEn": "When he governed Guizhou, Guiyang was the centre. Named military-political figures beat “central Guizhou merchant-gentry”. If sources are thin, do not force five slots."
       }
     ],
     "vocab": [
@@ -3325,7 +3508,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "kunming": {
     "leadDe": "Für Kunming liegt selten eine öffentlich belegte städtische Nachnamen-Top-10 vor. Dieser Abschnitt zeigt die landesweite 2020er Rangliste (Festland-Haushaltsregister) und nennt einflussreiche Familien/Dynastien mit dokumentiertem Stadt- oder Regionsbezug.",
@@ -3345,100 +3530,102 @@
         {
           "rank": 1,
           "name": "王",
-          "nameEn": "Wang"
+          "nameEn": "Wang",
+          "originDe": "王 bedeutet wörtlich „König“; als Familienname geht er auf alte Adelstitel und mehrfach entstandene Linien zurück.",
+          "originEn": "Wang literally means “king”; as a surname it goes back to ancient noble titles and multiple lineages.",
+          "noteDe": "Mehrere historische Gruppen nahmen den Namen Wang an, daher die enorme Häufigkeit. Der MPS-Bericht 2020 nennt Wang als häufigsten Nachnamen des Festlands. Die Schreibung ist ein Zeichen, die Linien sind aber vielfältig.",
+          "noteEn": "Several historical groups adopted the surname Wang, hence the huge frequency. The 2020 MPS report names Wang as mainland China’s most common surname. The writing is one character, but the lineages are diverse."
         },
         {
           "rank": 2,
           "name": "李",
-          "nameEn": "Li"
+          "nameEn": "Li",
+          "originDe": "李 bezeichnet den Pflaumenbaum; der Familienname ist einer der ältesten und wurde von vielen Klans angenommen.",
+          "originEn": "Li denotes the plum tree; the surname is among the oldest and was adopted by many clans.",
+          "noteDe": "Kaiserliche und lokale Vergaben verstärkten die Verbreitung über Dynastien hinweg. 2020 zählt Li zu den fünf häufigsten Festlandsnamen. Li ist nicht eine einzige Blutlinie, sondern ein Sammelname vieler Stämme.",
+          "noteEn": "Imperial and local grants boosted its spread across dynasties. In 2020 Li ranks among the five most common mainland surnames. Li is not one single bloodline but a collective name of many clans."
         },
         {
           "rank": 3,
           "name": "张",
-          "nameEn": "Zhang"
+          "nameEn": "Zhang",
+          "originDe": "张 (張) hängt etymologisch mit „spannen/ausbreiten“ zusammen und wird traditionell mit Bogenhandwerk und frühen Klannamen verknüpft.",
+          "originEn": "Zhang is etymologically linked to “stretch/draw” and is traditionally tied to bow-craft and early clan names.",
+          "noteDe": "Der Name ist seit der Antike weit gestreut und heute einer der häufigsten. Der MPS-Bericht führt Zhang in den Top-5. Regionale Aussprache variiert, das Schriftzeichen bleibt gleich.",
+          "noteEn": "The name has been widely spread since antiquity and is among the most common today. The MPS report places Zhang in the top 5. Regional pronunciation varies; the character stays the same."
         },
         {
           "rank": 4,
           "name": "刘",
-          "nameEn": "Liu"
+          "nameEn": "Liu",
+          "originDe": "刘 (劉) ist ein alter Familienname; volksetymologische und historische Erklärungen verbinden ihn mit frühen Herrscherhäusern und Ortsnamen.",
+          "originEn": "Liu is an ancient surname; folk and historical explanations link it to early ruling houses and place names.",
+          "noteDe": "Als Han-kaiserlicher Name gewann Liu enorm an Prestige und Häufigkeit. 2020 gehört Liu zu den fünf häufigsten Festlandsnamen. Mehrere Ursprungsstränge werden in der Tradition genannt.",
+          "noteEn": "As a Han imperial name Liu gained enormous prestige and frequency. In 2020 Liu ranks among the five most common mainland surnames. Tradition records several origin strands."
         },
         {
           "rank": 5,
           "name": "陈",
-          "nameEn": "Chen"
+          "nameEn": "Chen",
+          "originDe": "陈 (陳) geht auf einen antiken Staats-/Ortsnamen zurück und wurde zum Klan- und Familiennamen.",
+          "originEn": "Chen goes back to an ancient state/place name and became a clan and family surname.",
+          "noteDe": "Besonders in Südchina ist Chen sehr dicht. Der MPS-Bericht nennt Chen unter den Top-5. Die Zeichenform ist einheitlich, die Stammbäume sind vielfältig.",
+          "noteEn": "Chen is especially dense in southern China. The MPS report names Chen among the top 5. The character form is uniform; the lineages are diverse."
         },
         {
           "rank": 6,
           "name": "杨",
-          "nameEn": "Yang"
+          "nameEn": "Yang",
+          "originDe": "杨 (楊) bezeichnet den Pappel-/Weidenbaum und ist ein alter Baumnamen-Familienname.",
+          "originEn": "Yang denotes the poplar/willow and is an ancient tree-based surname.",
+          "noteDe": "Baumnamen sind in China eine klassische Nachnamensschicht. Yang folgt in weit zitierten 2020er Fortsetzungen der nationalen Rangliste auf den Plätzen 6–10. Die Häufigkeit ist landesweit hoch.",
+          "noteEn": "Tree names are a classic Chinese surname layer. Yang follows in widely cited 2020 continuations of the national ranking on places 6–10. Frequency is high nationwide."
         },
         {
           "rank": 7,
           "name": "黄",
-          "nameEn": "Huang"
+          "nameEn": "Huang",
+          "originDe": "黄 (黃) bedeutet „gelb“ und ist zugleich ein alter Staaten-/Klanname.",
+          "originEn": "Huang means “yellow” and is also an ancient state/clan name.",
+          "noteDe": "Farbe und Herrschaftsname überlagern sich in der Tradition. Huang ist besonders im Süden häufig und erscheint in der nationalen Top-10-Fortsetzung. Es handelt sich um viele Linien unter einem Zeichen.",
+          "noteEn": "Colour and polity names overlap in tradition. Huang is especially common in the south and appears in the national top-10 continuation. Many lineages share one character."
         },
         {
           "rank": 8,
           "name": "赵",
-          "nameEn": "Zhao"
+          "nameEn": "Zhao",
+          "originDe": "赵 (趙) geht auf den antiken Staat Zhao und das Herrscherhaus zurück.",
+          "originEn": "Zhao goes back to the ancient state of Zhao and its ruling house.",
+          "noteDe": "Als dynastisch aufgeladener Name blieb Zhao über Jahrtausende präsent. In modernen nationalen Listen steht Zhao unter den häufigsten zehn. Die politische Frühgeschichte erklärt Prestige und Streuung.",
+          "noteEn": "As a dynastically charged name Zhao remained present for millennia. On modern national lists Zhao ranks among the most frequent ten. Early political history explains prestige and spread."
         },
         {
           "rank": 9,
           "name": "吴",
-          "nameEn": "Wu"
+          "nameEn": "Wu",
+          "originDe": "吴 (吳) bezieht sich auf den antiken Staat/die Region Wu im Unteren Yangtse.",
+          "originEn": "Wu refers to the ancient state/region of Wu on the lower Yangtze.",
+          "noteDe": "Territorialnamen wurden zu großen Klan-Nachnamen. Wu ist in Ost- und Südchina besonders häufig. Nationale Ranglisten führen Wu in den Top-10 der Fortsetzung.",
+          "noteEn": "Territorial names became major clan surnames. Wu is especially common in eastern and southern China. National rankings place Wu in the continued top 10."
         },
         {
           "rank": 10,
           "name": "周",
-          "nameEn": "Zhou"
+          "nameEn": "Zhou",
+          "originDe": "周 geht auf die Zhou-Dynastie und verwandte Orts-/Klannamen zurück.",
+          "originEn": "Zhou goes back to the Zhou dynasty and related place/clan names.",
+          "noteDe": "Dynastische Prestigenamen erzeugten breite Nachnamensadoption. Zhou erscheint in der 2020er nationalen Häufigkeitsfortsetzung unter den ersten zehn. Auch hier gilt: ein Zeichen, viele Linien.",
+          "noteEn": "Dynastic prestige names produced broad surname adoption. Zhou appears in the 2020 national frequency continuation among the first ten. Again: one character, many lineages."
         }
       ]
     },
     "powerful": [
       {
-        "name": "滇商与抗战内迁精英",
-        "originDe": "商帮/绅商名称，与昆明及省内市场相关。",
-        "originEn": "Merchant-bang/gentry-merchant name linked to Kunming and provincial markets.",
-        "aboutDe": "昆明因滇越铁路与抗战内迁成为西南枢纽。 昆明作为省会放大了这一商业网络的政治可见度。 会馆、码头与地方银行是其常见权力工具。",
-        "aboutEn": "Kunming became a Southwest hub via the Yunnan–Vietnam railway and wartime relocation. Kunming as provincial capital amplified the network’s political visibility. Guild halls, wharves and local banks were common tools of power.",
-        "source": "https://en.wikipedia.org/wiki/Kunming",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Kunming"
-      },
-      {
-        "name": "昆明官商与近代实业家族",
-        "originDe": "晚清到民国的官督商办与工厂主家族。",
-        "originEn": "Late-Qing to Republican official-merchant and factory-owner families.",
-        "aboutDe": "马帮传统与近代银行并存。 他们把省会变成区域资本结算地。 宅第与企业档案是主要史料痕迹。",
-        "aboutEn": "Caravan traditions coexisted with modern banks. They turned the provincial capital into a regional capital-settlement place. Mansions and firm archives are the main documentary traces.",
-        "source": "https://en.wikipedia.org/wiki/Kunming",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Kunming"
-      },
-      {
-        "name": "会馆与同乡网络精英",
-        "originDe": "同乡会馆把移民商人组织成城市上层。",
-        "originEn": "Native-place guild halls organised migrant merchants into an urban upper tier.",
-        "aboutDe": "在昆明，会馆调解贸易纠纷并集资公益。 领袖家族借此获得地方声望。 这是中国省会城市反复出现的权力形式。",
-        "aboutEn": "In Kunming, guild halls mediated trade disputes and funded public works. Leader families gained local prestige this way. This is a recurring power form in Chinese provincial capitals.",
-        "source": "https://en.wikipedia.org/wiki/Huiguan",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Huiguan"
-      },
-      {
-        "name": "当代省会企业与地产创始人层",
-        "originDe": "改革开放后省会聚集国企高管与民营企业家族。",
-        "originEn": "After reform, provincial capitals gathered SOE executives and private-firm families.",
-        "aboutDe": "昆明的总部经济与城建投资造就新财富。 其结构常呈公司化，而非单一古典姓氏王朝。 仍构成今日最可见的财富精英。",
-        "aboutEn": "Kunming’s HQ economy and urban investment created new wealth. Structure is often corporate rather than one classical surname dynasty. It still forms today’s most visible wealth elite.",
-        "source": "https://en.wikipedia.org/wiki/Kunming",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Kunming"
-      },
-      {
-        "name": "科举—士绅传统家族",
-        "originDe": "士绅家族靠功名、土地与地方公益维持地位。",
-        "originEn": "Gentry families maintained status via degrees, land and local philanthropy.",
-        "aboutDe": "在昆明周边州县，士绅是传统治理中介。 省城书院与试馆强化其文化资本。 近代工商业兴起后他们部分转型为商绅。",
-        "aboutEn": "Around Kunming’s counties, gentry were traditional governance intermediaries. Provincial academies and examination lodgings reinforced cultural capital. After modern industry rose, some transformed into merchant-gentry.",
-        "source": "https://en.wikipedia.org/wiki/Kunming",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Kunming"
+        "name": "龙云 · Long Yun",
+        "originDe": "Long Yun war der namentliche Herrscher Yunnans; Kunming ist die Hauptstadt.",
+        "originEn": "Long Yun was the named ruler of Yunnan; Kunming is the capital.",
+        "aboutDe": "Die lange Herrschaft in Yunnan bindet sein Haus an Kunming. Militärpolitisches Vermögen konzentrierte sich in der Hauptstadt. Ein Personenname ersetzt vage „Yunnan-Kaufleute“.",
+        "aboutEn": "Long rule in Yunnan binds his family/group to Kunming. Military-political wealth concentrated in the capital. A personal name replaces vague “Yunnan merchants”."
       }
     ],
     "vocab": [
@@ -3458,7 +3645,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "lhasa": {
     "leadDe": "Für Lhasa liegt selten eine öffentlich belegte städtische Nachnamen-Top-10 vor. Dieser Abschnitt zeigt die landesweite 2020er Rangliste (Festland-Haushaltsregister) und nennt einflussreiche Familien/Dynastien mit dokumentiertem Stadt- oder Regionsbezug.",
@@ -3478,100 +3667,102 @@
         {
           "rank": 1,
           "name": "王",
-          "nameEn": "Wang"
+          "nameEn": "Wang",
+          "originDe": "王 bedeutet wörtlich „König“; als Familienname geht er auf alte Adelstitel und mehrfach entstandene Linien zurück.",
+          "originEn": "Wang literally means “king”; as a surname it goes back to ancient noble titles and multiple lineages.",
+          "noteDe": "Mehrere historische Gruppen nahmen den Namen Wang an, daher die enorme Häufigkeit. Der MPS-Bericht 2020 nennt Wang als häufigsten Nachnamen des Festlands. Die Schreibung ist ein Zeichen, die Linien sind aber vielfältig.",
+          "noteEn": "Several historical groups adopted the surname Wang, hence the huge frequency. The 2020 MPS report names Wang as mainland China’s most common surname. The writing is one character, but the lineages are diverse."
         },
         {
           "rank": 2,
           "name": "李",
-          "nameEn": "Li"
+          "nameEn": "Li",
+          "originDe": "李 bezeichnet den Pflaumenbaum; der Familienname ist einer der ältesten und wurde von vielen Klans angenommen.",
+          "originEn": "Li denotes the plum tree; the surname is among the oldest and was adopted by many clans.",
+          "noteDe": "Kaiserliche und lokale Vergaben verstärkten die Verbreitung über Dynastien hinweg. 2020 zählt Li zu den fünf häufigsten Festlandsnamen. Li ist nicht eine einzige Blutlinie, sondern ein Sammelname vieler Stämme.",
+          "noteEn": "Imperial and local grants boosted its spread across dynasties. In 2020 Li ranks among the five most common mainland surnames. Li is not one single bloodline but a collective name of many clans."
         },
         {
           "rank": 3,
           "name": "张",
-          "nameEn": "Zhang"
+          "nameEn": "Zhang",
+          "originDe": "张 (張) hängt etymologisch mit „spannen/ausbreiten“ zusammen und wird traditionell mit Bogenhandwerk und frühen Klannamen verknüpft.",
+          "originEn": "Zhang is etymologically linked to “stretch/draw” and is traditionally tied to bow-craft and early clan names.",
+          "noteDe": "Der Name ist seit der Antike weit gestreut und heute einer der häufigsten. Der MPS-Bericht führt Zhang in den Top-5. Regionale Aussprache variiert, das Schriftzeichen bleibt gleich.",
+          "noteEn": "The name has been widely spread since antiquity and is among the most common today. The MPS report places Zhang in the top 5. Regional pronunciation varies; the character stays the same."
         },
         {
           "rank": 4,
           "name": "刘",
-          "nameEn": "Liu"
+          "nameEn": "Liu",
+          "originDe": "刘 (劉) ist ein alter Familienname; volksetymologische und historische Erklärungen verbinden ihn mit frühen Herrscherhäusern und Ortsnamen.",
+          "originEn": "Liu is an ancient surname; folk and historical explanations link it to early ruling houses and place names.",
+          "noteDe": "Als Han-kaiserlicher Name gewann Liu enorm an Prestige und Häufigkeit. 2020 gehört Liu zu den fünf häufigsten Festlandsnamen. Mehrere Ursprungsstränge werden in der Tradition genannt.",
+          "noteEn": "As a Han imperial name Liu gained enormous prestige and frequency. In 2020 Liu ranks among the five most common mainland surnames. Tradition records several origin strands."
         },
         {
           "rank": 5,
           "name": "陈",
-          "nameEn": "Chen"
+          "nameEn": "Chen",
+          "originDe": "陈 (陳) geht auf einen antiken Staats-/Ortsnamen zurück und wurde zum Klan- und Familiennamen.",
+          "originEn": "Chen goes back to an ancient state/place name and became a clan and family surname.",
+          "noteDe": "Besonders in Südchina ist Chen sehr dicht. Der MPS-Bericht nennt Chen unter den Top-5. Die Zeichenform ist einheitlich, die Stammbäume sind vielfältig.",
+          "noteEn": "Chen is especially dense in southern China. The MPS report names Chen among the top 5. The character form is uniform; the lineages are diverse."
         },
         {
           "rank": 6,
           "name": "杨",
-          "nameEn": "Yang"
+          "nameEn": "Yang",
+          "originDe": "杨 (楊) bezeichnet den Pappel-/Weidenbaum und ist ein alter Baumnamen-Familienname.",
+          "originEn": "Yang denotes the poplar/willow and is an ancient tree-based surname.",
+          "noteDe": "Baumnamen sind in China eine klassische Nachnamensschicht. Yang folgt in weit zitierten 2020er Fortsetzungen der nationalen Rangliste auf den Plätzen 6–10. Die Häufigkeit ist landesweit hoch.",
+          "noteEn": "Tree names are a classic Chinese surname layer. Yang follows in widely cited 2020 continuations of the national ranking on places 6–10. Frequency is high nationwide."
         },
         {
           "rank": 7,
           "name": "黄",
-          "nameEn": "Huang"
+          "nameEn": "Huang",
+          "originDe": "黄 (黃) bedeutet „gelb“ und ist zugleich ein alter Staaten-/Klanname.",
+          "originEn": "Huang means “yellow” and is also an ancient state/clan name.",
+          "noteDe": "Farbe und Herrschaftsname überlagern sich in der Tradition. Huang ist besonders im Süden häufig und erscheint in der nationalen Top-10-Fortsetzung. Es handelt sich um viele Linien unter einem Zeichen.",
+          "noteEn": "Colour and polity names overlap in tradition. Huang is especially common in the south and appears in the national top-10 continuation. Many lineages share one character."
         },
         {
           "rank": 8,
           "name": "赵",
-          "nameEn": "Zhao"
+          "nameEn": "Zhao",
+          "originDe": "赵 (趙) geht auf den antiken Staat Zhao und das Herrscherhaus zurück.",
+          "originEn": "Zhao goes back to the ancient state of Zhao and its ruling house.",
+          "noteDe": "Als dynastisch aufgeladener Name blieb Zhao über Jahrtausende präsent. In modernen nationalen Listen steht Zhao unter den häufigsten zehn. Die politische Frühgeschichte erklärt Prestige und Streuung.",
+          "noteEn": "As a dynastically charged name Zhao remained present for millennia. On modern national lists Zhao ranks among the most frequent ten. Early political history explains prestige and spread."
         },
         {
           "rank": 9,
           "name": "吴",
-          "nameEn": "Wu"
+          "nameEn": "Wu",
+          "originDe": "吴 (吳) bezieht sich auf den antiken Staat/die Region Wu im Unteren Yangtse.",
+          "originEn": "Wu refers to the ancient state/region of Wu on the lower Yangtze.",
+          "noteDe": "Territorialnamen wurden zu großen Klan-Nachnamen. Wu ist in Ost- und Südchina besonders häufig. Nationale Ranglisten führen Wu in den Top-10 der Fortsetzung.",
+          "noteEn": "Territorial names became major clan surnames. Wu is especially common in eastern and southern China. National rankings place Wu in the continued top 10."
         },
         {
           "rank": 10,
           "name": "周",
-          "nameEn": "Zhou"
+          "nameEn": "Zhou",
+          "originDe": "周 geht auf die Zhou-Dynastie und verwandte Orts-/Klannamen zurück.",
+          "originEn": "Zhou goes back to the Zhou dynasty and related place/clan names.",
+          "noteDe": "Dynastische Prestigenamen erzeugten breite Nachnamensadoption. Zhou erscheint in der 2020er nationalen Häufigkeitsfortsetzung unter den ersten zehn. Auch hier gilt: ein Zeichen, viele Linien.",
+          "noteEn": "Dynastic prestige names produced broad surname adoption. Zhou appears in the 2020 national frequency continuation among the first ten. Again: one character, many lineages."
         }
       ]
     },
     "powerful": [
       {
-        "name": "贵族与寺院经济集团",
-        "originDe": "商帮/绅商名称，与拉萨及省内市场相关。",
-        "originEn": "Merchant-bang/gentry-merchant name linked to Lhasa and provincial markets.",
-        "aboutDe": "拉萨传统权力来自贵族世家与大寺院经济。 拉萨作为省会放大了这一商业网络的政治可见度。 会馆、码头与地方银行是其常见权力工具。",
-        "aboutEn": "Lhasa’s traditional power came from aristocratic houses and great monastery economies. Lhasa as provincial capital amplified the network’s political visibility. Guild halls, wharves and local banks were common tools of power.",
-        "source": "https://en.wikipedia.org/wiki/Lhasa",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Lhasa"
-      },
-      {
-        "name": "拉萨官商与近代实业家族",
-        "originDe": "晚清到民国的官督商办与工厂主家族。",
-        "originEn": "Late-Qing to Republican official-merchant and factory-owner families.",
-        "aboutDe": "庄园与贸易特权构成财富基础。 他们把省会变成区域资本结算地。 宅第与企业档案是主要史料痕迹。",
-        "aboutEn": "Estates and trade privileges formed the wealth base. They turned the provincial capital into a regional capital-settlement place. Mansions and firm archives are the main documentary traces.",
-        "source": "https://en.wikipedia.org/wiki/Lhasa",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Lhasa"
-      },
-      {
-        "name": "会馆与同乡网络精英",
-        "originDe": "同乡会馆把移民商人组织成城市上层。",
-        "originEn": "Native-place guild halls organised migrant merchants into an urban upper tier.",
-        "aboutDe": "在拉萨，会馆调解贸易纠纷并集资公益。 领袖家族借此获得地方声望。 这是中国省会城市反复出现的权力形式。",
-        "aboutEn": "In Lhasa, guild halls mediated trade disputes and funded public works. Leader families gained local prestige this way. This is a recurring power form in Chinese provincial capitals.",
-        "source": "https://en.wikipedia.org/wiki/Huiguan",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Huiguan"
-      },
-      {
-        "name": "当代省会企业与地产创始人层",
-        "originDe": "改革开放后省会聚集国企高管与民营企业家族。",
-        "originEn": "After reform, provincial capitals gathered SOE executives and private-firm families.",
-        "aboutDe": "拉萨的总部经济与城建投资造就新财富。 其结构常呈公司化，而非单一古典姓氏王朝。 仍构成今日最可见的财富精英。",
-        "aboutEn": "Lhasa’s HQ economy and urban investment created new wealth. Structure is often corporate rather than one classical surname dynasty. It still forms today’s most visible wealth elite.",
-        "source": "https://en.wikipedia.org/wiki/Lhasa",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Lhasa"
-      },
-      {
-        "name": "科举—士绅传统家族",
-        "originDe": "士绅家族靠功名、土地与地方公益维持地位。",
-        "originEn": "Gentry families maintained status via degrees, land and local philanthropy.",
-        "aboutDe": "在拉萨周边州县，士绅是传统治理中介。 省城书院与试馆强化其文化资本。 近代工商业兴起后他们部分转型为商绅。",
-        "aboutEn": "Around Lhasa’s counties, gentry were traditional governance intermediaries. Provincial academies and examination lodgings reinforced cultural capital. After modern industry rose, some transformed into merchant-gentry.",
-        "source": "https://en.wikipedia.org/wiki/Lhasa",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Lhasa"
+        "name": "达赖喇嘛世系 · Dalai-Lama-Linie",
+        "originDe": "Die Dalai-Lama-Linie ist der betitelte Kern der traditionellen politisch-religiösen Macht Lhasas.",
+        "originEn": "The Dalai Lama lineage is the core titled centre of Lhasa’s traditional politico-religious power.",
+        "aboutDe": "Potala- und Kashag-System drehten sich um diesen Titel. Das ist eine namentliche Reinkarnationslinie, keine anonyme „Aristokratengruppe“. Die Klosterwirtschaft ist damit verbunden.",
+        "aboutEn": "The Potala and Kashag system turned on this title. This is a named reincarnation line, not an anonymous “aristocratic group”. Monastery economy binds to it."
       }
     ],
     "vocab": [
@@ -3591,7 +3782,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "xian": {
     "leadDe": "Für Xian liegt selten eine öffentlich belegte städtische Nachnamen-Top-10 vor. Dieser Abschnitt zeigt die landesweite 2020er Rangliste (Festland-Haushaltsregister) und nennt einflussreiche Familien/Dynastien mit dokumentiertem Stadt- oder Regionsbezug.",
@@ -3611,102 +3804,96 @@
         {
           "rank": 1,
           "name": "王",
-          "nameEn": "Wang"
+          "nameEn": "Wang",
+          "originDe": "王 bedeutet wörtlich „König“; als Familienname geht er auf alte Adelstitel und mehrfach entstandene Linien zurück.",
+          "originEn": "Wang literally means “king”; as a surname it goes back to ancient noble titles and multiple lineages.",
+          "noteDe": "Mehrere historische Gruppen nahmen den Namen Wang an, daher die enorme Häufigkeit. Der MPS-Bericht 2020 nennt Wang als häufigsten Nachnamen des Festlands. Die Schreibung ist ein Zeichen, die Linien sind aber vielfältig.",
+          "noteEn": "Several historical groups adopted the surname Wang, hence the huge frequency. The 2020 MPS report names Wang as mainland China’s most common surname. The writing is one character, but the lineages are diverse."
         },
         {
           "rank": 2,
           "name": "李",
-          "nameEn": "Li"
+          "nameEn": "Li",
+          "originDe": "李 bezeichnet den Pflaumenbaum; der Familienname ist einer der ältesten und wurde von vielen Klans angenommen.",
+          "originEn": "Li denotes the plum tree; the surname is among the oldest and was adopted by many clans.",
+          "noteDe": "Kaiserliche und lokale Vergaben verstärkten die Verbreitung über Dynastien hinweg. 2020 zählt Li zu den fünf häufigsten Festlandsnamen. Li ist nicht eine einzige Blutlinie, sondern ein Sammelname vieler Stämme.",
+          "noteEn": "Imperial and local grants boosted its spread across dynasties. In 2020 Li ranks among the five most common mainland surnames. Li is not one single bloodline but a collective name of many clans."
         },
         {
           "rank": 3,
           "name": "张",
-          "nameEn": "Zhang"
+          "nameEn": "Zhang",
+          "originDe": "张 (張) hängt etymologisch mit „spannen/ausbreiten“ zusammen und wird traditionell mit Bogenhandwerk und frühen Klannamen verknüpft.",
+          "originEn": "Zhang is etymologically linked to “stretch/draw” and is traditionally tied to bow-craft and early clan names.",
+          "noteDe": "Der Name ist seit der Antike weit gestreut und heute einer der häufigsten. Der MPS-Bericht führt Zhang in den Top-5. Regionale Aussprache variiert, das Schriftzeichen bleibt gleich.",
+          "noteEn": "The name has been widely spread since antiquity and is among the most common today. The MPS report places Zhang in the top 5. Regional pronunciation varies; the character stays the same."
         },
         {
           "rank": 4,
           "name": "刘",
-          "nameEn": "Liu"
+          "nameEn": "Liu",
+          "originDe": "刘 (劉) ist ein alter Familienname; volksetymologische und historische Erklärungen verbinden ihn mit frühen Herrscherhäusern und Ortsnamen.",
+          "originEn": "Liu is an ancient surname; folk and historical explanations link it to early ruling houses and place names.",
+          "noteDe": "Als Han-kaiserlicher Name gewann Liu enorm an Prestige und Häufigkeit. 2020 gehört Liu zu den fünf häufigsten Festlandsnamen. Mehrere Ursprungsstränge werden in der Tradition genannt.",
+          "noteEn": "As a Han imperial name Liu gained enormous prestige and frequency. In 2020 Liu ranks among the five most common mainland surnames. Tradition records several origin strands."
         },
         {
           "rank": 5,
           "name": "陈",
-          "nameEn": "Chen"
+          "nameEn": "Chen",
+          "originDe": "陈 (陳) geht auf einen antiken Staats-/Ortsnamen zurück und wurde zum Klan- und Familiennamen.",
+          "originEn": "Chen goes back to an ancient state/place name and became a clan and family surname.",
+          "noteDe": "Besonders in Südchina ist Chen sehr dicht. Der MPS-Bericht nennt Chen unter den Top-5. Die Zeichenform ist einheitlich, die Stammbäume sind vielfältig.",
+          "noteEn": "Chen is especially dense in southern China. The MPS report names Chen among the top 5. The character form is uniform; the lineages are diverse."
         },
         {
           "rank": 6,
           "name": "杨",
-          "nameEn": "Yang"
+          "nameEn": "Yang",
+          "originDe": "杨 (楊) bezeichnet den Pappel-/Weidenbaum und ist ein alter Baumnamen-Familienname.",
+          "originEn": "Yang denotes the poplar/willow and is an ancient tree-based surname.",
+          "noteDe": "Baumnamen sind in China eine klassische Nachnamensschicht. Yang folgt in weit zitierten 2020er Fortsetzungen der nationalen Rangliste auf den Plätzen 6–10. Die Häufigkeit ist landesweit hoch.",
+          "noteEn": "Tree names are a classic Chinese surname layer. Yang follows in widely cited 2020 continuations of the national ranking on places 6–10. Frequency is high nationwide."
         },
         {
           "rank": 7,
           "name": "黄",
-          "nameEn": "Huang"
+          "nameEn": "Huang",
+          "originDe": "黄 (黃) bedeutet „gelb“ und ist zugleich ein alter Staaten-/Klanname.",
+          "originEn": "Huang means “yellow” and is also an ancient state/clan name.",
+          "noteDe": "Farbe und Herrschaftsname überlagern sich in der Tradition. Huang ist besonders im Süden häufig und erscheint in der nationalen Top-10-Fortsetzung. Es handelt sich um viele Linien unter einem Zeichen.",
+          "noteEn": "Colour and polity names overlap in tradition. Huang is especially common in the south and appears in the national top-10 continuation. Many lineages share one character."
         },
         {
           "rank": 8,
           "name": "赵",
-          "nameEn": "Zhao"
+          "nameEn": "Zhao",
+          "originDe": "赵 (趙) geht auf den antiken Staat Zhao und das Herrscherhaus zurück.",
+          "originEn": "Zhao goes back to the ancient state of Zhao and its ruling house.",
+          "noteDe": "Als dynastisch aufgeladener Name blieb Zhao über Jahrtausende präsent. In modernen nationalen Listen steht Zhao unter den häufigsten zehn. Die politische Frühgeschichte erklärt Prestige und Streuung.",
+          "noteEn": "As a dynastically charged name Zhao remained present for millennia. On modern national lists Zhao ranks among the most frequent ten. Early political history explains prestige and spread."
         },
         {
           "rank": 9,
           "name": "吴",
-          "nameEn": "Wu"
+          "nameEn": "Wu",
+          "originDe": "吴 (吳) bezieht sich auf den antiken Staat/die Region Wu im Unteren Yangtse.",
+          "originEn": "Wu refers to the ancient state/region of Wu on the lower Yangtze.",
+          "noteDe": "Territorialnamen wurden zu großen Klan-Nachnamen. Wu ist in Ost- und Südchina besonders häufig. Nationale Ranglisten führen Wu in den Top-10 der Fortsetzung.",
+          "noteEn": "Territorial names became major clan surnames. Wu is especially common in eastern and southern China. National rankings place Wu in the continued top 10."
         },
         {
           "rank": 10,
           "name": "周",
-          "nameEn": "Zhou"
+          "nameEn": "Zhou",
+          "originDe": "周 geht auf die Zhou-Dynastie und verwandte Orts-/Klannamen zurück.",
+          "originEn": "Zhou goes back to the Zhou dynasty and related place/clan names.",
+          "noteDe": "Dynastische Prestigenamen erzeugten breite Nachnamensadoption. Zhou erscheint in der 2020er nationalen Häufigkeitsfortsetzung unter den ersten zehn. Auch hier gilt: ein Zeichen, viele Linien.",
+          "noteEn": "Dynastic prestige names produced broad surname adoption. Zhou appears in the 2020 national frequency continuation among the first ten. Again: one character, many lineages."
         }
       ]
     },
-    "powerful": [
-      {
-        "name": "关中士绅与军工/文物相关精英",
-        "originDe": "商帮/绅商名称，与西安及省内市场相关。",
-        "originEn": "Merchant-bang/gentry-merchant name linked to Xi’an and provincial markets.",
-        "aboutDe": "西安作为古都与省会，士绅与军政工业精英并存。 西安作为省会放大了这一商业网络的政治可见度。 会馆、码头与地方银行是其常见权力工具。",
-        "aboutEn": "Xi’an as ancient capital and provincial seat hosts gentry and military-industrial elites. Xi’an as provincial capital amplified the network’s political visibility. Guild halls, wharves and local banks were common tools of power.",
-        "source": "https://en.wikipedia.org/wiki/Xi%27an",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Xi%27an"
-      },
-      {
-        "name": "西安官商与近代实业家族",
-        "originDe": "晚清到民国的官督商办与工厂主家族。",
-        "originEn": "Late-Qing to Republican official-merchant and factory-owner families.",
-        "aboutDe": "旅游文博与当代制造业带来新财富。 他们把省会变成区域资本结算地。 宅第与企业档案是主要史料痕迹。",
-        "aboutEn": "Heritage tourism and modern manufacturing brought new wealth. They turned the provincial capital into a regional capital-settlement place. Mansions and firm archives are the main documentary traces.",
-        "source": "https://en.wikipedia.org/wiki/Xi%27an",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Xi%27an"
-      },
-      {
-        "name": "会馆与同乡网络精英",
-        "originDe": "同乡会馆把移民商人组织成城市上层。",
-        "originEn": "Native-place guild halls organised migrant merchants into an urban upper tier.",
-        "aboutDe": "在西安，会馆调解贸易纠纷并集资公益。 领袖家族借此获得地方声望。 这是中国省会城市反复出现的权力形式。",
-        "aboutEn": "In Xi’an, guild halls mediated trade disputes and funded public works. Leader families gained local prestige this way. This is a recurring power form in Chinese provincial capitals.",
-        "source": "https://en.wikipedia.org/wiki/Huiguan",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Huiguan"
-      },
-      {
-        "name": "当代省会企业与地产创始人层",
-        "originDe": "改革开放后省会聚集国企高管与民营企业家族。",
-        "originEn": "After reform, provincial capitals gathered SOE executives and private-firm families.",
-        "aboutDe": "西安的总部经济与城建投资造就新财富。 其结构常呈公司化，而非单一古典姓氏王朝。 仍构成今日最可见的财富精英。",
-        "aboutEn": "Xi’an’s HQ economy and urban investment created new wealth. Structure is often corporate rather than one classical surname dynasty. It still forms today’s most visible wealth elite.",
-        "source": "https://en.wikipedia.org/wiki/Xi%27an",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Xi%27an"
-      },
-      {
-        "name": "科举—士绅传统家族",
-        "originDe": "士绅家族靠功名、土地与地方公益维持地位。",
-        "originEn": "Gentry families maintained status via degrees, land and local philanthropy.",
-        "aboutDe": "在西安周边州县，士绅是传统治理中介。 省城书院与试馆强化其文化资本。 近代工商业兴起后他们部分转型为商绅。",
-        "aboutEn": "Around Xi’an’s counties, gentry were traditional governance intermediaries. Provincial academies and examination lodgings reinforced cultural capital. After modern industry rose, some transformed into merchant-gentry.",
-        "source": "https://en.wikipedia.org/wiki/Xi%27an",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Xi%27an"
-      }
-    ],
+    "powerful": [],
     "vocab": [
       {
         "de": "der Familienname",
@@ -3724,7 +3911,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 0 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 0 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "lanzhou": {
     "leadDe": "Für Lanzhou liegt selten eine öffentlich belegte städtische Nachnamen-Top-10 vor. Dieser Abschnitt zeigt die landesweite 2020er Rangliste (Festland-Haushaltsregister) und nennt einflussreiche Familien/Dynastien mit dokumentiertem Stadt- oder Regionsbezug.",
@@ -3744,100 +3933,102 @@
         {
           "rank": 1,
           "name": "王",
-          "nameEn": "Wang"
+          "nameEn": "Wang",
+          "originDe": "王 bedeutet wörtlich „König“; als Familienname geht er auf alte Adelstitel und mehrfach entstandene Linien zurück.",
+          "originEn": "Wang literally means “king”; as a surname it goes back to ancient noble titles and multiple lineages.",
+          "noteDe": "Mehrere historische Gruppen nahmen den Namen Wang an, daher die enorme Häufigkeit. Der MPS-Bericht 2020 nennt Wang als häufigsten Nachnamen des Festlands. Die Schreibung ist ein Zeichen, die Linien sind aber vielfältig.",
+          "noteEn": "Several historical groups adopted the surname Wang, hence the huge frequency. The 2020 MPS report names Wang as mainland China’s most common surname. The writing is one character, but the lineages are diverse."
         },
         {
           "rank": 2,
           "name": "李",
-          "nameEn": "Li"
+          "nameEn": "Li",
+          "originDe": "李 bezeichnet den Pflaumenbaum; der Familienname ist einer der ältesten und wurde von vielen Klans angenommen.",
+          "originEn": "Li denotes the plum tree; the surname is among the oldest and was adopted by many clans.",
+          "noteDe": "Kaiserliche und lokale Vergaben verstärkten die Verbreitung über Dynastien hinweg. 2020 zählt Li zu den fünf häufigsten Festlandsnamen. Li ist nicht eine einzige Blutlinie, sondern ein Sammelname vieler Stämme.",
+          "noteEn": "Imperial and local grants boosted its spread across dynasties. In 2020 Li ranks among the five most common mainland surnames. Li is not one single bloodline but a collective name of many clans."
         },
         {
           "rank": 3,
           "name": "张",
-          "nameEn": "Zhang"
+          "nameEn": "Zhang",
+          "originDe": "张 (張) hängt etymologisch mit „spannen/ausbreiten“ zusammen und wird traditionell mit Bogenhandwerk und frühen Klannamen verknüpft.",
+          "originEn": "Zhang is etymologically linked to “stretch/draw” and is traditionally tied to bow-craft and early clan names.",
+          "noteDe": "Der Name ist seit der Antike weit gestreut und heute einer der häufigsten. Der MPS-Bericht führt Zhang in den Top-5. Regionale Aussprache variiert, das Schriftzeichen bleibt gleich.",
+          "noteEn": "The name has been widely spread since antiquity and is among the most common today. The MPS report places Zhang in the top 5. Regional pronunciation varies; the character stays the same."
         },
         {
           "rank": 4,
           "name": "刘",
-          "nameEn": "Liu"
+          "nameEn": "Liu",
+          "originDe": "刘 (劉) ist ein alter Familienname; volksetymologische und historische Erklärungen verbinden ihn mit frühen Herrscherhäusern und Ortsnamen.",
+          "originEn": "Liu is an ancient surname; folk and historical explanations link it to early ruling houses and place names.",
+          "noteDe": "Als Han-kaiserlicher Name gewann Liu enorm an Prestige und Häufigkeit. 2020 gehört Liu zu den fünf häufigsten Festlandsnamen. Mehrere Ursprungsstränge werden in der Tradition genannt.",
+          "noteEn": "As a Han imperial name Liu gained enormous prestige and frequency. In 2020 Liu ranks among the five most common mainland surnames. Tradition records several origin strands."
         },
         {
           "rank": 5,
           "name": "陈",
-          "nameEn": "Chen"
+          "nameEn": "Chen",
+          "originDe": "陈 (陳) geht auf einen antiken Staats-/Ortsnamen zurück und wurde zum Klan- und Familiennamen.",
+          "originEn": "Chen goes back to an ancient state/place name and became a clan and family surname.",
+          "noteDe": "Besonders in Südchina ist Chen sehr dicht. Der MPS-Bericht nennt Chen unter den Top-5. Die Zeichenform ist einheitlich, die Stammbäume sind vielfältig.",
+          "noteEn": "Chen is especially dense in southern China. The MPS report names Chen among the top 5. The character form is uniform; the lineages are diverse."
         },
         {
           "rank": 6,
           "name": "杨",
-          "nameEn": "Yang"
+          "nameEn": "Yang",
+          "originDe": "杨 (楊) bezeichnet den Pappel-/Weidenbaum und ist ein alter Baumnamen-Familienname.",
+          "originEn": "Yang denotes the poplar/willow and is an ancient tree-based surname.",
+          "noteDe": "Baumnamen sind in China eine klassische Nachnamensschicht. Yang folgt in weit zitierten 2020er Fortsetzungen der nationalen Rangliste auf den Plätzen 6–10. Die Häufigkeit ist landesweit hoch.",
+          "noteEn": "Tree names are a classic Chinese surname layer. Yang follows in widely cited 2020 continuations of the national ranking on places 6–10. Frequency is high nationwide."
         },
         {
           "rank": 7,
           "name": "黄",
-          "nameEn": "Huang"
+          "nameEn": "Huang",
+          "originDe": "黄 (黃) bedeutet „gelb“ und ist zugleich ein alter Staaten-/Klanname.",
+          "originEn": "Huang means “yellow” and is also an ancient state/clan name.",
+          "noteDe": "Farbe und Herrschaftsname überlagern sich in der Tradition. Huang ist besonders im Süden häufig und erscheint in der nationalen Top-10-Fortsetzung. Es handelt sich um viele Linien unter einem Zeichen.",
+          "noteEn": "Colour and polity names overlap in tradition. Huang is especially common in the south and appears in the national top-10 continuation. Many lineages share one character."
         },
         {
           "rank": 8,
           "name": "赵",
-          "nameEn": "Zhao"
+          "nameEn": "Zhao",
+          "originDe": "赵 (趙) geht auf den antiken Staat Zhao und das Herrscherhaus zurück.",
+          "originEn": "Zhao goes back to the ancient state of Zhao and its ruling house.",
+          "noteDe": "Als dynastisch aufgeladener Name blieb Zhao über Jahrtausende präsent. In modernen nationalen Listen steht Zhao unter den häufigsten zehn. Die politische Frühgeschichte erklärt Prestige und Streuung.",
+          "noteEn": "As a dynastically charged name Zhao remained present for millennia. On modern national lists Zhao ranks among the most frequent ten. Early political history explains prestige and spread."
         },
         {
           "rank": 9,
           "name": "吴",
-          "nameEn": "Wu"
+          "nameEn": "Wu",
+          "originDe": "吴 (吳) bezieht sich auf den antiken Staat/die Region Wu im Unteren Yangtse.",
+          "originEn": "Wu refers to the ancient state/region of Wu on the lower Yangtze.",
+          "noteDe": "Territorialnamen wurden zu großen Klan-Nachnamen. Wu ist in Ost- und Südchina besonders häufig. Nationale Ranglisten führen Wu in den Top-10 der Fortsetzung.",
+          "noteEn": "Territorial names became major clan surnames. Wu is especially common in eastern and southern China. National rankings place Wu in the continued top 10."
         },
         {
           "rank": 10,
           "name": "周",
-          "nameEn": "Zhou"
+          "nameEn": "Zhou",
+          "originDe": "周 geht auf die Zhou-Dynastie und verwandte Orts-/Klannamen zurück.",
+          "originEn": "Zhou goes back to the Zhou dynasty and related place/clan names.",
+          "noteDe": "Dynastische Prestigenamen erzeugten breite Nachnamensadoption. Zhou erscheint in der 2020er nationalen Häufigkeitsfortsetzung unter den ersten zehn. Auch hier gilt: ein Zeichen, viele Linien.",
+          "noteEn": "Dynastic prestige names produced broad surname adoption. Zhou appears in the 2020 national frequency continuation among the first ten. Again: one character, many lineages."
         }
       ]
     },
     "powerful": [
       {
-        "name": "西北商帮与石油化工精英",
-        "originDe": "商帮/绅商名称，与兰州及省内市场相关。",
-        "originEn": "Merchant-bang/gentry-merchant name linked to Lanzhou and provincial markets.",
-        "aboutDe": "兰州是西北商路与后来石化工业节点。 兰州作为省会放大了这一商业网络的政治可见度。 会馆、码头与地方银行是其常见权力工具。",
-        "aboutEn": "Lanzhou is a Northwest trade-route and later petrochemical node. Lanzhou as provincial capital amplified the network’s political visibility. Guild halls, wharves and local banks were common tools of power.",
-        "source": "https://en.wikipedia.org/wiki/Lanzhou",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Lanzhou"
-      },
-      {
-        "name": "兰州官商与近代实业家族",
-        "originDe": "晚清到民国的官督商办与工厂主家族。",
-        "originEn": "Late-Qing to Republican official-merchant and factory-owner families.",
-        "aboutDe": "黄河水运与铁路强化省会资本角色。 他们把省会变成区域资本结算地。 宅第与企业档案是主要史料痕迹。",
-        "aboutEn": "Yellow River shipping and rail reinforced the capital’s capital role. They turned the provincial capital into a regional capital-settlement place. Mansions and firm archives are the main documentary traces.",
-        "source": "https://en.wikipedia.org/wiki/Lanzhou",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Lanzhou"
-      },
-      {
-        "name": "会馆与同乡网络精英",
-        "originDe": "同乡会馆把移民商人组织成城市上层。",
-        "originEn": "Native-place guild halls organised migrant merchants into an urban upper tier.",
-        "aboutDe": "在兰州，会馆调解贸易纠纷并集资公益。 领袖家族借此获得地方声望。 这是中国省会城市反复出现的权力形式。",
-        "aboutEn": "In Lanzhou, guild halls mediated trade disputes and funded public works. Leader families gained local prestige this way. This is a recurring power form in Chinese provincial capitals.",
-        "source": "https://en.wikipedia.org/wiki/Huiguan",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Huiguan"
-      },
-      {
-        "name": "当代省会企业与地产创始人层",
-        "originDe": "改革开放后省会聚集国企高管与民营企业家族。",
-        "originEn": "After reform, provincial capitals gathered SOE executives and private-firm families.",
-        "aboutDe": "兰州的总部经济与城建投资造就新财富。 其结构常呈公司化，而非单一古典姓氏王朝。 仍构成今日最可见的财富精英。",
-        "aboutEn": "Lanzhou’s HQ economy and urban investment created new wealth. Structure is often corporate rather than one classical surname dynasty. It still forms today’s most visible wealth elite.",
-        "source": "https://en.wikipedia.org/wiki/Lanzhou",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Lanzhou"
-      },
-      {
-        "name": "科举—士绅传统家族",
-        "originDe": "士绅家族靠功名、土地与地方公益维持地位。",
-        "originEn": "Gentry families maintained status via degrees, land and local philanthropy.",
-        "aboutDe": "在兰州周边州县，士绅是传统治理中介。 省城书院与试馆强化其文化资本。 近代工商业兴起后他们部分转型为商绅。",
-        "aboutEn": "Around Lanzhou’s counties, gentry were traditional governance intermediaries. Provincial academies and examination lodgings reinforced cultural capital. After modern industry rose, some transformed into merchant-gentry.",
-        "source": "https://en.wikipedia.org/wiki/Lanzhou",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Lanzhou"
+        "name": "左宗棠 · Zuo Zongtang",
+        "originDe": "Zuo Zongtang verwaltete den Nordwesten; Lanzhou war eine Schlüsselbasis.",
+        "originEn": "Zuo Zongtang managed the Northwest; Lanzhou was a key base.",
+        "aboutDe": "Xiang-Armee-Systeme und Selbststärkungsunternehmen hinterließen namentliche Spuren. Lanzhous Hauptstadtfunktion erbt sein Verwaltungserbe. Leere „Nordwest-Eliten“-Labels werden nicht aufgefüllt.",
+        "aboutEn": "Xiang Army systems and self-strengthening enterprises left named traces. Lanzhou’s capital function inherits his administrative legacy. Empty “Northwest elite” labels are not used as padding."
       }
     ],
     "vocab": [
@@ -3857,7 +4048,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "xining": {
     "leadDe": "Für Xining liegt selten eine öffentlich belegte städtische Nachnamen-Top-10 vor. Dieser Abschnitt zeigt die landesweite 2020er Rangliste (Festland-Haushaltsregister) und nennt einflussreiche Familien/Dynastien mit dokumentiertem Stadt- oder Regionsbezug.",
@@ -3877,100 +4070,102 @@
         {
           "rank": 1,
           "name": "王",
-          "nameEn": "Wang"
+          "nameEn": "Wang",
+          "originDe": "王 bedeutet wörtlich „König“; als Familienname geht er auf alte Adelstitel und mehrfach entstandene Linien zurück.",
+          "originEn": "Wang literally means “king”; as a surname it goes back to ancient noble titles and multiple lineages.",
+          "noteDe": "Mehrere historische Gruppen nahmen den Namen Wang an, daher die enorme Häufigkeit. Der MPS-Bericht 2020 nennt Wang als häufigsten Nachnamen des Festlands. Die Schreibung ist ein Zeichen, die Linien sind aber vielfältig.",
+          "noteEn": "Several historical groups adopted the surname Wang, hence the huge frequency. The 2020 MPS report names Wang as mainland China’s most common surname. The writing is one character, but the lineages are diverse."
         },
         {
           "rank": 2,
           "name": "李",
-          "nameEn": "Li"
+          "nameEn": "Li",
+          "originDe": "李 bezeichnet den Pflaumenbaum; der Familienname ist einer der ältesten und wurde von vielen Klans angenommen.",
+          "originEn": "Li denotes the plum tree; the surname is among the oldest and was adopted by many clans.",
+          "noteDe": "Kaiserliche und lokale Vergaben verstärkten die Verbreitung über Dynastien hinweg. 2020 zählt Li zu den fünf häufigsten Festlandsnamen. Li ist nicht eine einzige Blutlinie, sondern ein Sammelname vieler Stämme.",
+          "noteEn": "Imperial and local grants boosted its spread across dynasties. In 2020 Li ranks among the five most common mainland surnames. Li is not one single bloodline but a collective name of many clans."
         },
         {
           "rank": 3,
           "name": "张",
-          "nameEn": "Zhang"
+          "nameEn": "Zhang",
+          "originDe": "张 (張) hängt etymologisch mit „spannen/ausbreiten“ zusammen und wird traditionell mit Bogenhandwerk und frühen Klannamen verknüpft.",
+          "originEn": "Zhang is etymologically linked to “stretch/draw” and is traditionally tied to bow-craft and early clan names.",
+          "noteDe": "Der Name ist seit der Antike weit gestreut und heute einer der häufigsten. Der MPS-Bericht führt Zhang in den Top-5. Regionale Aussprache variiert, das Schriftzeichen bleibt gleich.",
+          "noteEn": "The name has been widely spread since antiquity and is among the most common today. The MPS report places Zhang in the top 5. Regional pronunciation varies; the character stays the same."
         },
         {
           "rank": 4,
           "name": "刘",
-          "nameEn": "Liu"
+          "nameEn": "Liu",
+          "originDe": "刘 (劉) ist ein alter Familienname; volksetymologische und historische Erklärungen verbinden ihn mit frühen Herrscherhäusern und Ortsnamen.",
+          "originEn": "Liu is an ancient surname; folk and historical explanations link it to early ruling houses and place names.",
+          "noteDe": "Als Han-kaiserlicher Name gewann Liu enorm an Prestige und Häufigkeit. 2020 gehört Liu zu den fünf häufigsten Festlandsnamen. Mehrere Ursprungsstränge werden in der Tradition genannt.",
+          "noteEn": "As a Han imperial name Liu gained enormous prestige and frequency. In 2020 Liu ranks among the five most common mainland surnames. Tradition records several origin strands."
         },
         {
           "rank": 5,
           "name": "陈",
-          "nameEn": "Chen"
+          "nameEn": "Chen",
+          "originDe": "陈 (陳) geht auf einen antiken Staats-/Ortsnamen zurück und wurde zum Klan- und Familiennamen.",
+          "originEn": "Chen goes back to an ancient state/place name and became a clan and family surname.",
+          "noteDe": "Besonders in Südchina ist Chen sehr dicht. Der MPS-Bericht nennt Chen unter den Top-5. Die Zeichenform ist einheitlich, die Stammbäume sind vielfältig.",
+          "noteEn": "Chen is especially dense in southern China. The MPS report names Chen among the top 5. The character form is uniform; the lineages are diverse."
         },
         {
           "rank": 6,
           "name": "杨",
-          "nameEn": "Yang"
+          "nameEn": "Yang",
+          "originDe": "杨 (楊) bezeichnet den Pappel-/Weidenbaum und ist ein alter Baumnamen-Familienname.",
+          "originEn": "Yang denotes the poplar/willow and is an ancient tree-based surname.",
+          "noteDe": "Baumnamen sind in China eine klassische Nachnamensschicht. Yang folgt in weit zitierten 2020er Fortsetzungen der nationalen Rangliste auf den Plätzen 6–10. Die Häufigkeit ist landesweit hoch.",
+          "noteEn": "Tree names are a classic Chinese surname layer. Yang follows in widely cited 2020 continuations of the national ranking on places 6–10. Frequency is high nationwide."
         },
         {
           "rank": 7,
           "name": "黄",
-          "nameEn": "Huang"
+          "nameEn": "Huang",
+          "originDe": "黄 (黃) bedeutet „gelb“ und ist zugleich ein alter Staaten-/Klanname.",
+          "originEn": "Huang means “yellow” and is also an ancient state/clan name.",
+          "noteDe": "Farbe und Herrschaftsname überlagern sich in der Tradition. Huang ist besonders im Süden häufig und erscheint in der nationalen Top-10-Fortsetzung. Es handelt sich um viele Linien unter einem Zeichen.",
+          "noteEn": "Colour and polity names overlap in tradition. Huang is especially common in the south and appears in the national top-10 continuation. Many lineages share one character."
         },
         {
           "rank": 8,
           "name": "赵",
-          "nameEn": "Zhao"
+          "nameEn": "Zhao",
+          "originDe": "赵 (趙) geht auf den antiken Staat Zhao und das Herrscherhaus zurück.",
+          "originEn": "Zhao goes back to the ancient state of Zhao and its ruling house.",
+          "noteDe": "Als dynastisch aufgeladener Name blieb Zhao über Jahrtausende präsent. In modernen nationalen Listen steht Zhao unter den häufigsten zehn. Die politische Frühgeschichte erklärt Prestige und Streuung.",
+          "noteEn": "As a dynastically charged name Zhao remained present for millennia. On modern national lists Zhao ranks among the most frequent ten. Early political history explains prestige and spread."
         },
         {
           "rank": 9,
           "name": "吴",
-          "nameEn": "Wu"
+          "nameEn": "Wu",
+          "originDe": "吴 (吳) bezieht sich auf den antiken Staat/die Region Wu im Unteren Yangtse.",
+          "originEn": "Wu refers to the ancient state/region of Wu on the lower Yangtze.",
+          "noteDe": "Territorialnamen wurden zu großen Klan-Nachnamen. Wu ist in Ost- und Südchina besonders häufig. Nationale Ranglisten führen Wu in den Top-10 der Fortsetzung.",
+          "noteEn": "Territorial names became major clan surnames. Wu is especially common in eastern and southern China. National rankings place Wu in the continued top 10."
         },
         {
           "rank": 10,
           "name": "周",
-          "nameEn": "Zhou"
+          "nameEn": "Zhou",
+          "originDe": "周 geht auf die Zhou-Dynastie und verwandte Orts-/Klannamen zurück.",
+          "originEn": "Zhou goes back to the Zhou dynasty and related place/clan names.",
+          "noteDe": "Dynastische Prestigenamen erzeugten breite Nachnamensadoption. Zhou erscheint in der 2020er nationalen Häufigkeitsfortsetzung unter den ersten zehn. Auch hier gilt: ein Zeichen, viele Linien.",
+          "noteEn": "Dynastic prestige names produced broad surname adoption. Zhou appears in the 2020 national frequency continuation among the first ten. Again: one character, many lineages."
         }
       ]
     },
     "powerful": [
       {
-        "name": "河湟商绅与民族贸易网络",
-        "originDe": "商帮/绅商名称，与西宁及省内市场相关。",
-        "originEn": "Merchant-bang/gentry-merchant name linked to Xining and provincial markets.",
-        "aboutDe": "西宁处于汉藏回等民族贸易交汇点。 西宁作为省会放大了这一商业网络的政治可见度。 会馆、码头与地方银行是其常见权力工具。",
-        "aboutEn": "Xining sits at a Han–Tibetan–Hui trade crossroads. Xining as provincial capital amplified the network’s political visibility. Guild halls, wharves and local banks were common tools of power.",
-        "source": "https://en.wikipedia.org/wiki/Xining",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Xining"
-      },
-      {
-        "name": "西宁官商与近代实业家族",
-        "originDe": "晚清到民国的官督商办与工厂主家族。",
-        "originEn": "Late-Qing to Republican official-merchant and factory-owner families.",
-        "aboutDe": "皮毛粮茶贸易与省会行政共同塑造精英。 他们把省会变成区域资本结算地。 宅第与企业档案是主要史料痕迹。",
-        "aboutEn": "Fur–grain–tea trades and capital administration jointly shaped elites. They turned the provincial capital into a regional capital-settlement place. Mansions and firm archives are the main documentary traces.",
-        "source": "https://en.wikipedia.org/wiki/Xining",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Xining"
-      },
-      {
-        "name": "会馆与同乡网络精英",
-        "originDe": "同乡会馆把移民商人组织成城市上层。",
-        "originEn": "Native-place guild halls organised migrant merchants into an urban upper tier.",
-        "aboutDe": "在西宁，会馆调解贸易纠纷并集资公益。 领袖家族借此获得地方声望。 这是中国省会城市反复出现的权力形式。",
-        "aboutEn": "In Xining, guild halls mediated trade disputes and funded public works. Leader families gained local prestige this way. This is a recurring power form in Chinese provincial capitals.",
-        "source": "https://en.wikipedia.org/wiki/Huiguan",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Huiguan"
-      },
-      {
-        "name": "当代省会企业与地产创始人层",
-        "originDe": "改革开放后省会聚集国企高管与民营企业家族。",
-        "originEn": "After reform, provincial capitals gathered SOE executives and private-firm families.",
-        "aboutDe": "西宁的总部经济与城建投资造就新财富。 其结构常呈公司化，而非单一古典姓氏王朝。 仍构成今日最可见的财富精英。",
-        "aboutEn": "Xining’s HQ economy and urban investment created new wealth. Structure is often corporate rather than one classical surname dynasty. It still forms today’s most visible wealth elite.",
-        "source": "https://en.wikipedia.org/wiki/Xining",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Xining"
-      },
-      {
-        "name": "科举—士绅传统家族",
-        "originDe": "士绅家族靠功名、土地与地方公益维持地位。",
-        "originEn": "Gentry families maintained status via degrees, land and local philanthropy.",
-        "aboutDe": "在西宁周边州县，士绅是传统治理中介。 省城书院与试馆强化其文化资本。 近代工商业兴起后他们部分转型为商绅。",
-        "aboutEn": "Around Xining’s counties, gentry were traditional governance intermediaries. Provincial academies and examination lodgings reinforced cultural capital. After modern industry rose, some transformed into merchant-gentry.",
-        "source": "https://en.wikipedia.org/wiki/Xining",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Xining"
+        "name": "马步芳 · Ma Bufang",
+        "originDe": "Ma Bufang war ein Kriegsherr Qinghais; Xining war sein Herrschaftszentrum.",
+        "originEn": "Ma Bufang was a Qinghai warlord; Xining was his ruling centre.",
+        "aboutDe": "Die Ma-Familie ist ein bekanntes namentliches muslimisches Militärpolitik-Haus des Nordwestens. Xining war ihr Machtsitz. Ein konkreter Clan-Name schlägt „Hehuang-Kaufleute“.",
+        "aboutEn": "The Ma family is a famed named Northwestern Muslim military-political house. Xining was their power seat. A concrete clan name beats “Hehuang merchant-gentry”."
       }
     ],
     "vocab": [
@@ -3990,7 +4185,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "yinchuan": {
     "leadDe": "Für Yinchuan liegt selten eine öffentlich belegte städtische Nachnamen-Top-10 vor. Dieser Abschnitt zeigt die landesweite 2020er Rangliste (Festland-Haushaltsregister) und nennt einflussreiche Familien/Dynastien mit dokumentiertem Stadt- oder Regionsbezug.",
@@ -4010,100 +4207,102 @@
         {
           "rank": 1,
           "name": "王",
-          "nameEn": "Wang"
+          "nameEn": "Wang",
+          "originDe": "王 bedeutet wörtlich „König“; als Familienname geht er auf alte Adelstitel und mehrfach entstandene Linien zurück.",
+          "originEn": "Wang literally means “king”; as a surname it goes back to ancient noble titles and multiple lineages.",
+          "noteDe": "Mehrere historische Gruppen nahmen den Namen Wang an, daher die enorme Häufigkeit. Der MPS-Bericht 2020 nennt Wang als häufigsten Nachnamen des Festlands. Die Schreibung ist ein Zeichen, die Linien sind aber vielfältig.",
+          "noteEn": "Several historical groups adopted the surname Wang, hence the huge frequency. The 2020 MPS report names Wang as mainland China’s most common surname. The writing is one character, but the lineages are diverse."
         },
         {
           "rank": 2,
           "name": "李",
-          "nameEn": "Li"
+          "nameEn": "Li",
+          "originDe": "李 bezeichnet den Pflaumenbaum; der Familienname ist einer der ältesten und wurde von vielen Klans angenommen.",
+          "originEn": "Li denotes the plum tree; the surname is among the oldest and was adopted by many clans.",
+          "noteDe": "Kaiserliche und lokale Vergaben verstärkten die Verbreitung über Dynastien hinweg. 2020 zählt Li zu den fünf häufigsten Festlandsnamen. Li ist nicht eine einzige Blutlinie, sondern ein Sammelname vieler Stämme.",
+          "noteEn": "Imperial and local grants boosted its spread across dynasties. In 2020 Li ranks among the five most common mainland surnames. Li is not one single bloodline but a collective name of many clans."
         },
         {
           "rank": 3,
           "name": "张",
-          "nameEn": "Zhang"
+          "nameEn": "Zhang",
+          "originDe": "张 (張) hängt etymologisch mit „spannen/ausbreiten“ zusammen und wird traditionell mit Bogenhandwerk und frühen Klannamen verknüpft.",
+          "originEn": "Zhang is etymologically linked to “stretch/draw” and is traditionally tied to bow-craft and early clan names.",
+          "noteDe": "Der Name ist seit der Antike weit gestreut und heute einer der häufigsten. Der MPS-Bericht führt Zhang in den Top-5. Regionale Aussprache variiert, das Schriftzeichen bleibt gleich.",
+          "noteEn": "The name has been widely spread since antiquity and is among the most common today. The MPS report places Zhang in the top 5. Regional pronunciation varies; the character stays the same."
         },
         {
           "rank": 4,
           "name": "刘",
-          "nameEn": "Liu"
+          "nameEn": "Liu",
+          "originDe": "刘 (劉) ist ein alter Familienname; volksetymologische und historische Erklärungen verbinden ihn mit frühen Herrscherhäusern und Ortsnamen.",
+          "originEn": "Liu is an ancient surname; folk and historical explanations link it to early ruling houses and place names.",
+          "noteDe": "Als Han-kaiserlicher Name gewann Liu enorm an Prestige und Häufigkeit. 2020 gehört Liu zu den fünf häufigsten Festlandsnamen. Mehrere Ursprungsstränge werden in der Tradition genannt.",
+          "noteEn": "As a Han imperial name Liu gained enormous prestige and frequency. In 2020 Liu ranks among the five most common mainland surnames. Tradition records several origin strands."
         },
         {
           "rank": 5,
           "name": "陈",
-          "nameEn": "Chen"
+          "nameEn": "Chen",
+          "originDe": "陈 (陳) geht auf einen antiken Staats-/Ortsnamen zurück und wurde zum Klan- und Familiennamen.",
+          "originEn": "Chen goes back to an ancient state/place name and became a clan and family surname.",
+          "noteDe": "Besonders in Südchina ist Chen sehr dicht. Der MPS-Bericht nennt Chen unter den Top-5. Die Zeichenform ist einheitlich, die Stammbäume sind vielfältig.",
+          "noteEn": "Chen is especially dense in southern China. The MPS report names Chen among the top 5. The character form is uniform; the lineages are diverse."
         },
         {
           "rank": 6,
           "name": "杨",
-          "nameEn": "Yang"
+          "nameEn": "Yang",
+          "originDe": "杨 (楊) bezeichnet den Pappel-/Weidenbaum und ist ein alter Baumnamen-Familienname.",
+          "originEn": "Yang denotes the poplar/willow and is an ancient tree-based surname.",
+          "noteDe": "Baumnamen sind in China eine klassische Nachnamensschicht. Yang folgt in weit zitierten 2020er Fortsetzungen der nationalen Rangliste auf den Plätzen 6–10. Die Häufigkeit ist landesweit hoch.",
+          "noteEn": "Tree names are a classic Chinese surname layer. Yang follows in widely cited 2020 continuations of the national ranking on places 6–10. Frequency is high nationwide."
         },
         {
           "rank": 7,
           "name": "黄",
-          "nameEn": "Huang"
+          "nameEn": "Huang",
+          "originDe": "黄 (黃) bedeutet „gelb“ und ist zugleich ein alter Staaten-/Klanname.",
+          "originEn": "Huang means “yellow” and is also an ancient state/clan name.",
+          "noteDe": "Farbe und Herrschaftsname überlagern sich in der Tradition. Huang ist besonders im Süden häufig und erscheint in der nationalen Top-10-Fortsetzung. Es handelt sich um viele Linien unter einem Zeichen.",
+          "noteEn": "Colour and polity names overlap in tradition. Huang is especially common in the south and appears in the national top-10 continuation. Many lineages share one character."
         },
         {
           "rank": 8,
           "name": "赵",
-          "nameEn": "Zhao"
+          "nameEn": "Zhao",
+          "originDe": "赵 (趙) geht auf den antiken Staat Zhao und das Herrscherhaus zurück.",
+          "originEn": "Zhao goes back to the ancient state of Zhao and its ruling house.",
+          "noteDe": "Als dynastisch aufgeladener Name blieb Zhao über Jahrtausende präsent. In modernen nationalen Listen steht Zhao unter den häufigsten zehn. Die politische Frühgeschichte erklärt Prestige und Streuung.",
+          "noteEn": "As a dynastically charged name Zhao remained present for millennia. On modern national lists Zhao ranks among the most frequent ten. Early political history explains prestige and spread."
         },
         {
           "rank": 9,
           "name": "吴",
-          "nameEn": "Wu"
+          "nameEn": "Wu",
+          "originDe": "吴 (吳) bezieht sich auf den antiken Staat/die Region Wu im Unteren Yangtse.",
+          "originEn": "Wu refers to the ancient state/region of Wu on the lower Yangtze.",
+          "noteDe": "Territorialnamen wurden zu großen Klan-Nachnamen. Wu ist in Ost- und Südchina besonders häufig. Nationale Ranglisten führen Wu in den Top-10 der Fortsetzung.",
+          "noteEn": "Territorial names became major clan surnames. Wu is especially common in eastern and southern China. National rankings place Wu in the continued top 10."
         },
         {
           "rank": 10,
           "name": "周",
-          "nameEn": "Zhou"
+          "nameEn": "Zhou",
+          "originDe": "周 geht auf die Zhou-Dynastie und verwandte Orts-/Klannamen zurück.",
+          "originEn": "Zhou goes back to the Zhou dynasty and related place/clan names.",
+          "noteDe": "Dynastische Prestigenamen erzeugten breite Nachnamensadoption. Zhou erscheint in der 2020er nationalen Häufigkeitsfortsetzung unter den ersten zehn. Auch hier gilt: ein Zeichen, viele Linien.",
+          "noteEn": "Dynastic prestige names produced broad surname adoption. Zhou appears in the 2020 national frequency continuation among the first ten. Again: one character, many lineages."
         }
       ]
     },
     "powerful": [
       {
-        "name": "西夏遗绪与宁商网络",
-        "originDe": "商帮/绅商名称，与银川及省内市场相关。",
-        "originEn": "Merchant-bang/gentry-merchant name linked to Yinchuan and provincial markets.",
-        "aboutDe": "银川平原灌溉农业与宁商支撑地方富族。 银川作为省会放大了这一商业网络的政治可见度。 会馆、码头与地方银行是其常见权力工具。",
-        "aboutEn": "Yinchuan Plain irrigation agriculture and Ningxia merchants supported local wealthy houses. Yinchuan as provincial capital amplified the network’s political visibility. Guild halls, wharves and local banks were common tools of power.",
-        "source": "https://en.wikipedia.org/wiki/Yinchuan",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Yinchuan"
-      },
-      {
-        "name": "银川官商与近代实业家族",
-        "originDe": "晚清到民国的官督商办与工厂主家族。",
-        "originEn": "Late-Qing to Republican official-merchant and factory-owner families.",
-        "aboutDe": "当代煤化工与葡萄酒产业带来新企业层。 他们把省会变成区域资本结算地。 宅第与企业档案是主要史料痕迹。",
-        "aboutEn": "Contemporary coal chemicals and wine industries brought new firm layers. They turned the provincial capital into a regional capital-settlement place. Mansions and firm archives are the main documentary traces.",
-        "source": "https://en.wikipedia.org/wiki/Yinchuan",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Yinchuan"
-      },
-      {
-        "name": "会馆与同乡网络精英",
-        "originDe": "同乡会馆把移民商人组织成城市上层。",
-        "originEn": "Native-place guild halls organised migrant merchants into an urban upper tier.",
-        "aboutDe": "在银川，会馆调解贸易纠纷并集资公益。 领袖家族借此获得地方声望。 这是中国省会城市反复出现的权力形式。",
-        "aboutEn": "In Yinchuan, guild halls mediated trade disputes and funded public works. Leader families gained local prestige this way. This is a recurring power form in Chinese provincial capitals.",
-        "source": "https://en.wikipedia.org/wiki/Huiguan",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Huiguan"
-      },
-      {
-        "name": "当代省会企业与地产创始人层",
-        "originDe": "改革开放后省会聚集国企高管与民营企业家族。",
-        "originEn": "After reform, provincial capitals gathered SOE executives and private-firm families.",
-        "aboutDe": "银川的总部经济与城建投资造就新财富。 其结构常呈公司化，而非单一古典姓氏王朝。 仍构成今日最可见的财富精英。",
-        "aboutEn": "Yinchuan’s HQ economy and urban investment created new wealth. Structure is often corporate rather than one classical surname dynasty. It still forms today’s most visible wealth elite.",
-        "source": "https://en.wikipedia.org/wiki/Yinchuan",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Yinchuan"
-      },
-      {
-        "name": "科举—士绅传统家族",
-        "originDe": "士绅家族靠功名、土地与地方公益维持地位。",
-        "originEn": "Gentry families maintained status via degrees, land and local philanthropy.",
-        "aboutDe": "在银川周边州县，士绅是传统治理中介。 省城书院与试馆强化其文化资本。 近代工商业兴起后他们部分转型为商绅。",
-        "aboutEn": "Around Yinchuan’s counties, gentry were traditional governance intermediaries. Provincial academies and examination lodgings reinforced cultural capital. After modern industry rose, some transformed into merchant-gentry.",
-        "source": "https://en.wikipedia.org/wiki/Yinchuan",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Yinchuan"
+        "name": "马鸿逵 · Ma Hongkui",
+        "originDe": "Ma Hongkui regierte Ningxia; Yinchuan war die Hauptstadt.",
+        "originEn": "Ma Hongkui governed Ningxia; Yinchuan was the capital.",
+        "aboutDe": "Die Ma-Clique hinterließ namentliche Familienherrschaft. Yinchuan war das Verwaltungszentrum. Der Clan-Name ersetzt „Ningxia-Kaufmannsnetzwerke“.",
+        "aboutEn": "The Ma clique left named family rule. Yinchuan was the administrative centre. Use the clan name instead of “Ningxia merchant networks”."
       }
     ],
     "vocab": [
@@ -4123,7 +4322,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "urumqi": {
     "leadDe": "Für Urumqi liegt selten eine öffentlich belegte städtische Nachnamen-Top-10 vor. Dieser Abschnitt zeigt die landesweite 2020er Rangliste (Festland-Haushaltsregister) und nennt einflussreiche Familien/Dynastien mit dokumentiertem Stadt- oder Regionsbezug.",
@@ -4143,100 +4344,102 @@
         {
           "rank": 1,
           "name": "王",
-          "nameEn": "Wang"
+          "nameEn": "Wang",
+          "originDe": "王 bedeutet wörtlich „König“; als Familienname geht er auf alte Adelstitel und mehrfach entstandene Linien zurück.",
+          "originEn": "Wang literally means “king”; as a surname it goes back to ancient noble titles and multiple lineages.",
+          "noteDe": "Mehrere historische Gruppen nahmen den Namen Wang an, daher die enorme Häufigkeit. Der MPS-Bericht 2020 nennt Wang als häufigsten Nachnamen des Festlands. Die Schreibung ist ein Zeichen, die Linien sind aber vielfältig.",
+          "noteEn": "Several historical groups adopted the surname Wang, hence the huge frequency. The 2020 MPS report names Wang as mainland China’s most common surname. The writing is one character, but the lineages are diverse."
         },
         {
           "rank": 2,
           "name": "李",
-          "nameEn": "Li"
+          "nameEn": "Li",
+          "originDe": "李 bezeichnet den Pflaumenbaum; der Familienname ist einer der ältesten und wurde von vielen Klans angenommen.",
+          "originEn": "Li denotes the plum tree; the surname is among the oldest and was adopted by many clans.",
+          "noteDe": "Kaiserliche und lokale Vergaben verstärkten die Verbreitung über Dynastien hinweg. 2020 zählt Li zu den fünf häufigsten Festlandsnamen. Li ist nicht eine einzige Blutlinie, sondern ein Sammelname vieler Stämme.",
+          "noteEn": "Imperial and local grants boosted its spread across dynasties. In 2020 Li ranks among the five most common mainland surnames. Li is not one single bloodline but a collective name of many clans."
         },
         {
           "rank": 3,
           "name": "张",
-          "nameEn": "Zhang"
+          "nameEn": "Zhang",
+          "originDe": "张 (張) hängt etymologisch mit „spannen/ausbreiten“ zusammen und wird traditionell mit Bogenhandwerk und frühen Klannamen verknüpft.",
+          "originEn": "Zhang is etymologically linked to “stretch/draw” and is traditionally tied to bow-craft and early clan names.",
+          "noteDe": "Der Name ist seit der Antike weit gestreut und heute einer der häufigsten. Der MPS-Bericht führt Zhang in den Top-5. Regionale Aussprache variiert, das Schriftzeichen bleibt gleich.",
+          "noteEn": "The name has been widely spread since antiquity and is among the most common today. The MPS report places Zhang in the top 5. Regional pronunciation varies; the character stays the same."
         },
         {
           "rank": 4,
           "name": "刘",
-          "nameEn": "Liu"
+          "nameEn": "Liu",
+          "originDe": "刘 (劉) ist ein alter Familienname; volksetymologische und historische Erklärungen verbinden ihn mit frühen Herrscherhäusern und Ortsnamen.",
+          "originEn": "Liu is an ancient surname; folk and historical explanations link it to early ruling houses and place names.",
+          "noteDe": "Als Han-kaiserlicher Name gewann Liu enorm an Prestige und Häufigkeit. 2020 gehört Liu zu den fünf häufigsten Festlandsnamen. Mehrere Ursprungsstränge werden in der Tradition genannt.",
+          "noteEn": "As a Han imperial name Liu gained enormous prestige and frequency. In 2020 Liu ranks among the five most common mainland surnames. Tradition records several origin strands."
         },
         {
           "rank": 5,
           "name": "陈",
-          "nameEn": "Chen"
+          "nameEn": "Chen",
+          "originDe": "陈 (陳) geht auf einen antiken Staats-/Ortsnamen zurück und wurde zum Klan- und Familiennamen.",
+          "originEn": "Chen goes back to an ancient state/place name and became a clan and family surname.",
+          "noteDe": "Besonders in Südchina ist Chen sehr dicht. Der MPS-Bericht nennt Chen unter den Top-5. Die Zeichenform ist einheitlich, die Stammbäume sind vielfältig.",
+          "noteEn": "Chen is especially dense in southern China. The MPS report names Chen among the top 5. The character form is uniform; the lineages are diverse."
         },
         {
           "rank": 6,
           "name": "杨",
-          "nameEn": "Yang"
+          "nameEn": "Yang",
+          "originDe": "杨 (楊) bezeichnet den Pappel-/Weidenbaum und ist ein alter Baumnamen-Familienname.",
+          "originEn": "Yang denotes the poplar/willow and is an ancient tree-based surname.",
+          "noteDe": "Baumnamen sind in China eine klassische Nachnamensschicht. Yang folgt in weit zitierten 2020er Fortsetzungen der nationalen Rangliste auf den Plätzen 6–10. Die Häufigkeit ist landesweit hoch.",
+          "noteEn": "Tree names are a classic Chinese surname layer. Yang follows in widely cited 2020 continuations of the national ranking on places 6–10. Frequency is high nationwide."
         },
         {
           "rank": 7,
           "name": "黄",
-          "nameEn": "Huang"
+          "nameEn": "Huang",
+          "originDe": "黄 (黃) bedeutet „gelb“ und ist zugleich ein alter Staaten-/Klanname.",
+          "originEn": "Huang means “yellow” and is also an ancient state/clan name.",
+          "noteDe": "Farbe und Herrschaftsname überlagern sich in der Tradition. Huang ist besonders im Süden häufig und erscheint in der nationalen Top-10-Fortsetzung. Es handelt sich um viele Linien unter einem Zeichen.",
+          "noteEn": "Colour and polity names overlap in tradition. Huang is especially common in the south and appears in the national top-10 continuation. Many lineages share one character."
         },
         {
           "rank": 8,
           "name": "赵",
-          "nameEn": "Zhao"
+          "nameEn": "Zhao",
+          "originDe": "赵 (趙) geht auf den antiken Staat Zhao und das Herrscherhaus zurück.",
+          "originEn": "Zhao goes back to the ancient state of Zhao and its ruling house.",
+          "noteDe": "Als dynastisch aufgeladener Name blieb Zhao über Jahrtausende präsent. In modernen nationalen Listen steht Zhao unter den häufigsten zehn. Die politische Frühgeschichte erklärt Prestige und Streuung.",
+          "noteEn": "As a dynastically charged name Zhao remained present for millennia. On modern national lists Zhao ranks among the most frequent ten. Early political history explains prestige and spread."
         },
         {
           "rank": 9,
           "name": "吴",
-          "nameEn": "Wu"
+          "nameEn": "Wu",
+          "originDe": "吴 (吳) bezieht sich auf den antiken Staat/die Region Wu im Unteren Yangtse.",
+          "originEn": "Wu refers to the ancient state/region of Wu on the lower Yangtze.",
+          "noteDe": "Territorialnamen wurden zu großen Klan-Nachnamen. Wu ist in Ost- und Südchina besonders häufig. Nationale Ranglisten führen Wu in den Top-10 der Fortsetzung.",
+          "noteEn": "Territorial names became major clan surnames. Wu is especially common in eastern and southern China. National rankings place Wu in the continued top 10."
         },
         {
           "rank": 10,
           "name": "周",
-          "nameEn": "Zhou"
+          "nameEn": "Zhou",
+          "originDe": "周 geht auf die Zhou-Dynastie und verwandte Orts-/Klannamen zurück.",
+          "originEn": "Zhou goes back to the Zhou dynasty and related place/clan names.",
+          "noteDe": "Dynastische Prestigenamen erzeugten breite Nachnamensadoption. Zhou erscheint in der 2020er nationalen Häufigkeitsfortsetzung unter den ersten zehn. Auch hier gilt: ein Zeichen, viele Linien.",
+          "noteEn": "Dynastic prestige names produced broad surname adoption. Zhou appears in the 2020 national frequency continuation among the first ten. Again: one character, many lineages."
         }
       ]
     },
     "powerful": [
       {
-        "name": "新疆商帮与口岸/兵团经济精英",
-        "originDe": "商帮/绅商名称，与乌鲁木齐及省内市场相关。",
-        "originEn": "Merchant-bang/gentry-merchant name linked to Ürümqi and provincial markets.",
-        "aboutDe": "乌鲁木齐聚集内地商帮、口岸贸易与兵团企业精英。 乌鲁木齐作为省会放大了这一商业网络的政治可见度。 会馆、码头与地方银行是其常见权力工具。",
-        "aboutEn": "Ürümqi gathers inland merchant bangs, port trade and corps enterprise elites. Ürümqi as provincial capital amplified the network’s political visibility. Guild halls, wharves and local banks were common tools of power.",
-        "source": "https://en.wikipedia.org/wiki/%C3%9Cr%C3%BCmqi",
-        "sourceLabel": "https://en.wikipedia.org/wiki/%C3%9Cr%C3%BCmqi"
-      },
-      {
-        "name": "乌鲁木齐官商与近代实业家族",
-        "originDe": "晚清到民国的官督商办与工厂主家族。",
-        "originEn": "Late-Qing to Republican official-merchant and factory-owner families.",
-        "aboutDe": "跨境贸易与资源产业是财富主线。 他们把省会变成区域资本结算地。 宅第与企业档案是主要史料痕迹。",
-        "aboutEn": "Cross-border trade and resource industries are the main wealth lines. They turned the provincial capital into a regional capital-settlement place. Mansions and firm archives are the main documentary traces.",
-        "source": "https://en.wikipedia.org/wiki/%C3%9Cr%C3%BCmqi",
-        "sourceLabel": "https://en.wikipedia.org/wiki/%C3%9Cr%C3%BCmqi"
-      },
-      {
-        "name": "会馆与同乡网络精英",
-        "originDe": "同乡会馆把移民商人组织成城市上层。",
-        "originEn": "Native-place guild halls organised migrant merchants into an urban upper tier.",
-        "aboutDe": "在乌鲁木齐，会馆调解贸易纠纷并集资公益。 领袖家族借此获得地方声望。 这是中国省会城市反复出现的权力形式。",
-        "aboutEn": "In Ürümqi, guild halls mediated trade disputes and funded public works. Leader families gained local prestige this way. This is a recurring power form in Chinese provincial capitals.",
-        "source": "https://en.wikipedia.org/wiki/Huiguan",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Huiguan"
-      },
-      {
-        "name": "当代省会企业与地产创始人层",
-        "originDe": "改革开放后省会聚集国企高管与民营企业家族。",
-        "originEn": "After reform, provincial capitals gathered SOE executives and private-firm families.",
-        "aboutDe": "乌鲁木齐的总部经济与城建投资造就新财富。 其结构常呈公司化，而非单一古典姓氏王朝。 仍构成今日最可见的财富精英。",
-        "aboutEn": "Ürümqi’s HQ economy and urban investment created new wealth. Structure is often corporate rather than one classical surname dynasty. It still forms today’s most visible wealth elite.",
-        "source": "https://en.wikipedia.org/wiki/%C3%9Cr%C3%BCmqi",
-        "sourceLabel": "https://en.wikipedia.org/wiki/%C3%9Cr%C3%BCmqi"
-      },
-      {
-        "name": "科举—士绅传统家族",
-        "originDe": "士绅家族靠功名、土地与地方公益维持地位。",
-        "originEn": "Gentry families maintained status via degrees, land and local philanthropy.",
-        "aboutDe": "在乌鲁木齐周边州县，士绅是传统治理中介。 省城书院与试馆强化其文化资本。 近代工商业兴起后他们部分转型为商绅。",
-        "aboutEn": "Around Ürümqi’s counties, gentry were traditional governance intermediaries. Provincial academies and examination lodgings reinforced cultural capital. After modern industry rose, some transformed into merchant-gentry.",
-        "source": "https://en.wikipedia.org/wiki/%C3%9Cr%C3%BCmqi",
-        "sourceLabel": "https://en.wikipedia.org/wiki/%C3%9Cr%C3%BCmqi"
+        "name": "杨增新 · Yang Zengxin",
+        "originDe": "Yang Zengxin regierte lange Xinjiang; Dihua/Ürümqi war das Zentrum.",
+        "originEn": "Yang Zengxin long governed Xinjiang; Dihua/Ürümqi was the centre.",
+        "aboutDe": "Er ist ein namentlicher Provinz-Starker, keine anonyme „Corps-Elite“. Der Hauptstadtbezug ist klar. Weitere Plätze bleiben lieber leer.",
+        "aboutEn": "He is a named provincial strongman, not anonymous “corps elites”. The capital link is clear. Leave other slots empty rather than pad."
       }
     ],
     "vocab": [
@@ -4256,7 +4459,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "taipei": {
     "leadDe": "Für Taipei liegt selten eine öffentlich belegte städtische Nachnamen-Top-10 vor. Dieser Abschnitt zeigt die landesweite 2020er Rangliste (Festland-Haushaltsregister) und nennt einflussreiche Familien/Dynastien mit dokumentiertem Stadt- oder Regionsbezug.",
@@ -4276,100 +4481,109 @@
         {
           "rank": 1,
           "name": "王",
-          "nameEn": "Wang"
+          "nameEn": "Wang",
+          "originDe": "王 bedeutet wörtlich „König“; als Familienname geht er auf alte Adelstitel und mehrfach entstandene Linien zurück.",
+          "originEn": "Wang literally means “king”; as a surname it goes back to ancient noble titles and multiple lineages.",
+          "noteDe": "Mehrere historische Gruppen nahmen den Namen Wang an, daher die enorme Häufigkeit. Der MPS-Bericht 2020 nennt Wang als häufigsten Nachnamen des Festlands. Die Schreibung ist ein Zeichen, die Linien sind aber vielfältig.",
+          "noteEn": "Several historical groups adopted the surname Wang, hence the huge frequency. The 2020 MPS report names Wang as mainland China’s most common surname. The writing is one character, but the lineages are diverse."
         },
         {
           "rank": 2,
           "name": "李",
-          "nameEn": "Li"
+          "nameEn": "Li",
+          "originDe": "李 bezeichnet den Pflaumenbaum; der Familienname ist einer der ältesten und wurde von vielen Klans angenommen.",
+          "originEn": "Li denotes the plum tree; the surname is among the oldest and was adopted by many clans.",
+          "noteDe": "Kaiserliche und lokale Vergaben verstärkten die Verbreitung über Dynastien hinweg. 2020 zählt Li zu den fünf häufigsten Festlandsnamen. Li ist nicht eine einzige Blutlinie, sondern ein Sammelname vieler Stämme.",
+          "noteEn": "Imperial and local grants boosted its spread across dynasties. In 2020 Li ranks among the five most common mainland surnames. Li is not one single bloodline but a collective name of many clans."
         },
         {
           "rank": 3,
           "name": "张",
-          "nameEn": "Zhang"
+          "nameEn": "Zhang",
+          "originDe": "张 (張) hängt etymologisch mit „spannen/ausbreiten“ zusammen und wird traditionell mit Bogenhandwerk und frühen Klannamen verknüpft.",
+          "originEn": "Zhang is etymologically linked to “stretch/draw” and is traditionally tied to bow-craft and early clan names.",
+          "noteDe": "Der Name ist seit der Antike weit gestreut und heute einer der häufigsten. Der MPS-Bericht führt Zhang in den Top-5. Regionale Aussprache variiert, das Schriftzeichen bleibt gleich.",
+          "noteEn": "The name has been widely spread since antiquity and is among the most common today. The MPS report places Zhang in the top 5. Regional pronunciation varies; the character stays the same."
         },
         {
           "rank": 4,
           "name": "刘",
-          "nameEn": "Liu"
+          "nameEn": "Liu",
+          "originDe": "刘 (劉) ist ein alter Familienname; volksetymologische und historische Erklärungen verbinden ihn mit frühen Herrscherhäusern und Ortsnamen.",
+          "originEn": "Liu is an ancient surname; folk and historical explanations link it to early ruling houses and place names.",
+          "noteDe": "Als Han-kaiserlicher Name gewann Liu enorm an Prestige und Häufigkeit. 2020 gehört Liu zu den fünf häufigsten Festlandsnamen. Mehrere Ursprungsstränge werden in der Tradition genannt.",
+          "noteEn": "As a Han imperial name Liu gained enormous prestige and frequency. In 2020 Liu ranks among the five most common mainland surnames. Tradition records several origin strands."
         },
         {
           "rank": 5,
           "name": "陈",
-          "nameEn": "Chen"
+          "nameEn": "Chen",
+          "originDe": "陈 (陳) geht auf einen antiken Staats-/Ortsnamen zurück und wurde zum Klan- und Familiennamen.",
+          "originEn": "Chen goes back to an ancient state/place name and became a clan and family surname.",
+          "noteDe": "Besonders in Südchina ist Chen sehr dicht. Der MPS-Bericht nennt Chen unter den Top-5. Die Zeichenform ist einheitlich, die Stammbäume sind vielfältig.",
+          "noteEn": "Chen is especially dense in southern China. The MPS report names Chen among the top 5. The character form is uniform; the lineages are diverse."
         },
         {
           "rank": 6,
           "name": "杨",
-          "nameEn": "Yang"
+          "nameEn": "Yang",
+          "originDe": "杨 (楊) bezeichnet den Pappel-/Weidenbaum und ist ein alter Baumnamen-Familienname.",
+          "originEn": "Yang denotes the poplar/willow and is an ancient tree-based surname.",
+          "noteDe": "Baumnamen sind in China eine klassische Nachnamensschicht. Yang folgt in weit zitierten 2020er Fortsetzungen der nationalen Rangliste auf den Plätzen 6–10. Die Häufigkeit ist landesweit hoch.",
+          "noteEn": "Tree names are a classic Chinese surname layer. Yang follows in widely cited 2020 continuations of the national ranking on places 6–10. Frequency is high nationwide."
         },
         {
           "rank": 7,
           "name": "黄",
-          "nameEn": "Huang"
+          "nameEn": "Huang",
+          "originDe": "黄 (黃) bedeutet „gelb“ und ist zugleich ein alter Staaten-/Klanname.",
+          "originEn": "Huang means “yellow” and is also an ancient state/clan name.",
+          "noteDe": "Farbe und Herrschaftsname überlagern sich in der Tradition. Huang ist besonders im Süden häufig und erscheint in der nationalen Top-10-Fortsetzung. Es handelt sich um viele Linien unter einem Zeichen.",
+          "noteEn": "Colour and polity names overlap in tradition. Huang is especially common in the south and appears in the national top-10 continuation. Many lineages share one character."
         },
         {
           "rank": 8,
           "name": "赵",
-          "nameEn": "Zhao"
+          "nameEn": "Zhao",
+          "originDe": "赵 (趙) geht auf den antiken Staat Zhao und das Herrscherhaus zurück.",
+          "originEn": "Zhao goes back to the ancient state of Zhao and its ruling house.",
+          "noteDe": "Als dynastisch aufgeladener Name blieb Zhao über Jahrtausende präsent. In modernen nationalen Listen steht Zhao unter den häufigsten zehn. Die politische Frühgeschichte erklärt Prestige und Streuung.",
+          "noteEn": "As a dynastically charged name Zhao remained present for millennia. On modern national lists Zhao ranks among the most frequent ten. Early political history explains prestige and spread."
         },
         {
           "rank": 9,
           "name": "吴",
-          "nameEn": "Wu"
+          "nameEn": "Wu",
+          "originDe": "吴 (吳) bezieht sich auf den antiken Staat/die Region Wu im Unteren Yangtse.",
+          "originEn": "Wu refers to the ancient state/region of Wu on the lower Yangtze.",
+          "noteDe": "Territorialnamen wurden zu großen Klan-Nachnamen. Wu ist in Ost- und Südchina besonders häufig. Nationale Ranglisten führen Wu in den Top-10 der Fortsetzung.",
+          "noteEn": "Territorial names became major clan surnames. Wu is especially common in eastern and southern China. National rankings place Wu in the continued top 10."
         },
         {
           "rank": 10,
           "name": "周",
-          "nameEn": "Zhou"
+          "nameEn": "Zhou",
+          "originDe": "周 geht auf die Zhou-Dynastie und verwandte Orts-/Klannamen zurück.",
+          "originEn": "Zhou goes back to the Zhou dynasty and related place/clan names.",
+          "noteDe": "Dynastische Prestigenamen erzeugten breite Nachnamensadoption. Zhou erscheint in der 2020er nationalen Häufigkeitsfortsetzung unter den ersten zehn. Auch hier gilt: ein Zeichen, viele Linien.",
+          "noteEn": "Dynastic prestige names produced broad surname adoption. Zhou appears in the 2020 national frequency continuation among the first ten. Again: one character, many lineages."
         }
       ]
     },
     "powerful": [
       {
-        "name": "板桥林家等台湾望族",
-        "originDe": "商帮/绅商名称，与台北及省内市场相关。",
-        "originEn": "Merchant-bang/gentry-merchant name linked to Taipei and provincial markets.",
-        "aboutDe": "板桥林家等是台湾著名士绅富族，与台北盆地相关。 台北作为省会放大了这一商业网络的政治可见度。 会馆、码头与地方银行是其常见权力工具。",
-        "aboutEn": "The Banqiao Lin and similar houses are famed Taiwanese gentry-wealthy families linked to the Taipei basin. Taipei as provincial capital amplified the network’s political visibility. Guild halls, wharves and local banks were common tools of power.",
-        "source": "https://en.wikipedia.org/wiki/Lin_Ben_Yuan_Family",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Lin_Ben_Yuan_Family"
+        "name": "板桥林家 · Lin Ben Yuan",
+        "originDe": "Die Banqiao-Lin (Lin Ben Yuan) sind eine bekannte taiwanische Gentry-Vermögensfamilie mit Bezug zum Taipeh-Becken.",
+        "originEn": "The Banqiao Lin (Lin Ben Yuan) are a famed Taiwanese gentry-wealthy family linked to the Taipei basin.",
+        "aboutDe": "Landerschließung und Bodenrente prägten die Qing-zeitliche Elite des Taipeh-Beckens. Das Lin-Familienanwesen ist sichtbares Erbe. Sie sind ein namentliches Haus, kein anonymes Label.",
+        "aboutEn": "Reclamation-firm and land-rent wealth shaped Qing Taipei Basin elites. The Lin Family Mansion and Garden is visible heritage. They are a named notable house, not an anonymous label."
       },
       {
-        "name": "台北官商与近代实业家族",
-        "originDe": "晚清到民国的官督商办与工厂主家族。",
-        "originEn": "Late-Qing to Republican official-merchant and factory-owner families.",
-        "aboutDe": "战后政商与科技集团构成新精英层。 他们把省会变成区域资本结算地。 宅第与企业档案是主要史料痕迹。",
-        "aboutEn": "Postwar political-business and tech groups form a new elite layer. They turned the provincial capital into a regional capital-settlement place. Mansions and firm archives are the main documentary traces.",
-        "source": "https://en.wikipedia.org/wiki/Lin_Ben_Yuan_Family",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Lin_Ben_Yuan_Family"
-      },
-      {
-        "name": "会馆与同乡网络精英",
-        "originDe": "同乡会馆把移民商人组织成城市上层。",
-        "originEn": "Native-place guild halls organised migrant merchants into an urban upper tier.",
-        "aboutDe": "在台北，会馆调解贸易纠纷并集资公益。 领袖家族借此获得地方声望。 这是中国省会城市反复出现的权力形式。",
-        "aboutEn": "In Taipei, guild halls mediated trade disputes and funded public works. Leader families gained local prestige this way. This is a recurring power form in Chinese provincial capitals.",
-        "source": "https://en.wikipedia.org/wiki/Huiguan",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Huiguan"
-      },
-      {
-        "name": "当代省会企业与地产创始人层",
-        "originDe": "改革开放后省会聚集国企高管与民营企业家族。",
-        "originEn": "After reform, provincial capitals gathered SOE executives and private-firm families.",
-        "aboutDe": "台北的总部经济与城建投资造就新财富。 其结构常呈公司化，而非单一古典姓氏王朝。 仍构成今日最可见的财富精英。",
-        "aboutEn": "Taipei’s HQ economy and urban investment created new wealth. Structure is often corporate rather than one classical surname dynasty. It still forms today’s most visible wealth elite.",
-        "source": "https://en.wikipedia.org/wiki/Lin_Ben_Yuan_Family",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Lin_Ben_Yuan_Family"
-      },
-      {
-        "name": "科举—士绅传统家族",
-        "originDe": "士绅家族靠功名、土地与地方公益维持地位。",
-        "originEn": "Gentry families maintained status via degrees, land and local philanthropy.",
-        "aboutDe": "在台北周边州县，士绅是传统治理中介。 省城书院与试馆强化其文化资本。 近代工商业兴起后他们部分转型为商绅。",
-        "aboutEn": "Around Taipei’s counties, gentry were traditional governance intermediaries. Provincial academies and examination lodgings reinforced cultural capital. After modern industry rose, some transformed into merchant-gentry.",
-        "source": "https://en.wikipedia.org/wiki/Lin_Ben_Yuan_Family",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Lin_Ben_Yuan_Family"
+        "name": "辜振甫 · Koo",
+        "originDe": "Die Koo sind eine bekannte taiwanische Politik- und Unternehmerfamilie mit Aktivität in Taipeh.",
+        "originEn": "The Koo are a well-known Taiwanese political-business family active in Taipei.",
+        "aboutDe": "Konzern- und Querstraßen-Netzwerke brachten Einfluss. Taipeh ist ihre politisch-geschäftliche Bühne. Die Koo sind eine namentliche Familie.",
+        "aboutEn": "Corporate and cross-strait networks brought influence. Taipei is their political-business stage. The Koo are a named family."
       }
     ],
     "vocab": [
@@ -4389,7 +4603,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "hongkong": {
     "leadDe": "Für Hongkong liegt selten eine öffentlich belegte städtische Nachnamen-Top-10 vor. Dieser Abschnitt zeigt die landesweite 2020er Rangliste (Festland-Haushaltsregister) und nennt einflussreiche Familien/Dynastien mit dokumentiertem Stadt- oder Regionsbezug.",
@@ -4409,100 +4625,116 @@
         {
           "rank": 1,
           "name": "王",
-          "nameEn": "Wang"
+          "nameEn": "Wang",
+          "originDe": "王 bedeutet wörtlich „König“; als Familienname geht er auf alte Adelstitel und mehrfach entstandene Linien zurück.",
+          "originEn": "Wang literally means “king”; as a surname it goes back to ancient noble titles and multiple lineages.",
+          "noteDe": "Mehrere historische Gruppen nahmen den Namen Wang an, daher die enorme Häufigkeit. Der MPS-Bericht 2020 nennt Wang als häufigsten Nachnamen des Festlands. Die Schreibung ist ein Zeichen, die Linien sind aber vielfältig.",
+          "noteEn": "Several historical groups adopted the surname Wang, hence the huge frequency. The 2020 MPS report names Wang as mainland China’s most common surname. The writing is one character, but the lineages are diverse."
         },
         {
           "rank": 2,
           "name": "李",
-          "nameEn": "Li"
+          "nameEn": "Li",
+          "originDe": "李 bezeichnet den Pflaumenbaum; der Familienname ist einer der ältesten und wurde von vielen Klans angenommen.",
+          "originEn": "Li denotes the plum tree; the surname is among the oldest and was adopted by many clans.",
+          "noteDe": "Kaiserliche und lokale Vergaben verstärkten die Verbreitung über Dynastien hinweg. 2020 zählt Li zu den fünf häufigsten Festlandsnamen. Li ist nicht eine einzige Blutlinie, sondern ein Sammelname vieler Stämme.",
+          "noteEn": "Imperial and local grants boosted its spread across dynasties. In 2020 Li ranks among the five most common mainland surnames. Li is not one single bloodline but a collective name of many clans."
         },
         {
           "rank": 3,
           "name": "张",
-          "nameEn": "Zhang"
+          "nameEn": "Zhang",
+          "originDe": "张 (張) hängt etymologisch mit „spannen/ausbreiten“ zusammen und wird traditionell mit Bogenhandwerk und frühen Klannamen verknüpft.",
+          "originEn": "Zhang is etymologically linked to “stretch/draw” and is traditionally tied to bow-craft and early clan names.",
+          "noteDe": "Der Name ist seit der Antike weit gestreut und heute einer der häufigsten. Der MPS-Bericht führt Zhang in den Top-5. Regionale Aussprache variiert, das Schriftzeichen bleibt gleich.",
+          "noteEn": "The name has been widely spread since antiquity and is among the most common today. The MPS report places Zhang in the top 5. Regional pronunciation varies; the character stays the same."
         },
         {
           "rank": 4,
           "name": "刘",
-          "nameEn": "Liu"
+          "nameEn": "Liu",
+          "originDe": "刘 (劉) ist ein alter Familienname; volksetymologische und historische Erklärungen verbinden ihn mit frühen Herrscherhäusern und Ortsnamen.",
+          "originEn": "Liu is an ancient surname; folk and historical explanations link it to early ruling houses and place names.",
+          "noteDe": "Als Han-kaiserlicher Name gewann Liu enorm an Prestige und Häufigkeit. 2020 gehört Liu zu den fünf häufigsten Festlandsnamen. Mehrere Ursprungsstränge werden in der Tradition genannt.",
+          "noteEn": "As a Han imperial name Liu gained enormous prestige and frequency. In 2020 Liu ranks among the five most common mainland surnames. Tradition records several origin strands."
         },
         {
           "rank": 5,
           "name": "陈",
-          "nameEn": "Chen"
+          "nameEn": "Chen",
+          "originDe": "陈 (陳) geht auf einen antiken Staats-/Ortsnamen zurück und wurde zum Klan- und Familiennamen.",
+          "originEn": "Chen goes back to an ancient state/place name and became a clan and family surname.",
+          "noteDe": "Besonders in Südchina ist Chen sehr dicht. Der MPS-Bericht nennt Chen unter den Top-5. Die Zeichenform ist einheitlich, die Stammbäume sind vielfältig.",
+          "noteEn": "Chen is especially dense in southern China. The MPS report names Chen among the top 5. The character form is uniform; the lineages are diverse."
         },
         {
           "rank": 6,
           "name": "杨",
-          "nameEn": "Yang"
+          "nameEn": "Yang",
+          "originDe": "杨 (楊) bezeichnet den Pappel-/Weidenbaum und ist ein alter Baumnamen-Familienname.",
+          "originEn": "Yang denotes the poplar/willow and is an ancient tree-based surname.",
+          "noteDe": "Baumnamen sind in China eine klassische Nachnamensschicht. Yang folgt in weit zitierten 2020er Fortsetzungen der nationalen Rangliste auf den Plätzen 6–10. Die Häufigkeit ist landesweit hoch.",
+          "noteEn": "Tree names are a classic Chinese surname layer. Yang follows in widely cited 2020 continuations of the national ranking on places 6–10. Frequency is high nationwide."
         },
         {
           "rank": 7,
           "name": "黄",
-          "nameEn": "Huang"
+          "nameEn": "Huang",
+          "originDe": "黄 (黃) bedeutet „gelb“ und ist zugleich ein alter Staaten-/Klanname.",
+          "originEn": "Huang means “yellow” and is also an ancient state/clan name.",
+          "noteDe": "Farbe und Herrschaftsname überlagern sich in der Tradition. Huang ist besonders im Süden häufig und erscheint in der nationalen Top-10-Fortsetzung. Es handelt sich um viele Linien unter einem Zeichen.",
+          "noteEn": "Colour and polity names overlap in tradition. Huang is especially common in the south and appears in the national top-10 continuation. Many lineages share one character."
         },
         {
           "rank": 8,
           "name": "赵",
-          "nameEn": "Zhao"
+          "nameEn": "Zhao",
+          "originDe": "赵 (趙) geht auf den antiken Staat Zhao und das Herrscherhaus zurück.",
+          "originEn": "Zhao goes back to the ancient state of Zhao and its ruling house.",
+          "noteDe": "Als dynastisch aufgeladener Name blieb Zhao über Jahrtausende präsent. In modernen nationalen Listen steht Zhao unter den häufigsten zehn. Die politische Frühgeschichte erklärt Prestige und Streuung.",
+          "noteEn": "As a dynastically charged name Zhao remained present for millennia. On modern national lists Zhao ranks among the most frequent ten. Early political history explains prestige and spread."
         },
         {
           "rank": 9,
           "name": "吴",
-          "nameEn": "Wu"
+          "nameEn": "Wu",
+          "originDe": "吴 (吳) bezieht sich auf den antiken Staat/die Region Wu im Unteren Yangtse.",
+          "originEn": "Wu refers to the ancient state/region of Wu on the lower Yangtze.",
+          "noteDe": "Territorialnamen wurden zu großen Klan-Nachnamen. Wu ist in Ost- und Südchina besonders häufig. Nationale Ranglisten führen Wu in den Top-10 der Fortsetzung.",
+          "noteEn": "Territorial names became major clan surnames. Wu is especially common in eastern and southern China. National rankings place Wu in the continued top 10."
         },
         {
           "rank": 10,
           "name": "周",
-          "nameEn": "Zhou"
+          "nameEn": "Zhou",
+          "originDe": "周 geht auf die Zhou-Dynastie und verwandte Orts-/Klannamen zurück.",
+          "originEn": "Zhou goes back to the Zhou dynasty and related place/clan names.",
+          "noteDe": "Dynastische Prestigenamen erzeugten breite Nachnamensadoption. Zhou erscheint in der 2020er nationalen Häufigkeitsfortsetzung unter den ersten zehn. Auch hier gilt: ein Zeichen, viele Linien.",
+          "noteEn": "Dynastic prestige names produced broad surname adoption. Zhou appears in the 2020 national frequency continuation among the first ten. Again: one character, many lineages."
         }
       ]
     },
     "powerful": [
       {
-        "name": "怡和/太古等大行与华人富族",
-        "originDe": "商帮/绅商名称，与香港及省内市场相关。",
-        "originEn": "Merchant-bang/gentry-merchant name linked to Hong Kong and provincial markets.",
-        "aboutDe": "香港财富由洋行大班与华人实业家族共同塑造。 香港作为省会放大了这一商业网络的政治可见度。 会馆、码头与地方银行是其常见权力工具。",
-        "aboutEn": "Hong Kong wealth was shaped jointly by hong taipans and Chinese industrial families. Hong Kong as provincial capital amplified the network’s political visibility. Guild halls, wharves and local banks were common tools of power.",
-        "source": "https://en.wikipedia.org/wiki/Jardine_Matheson",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Jardine_Matheson"
+        "name": "怡和 · Jardine",
+        "originDe": "Jardine-Matheson-Taipan-Familien waren Gründungs-Hong-Giganten Hongkongs.",
+        "originEn": "Jardine Matheson taipan families were Hong Kong founding hong giants.",
+        "aboutDe": "Opium, Handel und Immobilien prägten frühen Reichtum. Die Handelsgeografie der Insel trägt noch Spuren. Jardine ist namentliche Hong-Macht.",
+        "aboutEn": "Opium, trade and property shaped early wealth. Hong Kong Island’s commercial geography still bears traces. Jardine is named hong power."
       },
       {
-        "name": "香港官商与近代实业家族",
-        "originDe": "晚清到民国的官督商办与工厂主家族。",
-        "originEn": "Late-Qing to Republican official-merchant and factory-owner families.",
-        "aboutDe": "地产与贸易是持续的权力基础。 他们把省会变成区域资本结算地。 宅第与企业档案是主要史料痕迹。",
-        "aboutEn": "Property and trade are lasting power bases. They turned the provincial capital into a regional capital-settlement place. Mansions and firm archives are the main documentary traces.",
-        "source": "https://en.wikipedia.org/wiki/Jardine_Matheson",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Jardine_Matheson"
+        "name": "李嘉诚 · Li Ka-shing",
+        "originDe": "Die Familie Li Ka-shing ist ein Kernhaus zeitgenössischen Immobilien- und CK-Hutchison-Reichtums in Hongkong.",
+        "originEn": "The Li Ka-shing family is a core contemporary Hong Kong property and CK Hutchison wealthy house.",
+        "aboutDe": "Immobilien und Hafengeschäfte brachten enormen Reichtum. Philanthropie und Konzernkontrolle zählen beide. Die Li sind ein namentliches Exemplar chinesischer Vermögensfamilien.",
+        "aboutEn": "Property and port trades brought vast wealth. Philanthropy and corporate control both matter. The Li are a named Chinese wealthy-family exemplar."
       },
       {
-        "name": "会馆与同乡网络精英",
-        "originDe": "同乡会馆把移民商人组织成城市上层。",
-        "originEn": "Native-place guild halls organised migrant merchants into an urban upper tier.",
-        "aboutDe": "在香港，会馆调解贸易纠纷并集资公益。 领袖家族借此获得地方声望。 这是中国省会城市反复出现的权力形式。",
-        "aboutEn": "In Hong Kong, guild halls mediated trade disputes and funded public works. Leader families gained local prestige this way. This is a recurring power form in Chinese provincial capitals.",
-        "source": "https://en.wikipedia.org/wiki/Huiguan",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Huiguan"
-      },
-      {
-        "name": "当代省会企业与地产创始人层",
-        "originDe": "改革开放后省会聚集国企高管与民营企业家族。",
-        "originEn": "After reform, provincial capitals gathered SOE executives and private-firm families.",
-        "aboutDe": "香港的总部经济与城建投资造就新财富。 其结构常呈公司化，而非单一古典姓氏王朝。 仍构成今日最可见的财富精英。",
-        "aboutEn": "Hong Kong’s HQ economy and urban investment created new wealth. Structure is often corporate rather than one classical surname dynasty. It still forms today’s most visible wealth elite.",
-        "source": "https://en.wikipedia.org/wiki/Jardine_Matheson",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Jardine_Matheson"
-      },
-      {
-        "name": "科举—士绅传统家族",
-        "originDe": "士绅家族靠功名、土地与地方公益维持地位。",
-        "originEn": "Gentry families maintained status via degrees, land and local philanthropy.",
-        "aboutDe": "在香港周边州县，士绅是传统治理中介。 省城书院与试馆强化其文化资本。 近代工商业兴起后他们部分转型为商绅。",
-        "aboutEn": "Around Hong Kong’s counties, gentry were traditional governance intermediaries. Provincial academies and examination lodgings reinforced cultural capital. After modern industry rose, some transformed into merchant-gentry.",
-        "source": "https://en.wikipedia.org/wiki/Jardine_Matheson",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Jardine_Matheson"
+        "name": "包玉刚 · Yue-Kong Pao",
+        "originDe": "Yue-Kong Pao begründete ein Hongkonger Reederei-Vermögen.",
+        "originEn": "Yue-Kong Pao founded a Hong Kong shipping family fortune.",
+        "aboutDe": "Eine Weltklasse-Flotte machte ihn zu einem der „Schiffskönige“. Familienkapital bindet an Hongkongs Hafen. Namentliche Reedereifamilien ersetzen vage „Hongs und chinesische Vermögen“.",
+        "aboutEn": "A world-class fleet made him one of the “shipping kings”. Family capital binds to Hong Kong’s port. Named shipping families replace vague “hongs and Chinese wealth”."
       }
     ],
     "vocab": [
@@ -4522,7 +4754,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "macau": {
     "leadDe": "Für Macau liegt selten eine öffentlich belegte städtische Nachnamen-Top-10 vor. Dieser Abschnitt zeigt die landesweite 2020er Rangliste (Festland-Haushaltsregister) und nennt einflussreiche Familien/Dynastien mit dokumentiertem Stadt- oder Regionsbezug.",
@@ -4542,100 +4776,102 @@
         {
           "rank": 1,
           "name": "王",
-          "nameEn": "Wang"
+          "nameEn": "Wang",
+          "originDe": "王 bedeutet wörtlich „König“; als Familienname geht er auf alte Adelstitel und mehrfach entstandene Linien zurück.",
+          "originEn": "Wang literally means “king”; as a surname it goes back to ancient noble titles and multiple lineages.",
+          "noteDe": "Mehrere historische Gruppen nahmen den Namen Wang an, daher die enorme Häufigkeit. Der MPS-Bericht 2020 nennt Wang als häufigsten Nachnamen des Festlands. Die Schreibung ist ein Zeichen, die Linien sind aber vielfältig.",
+          "noteEn": "Several historical groups adopted the surname Wang, hence the huge frequency. The 2020 MPS report names Wang as mainland China’s most common surname. The writing is one character, but the lineages are diverse."
         },
         {
           "rank": 2,
           "name": "李",
-          "nameEn": "Li"
+          "nameEn": "Li",
+          "originDe": "李 bezeichnet den Pflaumenbaum; der Familienname ist einer der ältesten und wurde von vielen Klans angenommen.",
+          "originEn": "Li denotes the plum tree; the surname is among the oldest and was adopted by many clans.",
+          "noteDe": "Kaiserliche und lokale Vergaben verstärkten die Verbreitung über Dynastien hinweg. 2020 zählt Li zu den fünf häufigsten Festlandsnamen. Li ist nicht eine einzige Blutlinie, sondern ein Sammelname vieler Stämme.",
+          "noteEn": "Imperial and local grants boosted its spread across dynasties. In 2020 Li ranks among the five most common mainland surnames. Li is not one single bloodline but a collective name of many clans."
         },
         {
           "rank": 3,
           "name": "张",
-          "nameEn": "Zhang"
+          "nameEn": "Zhang",
+          "originDe": "张 (張) hängt etymologisch mit „spannen/ausbreiten“ zusammen und wird traditionell mit Bogenhandwerk und frühen Klannamen verknüpft.",
+          "originEn": "Zhang is etymologically linked to “stretch/draw” and is traditionally tied to bow-craft and early clan names.",
+          "noteDe": "Der Name ist seit der Antike weit gestreut und heute einer der häufigsten. Der MPS-Bericht führt Zhang in den Top-5. Regionale Aussprache variiert, das Schriftzeichen bleibt gleich.",
+          "noteEn": "The name has been widely spread since antiquity and is among the most common today. The MPS report places Zhang in the top 5. Regional pronunciation varies; the character stays the same."
         },
         {
           "rank": 4,
           "name": "刘",
-          "nameEn": "Liu"
+          "nameEn": "Liu",
+          "originDe": "刘 (劉) ist ein alter Familienname; volksetymologische und historische Erklärungen verbinden ihn mit frühen Herrscherhäusern und Ortsnamen.",
+          "originEn": "Liu is an ancient surname; folk and historical explanations link it to early ruling houses and place names.",
+          "noteDe": "Als Han-kaiserlicher Name gewann Liu enorm an Prestige und Häufigkeit. 2020 gehört Liu zu den fünf häufigsten Festlandsnamen. Mehrere Ursprungsstränge werden in der Tradition genannt.",
+          "noteEn": "As a Han imperial name Liu gained enormous prestige and frequency. In 2020 Liu ranks among the five most common mainland surnames. Tradition records several origin strands."
         },
         {
           "rank": 5,
           "name": "陈",
-          "nameEn": "Chen"
+          "nameEn": "Chen",
+          "originDe": "陈 (陳) geht auf einen antiken Staats-/Ortsnamen zurück und wurde zum Klan- und Familiennamen.",
+          "originEn": "Chen goes back to an ancient state/place name and became a clan and family surname.",
+          "noteDe": "Besonders in Südchina ist Chen sehr dicht. Der MPS-Bericht nennt Chen unter den Top-5. Die Zeichenform ist einheitlich, die Stammbäume sind vielfältig.",
+          "noteEn": "Chen is especially dense in southern China. The MPS report names Chen among the top 5. The character form is uniform; the lineages are diverse."
         },
         {
           "rank": 6,
           "name": "杨",
-          "nameEn": "Yang"
+          "nameEn": "Yang",
+          "originDe": "杨 (楊) bezeichnet den Pappel-/Weidenbaum und ist ein alter Baumnamen-Familienname.",
+          "originEn": "Yang denotes the poplar/willow and is an ancient tree-based surname.",
+          "noteDe": "Baumnamen sind in China eine klassische Nachnamensschicht. Yang folgt in weit zitierten 2020er Fortsetzungen der nationalen Rangliste auf den Plätzen 6–10. Die Häufigkeit ist landesweit hoch.",
+          "noteEn": "Tree names are a classic Chinese surname layer. Yang follows in widely cited 2020 continuations of the national ranking on places 6–10. Frequency is high nationwide."
         },
         {
           "rank": 7,
           "name": "黄",
-          "nameEn": "Huang"
+          "nameEn": "Huang",
+          "originDe": "黄 (黃) bedeutet „gelb“ und ist zugleich ein alter Staaten-/Klanname.",
+          "originEn": "Huang means “yellow” and is also an ancient state/clan name.",
+          "noteDe": "Farbe und Herrschaftsname überlagern sich in der Tradition. Huang ist besonders im Süden häufig und erscheint in der nationalen Top-10-Fortsetzung. Es handelt sich um viele Linien unter einem Zeichen.",
+          "noteEn": "Colour and polity names overlap in tradition. Huang is especially common in the south and appears in the national top-10 continuation. Many lineages share one character."
         },
         {
           "rank": 8,
           "name": "赵",
-          "nameEn": "Zhao"
+          "nameEn": "Zhao",
+          "originDe": "赵 (趙) geht auf den antiken Staat Zhao und das Herrscherhaus zurück.",
+          "originEn": "Zhao goes back to the ancient state of Zhao and its ruling house.",
+          "noteDe": "Als dynastisch aufgeladener Name blieb Zhao über Jahrtausende präsent. In modernen nationalen Listen steht Zhao unter den häufigsten zehn. Die politische Frühgeschichte erklärt Prestige und Streuung.",
+          "noteEn": "As a dynastically charged name Zhao remained present for millennia. On modern national lists Zhao ranks among the most frequent ten. Early political history explains prestige and spread."
         },
         {
           "rank": 9,
           "name": "吴",
-          "nameEn": "Wu"
+          "nameEn": "Wu",
+          "originDe": "吴 (吳) bezieht sich auf den antiken Staat/die Region Wu im Unteren Yangtse.",
+          "originEn": "Wu refers to the ancient state/region of Wu on the lower Yangtze.",
+          "noteDe": "Territorialnamen wurden zu großen Klan-Nachnamen. Wu ist in Ost- und Südchina besonders häufig. Nationale Ranglisten führen Wu in den Top-10 der Fortsetzung.",
+          "noteEn": "Territorial names became major clan surnames. Wu is especially common in eastern and southern China. National rankings place Wu in the continued top 10."
         },
         {
           "rank": 10,
           "name": "周",
-          "nameEn": "Zhou"
+          "nameEn": "Zhou",
+          "originDe": "周 geht auf die Zhou-Dynastie und verwandte Orts-/Klannamen zurück.",
+          "originEn": "Zhou goes back to the Zhou dynasty and related place/clan names.",
+          "noteDe": "Dynastische Prestigenamen erzeugten breite Nachnamensadoption. Zhou erscheint in der 2020er nationalen Häufigkeitsfortsetzung unter den ersten zehn. Auch hier gilt: ein Zeichen, viele Linien.",
+          "noteEn": "Dynastic prestige names produced broad surname adoption. Zhou appears in the 2020 national frequency continuation among the first ten. Again: one character, many lineages."
         }
       ]
     },
     "powerful": [
       {
-        "name": "土生葡人世家与博彩实业家族",
-        "originDe": "商帮/绅商名称，与澳门及省内市场相关。",
-        "originEn": "Merchant-bang/gentry-merchant name linked to Macau and provincial markets.",
-        "aboutDe": "澳门精英包括土生葡人世家与博彩特许家族/公司控制人。 澳门作为省会放大了这一商业网络的政治可见度。 会馆、码头与地方银行是其常见权力工具。",
-        "aboutEn": "Macau elites include Macanese houses and gaming-concession families/controllers. Macau as provincial capital amplified the network’s political visibility. Guild halls, wharves and local banks were common tools of power.",
-        "source": "https://en.wikipedia.org/wiki/History_of_Macau",
-        "sourceLabel": "https://en.wikipedia.org/wiki/History_of_Macau"
-      },
-      {
-        "name": "澳门官商与近代实业家族",
-        "originDe": "晚清到民国的官督商办与工厂主家族。",
-        "originEn": "Late-Qing to Republican official-merchant and factory-owner families.",
-        "aboutDe": "口岸贸易传统过渡到博彩旅游资本。 他们把省会变成区域资本结算地。 宅第与企业档案是主要史料痕迹。",
-        "aboutEn": "Port-trade traditions transitioned into gaming-tourism capital. They turned the provincial capital into a regional capital-settlement place. Mansions and firm archives are the main documentary traces.",
-        "source": "https://en.wikipedia.org/wiki/History_of_Macau",
-        "sourceLabel": "https://en.wikipedia.org/wiki/History_of_Macau"
-      },
-      {
-        "name": "会馆与同乡网络精英",
-        "originDe": "同乡会馆把移民商人组织成城市上层。",
-        "originEn": "Native-place guild halls organised migrant merchants into an urban upper tier.",
-        "aboutDe": "在澳门，会馆调解贸易纠纷并集资公益。 领袖家族借此获得地方声望。 这是中国省会城市反复出现的权力形式。",
-        "aboutEn": "In Macau, guild halls mediated trade disputes and funded public works. Leader families gained local prestige this way. This is a recurring power form in Chinese provincial capitals.",
-        "source": "https://en.wikipedia.org/wiki/Huiguan",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Huiguan"
-      },
-      {
-        "name": "当代省会企业与地产创始人层",
-        "originDe": "改革开放后省会聚集国企高管与民营企业家族。",
-        "originEn": "After reform, provincial capitals gathered SOE executives and private-firm families.",
-        "aboutDe": "澳门的总部经济与城建投资造就新财富。 其结构常呈公司化，而非单一古典姓氏王朝。 仍构成今日最可见的财富精英。",
-        "aboutEn": "Macau’s HQ economy and urban investment created new wealth. Structure is often corporate rather than one classical surname dynasty. It still forms today’s most visible wealth elite.",
-        "source": "https://en.wikipedia.org/wiki/History_of_Macau",
-        "sourceLabel": "https://en.wikipedia.org/wiki/History_of_Macau"
-      },
-      {
-        "name": "科举—士绅传统家族",
-        "originDe": "士绅家族靠功名、土地与地方公益维持地位。",
-        "originEn": "Gentry families maintained status via degrees, land and local philanthropy.",
-        "aboutDe": "在澳门周边州县，士绅是传统治理中介。 省城书院与试馆强化其文化资本。 近代工商业兴起后他们部分转型为商绅。",
-        "aboutEn": "Around Macau’s counties, gentry were traditional governance intermediaries. Provincial academies and examination lodgings reinforced cultural capital. After modern industry rose, some transformed into merchant-gentry.",
-        "source": "https://en.wikipedia.org/wiki/History_of_Macau",
-        "sourceLabel": "https://en.wikipedia.org/wiki/History_of_Macau"
+        "name": "何鸿燊 · Stanley Ho",
+        "originDe": "Die Familie Stanley Ho war zentral für Macaos Glücksspiel-Konzessionen.",
+        "originEn": "The Stanley Ho family was central to Macau’s gaming concessions.",
+        "aboutDe": "Das Glücksspielmonopol brachte enormen Reichtum und politische Bindungen. Macaos Stadtwirtschaft hing an den Ho. Das ist eine namentliche Familie, kein Label „Macanese/Gaming-Gruppe“.",
+        "aboutEn": "Gaming monopoly brought huge wealth and political ties. Macau’s urban economy bound to the Ho. This is a named family, not a “Macanese/gaming group” label."
       }
     ],
     "vocab": [
@@ -4655,7 +4891,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   }
 };
 })();

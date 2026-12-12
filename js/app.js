@@ -808,6 +808,7 @@
 
 
 
+  
   function renderFamilyNames(cid) {
     var fam = FAMILY[cid];
     if (!fam) {
@@ -838,20 +839,24 @@
           return { de: (n.rank != null ? n.rank + '. ' : '') + n.name, en: (n.rank != null ? n.rank + '. ' : '') + (n.nameEn || n.name), value: n.count, color: '#0f766e' };
         });
         html += barChart(chartItems, { unit: pop.countUnit || '', aria: pop.chartAria || 'Most common surnames' });
-      } else {
-        html += '<ol class="family-rank-list">';
-        for (var i = 0; i < names.length; i++) {
-          var n = names[i];
-          html += '<li><strong>' + esc(n.name) + '</strong>' +
-            (n.nameEn && n.nameEn !== n.name ? ' <span class="en">(' + esc(n.nameEn) + ')</span>' : '') +
-            (n.noteDe || n.noteEn ? '<div class="family-name-note">' +
-              (n.noteDe ? speakableBlock('span', 'life-p', 'de', n.noteDe) : '') +
-              (n.noteEn ? speakableBlock('span', 'life-p life-p-en', 'en', n.noteEn) : '') +
-              '</div>' : '') +
-            '</li>';
-        }
-        html += '</ol>';
       }
+      html += '<ol class="family-rank-list family-popular-notes">';
+      for (var i = 0; i < names.length; i++) {
+        var n = names[i];
+        html += '<li class="family-popular-item"><strong>' + esc((n.rank != null ? n.rank + '. ' : '') + n.name) + '</strong>' +
+          (n.nameEn && n.nameEn !== n.name ? ' <span class="en">(' + esc(n.nameEn) + ')</span>' : '') +
+          '<div class="family-name-note">';
+        if (n.originDe || n.originEn) {
+          html += '<div class="family-origin">' +
+            (n.originDe ? speakableBlock('p', 'life-p', 'de', n.originDe) : '') +
+            (n.originEn ? speakableBlock('p', 'life-p life-p-en', 'en', n.originEn) : '') +
+            '</div>';
+        }
+        if (n.noteDe) html += speakableBlock('p', 'life-p', 'de', n.noteDe);
+        if (n.noteEn) html += speakableBlock('p', 'life-p life-p-en', 'en', n.noteEn);
+        html += '</div></li>';
+      }
+      html += '</ol>';
       html += lifeSource({
         name: pop.srcName,
         year: pop.year,
@@ -883,9 +888,9 @@
           '</article>';
       }
       html += '</div>';
-      if (powerful.length < 5 && (fam.powerfulNoteDe || fam.powerfulNoteEn)) {
-        html += speakableBlock('p', 'life-p', 'de', fam.powerfulNoteDe || '') +
-          speakableBlock('p', 'life-p life-p-en', 'en', fam.powerfulNoteEn || '');
+      if (powerful.length < 5) {
+        html += speakableBlock('p', 'life-p', 'de', fam.powerfulNoteDe || ('Nur ' + powerful.length + ' besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.')) +
+          speakableBlock('p', 'life-p life-p-en', 'en', fam.powerfulNoteEn || ('Only ' + powerful.length + ' especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels.'));
       }
     }
 
@@ -893,7 +898,7 @@
     return html;
   }
 
-  function clearFamousBand() {
+function clearFamousBand() {
     if (!famousBand) return;
     famousBand.hidden = true;
     famousBand.innerHTML = '';

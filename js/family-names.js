@@ -20,52 +20,92 @@
         {
           "rank": 1,
           "name": "Müller",
-          "count": 256003
+          "count": 256003,
+          "originDe": "Müller ist ein Berufsname vom Müller, der Getreide mahlt; mittelhochdeutsch mülnære / müller.",
+          "originEn": "Müller is an occupational name from the miller who grinds grain; Middle High German mülnære / müller.",
+          "noteDe": "Weil jedes Dorf eine Mühle brauchte, entstand der Name unabhängig an vielen Orten. Er ist deshalb der häufigste deutsche Familienname in den DFD-Telefoneinträgen. Verwandte Formen sind Mueller und Miller in Auswanderungsländern.",
+          "noteEn": "Because every village needed a mill, the name arose independently in many places. It is therefore the most common German surname in the DFD telephone-entry ranking. Related forms include Mueller and Miller in emigration countries."
         },
         {
           "rank": 2,
           "name": "Schmidt",
-          "count": 190584
+          "count": 190584,
+          "originDe": "Schmidt kommt vom Schmied (mittelhochdeutsch smit) und bezeichnet den Metallhandwerker.",
+          "originEn": "Schmidt comes from the smith (Middle High German smit) and names the metal craftsman.",
+          "noteDe": "Schmiede waren in Siedlungen unverzichtbar, daher verbreitete sich der Name flächendeckend. Schreibvarianten wie Schmitt, Schmid und Schmitz sind regional üblich. In den DFD-Daten steht Schmidt knapp hinter Müller.",
+          "noteEn": "Smiths were essential in settlements, so the name spread widely. Spellings such as Schmitt, Schmid and Schmitz are regional variants. In the DFD data Schmidt ranks just behind Müller."
         },
         {
           "rank": 3,
           "name": "Schneider",
-          "count": 115749
+          "count": 115749,
+          "originDe": "Schneider ist ein Berufsname vom Zuschneider/Schneidermeister (mittelhochdeutsch snīdære).",
+          "originEn": "Schneider is an occupational name from the cutter/tailor (Middle High German snīdære).",
+          "noteDe": "Das Schneidereihandwerk war in Städten und Märkten verbreitet, was die Häufigkeit erklärt. Der Name blieb in deutschsprachigen Gebieten stabil. Verwandt ist das englische Taylor als Berufsäquivalent, aber Schneider ist die deutsche Form.",
+          "noteEn": "Tailoring was common in towns and markets, which explains the frequency. The name stayed stable in German-speaking areas. English Taylor is an occupational equivalent, but Schneider is the German form."
         },
         {
           "rank": 4,
           "name": "Fischer",
-          "count": 97658
+          "count": 97658,
+          "originDe": "Fischer bezeichnet den Beruf des Fischers bzw. Fischhändlers.",
+          "originEn": "Fischer denotes the occupation of fisherman or fishmonger.",
+          "noteDe": "An Flüssen, Seen und Küsten entstand der Name besonders oft. Er gehört zu den klassischen deutschen Berufsnamen. Die Häufigkeit spiegelt die Bedeutung der Fischerei in der Alltagswirtschaft wider.",
+          "noteEn": "Along rivers, lakes and coasts the name arose especially often. It belongs to the classic German occupational surnames. Its frequency reflects fishing’s role in everyday economies."
         },
         {
           "rank": 5,
           "name": "Weber",
-          "count": 86061
+          "count": 86061,
+          "originDe": "Weber ist der Berufsname des Tuchwebenden (mittelhochdeutsch wëber).",
+          "originEn": "Weber is the occupational name of the cloth weaver (Middle High German wëber).",
+          "noteDe": "Textilhandwerk war vor der Industrialisierung weit verbreitet. Deshalb erscheint Weber in ganz Deutschland häufig. Verwandte Formen gibt es in Nachbarsprachen (z. B. Weaver).",
+          "noteEn": "Textile crafts were widespread before industrialisation. That is why Weber is common across Germany. Related forms exist in neighbouring languages (e.g. Weaver)."
         },
         {
           "rank": 6,
           "name": "Meyer",
-          "count": 83586
+          "count": 83586,
+          "originDe": "Meyer (auch Meier, Maier, Mayer) geht auf den Meier zurück: Verwalter eines Hofes oder Pächter.",
+          "originEn": "Meyer (also Meier, Maier, Mayer) goes back to the Meier: farm steward or tenant.",
+          "noteDe": "Der Titel war in der Agrargesellschaft häufig, daher viele unabhängige Namensentstehungen. Die Schreibweisen schwanken stark nach Region. In Norddeutschland ist Meyer besonders geläufig.",
+          "noteEn": "The title was common in agrarian society, so the name arose independently many times. Spellings vary strongly by region. In northern Germany Meyer is especially familiar."
         },
         {
           "rank": 7,
           "name": "Wagner",
-          "count": 79732
+          "count": 79732,
+          "originDe": "Wagner ist der Berufsname des Wagenbauers oder Fuhrunternehmers.",
+          "originEn": "Wagner is the occupational name of the cartwright or wagoner.",
+          "noteDe": "Transport und Handwerk mit Wagen machten den Namen alltäglich. Er ist im Süden und Westen Deutschlands besonders präsent. Die Berufswurzel bleibt in der modernen Form erkennbar.",
+          "noteEn": "Transport and cart crafts made the name everyday. It is especially present in southern and western Germany. The occupational root remains visible in the modern form."
         },
         {
           "rank": 8,
           "name": "Becker",
-          "count": 74009
+          "count": 74009,
+          "originDe": "Becker kommt vom Bäcker (mittelhochdeutsch becker).",
+          "originEn": "Becker comes from the baker (Middle High German becker).",
+          "noteDe": "Bäckereien gehörten zur Grundversorgung jeder Siedlung. Deshalb ist Becker ein flächendeckender Berufsname. Varianten wie Bäcker und Beck kommen regional vor.",
+          "noteEn": "Bakeries were part of every settlement’s basic supply. That makes Becker a nationwide occupational surname. Variants such as Bäcker and Beck occur regionally."
         },
         {
           "rank": 9,
           "name": "Schulz",
-          "count": 73736
+          "count": 73736,
+          "originDe": "Schulz / Schulze bezeichnete den Dorfschulzen, also den Ortsvorsteher oder Schultheiß.",
+          "originEn": "Schulz / Schulze named the village headman (Schultheiß).",
+          "noteDe": "Das Amt existierte in vielen Dörfern, daher hohe Häufigkeit. Besonders im Osten und Norden Deutschlands ist Schulz verbreitet. Es ist eher ein Amts- als ein Handwerksname.",
+          "noteEn": "The office existed in many villages, hence the high frequency. Schulz is especially common in eastern and northern Germany. It is more an office-name than a craft-name."
         },
         {
           "rank": 10,
           "name": "Hoffmann",
-          "count": 71440
+          "count": 71440,
+          "originDe": "Hoffmann bedeutet etwa „Mann vom Hof“: Hofbewohner, Verwalter oder Bauer auf einem Hof.",
+          "originEn": "Hoffmann means roughly “man of the farm/court”: farm resident, steward or farmer.",
+          "noteDe": "Hof als Wohn- und Wirtschaftseinheit erzeugte den Namen an vielen Orten. Schreibweisen wie Hofmann sind üblich. Er zählt zu den zehn häufigsten deutschen Familiennamen in der DFD-Liste.",
+          "noteEn": "The farmstead as living and economic unit produced the name in many places. Spellings such as Hofmann are common. It ranks among the ten most frequent German surnames in the DFD list."
         }
       ]
     },
@@ -87,15 +127,6 @@
         "aboutEn": "From Berlin the Quandts built stakes in battery, auto and industrial firms. Through BMW and earlier AFA/Varta ties they became one of Germany’s wealthiest dynasties. Berlin long remained a seat and network hub for the family.",
         "source": "https://de.wikipedia.org/wiki/Quandt_(Familie)",
         "sourceLabel": "https://de.wikipedia.org/wiki/Quandt_(Familie)"
-      },
-      {
-        "name": "Springer / Holtzbrinck-Umfeld (Axel Springer)",
-        "originDe": "Springer ist ein Berufs- oder Herkunftsname; Axel Springer begründete den Berliner Medienkonzern.",
-        "originEn": "Springer is an occupational or habitational name; Axel Springer founded the Berlin media group.",
-        "aboutDe": "Axel Springer machte Berlin nach 1945 zu einem Zentrum der deutschen Presselandschaft. Der Konzernsitz an der Kochstraße/Axel-Springer-Straße steht für Verlagsmacht und öffentliche Debatte. Die Eigentümerfamilie prägte Jahrzehnte lang Meinung und Boulevard.",
-        "aboutEn": "After 1945 Axel Springer made Berlin a hub of the German press. The headquarters on Kochstraße/Axel-Springer-Straße stand for publishing power and public debate. The owning family shaped opinion and tabloid culture for decades.",
-        "source": "https://de.wikipedia.org/wiki/Axel_Springer_SE",
-        "sourceLabel": "https://de.wikipedia.org/wiki/Axel_Springer_SE"
       },
       {
         "name": "Borsig",
@@ -133,7 +164,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "hamburg": {
     "leadDe": "In Hamburg — wie in ganz Deutschland — dominieren in belegten bundesweiten Listen berufsständische Namen wie Müller oder Schmidt. Eine amtliche Top-10 nur für diese Stadt liegt hier nicht vor; gezeigt wird die nationale Häufigkeit, ergänzt um einflussreiche Familien mit klarem Stadtbezug.",
@@ -153,52 +186,92 @@
         {
           "rank": 1,
           "name": "Müller",
-          "count": 256003
+          "count": 256003,
+          "originDe": "Müller ist ein Berufsname vom Müller, der Getreide mahlt; mittelhochdeutsch mülnære / müller.",
+          "originEn": "Müller is an occupational name from the miller who grinds grain; Middle High German mülnære / müller.",
+          "noteDe": "Weil jedes Dorf eine Mühle brauchte, entstand der Name unabhängig an vielen Orten. Er ist deshalb der häufigste deutsche Familienname in den DFD-Telefoneinträgen. Verwandte Formen sind Mueller und Miller in Auswanderungsländern.",
+          "noteEn": "Because every village needed a mill, the name arose independently in many places. It is therefore the most common German surname in the DFD telephone-entry ranking. Related forms include Mueller and Miller in emigration countries."
         },
         {
           "rank": 2,
           "name": "Schmidt",
-          "count": 190584
+          "count": 190584,
+          "originDe": "Schmidt kommt vom Schmied (mittelhochdeutsch smit) und bezeichnet den Metallhandwerker.",
+          "originEn": "Schmidt comes from the smith (Middle High German smit) and names the metal craftsman.",
+          "noteDe": "Schmiede waren in Siedlungen unverzichtbar, daher verbreitete sich der Name flächendeckend. Schreibvarianten wie Schmitt, Schmid und Schmitz sind regional üblich. In den DFD-Daten steht Schmidt knapp hinter Müller.",
+          "noteEn": "Smiths were essential in settlements, so the name spread widely. Spellings such as Schmitt, Schmid and Schmitz are regional variants. In the DFD data Schmidt ranks just behind Müller."
         },
         {
           "rank": 3,
           "name": "Schneider",
-          "count": 115749
+          "count": 115749,
+          "originDe": "Schneider ist ein Berufsname vom Zuschneider/Schneidermeister (mittelhochdeutsch snīdære).",
+          "originEn": "Schneider is an occupational name from the cutter/tailor (Middle High German snīdære).",
+          "noteDe": "Das Schneidereihandwerk war in Städten und Märkten verbreitet, was die Häufigkeit erklärt. Der Name blieb in deutschsprachigen Gebieten stabil. Verwandt ist das englische Taylor als Berufsäquivalent, aber Schneider ist die deutsche Form.",
+          "noteEn": "Tailoring was common in towns and markets, which explains the frequency. The name stayed stable in German-speaking areas. English Taylor is an occupational equivalent, but Schneider is the German form."
         },
         {
           "rank": 4,
           "name": "Fischer",
-          "count": 97658
+          "count": 97658,
+          "originDe": "Fischer bezeichnet den Beruf des Fischers bzw. Fischhändlers.",
+          "originEn": "Fischer denotes the occupation of fisherman or fishmonger.",
+          "noteDe": "An Flüssen, Seen und Küsten entstand der Name besonders oft. Er gehört zu den klassischen deutschen Berufsnamen. Die Häufigkeit spiegelt die Bedeutung der Fischerei in der Alltagswirtschaft wider.",
+          "noteEn": "Along rivers, lakes and coasts the name arose especially often. It belongs to the classic German occupational surnames. Its frequency reflects fishing’s role in everyday economies."
         },
         {
           "rank": 5,
           "name": "Weber",
-          "count": 86061
+          "count": 86061,
+          "originDe": "Weber ist der Berufsname des Tuchwebenden (mittelhochdeutsch wëber).",
+          "originEn": "Weber is the occupational name of the cloth weaver (Middle High German wëber).",
+          "noteDe": "Textilhandwerk war vor der Industrialisierung weit verbreitet. Deshalb erscheint Weber in ganz Deutschland häufig. Verwandte Formen gibt es in Nachbarsprachen (z. B. Weaver).",
+          "noteEn": "Textile crafts were widespread before industrialisation. That is why Weber is common across Germany. Related forms exist in neighbouring languages (e.g. Weaver)."
         },
         {
           "rank": 6,
           "name": "Meyer",
-          "count": 83586
+          "count": 83586,
+          "originDe": "Meyer (auch Meier, Maier, Mayer) geht auf den Meier zurück: Verwalter eines Hofes oder Pächter.",
+          "originEn": "Meyer (also Meier, Maier, Mayer) goes back to the Meier: farm steward or tenant.",
+          "noteDe": "Der Titel war in der Agrargesellschaft häufig, daher viele unabhängige Namensentstehungen. Die Schreibweisen schwanken stark nach Region. In Norddeutschland ist Meyer besonders geläufig.",
+          "noteEn": "The title was common in agrarian society, so the name arose independently many times. Spellings vary strongly by region. In northern Germany Meyer is especially familiar."
         },
         {
           "rank": 7,
           "name": "Wagner",
-          "count": 79732
+          "count": 79732,
+          "originDe": "Wagner ist der Berufsname des Wagenbauers oder Fuhrunternehmers.",
+          "originEn": "Wagner is the occupational name of the cartwright or wagoner.",
+          "noteDe": "Transport und Handwerk mit Wagen machten den Namen alltäglich. Er ist im Süden und Westen Deutschlands besonders präsent. Die Berufswurzel bleibt in der modernen Form erkennbar.",
+          "noteEn": "Transport and cart crafts made the name everyday. It is especially present in southern and western Germany. The occupational root remains visible in the modern form."
         },
         {
           "rank": 8,
           "name": "Becker",
-          "count": 74009
+          "count": 74009,
+          "originDe": "Becker kommt vom Bäcker (mittelhochdeutsch becker).",
+          "originEn": "Becker comes from the baker (Middle High German becker).",
+          "noteDe": "Bäckereien gehörten zur Grundversorgung jeder Siedlung. Deshalb ist Becker ein flächendeckender Berufsname. Varianten wie Bäcker und Beck kommen regional vor.",
+          "noteEn": "Bakeries were part of every settlement’s basic supply. That makes Becker a nationwide occupational surname. Variants such as Bäcker and Beck occur regionally."
         },
         {
           "rank": 9,
           "name": "Schulz",
-          "count": 73736
+          "count": 73736,
+          "originDe": "Schulz / Schulze bezeichnete den Dorfschulzen, also den Ortsvorsteher oder Schultheiß.",
+          "originEn": "Schulz / Schulze named the village headman (Schultheiß).",
+          "noteDe": "Das Amt existierte in vielen Dörfern, daher hohe Häufigkeit. Besonders im Osten und Norden Deutschlands ist Schulz verbreitet. Es ist eher ein Amts- als ein Handwerksname.",
+          "noteEn": "The office existed in many villages, hence the high frequency. Schulz is especially common in eastern and northern Germany. It is more an office-name than a craft-name."
         },
         {
           "rank": 10,
           "name": "Hoffmann",
-          "count": 71440
+          "count": 71440,
+          "originDe": "Hoffmann bedeutet etwa „Mann vom Hof“: Hofbewohner, Verwalter oder Bauer auf einem Hof.",
+          "originEn": "Hoffmann means roughly “man of the farm/court”: farm resident, steward or farmer.",
+          "noteDe": "Hof als Wohn- und Wirtschaftseinheit erzeugte den Namen an vielen Orten. Schreibweisen wie Hofmann sind üblich. Er zählt zu den zehn häufigsten deutschen Familiennamen in der DFD-Liste.",
+          "noteEn": "The farmstead as living and economic unit produced the name in many places. Spellings such as Hofmann are common. It ranks among the ten most frequent German surnames in the DFD list."
         }
       ]
     },
@@ -238,15 +311,6 @@
         "aboutEn": "William Henry O'Swald and descendants built East African and overseas trade from the Elbe. The family supplied senators and shaped the merchant republic. Their name stands for Hamburg’s colonial trade ties.",
         "source": "https://de.wikipedia.org/wiki/O%E2%80%99Swald",
         "sourceLabel": "https://de.wikipedia.org/wiki/O%E2%80%99Swald"
-      },
-      {
-        "name": "Ballin (Hapag-Kontext)",
-        "originDe": "Ballin ist der Familienname von Albert Ballin, Generaldirektor der HAPAG.",
-        "originEn": "Ballin is the family name of Albert Ballin, director general of HAPAG.",
-        "aboutDe": "Albert Ballin machte die Hamburg-Amerikanische Packetfahrt zur größten Reederei ihrer Zeit. Die Familie und sein Management verbanden Hamburg mit der globalen Passagier- und Emigrationsindustrie. Ballin bleibt die Symbolfigur des modernen Hamburger Hafenskapitalismus.",
-        "aboutEn": "Albert Ballin turned HAPAG into the largest shipping line of its day. The family and his management linked Hamburg to global passenger and emigration industries. Ballin remains the symbol of modern Hamburg harbour capitalism.",
-        "source": "https://de.wikipedia.org/wiki/Albert_Ballin",
-        "sourceLabel": "https://de.wikipedia.org/wiki/Albert_Ballin"
       }
     ],
     "vocab": [
@@ -266,7 +330,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "munich": {
     "leadDe": "In Munich — wie in ganz Deutschland — dominieren in belegten bundesweiten Listen berufsständische Namen wie Müller oder Schmidt. Eine amtliche Top-10 nur für diese Stadt liegt hier nicht vor; gezeigt wird die nationale Häufigkeit, ergänzt um einflussreiche Familien mit klarem Stadtbezug.",
@@ -286,52 +352,92 @@
         {
           "rank": 1,
           "name": "Müller",
-          "count": 256003
+          "count": 256003,
+          "originDe": "Müller ist ein Berufsname vom Müller, der Getreide mahlt; mittelhochdeutsch mülnære / müller.",
+          "originEn": "Müller is an occupational name from the miller who grinds grain; Middle High German mülnære / müller.",
+          "noteDe": "Weil jedes Dorf eine Mühle brauchte, entstand der Name unabhängig an vielen Orten. Er ist deshalb der häufigste deutsche Familienname in den DFD-Telefoneinträgen. Verwandte Formen sind Mueller und Miller in Auswanderungsländern.",
+          "noteEn": "Because every village needed a mill, the name arose independently in many places. It is therefore the most common German surname in the DFD telephone-entry ranking. Related forms include Mueller and Miller in emigration countries."
         },
         {
           "rank": 2,
           "name": "Schmidt",
-          "count": 190584
+          "count": 190584,
+          "originDe": "Schmidt kommt vom Schmied (mittelhochdeutsch smit) und bezeichnet den Metallhandwerker.",
+          "originEn": "Schmidt comes from the smith (Middle High German smit) and names the metal craftsman.",
+          "noteDe": "Schmiede waren in Siedlungen unverzichtbar, daher verbreitete sich der Name flächendeckend. Schreibvarianten wie Schmitt, Schmid und Schmitz sind regional üblich. In den DFD-Daten steht Schmidt knapp hinter Müller.",
+          "noteEn": "Smiths were essential in settlements, so the name spread widely. Spellings such as Schmitt, Schmid and Schmitz are regional variants. In the DFD data Schmidt ranks just behind Müller."
         },
         {
           "rank": 3,
           "name": "Schneider",
-          "count": 115749
+          "count": 115749,
+          "originDe": "Schneider ist ein Berufsname vom Zuschneider/Schneidermeister (mittelhochdeutsch snīdære).",
+          "originEn": "Schneider is an occupational name from the cutter/tailor (Middle High German snīdære).",
+          "noteDe": "Das Schneidereihandwerk war in Städten und Märkten verbreitet, was die Häufigkeit erklärt. Der Name blieb in deutschsprachigen Gebieten stabil. Verwandt ist das englische Taylor als Berufsäquivalent, aber Schneider ist die deutsche Form.",
+          "noteEn": "Tailoring was common in towns and markets, which explains the frequency. The name stayed stable in German-speaking areas. English Taylor is an occupational equivalent, but Schneider is the German form."
         },
         {
           "rank": 4,
           "name": "Fischer",
-          "count": 97658
+          "count": 97658,
+          "originDe": "Fischer bezeichnet den Beruf des Fischers bzw. Fischhändlers.",
+          "originEn": "Fischer denotes the occupation of fisherman or fishmonger.",
+          "noteDe": "An Flüssen, Seen und Küsten entstand der Name besonders oft. Er gehört zu den klassischen deutschen Berufsnamen. Die Häufigkeit spiegelt die Bedeutung der Fischerei in der Alltagswirtschaft wider.",
+          "noteEn": "Along rivers, lakes and coasts the name arose especially often. It belongs to the classic German occupational surnames. Its frequency reflects fishing’s role in everyday economies."
         },
         {
           "rank": 5,
           "name": "Weber",
-          "count": 86061
+          "count": 86061,
+          "originDe": "Weber ist der Berufsname des Tuchwebenden (mittelhochdeutsch wëber).",
+          "originEn": "Weber is the occupational name of the cloth weaver (Middle High German wëber).",
+          "noteDe": "Textilhandwerk war vor der Industrialisierung weit verbreitet. Deshalb erscheint Weber in ganz Deutschland häufig. Verwandte Formen gibt es in Nachbarsprachen (z. B. Weaver).",
+          "noteEn": "Textile crafts were widespread before industrialisation. That is why Weber is common across Germany. Related forms exist in neighbouring languages (e.g. Weaver)."
         },
         {
           "rank": 6,
           "name": "Meyer",
-          "count": 83586
+          "count": 83586,
+          "originDe": "Meyer (auch Meier, Maier, Mayer) geht auf den Meier zurück: Verwalter eines Hofes oder Pächter.",
+          "originEn": "Meyer (also Meier, Maier, Mayer) goes back to the Meier: farm steward or tenant.",
+          "noteDe": "Der Titel war in der Agrargesellschaft häufig, daher viele unabhängige Namensentstehungen. Die Schreibweisen schwanken stark nach Region. In Norddeutschland ist Meyer besonders geläufig.",
+          "noteEn": "The title was common in agrarian society, so the name arose independently many times. Spellings vary strongly by region. In northern Germany Meyer is especially familiar."
         },
         {
           "rank": 7,
           "name": "Wagner",
-          "count": 79732
+          "count": 79732,
+          "originDe": "Wagner ist der Berufsname des Wagenbauers oder Fuhrunternehmers.",
+          "originEn": "Wagner is the occupational name of the cartwright or wagoner.",
+          "noteDe": "Transport und Handwerk mit Wagen machten den Namen alltäglich. Er ist im Süden und Westen Deutschlands besonders präsent. Die Berufswurzel bleibt in der modernen Form erkennbar.",
+          "noteEn": "Transport and cart crafts made the name everyday. It is especially present in southern and western Germany. The occupational root remains visible in the modern form."
         },
         {
           "rank": 8,
           "name": "Becker",
-          "count": 74009
+          "count": 74009,
+          "originDe": "Becker kommt vom Bäcker (mittelhochdeutsch becker).",
+          "originEn": "Becker comes from the baker (Middle High German becker).",
+          "noteDe": "Bäckereien gehörten zur Grundversorgung jeder Siedlung. Deshalb ist Becker ein flächendeckender Berufsname. Varianten wie Bäcker und Beck kommen regional vor.",
+          "noteEn": "Bakeries were part of every settlement’s basic supply. That makes Becker a nationwide occupational surname. Variants such as Bäcker and Beck occur regionally."
         },
         {
           "rank": 9,
           "name": "Schulz",
-          "count": 73736
+          "count": 73736,
+          "originDe": "Schulz / Schulze bezeichnete den Dorfschulzen, also den Ortsvorsteher oder Schultheiß.",
+          "originEn": "Schulz / Schulze named the village headman (Schultheiß).",
+          "noteDe": "Das Amt existierte in vielen Dörfern, daher hohe Häufigkeit. Besonders im Osten und Norden Deutschlands ist Schulz verbreitet. Es ist eher ein Amts- als ein Handwerksname.",
+          "noteEn": "The office existed in many villages, hence the high frequency. Schulz is especially common in eastern and northern Germany. It is more an office-name than a craft-name."
         },
         {
           "rank": 10,
           "name": "Hoffmann",
-          "count": 71440
+          "count": 71440,
+          "originDe": "Hoffmann bedeutet etwa „Mann vom Hof“: Hofbewohner, Verwalter oder Bauer auf einem Hof.",
+          "originEn": "Hoffmann means roughly “man of the farm/court”: farm resident, steward or farmer.",
+          "noteDe": "Hof als Wohn- und Wirtschaftseinheit erzeugte den Namen an vielen Orten. Schreibweisen wie Hofmann sind üblich. Er zählt zu den zehn häufigsten deutschen Familiennamen in der DFD-Liste.",
+          "noteEn": "The farmstead as living and economic unit produced the name in many places. Spellings such as Hofmann are common. It ranks among the ten most frequent German surnames in the DFD list."
         }
       ]
     },
@@ -353,33 +459,6 @@
         "aboutEn": "Though founded in Berlin, Siemens moved its group seat to Munich and shaped the city as a high-tech hub. The family stands for electrical-engineering wealth of European rank. Foundations and sites bind the name firmly to Munich.",
         "source": "https://de.wikipedia.org/wiki/Siemens_(Familie)",
         "sourceLabel": "https://de.wikipedia.org/wiki/Siemens_(Familie)"
-      },
-      {
-        "name": "Schörghuber",
-        "originDe": "Schörghuber ist eine bayerische Unternehmerfamilie im Bau-, Bier- und Hotelgeschäft.",
-        "originEn": "Schörghuber is a Bavarian entrepreneurial family in construction, beer and hotels.",
-        "aboutDe": "Josef Schörghuber baute von München aus eine der größten privaten Unternehmensgruppen Bayerns auf. Brauereien, Immobilien und Hotels verankerten das Vermögen in der Region. Die Familie gehört zu den einflussreichsten Wirtschaftsdynastien der Stadt.",
-        "aboutEn": "Josef Schörghuber built one of Bavaria’s largest private groups from Munich. Breweries, property and hotels anchored the wealth in the region. The family ranks among the city’s most influential business dynasties.",
-        "source": "https://de.wikipedia.org/wiki/Sch%C3%B6rghuber",
-        "sourceLabel": "https://de.wikipedia.org/wiki/Sch%C3%B6rghuber"
-      },
-      {
-        "name": "HipP / Hipp",
-        "originDe": "Hipp ist der Name der Babykost-Unternehmerfamilie aus dem Münchner Umland mit starker Bayern-Präsenz.",
-        "originEn": "Hipp is the name of the baby-food entrepreneurial family from the Munich area with a strong Bavarian presence.",
-        "aboutDe": "Die Familie Hipp machte aus einem Pfarrer-Rezept einen internationalen Babynahrungskonzern mit Sitz in Bayern. München und das Umland sind Teil ihres wirtschaftlichen Beziehungsnetzes. Das Unternehmen steht für katholisch geprägtes Familienunternehmertum in Oberbayern.",
-        "aboutEn": "The Hipp family turned a pastor’s recipe into an international baby-food company based in Bavaria. Munich and its hinterland are part of their business network. The firm stands for Catholic-rooted family entrepreneurship in Upper Bavaria.",
-        "source": "https://de.wikipedia.org/wiki/Hipp_(Unternehmen)",
-        "sourceLabel": "https://de.wikipedia.org/wiki/Hipp_(Unternehmen)"
-      },
-      {
-        "name": "Knorr-Bremse / Knorr",
-        "originDe": "Knorr verweist auf die Ingenieurs- und Industriellenfamilie hinter Knorr-Bremse.",
-        "originEn": "Knorr refers to the engineering and industrial family behind Knorr-Bremse.",
-        "aboutDe": "Georg Knorr entwickelte Druckluftbremsen; der Konzern hat heute einen zentralen Sitz in München. Die Marke prägt Münchens Ruf als Mobility- und Industriehub. Die Familiengeschichte verbindet Erfindergeist mit börsennotierter Industrie.",
-        "aboutEn": "Georg Knorr developed air brakes; the group today has a central seat in Munich. The brand shapes Munich’s reputation as a mobility and industry hub. The family story links invention with listed industry.",
-        "source": "https://de.wikipedia.org/wiki/Knorr-Bremse",
-        "sourceLabel": "https://de.wikipedia.org/wiki/Knorr-Bremse"
       }
     ],
     "vocab": [
@@ -399,7 +478,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "cologne": {
     "leadDe": "In Cologne — wie in ganz Deutschland — dominieren in belegten bundesweiten Listen berufsständische Namen wie Müller oder Schmidt. Eine amtliche Top-10 nur für diese Stadt liegt hier nicht vor; gezeigt wird die nationale Häufigkeit, ergänzt um einflussreiche Familien mit klarem Stadtbezug.",
@@ -419,52 +500,92 @@
         {
           "rank": 1,
           "name": "Müller",
-          "count": 256003
+          "count": 256003,
+          "originDe": "Müller ist ein Berufsname vom Müller, der Getreide mahlt; mittelhochdeutsch mülnære / müller.",
+          "originEn": "Müller is an occupational name from the miller who grinds grain; Middle High German mülnære / müller.",
+          "noteDe": "Weil jedes Dorf eine Mühle brauchte, entstand der Name unabhängig an vielen Orten. Er ist deshalb der häufigste deutsche Familienname in den DFD-Telefoneinträgen. Verwandte Formen sind Mueller und Miller in Auswanderungsländern.",
+          "noteEn": "Because every village needed a mill, the name arose independently in many places. It is therefore the most common German surname in the DFD telephone-entry ranking. Related forms include Mueller and Miller in emigration countries."
         },
         {
           "rank": 2,
           "name": "Schmidt",
-          "count": 190584
+          "count": 190584,
+          "originDe": "Schmidt kommt vom Schmied (mittelhochdeutsch smit) und bezeichnet den Metallhandwerker.",
+          "originEn": "Schmidt comes from the smith (Middle High German smit) and names the metal craftsman.",
+          "noteDe": "Schmiede waren in Siedlungen unverzichtbar, daher verbreitete sich der Name flächendeckend. Schreibvarianten wie Schmitt, Schmid und Schmitz sind regional üblich. In den DFD-Daten steht Schmidt knapp hinter Müller.",
+          "noteEn": "Smiths were essential in settlements, so the name spread widely. Spellings such as Schmitt, Schmid and Schmitz are regional variants. In the DFD data Schmidt ranks just behind Müller."
         },
         {
           "rank": 3,
           "name": "Schneider",
-          "count": 115749
+          "count": 115749,
+          "originDe": "Schneider ist ein Berufsname vom Zuschneider/Schneidermeister (mittelhochdeutsch snīdære).",
+          "originEn": "Schneider is an occupational name from the cutter/tailor (Middle High German snīdære).",
+          "noteDe": "Das Schneidereihandwerk war in Städten und Märkten verbreitet, was die Häufigkeit erklärt. Der Name blieb in deutschsprachigen Gebieten stabil. Verwandt ist das englische Taylor als Berufsäquivalent, aber Schneider ist die deutsche Form.",
+          "noteEn": "Tailoring was common in towns and markets, which explains the frequency. The name stayed stable in German-speaking areas. English Taylor is an occupational equivalent, but Schneider is the German form."
         },
         {
           "rank": 4,
           "name": "Fischer",
-          "count": 97658
+          "count": 97658,
+          "originDe": "Fischer bezeichnet den Beruf des Fischers bzw. Fischhändlers.",
+          "originEn": "Fischer denotes the occupation of fisherman or fishmonger.",
+          "noteDe": "An Flüssen, Seen und Küsten entstand der Name besonders oft. Er gehört zu den klassischen deutschen Berufsnamen. Die Häufigkeit spiegelt die Bedeutung der Fischerei in der Alltagswirtschaft wider.",
+          "noteEn": "Along rivers, lakes and coasts the name arose especially often. It belongs to the classic German occupational surnames. Its frequency reflects fishing’s role in everyday economies."
         },
         {
           "rank": 5,
           "name": "Weber",
-          "count": 86061
+          "count": 86061,
+          "originDe": "Weber ist der Berufsname des Tuchwebenden (mittelhochdeutsch wëber).",
+          "originEn": "Weber is the occupational name of the cloth weaver (Middle High German wëber).",
+          "noteDe": "Textilhandwerk war vor der Industrialisierung weit verbreitet. Deshalb erscheint Weber in ganz Deutschland häufig. Verwandte Formen gibt es in Nachbarsprachen (z. B. Weaver).",
+          "noteEn": "Textile crafts were widespread before industrialisation. That is why Weber is common across Germany. Related forms exist in neighbouring languages (e.g. Weaver)."
         },
         {
           "rank": 6,
           "name": "Meyer",
-          "count": 83586
+          "count": 83586,
+          "originDe": "Meyer (auch Meier, Maier, Mayer) geht auf den Meier zurück: Verwalter eines Hofes oder Pächter.",
+          "originEn": "Meyer (also Meier, Maier, Mayer) goes back to the Meier: farm steward or tenant.",
+          "noteDe": "Der Titel war in der Agrargesellschaft häufig, daher viele unabhängige Namensentstehungen. Die Schreibweisen schwanken stark nach Region. In Norddeutschland ist Meyer besonders geläufig.",
+          "noteEn": "The title was common in agrarian society, so the name arose independently many times. Spellings vary strongly by region. In northern Germany Meyer is especially familiar."
         },
         {
           "rank": 7,
           "name": "Wagner",
-          "count": 79732
+          "count": 79732,
+          "originDe": "Wagner ist der Berufsname des Wagenbauers oder Fuhrunternehmers.",
+          "originEn": "Wagner is the occupational name of the cartwright or wagoner.",
+          "noteDe": "Transport und Handwerk mit Wagen machten den Namen alltäglich. Er ist im Süden und Westen Deutschlands besonders präsent. Die Berufswurzel bleibt in der modernen Form erkennbar.",
+          "noteEn": "Transport and cart crafts made the name everyday. It is especially present in southern and western Germany. The occupational root remains visible in the modern form."
         },
         {
           "rank": 8,
           "name": "Becker",
-          "count": 74009
+          "count": 74009,
+          "originDe": "Becker kommt vom Bäcker (mittelhochdeutsch becker).",
+          "originEn": "Becker comes from the baker (Middle High German becker).",
+          "noteDe": "Bäckereien gehörten zur Grundversorgung jeder Siedlung. Deshalb ist Becker ein flächendeckender Berufsname. Varianten wie Bäcker und Beck kommen regional vor.",
+          "noteEn": "Bakeries were part of every settlement’s basic supply. That makes Becker a nationwide occupational surname. Variants such as Bäcker and Beck occur regionally."
         },
         {
           "rank": 9,
           "name": "Schulz",
-          "count": 73736
+          "count": 73736,
+          "originDe": "Schulz / Schulze bezeichnete den Dorfschulzen, also den Ortsvorsteher oder Schultheiß.",
+          "originEn": "Schulz / Schulze named the village headman (Schultheiß).",
+          "noteDe": "Das Amt existierte in vielen Dörfern, daher hohe Häufigkeit. Besonders im Osten und Norden Deutschlands ist Schulz verbreitet. Es ist eher ein Amts- als ein Handwerksname.",
+          "noteEn": "The office existed in many villages, hence the high frequency. Schulz is especially common in eastern and northern Germany. It is more an office-name than a craft-name."
         },
         {
           "rank": 10,
           "name": "Hoffmann",
-          "count": 71440
+          "count": 71440,
+          "originDe": "Hoffmann bedeutet etwa „Mann vom Hof“: Hofbewohner, Verwalter oder Bauer auf einem Hof.",
+          "originEn": "Hoffmann means roughly “man of the farm/court”: farm resident, steward or farmer.",
+          "noteDe": "Hof als Wohn- und Wirtschaftseinheit erzeugte den Namen an vielen Orten. Schreibweisen wie Hofmann sind üblich. Er zählt zu den zehn häufigsten deutschen Familiennamen in der DFD-Liste.",
+          "noteEn": "The farmstead as living and economic unit produced the name in many places. Spellings such as Hofmann are common. It ranks among the ten most frequent German surnames in the DFD list."
         }
       ]
     },
@@ -504,15 +625,6 @@
         "aboutEn": "For generations the Neven DuMonts ran newspapers and printing in Cologne. The Kölner Stadt-Anzeiger and other titles shaped regional public life. The family embodies Rhenish press power.",
         "source": "https://de.wikipedia.org/wiki/Neven_DuMont",
         "sourceLabel": "https://de.wikipedia.org/wiki/Neven_DuMont"
-      },
-      {
-        "name": "Deutz / Klöckner-Humboldt-Deutz Kontext",
-        "originDe": "Deutz verweist auf den Industrieort und die Motorenwerke, die Kölns Maschinenbau prägten.",
-        "originEn": "Deutz refers to the industrial district and engine works that shaped Cologne engineering.",
-        "aboutDe": "Die Deutz-Motorenwerke machten Köln zu einem Zentrum des Verbrennungsmotorenbaus. Unternehmerfamilien und Konzerne um Deutz schufen Tausende Arbeitsplätze. Der Name bleibt mit Kölns industrieller Identität verknüpft.",
-        "aboutEn": "The Deutz engine works made Cologne a centre of internal-combustion engineering. Entrepreneurial families and groups around Deutz created thousands of jobs. The name remains linked to Cologne’s industrial identity.",
-        "source": "https://de.wikipedia.org/wiki/Deutz_AG",
-        "sourceLabel": "https://de.wikipedia.org/wiki/Deutz_AG"
       }
     ],
     "vocab": [
@@ -532,7 +644,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "frankfurt": {
     "leadDe": "In Frankfurt — wie in ganz Deutschland — dominieren in belegten bundesweiten Listen berufsständische Namen wie Müller oder Schmidt. Eine amtliche Top-10 nur für diese Stadt liegt hier nicht vor; gezeigt wird die nationale Häufigkeit, ergänzt um einflussreiche Familien mit klarem Stadtbezug.",
@@ -552,52 +666,92 @@
         {
           "rank": 1,
           "name": "Müller",
-          "count": 256003
+          "count": 256003,
+          "originDe": "Müller ist ein Berufsname vom Müller, der Getreide mahlt; mittelhochdeutsch mülnære / müller.",
+          "originEn": "Müller is an occupational name from the miller who grinds grain; Middle High German mülnære / müller.",
+          "noteDe": "Weil jedes Dorf eine Mühle brauchte, entstand der Name unabhängig an vielen Orten. Er ist deshalb der häufigste deutsche Familienname in den DFD-Telefoneinträgen. Verwandte Formen sind Mueller und Miller in Auswanderungsländern.",
+          "noteEn": "Because every village needed a mill, the name arose independently in many places. It is therefore the most common German surname in the DFD telephone-entry ranking. Related forms include Mueller and Miller in emigration countries."
         },
         {
           "rank": 2,
           "name": "Schmidt",
-          "count": 190584
+          "count": 190584,
+          "originDe": "Schmidt kommt vom Schmied (mittelhochdeutsch smit) und bezeichnet den Metallhandwerker.",
+          "originEn": "Schmidt comes from the smith (Middle High German smit) and names the metal craftsman.",
+          "noteDe": "Schmiede waren in Siedlungen unverzichtbar, daher verbreitete sich der Name flächendeckend. Schreibvarianten wie Schmitt, Schmid und Schmitz sind regional üblich. In den DFD-Daten steht Schmidt knapp hinter Müller.",
+          "noteEn": "Smiths were essential in settlements, so the name spread widely. Spellings such as Schmitt, Schmid and Schmitz are regional variants. In the DFD data Schmidt ranks just behind Müller."
         },
         {
           "rank": 3,
           "name": "Schneider",
-          "count": 115749
+          "count": 115749,
+          "originDe": "Schneider ist ein Berufsname vom Zuschneider/Schneidermeister (mittelhochdeutsch snīdære).",
+          "originEn": "Schneider is an occupational name from the cutter/tailor (Middle High German snīdære).",
+          "noteDe": "Das Schneidereihandwerk war in Städten und Märkten verbreitet, was die Häufigkeit erklärt. Der Name blieb in deutschsprachigen Gebieten stabil. Verwandt ist das englische Taylor als Berufsäquivalent, aber Schneider ist die deutsche Form.",
+          "noteEn": "Tailoring was common in towns and markets, which explains the frequency. The name stayed stable in German-speaking areas. English Taylor is an occupational equivalent, but Schneider is the German form."
         },
         {
           "rank": 4,
           "name": "Fischer",
-          "count": 97658
+          "count": 97658,
+          "originDe": "Fischer bezeichnet den Beruf des Fischers bzw. Fischhändlers.",
+          "originEn": "Fischer denotes the occupation of fisherman or fishmonger.",
+          "noteDe": "An Flüssen, Seen und Küsten entstand der Name besonders oft. Er gehört zu den klassischen deutschen Berufsnamen. Die Häufigkeit spiegelt die Bedeutung der Fischerei in der Alltagswirtschaft wider.",
+          "noteEn": "Along rivers, lakes and coasts the name arose especially often. It belongs to the classic German occupational surnames. Its frequency reflects fishing’s role in everyday economies."
         },
         {
           "rank": 5,
           "name": "Weber",
-          "count": 86061
+          "count": 86061,
+          "originDe": "Weber ist der Berufsname des Tuchwebenden (mittelhochdeutsch wëber).",
+          "originEn": "Weber is the occupational name of the cloth weaver (Middle High German wëber).",
+          "noteDe": "Textilhandwerk war vor der Industrialisierung weit verbreitet. Deshalb erscheint Weber in ganz Deutschland häufig. Verwandte Formen gibt es in Nachbarsprachen (z. B. Weaver).",
+          "noteEn": "Textile crafts were widespread before industrialisation. That is why Weber is common across Germany. Related forms exist in neighbouring languages (e.g. Weaver)."
         },
         {
           "rank": 6,
           "name": "Meyer",
-          "count": 83586
+          "count": 83586,
+          "originDe": "Meyer (auch Meier, Maier, Mayer) geht auf den Meier zurück: Verwalter eines Hofes oder Pächter.",
+          "originEn": "Meyer (also Meier, Maier, Mayer) goes back to the Meier: farm steward or tenant.",
+          "noteDe": "Der Titel war in der Agrargesellschaft häufig, daher viele unabhängige Namensentstehungen. Die Schreibweisen schwanken stark nach Region. In Norddeutschland ist Meyer besonders geläufig.",
+          "noteEn": "The title was common in agrarian society, so the name arose independently many times. Spellings vary strongly by region. In northern Germany Meyer is especially familiar."
         },
         {
           "rank": 7,
           "name": "Wagner",
-          "count": 79732
+          "count": 79732,
+          "originDe": "Wagner ist der Berufsname des Wagenbauers oder Fuhrunternehmers.",
+          "originEn": "Wagner is the occupational name of the cartwright or wagoner.",
+          "noteDe": "Transport und Handwerk mit Wagen machten den Namen alltäglich. Er ist im Süden und Westen Deutschlands besonders präsent. Die Berufswurzel bleibt in der modernen Form erkennbar.",
+          "noteEn": "Transport and cart crafts made the name everyday. It is especially present in southern and western Germany. The occupational root remains visible in the modern form."
         },
         {
           "rank": 8,
           "name": "Becker",
-          "count": 74009
+          "count": 74009,
+          "originDe": "Becker kommt vom Bäcker (mittelhochdeutsch becker).",
+          "originEn": "Becker comes from the baker (Middle High German becker).",
+          "noteDe": "Bäckereien gehörten zur Grundversorgung jeder Siedlung. Deshalb ist Becker ein flächendeckender Berufsname. Varianten wie Bäcker und Beck kommen regional vor.",
+          "noteEn": "Bakeries were part of every settlement’s basic supply. That makes Becker a nationwide occupational surname. Variants such as Bäcker and Beck occur regionally."
         },
         {
           "rank": 9,
           "name": "Schulz",
-          "count": 73736
+          "count": 73736,
+          "originDe": "Schulz / Schulze bezeichnete den Dorfschulzen, also den Ortsvorsteher oder Schultheiß.",
+          "originEn": "Schulz / Schulze named the village headman (Schultheiß).",
+          "noteDe": "Das Amt existierte in vielen Dörfern, daher hohe Häufigkeit. Besonders im Osten und Norden Deutschlands ist Schulz verbreitet. Es ist eher ein Amts- als ein Handwerksname.",
+          "noteEn": "The office existed in many villages, hence the high frequency. Schulz is especially common in eastern and northern Germany. It is more an office-name than a craft-name."
         },
         {
           "rank": 10,
           "name": "Hoffmann",
-          "count": 71440
+          "count": 71440,
+          "originDe": "Hoffmann bedeutet etwa „Mann vom Hof“: Hofbewohner, Verwalter oder Bauer auf einem Hof.",
+          "originEn": "Hoffmann means roughly “man of the farm/court”: farm resident, steward or farmer.",
+          "noteDe": "Hof als Wohn- und Wirtschaftseinheit erzeugte den Namen an vielen Orten. Schreibweisen wie Hofmann sind üblich. Er zählt zu den zehn häufigsten deutschen Familiennamen in der DFD-Liste.",
+          "noteEn": "The farmstead as living and economic unit produced the name in many places. Spellings such as Hofmann are common. It ranks among the ten most frequent German surnames in the DFD list."
         }
       ]
     },
@@ -637,15 +791,6 @@
         "aboutEn": "The Gontards belonged to the Free Imperial City’s wealthy upper class and kept trade networks along the Rhine. They stand for Huguenot capital that modernised Frankfurt. Literary and business traces of the family are documented.",
         "source": "https://de.wikipedia.org/wiki/Gontard",
         "sourceLabel": "https://de.wikipedia.org/wiki/Gontard"
-      },
-      {
-        "name": "Oppenheimer / Speyer-Umfeld",
-        "originDe": "Mehrere jüdische Bankiersfamilien wie Speyer und verwandte Linien prägten Frankfurts Börsenplatz.",
-        "originEn": "Several Jewish banking families such as Speyer and related lines shaped Frankfurt’s exchange.",
-        "aboutDe": "Häuser wie Speyer finanzierten US- und europäische Bahn- und Industrieprojekte von Frankfurt aus. Sie machten die Stadt zu einem Knoten transatlantischen Kapitals. Ihr Aufstieg und die späteren Emigrationen markieren Frankfurter Finanzgeschichte.",
-        "aboutEn": "Houses such as Speyer financed US and European rail and industrial projects from Frankfurt. They made the city a node of transatlantic capital. Their rise and later emigrations mark Frankfurt financial history.",
-        "source": "https://de.wikipedia.org/wiki/Speyer_(Bankiersfamilie)",
-        "sourceLabel": "https://de.wikipedia.org/wiki/Speyer_(Bankiersfamilie)"
       }
     ],
     "vocab": [
@@ -665,7 +810,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "dresden": {
     "leadDe": "In Dresden — wie in ganz Deutschland — dominieren in belegten bundesweiten Listen berufsständische Namen wie Müller oder Schmidt. Eine amtliche Top-10 nur für diese Stadt liegt hier nicht vor; gezeigt wird die nationale Häufigkeit, ergänzt um einflussreiche Familien mit klarem Stadtbezug.",
@@ -685,52 +832,92 @@
         {
           "rank": 1,
           "name": "Müller",
-          "count": 256003
+          "count": 256003,
+          "originDe": "Müller ist ein Berufsname vom Müller, der Getreide mahlt; mittelhochdeutsch mülnære / müller.",
+          "originEn": "Müller is an occupational name from the miller who grinds grain; Middle High German mülnære / müller.",
+          "noteDe": "Weil jedes Dorf eine Mühle brauchte, entstand der Name unabhängig an vielen Orten. Er ist deshalb der häufigste deutsche Familienname in den DFD-Telefoneinträgen. Verwandte Formen sind Mueller und Miller in Auswanderungsländern.",
+          "noteEn": "Because every village needed a mill, the name arose independently in many places. It is therefore the most common German surname in the DFD telephone-entry ranking. Related forms include Mueller and Miller in emigration countries."
         },
         {
           "rank": 2,
           "name": "Schmidt",
-          "count": 190584
+          "count": 190584,
+          "originDe": "Schmidt kommt vom Schmied (mittelhochdeutsch smit) und bezeichnet den Metallhandwerker.",
+          "originEn": "Schmidt comes from the smith (Middle High German smit) and names the metal craftsman.",
+          "noteDe": "Schmiede waren in Siedlungen unverzichtbar, daher verbreitete sich der Name flächendeckend. Schreibvarianten wie Schmitt, Schmid und Schmitz sind regional üblich. In den DFD-Daten steht Schmidt knapp hinter Müller.",
+          "noteEn": "Smiths were essential in settlements, so the name spread widely. Spellings such as Schmitt, Schmid and Schmitz are regional variants. In the DFD data Schmidt ranks just behind Müller."
         },
         {
           "rank": 3,
           "name": "Schneider",
-          "count": 115749
+          "count": 115749,
+          "originDe": "Schneider ist ein Berufsname vom Zuschneider/Schneidermeister (mittelhochdeutsch snīdære).",
+          "originEn": "Schneider is an occupational name from the cutter/tailor (Middle High German snīdære).",
+          "noteDe": "Das Schneidereihandwerk war in Städten und Märkten verbreitet, was die Häufigkeit erklärt. Der Name blieb in deutschsprachigen Gebieten stabil. Verwandt ist das englische Taylor als Berufsäquivalent, aber Schneider ist die deutsche Form.",
+          "noteEn": "Tailoring was common in towns and markets, which explains the frequency. The name stayed stable in German-speaking areas. English Taylor is an occupational equivalent, but Schneider is the German form."
         },
         {
           "rank": 4,
           "name": "Fischer",
-          "count": 97658
+          "count": 97658,
+          "originDe": "Fischer bezeichnet den Beruf des Fischers bzw. Fischhändlers.",
+          "originEn": "Fischer denotes the occupation of fisherman or fishmonger.",
+          "noteDe": "An Flüssen, Seen und Küsten entstand der Name besonders oft. Er gehört zu den klassischen deutschen Berufsnamen. Die Häufigkeit spiegelt die Bedeutung der Fischerei in der Alltagswirtschaft wider.",
+          "noteEn": "Along rivers, lakes and coasts the name arose especially often. It belongs to the classic German occupational surnames. Its frequency reflects fishing’s role in everyday economies."
         },
         {
           "rank": 5,
           "name": "Weber",
-          "count": 86061
+          "count": 86061,
+          "originDe": "Weber ist der Berufsname des Tuchwebenden (mittelhochdeutsch wëber).",
+          "originEn": "Weber is the occupational name of the cloth weaver (Middle High German wëber).",
+          "noteDe": "Textilhandwerk war vor der Industrialisierung weit verbreitet. Deshalb erscheint Weber in ganz Deutschland häufig. Verwandte Formen gibt es in Nachbarsprachen (z. B. Weaver).",
+          "noteEn": "Textile crafts were widespread before industrialisation. That is why Weber is common across Germany. Related forms exist in neighbouring languages (e.g. Weaver)."
         },
         {
           "rank": 6,
           "name": "Meyer",
-          "count": 83586
+          "count": 83586,
+          "originDe": "Meyer (auch Meier, Maier, Mayer) geht auf den Meier zurück: Verwalter eines Hofes oder Pächter.",
+          "originEn": "Meyer (also Meier, Maier, Mayer) goes back to the Meier: farm steward or tenant.",
+          "noteDe": "Der Titel war in der Agrargesellschaft häufig, daher viele unabhängige Namensentstehungen. Die Schreibweisen schwanken stark nach Region. In Norddeutschland ist Meyer besonders geläufig.",
+          "noteEn": "The title was common in agrarian society, so the name arose independently many times. Spellings vary strongly by region. In northern Germany Meyer is especially familiar."
         },
         {
           "rank": 7,
           "name": "Wagner",
-          "count": 79732
+          "count": 79732,
+          "originDe": "Wagner ist der Berufsname des Wagenbauers oder Fuhrunternehmers.",
+          "originEn": "Wagner is the occupational name of the cartwright or wagoner.",
+          "noteDe": "Transport und Handwerk mit Wagen machten den Namen alltäglich. Er ist im Süden und Westen Deutschlands besonders präsent. Die Berufswurzel bleibt in der modernen Form erkennbar.",
+          "noteEn": "Transport and cart crafts made the name everyday. It is especially present in southern and western Germany. The occupational root remains visible in the modern form."
         },
         {
           "rank": 8,
           "name": "Becker",
-          "count": 74009
+          "count": 74009,
+          "originDe": "Becker kommt vom Bäcker (mittelhochdeutsch becker).",
+          "originEn": "Becker comes from the baker (Middle High German becker).",
+          "noteDe": "Bäckereien gehörten zur Grundversorgung jeder Siedlung. Deshalb ist Becker ein flächendeckender Berufsname. Varianten wie Bäcker und Beck kommen regional vor.",
+          "noteEn": "Bakeries were part of every settlement’s basic supply. That makes Becker a nationwide occupational surname. Variants such as Bäcker and Beck occur regionally."
         },
         {
           "rank": 9,
           "name": "Schulz",
-          "count": 73736
+          "count": 73736,
+          "originDe": "Schulz / Schulze bezeichnete den Dorfschulzen, also den Ortsvorsteher oder Schultheiß.",
+          "originEn": "Schulz / Schulze named the village headman (Schultheiß).",
+          "noteDe": "Das Amt existierte in vielen Dörfern, daher hohe Häufigkeit. Besonders im Osten und Norden Deutschlands ist Schulz verbreitet. Es ist eher ein Amts- als ein Handwerksname.",
+          "noteEn": "The office existed in many villages, hence the high frequency. Schulz is especially common in eastern and northern Germany. It is more an office-name than a craft-name."
         },
         {
           "rank": 10,
           "name": "Hoffmann",
-          "count": 71440
+          "count": 71440,
+          "originDe": "Hoffmann bedeutet etwa „Mann vom Hof“: Hofbewohner, Verwalter oder Bauer auf einem Hof.",
+          "originEn": "Hoffmann means roughly “man of the farm/court”: farm resident, steward or farmer.",
+          "noteDe": "Hof als Wohn- und Wirtschaftseinheit erzeugte den Namen an vielen Orten. Schreibweisen wie Hofmann sind üblich. Er zählt zu den zehn häufigsten deutschen Familiennamen in der DFD-Liste.",
+          "noteEn": "The farmstead as living and economic unit produced the name in many places. Spellings such as Hofmann are common. It ranks among the ten most frequent German surnames in the DFD list."
         }
       ]
     },
@@ -745,15 +932,6 @@
         "sourceLabel": "https://de.wikipedia.org/wiki/Wettiner"
       },
       {
-        "name": "Königshaus Sachsen / Albertiner Linie",
-        "originDe": "Die albertinische Linie der Wettiner stellte die sächsischen Könige in Dresden.",
-        "originEn": "The Albertine line of the Wettins supplied Saxony’s kings in Dresden.",
-        "aboutDe": "Von Dresden aus regierten die albertinischen Könige Industrie und Kultur Sachsens. Museen und Sammlungen gehen auf höfische Mäzenatenpolitik zurück. Die Linie verkörpert Dresdens monarchisches Erbe.",
-        "aboutEn": "From Dresden the Albertine kings governed Saxony’s industry and culture. Museums and collections stem from court patronage. The line embodies Dresden’s monarchical heritage.",
-        "source": "https://de.wikipedia.org/wiki/Albertiner",
-        "sourceLabel": "https://de.wikipedia.org/wiki/Albertiner"
-      },
-      {
         "name": "Familie Lingner",
         "originDe": "Lingner ist der Name hinter Odol und Dresdner Markenindustrie.",
         "originEn": "Lingner is the name behind Odol and Dresden brand industry.",
@@ -761,24 +939,6 @@
         "aboutEn": "Karl August Lingner built hygiene and brand products of European success in Dresden. Foundations and the German Hygiene Museum connect to his wealth. The family stands for Dresden brand and science capital.",
         "source": "https://de.wikipedia.org/wiki/Karl_August_Lingner",
         "sourceLabel": "https://de.wikipedia.org/wiki/Karl_August_Lingner"
-      },
-      {
-        "name": "Familie Jordan / Dresdner Kaufmannschaft",
-        "originDe": "Jordan und verwandte Kaufmannsfamilien gehörten zur Dresdner Handelselite.",
-        "originEn": "Jordan and related merchant families belonged to Dresden’s trading elite.",
-        "aboutDe": "Dresdner Kaufmannsfamilien finanzierten Messen, Banken und Villenviertel an der Elbe. Ihr Kapital verband Hofstadt und bürgerliche Industrie. Sie bilden den Hintergrund des wohlhabenden Dresdner Bürgertums.",
-        "aboutEn": "Dresden merchant families financed fairs, banks and villa districts on the Elbe. Their capital linked the court city to bourgeois industry. They form the backdrop of prosperous Dresden burgher society.",
-        "source": "https://de.wikipedia.org/wiki/Geschichte_Dresdens",
-        "sourceLabel": "https://de.wikipedia.org/wiki/Geschichte_Dresdens"
-      },
-      {
-        "name": "Familie Pfundgen / Porzellankontext",
-        "originDe": "Unternehmerfamilien um Meißner und Dresdner Porzellanwirtschaft gehörten zur sächsischen Elite.",
-        "originEn": "Entrepreneurial families around Meissen and Dresden porcelain belonged to the Saxon elite.",
-        "aboutDe": "Obwohl Meissen der Produktionsort war, lag die höfische und kommerzielle Steuerung eng bei Dresden. Porzellanvermögen und Hofaufträge schufen eine besondere Luxuswirtschaft. Diese Dynastien binden Dresdens Ruf an Keramikluxus.",
-        "aboutEn": "Though Meissen was the production site, court and commercial control sat close to Dresden. Porcelain wealth and court orders created a distinctive luxury economy. These dynasties bind Dresden’s reputation to ceramic luxury.",
-        "source": "https://de.wikipedia.org/wiki/Porzellanmanufaktur_Mei%C3%9Fen",
-        "sourceLabel": "https://de.wikipedia.org/wiki/Porzellanmanufaktur_Mei%C3%9Fen"
       }
     ],
     "vocab": [
@@ -798,7 +958,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "leipzig": {
     "leadDe": "In Leipzig — wie in ganz Deutschland — dominieren in belegten bundesweiten Listen berufsständische Namen wie Müller oder Schmidt. Eine amtliche Top-10 nur für diese Stadt liegt hier nicht vor; gezeigt wird die nationale Häufigkeit, ergänzt um einflussreiche Familien mit klarem Stadtbezug.",
@@ -818,52 +980,92 @@
         {
           "rank": 1,
           "name": "Müller",
-          "count": 256003
+          "count": 256003,
+          "originDe": "Müller ist ein Berufsname vom Müller, der Getreide mahlt; mittelhochdeutsch mülnære / müller.",
+          "originEn": "Müller is an occupational name from the miller who grinds grain; Middle High German mülnære / müller.",
+          "noteDe": "Weil jedes Dorf eine Mühle brauchte, entstand der Name unabhängig an vielen Orten. Er ist deshalb der häufigste deutsche Familienname in den DFD-Telefoneinträgen. Verwandte Formen sind Mueller und Miller in Auswanderungsländern.",
+          "noteEn": "Because every village needed a mill, the name arose independently in many places. It is therefore the most common German surname in the DFD telephone-entry ranking. Related forms include Mueller and Miller in emigration countries."
         },
         {
           "rank": 2,
           "name": "Schmidt",
-          "count": 190584
+          "count": 190584,
+          "originDe": "Schmidt kommt vom Schmied (mittelhochdeutsch smit) und bezeichnet den Metallhandwerker.",
+          "originEn": "Schmidt comes from the smith (Middle High German smit) and names the metal craftsman.",
+          "noteDe": "Schmiede waren in Siedlungen unverzichtbar, daher verbreitete sich der Name flächendeckend. Schreibvarianten wie Schmitt, Schmid und Schmitz sind regional üblich. In den DFD-Daten steht Schmidt knapp hinter Müller.",
+          "noteEn": "Smiths were essential in settlements, so the name spread widely. Spellings such as Schmitt, Schmid and Schmitz are regional variants. In the DFD data Schmidt ranks just behind Müller."
         },
         {
           "rank": 3,
           "name": "Schneider",
-          "count": 115749
+          "count": 115749,
+          "originDe": "Schneider ist ein Berufsname vom Zuschneider/Schneidermeister (mittelhochdeutsch snīdære).",
+          "originEn": "Schneider is an occupational name from the cutter/tailor (Middle High German snīdære).",
+          "noteDe": "Das Schneidereihandwerk war in Städten und Märkten verbreitet, was die Häufigkeit erklärt. Der Name blieb in deutschsprachigen Gebieten stabil. Verwandt ist das englische Taylor als Berufsäquivalent, aber Schneider ist die deutsche Form.",
+          "noteEn": "Tailoring was common in towns and markets, which explains the frequency. The name stayed stable in German-speaking areas. English Taylor is an occupational equivalent, but Schneider is the German form."
         },
         {
           "rank": 4,
           "name": "Fischer",
-          "count": 97658
+          "count": 97658,
+          "originDe": "Fischer bezeichnet den Beruf des Fischers bzw. Fischhändlers.",
+          "originEn": "Fischer denotes the occupation of fisherman or fishmonger.",
+          "noteDe": "An Flüssen, Seen und Küsten entstand der Name besonders oft. Er gehört zu den klassischen deutschen Berufsnamen. Die Häufigkeit spiegelt die Bedeutung der Fischerei in der Alltagswirtschaft wider.",
+          "noteEn": "Along rivers, lakes and coasts the name arose especially often. It belongs to the classic German occupational surnames. Its frequency reflects fishing’s role in everyday economies."
         },
         {
           "rank": 5,
           "name": "Weber",
-          "count": 86061
+          "count": 86061,
+          "originDe": "Weber ist der Berufsname des Tuchwebenden (mittelhochdeutsch wëber).",
+          "originEn": "Weber is the occupational name of the cloth weaver (Middle High German wëber).",
+          "noteDe": "Textilhandwerk war vor der Industrialisierung weit verbreitet. Deshalb erscheint Weber in ganz Deutschland häufig. Verwandte Formen gibt es in Nachbarsprachen (z. B. Weaver).",
+          "noteEn": "Textile crafts were widespread before industrialisation. That is why Weber is common across Germany. Related forms exist in neighbouring languages (e.g. Weaver)."
         },
         {
           "rank": 6,
           "name": "Meyer",
-          "count": 83586
+          "count": 83586,
+          "originDe": "Meyer (auch Meier, Maier, Mayer) geht auf den Meier zurück: Verwalter eines Hofes oder Pächter.",
+          "originEn": "Meyer (also Meier, Maier, Mayer) goes back to the Meier: farm steward or tenant.",
+          "noteDe": "Der Titel war in der Agrargesellschaft häufig, daher viele unabhängige Namensentstehungen. Die Schreibweisen schwanken stark nach Region. In Norddeutschland ist Meyer besonders geläufig.",
+          "noteEn": "The title was common in agrarian society, so the name arose independently many times. Spellings vary strongly by region. In northern Germany Meyer is especially familiar."
         },
         {
           "rank": 7,
           "name": "Wagner",
-          "count": 79732
+          "count": 79732,
+          "originDe": "Wagner ist der Berufsname des Wagenbauers oder Fuhrunternehmers.",
+          "originEn": "Wagner is the occupational name of the cartwright or wagoner.",
+          "noteDe": "Transport und Handwerk mit Wagen machten den Namen alltäglich. Er ist im Süden und Westen Deutschlands besonders präsent. Die Berufswurzel bleibt in der modernen Form erkennbar.",
+          "noteEn": "Transport and cart crafts made the name everyday. It is especially present in southern and western Germany. The occupational root remains visible in the modern form."
         },
         {
           "rank": 8,
           "name": "Becker",
-          "count": 74009
+          "count": 74009,
+          "originDe": "Becker kommt vom Bäcker (mittelhochdeutsch becker).",
+          "originEn": "Becker comes from the baker (Middle High German becker).",
+          "noteDe": "Bäckereien gehörten zur Grundversorgung jeder Siedlung. Deshalb ist Becker ein flächendeckender Berufsname. Varianten wie Bäcker und Beck kommen regional vor.",
+          "noteEn": "Bakeries were part of every settlement’s basic supply. That makes Becker a nationwide occupational surname. Variants such as Bäcker and Beck occur regionally."
         },
         {
           "rank": 9,
           "name": "Schulz",
-          "count": 73736
+          "count": 73736,
+          "originDe": "Schulz / Schulze bezeichnete den Dorfschulzen, also den Ortsvorsteher oder Schultheiß.",
+          "originEn": "Schulz / Schulze named the village headman (Schultheiß).",
+          "noteDe": "Das Amt existierte in vielen Dörfern, daher hohe Häufigkeit. Besonders im Osten und Norden Deutschlands ist Schulz verbreitet. Es ist eher ein Amts- als ein Handwerksname.",
+          "noteEn": "The office existed in many villages, hence the high frequency. Schulz is especially common in eastern and northern Germany. It is more an office-name than a craft-name."
         },
         {
           "rank": 10,
           "name": "Hoffmann",
-          "count": 71440
+          "count": 71440,
+          "originDe": "Hoffmann bedeutet etwa „Mann vom Hof“: Hofbewohner, Verwalter oder Bauer auf einem Hof.",
+          "originEn": "Hoffmann means roughly “man of the farm/court”: farm resident, steward or farmer.",
+          "noteDe": "Hof als Wohn- und Wirtschaftseinheit erzeugte den Namen an vielen Orten. Schreibweisen wie Hofmann sind üblich. Er zählt zu den zehn häufigsten deutschen Familiennamen in der DFD-Liste.",
+          "noteEn": "The farmstead as living and economic unit produced the name in many places. Spellings such as Hofmann are common. It ranks among the ten most frequent German surnames in the DFD list."
         }
       ]
     },
@@ -896,15 +1098,6 @@
         "sourceLabel": "https://de.wikipedia.org/wiki/Joseph_Meyer_(Verleger)"
       },
       {
-        "name": "Familie Schimmel / Handelsmessen",
-        "originDe": "Leipziger Kaufmannsdynastien finanzierten Pelz-, Textil- und Messehandel.",
-        "originEn": "Leipzig merchant dynasties financed fur, textile and fair trade.",
-        "aboutDe": "Über die Mustermesse stiegen Handelshäuser zu überregionalem Reichtum auf. Villen in Musikviertel und Plagwitz erzählen von diesem Kapital. Die Kaufmannsfamilien formten Leipzigs bürgerliche Elite.",
-        "aboutEn": "Through the sample fair, trading houses rose to supra-regional wealth. Villas in the music district and Plagwitz tell of that capital. Merchant families shaped Leipzig’s bourgeois elite.",
-        "source": "https://de.wikipedia.org/wiki/Leipziger_Messe",
-        "sourceLabel": "https://de.wikipedia.org/wiki/Leipziger_Messe"
-      },
-      {
         "name": "Familie Speck von Sternburg",
         "originDe": "Speck von Sternburg ist eine Leipziger Kaufmanns- und Adelsfamilie mit Brauerei- und Handelsvermögen.",
         "originEn": "Speck von Sternburg is a Leipzig merchant and noble family with brewery and trading wealth.",
@@ -931,7 +1124,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "stuttgart": {
     "leadDe": "In Stuttgart — wie in ganz Deutschland — dominieren in belegten bundesweiten Listen berufsständische Namen wie Müller oder Schmidt. Eine amtliche Top-10 nur für diese Stadt liegt hier nicht vor; gezeigt wird die nationale Häufigkeit, ergänzt um einflussreiche Familien mit klarem Stadtbezug.",
@@ -951,52 +1146,92 @@
         {
           "rank": 1,
           "name": "Müller",
-          "count": 256003
+          "count": 256003,
+          "originDe": "Müller ist ein Berufsname vom Müller, der Getreide mahlt; mittelhochdeutsch mülnære / müller.",
+          "originEn": "Müller is an occupational name from the miller who grinds grain; Middle High German mülnære / müller.",
+          "noteDe": "Weil jedes Dorf eine Mühle brauchte, entstand der Name unabhängig an vielen Orten. Er ist deshalb der häufigste deutsche Familienname in den DFD-Telefoneinträgen. Verwandte Formen sind Mueller und Miller in Auswanderungsländern.",
+          "noteEn": "Because every village needed a mill, the name arose independently in many places. It is therefore the most common German surname in the DFD telephone-entry ranking. Related forms include Mueller and Miller in emigration countries."
         },
         {
           "rank": 2,
           "name": "Schmidt",
-          "count": 190584
+          "count": 190584,
+          "originDe": "Schmidt kommt vom Schmied (mittelhochdeutsch smit) und bezeichnet den Metallhandwerker.",
+          "originEn": "Schmidt comes from the smith (Middle High German smit) and names the metal craftsman.",
+          "noteDe": "Schmiede waren in Siedlungen unverzichtbar, daher verbreitete sich der Name flächendeckend. Schreibvarianten wie Schmitt, Schmid und Schmitz sind regional üblich. In den DFD-Daten steht Schmidt knapp hinter Müller.",
+          "noteEn": "Smiths were essential in settlements, so the name spread widely. Spellings such as Schmitt, Schmid and Schmitz are regional variants. In the DFD data Schmidt ranks just behind Müller."
         },
         {
           "rank": 3,
           "name": "Schneider",
-          "count": 115749
+          "count": 115749,
+          "originDe": "Schneider ist ein Berufsname vom Zuschneider/Schneidermeister (mittelhochdeutsch snīdære).",
+          "originEn": "Schneider is an occupational name from the cutter/tailor (Middle High German snīdære).",
+          "noteDe": "Das Schneidereihandwerk war in Städten und Märkten verbreitet, was die Häufigkeit erklärt. Der Name blieb in deutschsprachigen Gebieten stabil. Verwandt ist das englische Taylor als Berufsäquivalent, aber Schneider ist die deutsche Form.",
+          "noteEn": "Tailoring was common in towns and markets, which explains the frequency. The name stayed stable in German-speaking areas. English Taylor is an occupational equivalent, but Schneider is the German form."
         },
         {
           "rank": 4,
           "name": "Fischer",
-          "count": 97658
+          "count": 97658,
+          "originDe": "Fischer bezeichnet den Beruf des Fischers bzw. Fischhändlers.",
+          "originEn": "Fischer denotes the occupation of fisherman or fishmonger.",
+          "noteDe": "An Flüssen, Seen und Küsten entstand der Name besonders oft. Er gehört zu den klassischen deutschen Berufsnamen. Die Häufigkeit spiegelt die Bedeutung der Fischerei in der Alltagswirtschaft wider.",
+          "noteEn": "Along rivers, lakes and coasts the name arose especially often. It belongs to the classic German occupational surnames. Its frequency reflects fishing’s role in everyday economies."
         },
         {
           "rank": 5,
           "name": "Weber",
-          "count": 86061
+          "count": 86061,
+          "originDe": "Weber ist der Berufsname des Tuchwebenden (mittelhochdeutsch wëber).",
+          "originEn": "Weber is the occupational name of the cloth weaver (Middle High German wëber).",
+          "noteDe": "Textilhandwerk war vor der Industrialisierung weit verbreitet. Deshalb erscheint Weber in ganz Deutschland häufig. Verwandte Formen gibt es in Nachbarsprachen (z. B. Weaver).",
+          "noteEn": "Textile crafts were widespread before industrialisation. That is why Weber is common across Germany. Related forms exist in neighbouring languages (e.g. Weaver)."
         },
         {
           "rank": 6,
           "name": "Meyer",
-          "count": 83586
+          "count": 83586,
+          "originDe": "Meyer (auch Meier, Maier, Mayer) geht auf den Meier zurück: Verwalter eines Hofes oder Pächter.",
+          "originEn": "Meyer (also Meier, Maier, Mayer) goes back to the Meier: farm steward or tenant.",
+          "noteDe": "Der Titel war in der Agrargesellschaft häufig, daher viele unabhängige Namensentstehungen. Die Schreibweisen schwanken stark nach Region. In Norddeutschland ist Meyer besonders geläufig.",
+          "noteEn": "The title was common in agrarian society, so the name arose independently many times. Spellings vary strongly by region. In northern Germany Meyer is especially familiar."
         },
         {
           "rank": 7,
           "name": "Wagner",
-          "count": 79732
+          "count": 79732,
+          "originDe": "Wagner ist der Berufsname des Wagenbauers oder Fuhrunternehmers.",
+          "originEn": "Wagner is the occupational name of the cartwright or wagoner.",
+          "noteDe": "Transport und Handwerk mit Wagen machten den Namen alltäglich. Er ist im Süden und Westen Deutschlands besonders präsent. Die Berufswurzel bleibt in der modernen Form erkennbar.",
+          "noteEn": "Transport and cart crafts made the name everyday. It is especially present in southern and western Germany. The occupational root remains visible in the modern form."
         },
         {
           "rank": 8,
           "name": "Becker",
-          "count": 74009
+          "count": 74009,
+          "originDe": "Becker kommt vom Bäcker (mittelhochdeutsch becker).",
+          "originEn": "Becker comes from the baker (Middle High German becker).",
+          "noteDe": "Bäckereien gehörten zur Grundversorgung jeder Siedlung. Deshalb ist Becker ein flächendeckender Berufsname. Varianten wie Bäcker und Beck kommen regional vor.",
+          "noteEn": "Bakeries were part of every settlement’s basic supply. That makes Becker a nationwide occupational surname. Variants such as Bäcker and Beck occur regionally."
         },
         {
           "rank": 9,
           "name": "Schulz",
-          "count": 73736
+          "count": 73736,
+          "originDe": "Schulz / Schulze bezeichnete den Dorfschulzen, also den Ortsvorsteher oder Schultheiß.",
+          "originEn": "Schulz / Schulze named the village headman (Schultheiß).",
+          "noteDe": "Das Amt existierte in vielen Dörfern, daher hohe Häufigkeit. Besonders im Osten und Norden Deutschlands ist Schulz verbreitet. Es ist eher ein Amts- als ein Handwerksname.",
+          "noteEn": "The office existed in many villages, hence the high frequency. Schulz is especially common in eastern and northern Germany. It is more an office-name than a craft-name."
         },
         {
           "rank": 10,
           "name": "Hoffmann",
-          "count": 71440
+          "count": 71440,
+          "originDe": "Hoffmann bedeutet etwa „Mann vom Hof“: Hofbewohner, Verwalter oder Bauer auf einem Hof.",
+          "originEn": "Hoffmann means roughly “man of the farm/court”: farm resident, steward or farmer.",
+          "noteDe": "Hof als Wohn- und Wirtschaftseinheit erzeugte den Namen an vielen Orten. Schreibweisen wie Hofmann sind üblich. Er zählt zu den zehn häufigsten deutschen Familiennamen in der DFD-Liste.",
+          "noteEn": "The farmstead as living and economic unit produced the name in many places. Spellings such as Hofmann are common. It ranks among the ten most frequent German surnames in the DFD list."
         }
       ]
     },
@@ -1018,15 +1253,6 @@
         "aboutEn": "Robert Bosch founded a global electrical and automotive-tech company in Stuttgart. Family foundations shape education and civic life in the region. The Bosch name is identical with Stuttgart’s industrial identity.",
         "source": "https://de.wikipedia.org/wiki/Robert_Bosch",
         "sourceLabel": "https://de.wikipedia.org/wiki/Robert_Bosch"
-      },
-      {
-        "name": "Daimler / Mercedes-Kontext",
-        "originDe": "Daimler verweist auf Gottlieb Daimler und die Unternehmenskultur rund um Mercedes-Benz in Stuttgart.",
-        "originEn": "Daimler refers to Gottlieb Daimler and the corporate culture around Mercedes-Benz in Stuttgart.",
-        "aboutDe": "Von Cannstatt und Stuttgart aus entstand die Automobilindustrie, die die Stadt reich machte. Eigentümer- und Gründerlinien sowie spätere Konzerne sitzen eng an der Stadt. Stuttgart gilt deshalb als Hauptstadt des deutschen Autovermögens.",
-        "aboutEn": "From Cannstatt and Stuttgart grew the car industry that enriched the city. Founder lines and later corporations sit close to the city. Stuttgart is therefore seen as the capital of German auto wealth.",
-        "source": "https://de.wikipedia.org/wiki/Gottlieb_Daimler",
-        "sourceLabel": "https://de.wikipedia.org/wiki/Gottlieb_Daimler"
       },
       {
         "name": "Porsche",
@@ -1064,7 +1290,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "bremen": {
     "leadDe": "In Bremen — wie in ganz Deutschland — dominieren in belegten bundesweiten Listen berufsständische Namen wie Müller oder Schmidt. Eine amtliche Top-10 nur für diese Stadt liegt hier nicht vor; gezeigt wird die nationale Häufigkeit, ergänzt um einflussreiche Familien mit klarem Stadtbezug.",
@@ -1084,52 +1312,92 @@
         {
           "rank": 1,
           "name": "Müller",
-          "count": 256003
+          "count": 256003,
+          "originDe": "Müller ist ein Berufsname vom Müller, der Getreide mahlt; mittelhochdeutsch mülnære / müller.",
+          "originEn": "Müller is an occupational name from the miller who grinds grain; Middle High German mülnære / müller.",
+          "noteDe": "Weil jedes Dorf eine Mühle brauchte, entstand der Name unabhängig an vielen Orten. Er ist deshalb der häufigste deutsche Familienname in den DFD-Telefoneinträgen. Verwandte Formen sind Mueller und Miller in Auswanderungsländern.",
+          "noteEn": "Because every village needed a mill, the name arose independently in many places. It is therefore the most common German surname in the DFD telephone-entry ranking. Related forms include Mueller and Miller in emigration countries."
         },
         {
           "rank": 2,
           "name": "Schmidt",
-          "count": 190584
+          "count": 190584,
+          "originDe": "Schmidt kommt vom Schmied (mittelhochdeutsch smit) und bezeichnet den Metallhandwerker.",
+          "originEn": "Schmidt comes from the smith (Middle High German smit) and names the metal craftsman.",
+          "noteDe": "Schmiede waren in Siedlungen unverzichtbar, daher verbreitete sich der Name flächendeckend. Schreibvarianten wie Schmitt, Schmid und Schmitz sind regional üblich. In den DFD-Daten steht Schmidt knapp hinter Müller.",
+          "noteEn": "Smiths were essential in settlements, so the name spread widely. Spellings such as Schmitt, Schmid and Schmitz are regional variants. In the DFD data Schmidt ranks just behind Müller."
         },
         {
           "rank": 3,
           "name": "Schneider",
-          "count": 115749
+          "count": 115749,
+          "originDe": "Schneider ist ein Berufsname vom Zuschneider/Schneidermeister (mittelhochdeutsch snīdære).",
+          "originEn": "Schneider is an occupational name from the cutter/tailor (Middle High German snīdære).",
+          "noteDe": "Das Schneidereihandwerk war in Städten und Märkten verbreitet, was die Häufigkeit erklärt. Der Name blieb in deutschsprachigen Gebieten stabil. Verwandt ist das englische Taylor als Berufsäquivalent, aber Schneider ist die deutsche Form.",
+          "noteEn": "Tailoring was common in towns and markets, which explains the frequency. The name stayed stable in German-speaking areas. English Taylor is an occupational equivalent, but Schneider is the German form."
         },
         {
           "rank": 4,
           "name": "Fischer",
-          "count": 97658
+          "count": 97658,
+          "originDe": "Fischer bezeichnet den Beruf des Fischers bzw. Fischhändlers.",
+          "originEn": "Fischer denotes the occupation of fisherman or fishmonger.",
+          "noteDe": "An Flüssen, Seen und Küsten entstand der Name besonders oft. Er gehört zu den klassischen deutschen Berufsnamen. Die Häufigkeit spiegelt die Bedeutung der Fischerei in der Alltagswirtschaft wider.",
+          "noteEn": "Along rivers, lakes and coasts the name arose especially often. It belongs to the classic German occupational surnames. Its frequency reflects fishing’s role in everyday economies."
         },
         {
           "rank": 5,
           "name": "Weber",
-          "count": 86061
+          "count": 86061,
+          "originDe": "Weber ist der Berufsname des Tuchwebenden (mittelhochdeutsch wëber).",
+          "originEn": "Weber is the occupational name of the cloth weaver (Middle High German wëber).",
+          "noteDe": "Textilhandwerk war vor der Industrialisierung weit verbreitet. Deshalb erscheint Weber in ganz Deutschland häufig. Verwandte Formen gibt es in Nachbarsprachen (z. B. Weaver).",
+          "noteEn": "Textile crafts were widespread before industrialisation. That is why Weber is common across Germany. Related forms exist in neighbouring languages (e.g. Weaver)."
         },
         {
           "rank": 6,
           "name": "Meyer",
-          "count": 83586
+          "count": 83586,
+          "originDe": "Meyer (auch Meier, Maier, Mayer) geht auf den Meier zurück: Verwalter eines Hofes oder Pächter.",
+          "originEn": "Meyer (also Meier, Maier, Mayer) goes back to the Meier: farm steward or tenant.",
+          "noteDe": "Der Titel war in der Agrargesellschaft häufig, daher viele unabhängige Namensentstehungen. Die Schreibweisen schwanken stark nach Region. In Norddeutschland ist Meyer besonders geläufig.",
+          "noteEn": "The title was common in agrarian society, so the name arose independently many times. Spellings vary strongly by region. In northern Germany Meyer is especially familiar."
         },
         {
           "rank": 7,
           "name": "Wagner",
-          "count": 79732
+          "count": 79732,
+          "originDe": "Wagner ist der Berufsname des Wagenbauers oder Fuhrunternehmers.",
+          "originEn": "Wagner is the occupational name of the cartwright or wagoner.",
+          "noteDe": "Transport und Handwerk mit Wagen machten den Namen alltäglich. Er ist im Süden und Westen Deutschlands besonders präsent. Die Berufswurzel bleibt in der modernen Form erkennbar.",
+          "noteEn": "Transport and cart crafts made the name everyday. It is especially present in southern and western Germany. The occupational root remains visible in the modern form."
         },
         {
           "rank": 8,
           "name": "Becker",
-          "count": 74009
+          "count": 74009,
+          "originDe": "Becker kommt vom Bäcker (mittelhochdeutsch becker).",
+          "originEn": "Becker comes from the baker (Middle High German becker).",
+          "noteDe": "Bäckereien gehörten zur Grundversorgung jeder Siedlung. Deshalb ist Becker ein flächendeckender Berufsname. Varianten wie Bäcker und Beck kommen regional vor.",
+          "noteEn": "Bakeries were part of every settlement’s basic supply. That makes Becker a nationwide occupational surname. Variants such as Bäcker and Beck occur regionally."
         },
         {
           "rank": 9,
           "name": "Schulz",
-          "count": 73736
+          "count": 73736,
+          "originDe": "Schulz / Schulze bezeichnete den Dorfschulzen, also den Ortsvorsteher oder Schultheiß.",
+          "originEn": "Schulz / Schulze named the village headman (Schultheiß).",
+          "noteDe": "Das Amt existierte in vielen Dörfern, daher hohe Häufigkeit. Besonders im Osten und Norden Deutschlands ist Schulz verbreitet. Es ist eher ein Amts- als ein Handwerksname.",
+          "noteEn": "The office existed in many villages, hence the high frequency. Schulz is especially common in eastern and northern Germany. It is more an office-name than a craft-name."
         },
         {
           "rank": 10,
           "name": "Hoffmann",
-          "count": 71440
+          "count": 71440,
+          "originDe": "Hoffmann bedeutet etwa „Mann vom Hof“: Hofbewohner, Verwalter oder Bauer auf einem Hof.",
+          "originEn": "Hoffmann means roughly “man of the farm/court”: farm resident, steward or farmer.",
+          "noteDe": "Hof als Wohn- und Wirtschaftseinheit erzeugte den Namen an vielen Orten. Schreibweisen wie Hofmann sind üblich. Er zählt zu den zehn häufigsten deutschen Familiennamen in der DFD-Liste.",
+          "noteEn": "The farmstead as living and economic unit produced the name in many places. Spellings such as Hofmann are common. It ranks among the ten most frequent German surnames in the DFD list."
         }
       ]
     },
@@ -1217,52 +1485,92 @@
         {
           "rank": 1,
           "name": "Müller",
-          "count": 256003
+          "count": 256003,
+          "originDe": "Müller ist ein Berufsname vom Müller, der Getreide mahlt; mittelhochdeutsch mülnære / müller.",
+          "originEn": "Müller is an occupational name from the miller who grinds grain; Middle High German mülnære / müller.",
+          "noteDe": "Weil jedes Dorf eine Mühle brauchte, entstand der Name unabhängig an vielen Orten. Er ist deshalb der häufigste deutsche Familienname in den DFD-Telefoneinträgen. Verwandte Formen sind Mueller und Miller in Auswanderungsländern.",
+          "noteEn": "Because every village needed a mill, the name arose independently in many places. It is therefore the most common German surname in the DFD telephone-entry ranking. Related forms include Mueller and Miller in emigration countries."
         },
         {
           "rank": 2,
           "name": "Schmidt",
-          "count": 190584
+          "count": 190584,
+          "originDe": "Schmidt kommt vom Schmied (mittelhochdeutsch smit) und bezeichnet den Metallhandwerker.",
+          "originEn": "Schmidt comes from the smith (Middle High German smit) and names the metal craftsman.",
+          "noteDe": "Schmiede waren in Siedlungen unverzichtbar, daher verbreitete sich der Name flächendeckend. Schreibvarianten wie Schmitt, Schmid und Schmitz sind regional üblich. In den DFD-Daten steht Schmidt knapp hinter Müller.",
+          "noteEn": "Smiths were essential in settlements, so the name spread widely. Spellings such as Schmitt, Schmid and Schmitz are regional variants. In the DFD data Schmidt ranks just behind Müller."
         },
         {
           "rank": 3,
           "name": "Schneider",
-          "count": 115749
+          "count": 115749,
+          "originDe": "Schneider ist ein Berufsname vom Zuschneider/Schneidermeister (mittelhochdeutsch snīdære).",
+          "originEn": "Schneider is an occupational name from the cutter/tailor (Middle High German snīdære).",
+          "noteDe": "Das Schneidereihandwerk war in Städten und Märkten verbreitet, was die Häufigkeit erklärt. Der Name blieb in deutschsprachigen Gebieten stabil. Verwandt ist das englische Taylor als Berufsäquivalent, aber Schneider ist die deutsche Form.",
+          "noteEn": "Tailoring was common in towns and markets, which explains the frequency. The name stayed stable in German-speaking areas. English Taylor is an occupational equivalent, but Schneider is the German form."
         },
         {
           "rank": 4,
           "name": "Fischer",
-          "count": 97658
+          "count": 97658,
+          "originDe": "Fischer bezeichnet den Beruf des Fischers bzw. Fischhändlers.",
+          "originEn": "Fischer denotes the occupation of fisherman or fishmonger.",
+          "noteDe": "An Flüssen, Seen und Küsten entstand der Name besonders oft. Er gehört zu den klassischen deutschen Berufsnamen. Die Häufigkeit spiegelt die Bedeutung der Fischerei in der Alltagswirtschaft wider.",
+          "noteEn": "Along rivers, lakes and coasts the name arose especially often. It belongs to the classic German occupational surnames. Its frequency reflects fishing’s role in everyday economies."
         },
         {
           "rank": 5,
           "name": "Weber",
-          "count": 86061
+          "count": 86061,
+          "originDe": "Weber ist der Berufsname des Tuchwebenden (mittelhochdeutsch wëber).",
+          "originEn": "Weber is the occupational name of the cloth weaver (Middle High German wëber).",
+          "noteDe": "Textilhandwerk war vor der Industrialisierung weit verbreitet. Deshalb erscheint Weber in ganz Deutschland häufig. Verwandte Formen gibt es in Nachbarsprachen (z. B. Weaver).",
+          "noteEn": "Textile crafts were widespread before industrialisation. That is why Weber is common across Germany. Related forms exist in neighbouring languages (e.g. Weaver)."
         },
         {
           "rank": 6,
           "name": "Meyer",
-          "count": 83586
+          "count": 83586,
+          "originDe": "Meyer (auch Meier, Maier, Mayer) geht auf den Meier zurück: Verwalter eines Hofes oder Pächter.",
+          "originEn": "Meyer (also Meier, Maier, Mayer) goes back to the Meier: farm steward or tenant.",
+          "noteDe": "Der Titel war in der Agrargesellschaft häufig, daher viele unabhängige Namensentstehungen. Die Schreibweisen schwanken stark nach Region. In Norddeutschland ist Meyer besonders geläufig.",
+          "noteEn": "The title was common in agrarian society, so the name arose independently many times. Spellings vary strongly by region. In northern Germany Meyer is especially familiar."
         },
         {
           "rank": 7,
           "name": "Wagner",
-          "count": 79732
+          "count": 79732,
+          "originDe": "Wagner ist der Berufsname des Wagenbauers oder Fuhrunternehmers.",
+          "originEn": "Wagner is the occupational name of the cartwright or wagoner.",
+          "noteDe": "Transport und Handwerk mit Wagen machten den Namen alltäglich. Er ist im Süden und Westen Deutschlands besonders präsent. Die Berufswurzel bleibt in der modernen Form erkennbar.",
+          "noteEn": "Transport and cart crafts made the name everyday. It is especially present in southern and western Germany. The occupational root remains visible in the modern form."
         },
         {
           "rank": 8,
           "name": "Becker",
-          "count": 74009
+          "count": 74009,
+          "originDe": "Becker kommt vom Bäcker (mittelhochdeutsch becker).",
+          "originEn": "Becker comes from the baker (Middle High German becker).",
+          "noteDe": "Bäckereien gehörten zur Grundversorgung jeder Siedlung. Deshalb ist Becker ein flächendeckender Berufsname. Varianten wie Bäcker und Beck kommen regional vor.",
+          "noteEn": "Bakeries were part of every settlement’s basic supply. That makes Becker a nationwide occupational surname. Variants such as Bäcker and Beck occur regionally."
         },
         {
           "rank": 9,
           "name": "Schulz",
-          "count": 73736
+          "count": 73736,
+          "originDe": "Schulz / Schulze bezeichnete den Dorfschulzen, also den Ortsvorsteher oder Schultheiß.",
+          "originEn": "Schulz / Schulze named the village headman (Schultheiß).",
+          "noteDe": "Das Amt existierte in vielen Dörfern, daher hohe Häufigkeit. Besonders im Osten und Norden Deutschlands ist Schulz verbreitet. Es ist eher ein Amts- als ein Handwerksname.",
+          "noteEn": "The office existed in many villages, hence the high frequency. Schulz is especially common in eastern and northern Germany. It is more an office-name than a craft-name."
         },
         {
           "rank": 10,
           "name": "Hoffmann",
-          "count": 71440
+          "count": 71440,
+          "originDe": "Hoffmann bedeutet etwa „Mann vom Hof“: Hofbewohner, Verwalter oder Bauer auf einem Hof.",
+          "originEn": "Hoffmann means roughly “man of the farm/court”: farm resident, steward or farmer.",
+          "noteDe": "Hof als Wohn- und Wirtschaftseinheit erzeugte den Namen an vielen Orten. Schreibweisen wie Hofmann sind üblich. Er zählt zu den zehn häufigsten deutschen Familiennamen in der DFD-Liste.",
+          "noteEn": "The farmstead as living and economic unit produced the name in many places. Spellings such as Hofmann are common. It ranks among the ten most frequent German surnames in the DFD list."
         }
       ]
     },
@@ -1275,24 +1583,6 @@
         "aboutEn": "The Tuchers shaped trade, politics and foundations of imperial Nuremberg. Their name appears in streets, endowments and the Tucher brewing tradition. They belong to the core of Nuremberg’s patriciate.",
         "source": "https://de.wikipedia.org/wiki/Tucher_von_Simmelsdorf",
         "sourceLabel": "https://de.wikipedia.org/wiki/Tucher_von_Simmelsdorf"
-      },
-      {
-        "name": "Familie Fugger-Bezug / Oberdeutsche Kaufleute",
-        "originDe": "Nürnberg war Knoten oberdeutscher Kaufmannsnetze, die mit Augsburger Häusern wie den Fuggern kooperierten.",
-        "originEn": "Nuremberg was a node of Upper German merchant networks that cooperated with Augsburg houses such as the Fuggers.",
-        "aboutDe": "Reichsstädtische Handelshäuser in Nürnberg hielten Fernhandelskapital und Metallgeschäfte. Ihr Reichtum finanzierte Kunst der Dürer-Zeit. Diese Dynastien erklären Nürnbergs spätmittelalterliche Wirtschaftsmacht.",
-        "aboutEn": "Imperial-city trading houses in Nuremberg held long-distance and metal-trade capital. Their wealth financed art of the Dürer era. These dynasties explain Nuremberg’s late-medieval economic power.",
-        "source": "https://de.wikipedia.org/wiki/Geschichte_der_Stadt_N%C3%BCrnberg",
-        "sourceLabel": "https://de.wikipedia.org/wiki/Geschichte_der_Stadt_N%C3%BCrnberg"
-      },
-      {
-        "name": "Familie Manoli / Industrie",
-        "originDe": "Nürnberger Industriellenfamilien bauten Spielwaren-, Bleistift- und Maschinenfabriken auf.",
-        "originEn": "Nuremberg industrial families built toy, pencil and machine factories.",
-        "aboutDe": "Marken wie Faber-Castell (Stein bei Nürnberg) und städtische Spielwarenproduzenten schufen regionales Vermögen. Nürnberg wurde zum Industrie- und Exportzentrum Frankens. Die Unternehmerfamilien tragen diesen Ruf.",
-        "aboutEn": "Brands such as Faber-Castell (Stein near Nuremberg) and city toy makers created regional wealth. Nuremberg became Franconia’s industry and export hub. Entrepreneurial families carry that reputation.",
-        "source": "https://de.wikipedia.org/wiki/Faber-Castell",
-        "sourceLabel": "https://de.wikipedia.org/wiki/Faber-Castell"
       },
       {
         "name": "Faber-Castell",
@@ -1330,7 +1620,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "duesseldorf": {
     "leadDe": "In Duesseldorf — wie in ganz Deutschland — dominieren in belegten bundesweiten Listen berufsständische Namen wie Müller oder Schmidt. Eine amtliche Top-10 nur für diese Stadt liegt hier nicht vor; gezeigt wird die nationale Häufigkeit, ergänzt um einflussreiche Familien mit klarem Stadtbezug.",
@@ -1350,52 +1642,92 @@
         {
           "rank": 1,
           "name": "Müller",
-          "count": 256003
+          "count": 256003,
+          "originDe": "Müller ist ein Berufsname vom Müller, der Getreide mahlt; mittelhochdeutsch mülnære / müller.",
+          "originEn": "Müller is an occupational name from the miller who grinds grain; Middle High German mülnære / müller.",
+          "noteDe": "Weil jedes Dorf eine Mühle brauchte, entstand der Name unabhängig an vielen Orten. Er ist deshalb der häufigste deutsche Familienname in den DFD-Telefoneinträgen. Verwandte Formen sind Mueller und Miller in Auswanderungsländern.",
+          "noteEn": "Because every village needed a mill, the name arose independently in many places. It is therefore the most common German surname in the DFD telephone-entry ranking. Related forms include Mueller and Miller in emigration countries."
         },
         {
           "rank": 2,
           "name": "Schmidt",
-          "count": 190584
+          "count": 190584,
+          "originDe": "Schmidt kommt vom Schmied (mittelhochdeutsch smit) und bezeichnet den Metallhandwerker.",
+          "originEn": "Schmidt comes from the smith (Middle High German smit) and names the metal craftsman.",
+          "noteDe": "Schmiede waren in Siedlungen unverzichtbar, daher verbreitete sich der Name flächendeckend. Schreibvarianten wie Schmitt, Schmid und Schmitz sind regional üblich. In den DFD-Daten steht Schmidt knapp hinter Müller.",
+          "noteEn": "Smiths were essential in settlements, so the name spread widely. Spellings such as Schmitt, Schmid and Schmitz are regional variants. In the DFD data Schmidt ranks just behind Müller."
         },
         {
           "rank": 3,
           "name": "Schneider",
-          "count": 115749
+          "count": 115749,
+          "originDe": "Schneider ist ein Berufsname vom Zuschneider/Schneidermeister (mittelhochdeutsch snīdære).",
+          "originEn": "Schneider is an occupational name from the cutter/tailor (Middle High German snīdære).",
+          "noteDe": "Das Schneidereihandwerk war in Städten und Märkten verbreitet, was die Häufigkeit erklärt. Der Name blieb in deutschsprachigen Gebieten stabil. Verwandt ist das englische Taylor als Berufsäquivalent, aber Schneider ist die deutsche Form.",
+          "noteEn": "Tailoring was common in towns and markets, which explains the frequency. The name stayed stable in German-speaking areas. English Taylor is an occupational equivalent, but Schneider is the German form."
         },
         {
           "rank": 4,
           "name": "Fischer",
-          "count": 97658
+          "count": 97658,
+          "originDe": "Fischer bezeichnet den Beruf des Fischers bzw. Fischhändlers.",
+          "originEn": "Fischer denotes the occupation of fisherman or fishmonger.",
+          "noteDe": "An Flüssen, Seen und Küsten entstand der Name besonders oft. Er gehört zu den klassischen deutschen Berufsnamen. Die Häufigkeit spiegelt die Bedeutung der Fischerei in der Alltagswirtschaft wider.",
+          "noteEn": "Along rivers, lakes and coasts the name arose especially often. It belongs to the classic German occupational surnames. Its frequency reflects fishing’s role in everyday economies."
         },
         {
           "rank": 5,
           "name": "Weber",
-          "count": 86061
+          "count": 86061,
+          "originDe": "Weber ist der Berufsname des Tuchwebenden (mittelhochdeutsch wëber).",
+          "originEn": "Weber is the occupational name of the cloth weaver (Middle High German wëber).",
+          "noteDe": "Textilhandwerk war vor der Industrialisierung weit verbreitet. Deshalb erscheint Weber in ganz Deutschland häufig. Verwandte Formen gibt es in Nachbarsprachen (z. B. Weaver).",
+          "noteEn": "Textile crafts were widespread before industrialisation. That is why Weber is common across Germany. Related forms exist in neighbouring languages (e.g. Weaver)."
         },
         {
           "rank": 6,
           "name": "Meyer",
-          "count": 83586
+          "count": 83586,
+          "originDe": "Meyer (auch Meier, Maier, Mayer) geht auf den Meier zurück: Verwalter eines Hofes oder Pächter.",
+          "originEn": "Meyer (also Meier, Maier, Mayer) goes back to the Meier: farm steward or tenant.",
+          "noteDe": "Der Titel war in der Agrargesellschaft häufig, daher viele unabhängige Namensentstehungen. Die Schreibweisen schwanken stark nach Region. In Norddeutschland ist Meyer besonders geläufig.",
+          "noteEn": "The title was common in agrarian society, so the name arose independently many times. Spellings vary strongly by region. In northern Germany Meyer is especially familiar."
         },
         {
           "rank": 7,
           "name": "Wagner",
-          "count": 79732
+          "count": 79732,
+          "originDe": "Wagner ist der Berufsname des Wagenbauers oder Fuhrunternehmers.",
+          "originEn": "Wagner is the occupational name of the cartwright or wagoner.",
+          "noteDe": "Transport und Handwerk mit Wagen machten den Namen alltäglich. Er ist im Süden und Westen Deutschlands besonders präsent. Die Berufswurzel bleibt in der modernen Form erkennbar.",
+          "noteEn": "Transport and cart crafts made the name everyday. It is especially present in southern and western Germany. The occupational root remains visible in the modern form."
         },
         {
           "rank": 8,
           "name": "Becker",
-          "count": 74009
+          "count": 74009,
+          "originDe": "Becker kommt vom Bäcker (mittelhochdeutsch becker).",
+          "originEn": "Becker comes from the baker (Middle High German becker).",
+          "noteDe": "Bäckereien gehörten zur Grundversorgung jeder Siedlung. Deshalb ist Becker ein flächendeckender Berufsname. Varianten wie Bäcker und Beck kommen regional vor.",
+          "noteEn": "Bakeries were part of every settlement’s basic supply. That makes Becker a nationwide occupational surname. Variants such as Bäcker and Beck occur regionally."
         },
         {
           "rank": 9,
           "name": "Schulz",
-          "count": 73736
+          "count": 73736,
+          "originDe": "Schulz / Schulze bezeichnete den Dorfschulzen, also den Ortsvorsteher oder Schultheiß.",
+          "originEn": "Schulz / Schulze named the village headman (Schultheiß).",
+          "noteDe": "Das Amt existierte in vielen Dörfern, daher hohe Häufigkeit. Besonders im Osten und Norden Deutschlands ist Schulz verbreitet. Es ist eher ein Amts- als ein Handwerksname.",
+          "noteEn": "The office existed in many villages, hence the high frequency. Schulz is especially common in eastern and northern Germany. It is more an office-name than a craft-name."
         },
         {
           "rank": 10,
           "name": "Hoffmann",
-          "count": 71440
+          "count": 71440,
+          "originDe": "Hoffmann bedeutet etwa „Mann vom Hof“: Hofbewohner, Verwalter oder Bauer auf einem Hof.",
+          "originEn": "Hoffmann means roughly “man of the farm/court”: farm resident, steward or farmer.",
+          "noteDe": "Hof als Wohn- und Wirtschaftseinheit erzeugte den Namen an vielen Orten. Schreibweisen wie Hofmann sind üblich. Er zählt zu den zehn häufigsten deutschen Familiennamen in der DFD-Liste.",
+          "noteEn": "The farmstead as living and economic unit produced the name in many places. Spellings such as Hofmann are common. It ranks among the ten most frequent German surnames in the DFD list."
         }
       ]
     },
@@ -1435,15 +1767,6 @@
         "aboutEn": "C.G. Trinkaus bank made Düsseldorf a private-banking place. The family financed Rhenish industrial projects. Their name stands for Düsseldorf’s financial bourgeoisie.",
         "source": "https://de.wikipedia.org/wiki/HSBC_Trinkaus",
         "sourceLabel": "https://de.wikipedia.org/wiki/HSBC_Trinkaus"
-      },
-      {
-        "name": "Familie Voss / Mode- und Messestadt-Kapital",
-        "originDe": "Düsseldorfer Kaufmanns- und Modehandelsfamilien nutzten die Messestadt als Vermögensplattform.",
-        "originEn": "Düsseldorf merchant and fashion-trade families used the fair city as a wealth platform.",
-        "aboutDe": "Über Modewochen und Großhandel entstand in Düsseldorf ein eigenes Handelsvermögen. Familienunternehmen prägen Königsallee und Medienhafen-Umfeld. Sie tragen den Ruf der „Öffchen“- und Modewirtschaft.",
-        "aboutEn": "Through fashion weeks and wholesale, Düsseldorf built its own trading wealth. Family firms shape Königsallee and the Medienhafen area. They carry the city’s fashion-economy reputation.",
-        "source": "https://de.wikipedia.org/wiki/D%C3%BCsseldorf",
-        "sourceLabel": "https://de.wikipedia.org/wiki/D%C3%BCsseldorf"
       }
     ],
     "vocab": [
@@ -1463,7 +1786,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "hanover": {
     "leadDe": "In Hanover — wie in ganz Deutschland — dominieren in belegten bundesweiten Listen berufsständische Namen wie Müller oder Schmidt. Eine amtliche Top-10 nur für diese Stadt liegt hier nicht vor; gezeigt wird die nationale Häufigkeit, ergänzt um einflussreiche Familien mit klarem Stadtbezug.",
@@ -1483,52 +1808,92 @@
         {
           "rank": 1,
           "name": "Müller",
-          "count": 256003
+          "count": 256003,
+          "originDe": "Müller ist ein Berufsname vom Müller, der Getreide mahlt; mittelhochdeutsch mülnære / müller.",
+          "originEn": "Müller is an occupational name from the miller who grinds grain; Middle High German mülnære / müller.",
+          "noteDe": "Weil jedes Dorf eine Mühle brauchte, entstand der Name unabhängig an vielen Orten. Er ist deshalb der häufigste deutsche Familienname in den DFD-Telefoneinträgen. Verwandte Formen sind Mueller und Miller in Auswanderungsländern.",
+          "noteEn": "Because every village needed a mill, the name arose independently in many places. It is therefore the most common German surname in the DFD telephone-entry ranking. Related forms include Mueller and Miller in emigration countries."
         },
         {
           "rank": 2,
           "name": "Schmidt",
-          "count": 190584
+          "count": 190584,
+          "originDe": "Schmidt kommt vom Schmied (mittelhochdeutsch smit) und bezeichnet den Metallhandwerker.",
+          "originEn": "Schmidt comes from the smith (Middle High German smit) and names the metal craftsman.",
+          "noteDe": "Schmiede waren in Siedlungen unverzichtbar, daher verbreitete sich der Name flächendeckend. Schreibvarianten wie Schmitt, Schmid und Schmitz sind regional üblich. In den DFD-Daten steht Schmidt knapp hinter Müller.",
+          "noteEn": "Smiths were essential in settlements, so the name spread widely. Spellings such as Schmitt, Schmid and Schmitz are regional variants. In the DFD data Schmidt ranks just behind Müller."
         },
         {
           "rank": 3,
           "name": "Schneider",
-          "count": 115749
+          "count": 115749,
+          "originDe": "Schneider ist ein Berufsname vom Zuschneider/Schneidermeister (mittelhochdeutsch snīdære).",
+          "originEn": "Schneider is an occupational name from the cutter/tailor (Middle High German snīdære).",
+          "noteDe": "Das Schneidereihandwerk war in Städten und Märkten verbreitet, was die Häufigkeit erklärt. Der Name blieb in deutschsprachigen Gebieten stabil. Verwandt ist das englische Taylor als Berufsäquivalent, aber Schneider ist die deutsche Form.",
+          "noteEn": "Tailoring was common in towns and markets, which explains the frequency. The name stayed stable in German-speaking areas. English Taylor is an occupational equivalent, but Schneider is the German form."
         },
         {
           "rank": 4,
           "name": "Fischer",
-          "count": 97658
+          "count": 97658,
+          "originDe": "Fischer bezeichnet den Beruf des Fischers bzw. Fischhändlers.",
+          "originEn": "Fischer denotes the occupation of fisherman or fishmonger.",
+          "noteDe": "An Flüssen, Seen und Küsten entstand der Name besonders oft. Er gehört zu den klassischen deutschen Berufsnamen. Die Häufigkeit spiegelt die Bedeutung der Fischerei in der Alltagswirtschaft wider.",
+          "noteEn": "Along rivers, lakes and coasts the name arose especially often. It belongs to the classic German occupational surnames. Its frequency reflects fishing’s role in everyday economies."
         },
         {
           "rank": 5,
           "name": "Weber",
-          "count": 86061
+          "count": 86061,
+          "originDe": "Weber ist der Berufsname des Tuchwebenden (mittelhochdeutsch wëber).",
+          "originEn": "Weber is the occupational name of the cloth weaver (Middle High German wëber).",
+          "noteDe": "Textilhandwerk war vor der Industrialisierung weit verbreitet. Deshalb erscheint Weber in ganz Deutschland häufig. Verwandte Formen gibt es in Nachbarsprachen (z. B. Weaver).",
+          "noteEn": "Textile crafts were widespread before industrialisation. That is why Weber is common across Germany. Related forms exist in neighbouring languages (e.g. Weaver)."
         },
         {
           "rank": 6,
           "name": "Meyer",
-          "count": 83586
+          "count": 83586,
+          "originDe": "Meyer (auch Meier, Maier, Mayer) geht auf den Meier zurück: Verwalter eines Hofes oder Pächter.",
+          "originEn": "Meyer (also Meier, Maier, Mayer) goes back to the Meier: farm steward or tenant.",
+          "noteDe": "Der Titel war in der Agrargesellschaft häufig, daher viele unabhängige Namensentstehungen. Die Schreibweisen schwanken stark nach Region. In Norddeutschland ist Meyer besonders geläufig.",
+          "noteEn": "The title was common in agrarian society, so the name arose independently many times. Spellings vary strongly by region. In northern Germany Meyer is especially familiar."
         },
         {
           "rank": 7,
           "name": "Wagner",
-          "count": 79732
+          "count": 79732,
+          "originDe": "Wagner ist der Berufsname des Wagenbauers oder Fuhrunternehmers.",
+          "originEn": "Wagner is the occupational name of the cartwright or wagoner.",
+          "noteDe": "Transport und Handwerk mit Wagen machten den Namen alltäglich. Er ist im Süden und Westen Deutschlands besonders präsent. Die Berufswurzel bleibt in der modernen Form erkennbar.",
+          "noteEn": "Transport and cart crafts made the name everyday. It is especially present in southern and western Germany. The occupational root remains visible in the modern form."
         },
         {
           "rank": 8,
           "name": "Becker",
-          "count": 74009
+          "count": 74009,
+          "originDe": "Becker kommt vom Bäcker (mittelhochdeutsch becker).",
+          "originEn": "Becker comes from the baker (Middle High German becker).",
+          "noteDe": "Bäckereien gehörten zur Grundversorgung jeder Siedlung. Deshalb ist Becker ein flächendeckender Berufsname. Varianten wie Bäcker und Beck kommen regional vor.",
+          "noteEn": "Bakeries were part of every settlement’s basic supply. That makes Becker a nationwide occupational surname. Variants such as Bäcker and Beck occur regionally."
         },
         {
           "rank": 9,
           "name": "Schulz",
-          "count": 73736
+          "count": 73736,
+          "originDe": "Schulz / Schulze bezeichnete den Dorfschulzen, also den Ortsvorsteher oder Schultheiß.",
+          "originEn": "Schulz / Schulze named the village headman (Schultheiß).",
+          "noteDe": "Das Amt existierte in vielen Dörfern, daher hohe Häufigkeit. Besonders im Osten und Norden Deutschlands ist Schulz verbreitet. Es ist eher ein Amts- als ein Handwerksname.",
+          "noteEn": "The office existed in many villages, hence the high frequency. Schulz is especially common in eastern and northern Germany. It is more an office-name than a craft-name."
         },
         {
           "rank": 10,
           "name": "Hoffmann",
-          "count": 71440
+          "count": 71440,
+          "originDe": "Hoffmann bedeutet etwa „Mann vom Hof“: Hofbewohner, Verwalter oder Bauer auf einem Hof.",
+          "originEn": "Hoffmann means roughly “man of the farm/court”: farm resident, steward or farmer.",
+          "noteDe": "Hof als Wohn- und Wirtschaftseinheit erzeugte den Namen an vielen Orten. Schreibweisen wie Hofmann sind üblich. Er zählt zu den zehn häufigsten deutschen Familiennamen in der DFD-Liste.",
+          "noteEn": "The farmstead as living and economic unit produced the name in many places. Spellings such as Hofmann are common. It ranks among the ten most frequent German surnames in the DFD list."
         }
       ]
     },
@@ -1552,15 +1917,6 @@
         "sourceLabel": "https://de.wikipedia.org/wiki/Bahlsen"
       },
       {
-        "name": "Familie Continental / Gründerkontext",
-        "originDe": "Conti-Gründer und spätere Industriellenkreise machten Hannover zum Reifen- und Tech-Standort.",
-        "originEn": "Conti founders and later industrial circles made Hanover a tyre and tech location.",
-        "aboutDe": "Die Continental-Werke schufen industrielles Vermögen und Beschäftigung in Hannover. Unternehmer- und Managerdynastien der Region hingen an diesem Konzern. Die Stadtidentität ist eng mit Conti verknüpft.",
-        "aboutEn": "Continental works created industrial wealth and jobs in Hanover. Regional entrepreneurial and managerial dynasties hung on this group. City identity is closely tied to Conti.",
-        "source": "https://de.wikipedia.org/wiki/Continental_AG",
-        "sourceLabel": "https://de.wikipedia.org/wiki/Continental_AG"
-      },
-      {
         "name": "Familie Sprengel",
         "originDe": "Sprengel ist eine hannoversche Schokoladen- und Unternehmerfamilie.",
         "originEn": "Sprengel is a Hanover chocolate and entrepreneurial family.",
@@ -1568,15 +1924,6 @@
         "aboutEn": "Sprengel works made chocolate a Hanover brand product. Family wealth flowed into the factory and civic life. The name remains part of local industrial history.",
         "source": "https://de.wikipedia.org/wiki/Sprengel_(Unternehmen)",
         "sourceLabel": "https://de.wikipedia.org/wiki/Sprengel_(Unternehmen)"
-      },
-      {
-        "name": "Familie Varta / Adolph Müller Kontext",
-        "originDe": "Batterie-Unternehmer um die Varta-Tradition hatten hannoversche Industriebezüge.",
-        "originEn": "Battery entrepreneurs in the Varta tradition had Hanover industrial links.",
-        "aboutDe": "Elektrochemische Werke in der Region schufen weiteres Industrievermögen neben Conti und Bahlsen. Unternehmerfamilien vernetzten sich über Banken und Handelskammern. Sie ergänzen Hannovers Bild als Industriestadt.",
-        "aboutEn": "Electrochemical works in the region created further industrial wealth beside Conti and Bahlsen. Entrepreneurial families networked via banks and chambers of commerce. They complete Hanover’s image as an industrial city.",
-        "source": "https://de.wikipedia.org/wiki/Varta",
-        "sourceLabel": "https://de.wikipedia.org/wiki/Varta"
       }
     ],
     "vocab": [
@@ -1596,7 +1943,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "potsdam": {
     "leadDe": "In Potsdam — wie in ganz Deutschland — dominieren in belegten bundesweiten Listen berufsständische Namen wie Müller oder Schmidt. Eine amtliche Top-10 nur für diese Stadt liegt hier nicht vor; gezeigt wird die nationale Häufigkeit, ergänzt um einflussreiche Familien mit klarem Stadtbezug.",
@@ -1616,52 +1965,92 @@
         {
           "rank": 1,
           "name": "Müller",
-          "count": 256003
+          "count": 256003,
+          "originDe": "Müller ist ein Berufsname vom Müller, der Getreide mahlt; mittelhochdeutsch mülnære / müller.",
+          "originEn": "Müller is an occupational name from the miller who grinds grain; Middle High German mülnære / müller.",
+          "noteDe": "Weil jedes Dorf eine Mühle brauchte, entstand der Name unabhängig an vielen Orten. Er ist deshalb der häufigste deutsche Familienname in den DFD-Telefoneinträgen. Verwandte Formen sind Mueller und Miller in Auswanderungsländern.",
+          "noteEn": "Because every village needed a mill, the name arose independently in many places. It is therefore the most common German surname in the DFD telephone-entry ranking. Related forms include Mueller and Miller in emigration countries."
         },
         {
           "rank": 2,
           "name": "Schmidt",
-          "count": 190584
+          "count": 190584,
+          "originDe": "Schmidt kommt vom Schmied (mittelhochdeutsch smit) und bezeichnet den Metallhandwerker.",
+          "originEn": "Schmidt comes from the smith (Middle High German smit) and names the metal craftsman.",
+          "noteDe": "Schmiede waren in Siedlungen unverzichtbar, daher verbreitete sich der Name flächendeckend. Schreibvarianten wie Schmitt, Schmid und Schmitz sind regional üblich. In den DFD-Daten steht Schmidt knapp hinter Müller.",
+          "noteEn": "Smiths were essential in settlements, so the name spread widely. Spellings such as Schmitt, Schmid and Schmitz are regional variants. In the DFD data Schmidt ranks just behind Müller."
         },
         {
           "rank": 3,
           "name": "Schneider",
-          "count": 115749
+          "count": 115749,
+          "originDe": "Schneider ist ein Berufsname vom Zuschneider/Schneidermeister (mittelhochdeutsch snīdære).",
+          "originEn": "Schneider is an occupational name from the cutter/tailor (Middle High German snīdære).",
+          "noteDe": "Das Schneidereihandwerk war in Städten und Märkten verbreitet, was die Häufigkeit erklärt. Der Name blieb in deutschsprachigen Gebieten stabil. Verwandt ist das englische Taylor als Berufsäquivalent, aber Schneider ist die deutsche Form.",
+          "noteEn": "Tailoring was common in towns and markets, which explains the frequency. The name stayed stable in German-speaking areas. English Taylor is an occupational equivalent, but Schneider is the German form."
         },
         {
           "rank": 4,
           "name": "Fischer",
-          "count": 97658
+          "count": 97658,
+          "originDe": "Fischer bezeichnet den Beruf des Fischers bzw. Fischhändlers.",
+          "originEn": "Fischer denotes the occupation of fisherman or fishmonger.",
+          "noteDe": "An Flüssen, Seen und Küsten entstand der Name besonders oft. Er gehört zu den klassischen deutschen Berufsnamen. Die Häufigkeit spiegelt die Bedeutung der Fischerei in der Alltagswirtschaft wider.",
+          "noteEn": "Along rivers, lakes and coasts the name arose especially often. It belongs to the classic German occupational surnames. Its frequency reflects fishing’s role in everyday economies."
         },
         {
           "rank": 5,
           "name": "Weber",
-          "count": 86061
+          "count": 86061,
+          "originDe": "Weber ist der Berufsname des Tuchwebenden (mittelhochdeutsch wëber).",
+          "originEn": "Weber is the occupational name of the cloth weaver (Middle High German wëber).",
+          "noteDe": "Textilhandwerk war vor der Industrialisierung weit verbreitet. Deshalb erscheint Weber in ganz Deutschland häufig. Verwandte Formen gibt es in Nachbarsprachen (z. B. Weaver).",
+          "noteEn": "Textile crafts were widespread before industrialisation. That is why Weber is common across Germany. Related forms exist in neighbouring languages (e.g. Weaver)."
         },
         {
           "rank": 6,
           "name": "Meyer",
-          "count": 83586
+          "count": 83586,
+          "originDe": "Meyer (auch Meier, Maier, Mayer) geht auf den Meier zurück: Verwalter eines Hofes oder Pächter.",
+          "originEn": "Meyer (also Meier, Maier, Mayer) goes back to the Meier: farm steward or tenant.",
+          "noteDe": "Der Titel war in der Agrargesellschaft häufig, daher viele unabhängige Namensentstehungen. Die Schreibweisen schwanken stark nach Region. In Norddeutschland ist Meyer besonders geläufig.",
+          "noteEn": "The title was common in agrarian society, so the name arose independently many times. Spellings vary strongly by region. In northern Germany Meyer is especially familiar."
         },
         {
           "rank": 7,
           "name": "Wagner",
-          "count": 79732
+          "count": 79732,
+          "originDe": "Wagner ist der Berufsname des Wagenbauers oder Fuhrunternehmers.",
+          "originEn": "Wagner is the occupational name of the cartwright or wagoner.",
+          "noteDe": "Transport und Handwerk mit Wagen machten den Namen alltäglich. Er ist im Süden und Westen Deutschlands besonders präsent. Die Berufswurzel bleibt in der modernen Form erkennbar.",
+          "noteEn": "Transport and cart crafts made the name everyday. It is especially present in southern and western Germany. The occupational root remains visible in the modern form."
         },
         {
           "rank": 8,
           "name": "Becker",
-          "count": 74009
+          "count": 74009,
+          "originDe": "Becker kommt vom Bäcker (mittelhochdeutsch becker).",
+          "originEn": "Becker comes from the baker (Middle High German becker).",
+          "noteDe": "Bäckereien gehörten zur Grundversorgung jeder Siedlung. Deshalb ist Becker ein flächendeckender Berufsname. Varianten wie Bäcker und Beck kommen regional vor.",
+          "noteEn": "Bakeries were part of every settlement’s basic supply. That makes Becker a nationwide occupational surname. Variants such as Bäcker and Beck occur regionally."
         },
         {
           "rank": 9,
           "name": "Schulz",
-          "count": 73736
+          "count": 73736,
+          "originDe": "Schulz / Schulze bezeichnete den Dorfschulzen, also den Ortsvorsteher oder Schultheiß.",
+          "originEn": "Schulz / Schulze named the village headman (Schultheiß).",
+          "noteDe": "Das Amt existierte in vielen Dörfern, daher hohe Häufigkeit. Besonders im Osten und Norden Deutschlands ist Schulz verbreitet. Es ist eher ein Amts- als ein Handwerksname.",
+          "noteEn": "The office existed in many villages, hence the high frequency. Schulz is especially common in eastern and northern Germany. It is more an office-name than a craft-name."
         },
         {
           "rank": 10,
           "name": "Hoffmann",
-          "count": 71440
+          "count": 71440,
+          "originDe": "Hoffmann bedeutet etwa „Mann vom Hof“: Hofbewohner, Verwalter oder Bauer auf einem Hof.",
+          "originEn": "Hoffmann means roughly “man of the farm/court”: farm resident, steward or farmer.",
+          "noteDe": "Hof als Wohn- und Wirtschaftseinheit erzeugte den Namen an vielen Orten. Schreibweisen wie Hofmann sind üblich. Er zählt zu den zehn häufigsten deutschen Familiennamen in der DFD-Liste.",
+          "noteEn": "The farmstead as living and economic unit produced the name in many places. Spellings such as Hofmann are common. It ranks among the ten most frequent German surnames in the DFD list."
         }
       ]
     },
@@ -1674,42 +2063,6 @@
         "aboutEn": "Sanssouci, the New Palace and the parkscape are court power architecture of the Prussian kings. Potsdam became a stage of royal display. The dynasty still defines the city.",
         "source": "https://de.wikipedia.org/wiki/Sanssouci",
         "sourceLabel": "https://de.wikipedia.org/wiki/Sanssouci"
-      },
-      {
-        "name": "Familie von Bismarck (nahe Bezüge)",
-        "originDe": "Bismarck hatte politische und residenznahe Bezüge zur Potsdamer/Berliner Hofwelt.",
-        "originEn": "Bismarck had political and residence-linked ties to the Potsdam/Berlin court world.",
-        "aboutDe": "Als preußischer Ministerpräsident agierte Bismarck im Orbit der Hohenzollern-Residenzen. Potsdam war Teil der höfisch-politischen Geografie seines Machtzentrums. Der Name steht für preußische Staatskunst nahe der Residenz.",
-        "aboutEn": "As Prussian minister-president Bismarck acted in the orbit of the Hohenzollern residences. Potsdam was part of the court-political geography of his power centre. The name stands for Prussian statecraft near the residence.",
-        "source": "https://de.wikipedia.org/wiki/Otto_von_Bismarck",
-        "sourceLabel": "https://de.wikipedia.org/wiki/Otto_von_Bismarck"
-      },
-      {
-        "name": "Familie Persius / Hofbaumeister-Netz",
-        "originDe": "Baumeisterfamilien wie Persius banden Vermögen und Status an den Potsdamer Hofbau.",
-        "originEn": "Architect families such as Persius tied wealth and status to Potsdam court building.",
-        "aboutDe": "Ludwig Persius und verwandte Hofkreise realisierten Schlösser und Villen der Hohenzollern. Ihr Aufstieg hing direkt an königlichen Aufträgen. Sie zeigen, wie Residenzstädte Fach-Eliten reich machten.",
-        "aboutEn": "Ludwig Persius and related court circles delivered Hohenzollern palaces and villas. Their rise hung directly on royal commissions. They show how residence cities enriched specialist elites.",
-        "source": "https://de.wikipedia.org/wiki/Ludwig_Persius",
-        "sourceLabel": "https://de.wikipedia.org/wiki/Ludwig_Persius"
-      },
-      {
-        "name": "Familie Bornstedt / Gutsbesitz",
-        "originDe": "Adlige Gutsfamilien rund um Bornstedt und die Potsdamer Kulturlandschaft hielten Landvermögen.",
-        "originEn": "Noble estate families around Bornstedt and the Potsdam cultural landscape held landed wealth.",
-        "aboutDe": "Gutsbesitz und Kronfideikommisse strukturierten Reichtum vor den Toren Potsdams. Adelshäuser lebten von Landrente und Hofnähe. Diese Familien erklären die ländlich-höfische Seite der Stadt.",
-        "aboutEn": "Estates and crown entails structured wealth at Potsdam’s gates. Noble houses lived from land rents and court proximity. These families explain the city’s rural-court side.",
-        "source": "https://de.wikipedia.org/wiki/Bornstedt_(Potsdam)",
-        "sourceLabel": "https://de.wikipedia.org/wiki/Bornstedt_(Potsdam)"
-      },
-      {
-        "name": "UFA / Babelsberg Unternehmerkreise",
-        "originDe": "Filmunternehmer in Babelsberg schufen im 20. Jahrhundert neues Medienvermögen bei Potsdam.",
-        "originEn": "Film entrepreneurs in Babelsberg created new media wealth near Potsdam in the 20th century.",
-        "aboutDe": "Die UFA-Studios machten Babelsberg zum Hollywood Europas und banden Kapital an Potsdam. Produzentenfamilien und Konzerne prägten Arbeit und Prestige. Die Stadt gewann dadurch eine moderne Wirtschaftssäule neben der Residenz.",
-        "aboutEn": "UFA studios made Babelsberg Europe’s Hollywood and tied capital to Potsdam. Producer families and corporations shaped work and prestige. The city thus gained a modern economic pillar beside the residence.",
-        "source": "https://de.wikipedia.org/wiki/Studio_Babelsberg",
-        "sourceLabel": "https://de.wikipedia.org/wiki/Studio_Babelsberg"
       }
     ],
     "vocab": [
@@ -1729,7 +2082,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "mainz": {
     "leadDe": "In Mainz — wie in ganz Deutschland — dominieren in belegten bundesweiten Listen berufsständische Namen wie Müller oder Schmidt. Eine amtliche Top-10 nur für diese Stadt liegt hier nicht vor; gezeigt wird die nationale Häufigkeit, ergänzt um einflussreiche Familien mit klarem Stadtbezug.",
@@ -1749,52 +2104,92 @@
         {
           "rank": 1,
           "name": "Müller",
-          "count": 256003
+          "count": 256003,
+          "originDe": "Müller ist ein Berufsname vom Müller, der Getreide mahlt; mittelhochdeutsch mülnære / müller.",
+          "originEn": "Müller is an occupational name from the miller who grinds grain; Middle High German mülnære / müller.",
+          "noteDe": "Weil jedes Dorf eine Mühle brauchte, entstand der Name unabhängig an vielen Orten. Er ist deshalb der häufigste deutsche Familienname in den DFD-Telefoneinträgen. Verwandte Formen sind Mueller und Miller in Auswanderungsländern.",
+          "noteEn": "Because every village needed a mill, the name arose independently in many places. It is therefore the most common German surname in the DFD telephone-entry ranking. Related forms include Mueller and Miller in emigration countries."
         },
         {
           "rank": 2,
           "name": "Schmidt",
-          "count": 190584
+          "count": 190584,
+          "originDe": "Schmidt kommt vom Schmied (mittelhochdeutsch smit) und bezeichnet den Metallhandwerker.",
+          "originEn": "Schmidt comes from the smith (Middle High German smit) and names the metal craftsman.",
+          "noteDe": "Schmiede waren in Siedlungen unverzichtbar, daher verbreitete sich der Name flächendeckend. Schreibvarianten wie Schmitt, Schmid und Schmitz sind regional üblich. In den DFD-Daten steht Schmidt knapp hinter Müller.",
+          "noteEn": "Smiths were essential in settlements, so the name spread widely. Spellings such as Schmitt, Schmid and Schmitz are regional variants. In the DFD data Schmidt ranks just behind Müller."
         },
         {
           "rank": 3,
           "name": "Schneider",
-          "count": 115749
+          "count": 115749,
+          "originDe": "Schneider ist ein Berufsname vom Zuschneider/Schneidermeister (mittelhochdeutsch snīdære).",
+          "originEn": "Schneider is an occupational name from the cutter/tailor (Middle High German snīdære).",
+          "noteDe": "Das Schneidereihandwerk war in Städten und Märkten verbreitet, was die Häufigkeit erklärt. Der Name blieb in deutschsprachigen Gebieten stabil. Verwandt ist das englische Taylor als Berufsäquivalent, aber Schneider ist die deutsche Form.",
+          "noteEn": "Tailoring was common in towns and markets, which explains the frequency. The name stayed stable in German-speaking areas. English Taylor is an occupational equivalent, but Schneider is the German form."
         },
         {
           "rank": 4,
           "name": "Fischer",
-          "count": 97658
+          "count": 97658,
+          "originDe": "Fischer bezeichnet den Beruf des Fischers bzw. Fischhändlers.",
+          "originEn": "Fischer denotes the occupation of fisherman or fishmonger.",
+          "noteDe": "An Flüssen, Seen und Küsten entstand der Name besonders oft. Er gehört zu den klassischen deutschen Berufsnamen. Die Häufigkeit spiegelt die Bedeutung der Fischerei in der Alltagswirtschaft wider.",
+          "noteEn": "Along rivers, lakes and coasts the name arose especially often. It belongs to the classic German occupational surnames. Its frequency reflects fishing’s role in everyday economies."
         },
         {
           "rank": 5,
           "name": "Weber",
-          "count": 86061
+          "count": 86061,
+          "originDe": "Weber ist der Berufsname des Tuchwebenden (mittelhochdeutsch wëber).",
+          "originEn": "Weber is the occupational name of the cloth weaver (Middle High German wëber).",
+          "noteDe": "Textilhandwerk war vor der Industrialisierung weit verbreitet. Deshalb erscheint Weber in ganz Deutschland häufig. Verwandte Formen gibt es in Nachbarsprachen (z. B. Weaver).",
+          "noteEn": "Textile crafts were widespread before industrialisation. That is why Weber is common across Germany. Related forms exist in neighbouring languages (e.g. Weaver)."
         },
         {
           "rank": 6,
           "name": "Meyer",
-          "count": 83586
+          "count": 83586,
+          "originDe": "Meyer (auch Meier, Maier, Mayer) geht auf den Meier zurück: Verwalter eines Hofes oder Pächter.",
+          "originEn": "Meyer (also Meier, Maier, Mayer) goes back to the Meier: farm steward or tenant.",
+          "noteDe": "Der Titel war in der Agrargesellschaft häufig, daher viele unabhängige Namensentstehungen. Die Schreibweisen schwanken stark nach Region. In Norddeutschland ist Meyer besonders geläufig.",
+          "noteEn": "The title was common in agrarian society, so the name arose independently many times. Spellings vary strongly by region. In northern Germany Meyer is especially familiar."
         },
         {
           "rank": 7,
           "name": "Wagner",
-          "count": 79732
+          "count": 79732,
+          "originDe": "Wagner ist der Berufsname des Wagenbauers oder Fuhrunternehmers.",
+          "originEn": "Wagner is the occupational name of the cartwright or wagoner.",
+          "noteDe": "Transport und Handwerk mit Wagen machten den Namen alltäglich. Er ist im Süden und Westen Deutschlands besonders präsent. Die Berufswurzel bleibt in der modernen Form erkennbar.",
+          "noteEn": "Transport and cart crafts made the name everyday. It is especially present in southern and western Germany. The occupational root remains visible in the modern form."
         },
         {
           "rank": 8,
           "name": "Becker",
-          "count": 74009
+          "count": 74009,
+          "originDe": "Becker kommt vom Bäcker (mittelhochdeutsch becker).",
+          "originEn": "Becker comes from the baker (Middle High German becker).",
+          "noteDe": "Bäckereien gehörten zur Grundversorgung jeder Siedlung. Deshalb ist Becker ein flächendeckender Berufsname. Varianten wie Bäcker und Beck kommen regional vor.",
+          "noteEn": "Bakeries were part of every settlement’s basic supply. That makes Becker a nationwide occupational surname. Variants such as Bäcker and Beck occur regionally."
         },
         {
           "rank": 9,
           "name": "Schulz",
-          "count": 73736
+          "count": 73736,
+          "originDe": "Schulz / Schulze bezeichnete den Dorfschulzen, also den Ortsvorsteher oder Schultheiß.",
+          "originEn": "Schulz / Schulze named the village headman (Schultheiß).",
+          "noteDe": "Das Amt existierte in vielen Dörfern, daher hohe Häufigkeit. Besonders im Osten und Norden Deutschlands ist Schulz verbreitet. Es ist eher ein Amts- als ein Handwerksname.",
+          "noteEn": "The office existed in many villages, hence the high frequency. Schulz is especially common in eastern and northern Germany. It is more an office-name than a craft-name."
         },
         {
           "rank": 10,
           "name": "Hoffmann",
-          "count": 71440
+          "count": 71440,
+          "originDe": "Hoffmann bedeutet etwa „Mann vom Hof“: Hofbewohner, Verwalter oder Bauer auf einem Hof.",
+          "originEn": "Hoffmann means roughly “man of the farm/court”: farm resident, steward or farmer.",
+          "noteDe": "Hof als Wohn- und Wirtschaftseinheit erzeugte den Namen an vielen Orten. Schreibweisen wie Hofmann sind üblich. Er zählt zu den zehn häufigsten deutschen Familiennamen in der DFD-Liste.",
+          "noteEn": "The farmstead as living and economic unit produced the name in many places. Spellings such as Hofmann are common. It ranks among the ten most frequent German surnames in the DFD list."
         }
       ]
     },
@@ -1807,15 +2202,6 @@
         "aboutEn": "As electors they steered politics and revenues of the city and archbishopric. Cathedral and residence show ecclesiastical ruling architecture. Without this dynasty of prince-bishops Mainz’s medieval power history is missing.",
         "source": "https://de.wikipedia.org/wiki/Mainzer_Erzbisch%C3%B6fe",
         "sourceLabel": "https://de.wikipedia.org/wiki/Mainzer_Erzbisch%C3%B6fe"
-      },
-      {
-        "name": "Familie Gutenberg-Kontext / Frühdruck-Kapital",
-        "originDe": "Frühdrucker und Verleger um Gutenberg schufen in Mainz mediales Startkapital.",
-        "originEn": "Early printers and publishers around Gutenberg created media start-up capital in Mainz.",
-        "aboutDe": "Johannes Gutenberg und nachfolgende Druckunternehmer machten Mainz zum Ursprungsort des Buchdrucks. Verlagsvermögen und Handwerksdynastien folgten. Die Stadt bindet ihren Weltruf an diese Familien und Werkstätten.",
-        "aboutEn": "Johannes Gutenberg and later printing entrepreneurs made Mainz the birthplace of movable-type printing. Publishing wealth and craft dynasties followed. The city ties its world reputation to these families and workshops.",
-        "source": "https://de.wikipedia.org/wiki/Johannes_Gutenberg",
-        "sourceLabel": "https://de.wikipedia.org/wiki/Johannes_Gutenberg"
       },
       {
         "name": "Familie Schott",
@@ -1834,15 +2220,6 @@
         "aboutEn": "Across generations the firm stayed family-owned and based in Mainz. Sustainability marketing and brand exports created modern wealth. The family belongs to the local business elite.",
         "source": "https://de.wikipedia.org/wiki/Werner_%26_Mertz",
         "sourceLabel": "https://de.wikipedia.org/wiki/Werner_%26_Mertz"
-      },
-      {
-        "name": "ZDF- und Medienwirtschaftseliten",
-        "originDe": "Mainz als ZDF-Sitz zog Medienmanager- und Zulieferereliten an.",
-        "originEn": "Mainz as ZDF’s seat attracted media-manager and supplier elites.",
-        "aboutDe": "Öffentlich-rechtliche Medienmacht und private Zulieferer schufen Beschäftigung und Status in der Stadt. Familien- und Karrierenetzwerke der Branche sind lokal verankert. Sie ergänzen das ältere kurfürstliche Machtbild durch moderne Medienökonomie.",
-        "aboutEn": "Public-broadcasting power and private suppliers created jobs and status in the city. Industry family and career networks are locally rooted. They add a modern media economy to the older electoral power picture.",
-        "source": "https://de.wikipedia.org/wiki/ZDF",
-        "sourceLabel": "https://de.wikipedia.org/wiki/ZDF"
       }
     ],
     "vocab": [
@@ -1862,7 +2239,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "saarbruecken": {
     "leadDe": "In Saarbruecken — wie in ganz Deutschland — dominieren in belegten bundesweiten Listen berufsständische Namen wie Müller oder Schmidt. Eine amtliche Top-10 nur für diese Stadt liegt hier nicht vor; gezeigt wird die nationale Häufigkeit, ergänzt um einflussreiche Familien mit klarem Stadtbezug.",
@@ -1882,52 +2261,92 @@
         {
           "rank": 1,
           "name": "Müller",
-          "count": 256003
+          "count": 256003,
+          "originDe": "Müller ist ein Berufsname vom Müller, der Getreide mahlt; mittelhochdeutsch mülnære / müller.",
+          "originEn": "Müller is an occupational name from the miller who grinds grain; Middle High German mülnære / müller.",
+          "noteDe": "Weil jedes Dorf eine Mühle brauchte, entstand der Name unabhängig an vielen Orten. Er ist deshalb der häufigste deutsche Familienname in den DFD-Telefoneinträgen. Verwandte Formen sind Mueller und Miller in Auswanderungsländern.",
+          "noteEn": "Because every village needed a mill, the name arose independently in many places. It is therefore the most common German surname in the DFD telephone-entry ranking. Related forms include Mueller and Miller in emigration countries."
         },
         {
           "rank": 2,
           "name": "Schmidt",
-          "count": 190584
+          "count": 190584,
+          "originDe": "Schmidt kommt vom Schmied (mittelhochdeutsch smit) und bezeichnet den Metallhandwerker.",
+          "originEn": "Schmidt comes from the smith (Middle High German smit) and names the metal craftsman.",
+          "noteDe": "Schmiede waren in Siedlungen unverzichtbar, daher verbreitete sich der Name flächendeckend. Schreibvarianten wie Schmitt, Schmid und Schmitz sind regional üblich. In den DFD-Daten steht Schmidt knapp hinter Müller.",
+          "noteEn": "Smiths were essential in settlements, so the name spread widely. Spellings such as Schmitt, Schmid and Schmitz are regional variants. In the DFD data Schmidt ranks just behind Müller."
         },
         {
           "rank": 3,
           "name": "Schneider",
-          "count": 115749
+          "count": 115749,
+          "originDe": "Schneider ist ein Berufsname vom Zuschneider/Schneidermeister (mittelhochdeutsch snīdære).",
+          "originEn": "Schneider is an occupational name from the cutter/tailor (Middle High German snīdære).",
+          "noteDe": "Das Schneidereihandwerk war in Städten und Märkten verbreitet, was die Häufigkeit erklärt. Der Name blieb in deutschsprachigen Gebieten stabil. Verwandt ist das englische Taylor als Berufsäquivalent, aber Schneider ist die deutsche Form.",
+          "noteEn": "Tailoring was common in towns and markets, which explains the frequency. The name stayed stable in German-speaking areas. English Taylor is an occupational equivalent, but Schneider is the German form."
         },
         {
           "rank": 4,
           "name": "Fischer",
-          "count": 97658
+          "count": 97658,
+          "originDe": "Fischer bezeichnet den Beruf des Fischers bzw. Fischhändlers.",
+          "originEn": "Fischer denotes the occupation of fisherman or fishmonger.",
+          "noteDe": "An Flüssen, Seen und Küsten entstand der Name besonders oft. Er gehört zu den klassischen deutschen Berufsnamen. Die Häufigkeit spiegelt die Bedeutung der Fischerei in der Alltagswirtschaft wider.",
+          "noteEn": "Along rivers, lakes and coasts the name arose especially often. It belongs to the classic German occupational surnames. Its frequency reflects fishing’s role in everyday economies."
         },
         {
           "rank": 5,
           "name": "Weber",
-          "count": 86061
+          "count": 86061,
+          "originDe": "Weber ist der Berufsname des Tuchwebenden (mittelhochdeutsch wëber).",
+          "originEn": "Weber is the occupational name of the cloth weaver (Middle High German wëber).",
+          "noteDe": "Textilhandwerk war vor der Industrialisierung weit verbreitet. Deshalb erscheint Weber in ganz Deutschland häufig. Verwandte Formen gibt es in Nachbarsprachen (z. B. Weaver).",
+          "noteEn": "Textile crafts were widespread before industrialisation. That is why Weber is common across Germany. Related forms exist in neighbouring languages (e.g. Weaver)."
         },
         {
           "rank": 6,
           "name": "Meyer",
-          "count": 83586
+          "count": 83586,
+          "originDe": "Meyer (auch Meier, Maier, Mayer) geht auf den Meier zurück: Verwalter eines Hofes oder Pächter.",
+          "originEn": "Meyer (also Meier, Maier, Mayer) goes back to the Meier: farm steward or tenant.",
+          "noteDe": "Der Titel war in der Agrargesellschaft häufig, daher viele unabhängige Namensentstehungen. Die Schreibweisen schwanken stark nach Region. In Norddeutschland ist Meyer besonders geläufig.",
+          "noteEn": "The title was common in agrarian society, so the name arose independently many times. Spellings vary strongly by region. In northern Germany Meyer is especially familiar."
         },
         {
           "rank": 7,
           "name": "Wagner",
-          "count": 79732
+          "count": 79732,
+          "originDe": "Wagner ist der Berufsname des Wagenbauers oder Fuhrunternehmers.",
+          "originEn": "Wagner is the occupational name of the cartwright or wagoner.",
+          "noteDe": "Transport und Handwerk mit Wagen machten den Namen alltäglich. Er ist im Süden und Westen Deutschlands besonders präsent. Die Berufswurzel bleibt in der modernen Form erkennbar.",
+          "noteEn": "Transport and cart crafts made the name everyday. It is especially present in southern and western Germany. The occupational root remains visible in the modern form."
         },
         {
           "rank": 8,
           "name": "Becker",
-          "count": 74009
+          "count": 74009,
+          "originDe": "Becker kommt vom Bäcker (mittelhochdeutsch becker).",
+          "originEn": "Becker comes from the baker (Middle High German becker).",
+          "noteDe": "Bäckereien gehörten zur Grundversorgung jeder Siedlung. Deshalb ist Becker ein flächendeckender Berufsname. Varianten wie Bäcker und Beck kommen regional vor.",
+          "noteEn": "Bakeries were part of every settlement’s basic supply. That makes Becker a nationwide occupational surname. Variants such as Bäcker and Beck occur regionally."
         },
         {
           "rank": 9,
           "name": "Schulz",
-          "count": 73736
+          "count": 73736,
+          "originDe": "Schulz / Schulze bezeichnete den Dorfschulzen, also den Ortsvorsteher oder Schultheiß.",
+          "originEn": "Schulz / Schulze named the village headman (Schultheiß).",
+          "noteDe": "Das Amt existierte in vielen Dörfern, daher hohe Häufigkeit. Besonders im Osten und Norden Deutschlands ist Schulz verbreitet. Es ist eher ein Amts- als ein Handwerksname.",
+          "noteEn": "The office existed in many villages, hence the high frequency. Schulz is especially common in eastern and northern Germany. It is more an office-name than a craft-name."
         },
         {
           "rank": 10,
           "name": "Hoffmann",
-          "count": 71440
+          "count": 71440,
+          "originDe": "Hoffmann bedeutet etwa „Mann vom Hof“: Hofbewohner, Verwalter oder Bauer auf einem Hof.",
+          "originEn": "Hoffmann means roughly “man of the farm/court”: farm resident, steward or farmer.",
+          "noteDe": "Hof als Wohn- und Wirtschaftseinheit erzeugte den Namen an vielen Orten. Schreibweisen wie Hofmann sind üblich. Er zählt zu den zehn häufigsten deutschen Familiennamen in der DFD-Liste.",
+          "noteEn": "The farmstead as living and economic unit produced the name in many places. Spellings such as Hofmann are common. It ranks among the ten most frequent German surnames in the DFD list."
         }
       ]
     },
@@ -1967,15 +2386,6 @@
         "aboutEn": "Vopelius glassworks capital belonged to early Saar industrialisation. Firm seats and networks touched Saarbrücken as an admin centre. The family adds glass industry to the heavy-industry picture.",
         "source": "https://de.wikipedia.org/wiki/Vopelius",
         "sourceLabel": "https://de.wikipedia.org/wiki/Vopelius"
-      },
-      {
-        "name": "Französisch-saarländische Industriellenkreise",
-        "originDe": "Wegen der Saar-Sondergeschichte wirkten auch französisch verknüpfte Unternehmereliten auf Saarbrücken.",
-        "originEn": "Because of the Saar’s special history, French-linked business elites also shaped Saarbrücken.",
-        "aboutDe": "Perioden unter französischem Einfluss brachten grenzüberschreitendes Kapital in die Stadt. Banken und Hütten kooperierten über die Grenze. Diese Konstellation macht Saarbrückens Elite besonders europäisch.",
-        "aboutEn": "Periods under French influence brought cross-border capital into the city. Banks and ironworks cooperated across the border. That setup makes Saarbrücken’s elite especially European.",
-        "source": "https://de.wikipedia.org/wiki/Saarland",
-        "sourceLabel": "https://de.wikipedia.org/wiki/Saarland"
       }
     ],
     "vocab": [
@@ -1995,7 +2405,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "magdeburg": {
     "leadDe": "In Magdeburg — wie in ganz Deutschland — dominieren in belegten bundesweiten Listen berufsständische Namen wie Müller oder Schmidt. Eine amtliche Top-10 nur für diese Stadt liegt hier nicht vor; gezeigt wird die nationale Häufigkeit, ergänzt um einflussreiche Familien mit klarem Stadtbezug.",
@@ -2015,67 +2427,98 @@
         {
           "rank": 1,
           "name": "Müller",
-          "count": 256003
+          "count": 256003,
+          "originDe": "Müller ist ein Berufsname vom Müller, der Getreide mahlt; mittelhochdeutsch mülnære / müller.",
+          "originEn": "Müller is an occupational name from the miller who grinds grain; Middle High German mülnære / müller.",
+          "noteDe": "Weil jedes Dorf eine Mühle brauchte, entstand der Name unabhängig an vielen Orten. Er ist deshalb der häufigste deutsche Familienname in den DFD-Telefoneinträgen. Verwandte Formen sind Mueller und Miller in Auswanderungsländern.",
+          "noteEn": "Because every village needed a mill, the name arose independently in many places. It is therefore the most common German surname in the DFD telephone-entry ranking. Related forms include Mueller and Miller in emigration countries."
         },
         {
           "rank": 2,
           "name": "Schmidt",
-          "count": 190584
+          "count": 190584,
+          "originDe": "Schmidt kommt vom Schmied (mittelhochdeutsch smit) und bezeichnet den Metallhandwerker.",
+          "originEn": "Schmidt comes from the smith (Middle High German smit) and names the metal craftsman.",
+          "noteDe": "Schmiede waren in Siedlungen unverzichtbar, daher verbreitete sich der Name flächendeckend. Schreibvarianten wie Schmitt, Schmid und Schmitz sind regional üblich. In den DFD-Daten steht Schmidt knapp hinter Müller.",
+          "noteEn": "Smiths were essential in settlements, so the name spread widely. Spellings such as Schmitt, Schmid and Schmitz are regional variants. In the DFD data Schmidt ranks just behind Müller."
         },
         {
           "rank": 3,
           "name": "Schneider",
-          "count": 115749
+          "count": 115749,
+          "originDe": "Schneider ist ein Berufsname vom Zuschneider/Schneidermeister (mittelhochdeutsch snīdære).",
+          "originEn": "Schneider is an occupational name from the cutter/tailor (Middle High German snīdære).",
+          "noteDe": "Das Schneidereihandwerk war in Städten und Märkten verbreitet, was die Häufigkeit erklärt. Der Name blieb in deutschsprachigen Gebieten stabil. Verwandt ist das englische Taylor als Berufsäquivalent, aber Schneider ist die deutsche Form.",
+          "noteEn": "Tailoring was common in towns and markets, which explains the frequency. The name stayed stable in German-speaking areas. English Taylor is an occupational equivalent, but Schneider is the German form."
         },
         {
           "rank": 4,
           "name": "Fischer",
-          "count": 97658
+          "count": 97658,
+          "originDe": "Fischer bezeichnet den Beruf des Fischers bzw. Fischhändlers.",
+          "originEn": "Fischer denotes the occupation of fisherman or fishmonger.",
+          "noteDe": "An Flüssen, Seen und Küsten entstand der Name besonders oft. Er gehört zu den klassischen deutschen Berufsnamen. Die Häufigkeit spiegelt die Bedeutung der Fischerei in der Alltagswirtschaft wider.",
+          "noteEn": "Along rivers, lakes and coasts the name arose especially often. It belongs to the classic German occupational surnames. Its frequency reflects fishing’s role in everyday economies."
         },
         {
           "rank": 5,
           "name": "Weber",
-          "count": 86061
+          "count": 86061,
+          "originDe": "Weber ist der Berufsname des Tuchwebenden (mittelhochdeutsch wëber).",
+          "originEn": "Weber is the occupational name of the cloth weaver (Middle High German wëber).",
+          "noteDe": "Textilhandwerk war vor der Industrialisierung weit verbreitet. Deshalb erscheint Weber in ganz Deutschland häufig. Verwandte Formen gibt es in Nachbarsprachen (z. B. Weaver).",
+          "noteEn": "Textile crafts were widespread before industrialisation. That is why Weber is common across Germany. Related forms exist in neighbouring languages (e.g. Weaver)."
         },
         {
           "rank": 6,
           "name": "Meyer",
-          "count": 83586
+          "count": 83586,
+          "originDe": "Meyer (auch Meier, Maier, Mayer) geht auf den Meier zurück: Verwalter eines Hofes oder Pächter.",
+          "originEn": "Meyer (also Meier, Maier, Mayer) goes back to the Meier: farm steward or tenant.",
+          "noteDe": "Der Titel war in der Agrargesellschaft häufig, daher viele unabhängige Namensentstehungen. Die Schreibweisen schwanken stark nach Region. In Norddeutschland ist Meyer besonders geläufig.",
+          "noteEn": "The title was common in agrarian society, so the name arose independently many times. Spellings vary strongly by region. In northern Germany Meyer is especially familiar."
         },
         {
           "rank": 7,
           "name": "Wagner",
-          "count": 79732
+          "count": 79732,
+          "originDe": "Wagner ist der Berufsname des Wagenbauers oder Fuhrunternehmers.",
+          "originEn": "Wagner is the occupational name of the cartwright or wagoner.",
+          "noteDe": "Transport und Handwerk mit Wagen machten den Namen alltäglich. Er ist im Süden und Westen Deutschlands besonders präsent. Die Berufswurzel bleibt in der modernen Form erkennbar.",
+          "noteEn": "Transport and cart crafts made the name everyday. It is especially present in southern and western Germany. The occupational root remains visible in the modern form."
         },
         {
           "rank": 8,
           "name": "Becker",
-          "count": 74009
+          "count": 74009,
+          "originDe": "Becker kommt vom Bäcker (mittelhochdeutsch becker).",
+          "originEn": "Becker comes from the baker (Middle High German becker).",
+          "noteDe": "Bäckereien gehörten zur Grundversorgung jeder Siedlung. Deshalb ist Becker ein flächendeckender Berufsname. Varianten wie Bäcker und Beck kommen regional vor.",
+          "noteEn": "Bakeries were part of every settlement’s basic supply. That makes Becker a nationwide occupational surname. Variants such as Bäcker and Beck occur regionally."
         },
         {
           "rank": 9,
           "name": "Schulz",
-          "count": 73736
+          "count": 73736,
+          "originDe": "Schulz / Schulze bezeichnete den Dorfschulzen, also den Ortsvorsteher oder Schultheiß.",
+          "originEn": "Schulz / Schulze named the village headman (Schultheiß).",
+          "noteDe": "Das Amt existierte in vielen Dörfern, daher hohe Häufigkeit. Besonders im Osten und Norden Deutschlands ist Schulz verbreitet. Es ist eher ein Amts- als ein Handwerksname.",
+          "noteEn": "The office existed in many villages, hence the high frequency. Schulz is especially common in eastern and northern Germany. It is more an office-name than a craft-name."
         },
         {
           "rank": 10,
           "name": "Hoffmann",
-          "count": 71440
+          "count": 71440,
+          "originDe": "Hoffmann bedeutet etwa „Mann vom Hof“: Hofbewohner, Verwalter oder Bauer auf einem Hof.",
+          "originEn": "Hoffmann means roughly “man of the farm/court”: farm resident, steward or farmer.",
+          "noteDe": "Hof als Wohn- und Wirtschaftseinheit erzeugte den Namen an vielen Orten. Schreibweisen wie Hofmann sind üblich. Er zählt zu den zehn häufigsten deutschen Familiennamen in der DFD-Liste.",
+          "noteEn": "The farmstead as living and economic unit produced the name in many places. Spellings such as Hofmann are common. It ranks among the ten most frequent German surnames in the DFD list."
         }
       ]
     },
     "powerful": [
       {
-        "name": "Otto-von-Guericke-Kontext / Ratselite",
-        "originDe": "Magdeburgs Rats- und Gelehrtenfamilien, verkörpert durch Otto von Guericke, trugen städtische Macht.",
-        "originEn": "Magdeburg council and scholar families, embodied by Otto von Guericke, carried civic power.",
-        "aboutDe": "Als Bürgermeister und Wissenschaftler stand Guericke für die Autonomie der Hansestadt. Patrizierfamilien finanzierten Wiederaufbau nach der Zerstörung 1631. Sie bilden Magdeburgs frühneuzeitliche Elite.",
-        "aboutEn": "As mayor and scientist Guericke stood for the Hanseatic city’s autonomy. Patrician families financed rebuilding after the 1631 destruction. They form Magdeburg’s early-modern elite.",
-        "source": "https://de.wikipedia.org/wiki/Otto_von_Guericke",
-        "sourceLabel": "https://de.wikipedia.org/wiki/Otto_von_Guericke"
-      },
-      {
-        "name": "Familie Gruson",
+        "name": "Gruson",
         "originDe": "Gruson ist die Magdeburger Industriellenfamilie hinter den Grusonwerken.",
         "originEn": "Gruson is the Magdeburg industrial family behind the Gruson works.",
         "aboutDe": "Hermann Gruson baute Maschinen- und Rüstungswerke, die Magdeburg industrialisierten. Das Vermögen machte die Familie zur lokalen Wirtschaftsmacht. Gruson bleibt ein Schlüsselname der Magdeburger Industrie.",
@@ -2084,31 +2527,13 @@
         "sourceLabel": "https://de.wikipedia.org/wiki/Hermann_Gruson"
       },
       {
-        "name": "Familie Schäffer / Buckau-Industrie",
-        "originDe": "Industriellenfamilien in Buckau und Magdeburg-Süd schufen Maschinenbauvermögen.",
-        "originEn": "Industrial families in Buckau and Magdeburg-South created engineering wealth.",
-        "aboutDe": "Werften, Maschinenfabriken und später Schwermaschinenbau (SKET-Tradition) hingen an Unternehmerdynastien. Magdeburg wurde preußische Industriehochburg. Diese Familien tragen den Ruf der „Stadt des schweren Maschinenbaus“.",
-        "aboutEn": "Shipyards, machine factories and later heavy engineering (SKET tradition) hung on entrepreneurial dynasties. Magdeburg became a Prussian industrial stronghold. These families carry the “heavy engineering city” reputation.",
-        "source": "https://de.wikipedia.org/wiki/Geschichte_der_Stadt_Magdeburg",
-        "sourceLabel": "https://de.wikipedia.org/wiki/Geschichte_der_Stadt_Magdeburg"
-      },
-      {
-        "name": "Erzbischöfliche Herrschaft",
-        "originDe": "Vor der Reformation waren Magdeburger Erzbischöfe geistliche Landesherren.",
-        "originEn": "Before the Reformation Magdeburg’s archbishops were ecclesiastical territorial lords.",
-        "aboutDe": "Das Erzstift Magdeburg kontrollierte Einkünfte und Gerichtsbarkeit rund um die Stadt. Geistliche Fürsten und Domkapitel bildeten eine Machtelite eigenen Typs. Diese Schicht erklärt Magdeburgs mittelalterliche Bedeutung.",
-        "aboutEn": "The Magdeburg archbishopric controlled revenues and justice around the city. Prince-bishops and the cathedral chapter formed a power elite of their own type. That layer explains Magdeburg’s medieval importance.",
-        "source": "https://de.wikipedia.org/wiki/Erzbistum_Magdeburg",
-        "sourceLabel": "https://de.wikipedia.org/wiki/Erzbistum_Magdeburg"
-      },
-      {
-        "name": "Handels- und Hansefamilien",
-        "originDe": "Magdeburger Hansekaufleute hielten Fernhandelskapital an der Elbe.",
-        "originEn": "Magdeburg Hanse merchants held long-distance trade capital on the Elbe.",
-        "aboutDe": "Als Hansestadt bundelten Kaufmannsfamilien Getreide-, Salz- und Fernhandel. Ihr Reichtum finanzierte Kirchen und Ratspolitik. Sie sind das bürgerliche Gegenstück zu geistlicher Herrschaft.",
-        "aboutEn": "As a Hanseatic city, merchant families pooled grain, salt and long-distance trade. Their wealth financed churches and council politics. They are the burgher counterpart to ecclesiastical rule.",
-        "source": "https://de.wikipedia.org/wiki/Hanse",
-        "sourceLabel": "https://de.wikipedia.org/wiki/Hanse"
+        "name": "Guericke",
+        "originDe": "Guericke ist der Familienname Otto von Guerickes, Bürgermeister und Wissenschaftler Magdeburgs.",
+        "originEn": "Guericke is the family name of Otto von Guericke, mayor and scientist of Magdeburg.",
+        "aboutDe": "Als Bürgermeister verkörperte er die Autonomie der Hansestadt. Experimente und Amt sicherten Nachruhm. Der Name ist klar persönlich, nicht „Ratselite“ als Gruppe.",
+        "aboutEn": "As mayor he embodied the Hanseatic city’s autonomy. Experiments and office secured lasting fame. The name is clearly personal, not a “council elite” group.",
+        "source": "https://de.wikipedia.org/wiki/Otto_von_Guericke",
+        "sourceLabel": "https://de.wikipedia.org/wiki/Otto_von_Guericke"
       }
     ],
     "vocab": [
@@ -2128,7 +2553,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "kiel": {
     "leadDe": "In Kiel — wie in ganz Deutschland — dominieren in belegten bundesweiten Listen berufsständische Namen wie Müller oder Schmidt. Eine amtliche Top-10 nur für diese Stadt liegt hier nicht vor; gezeigt wird die nationale Häufigkeit, ergänzt um einflussreiche Familien mit klarem Stadtbezug.",
@@ -2148,100 +2575,113 @@
         {
           "rank": 1,
           "name": "Müller",
-          "count": 256003
+          "count": 256003,
+          "originDe": "Müller ist ein Berufsname vom Müller, der Getreide mahlt; mittelhochdeutsch mülnære / müller.",
+          "originEn": "Müller is an occupational name from the miller who grinds grain; Middle High German mülnære / müller.",
+          "noteDe": "Weil jedes Dorf eine Mühle brauchte, entstand der Name unabhängig an vielen Orten. Er ist deshalb der häufigste deutsche Familienname in den DFD-Telefoneinträgen. Verwandte Formen sind Mueller und Miller in Auswanderungsländern.",
+          "noteEn": "Because every village needed a mill, the name arose independently in many places. It is therefore the most common German surname in the DFD telephone-entry ranking. Related forms include Mueller and Miller in emigration countries."
         },
         {
           "rank": 2,
           "name": "Schmidt",
-          "count": 190584
+          "count": 190584,
+          "originDe": "Schmidt kommt vom Schmied (mittelhochdeutsch smit) und bezeichnet den Metallhandwerker.",
+          "originEn": "Schmidt comes from the smith (Middle High German smit) and names the metal craftsman.",
+          "noteDe": "Schmiede waren in Siedlungen unverzichtbar, daher verbreitete sich der Name flächendeckend. Schreibvarianten wie Schmitt, Schmid und Schmitz sind regional üblich. In den DFD-Daten steht Schmidt knapp hinter Müller.",
+          "noteEn": "Smiths were essential in settlements, so the name spread widely. Spellings such as Schmitt, Schmid and Schmitz are regional variants. In the DFD data Schmidt ranks just behind Müller."
         },
         {
           "rank": 3,
           "name": "Schneider",
-          "count": 115749
+          "count": 115749,
+          "originDe": "Schneider ist ein Berufsname vom Zuschneider/Schneidermeister (mittelhochdeutsch snīdære).",
+          "originEn": "Schneider is an occupational name from the cutter/tailor (Middle High German snīdære).",
+          "noteDe": "Das Schneidereihandwerk war in Städten und Märkten verbreitet, was die Häufigkeit erklärt. Der Name blieb in deutschsprachigen Gebieten stabil. Verwandt ist das englische Taylor als Berufsäquivalent, aber Schneider ist die deutsche Form.",
+          "noteEn": "Tailoring was common in towns and markets, which explains the frequency. The name stayed stable in German-speaking areas. English Taylor is an occupational equivalent, but Schneider is the German form."
         },
         {
           "rank": 4,
           "name": "Fischer",
-          "count": 97658
+          "count": 97658,
+          "originDe": "Fischer bezeichnet den Beruf des Fischers bzw. Fischhändlers.",
+          "originEn": "Fischer denotes the occupation of fisherman or fishmonger.",
+          "noteDe": "An Flüssen, Seen und Küsten entstand der Name besonders oft. Er gehört zu den klassischen deutschen Berufsnamen. Die Häufigkeit spiegelt die Bedeutung der Fischerei in der Alltagswirtschaft wider.",
+          "noteEn": "Along rivers, lakes and coasts the name arose especially often. It belongs to the classic German occupational surnames. Its frequency reflects fishing’s role in everyday economies."
         },
         {
           "rank": 5,
           "name": "Weber",
-          "count": 86061
+          "count": 86061,
+          "originDe": "Weber ist der Berufsname des Tuchwebenden (mittelhochdeutsch wëber).",
+          "originEn": "Weber is the occupational name of the cloth weaver (Middle High German wëber).",
+          "noteDe": "Textilhandwerk war vor der Industrialisierung weit verbreitet. Deshalb erscheint Weber in ganz Deutschland häufig. Verwandte Formen gibt es in Nachbarsprachen (z. B. Weaver).",
+          "noteEn": "Textile crafts were widespread before industrialisation. That is why Weber is common across Germany. Related forms exist in neighbouring languages (e.g. Weaver)."
         },
         {
           "rank": 6,
           "name": "Meyer",
-          "count": 83586
+          "count": 83586,
+          "originDe": "Meyer (auch Meier, Maier, Mayer) geht auf den Meier zurück: Verwalter eines Hofes oder Pächter.",
+          "originEn": "Meyer (also Meier, Maier, Mayer) goes back to the Meier: farm steward or tenant.",
+          "noteDe": "Der Titel war in der Agrargesellschaft häufig, daher viele unabhängige Namensentstehungen. Die Schreibweisen schwanken stark nach Region. In Norddeutschland ist Meyer besonders geläufig.",
+          "noteEn": "The title was common in agrarian society, so the name arose independently many times. Spellings vary strongly by region. In northern Germany Meyer is especially familiar."
         },
         {
           "rank": 7,
           "name": "Wagner",
-          "count": 79732
+          "count": 79732,
+          "originDe": "Wagner ist der Berufsname des Wagenbauers oder Fuhrunternehmers.",
+          "originEn": "Wagner is the occupational name of the cartwright or wagoner.",
+          "noteDe": "Transport und Handwerk mit Wagen machten den Namen alltäglich. Er ist im Süden und Westen Deutschlands besonders präsent. Die Berufswurzel bleibt in der modernen Form erkennbar.",
+          "noteEn": "Transport and cart crafts made the name everyday. It is especially present in southern and western Germany. The occupational root remains visible in the modern form."
         },
         {
           "rank": 8,
           "name": "Becker",
-          "count": 74009
+          "count": 74009,
+          "originDe": "Becker kommt vom Bäcker (mittelhochdeutsch becker).",
+          "originEn": "Becker comes from the baker (Middle High German becker).",
+          "noteDe": "Bäckereien gehörten zur Grundversorgung jeder Siedlung. Deshalb ist Becker ein flächendeckender Berufsname. Varianten wie Bäcker und Beck kommen regional vor.",
+          "noteEn": "Bakeries were part of every settlement’s basic supply. That makes Becker a nationwide occupational surname. Variants such as Bäcker and Beck occur regionally."
         },
         {
           "rank": 9,
           "name": "Schulz",
-          "count": 73736
+          "count": 73736,
+          "originDe": "Schulz / Schulze bezeichnete den Dorfschulzen, also den Ortsvorsteher oder Schultheiß.",
+          "originEn": "Schulz / Schulze named the village headman (Schultheiß).",
+          "noteDe": "Das Amt existierte in vielen Dörfern, daher hohe Häufigkeit. Besonders im Osten und Norden Deutschlands ist Schulz verbreitet. Es ist eher ein Amts- als ein Handwerksname.",
+          "noteEn": "The office existed in many villages, hence the high frequency. Schulz is especially common in eastern and northern Germany. It is more an office-name than a craft-name."
         },
         {
           "rank": 10,
           "name": "Hoffmann",
-          "count": 71440
+          "count": 71440,
+          "originDe": "Hoffmann bedeutet etwa „Mann vom Hof“: Hofbewohner, Verwalter oder Bauer auf einem Hof.",
+          "originEn": "Hoffmann means roughly “man of the farm/court”: farm resident, steward or farmer.",
+          "noteDe": "Hof als Wohn- und Wirtschaftseinheit erzeugte den Namen an vielen Orten. Schreibweisen wie Hofmann sind üblich. Er zählt zu den zehn häufigsten deutschen Familiennamen in der DFD-Liste.",
+          "noteEn": "The farmstead as living and economic unit produced the name in many places. Spellings such as Hofmann are common. It ranks among the ten most frequent German surnames in the DFD list."
         }
       ]
     },
     "powerful": [
       {
-        "name": "Herzöge von Holstein-Gottorf",
-        "originDe": "Gottorfer Herzöge prägten Politik und Kultur im Raum Kiel/Schleswig-Holstein.",
-        "originEn": "Gottorf dukes shaped politics and culture in the Kiel/Schleswig-Holstein area.",
-        "aboutDe": "Obwohl Gottorf der Residenzname war, lag Kiel im dynastischen Machtfeld der Herzöge. Seehandel und Festungen hingen an fürstlicher Politik. Die Dynastie erklärt den vormodernen Machtkontext der Stadt.",
-        "aboutEn": "Though Gottorf was the residence name, Kiel lay in the dukes’ dynastic power field. Seatrade and fortresses hung on princely policy. The dynasty explains the city’s pre-modern power context.",
-        "source": "https://de.wikipedia.org/wiki/Haus_Schleswig-Holstein-Gottorf",
-        "sourceLabel": "https://de.wikipedia.org/wiki/Haus_Schleswig-Holstein-Gottorf"
-      },
-      {
-        "name": "Familie Howaldt",
+        "name": "Howaldt",
         "originDe": "Howaldt ist eine Kieler Werft- und Ingenieursfamilie.",
         "originEn": "Howaldt is a Kiel shipyard and engineering family.",
         "aboutDe": "August Howaldt begründete Werften, aus denen große Kieler Schiffbauunternehmen hervorgingen. Familienkapital industrialisierte den Fördehafen. Howaldt steht für Kiels Werftvermögen.",
-        "aboutEn": "August Howaldt founded yards that grew into major Kiel shipbuilding firms. Family capital industrialised the firth harbour. Howaldt stands for Kiel’s shipyard wealth.",
+        "aboutEn": "August Howaldt founded yards that grew into major Kiel shipbuilding firms. Family capital industrialised the firth harbour. Howaldt stands for Kiel’s yard wealth.",
         "source": "https://de.wikipedia.org/wiki/August_Howaldt",
         "sourceLabel": "https://de.wikipedia.org/wiki/August_Howaldt"
       },
       {
-        "name": "Familie Krupp Germaniawerft-Kontext",
+        "name": "Krupp (Germaniawerft)",
         "originDe": "Krupp übernahm die Germaniawerft und band Essener Industriekapital an Kiel.",
         "originEn": "Krupp took over the Germania yard and tied Essen industrial capital to Kiel.",
-        "aboutDe": "Unter Krupp wurde Kiel zu einem Zentrum des Kriegs- und Handelsschiffbaus. Die Industriellendynastie steuerte lokal Tausende Arbeitsplätze. Der Name Krupp ist Teil von Kiels Marine-Industriegeschichte.",
-        "aboutEn": "Under Krupp, Kiel became a centre of war and merchant shipbuilding. The industrial dynasty locally steered thousands of jobs. The Krupp name is part of Kiel’s naval-industrial history.",
+        "aboutDe": "Unter Krupp wurde Kiel zum Kriegs- und Handelsschiffbau-Zentrum. Die Industriellendynastie steuerte lokal Tausende Arbeitsplätze. Der Name Krupp ist Teil von Kiels Marine-Industriegeschichte.",
+        "aboutEn": "Under Krupp, Kiel became a war and merchant shipbuilding centre. The industrial dynasty locally steered thousands of jobs. The Krupp name is part of Kiel’s naval-industrial history.",
         "source": "https://de.wikipedia.org/wiki/Friedrich_Krupp_Germaniawerft",
         "sourceLabel": "https://de.wikipedia.org/wiki/Friedrich_Krupp_Germaniawerft"
-      },
-      {
-        "name": "Marine- und Beamteneliten",
-        "originDe": "Als Reichskriegshafen zog Kiel militärische und Beamteneliten mit Status und Einkommen an.",
-        "originEn": "As an imperial war port Kiel attracted military and civil-service elites with status and income.",
-        "aboutDe": "Offiziersfamilien und Marineverwaltung prägten Stadtgesellschaft und Villenviertel. Ihr Einfluss war institutionell, nicht nur privatwirtschaftlich. Sie erklären Kiels besondere Machtstruktur neben den Werftfamilien.",
-        "aboutEn": "Officer families and naval administration shaped civic life and villa districts. Their influence was institutional, not only private-business. They explain Kiel’s special power structure beside the yard families.",
-        "source": "https://de.wikipedia.org/wiki/Geschichte_Kiels",
-        "sourceLabel": "https://de.wikipedia.org/wiki/Geschichte_Kiels"
-      },
-      {
-        "name": "Familie Sartori / Seefracht",
-        "originDe": "Sartori & Berger und verwandte Seefrachtfirmen waren Kieler Kaufmannsunternehmen.",
-        "originEn": "Sartori & Berger and related sea-freight firms were Kiel merchant companies.",
-        "aboutDe": "Kaufmannsfamilien organisierten Ostseehandel und Schiffsausrüstung. Ihr Kapital ergänzte den staatlichen Werftkomplex. Sie gehören zur dokumentierten Handelselite der Fördestadt.",
-        "aboutEn": "Merchant families organised Baltic trade and ship outfitting. Their capital complemented the state yard complex. They belong to the firth city’s documented trading elite.",
-        "source": "https://de.wikipedia.org/wiki/Sartori_%26_Berger",
-        "sourceLabel": "https://de.wikipedia.org/wiki/Sartori_%26_Berger"
       }
     ],
     "vocab": [
@@ -2261,7 +2701,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "erfurt": {
     "leadDe": "In Erfurt — wie in ganz Deutschland — dominieren in belegten bundesweiten Listen berufsständische Namen wie Müller oder Schmidt. Eine amtliche Top-10 nur für diese Stadt liegt hier nicht vor; gezeigt wird die nationale Häufigkeit, ergänzt um einflussreiche Familien mit klarem Stadtbezug.",
@@ -2281,98 +2723,102 @@
         {
           "rank": 1,
           "name": "Müller",
-          "count": 256003
+          "count": 256003,
+          "originDe": "Müller ist ein Berufsname vom Müller, der Getreide mahlt; mittelhochdeutsch mülnære / müller.",
+          "originEn": "Müller is an occupational name from the miller who grinds grain; Middle High German mülnære / müller.",
+          "noteDe": "Weil jedes Dorf eine Mühle brauchte, entstand der Name unabhängig an vielen Orten. Er ist deshalb der häufigste deutsche Familienname in den DFD-Telefoneinträgen. Verwandte Formen sind Mueller und Miller in Auswanderungsländern.",
+          "noteEn": "Because every village needed a mill, the name arose independently in many places. It is therefore the most common German surname in the DFD telephone-entry ranking. Related forms include Mueller and Miller in emigration countries."
         },
         {
           "rank": 2,
           "name": "Schmidt",
-          "count": 190584
+          "count": 190584,
+          "originDe": "Schmidt kommt vom Schmied (mittelhochdeutsch smit) und bezeichnet den Metallhandwerker.",
+          "originEn": "Schmidt comes from the smith (Middle High German smit) and names the metal craftsman.",
+          "noteDe": "Schmiede waren in Siedlungen unverzichtbar, daher verbreitete sich der Name flächendeckend. Schreibvarianten wie Schmitt, Schmid und Schmitz sind regional üblich. In den DFD-Daten steht Schmidt knapp hinter Müller.",
+          "noteEn": "Smiths were essential in settlements, so the name spread widely. Spellings such as Schmitt, Schmid and Schmitz are regional variants. In the DFD data Schmidt ranks just behind Müller."
         },
         {
           "rank": 3,
           "name": "Schneider",
-          "count": 115749
+          "count": 115749,
+          "originDe": "Schneider ist ein Berufsname vom Zuschneider/Schneidermeister (mittelhochdeutsch snīdære).",
+          "originEn": "Schneider is an occupational name from the cutter/tailor (Middle High German snīdære).",
+          "noteDe": "Das Schneidereihandwerk war in Städten und Märkten verbreitet, was die Häufigkeit erklärt. Der Name blieb in deutschsprachigen Gebieten stabil. Verwandt ist das englische Taylor als Berufsäquivalent, aber Schneider ist die deutsche Form.",
+          "noteEn": "Tailoring was common in towns and markets, which explains the frequency. The name stayed stable in German-speaking areas. English Taylor is an occupational equivalent, but Schneider is the German form."
         },
         {
           "rank": 4,
           "name": "Fischer",
-          "count": 97658
+          "count": 97658,
+          "originDe": "Fischer bezeichnet den Beruf des Fischers bzw. Fischhändlers.",
+          "originEn": "Fischer denotes the occupation of fisherman or fishmonger.",
+          "noteDe": "An Flüssen, Seen und Küsten entstand der Name besonders oft. Er gehört zu den klassischen deutschen Berufsnamen. Die Häufigkeit spiegelt die Bedeutung der Fischerei in der Alltagswirtschaft wider.",
+          "noteEn": "Along rivers, lakes and coasts the name arose especially often. It belongs to the classic German occupational surnames. Its frequency reflects fishing’s role in everyday economies."
         },
         {
           "rank": 5,
           "name": "Weber",
-          "count": 86061
+          "count": 86061,
+          "originDe": "Weber ist der Berufsname des Tuchwebenden (mittelhochdeutsch wëber).",
+          "originEn": "Weber is the occupational name of the cloth weaver (Middle High German wëber).",
+          "noteDe": "Textilhandwerk war vor der Industrialisierung weit verbreitet. Deshalb erscheint Weber in ganz Deutschland häufig. Verwandte Formen gibt es in Nachbarsprachen (z. B. Weaver).",
+          "noteEn": "Textile crafts were widespread before industrialisation. That is why Weber is common across Germany. Related forms exist in neighbouring languages (e.g. Weaver)."
         },
         {
           "rank": 6,
           "name": "Meyer",
-          "count": 83586
+          "count": 83586,
+          "originDe": "Meyer (auch Meier, Maier, Mayer) geht auf den Meier zurück: Verwalter eines Hofes oder Pächter.",
+          "originEn": "Meyer (also Meier, Maier, Mayer) goes back to the Meier: farm steward or tenant.",
+          "noteDe": "Der Titel war in der Agrargesellschaft häufig, daher viele unabhängige Namensentstehungen. Die Schreibweisen schwanken stark nach Region. In Norddeutschland ist Meyer besonders geläufig.",
+          "noteEn": "The title was common in agrarian society, so the name arose independently many times. Spellings vary strongly by region. In northern Germany Meyer is especially familiar."
         },
         {
           "rank": 7,
           "name": "Wagner",
-          "count": 79732
+          "count": 79732,
+          "originDe": "Wagner ist der Berufsname des Wagenbauers oder Fuhrunternehmers.",
+          "originEn": "Wagner is the occupational name of the cartwright or wagoner.",
+          "noteDe": "Transport und Handwerk mit Wagen machten den Namen alltäglich. Er ist im Süden und Westen Deutschlands besonders präsent. Die Berufswurzel bleibt in der modernen Form erkennbar.",
+          "noteEn": "Transport and cart crafts made the name everyday. It is especially present in southern and western Germany. The occupational root remains visible in the modern form."
         },
         {
           "rank": 8,
           "name": "Becker",
-          "count": 74009
+          "count": 74009,
+          "originDe": "Becker kommt vom Bäcker (mittelhochdeutsch becker).",
+          "originEn": "Becker comes from the baker (Middle High German becker).",
+          "noteDe": "Bäckereien gehörten zur Grundversorgung jeder Siedlung. Deshalb ist Becker ein flächendeckender Berufsname. Varianten wie Bäcker und Beck kommen regional vor.",
+          "noteEn": "Bakeries were part of every settlement’s basic supply. That makes Becker a nationwide occupational surname. Variants such as Bäcker and Beck occur regionally."
         },
         {
           "rank": 9,
           "name": "Schulz",
-          "count": 73736
+          "count": 73736,
+          "originDe": "Schulz / Schulze bezeichnete den Dorfschulzen, also den Ortsvorsteher oder Schultheiß.",
+          "originEn": "Schulz / Schulze named the village headman (Schultheiß).",
+          "noteDe": "Das Amt existierte in vielen Dörfern, daher hohe Häufigkeit. Besonders im Osten und Norden Deutschlands ist Schulz verbreitet. Es ist eher ein Amts- als ein Handwerksname.",
+          "noteEn": "The office existed in many villages, hence the high frequency. Schulz is especially common in eastern and northern Germany. It is more an office-name than a craft-name."
         },
         {
           "rank": 10,
           "name": "Hoffmann",
-          "count": 71440
+          "count": 71440,
+          "originDe": "Hoffmann bedeutet etwa „Mann vom Hof“: Hofbewohner, Verwalter oder Bauer auf einem Hof.",
+          "originEn": "Hoffmann means roughly “man of the farm/court”: farm resident, steward or farmer.",
+          "noteDe": "Hof als Wohn- und Wirtschaftseinheit erzeugte den Namen an vielen Orten. Schreibweisen wie Hofmann sind üblich. Er zählt zu den zehn häufigsten deutschen Familiennamen in der DFD-Liste.",
+          "noteEn": "The farmstead as living and economic unit produced the name in many places. Spellings such as Hofmann are common. It ranks among the ten most frequent German surnames in the DFD list."
         }
       ]
     },
     "powerful": [
       {
-        "name": "Mainzer Erzbischöfe / Erfurter Statthalterschaft",
-        "originDe": "Erfurt lag lange unter mainzischer Landesherrschaft; kurfürstliche Amtleute bildeten die Machtelite.",
-        "originEn": "Erfurt long lay under Mainz territorial rule; electoral officials formed the power elite.",
-        "aboutDe": "Steuern, Festung und Universität hingen an mainzischer Politik. Lokale Patrizier kooperierten mit dem Landesherrn. Diese Konstellation prägte Erfurts vormoderne Hierarchie.",
-        "aboutEn": "Taxes, fortress and university hung on Mainz policy. Local patricians cooperated with the territorial lord. That setup shaped Erfurt’s pre-modern hierarchy.",
-        "source": "https://de.wikipedia.org/wiki/Geschichte_der_Stadt_Erfurt",
-        "sourceLabel": "https://de.wikipedia.org/wiki/Geschichte_der_Stadt_Erfurt"
-      },
-      {
-        "name": "Familie von Güldenstubbe / Patriziat",
-        "originDe": "Erfurter Patrizierfamilien hielten Fernhandels- und Waidvermögen.",
-        "originEn": "Erfurt patrician families held long-distance trade and woad wealth.",
-        "aboutDe": "Der Waidhandel machte Erfurter Kaufmannsdynastien im Mittelalter reich. Bürgerhäuser und Stiftungen zeigen ihren Status. Sie sind das bürgerliche Machtfund der Stadt.",
-        "aboutEn": "Woad trade enriched Erfurt merchant dynasties in the Middle Ages. Townhouses and foundations show their status. They are the city’s burgher power foundation.",
-        "source": "https://de.wikipedia.org/wiki/Waid",
-        "sourceLabel": "https://de.wikipedia.org/wiki/Waid"
-      },
-      {
-        "name": "Familie Hotermann / Handelselite",
-        "originDe": "Weitere Handelsfamilien der Messestadt Erfurt bundelten Kapital aus Textil und Fernhandel.",
-        "originEn": "Further trading families of fair-city Erfurt pooled capital from textiles and long-distance trade.",
-        "aboutDe": "Messeprivilegien und Lage an Handelsstraßen speisten familiären Reichtum. Ratssitze blieben oft in denselben Häusern. Diese Dynastien erklärten Erfurts wirtschaftliche Blüte vor dem Dreißigjährigen Krieg.",
-        "aboutEn": "Fair privileges and location on trade routes fed family wealth. Council seats often stayed in the same houses. These dynasties explain Erfurt’s economic bloom before the Thirty Years’ War.",
-        "source": "https://de.wikipedia.org/wiki/Erfurter_St%C3%A4dtebund",
-        "sourceLabel": "https://de.wikipedia.org/wiki/Erfurter_St%C3%A4dtebund"
-      },
-      {
-        "name": "Industriellenfamilien der Neuzeit",
-        "originDe": "Schuh-, Maschinen- und Gartenbauunternehmen schufen im 19./20. Jahrhundert neues Vermögen in Erfurt.",
-        "originEn": "Shoe, machine and horticulture firms created new wealth in Erfurt in the 19th/20th centuries.",
-        "aboutDe": "Erfurt wurde bekannt für Gartenbau und Industrieproduktion; Unternehmerfamilien trugen diesen Aufstieg. Villen der Gründerzeit spiegeln ihren Status. Sie bilden die moderne Wirtschaftselite der Thüringer Landeshauptstadt.",
-        "aboutEn": "Erfurt became known for horticulture and industrial production; entrepreneurial families carried that rise. Gründerzeit villas mirror their status. They form the modern business elite of Thuringia’s capital.",
-        "source": "https://de.wikipedia.org/wiki/Erfurt",
-        "sourceLabel": "https://de.wikipedia.org/wiki/Erfurt"
-      },
-      {
-        "name": "DDR-Wirtschaftskader / Nachwende-Unternehmer",
-        "originDe": "Nach 1990 entstanden neue Unternehmerfamilien aus Privatisierung und Landeshauptstadt-Funktion.",
-        "originEn": "After 1990 new entrepreneurial families emerged from privatisation and capital-city functions.",
-        "aboutDe": "Behördensitz und Hochschulen zogen Kapital und Netzwerke nach Erfurt. Familienunternehmen im Dienstleistungs- und Baubereich wuchsen. Die Schicht ist jünger, aber dokumentierter Teil der heutigen Elite.",
-        "aboutEn": "Government seat and universities drew capital and networks to Erfurt. Family firms in services and construction grew. The layer is younger but a documented part of today’s elite.",
+        "name": "von Güldenstubbe",
+        "originDe": "Von Güldenstubbe ist eine in Erfurt dokumentierte Patrizierfamilie.",
+        "originEn": "Von Güldenstubbe is a patrician family documented in Erfurt.",
+        "aboutDe": "Fernhandels- und Waidvermögen speisten den Status. Bürgerhäuser zeigen ihren Reichtum. Der Name ersetzt anonyme „Handelselite“.",
+        "aboutEn": "Long-distance and woad wealth fed their status. Townhouses show their riches. The name replaces anonymous “trading elite”.",
         "source": "https://de.wikipedia.org/wiki/Erfurt",
         "sourceLabel": "https://de.wikipedia.org/wiki/Erfurt"
       }
@@ -2394,7 +2840,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "schwerin": {
     "leadDe": "In Schwerin — wie in ganz Deutschland — dominieren in belegten bundesweiten Listen berufsständische Namen wie Müller oder Schmidt. Eine amtliche Top-10 nur für diese Stadt liegt hier nicht vor; gezeigt wird die nationale Häufigkeit, ergänzt um einflussreiche Familien mit klarem Stadtbezug.",
@@ -2414,52 +2862,92 @@
         {
           "rank": 1,
           "name": "Müller",
-          "count": 256003
+          "count": 256003,
+          "originDe": "Müller ist ein Berufsname vom Müller, der Getreide mahlt; mittelhochdeutsch mülnære / müller.",
+          "originEn": "Müller is an occupational name from the miller who grinds grain; Middle High German mülnære / müller.",
+          "noteDe": "Weil jedes Dorf eine Mühle brauchte, entstand der Name unabhängig an vielen Orten. Er ist deshalb der häufigste deutsche Familienname in den DFD-Telefoneinträgen. Verwandte Formen sind Mueller und Miller in Auswanderungsländern.",
+          "noteEn": "Because every village needed a mill, the name arose independently in many places. It is therefore the most common German surname in the DFD telephone-entry ranking. Related forms include Mueller and Miller in emigration countries."
         },
         {
           "rank": 2,
           "name": "Schmidt",
-          "count": 190584
+          "count": 190584,
+          "originDe": "Schmidt kommt vom Schmied (mittelhochdeutsch smit) und bezeichnet den Metallhandwerker.",
+          "originEn": "Schmidt comes from the smith (Middle High German smit) and names the metal craftsman.",
+          "noteDe": "Schmiede waren in Siedlungen unverzichtbar, daher verbreitete sich der Name flächendeckend. Schreibvarianten wie Schmitt, Schmid und Schmitz sind regional üblich. In den DFD-Daten steht Schmidt knapp hinter Müller.",
+          "noteEn": "Smiths were essential in settlements, so the name spread widely. Spellings such as Schmitt, Schmid and Schmitz are regional variants. In the DFD data Schmidt ranks just behind Müller."
         },
         {
           "rank": 3,
           "name": "Schneider",
-          "count": 115749
+          "count": 115749,
+          "originDe": "Schneider ist ein Berufsname vom Zuschneider/Schneidermeister (mittelhochdeutsch snīdære).",
+          "originEn": "Schneider is an occupational name from the cutter/tailor (Middle High German snīdære).",
+          "noteDe": "Das Schneidereihandwerk war in Städten und Märkten verbreitet, was die Häufigkeit erklärt. Der Name blieb in deutschsprachigen Gebieten stabil. Verwandt ist das englische Taylor als Berufsäquivalent, aber Schneider ist die deutsche Form.",
+          "noteEn": "Tailoring was common in towns and markets, which explains the frequency. The name stayed stable in German-speaking areas. English Taylor is an occupational equivalent, but Schneider is the German form."
         },
         {
           "rank": 4,
           "name": "Fischer",
-          "count": 97658
+          "count": 97658,
+          "originDe": "Fischer bezeichnet den Beruf des Fischers bzw. Fischhändlers.",
+          "originEn": "Fischer denotes the occupation of fisherman or fishmonger.",
+          "noteDe": "An Flüssen, Seen und Küsten entstand der Name besonders oft. Er gehört zu den klassischen deutschen Berufsnamen. Die Häufigkeit spiegelt die Bedeutung der Fischerei in der Alltagswirtschaft wider.",
+          "noteEn": "Along rivers, lakes and coasts the name arose especially often. It belongs to the classic German occupational surnames. Its frequency reflects fishing’s role in everyday economies."
         },
         {
           "rank": 5,
           "name": "Weber",
-          "count": 86061
+          "count": 86061,
+          "originDe": "Weber ist der Berufsname des Tuchwebenden (mittelhochdeutsch wëber).",
+          "originEn": "Weber is the occupational name of the cloth weaver (Middle High German wëber).",
+          "noteDe": "Textilhandwerk war vor der Industrialisierung weit verbreitet. Deshalb erscheint Weber in ganz Deutschland häufig. Verwandte Formen gibt es in Nachbarsprachen (z. B. Weaver).",
+          "noteEn": "Textile crafts were widespread before industrialisation. That is why Weber is common across Germany. Related forms exist in neighbouring languages (e.g. Weaver)."
         },
         {
           "rank": 6,
           "name": "Meyer",
-          "count": 83586
+          "count": 83586,
+          "originDe": "Meyer (auch Meier, Maier, Mayer) geht auf den Meier zurück: Verwalter eines Hofes oder Pächter.",
+          "originEn": "Meyer (also Meier, Maier, Mayer) goes back to the Meier: farm steward or tenant.",
+          "noteDe": "Der Titel war in der Agrargesellschaft häufig, daher viele unabhängige Namensentstehungen. Die Schreibweisen schwanken stark nach Region. In Norddeutschland ist Meyer besonders geläufig.",
+          "noteEn": "The title was common in agrarian society, so the name arose independently many times. Spellings vary strongly by region. In northern Germany Meyer is especially familiar."
         },
         {
           "rank": 7,
           "name": "Wagner",
-          "count": 79732
+          "count": 79732,
+          "originDe": "Wagner ist der Berufsname des Wagenbauers oder Fuhrunternehmers.",
+          "originEn": "Wagner is the occupational name of the cartwright or wagoner.",
+          "noteDe": "Transport und Handwerk mit Wagen machten den Namen alltäglich. Er ist im Süden und Westen Deutschlands besonders präsent. Die Berufswurzel bleibt in der modernen Form erkennbar.",
+          "noteEn": "Transport and cart crafts made the name everyday. It is especially present in southern and western Germany. The occupational root remains visible in the modern form."
         },
         {
           "rank": 8,
           "name": "Becker",
-          "count": 74009
+          "count": 74009,
+          "originDe": "Becker kommt vom Bäcker (mittelhochdeutsch becker).",
+          "originEn": "Becker comes from the baker (Middle High German becker).",
+          "noteDe": "Bäckereien gehörten zur Grundversorgung jeder Siedlung. Deshalb ist Becker ein flächendeckender Berufsname. Varianten wie Bäcker und Beck kommen regional vor.",
+          "noteEn": "Bakeries were part of every settlement’s basic supply. That makes Becker a nationwide occupational surname. Variants such as Bäcker and Beck occur regionally."
         },
         {
           "rank": 9,
           "name": "Schulz",
-          "count": 73736
+          "count": 73736,
+          "originDe": "Schulz / Schulze bezeichnete den Dorfschulzen, also den Ortsvorsteher oder Schultheiß.",
+          "originEn": "Schulz / Schulze named the village headman (Schultheiß).",
+          "noteDe": "Das Amt existierte in vielen Dörfern, daher hohe Häufigkeit. Besonders im Osten und Norden Deutschlands ist Schulz verbreitet. Es ist eher ein Amts- als ein Handwerksname.",
+          "noteEn": "The office existed in many villages, hence the high frequency. Schulz is especially common in eastern and northern Germany. It is more an office-name than a craft-name."
         },
         {
           "rank": 10,
           "name": "Hoffmann",
-          "count": 71440
+          "count": 71440,
+          "originDe": "Hoffmann bedeutet etwa „Mann vom Hof“: Hofbewohner, Verwalter oder Bauer auf einem Hof.",
+          "originEn": "Hoffmann means roughly “man of the farm/court”: farm resident, steward or farmer.",
+          "noteDe": "Hof als Wohn- und Wirtschaftseinheit erzeugte den Namen an vielen Orten. Schreibweisen wie Hofmann sind üblich. Er zählt zu den zehn häufigsten deutschen Familiennamen in der DFD-Liste.",
+          "noteEn": "The farmstead as living and economic unit produced the name in many places. Spellings such as Hofmann are common. It ranks among the ten most frequent German surnames in the DFD list."
         }
       ]
     },
@@ -2490,24 +2978,6 @@
         "aboutEn": "The family supplied ministers and landlords in northern Germany. Political offices linked them to Schwerin court politics. Their name stands for the region’s noble functional elites.",
         "source": "https://de.wikipedia.org/wiki/Bernstorff_(Adelsgeschlecht)",
         "sourceLabel": "https://de.wikipedia.org/wiki/Bernstorff_(Adelsgeschlecht)"
-      },
-      {
-        "name": "Kaufmanns- und Hofhandwerkerfamilien",
-        "originDe": "Schweriner Bürgerfamilien lebten vom Hofbedarf und vom Landhandel.",
-        "originEn": "Schwerin burgher families lived from court demand and rural trade.",
-        "aboutDe": "Lieferungen an den Hof schufen städtisches Vermögen neben dem Adel. Handwerksdynastien und Kaufleute füllten die Altstadt. Sie sind das bürgerliche Gegengewicht zur Großherzogsfamilie.",
-        "aboutEn": "Supplies to the court created urban wealth beside the nobility. Craft dynasties and merchants filled the old town. They are the burgher counterweight to the grand-ducal family.",
-        "source": "https://de.wikipedia.org/wiki/Schwerin",
-        "sourceLabel": "https://de.wikipedia.org/wiki/Schwerin"
-      },
-      {
-        "name": "Landespolitische Eliten nach 1990",
-        "originDe": "Als Landeshauptstadt von Mecklenburg-Vorpommern zog Schwerin politische und Verwaltungseliten an.",
-        "originEn": "As capital of Mecklenburg–Western Pomerania, Schwerin attracted political and administrative elites.",
-        "aboutDe": "Landtag, Ministerien und ansässige Unternehmen bilden eine moderne Machtstruktur. Familien und Karrierenetzwerke der Landespolitik sind hier konzentriert. Sie ergänzen das dynastische Erbe durch demokratische Institutionenmacht.",
-        "aboutEn": "State parliament, ministries and local firms form a modern power structure. Family and career networks of state politics concentrate here. They add democratic institutional power to the dynastic heritage.",
-        "source": "https://de.wikipedia.org/wiki/Schwerin",
-        "sourceLabel": "https://de.wikipedia.org/wiki/Schwerin"
       }
     ],
     "vocab": [
@@ -2527,7 +2997,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   }
 };
 })();
