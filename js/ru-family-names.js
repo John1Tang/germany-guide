@@ -7128,6 +7128,15 @@
         "aboutEn": "Gavrila Vasilyevich Nikiforov was born in 1871 in the Tyllyminsky nasleg of the East Kangalas ulus and inherited his starting capital from his father, 2nd-guild merchant Vasily Sergeyevich Nikiforov, who supplied livestock and farm produce to the Lena–Olyokma goldfields. In 1905 the trading house “G. V. Nikiforov” was registered in Yakutsk with 250,000 rubles of capital; it bought furs and mammoth ivory in the Verkhoyansk and Kolyma districts and wholesaled consumer goods. In 1909 he opened three wholesale and retail shops in Yakutsk that he managed himself; two central shops stood on Bolshaya Street, and shop No. 2 turned over 580,000 rubles in 1910. In 1914 he bought out the businesses of several fur traders and joined the large firms of north-east Siberia, with yearly turnover above 1 million rubles; the same year he built a stone shop at the corner of Bolshaya and Gostinodvorskaya streets.",
         "source": "https://cyberleninka.ru/article/n/istoricheskiy-portret-yakutskogo-kuptsa-1-y-gildii-g-v-nikiforova",
         "sourceLabel": "CyberLeninka — Historical portrait of G. V. Nikiforov"
+      },
+      {
+        "name": "Эверстовы · Everstov",
+        "originDe": "Nikolai Dmitrijewitsch Ewerstow (geb. 1828); aus dem Namski-Ulus; erster jakutischer Kaufmann 1. Gilde; Handelshaus in Jakutsk.",
+        "originEn": "Nikolai Dmitrievich Everstov (b. 1828); from the Namsky ulus; first Yakut 1st-guild merchant; trading house in Yakutsk.",
+        "aboutDe": "Nikolai Dmitrijewitsch Ewerstow wurde 1828 im Namski-Ulus geboren, trat 1852 in den jakutischen Kleinbürgerstand über und erhielt 1860 ein Zeugnis der 3. Gilde mit 2400 Rubel Kapital, 1864 der 2. Gilde. In den 1860er–1870er Jahren organisierte er den Pelzgroßhandel mit einem weiten Agentennetz, erreichte die Messen von Irbit und Nischni Nowgorod und hatte Jahresumsätze von 200 000 bis 800 000 Rubel; 1867–1878 verkaufte er auf Leipziger Auktionen mehr als 50 Pelzpartien im Wert von 865 000 Rubel. In Jakutsk hatte er ein eigenes Geschäft mit Tee, Manufaktur, Kolonialwaren, Eisenwaren und Tabak; 1894 wurde er als erster Jakute Kaufmann 1. Gilde und blieb es bis 1913. 1900 gründete er in Jakutsk das Handelshaus „N. D. Ewerstow“; 1901 erhielt er den Titel Kommerzienrat und wurde Ehrenbürger von Jakutsk; 1915 wurde sein Vermögen auf 1 Mio. Rubel geschätzt.",
+        "aboutEn": "Nikolai Dmitrievich Everstov was born in 1828 in the Namsky ulus, entered the Yakut meshchanstvo in 1852, and received a 3rd-guild certificate with 2,400 rubles of capital in 1860 and a 2nd-guild certificate in 1864. In the 1860s–1870s he organized wholesale fur trade with a wide network of agents, reached the Irbit and Nizhny Novgorod fairs, and had yearly turnovers of 200,000 to 800,000 rubles; in 1867–1878 he sold more than 50 lots of furs at Leipzig auctions, worth 865,000 rubles. In Yakutsk he had his own shop selling tea, manufactures, groceries, hardware and tobacco; in 1894 he became the first Yakut 1st-guild merchant and remained in that guild until 1913. In 1900 he founded the trading house “N. D. Everstov” in Yakutsk; in 1901 he received the title of commerce councillor and became an honorary citizen of Yakutsk; in 1915 his fortune was estimated at 1 million rubles.",
+        "source": "https://journals.rcsi.science/1996-7853/article/download/463336/725964",
+        "sourceLabel": "Kushnareva — Historical portrait of Yakut 1st-guild merchant N. D. Everstov"
       }
     ],
     "vocab": [
@@ -7148,8 +7157,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "saint-petersburg": {
     "leadDe": "Für Saint Petersburg gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -7918,8 +7927,8 @@
       },
       {
         "name": "Подпругины · Podprugin",
-        "originDe": "Gawriil Timofejewitsch Podprugin (1847–1919); Kaufmann in Petropawlowsk; Getreide, Mehl und Pelzaufkauf.",
-        "originEn": "Gavriil Timofeyevich Podprugin (1847–1919); merchant in Petropavlovsk; grain, flour and fur buying.",
+        "originDe": "Gawriil Timofejewitsch Podprugin; Kaufmann in Petropawlowsk; Getreide, Mehl und Pelzaufkauf.",
+        "originEn": "Gavriil Timofeyevich Podprugin; merchant in Petropavlovsk; grain, flour and fur buying.",
         "aboutDe": "Gawriil Timofejewitsch Podprugin siedelte um 1850, noch unter Zawoiko, nach Petropawlowsk über, nahm 1854 an der Verteidigung der Stadt teil und gründete ein bedeutendes Handelsgeschäft. Er handelte mit Getreide und Mehl und kaufte bei den Jägern Zobelfelle; er hatte einen Wirtschaftsbetrieb an den Paratunski-Quellen und ein Handelslager im Hafen, und jeden Winter unternahm er eine Handelsreise ins Landesinnere, um Pelze aufzukaufen. Sein Sohn Iwan Gawrilowitsch wurde zweimal in die Petropawlowsker Stadtduma gewählt.",
         "aboutEn": "Gavriil Timofeyevich Podprugin moved to Petropavlovsk around 1850, still under Zavoiko, took part in the defence of the town in 1854, and founded a substantial trading business. He traded in grain and flour and bought sable skins from hunters; he had a farm at the Paratunskie springs and a trading warehouse in the harbour, and every winter he made a trading journey into the interior to buy furs. His son Ivan Gavrilovich was elected twice to the Petropavlovsk city duma.",
         "source": "https://www.kamchadaly.ru/files/doc/kambookshort.pdf",
@@ -12737,6 +12746,15 @@
         "aboutEn": "Alexei Yakovlevich Tikhonov of a Kazan merchant family moved with his household to Tsarevokokshaysk in 1858, leased the distillery built on his land, and by 1869 owned Nikolaevsky distillery No. 13 on the edge of town by the Malaya Kokshaga. In 1864 the plant employed 41 workers, yearly output was worth 100,000 rubles, and sales reached Kazan, Vyatka, Nizhny Novgorod and Kostroma provinces; the same year he founded a brickworks on the road to Zhukovo. After the April 1868 fire destroyed the wooden plant, he rebuilt it in stone under an iron roof by the end of 1868; in 1868 he was elected to the district zemstvo assembly.",
         "source": "https://cyberleninka.ru/article/n/tsarevokokshayskoe-kupechestvo-v-poreformennyy-period-60-80-e-gg-xix-v",
         "sourceLabel": "CyberLeninka — Tsarevokokshaysk merchants, Tikhonov distillery"
+      },
+      {
+        "name": "Чулковы · Chulkov",
+        "originDe": "Trofim Wassiljewitsch Tschulkow; aus Bauern des Dorfes Sawino; Holzhandel in Zarewokokschaisk.",
+        "originEn": "Trofim Vasilyevich Chulkov; from peasants of the village of Savino; timber trade in Tsarevokokshaysk.",
+        "aboutDe": "Trofim Wassiljewitsch Tschulkow stammte aus den Bauern des Dorfes Sawino, handelte mit Holz und wurde reich; er nahm eine führende Stellung im Handel mit Holz und Holzwaren in Zarewokokschaisk und darüber hinaus ein. 1906 kaufte er ein Grundstück von 450 Quadratsashen an der Wosnessenskaja-Straße in Zarewokokschaisk und errichtete dort 1908 ein hölzernes Haus mit Mezzanin und 1911 zwei steinerne Häuser, ein zweistöckiges und einen einstöckigen Flügel, nach dem Entwurf seines Sohnes Nikolai Trofimowitsch. Die Familie bewohnte das Erdgeschoss des steinernen Hauses und den Flügel; vor 1917 bestanden seine Einkünfte aus Bankzinsen, Vermietung und Handelsunternehmen und betrugen 1916 8978 Rubel und 1917 11 454 Rubel.",
+        "aboutEn": "Trofim Vasilyevich Chulkov came from the peasants of the village of Savino, traded in timber and grew rich; he took a leading position in the trade in timber and timber goods in Tsarevokokshaysk and beyond. In 1906 he bought a plot of 450 square sazhens on Voznesenskaya Street in Tsarevokokshaysk and built there in 1908 a wooden house with a mezzanine, and in 1911 two stone houses, a two-storey house and a one-storey wing, designed by his son Nikolai Trofimovich. The family occupied the ground floor of the stone house and the wing; before 1917 his income came from bank interest, rents and trading enterprises, and amounted to 8,978 rubles in 1916 and 11,454 rubles in 1917.",
+        "source": "https://www.i-ola-museum.ru/clauses/issledovaniya/publikatsii-i-stati/dom-s-familiey-/",
+        "sourceLabel": "Yoshkar-Ola city history museum — Chulkov house; timber trade also Starikov 2025"
       }
     ],
     "vocab": [
@@ -12757,8 +12775,6 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "kirov": {
     "leadDe": "Für Kirov gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
