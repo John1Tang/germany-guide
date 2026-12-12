@@ -8235,8 +8235,8 @@
         "name": "Рахманиновы · Rakhmaninov",
         "originDe": "Rachmaninow hat starke Tambower Wurzeln.",
         "originEn": "Rakhmaninov has strong Tambov roots.",
-        "aboutDe": "Politisches und Dienstprestige trugen den Ruf des Hauses im Gouvernement Tambow. Tambow als Gouvernementsstadt bleibt ihr regionaler Bezug.",
-        "aboutEn": "Political and service prestige carried the reputation of the house in Tambov Governorate. Tambov as governorate city remains their regional reference.",
+        "aboutDe": "Sergei Rachmaninoff stammte aus einer Tambower Gutsbesitzerfamilie; Kindheit und frühe Jahre banden ihn an das Gouvernement. Gutsstatus und spätere musikalische Berühmtheit trugen den Namen. Tambow bleibt regionaler Bezug der Familie.",
+        "aboutEn": "Sergei Rachmaninoff came from a Tambov landowning family; childhood and early years tied him to the governorate. Landed status and later musical fame carried the name. Tambov remains the family’s regional reference.",
         "source": "https://en.wikipedia.org/wiki/Sergei_Rachmaninoff",
         "sourceLabel": "https://en.wikipedia.org/wiki/Sergei_Rachmaninoff"
       }
