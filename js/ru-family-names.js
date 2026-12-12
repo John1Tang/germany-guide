@@ -1616,10 +1616,19 @@
         "name": "Лысановы · Lysanov",
         "originDe": "Wassili Dmitrijewitsch Lysanow; Petrosawodsker Kaufmann; Brauerei «Olonija».",
         "originEn": "Vasily Dmitrievich Lysanov; Petrozavodsk merchant; “Olonia” brewery.",
-        "aboutDe": "Wassili Dmitrijewitsch Lysanow (geb. 1857 in Longassy), Getreidegroßhändler und Dampfschiffbesitzer («Tri Swjatitelja»), baute an der Swjatnawolozkaja (heute Lenina) und gründete 1910/11 an der Wladimirskaja-Uferstraße die Brauerei «Olonija»—das erste großstädtische Bierwerk Petrosawodsks. 1910–1913 war er Stadthaupt; er gehörte zu den Gründern der Onega-Dampfschiffsgesellschaft und des Städtischen öffentlichen Banks.",
+        "aboutDe": "Wassili Dmitrijewitsch Lysanow (geb. 1857 in Longassy), Getreidegroßhändler und Dampfschiffbesitzer («Tri Swjatitelja»), baute an der Swjatnawolozkaja (heute Lenina) und gründete 1910/11 an der Wladimirskaja-Uferstraße die Brauerei «Olonija»—das erste großstädtische Bierwerk Petrosawodsks. 1910–1913 war er Stadthaupt; er gehörte zu den Gründern der Onega-Dampfschiffsgesellschaft und der Städtischen öffentlichen Bank.",
         "aboutEn": "Vasily Dmitrievich Lysanov (b. 1857 in Longasy), a wholesale grain trader and steamship owner (“Tri Svyatitelya”), built on Svyatnavolotskaya (today Lenina) and in 1910/11 opened the “Olonia” brewery on Vladimirskaya Embankment—Petrozavodsk’s first large city brewery. In 1910–1913 he was city head; he helped found the Onega Steamship Company and the City Public Bank.",
         "source": "https://site.kizhi.karelia.ru/library/ryabinin-2007/360.html",
         "sourceLabel": "Kizhi Museum — Lysanov entrepreneur"
+      },
+      {
+        "name": "Беляевы · Belyaev",
+        "originDe": "A. P. Beljajew und Co.; Dampf-Sägewerk Solomennoje 1908; Alfred Abramowitsch Beljajew.",
+        "originEn": "A. P. Belyaev & Co.; steam sawmill at Solomennoye 1908; Alfred Abramovich Belyaev.",
+        "aboutDe": "Der Handelshaus «A. P. Beljajew und Co.»—mit dem britischen Untertanen Alfred Abramowitsch Beljajew und Edmund Dschelliband—eröffnete im Juli 1908 am Logmosero in Solomennoje das größte Dampf-Sägewerk des Onega-Gouvernements: drei Sägenahmen, 60-PS-Maschine, bis 150 Arbeiter und eigenes elektrisches Licht. Die Firma brachte große Waldgeschäfte aus dem Wologdaer Gebiet mit und prägte den Industriestandort Solomennoje neben den älteren Gromow-Werken.",
+        "aboutEn": "The trading house “A. P. Belyaev & Co.”—with British subject Alfred Abramovich Belyaev and Edmund Jellibrand—opened in July 1908 on Lake Logmozero at Solomennoye the Olonets Governorate’s largest steam sawmill: three frames, a 60-hp engine, up to 150 workers and its own electric light. The firm brought large timber interests from Vologda province and shaped Solomennoye’s industrial shore beside the older Gromov works.",
+        "source": "https://heninen.net/salmennoe/sanomat.htm",
+        "sourceLabel": "Heninen — Solomennoye sawmill (Olonets Vedomosti 1908)"
       }
     ],
     "vocab": [
@@ -1639,9 +1648,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "gatchina": {
     "leadDe": "Für Gatchina gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -1786,6 +1793,15 @@
         "aboutEn": "Polikarp Prokofyevich Vargin (1773–1849), a 3rd-guild merchant from Pavlovsk, opened in 1797 on Gatchina’s Bolshoy Prospect the town’s first Western-style “gerberg” tavern with wine cellar, lodging and billiards. His estate at the corner of Bolshoy Prospect / Malogatchinskaya (today 25 Oktyabrya / Sobornaya) burned in 1838; by 1840 the stone classical Vargin house stood there, which he also used as post-station keeper and building contractor.",
         "source": "http://gatchina.org/history/article/vargin.htm",
         "sourceLabel": "Gatchina.org — merchant Polikarp Vargin"
+      },
+      {
+        "name": "Брядовы · Bryadov",
+        "originDe": "Fjodor Trofimowitsch Brjadov; Gatschinaer Kaufmann; Manufakturladen Sobornaja.",
+        "originEn": "Fyodor Trofimovich Bryadov; Gatchina merchant; manufactory shop on Sobornaya.",
+        "aboutDe": "Fjodor Trofimowitsch Brjadow (1855–1942), Ehrenbürger, besaß ab 1897 das Haus Sobornaja / Hospitalnaja 2/20 und führte dort einen Laden für Manufaktur- und Fertigkleidung sowie Surrogate und Kolonialwaren. Er war Mitglied der Gatschinaer Bruderschaft der Allerheiligsten Gottesmutter und der städtischen Gegenseitigen Kreditgesellschaft; der Laden an der Sobornaja prägte den Handelskern der Straße.",
+        "aboutEn": "Fyodor Trofimovich Bryadov (1855–1942), an honorary citizen, from 1897 owned the house at Sobornaya / Gospitalnaya 2/20 and ran there a shop for manufactory and ready-made clothing plus surrogates and colonial goods. He belonged to Gatchina’s Brotherhood of the Most Holy Theotokos and the city mutual credit society; the Sobornaya shop shaped the street’s trading core.",
+        "source": "https://kraeved-gatchina.de/ocherki/vydayushchiesya-zhiteli/bryadovy/",
+        "sourceLabel": "Kraeved Gatchina — Bryadov family"
       }
     ],
     "vocab": [
@@ -1805,9 +1821,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "kaliningrad": {
     "leadDe": "Für Kaliningrad gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -1952,6 +1966,15 @@
         "aboutEn": "Moritz Becker (1830–1901) with Wilhelm Stantien from 1858 pioneered industrial amber mining in East Prussia and between 1870 and 1880 moved the firm’s seat to Königsberg (Klapperwiese 9a). With geologist Richard Klebs he founded an amber museum there; by 1883 the company, with about 2,000 employees, ranked as East Prussia’s largest industrial firm before Becker sold the works to the Prussian state in 1899.",
         "source": "https://de.wikipedia.org/wiki/Stantien_%26_Becker",
         "sourceLabel": "Wikipedia — Stantien & Becker"
+      },
+      {
+        "name": "Steinfurt",
+        "originDe": "Benjamin Leopold Steinfurt; Königsberger Waggonfabrik; Badergasse / Weidendamm.",
+        "originEn": "Benjamin Leopold Steinfurt; Königsberg wagon works; Badergasse / Weidendamm.",
+        "aboutDe": "Benjamin Leopold Steinfurt (1804–1864) gründete 1830 in der Badergasse eine Metallspritzen- und Maschinenfabrik und verlegte sie 1843 an den Weidendamm. Ab den 1860ern baute die Firma Eisenbahnwagen—zuerst Güterwagen für die Ostbahn, ab 1872 Personenwagen—und wurde als Waggonfabrik L. Steinfurt eines der größten Industrieunternehmen Königsbergs; spätere Werke lagen am Pregel in Rathshof.",
+        "aboutEn": "Benjamin Leopold Steinfurt (1804–1864) founded in 1830 a metal-syringe and machine works in Badergasse and in 1843 moved it to the Weidendamm. From the 1860s the firm built railway wagons—first goods wagons for the Ostbahn, from 1872 passenger cars—and as Waggonfabrik L. Steinfurt became one of Königsberg’s largest industrial plants; later works stood on the Pregel at Rathshof.",
+        "source": "https://de.wikipedia.org/wiki/Waggonfabrik_Steinfurt",
+        "sourceLabel": "Wikipedia — Waggonfabrik Steinfurt"
       }
     ],
     "vocab": [
@@ -1971,9 +1994,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "smolensk": {
     "leadDe": "Für Smolensk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -4317,6 +4338,15 @@
         "aboutEn": "Semyon Ivanovich Berezin, once a serf from Vyazniki, traded in Kurgan from 1835 and by 1863 rose to 1st-guild merchant; after the 1864 city fire he built the stone town estate at today’s Kuibysheva 59. Adoptive son Fyodor inherited the tallow works, mills and shops and traded tea, sugar, fat goods and flour; from the widow’s bequest came the Berezin craft school in 1911.",
         "source": "https://kurgan.pro/okn/n026/",
         "sourceLabel": "Kurgan.pro — Berezin estate, Kuibysheva 59"
+      },
+      {
+        "name": "Кропанины · Kropanin",
+        "originDe": "Dmitri Petrowitsch Kropanin; Kurganer Kaufmann; Eisenwaren auf dem Basar; Haus Sowetskaja 142.",
+        "originEn": "Dmitry Petrovich Kropanin; Kurgan merchant; hardware on the bazaar; house Sovetskaya 142.",
+        "aboutDe": "Die Kropanins hielten ab 1845 die Usadba an der heutigen Sowetskaja 142; Dmitri Petrowitsch ersetzte Ende des 19. Jahrhunderts den Holzbau durch ein steinernes zweistöckiges Wohn- und Ladenhaus und handelte auf dem Basarplatz mit Eisen- und Schlosserwaren. 1888–1891 war er Duma-Mitglied und stellvertretender Stadthaupt; Sohn Matwej setzte den Eisenwarenhandel fort.",
+        "aboutEn": "The Kropanins held from 1845 the town estate at today’s Sovetskaya 142; Dmitry Petrovich late in the nineteenth century replaced the wooden house with a stone two-storey dwelling-and-shop and traded ironmongery and hardware on the bazaar square. In 1888–1891 he was a duma member and acting city head; son Matvey continued the hardware trade.",
+        "source": "https://kurgan.pro/okn/n061/",
+        "sourceLabel": "Kurgan.pro — Kropanin house, Sovetskaya 142"
       }
     ],
     "vocab": [
@@ -4337,8 +4367,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "omsk": {
     "leadDe": "Für Omsk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -8428,6 +8458,15 @@
         "aboutEn": "Minas Lukyanovich Shorshorov (d. 1918), a 1st-guild merchant from an Armenian family, ran the trading house “Shorshorov and Sons” in manufactory goods and around 1900 built the large Shorshorov block at Kommunalnaya / Karl Marx: fur and ready-made clothing shop, Hotel “Evropeiskaya” and a Volga-Kama Bank branch. He sat on the duma and supplied uniforms and books for poor pupils of the Tolmachev school.",
         "source": "https://tambweb.ru/%D0%A8%D0%9E%D0%A0%D0%A8%D0%9E%CC%81%D0%A0%D0%9E%D0%92_%D0%9C%D0%B8%D0%BD%D0%B0%D1%81_%D0%9B%D1%83%D0%BA%D1%8C%D1%8F%D0%BD%D0%BE%D0%B2%D0%B8%D1%87",
         "sourceLabel": "Tambov encyclopedia — M. L. Shorshorov"
+      },
+      {
+        "name": "Аносовы · Anosov",
+        "originDe": "Wassili Michailowitsch Anossow; Tambower Kaufmann 1. Gilde; Manufaktur- und Eisenwarenläden.",
+        "originEn": "Vasily Mikhailovich Anosov; Tambov 1st-guild merchant; manufactory and hardware shops.",
+        "aboutDe": "Wassili Michailowitsch Anossow († 1905), Kaufmann 1. Gilde, handelte in Tambow mit Manufaktur, Kupfer, Kristall, Porzellan, Eisenwaren und Farben und führte bekannte Läden an der Basarnaja-Platz sowie an Nossowskaja und Gymnasitscheskaja. 1870 Stadthaupt, finanzierte er den Christgeburts-Dom und Klosterkirchen; Sohn Wassili Wassiljewitsch erwarb 1909 das «Schloss»-Haus an der heutigen Sowetskaja 66 mit eigener Stromversorgung.",
+        "aboutEn": "Vasily Mikhailovich Anosov (d. 1905), a 1st-guild merchant, traded in Tambov in manufactory goods, copper, crystal, porcelain, hardware and paints and ran well-known shops on Bazaar Square and on Nosovskaya and Gimnazicheskaya. City head in 1870, he funded the Nativity cathedral and convent churches; son Vasily Vasilyevich bought in 1909 the “castle” house at today’s Sovetskaya 66 with its own electricity supply.",
+        "source": "https://lib.tambovodb.ru/tambov/html/citezen_old_anosov.html",
+        "sourceLabel": "Tambov library — V. M. Anosov"
       }
     ],
     "vocab": [
@@ -8447,9 +8486,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "tomsk": {
     "leadDe": "Für Tomsk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -12056,9 +12093,9 @@
       },
       {
         "name": "Миттельштедты · Mittelstedt",
-        "originDe": "K. I. Mittelstedt; Baniki-Färberei; Direktor der Moskauer Färberei-Genossenschaft.",
+        "originDe": "K. I. Mittelstedt; Banki-Färberei; Direktor der Moskauer Färberei-Genossenschaft.",
         "originEn": "K. I. Mittelstedt; Banki dye works; director of the Moscow dye partnership.",
-        "aboutDe": "Der Meister K. I. Mittelstedt leitete ab den 1850er Jahren die Färberei der Poljakows in Baniki (heutiges Krasnogorsk) und mietete sie 1861; 1872 kaufte er die Anlage für 20 000 Rubel, baute sie aus und beschäftigte zeitweise bis 450 Arbeiter. Später ging er in die Towarischtschestwo der Moskauer Färberei ein und blieb Direktor der Baniki-Fabrik—neben den Poljakow-Webereien der zweite große Industriebetrieb des Fabrikdorfes.",
+        "aboutDe": "Der Meister K. I. Mittelstedt leitete ab den 1850er Jahren die Färberei der Poljakows in Banki (heutiges Krasnogorsk) und mietete sie 1861; 1872 kaufte er die Anlage für 20 000 Rubel, baute sie aus und beschäftigte zeitweise bis 450 Arbeiter. Später ging er in die Towarischtschestwo der Moskauer Färberei ein und blieb Direktor der Banki-Fabrik—neben den Poljakow-Webereien der zweite große Industriebetrieb des Fabrikdorfes.",
         "aboutEn": "Master K. I. Mittelstedt ran the Polyakovs’ dye works at Banki (today’s Krasnogorsk) from the 1850s and leased it from 1861; in 1872 he bought the plant for 20,000 rubles, expanded it and at times employed up to 450 workers. He later joined the Moscow Dye Works partnership and stayed director of the Banki factory—beside the Polyakov weaving mills the factory settlement’s second major industrial plant.",
         "source": "https://www.krasnogorsk.info/hyst_banki.html",
         "sourceLabel": "Krasnogorsk.info — Banki history (Mittelstedt)"
@@ -12679,6 +12716,15 @@
         "aboutEn": "Adrian Nikandrovich Evdokimov (b. 1845), son of gunsmith Nikandr Petrovich, founded in 1867 on the Nagornaya side at the corner of Bazarnaya / Ochinnikov Lane (today Gorkogo / Likhvintseva) a private hunting-arms factory; at peak more than a hundred people worked there and turned out up to 9,300 guns a month. The site held Izhevsk’s first electric power station; the factory buildings still stand and are heritage-listed.",
         "source": "https://izhlife.ru/histories/bogach-novator-i-metsenat-istoriya-izhevskogo-oruzheynogo-fabrikanta-adriana-evdokimova.html",
         "sourceLabel": "IzhLife — Evdokimov gun factory"
+      },
+      {
+        "name": "Березины · Berezin",
+        "originDe": "Ilja Stepanowitsch / Nikolai Iljitsch Beresin; Ischewsker Jagdwaffenfabrik an der Basarnaja.",
+        "originEn": "Ilya Stepanovich / Nikolai Ilyich Berezin; Izhevsk hunting-arms factory on Bazarnaya.",
+        "aboutDe": "Ilja Stepanowitsch Beresin gründete 1870 die private Jagdwaffenfabrik an der Basarnaja (heute Gorki); nach seinem Tod 1897 führte Sohn Nikolai Iljitsch sie weiter—1899 mit rund 60 Werks- und bis 100 Heimarbeitern. Nikolai baute eine der ersten privaten Elektrozentrale Ischewsks, den Kinosaal «Lira» und 1904 eine Eisengießerei an der Wjatskaja; 1918 wurde die Fabrik konfisziert.",
+        "aboutEn": "Ilya Stepanovich Berezin founded in 1870 the private hunting-arms factory on Bazarnaya (today Gorkogo); after his death in 1897 son Nikolai Ilyich continued it—by 1899 with about 60 factory and up to 100 home workers. Nikolai built one of Izhevsk’s first private power stations, the “Lira” cinema and in 1904 an iron foundry on Vyatskaya; the factory was confiscated in 1918.",
+        "source": "https://iz-article.ru/article/262/fabrikant-berezin-nikolaj-ilich",
+        "sourceLabel": "iz-article — manufacturer N. I. Berezin"
       }
     ],
     "vocab": [
@@ -12698,9 +12744,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "syktyvkar": {
     "leadDe": "Für Syktyvkar gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
