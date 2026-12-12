@@ -284,6 +284,15 @@
         "aboutEn": "The Trubinskys ranked among Pskov’s richest merchant families in the late seventeenth and eighteenth centuries; Ivan or Semyon Trubinsky had the stone chambers built (today Leon Pozemsky 20/22), which the family held until the mid-nineteenth century. In 1783 Nikolai Trubinsky rented rooms to a bank office; in 1829 Ivan’s and Vasily’s houses served as the city hospital.",
         "source": "https://www.pleskov60.ru/leona-pozemskogo-20.html",
         "sourceLabel": "Pleskov60 — Trubinsky chambers"
+      },
+      {
+        "name": "Подзноевы · Podznoev",
+        "originDe": "Matwej Sergejewitsch Podsnojew; Pskower Kaufmann 2. Gilde; Hof an der Nekrassowa 1/3.",
+        "originEn": "Matvey Sergeyevich Podznoev; Pskov 2nd-guild merchant; courtyard at Nekrasova 1/3.",
+        "aboutDe": "Matwej Sergejewitsch Podsnojew, Kaufmann 2. Gilde, kaufte 1799 den steinernen Hof mit Flügel, Diensten und Garten an der heutigen Nekrassowa 1/3 neben den Pogankin-Palästen für 750 Rubel. Die Familie führte dort bis 1917 Wohnpaläste und Warenkeller; 1875 vermerkte ein Verzeichnis die «Wohnpalast Podsnojew» zur Vermietung und Warenlager in den Kellern.",
+        "aboutEn": "Matvey Sergeyevich Podznoev, a 2nd-guild merchant, bought in 1799 the stone courtyard with wing, outbuildings and garden at today’s Nekrasova 1/3 beside the Pogankin chambers for 750 rubles. The family kept residential chambers and goods cellars there until 1917; an 1875 list noted the “Podznoev living chamber” to let and warehouses in the basements.",
+        "source": "https://www.pleskov60.ru/dvor-podznoyeva.html",
+        "sourceLabel": "Pleskov60 — Podznoev courtyard"
       }
     ],
     "vocab": [
@@ -303,9 +312,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "krasnodar": {
     "leadDe": "Für Krasnodar gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -5083,7 +5090,7 @@
         "name": "Путоловы · Putolov",
         "originDe": "Iwan Fjodorowitsch Putolow; Orenburger Kaufmann 1. Gilde, Stadthaupt, Fabriken und Marktladen.",
         "originEn": "Ivan Fyodorovich Putolov; Orenburg 1st-guild merchant, city head, factories and market shops.",
-        "aboutDe": "Iwan Fjodorowitsch Putolow (um 1806–1857), aus niedergorodischen Staatsbauern, stieg zur 1. Gilde auf, kaufte 1841 ein Stadthaus mit Läden für 95.000 Rubel Silber und betrieb Salzsiedereien, Kerzen- und Leimwerke; 1841–1844 und 1854–1857 war er Orenburger Stadthaupt. Der steinerne Putolow-Komplex an der heutigen Kobosewa 30 (Putolowsche Reihen) prägte den zentralen Markt.",
+        "aboutDe": "Iwan Fjodorowitsch Putolow (um 1806–1857), aus niedergorodischen Staatsbauern, stieg zur 1. Gilde auf, kaufte 1841 ein Stadthaus mit Läden für 95.000 Rubel Silber und betrieb Talgwerke, Kerzen- und Leimwerke; 1841–1844 und 1854–1857 war er Orenburger Stadthaupt. Der steinerne Putolow-Komplex an der heutigen Kobosewa 30 (Putolowsche Reihen) prägte den zentralen Markt.",
         "aboutEn": "Ivan Fyodorovich Putolov (c. 1806–1857), from Nizhny Novgorod state peasants, rose to the 1st guild, bought in 1841 a town house with shops for 95,000 silver rubles, and ran tallow, candle and glue works; he was Orenburg city head in 1841–1844 and 1854–1857. The stone Putolov complex at today’s Kobozeva 30 (Putolov Rows) anchored the central market.",
         "source": "https://orenhistory.ru/putolov1",
         "sourceLabel": "OrenHistory — Putolov brothers"
@@ -8142,6 +8149,15 @@
         "aboutEn": "Mitrofan Alexeyevich Klyuev (1848–after 1917), son of tannery owner Alexei Gerasimovich, ran the family leather works in Lipetsk and served as city head from 1903 until 1917. Under him the city gained a pressure water main, a power plant on the Lipovka, telephones and large trading halls; in 1912 he was named honorary citizen.",
         "source": "https://gorodlipetsk.ru/pervyj-mer-lipeczka-mitrofan-klyuev/",
         "sourceLabel": "gorodlipetsk — M. A. Klyuev"
+      },
+      {
+        "name": "Шамоновы · Shamonov",
+        "originDe": "Alexei Nikolajewitsch Schamonow; Lipetzker Kaufmann; mechanische Mühle Segelja 21a.",
+        "originEn": "Alexei Nikolayevich Shamonov; Lipetsk merchant; mechanical mill at Zegelya 21a.",
+        "aboutDe": "Alexei Nikolajewitsch Schamonow erbaute 1913 an der damaligen Lebedjansker Straße (heute Segelja 21a) die dreistöckige mechanische Mühle und Hirsebrechanlage aus Backstein im Jugendstil — das einzige erhaltene vorrevolutionäre Industriegebäude Lipetzks. Die Mühle lief mit Elektromotor und lieferte rund 2500 Pud Mehl im Jahr; sie arbeitete etwa neunzig Jahre.",
+        "aboutEn": "Alexei Nikolayevich Shamonov built in 1913 on the former Lebedyan road (today Zegelya 21a) the three-storey brick Art Nouveau mechanical mill and millet plant—Lipetsk’s only surviving pre-revolutionary industrial building. The mill ran on an electric motor and turned out about 2500 puds of flour a year; it worked for roughly ninety years.",
+        "source": "https://znanierussia.ru/articles/%D0%A8%D0%B0%D0%BC%D0%BE%D0%BD%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F_%D0%BC%D0%B5%D0%BB%D1%8C%D0%BD%D0%B8%D1%86%D0%B0",
+        "sourceLabel": "Znanie.Wiki — Шамоновская мельница"
       }
     ],
     "vocab": [
@@ -8161,9 +8177,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "tambov": {
     "leadDe": "Für Tambov gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -8950,6 +8964,15 @@
         "aboutEn": "Stepan Lavrentyevich Tyurin (1846–1911), from the old Penza trading line of Andron Kireyevich, founded a sawmill in Penza in 1887 and in 1902 the trading house “Stepan Tyurin with Son” in timber; he sat for decades on the city duma and directed the municipal bank discount committee. The family building at Kuibysheva 45a has housed the Folk Art Museum since 1974.",
         "source": "https://penza-enc.ru/wiki/%D0%A2%D1%8E%D1%80%D0%B8%D0%BD%D1%8B",
         "sourceLabel": "Penza Encyclopedia — Тюрины"
+      },
+      {
+        "name": "Сергеевы · Sergeev",
+        "originDe": "Pjotr Wassiljewitsch Sergejew; Pensenser Kaufmann 1. Gilde; Papierfabrik und Stadthaupt.",
+        "originEn": "Pyotr Vasilyevich Sergeev; Penza 1st-guild merchant; paper mill and city head.",
+        "aboutDe": "Pjotr Wassiljewitsch Sergejew (1799–1874), aus Borowsker Kaufmannskreisen, stieg in Pensa zur 1. Gilde auf, kaufte 1833 die Sur-Mühle und errichtete 1850 die Schreibpapierfabrik (später «Majak») mit englischen Maschinen; er war dreimal Stadthaupt. Söhne führten das «Handels-Industrie-Genossenschaft P. W. Sergejew»; die Papierlager und die Goldmedaillen von Paris und Nischni Novgorod machten die Firma landesweit bekannt.",
+        "aboutEn": "Pyotr Vasilyevich Sergeev (1799–1874), from Borovsk merchant circles, rose to the 1st guild in Penza, bought the Sura mill in 1833 and built in 1850 the writing-paper factory (later “Mayak”) with English machines; he was city head three times. Sons ran the “Trading-Industrial Partnership of P. V. Sergeev”; paper warehouses and gold medals from Paris and Nizhny Novgorod made the firm known nationwide.",
+        "source": "https://penzanews.ru/region/encyclopedia/9949-2009",
+        "sourceLabel": "PenzaNews Encyclopedia — Сергеевы"
       }
     ],
     "vocab": [
@@ -8969,9 +8992,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "kemerovo": {
     "leadDe": "Für Kemerovo gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -10028,7 +10049,7 @@
         "name": "Маянские · Mayansky",
         "originDe": "Iwan Wassiljewitsch Majanski; Kostromaer Kaufmann, Gasthof und Läden.",
         "originEn": "Ivan Vasilyevich Mayansky; Kostroma merchant, inn and shops.",
-        "aboutDe": "Iwan Wassiljewitsch Majanski (um 1797–nach 1872), Sohn eines Dorfdiakons aus Priskokowo, stieg vom Kostromaer Kleinbürger zum Kaufmann 2. Gilde und erblichen Ehrenbürger auf; er führte einen steinernen Gasthof im Zentrum und Läden im Gostiny Dwor und in der Muskatreihe. 1872 stiftete er die Majanski-Armenhauskapelle auf dem Kreuzerhöhung-Friedhof.",
+        "aboutDe": "Iwan Wassiljewitsch Majanski (um 1797–nach 1872), Sohn eines Dorfschreibers aus Priskokowo, stieg vom Kostromaer Kleinbürger zum Kaufmann 2. Gilde und erblichen Ehrenbürger auf; er führte einen steinernen Gasthof im Zentrum und Läden im Gostiny Dwor und in der Muskatreihe. 1872 stiftete er das Majanski-Armenhaus auf dem Kreuzerhöhung-Friedhof.",
         "aboutEn": "Ivan Vasilyevich Mayansky (c. 1797–after 1872), son of a village clerk from Priskokovo, rose from Kostroma townsman to 2nd-guild merchant and hereditary honorary citizen; he ran a stone inn downtown and shops in the Gostiny Dvor and the nutmeg row. In 1872 he endowed the Mayansky almshouse on the Exaltation of the Cross cemetery.",
         "source": "https://kostromka.ru/kostroma/land/05/tlif/166.php",
         "sourceLabel": "Kostromka — I. V. Mayansky"
@@ -10037,7 +10058,7 @@
         "name": "Ботниковы · Botnikov",
         "originDe": "Gennadi Nikolajewitsch Botnikow; Kostromaer Kaufmann 1. Gilde, Stadthaupt, Getreidehandel.",
         "originEn": "Gennady Nikolayevich Botnikov; Kostroma 1st-guild merchant, city head, grain trade.",
-        "aboutDe": "Gennadi Nikolajewitsch Botnikow (1860–1922), Sohn eines Kaufmanns 3. Gilde, führte den väterlichen Getreidehandel, hielt Läden im Gostiny Dwor und war Mitbesitzer einer Dampfmühle in Ryschkowo; als Kaufmann 1. Gilde und Stadthaupt 1898–1912 prägte er Telefon, Schlachthof und Kraftwerk. Sein Empfangshaus an der heutigen Swerdłowa 10 ist das Museum «Haus des Stadthaupts Botnikow».",
+        "aboutDe": "Gennadi Nikolajewitsch Botnikow (1860–1922), Sohn eines Kaufmanns 3. Gilde, führte den väterlichen Getreidehandel, hielt Läden im Gostiny Dwor und war Mitbesitzer einer Dampfmühle in Ryschkowo; als Kaufmann 1. Gilde und Stadthaupt 1898–1912 prägte er Telefon, Schlachthof und Kraftwerk. Sein Empfangshaus an der heutigen Swerdlow 10 ist das Museum «Haus des Stadthaupts Botnikow».",
         "aboutEn": "Gennady Nikolayevich Botnikov (1860–1922), son of a 3rd-guild merchant, ran the family grain trade, kept shops in the Gostiny Dvor and co-owned a steam mill at Ryzhkovo; as a 1st-guild merchant and city head in 1898–1912 he pushed telephones, a slaughterhouse and a power plant. His reception house at today’s Sverdlova 10 is the Museum “House of City Head Botnikov.”",
         "source": "https://ru.wikipedia.org/wiki/%D0%91%D0%BE%D1%82%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2,_%D0%93%D0%B5%D0%BD%D0%BD%D0%B0%D0%B4%D0%B8%D0%B9_%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B5%D0%B2%D0%B8%D1%87",
         "sourceLabel": "Wikipedia — Г. Н. Ботников"
@@ -11357,6 +11378,15 @@
         "aboutEn": "Khristofor Semyonovich Ledentsov (1842–1907) continued his father Semyon’s house—flax and fur trade, distilleries and income houses in Vologda—and was city head in 1883–1887; in 1888 he endowed Russia’s first municipal pawnshop. His fortune from railway shares later funded the Ledentsov science foundation.",
         "source": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B5%D0%B4%D0%B5%D0%BD%D1%86%D0%BE%D0%B2,_%D0%A5%D1%80%D0%B8%D1%81%D1%82%D0%BE%D1%84%D0%BE%D1%80_%D0%A1%D0%B5%D0%BC%D1%91%D0%BD%D0%BE%D0%B2%D0%B8%D1%87",
         "sourceLabel": "Wikipedia — Х. С. Леденцов"
+      },
+      {
+        "name": "Белозеровы · Belozorov",
+        "originDe": "Iwan Alexandrowitsch Beloserow; Wologdaer Kaufmann 1. Gilde; Talgkerzenwerk.",
+        "originEn": "Ivan Alexandrovich Belozorov; Vologda 1st-guild merchant; tallow-candle works.",
+        "aboutDe": "Iwan Alexandrowitsch Beloserow (1808–1855), Kaufmann 1. Gilde, betrieb ab Ende der 1830er mit den Brüdern Nikolai, Pawel und Wassili ein Talgkerzenwerk in Wologda, dessen Ware teilweise nach Archangelsk und zum Export ging. Die Dynastie geht auf frühere Beloserow-Kerzenfabriken zurück — etwa Nikolai Iwanowitsch (1767–1802), Kaufmann 2. Gilde.",
+        "aboutEn": "Ivan Alexandrovich Belozorov (1808–1855), a 1st-guild merchant, from the late 1830s ran with brothers Nikolai, Pavel and Vasily a tallow-candle works in Vologda whose output partly went to Arkhangelsk and for export. The line continues earlier Belozorov candle plants—among them Nikolai Ivanovich (1767–1802), a 2nd-guild merchant.",
+        "source": "https://www.booksite.ru/trade/main/merchant/7.htm",
+        "sourceLabel": "Booksite — Vologda merchant-manufacturers (Kozina)"
       }
     ],
     "vocab": [
@@ -11376,9 +11406,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "veliky-novgorod": {
     "leadDe": "Für Veliky Novgorod gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -11653,6 +11681,15 @@
         "aboutEn": "The Morozovs built the “Morozovsky gorodok” in Tver—the factory settlement and mill complex of the Tver manufactory. The site is one of the city’s best-known industrial quarters.",
         "source": "https://projects.tverlib.ru/morozovsky_gorodok/gorodok.html",
         "sourceLabel": "Тверская библиотека — Морозовский городок"
+      },
+      {
+        "name": "Аваевы · Avaev",
+        "originDe": "Wassili Petrowitsch Awajew; Twerer Kaufmann 1. Gilde; Getreidehandel und Stadthaus.",
+        "originEn": "Vasily Petrovich Avaev; Tver 1st-guild merchant; grain trade and town house.",
+        "aboutDe": "Wassili Petrowitsch Awajew (1811–1877), Kaufmann 1. Gilde aus Twer, handelte mit Getreide und Korn und saß im Diskontausschuss der Staatsbank-Filiale; sein Stadthaus steht an der heutigen Twerskaja Ploschtschad 8 (früher Chlebnaja). Er stiftete über 140.000 Rubel für ein Armenkrankenhaus und vermachte Mittel für die Awajew-Armenhausstiftung.",
+        "aboutEn": "Vasily Petrovich Avaev (1811–1877), a Tver 1st-guild merchant, traded grain and sat on the State Bank branch discount committee; his town house stands at today’s Tverskaya Square 8 (formerly Khlebnaya). He gave over 140,000 rubles for a free hospital for the poor and left funds that endowed the Avaev almshouse.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%90%D0%B2%D0%B0%D0%B5%D0%B2,_%D0%92%D0%B0%D1%81%D0%B8%D0%BB%D0%B8%D0%B9_%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D0%B8%D1%87",
+        "sourceLabel": "Wikipedia — В. П. Аваев"
       }
     ],
     "vocab": [
@@ -11673,8 +11710,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "krasnogorsk": {
     "leadDe": "Für Krasnogorsk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
