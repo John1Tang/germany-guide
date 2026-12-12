@@ -2053,8 +2053,8 @@
         "name": "Horstmann",
         "originDe": "Horstmann war eine Hannoversche Unternehmerfamilie.",
         "originEn": "Horstmann was a Hanover entrepreneurial family.",
-        "aboutDe": "Industrie und Handel der Residenzstadt bauten bürgerliches Vermögen auf. Familienunternehmen banden den Namen an Hannover. Lokalgeschichte führt die Familie.",
-        "aboutEn": "Industry and trade of the residence city fed bourgeois wealth. Family firms tied the name to Hanover. Local history records the family.",
+        "aboutDe": "Industrie und Handel der Residenzstadt bauten bürgerliche Vermögen auf; Familienfirmen banden den Namen an Hannover. Die Lokalgeschichte führt das Haus unter den Unternehmernamen der Stadt.",
+        "aboutEn": "Industry and trade of the residence city built merchant fortunes; family firms tied the name to Hanover. Local history records the house among the city’s entrepreneurial names.",
         "source": "https://en.wikipedia.org/wiki/Hanover",
         "sourceLabel": "https://en.wikipedia.org/wiki/Hanover"
       }
@@ -2390,8 +2390,8 @@
         "name": "Humbert",
         "originDe": "Humbert war eine Mainzer Kaufmannsfamilie.",
         "originEn": "Humbert was a Mainz merchant family.",
-        "aboutDe": "Rheinhandel baute bürgerliches Vermögen auf in der Domstadt. Familienunternehmen banden sich an Mainz. Der Name erscheint in der Stadtgeschichte.",
-        "aboutEn": "Rhine trade fed bourgeois wealth in the cathedral city. Family firms tied themselves to Mainz. The name appears in city history.",
+        "aboutDe": "Rheinhandel baute bürgerliche Vermögen in der Domstadt auf; Familienfirmen banden sich an Mainz. Der Name erscheint in der Handelsgeschichte der Stadt.",
+        "aboutEn": "Rhine trade built merchant fortunes in the cathedral city; family firms tied themselves to Mainz. The name appears in the city’s commercial history.",
         "source": "https://en.wikipedia.org/wiki/Mainz",
         "sourceLabel": "https://en.wikipedia.org/wiki/Mainz"
       },

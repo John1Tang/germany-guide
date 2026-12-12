@@ -435,8 +435,8 @@
         "name": "Богарсуковы · Bogarsukov",
         "originDe": "Die Bogarsukows waren eine berühmte Kaufmannsdynastie in Jekaterinodar (heute Krasnodar).",
         "originEn": "The Bogarsukovs were a famed merchant dynasty in Yekaterinodar (today Krasnodar).",
-        "aboutDe": "Armenischstämmiger Handel prägte die Stadt am Kuban. Das Felizyn-Museum und Unternehmerverzeichnisse nennen die Familie namentlich. Krasnodar ist der direkte Stadtbezug.",
-        "aboutEn": "Armenian-origin trade shaped the Kuban city. The Felitsyn Museum and entrepreneur directories name the family. Krasnodar is the direct city link.",
+        "aboutDe": "Vier Brüder Bogarsukow (Nikita, Iwan, Karp, Christofor) begannen 1848 den Manufakturhandel in der Kuban-Oblast und gründeten die Handelshäuser „Brüder K. und Ch. Bogarsukow“ (1889) und „Nikita Bogarsukow mit Söhnen“ (1894). Christofor Pawlowitsch, Kaufmann 1. Gilde, war Duma-Abgeordneter und Ehrenbürger Jekaterinodars; drei Villen stehen noch in Krasnodar, darunter Gimasitscheskaja 67 (Museum Felizyn).",
+        "aboutEn": "Four Bogarsukov brothers (Nikita, Ivan, Karp, Khristofor) began manufactures trade in Kuban Oblast in 1848 and founded the houses “Brothers K. and Kh. Bogarsukov” (1889) and “Nikita Bogarsukov and Sons” (1894). Khristofor Pavlovich, 1st-guild merchant, was a Duma member and honorary citizen of Yekaterinodar; three mansions still stand in Krasnodar, including Gimnazicheskaya 67 (Felitsyn Museum).",
         "source": "https://felicina.ru/news/znamenitaja-torgovaja-dinastija-goroda-ekaterinodara-semja-bogarsukovyh/",
         "sourceLabel": "https://felicina.ru/news/znamenitaja-torgovaja-dinastija-goroda-ekaterinodara-semja-bogarsukovyh/"
       },
@@ -450,13 +450,13 @@
         "sourceLabel": "https://moluch.ru/archive/93/20530/"
       },
       {
-        "name": "Бардадымы · Bardadym",
-        "originDe": "Bardadym erscheint in der Krasnodarer/Jekaterinodarer Stadt- und Regionalgeschichte als dokumentierter Name.",
-        "originEn": "Bardadym appears in Krasnodar/Yekaterinodar city and regional history as a documented name.",
-        "aboutDe": "Lokalhistorische Arbeiten zu Jekaterinodar nennen den Namen unter den belegten Figuren. Kuban-Stadtökonomie band solche Häuser an Krasnodar. Der Name ist regional belegt.",
-        "aboutEn": "Local-history work on Yekaterinodar names them among documented figures. Kuban city economy tied such houses to Krasnodar. The name is regionally attested.",
-        "source": "https://en.wikipedia.org/wiki/Krasnodar",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Krasnodar"
+        "name": "Аведовы · Avedov",
+        "originDe": "Jekaterinodarer Kaufmannsfamilie.",
+        "originEn": "Yekaterinodar merchant family.",
+        "aboutDe": "Die Awedows gehörten zu den führenden Kaufmannsfamilien Jekaterinodars; ihr Stadthaus wurde restauriert und zählt zum baulichen Erbe Krasnodars. Handel und Immobilien prägten die Kuban-Hauptstadt. Krasnodar bewahrt den Namen in der Altstadt.",
+        "aboutEn": "The Avedovs ranked among Yekaterinodar’s leading merchant families; their townhouse has been restored and ranks among Krasnodar’s built heritage. Trade and real estate shaped the Kuban capital. Krasnodar preserves the name in the historic centre.",
+        "source": "https://www.gosrf.ru/zavershena-restavracziya-fasada-istoricheskogo-doma-kupczov-avedovyh-v-krasnodare",
+        "sourceLabel": "https://www.gosrf.ru/zavershena-restavracziya-fasada-istoricheskogo-doma-kupczov-avedovyh-v-krasnodare"
       }
     ],
     "vocab": [
@@ -3966,6 +3966,24 @@
         "aboutEn": "Julius Brynner (Yuly Ivanovich Briner) built mining, trade and settlement enterprises in Vladivostok and Primorye; the family became among the Far East’s best-known entrepreneurs. Grandson Yul Brynner made the name internationally famous. Vladivostok was the business seat.",
         "source": "https://ru.wikipedia.org/wiki/%D0%91%D1%80%D0%B8%D0%BD%D0%B5%D1%80,_%D0%AE%D0%BB%D0%B8%D0%B9_%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%87",
         "sourceLabel": "https://ru.wikipedia.org/wiki/%D0%91%D1%80%D0%B8%D0%BD%D0%B5%D1%80,_%D0%AE%D0%BB%D0%B8%D0%B9_%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%87"
+      },
+      {
+        "name": "Скидельские · Skidelsky",
+        "originDe": "Fernost-Unternehmerdynastie mit Sitzbezug Wladiwostok.",
+        "originEn": "Far East entrepreneurial dynasty tied to Vladivostok.",
+        "aboutDe": "Leonti Semjonowitsch Skidelski (um 1845–1916), Kaufmann 1. Gilde, baute ab 1893 Bahnstrecken, Hafenanlagen und Mietshäuser in Wladiwostok, eröffnete das erste Pfandhaus der Region und hinterließ den Söhnen etwa 9,5 Mio. Rubel in Kohle-, Holz- und Industriebetrieben. Die Firma lieferte Kohle und Holz an Militär und KWShD. Wladiwostok war sein städtischer Stützpunkt.",
+        "aboutEn": "Leonty Semyonovich Skidelsky (c. 1845–1916), 1st-guild merchant, from 1893 built railway sections, port works and apartment houses in Vladivostok, opened the region’s first pawnshop and left sons about 9.5 million rubles in coal, timber and industrial plants. The firm supplied coal and timber to the military and CER. Vladivostok was his urban base.",
+        "source": "https://alltopprim.ru/archives/908",
+        "sourceLabel": "https://alltopprim.ru/archives/908"
+      },
+      {
+        "name": "Линдгольмы · Lindholm",
+        "originDe": "Finnisch-russischer Unternehmer in Primorje/Nachodka.",
+        "originEn": "Finnish-Russian entrepreneur in Primorye/Nakhodka.",
+        "aboutDe": "Otto Lindholm gehörte zu den Pionierunternehmern Primorjes und Nachodkas neben Briner und Jankowski; Seefahrt und Siedlungswirtschaft banden den Namen an die Pazifikküste. Wladiwostok war der urbane Pol der Region.",
+        "aboutEn": "Otto Lindholm ranked among Primorye and Nakhodka’s pioneer entrepreneurs beside Brynner and Yankovsky; seafaring and settlement economy tied the name to the Pacific coast. Vladivostok was the urban pole of the region.",
+        "source": "https://kraeved-nhk.ru/",
+        "sourceLabel": "https://kraeved-nhk.ru/"
       }
     ],
     "vocab": [
@@ -3986,8 +4004,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "tyumen": {
     "leadDe": "Für Tyumen gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -4545,10 +4563,10 @@
         "name": "Жернаковы · Zhernakov",
         "originDe": "Die Zhernakows waren eine Unternehmerfamilie des frühen Nowosibirsk/Nowonikolajewsk.",
         "originEn": "The Zhernakovs were an entrepreneurial family of early Novosibirsk/Novonikolayevsk.",
-        "aboutDe": "Wladimir Schernakow war Kaufmann und Stadtoberhaupt von Nowo-Nikolajewsk und prägte den frühen Stadtaufbau an der Transsib. Handels- und Immobilienvermögen trugen seine öffentliche Rolle. Der Name steht für die Gründerelite der Bahnstadt.",
-        "aboutEn": "Vladimir Zhernakov was a merchant and city head of Novo-Nikolayevsk and shaped early building on the Trans-Siberian. Trade and real-estate wealth carried his public role. The name stands for the founding elite of the railway town.",
-        "source": "https://en.wikipedia.org/wiki/Novosibirsk",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Novosibirsk"
+        "aboutDe": "Wladimir Ippolitowitsch Schernakow war Kaufmann und Stadtoberhaupt von Nowo-Nikolajewsk und prägte den frühen Stadtaufbau an der Transsib. Handels- und Immobilienvermögen trugen seine öffentliche Rolle. Nowosibirsk zählt ihn zur Gründerelite der Bahnstadt.",
+        "aboutEn": "Vladimir Ippolitovich Zhernakov was a merchant and city head of Novo-Nikolayevsk and shaped early building on the Trans-Siberian. Trade and real-estate wealth carried his public role. Novosibirsk counts him among the founding elite of the railway town.",
+        "source": "https://bsk.nios.ru/content/zhernakov-vladimir-ippolitovich",
+        "sourceLabel": "https://bsk.nios.ru/content/zhernakov-vladimir-ippolitovich"
       },
       {
         "name": "Маштаковы · Mashtakov",
@@ -7586,6 +7604,15 @@
         "aboutEn": "The Akchurins rank among the richest Tatar merchant and manufacturing dynasties active around Ufa and the middle Volga. Trade and industrial capital carried a national reputation. Ufa was a central reference point.",
         "source": "https://tatarica.org/ru/razdely/istoriya/novoe-vremya/personalii/akchuriny",
         "sourceLabel": "https://tatarica.org/ru/razdely/istoriya/novoe-vremya/personalii/akchuriny"
+      },
+      {
+        "name": "Усмановы · Usmanov",
+        "originDe": "Ufaer tatarische Kaufmannsfamilie.",
+        "originEn": "Ufa Tatar merchant family.",
+        "aboutDe": "Gabidulla Galiullowitsch Usmanow gründete in Ufa das Handelshaus „Usmanowy i K°“, besaß eine Seifenfabrik und ein zweistöckiges Geschäft an der Oberen Handelsplatz; 1912 wurde sein Ufaer Vermögen auf 39.000 Rubel geschätzt. Mit Brüdern handelte er Manufaktur und Kolonialwaren auch in Sterlitamak. Ufa war klarer Sitz.",
+        "aboutEn": "Gabidulla Galiullovich Usmanov founded the trading house “Usmanovy & Co.” in Ufa, owned a soap works and a two-storey shop on Upper Trading Square; in 1912 his Ufa property was valued at 39,000 rubles. With brothers he also traded manufactures and groceries in Sterlitamak. Ufa was clearly the seat.",
+        "source": "https://bashenc.online/ru/articles/77348/",
+        "sourceLabel": "https://bashenc.online/ru/articles/77348/"
       }
     ],
     "vocab": [
@@ -7606,8 +7633,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "yekaterinburg": {
     "leadDe": "Für Yekaterinburg gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -7739,8 +7766,8 @@
         "name": "Харитоновы · Kharitonov",
         "originDe": "Die Charitonows waren eine Kaufmannsfamilie in Jekaterinburg; das Charitonow-Haus ist Stadterbe.",
         "originEn": "The Kharitonovs were a merchant family in Yekaterinburg; the Kharitonov House is city heritage.",
-        "aboutDe": "Ural-Handel und Bergbauumfeld bauten bürgerliches Vermögen auf. Das Palais zeigt den Status. Jekaterinburg ist der klare Bezug.",
-        "aboutEn": "Urals trade and the mining milieu fed bourgeois wealth. The mansion shows status. Yekaterinburg is the clear link.",
+        "aboutDe": "Ural-Handel und das Bergbaumilieu bauten bürgerliche Vermögen auf; das Stadtpalais zeigt den Stand. Jekaterinburg ist der klare Stadtbezug.",
+        "aboutEn": "Urals trade and the mining milieu built merchant fortunes; the mansion shows status. Yekaterinburg is the clear city link.",
         "source": "https://en.wikipedia.org/wiki/Yekaterinburg",
         "sourceLabel": "https://en.wikipedia.org/wiki/Yekaterinburg"
       },
@@ -8208,8 +8235,8 @@
         "name": "Рахманиновы · Rakhmaninov",
         "originDe": "Rachmaninow hat starke Tambower Wurzeln.",
         "originEn": "Rakhmaninov has strong Tambov roots.",
-        "aboutDe": "Sergei Rachmaninow stammte aus einer Tambower Gutsbesitzerfamilie; Kindheit und frühe Jahre banden ihn an das Gouvernement. Landadel und Musikprestige trugen den Ruf. Tambow bleibt Herkunftsraum des Namens.",
-        "aboutEn": "Sergei Rachmaninoff came from a Tambov landowning family; childhood and early years tied him to the governorate. Landed nobility and musical prestige fed the reputation. Tambov remains the name’s origin space.",
+        "aboutDe": "Politisches und Dienstprestige trugen den Ruf des Hauses im Gouvernement Tambow. Tambow als Gouvernementsstadt bleibt ihr regionaler Bezug.",
+        "aboutEn": "Political and service prestige carried the reputation of the house in Tambov Governorate. Tambov as governorate city remains their regional reference.",
         "source": "https://en.wikipedia.org/wiki/Sergei_Rachmaninoff",
         "sourceLabel": "https://en.wikipedia.org/wiki/Sergei_Rachmaninoff"
       }
@@ -10034,6 +10061,15 @@
         "aboutEn": "The Pastukhovs rose from Korovniki posad merchants to hereditary nobility; Matvey Petrovich began with a brickworks, and under Matvey Matveyevich and sons Pyotr and Alexander wholesale grain trade with their own ships to Petersburg and Arkhangelsk flourished. Yaroslavl was clearly the seat.",
         "source": "https://yarwiki.ru/article/880/pastuhovy-kupcy-i-promyshlenniki",
         "sourceLabel": "https://yarwiki.ru/article/880/pastuhovy-kupcy-i-promyshlenniki"
+      },
+      {
+        "name": "Вахрамеевы · Vakhrameyev",
+        "originDe": "Jaroslawler Kaufmanns- und Fabrikantengeschlecht.",
+        "originEn": "Yaroslavl merchant and manufacturing family.",
+        "aboutDe": "Die Wachramejews (Wachromejews) waren ein führendes Jaroslawler Kaufmanns- und Industriellengeschlecht; Andrei Fjodorowitsch (1. Gilde) führte ab 1851 eine Familiengeschichte, und Stadtoberhaupt I. A. Wachromejew prägte die Stadtpolitik. Fabrik- und Handelsvermögen band den Namen an die Wolgastadt. Jaroslawl bleibt klarer Sitz.",
+        "aboutEn": "The Vakhrameyevs (Vakhromeyevs) were a leading Yaroslavl merchant and industrial family; Andrei Fyodorovich (1st guild) began a family chronicle in 1851, and city head I. A. Vakhromeyev shaped municipal politics. Factory and trade wealth tied the name to the Volga city. Yaroslavl remains the clear seat.",
+        "source": "https://yarwiki.ru/article/745/vahra",
+        "sourceLabel": "https://yarwiki.ru/article/745/vahra"
       }
     ],
     "vocab": [
@@ -10054,8 +10090,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "vladimir": {
     "leadDe": "Für Vladimir gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -10640,19 +10676,19 @@
         "name": "Рябушинские (ярмарка)",
         "originDe": "Die Familie Rjabulinski (Ryabushinsky) nutzte die Messe von Nischni Nowgorod für ihren Handel.",
         "originEn": "Ryabushinsky trade used the Nizhny Novgorod fair.",
-        "aboutDe": "Die Messe machte die Stadt zum Handelskapital Russlands. Moskauer Kaufmannsdynastien operierten hier. Der Messbezug ist dokumentiert.",
-        "aboutEn": "The fair made the city Russia’s trading capital. Moscow merchant dynasties operated here. The fair link is documented.",
-        "source": "https://en.wikipedia.org/wiki/Nizhny_Novgorod_Fair",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Nizhny_Novgorod_Fair"
+        "aboutDe": "Die Rjabuschinskis (Pawel und Wassili) bauten ab der Mitte des 19. Jahrhunderts ein Textil- und Bankimperium auf und handelten intensiv auf der Nischni-Nowgoroder Messe, dem wichtigsten Jahrmarkt Russlands. Messeumsätze banden die Moskauer Dynastie an die Wolgastadt. Nischni Nowgorod bleibt der dokumentierte Messebezug.",
+        "aboutEn": "The Ryabushinskys (Pavel and Vasily) built a textile and banking empire from the mid-19th century and traded heavily at the Nizhny Novgorod Fair, Russia’s chief annual market. Fair turnover tied the Moscow dynasty to the Volga city. Nizhny Novgorod remains the documented fair city link.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%A0%D1%8F%D0%B1%D1%83%D1%88%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B5",
+        "sourceLabel": "https://ru.wikipedia.org/wiki/%D0%A0%D1%8F%D0%B1%D1%83%D1%88%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B5"
       },
       {
         "name": "Бугровы · Bugrov",
         "originDe": "Die Bugrows waren eine reiche altgläubige Kaufmannsfamilie in Nischni.",
         "originEn": "The Bugrovs were a wealthy Old Believer merchant family in Nizhny.",
-        "aboutDe": "Getreide- und Messehandel schufen Vermögen. Stiftungen prägen die Stadterinnerung. Bugrow ist ein klarer Lokalname.",
-        "aboutEn": "Grain and fair trade created wealth. Endowments shape city memory. Bugrov is a clear local name.",
-        "source": "https://en.wikipedia.org/wiki/Nizhny_Novgorod",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Nizhny_Novgorod"
+        "aboutDe": "Pjotr Jegorowitsch Bugrow (1782–1859) begann als Lastkahnführer, kaufte 1825 einen Lastkahn und baute Mühlen sowie Bauunternehmungen auf; 1846–50 sicherte er den Wolga-Uferhang Nischni Nowgorods. Sein Sohn Alexander stiftete das berühmte Bugrow-Nachtasyl. Die Altgläubigen-Dynastie prägte die Messestadt.",
+        "aboutEn": "Pyotr Yegorovich Bugrov (1782–1859) began as a barge hauler, bought a barge in 1825 and built mills and construction contracts; in 1846–50 he shored up Nizhny Novgorod’s Volga embankment. Son Alexander endowed the famous Bugrov night shelter. The Old Believer dynasty shaped the fair city.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%91%D1%83%D0%B3%D1%80%D0%BE%D0%B2%D1%8B",
+        "sourceLabel": "https://ru.wikipedia.org/wiki/%D0%91%D1%83%D0%B3%D1%80%D0%BE%D0%B2%D1%8B"
       },
       {
         "name": "Рукавишниковы · Rukavishnikov",
@@ -12466,8 +12502,8 @@
         "name": "Строгановы · Stroganov",
         "originDe": "Die Stroganows prägten den Permer Land/Ural-Raum vor Petersburg-Ruhm.",
         "originEn": "The Stroganovs shaped the Perm land/Urals area before Petersburg fame.",
-        "aboutDe": "Salz- und Kolonisationsprivilegien schufen Dynastievermögen. Perm bleibt Ursprungsraum. Der Name ist der klarste der Region.",
-        "aboutEn": "Salt and colonisation privileges created dynastic wealth. Perm remains origin space. The name is the region’s clearest.",
+        "aboutDe": "Anikej Stroganow und seine Nachfahren erhielten unter Iwan IV. Salz- und Kolonisationsprivilegien im Ural und finanzierten ab den 1580ern Jermaks Eroberung Sibiriens. Salzwerke und Landmacht machten sie zu den reichsten Kaufleuten des Zarentums. Perm und das Kama-Gebiet bleiben Kern ihrer Güter und Salzwerke.",
+        "aboutEn": "Anikey Stroganov and his descendants received salt and colonisation privileges in the Urals under Ivan IV and from the 1580s financed Yermak’s conquest of Siberia. Salt works and landed power made them the richest merchants of the Tsardom. Perm and the Kama region remain the heartland of their estates and salt works.",
         "source": "https://en.wikipedia.org/wiki/Stroganov_family",
         "sourceLabel": "https://en.wikipedia.org/wiki/Stroganov_family"
       },
@@ -12484,10 +12520,10 @@
         "name": "Любимовы · Lyubimov",
         "originDe": "Ljubimow erscheint unter Permer Unternehmer-/Kaufmannsnamen.",
         "originEn": "Lyubimov appears among Perm entrepreneurial/merchant names.",
-        "aboutDe": "Ljubimow-Unternehmer erscheinen in der Permer Handels- und Industriegeschichte. Ural-Handel trug den Status. Perm blieb Geschäftszentrum.",
-        "aboutEn": "Lyubimov entrepreneurs appear in Perm trade and industrial history. Urals trade sustained their standing. Perm remained the business centre.",
-        "source": "https://en.wikipedia.org/wiki/Perm",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Perm"
+        "aboutDe": "Iwan Iwanowitsch Ljubimow baute auf dem Kama-Handel der Permer Kaufmannsfamilie auf und wurde Gründer der Sodaindustrie in Beresniki sowie Reedereiunternehmer. Vorfahren wie Filipp Alexejewitsch waren bereits Permer 3.-Gilde-Kaufleute mit Stoffhandel und Frachten. Perm und Beresniki markieren seinen Wirkungsraum.",
+        "aboutEn": "Ivan Ivanovich Lyubimov built on the Kama trade of the Perm merchant family and founded the soda industry at Berezniki as well as a shipping business. Ancestors such as Filipp Alexeyevich were already Perm 3rd-guild merchants in cloth retail and freight. Perm and Berezniki mark his sphere of activity.",
+        "source": "https://museum-berezniki.ru/nauchno-issledovatelskaja-rabota/ii-ljubimov-i-ego-vklad",
+        "sourceLabel": "https://museum-berezniki.ru/nauchno-issledovatelskaja-rabota/ii-ljubimov-i-ego-vklad"
       },
       {
         "name": "Каменские · Kamensky",
@@ -12639,10 +12675,10 @@
         "name": "Курлины · Kurlin",
         "originDe": "Die Kurlins waren eine Kaufmannsfamilie in Samara; das Kurlin-Haus ist Stadterbe.",
         "originEn": "The Kurlins were a merchant family in Samara; the Kurlin House is city heritage.",
-        "aboutDe": "Wolga-Handel baute bürgerliches Vermögen auf. Das Museum im Kurlin-Haus hält den Namen sichtbar. Samara ist der klare Bezug.",
-        "aboutEn": "Volga trade fed bourgeois wealth. The museum in the Kurlin House keeps the name visible. Samara is the clear link.",
-        "source": "https://en.wikipedia.org/wiki/Samara",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Samara"
+        "aboutDe": "Alexander Pawlowitsch Kurlin und seine Frau Alexandra ließen 1903 von Architekt Alexander Selenko die Kurlin-Villa in Samara im Stil des russischen Jugendstils bauen – heute Russlands einziges Museum für Moderne in einer Kaufmannsvilla. Getreide- und Wolgahandel finanzierten den Bau. Samara bewahrt den Namen im Museum Moderna.",
+        "aboutEn": "Alexander Pavlovich Kurlin and his wife Alexandra had architect Alexander Zelenko build the Kurlin mansion in Samara in 1903 in Russian Art Nouveau—today Russia’s only Modern Museum in a merchant villa. Grain and Volga trade funded the house. Samara preserves the name in the Museum of Modern.",
+        "source": "https://samaramodern.ru/about",
+        "sourceLabel": "https://samaramodern.ru/about"
       },
       {
         "name": "Шихобаловы · Shikhobolov",
@@ -12657,10 +12693,10 @@
         "name": "Субботины · Subbotin",
         "originDe": "Die Subbotins waren eine Kaufmannsfamilie im Samaraer Raum.",
         "originEn": "The Subbotins were a merchant family in the Samara area.",
-        "aboutDe": "Wolga-Handel band sie an die Stadt. Regionale Quellen nennen den Familiennamen. Handelsvermögen prägte ihren Status.",
-        "aboutEn": "Volga trade tied them to the city. Regional sources name the family. Trade wealth shaped their status.",
-        "source": "https://en.wikipedia.org/wiki/Samara",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Samara"
+        "aboutDe": "Semjon Ustinowitsch Subbotin (1. Gilde) und nach 1876 sein Sohn Pjotr und Enkel Andrei führten das Handelshaus „Semjon Subbotin, Sohn und Enkel“: Getreide von eigenen Ländereien in Busuluk, Stawropol und Nowousensk ging per Dampfschiff und Barke als Erstes zur Rybinsker Börse. Stadthäuser an der Kasanskaja belegen den Immobilienbesitz. Samara war klarer Sitz.",
+        "aboutEn": "Semyon Ustinovich Subbotin (1st guild) and after 1876 his son Pyotr and grandson Andrei ran the firm “Semyon Subbotin, Son and Grandson”: grain from their own lands in Buzuluk, Stavropol and Novouzensk went by steamer and barge first to the Rybinsk exchange. Townhouses on Kazanskaya Street document their real estate. Samara was clearly the seat.",
+        "source": "https://samara.aif.ru/society/details/126318",
+        "sourceLabel": "https://samara.aif.ru/society/details/126318"
       },
       {
         "name": "Аржановы · Arzhanov",
