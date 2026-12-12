@@ -1168,12 +1168,12 @@
       },
       {
         "name": "Familie Meyer (Bibliographisches Institut)",
-        "originDe": "Joseph Meyer gründete das Bibliographische Institut; der Verlag zog 1874 nach Leipzig.",
-        "originEn": "Joseph Meyer founded the Bibliographisches Institut; the firm moved to Leipzig in 1874.",
-        "aboutDe": "Carl Joseph Meyer (1796–1856) gründete am 1. August 1826 in Gotha das Bibliographische Institut und verlegte es 1828 nach Hildburghausen; dort erschien unter anderem Meyers Konversationslexikon. Meyer starb 1856 in Hildburghausen. 1874 verlegte das Familienunternehmen den Verlag nach Leipzig, das damit zu einem der großen Nachschlagewerk-Standorte der Stadt wurde.",
-        "aboutEn": "Carl Joseph Meyer (1796–1856) founded the Bibliographisches Institut in Gotha on 1 August 1826 and moved it to Hildburghausen in 1828; Meyers Konversationslexikon was among its titles there. Meyer died in Hildburghausen in 1856. In 1874 the family firm moved the publishing house to Leipzig, making it one of the city’s major reference publishers.",
-        "source": "https://de.wikipedia.org/wiki/Bibliographisches_Institut",
-        "sourceLabel": "de.wikipedia.org/wiki/Bibliographisches_Institut"
+        "originDe": "Herrmann Julius Meyer verlegte 1874 das Bibliographische Institut nach Reudnitz bei Leipzig.",
+        "originEn": "Herrmann Julius Meyer moved the Bibliographisches Institut to Reudnitz near Leipzig in 1874.",
+        "aboutDe": "Joseph Meyer (1796–1856) gründete 1826 in Gotha das Bibliographische Institut und starb 1856 in Hildburghausen. Sein Sohn Herrmann Julius Meyer (1826–1909) übernahm den Verlag 1856 und verlegte ihn 1874 von Hildburghausen in den damals noch selbständigen Vorort Reudnitz; Reudnitz wurde am 1. Januar 1889 nach Leipzig eingemeindet. Meyer ließ in Leipzig Villen erbauen und gründete die Stiftung zur Erbauung billiger Wohnungen (Meyer’sche Häuser).",
+        "aboutEn": "Joseph Meyer (1796–1856) founded the Bibliographisches Institut in Gotha in 1826 and died in Hildburghausen in 1856. His son Herrmann Julius Meyer (1826–1909) took over the firm in 1856 and in 1874 moved it from Hildburghausen to the then still independent suburb of Reudnitz; Reudnitz was incorporated into Leipzig on 1 January 1889. In Leipzig he built villas and founded the foundation for cheap housing (Meyer’sche Häuser).",
+        "source": "https://de.wikipedia.org/wiki/Herrmann_Julius_Meyer",
+        "sourceLabel": "de.wikipedia.org/wiki/Herrmann_Julius_Meyer"
       },
       {
         "name": "Familie Speck von Sternburg",

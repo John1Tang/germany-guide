@@ -4452,6 +4452,15 @@
         "aboutEn": "Lawrence Vest Stephens (1858–1923) of Boonville, the son of a banker, rose to vice-president of the Central National Bank of Boonville and was key in creating the Central Missouri Trust Company in Jefferson City. He was state treasurer of Missouri from 1890 to 1897 and governor, seated in Jefferson City, from 1897 to 1901. After his governorship he returned to his banking interests in Boonville, Jefferson City and St. Louis.",
         "source": "https://en.wikipedia.org/wiki/Lawrence_Vest_Stephens",
         "sourceLabel": "en.wikipedia.org"
+      },
+      {
+        "name": "Price (Thomas Lawson Price)",
+        "originDe": "Thomas Lawson Price war erster Bürgermeister von Jefferson City.",
+        "originEn": "Thomas Lawson Price was the first mayor of Jefferson City.",
+        "aboutDe": "Thomas Lawson Price (1809–1870) ließ sich 1831 in Jefferson City nieder und betrieb Postkutschenlinien sowie Manufaktur und Handel. Er war 1839–1842 der erste Bürgermeister der Stadt und später Vizegouverneur von Missouri (1848–1853). Er gehörte zu den Gründern der Capital City Railroad und vertrat Missouri im US-Repräsentantenhaus.",
+        "aboutEn": "Thomas Lawson Price (1809–1870) settled in Jefferson City in 1831 and ran stage lines plus manufacturing and mercantile businesses. He was the city’s first mayor (1839–1842) and later lieutenant governor of Missouri (1848–1853). He was an incorporator of the Capital City Railroad and represented Missouri in the U.S. House.",
+        "source": "https://en.wikipedia.org/wiki/Thomas_L._Price",
+        "sourceLabel": "en.wikipedia.org/wiki/Thomas_L._Price"
       }
     ],
     "vocab": [

@@ -865,7 +865,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
+    ]
   },
   "vladikavkaz": {
     "leadDe": "Für Vladikavkaz gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -1211,7 +1211,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
+    ]
   },
   "grozny": {
     "leadDe": "Für Grozny gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -1666,7 +1666,7 @@
         }
       ]
     },
-        "powerful": [
+    "powerful": [
       {
         "name": "Орловы · Orlov",
         "originDe": "Witali Petrowitsch Orlow; Murmansker; Gründer und Eigentümer des Fischereiholdings „Norebo“ mit Sitz in Murmansk.",
@@ -3633,7 +3633,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
+    ]
   },
   "chita": {
     "leadDe": "Für Chita gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -3806,7 +3806,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
+    ]
   },
   "blagoveshchensk": {
     "leadDe": "Für Blagoveshchensk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -4088,7 +4088,7 @@
         }
       ]
     },
-        "powerful": [
+    "powerful": [
       {
         "name": "Мамедовы · Mamedov",
         "originDe": "Hikmet Aligeidarowitsch Mamedow; Gründer des Handelshauses „Brider“ in Birobidschan; Abgeordneter der Gesetzgebenden Versammlung des Jüdischen Autonomen Gebiets.",
@@ -4152,7 +4152,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
+    ]
   },
   "khabarovsk": {
     "leadDe": "Für Khabarovsk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -4844,7 +4844,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
+    ]
   },
   "omsk": {
     "leadDe": "Für Omsk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -6005,8 +6005,8 @@
         "name": "Тетюшиновы · Tetyushinov",
         "originDe": "Astrachaner Kaufmann; Haus G. W. Tetjuschinow.",
         "originEn": "Astrakhan merchant; G. V. Tetyushinov house.",
-        "aboutDe": "Grigori Wassiljewitsch Tetjuschinow, Kaufmann 1. Gilde, erbaute im späten 19. Jahrhundert das geschnitzte Holzhaus im «russischen Stil» an der heutigen Kommunistitscheskaja 26—heute Museumshaus des Kaufmanns G. W. Tetjuschinow.",
-        "aboutEn": "Grigory Vasilyevich Tetyushinov, a 1st-guild merchant, built in the later 19th century the carved wooden mansion in “Russian style” at today’s Kommunisticheskaya 26—now the Museum House of Merchant G. V. Tetyushinov.",
+        "aboutDe": "Grigori Wassiljewitsch Tetjuschinow war Kaufmann 1. Gilde in Astrachan. Im späten 19. Jahrhundert erbaute er das geschnitzte Holzhaus im «russischen Stil» an der heutigen Kommunistitscheskaja 26. Das Haus ist heute das Museumshaus des Kaufmanns G. W. Tetjuschinow.",
+        "aboutEn": "Grigory Vasilyevich Tetyushinov was a 1st-guild merchant in Astrakhan. In the later 19th century he built the carved wooden mansion in “Russian style” at today’s Kommunisticheskaya 26. The house is now the Museum House of Merchant G. V. Tetyushinov.",
         "source": "https://domtetushinova.ru/",
         "sourceLabel": "Дом купца Г.В. Тетюшинова"
       },
@@ -6510,7 +6510,7 @@
         }
       ]
     },
-        "powerful": [
+    "powerful": [
       {
         "name": "Христовы · Khristov",
         "originDe": "Vladimir Kirillowitsch Christow (1949–2020); Eigentümer und Aufsichtsratsvorsitzender von PAO „Susumansoloto“; lebte in Magadan.",
@@ -7093,7 +7093,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
+    ]
   },
   "salekhard": {
     "leadDe": "Für Salekhard gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -7266,7 +7266,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
+    ]
   },
   "naryan-mar": {
     "leadDe": "Für Naryan Mar gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -7439,7 +7439,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
+    ]
   },
   "yakutsk": {
     "leadDe": "Für Yakutsk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -8240,7 +8240,7 @@
         }
       ]
     },
-        "powerful": [
+    "powerful": [
       {
         "name": "Илюмжиновы · Ilyumzhinov",
         "originDe": "Kirsan Nikolajewitsch Iljumschinow (geb. 1962 in Elista); Unternehmer; 1993–2010 Präsident bzw. Oberhaupt Kalmückiens.",
@@ -8287,7 +8287,7 @@
         "sourceLabel": "Wikipedia — Джимбинов, Апуш Мутлович; tegrk.ru / Степные вести 30.10.2026; kprf08.ru 30.10.2026; biography.wikireading.ru/344111"
       }
     ],
-        "vocab": [
+    "vocab": [
       {
         "de": "der Familienname",
         "en": "family name / surname"
@@ -8304,7 +8304,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
+    ]
   },
   "petropavlovsk-kamchatsky": {
     "leadDe": "Für Petropavlovsk Kamchatsky gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -10143,7 +10143,7 @@
         }
       ]
     },
-        "powerful": [
+    "powerful": [
       {
         "name": "Зубицкие · Zubitsky",
         "originDe": "Boris Dawydowitsch Subizki (1947–2017); Generaldirektor des Kemerowoer Kokswerks 1995–1999; Mitinhaber der Industrie-Metallurgie-Holding „Koks“.",
@@ -10190,7 +10190,7 @@
         "sourceLabel": "Герои страны — Вдовин Николай Михайлович"
       }
     ],
-        "vocab": [
+    "vocab": [
       {
         "de": "der Familienname",
         "en": "family name / surname"
@@ -10207,7 +10207,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
+    ]
   },
   "oryol": {
     "leadDe": "Für Oryol gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -10726,7 +10726,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
+    ]
   },
   "saransk": {
     "leadDe": "Für Saransk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -10899,7 +10899,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
+    ]
   },
   "kaluga": {
     "leadDe": "Für Kaluga gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -13148,7 +13148,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
+    ]
   },
   "moscow": {
     "leadDe": "Für Moscow gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -13494,7 +13494,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
+    ]
   },
   "kirov": {
     "leadDe": "Für Kirov gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",

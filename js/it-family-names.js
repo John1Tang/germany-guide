@@ -2367,6 +2367,15 @@
         "aboutEn": "The Passerin came from Tuscany to the Aosta Valley in the Middle Ages; the Passerin d’Entrèves et Courmayeur branch produced many office-holders. Members of the line included mayors (sindaci) of Aosta and members of the Conseil des Commis. Of the 215 noble families listed by Jean-Baptiste de Tillier in the Nobiliaire du Duché d’Aoste, they are the only Valdostan noble family still living in the valley and enrolled in the Corpo della nobiltà italiana.",
         "source": "https://it.wikipedia.org/wiki/Passerin",
         "sourceLabel": "it.wikipedia.org/wiki/Passerin"
+      },
+      {
+        "name": "Bich",
+        "originDe": "Emmanuel Bich war Arzt und Bürgermeister von Aosta.",
+        "originEn": "Emmanuel Bich was a physician and mayor of Aosta.",
+        "aboutDe": "Baron Emmanuel Bich (1800–1866), aus Châtillon, war Arzt und Adeliger und starb in Aosta. Er war Bürgermeister von Aosta von 1838 bis 1841 und erneut von 1845 bis 1846. Die Familie Bich, ursprünglich Bicchi aus Siena, hatte sich im 14. Jahrhundert im Aostatal niedergelassen; sein Großvater Pantaléon war Bürgermeister von Châtillon.",
+        "aboutEn": "Baron Emmanuel Bich (1800–1866), from Châtillon, was a physician and nobleman who died in Aosta. He served as mayor of Aosta from 1838 to 1841 and again from 1845 to 1846. The Bich family, originally Bicchi from Siena, settled in the Aosta Valley in the 14th century; his grandfather Pantaléon was mayor of Châtillon.",
+        "source": "https://it.wikipedia.org/wiki/Emmanuel_Bich",
+        "sourceLabel": "it.wikipedia.org/wiki/Emmanuel_Bich"
       }
     ],
     "vocab": [

@@ -2358,6 +2358,15 @@
         "aboutEn": "Luis de Beaumont (1412 – 28 May 1462), born in Lerín, inherited in 1432 his father’s Navarrese lordships and the title of constable (condestable). In 1424 he married Juana of Navarre, an illegitimate daughter of Charles III; the king created the county of Lerín for them on 25 August 1424. Luis led the Beaumontese faction for the Prince of Viana in Navarre’s civil wars; at the Battle of Aibar in 1451 he was taken prisoner and remained a hostage until 1460. The Palacio del Condestable at Calle Mayor 2 in Pamplona, the city’s only surviving example of sixteenth-century civic Renaissance architecture, is named for the constables’ office and is now a civic centre (Civivox).",
         "source": "https://es.wikipedia.org/wiki/Luis_de_Beaumont",
         "sourceLabel": "Wikipedia (es) — Luis de Beaumont; Palacio del Condestable (Pamplona)"
+      },
+      {
+        "name": "Huarte",
+        "originDe": "Félix Huarte Goñi gründete in Pamplona die Bauunternehmung Huarte.",
+        "originEn": "Félix Huarte Goñi founded the Huarte construction firm in Pamplona.",
+        "aboutDe": "Félix Huarte Goñi (1896–1971), in Pamplona geboren und gestorben, gründete 1927 mit Emilio Malumbres die Sociedad Huarte y Malumbres, später Huarte y Cía. Die Firma baute unter anderem Teile der Ciudad Universitaria und der Nuevos Ministerios in Madrid sowie große Stadien. Sein Sohn Jesús Huarte Beaumont leitete die Baufirma von 1971 bis 1985.",
+        "aboutEn": "Félix Huarte Goñi (1896–1971), born and died in Pamplona, founded Sociedad Huarte y Malumbres with Emilio Malumbres in 1927, later Huarte y Cía. The firm built parts of Madrid’s Ciudad Universitaria and Nuevos Ministerios as well as major stadiums. His son Jesús Huarte Beaumont ran the construction company from 1971 to 1985.",
+        "source": "https://es.wikipedia.org/wiki/F%C3%A9lix_Huarte_Go%C3%B1i",
+        "sourceLabel": "es.wikipedia.org/wiki/Félix_Huarte_Goñi"
       }
     ],
     "vocab": [
@@ -2679,13 +2688,13 @@
         "sourceLabel": "es.wikipedia.org/wiki/Bodegas_Franco-Españolas"
       },
       {
-        "name": "García-Baquero",
-        "originDe": "Santiago García-Baquero gründete Elektagesellschaften und war Senator für Logroño.",
-        "originEn": "Santiago García-Baquero founded electric companies and was a senator for Logroño.",
-        "aboutDe": "Santiago García-Baquero y Ocio (1870–1934) stammte aus einer Gutsbesitzerfamilie der Rioja Alta und gründete 1900 die Electra Pilar de Anguiano, die erste Gesellschaft der Provinz, die Strom aus Wasserkraft lieferte. Er wurde als Senator für Logroño beschrieben und starb 1934 in Logroño.",
-        "aboutEn": "Santiago García-Baquero y Ocio (1870–1934) came from a landowning family of the Rioja Alta and in 1900 founded Electra Pilar de Anguiano, the province’s first company to supply hydroelectric power. He was described as a senator for Logroño and died in Logroño in 1934.",
-        "source": "https://es.wikipedia.org/wiki/Santiago_Garc%C3%ADa-Baquero_y_Ocio",
-        "sourceLabel": "es.wikipedia.org/wiki/Santiago_García-Baquero_y_Ocio"
+        "name": "Murrieta",
+        "originDe": "Luciano Murrieta ließ sich in Logroño nieder und gründete Bodegas Marqués de Murrieta.",
+        "originEn": "Luciano Murrieta settled in Logroño and founded Bodegas Marqués de Murrieta.",
+        "aboutDe": "Luciano Francisco Ramón Murrieta (1822–1911), aus Arequipa, ließ sich nach dem Exil mit Espartero in Logroño nieder und lernte den Weinbau in den Bodegas des Herzogs der Victoria. Nach Esparteros Tod erwarb er die Finca Ygay bei Logroño und baute dort die Bodegas Marqués de Murrieta auf. 1907 ernannte ihn das Rathaus von Logroño zum Adoptiv- und Lieblingssohn der Stadt.",
+        "aboutEn": "Luciano Francisco Ramón Murrieta (1822–1911), born in Arequipa, settled in Logroño after exile with Espartero and learned winemaking in the Duke of Victory’s cellars. After Espartero’s death he bought the Ygay estate near Logroño and built Bodegas Marqués de Murrieta there. In 1907 Logroño’s city council named him adoptive and favourite son of the city.",
+        "source": "https://es.wikipedia.org/wiki/Luciano_Murrieta",
+        "sourceLabel": "es.wikipedia.org/wiki/Luciano_Murrieta"
       }
     ],
     "vocab": [

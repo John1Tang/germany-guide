@@ -1785,6 +1785,15 @@
         "aboutEn": "Wang Wenshao (1832–1908) of Renhe in Hangzhou prefecture became a jinshi in 1852 and rose to governor-general of Yunnan and Guizhou and later of Zhili; in 1898 he entered the Grand Council. In 1907 he retired to Hangzhou and lived in his residence on Qingyin Lane; the residence of Grand Secretary Wang Wenshao is now on Hangzhou’s list of municipal heritage sites.",
         "source": "https://en.wikipedia.org/wiki/Wang_Wenshao",
         "sourceLabel": "https://en.wikipedia.org/wiki/Wang_Wenshao"
+      },
+      {
+        "name": "都锦生 · Du Jinsheng",
+        "originDe": "Du Jinsheng gründete in Hangzhou die Seidenweberei Du Jinsheng.",
+        "originEn": "Du Jinsheng founded the Du Jinsheng silk weaving works in Hangzhou.",
+        "aboutDe": "Du Jinsheng (1897–1943), aus Maojiabu am Westsee, gründete am 15. Mai 1922 in seinem Elternhaus die Du-Jinsheng-Seidenfabrik; 1924 eröffnete er ein Ladengeschäft am Seeufer. 1926 gewann seine Weberei «Gongfei yeyou tu» die Goldmedaille der Weltausstellung in Philadelphia; später zog die Fabrik an den Kaiserkanal vor das Genshan-Tor und erreichte über 130 Beschäftigte.",
+        "aboutEn": "Du Jinsheng (1897–1943), from Maojiabu by West Lake, founded the Du Jinsheng silk factory in his family home on 15 May 1922 and opened a lakeside shop in 1924. In 1926 his tapestry Gongfei yeyou tu won a gold medal at the Philadelphia world’s fair. He later moved the mill to the Grand Canal outside Genshan Gate, employing more than 130 workers.",
+        "source": "https://zh.wikipedia.org/wiki/%E9%83%BD%E9%94%A6%E7%94%9F",
+        "sourceLabel": "zh.wikipedia.org/wiki/都锦生"
       }
     ],
     "vocab": [
@@ -4858,6 +4867,15 @@
         "aboutEn": "Liu Erxin (1864–1931), a native of Lanzhou, passed the provincial examination in 1885 and the palace examination as jinshi in 1889, becoming a Hanlin bachelor; in 1892 he was appointed a Hanlin compiler. Three years later he resigned, returned to Lanzhou and taught at the Wuquan Academy; after the Gansu Higher School, forerunner of today’s Lanzhou No. 1 Middle School, was founded, he served as its head instructor for many years. After the 1911 Revolution he was vice-president of the Gansu provisional provincial assembly, and in 1928 a member of a relief committee for Henan, Shaanxi and Gansu. The private Zhiguo Middle School, founded on the site of the old Lanzhou prefectural Confucian temple and forerunner of today’s Lanzhou No. 2 Middle School, was named in his memory during the Republican era.",
         "source": "https://zh.wikipedia.org/wiki/%E5%8A%89%E7%88%BE%E7%82%98",
         "sourceLabel": "Wikipedia (zh) — 刘尔炘"
+      },
+      {
+        "name": "水梓 · Shui Zi",
+        "originDe": "Shui Zi, in Lanzhou geboren, war Erzieher und Mitgründer der Longyou-Mittelschule.",
+        "originEn": "Shui Zi, born in Lanzhou, was an educator and co-founder of Longyou Middle School.",
+        "aboutDe": "Shui Zi (1884–1973), auch Chuqin, wurde in der Xinguang-Straße (heute Qin’an-Lu) in Lanzhou geboren. Er war Schulleiter der Provinzmittelschule Nr. 1 und gründete 1925 mit seinem Bruder Shui Nan und Niu Zaikun die Longyou-Mittelschule (heute 8. Mittelschule Lanzhou), deren Vorstandsvorsitzender er war. Er wirkte auch als Kreisvorsteher von Didao und als stellvertretender Generalsekretär der Provinz Gansu.",
+        "aboutEn": "Shui Zi (1884–1973), courtesy name Chuqin, was born on Xinguang Street (today’s Qin’an Road) in Lanzhou. He headed the provincial No. 1 middle school and in 1925 co-founded Longyou Middle School (today Lanzhou No. 8 Middle School) with his brother Shui Nan and Niu Zaikun, serving as board chair. He also served as magistrate of Didao and as acting provincial secretary of Gansu.",
+        "source": "https://zh.wikipedia.org/wiki/%E6%B0%B4%E6%A2%93",
+        "sourceLabel": "zh.wikipedia.org/wiki/水梓"
       }
     ],
     "vocab": [
