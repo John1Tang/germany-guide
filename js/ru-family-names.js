@@ -6326,6 +6326,15 @@
         "aboutEn": "Vladimir Kirillovich Khristov joined the Susuman mining and processing combine in Magadan Oblast in the late 1980s, became chief engineer in the early 1990s and general director in 1991; the combine belonged to the Magadan association “Severoostokzoloto”. He built PJSC “Susumanzoloto”, headquartered in Magadan, into the Magadan region’s largest gold producer (11th in Russia in 2019) and with his wife held about 87% of the shares; in 2020 Forbes put his fortune at about US$500 million. He lived in Magadan, sat in several convocations of the Magadan Oblast Duma, and family members worked in the company.",
         "source": "https://ru.wikipedia.org/wiki/%D0%A5%D1%80%D0%B8%D1%81%D1%82%D0%BE%D0%B2,_%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80_%D0%9A%D0%B8%D1%80%D0%B8%D0%BB%D0%BB%D0%BE%D0%B2%D0%B8%D1%87",
         "sourceLabel": "Wikipedia — Владимир Кириллович Христов; HQ location from Сусуманзолото article"
+      },
+      {
+        "name": "Цветковы · Tsvetkov",
+        "originDe": "Walentin Iwanowitsch Zwetkow (1948–2002); Generaldirektor von AO „Magadannerud“; Gouverneur der Magadaner Region 1996–2002; ab Kindheit in Magadan.",
+        "originEn": "Valentin Ivanovich Tsvetkov (1948–2002); general director of AO “Magadannerud”; governor of Magadan Oblast 1996–2002; lived in Magadan from childhood.",
+        "aboutDe": "Walentin Iwanowitsch Zwetkow kam 1953 mit den Eltern nach Magadan, schloss dort die Schule Nr. 4 ab und begann 1963 am Magadaner Holzverarbeitungskombinat; nach dem Studium arbeitete er am Magadaner Mechanischen Werk, bei „Magadanrybprom“ und am Magadaner DOK. Ab 1983 war er bei „Magadannerud“, ab 1986 Direktor und später Generaldirektor bzw. Präsident von AO „Magadannerud“, das er aus einem Verlustbetrieb zu einem starken Mehrspartenunternehmen ausbaute. 1996 und 2000 wurde er zum Gouverneur der Magadaner Region gewählt; postum erhielt er als erster Kolymaer den Titel Ehrenbürger der Magadaner Region, und an dem Haus in Magadan, in dem er lebte, wurde eine Gedenktafel angebracht.",
+        "aboutEn": "Valentin Ivanovich Tsvetkov came to Magadan with his parents in 1953, finished Magadan School No. 4, and began work in 1963 at the Magadan woodworking plant; after university he worked at the Magadan mechanical plant, Magadanrybprom and the Magadan wood-processing combine. From 1983 he was at Magadannerud, from 1986 its director and later general director or president of AO “Magadannerud”, which he turned from a loss-making works into a strong multi-branch enterprise. In 1996 and 2000 he was elected governor of Magadan Oblast; posthumously he became the first Kolyma resident named Honorary Citizen of Magadan Oblast, and a memorial plaque was placed on the Magadan house where he lived.",
+        "source": "https://mounb.ru/valentin-ivanovich-tsvetkov-2/",
+        "sourceLabel": "МОУНБ им. А.С. Пушкина — Валентин Иванович Цветков; Magadannerud career"
       }
     ],
     "vocab": [
@@ -6346,8 +6355,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
+    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "yuzhno-sakhalinsk": {
     "leadDe": "Für Yuzhno Sakhalinsk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
