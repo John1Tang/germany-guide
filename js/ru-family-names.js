@@ -1387,12 +1387,21 @@
       },
       {
         "name": "Решетников–Петрококино · Reshetnikov–Petrokokino",
-        "originDe": "S. Reschetnikow und F. Petrokokino; Kaspiische Manufaktur; Baumwollspinnerei und -weberei in Port-Petrowsk.",
+        "originDe": "S. Reschetnikow und F. Petrokokino; Kaspische Manufaktur; Baumwollspinnerei und -weberei in Port-Petrowsk.",
         "originEn": "S. Reshetnikov and F. Petrokokino; Caspian Manufactory; cotton spinning and weaving in Port-Petrovsk.",
-        "aboutDe": "Die russischen Unternehmer S. Reschetnikow und F. Petrokokino eröffneten 1899 in Port-Petrowsk die Kaspiische Manufaktur, die größte Baumwollspinnerei und -weberei des Nordkaukasus; die Ware (u. a. derbe Bjase und Mitkal) ging nach Persien und Mittelasien. Die Fabrik hatte englische Maschinen: 50 Krempel, 54 Spinnrahmen (Waters) mit 18 200 Spindeln und 528 Selbstweberstühle mit Elektromotoren; Fachkräfte kamen aus dem Moskauer Textilgürtel.",
+        "aboutDe": "Die russischen Unternehmer S. Reschetnikow und F. Petrokokino eröffneten 1899 in Port-Petrowsk die Kaspische Manufaktur, die größte Baumwollspinnerei und -weberei des Nordkaukasus; die Ware (u. a. derbe Bjase und Mitkal) ging nach Persien und Mittelasien. Die Fabrik hatte englische Maschinen: 50 Krempel, 54 Spinnrahmen (Waters) mit 18 200 Spindeln und 528 Selbstweberstühle mit Elektromotoren; Fachkräfte kamen aus dem Moskauer Textilgürtel.",
         "aboutEn": "Russian entrepreneurs S. Reshetnikov and F. Petrokokino opened in 1899 in Port-Petrovsk the Caspian Manufactory, the North Caucasus’s largest cotton spinning and weaving mill; output (including coarse byaz and mitkal) went to Persia and Central Asia. The plant ran English machinery: 50 carders, 54 spinning frames with 18,200 spindles, and 528 power looms on electric motors; skilled hands were recruited from the Moscow textile belt.",
         "source": "https://cyberleninka.ru/article/n/petrovsk-promyshlennyy",
         "sourceLabel": "CyberLeninka — Petrovsk industrial (Caspian Manufactory)"
+      },
+      {
+        "name": "Михайловы · Mikhailov",
+        "originDe": "A. M. Michailow; Typograph und Tabakfabrik „Fortuna“ in Port-Petrowsk.",
+        "originEn": "A. M. Mikhailov; printer and “Fortuna” tobacco factory in Port-Petrovsk.",
+        "aboutDe": "A. M. Michailow betrieb in Port-Petrowsk zuerst die erste Druckerei der Dagestanischen Oblast und dann die Tabakfabrik „Fortuna“ mit 87 Arbeitern. 1902 verarbeitete sie 2929 Pud Tabak und fertigte 16,25 Mio. Papyrosy für 61 895 Rubel; der Jahresumsatz lag bei 170 000 Rubel, der Absatz reichte bis Transkaukasien, die Terek-Oblast und ins Ausland.",
+        "aboutEn": "A. M. Mikhailov first ran Port-Petrovsk’s earliest print shop in the Dagestan oblast and then the “Fortuna” tobacco factory with 87 workers. In 1902 it processed 2,929 pud of tobacco and made 16.25 million papyrosy for 61,895 rubles; yearly turnover was 170,000 rubles, with sales across Transcaucasia, Terek oblast and abroad.",
+        "source": "https://cyberleninka.ru/article/n/petrovsk-promyshlennyy",
+        "sourceLabel": "CyberLeninka — Petrovsk industrial (Fortuna / Mikhailov)"
       }
     ],
     "vocab": [
@@ -1412,9 +1421,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "murmansk": {
     "leadDe": "Für Murmansk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -3514,6 +3521,15 @@
         "aboutEn": "The Vtorov trading house built in 1911–1912 in Chita the three-storey passage block at Anokhina 63 (today a federal monument), occupying a full block between Anokhina and Amurskaya; the Vtorov villa house at Anokhina 59 belongs to the same estate. The passage held shops and later a bank and cinema. Chita preserves one of Siberia’s largest Vtorov commercial buildings.",
         "source": "https://www.chita.ru/text/gorod/2023/09/06/72655178/",
         "sourceLabel": "ЧИТА.ру — Пассаж Второва (Анохина 63)"
+      },
+      {
+        "name": "Игнатьевы · Ignatiev (Chita)",
+        "originDe": "Dmitri Leoktistowitsch Ignatjew; Kaufmann 2. Gilde; Sägemühle, Ziegelei und Bauunternehmer in Tschita.",
+        "originEn": "Dmitry Leoktistovich Ignatiev; 2nd-guild merchant; sawmill, brickworks and builder in Chita.",
+        "aboutDe": "Dmitri Leoktistowitsch Ignatjew, Kaufmann 2. Gilde, begann in Tschita mit einer Sägemühle bei der Titowskaja-Sopka und lieferte Ziegel von seinem Werk am Kenon-See — etwa eine Million Stück im Jahr — für eigene Bauten. Er errichtete unter anderem das Hotel „Daurisches Podworje“ (heute „Daurija“), das Gebäude der Handwerksschule und den Komplex des Städtischen Krankenhauses und übernahm den Rohbau des Wtorow-Passagenblocks an der Amurskaja, den er bis zu seinem Tod 1911 nicht mehr vollenden konnte.",
+        "aboutEn": "Dmitry Leoktistovich Ignatiev, a 2nd-guild merchant, started in Chita with a sawmill by Titovskaya Sopka and supplied bricks from his Kenon Lake works—about a million a year—for his own buildings. He raised among other works the hotel “Daurskoe Podvorye” (today “Dauria”), the craft-school building and the city-hospital complex, and took on the shell of the Vtorov passage block on Amurskaya, which he did not live to finish before his death in 1911.",
+        "source": "https://chita-news.ru/society/2026/03/20/54298.html",
+        "sourceLabel": "Chita News — Dmitry Ignatiev, builder and brickmaker"
       }
     
     ],
@@ -3535,8 +3551,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
+    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "blagoveshchensk": {
     "leadDe": "Für Blagoveshchensk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -7043,6 +7059,15 @@
         "aboutEn": "Anna Ivanovna Gromova, daughter of Irkutsk merchant Ivan Gromov, inherited over 1 million rubles in 1896 and in 1897 bought the steamer Lena; by 1911 the firm owned 4 steamers and 5 barges, with 1910 turnover over 350,000 rubles. She traded tea, flour and manufactures, bought furs and mammoth ivory and credited buyers at the Yakutsk summer fair.",
         "source": "https://xn--80aayahbbk3bv2l.xn--p1ai/51892-2/",
         "sourceLabel": "Маяк Арктики — Громова"
+      },
+      {
+        "name": "Кушнаревы · Kushnarev",
+        "originDe": "Pjotr Akepsimowitsch Kuschnarjow (geb. 1877); Kaufmann 1. Gilde; Handelshaus „Erben A. M. Kuschnarjow“ in Jakutsk.",
+        "originEn": "Pyotr Akepsimovich Kushnarev (b. 1877); 1st-guild merchant; trading house “Heirs of A. M. Kushnarev” in Yakutsk.",
+        "aboutDe": "1903 erhielt P. A. Kuschnarjow das Zeugnis eines jakutischen Kaufmanns 1. Gilde und gründete das Handelshaus „Erben A. M. Kuschnarjow“; 1917 betrug der Pelzumsatz 2 Mio. Rubel, 1913–1917 belieferten seine Betriebe die Bevölkerung der Jakutischen Oblast mit Konsumgütern für über 2,5 Mio. Rubel, der Pelzexport überstieg 900 000 Rubel. Die Firma besaß den Dampfer „Akepsim Kuschnarjow“ und den Eisbrecher „Poljarny“ (über 100 000 Pud Fracht jährlich auf den Flüssen der Oblast) und betrieb 1916 in Jakutsk eine Dampfmühle, die 1917 Mehl für 100 000 Rubel lieferte.",
+        "aboutEn": "In 1903 P. A. Kushnarev took a Yakutsk 1st-guild certificate and founded the trading house “Heirs of A. M. Kushnarev”; in 1917 fur turnover reached 2 million rubles, in 1913–1917 his firms supplied the Yakutsk oblast population with consumer goods worth over 2.5 million rubles, and fur exports exceeded 900,000 rubles. The house owned the steamer “Akepsim Kushnarev” and the icebreaker “Polyarny” (over 100,000 pud of cargo a year on the oblast’s rivers) and in 1916 built a steam mill in Yakutsk that in 1917 turned out flour worth 100,000 rubles.",
+        "source": "https://cyberleninka.ru/article/n/istoricheskiy-portret-yakutskogo-kuptsa-1-y-gildii-p-a-kushnareva",
+        "sourceLabel": "CyberLeninka — Historical portrait of P. A. Kushnarev"
       }
     ],
     "vocab": [
@@ -7063,8 +7088,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
+    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "saint-petersburg": {
     "leadDe": "Für Saint Petersburg gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
