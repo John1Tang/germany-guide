@@ -2734,12 +2734,12 @@
       },
       {
         "name": "López de Heredia",
-        "originDe": "López de Heredia ist eine Rioja Weinfamilie des Haro-/Logroño-Raums.",
-        "originEn": "López de Heredia is a Rioja wine family of the Haro/Logroño area.",
-        "aboutDe": "Bodega-Tradition trug den Status. Logroño ist Provinzbezug.",
-        "aboutEn": "Bodega tradition sustained their standing. Logroño is the provincial link.",
-        "source": "https://en.wikipedia.org/wiki/Logro%C3%B1o",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Logro%C3%B1o"
+        "originDe": "Rioja-Bodega-Dynastie; Stammsitz Haro (Provinz Logroño/La Rioja).",
+        "originEn": "Rioja bodega dynasty; seat at Haro (Logroño/La Rioja province).",
+        "aboutDe": "Don Rafael López de Heredia y Landeta gründete 1877 in Haro die Bodega R. López de Heredia Viña Tondonia – eine der ältesten Kellereien der Rioja. Die Familie führt das Haus in Haro bis heute; Logroño ist die Provinzhauptstadt. Weinbau und jahrzehntelanger Fassausbau tragen den Namen.",
+        "aboutEn": "Don Rafael López de Heredia y Landeta founded Bodega R. López de Heredia Viña Tondonia in Haro in 1877—one of Rioja’s oldest wineries. The family still runs the house in Haro; Logroño is the provincial capital. Viticulture and long barrel ageing carry the name.",
+        "source": "https://www.lopezdeheredia.com/english/filosofia/filosofia.html",
+        "sourceLabel": "R. López de Heredia — philosophy"
       },
       {
         "name": "Martínez Bujanda",

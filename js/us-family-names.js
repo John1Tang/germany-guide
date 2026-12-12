@@ -3936,12 +3936,12 @@
       },
       {
         "name": "Potter",
-        "originDe": "Potter erscheint unter Lansing Bürger-/Einflussnamen.",
-        "originEn": "Potter appears among Lansing burgher/influence names.",
-        "aboutDe": "Die Potters erscheinen in Lansings früher Stadt- und Amtsgeschichte als Elite der neuen Hauptstadt Michigans. Ämter und Stadtaufbau trugen den Status in Lansing.",
-        "aboutEn": "The Potters appear in Lansing’s early civic and office history as elite of Michigan’s new capital. Offices and city-building sustained their standing in Lansing.",
-        "source": "https://en.wikipedia.org/wiki/Lansing,_Michigan",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Lansing,_Michigan"
+        "originDe": "Frühe Lansing-/Potterville-Siedler; später Potter Park.",
+        "originEn": "Early Lansing/Potterville settlers; later Potter Park.",
+        "aboutDe": "Theodore E. Potter half 1847 beim Bau des ersten Schulhauses, als Lansing Michigan-Hauptstadt wurde; sein Vater Linus siedelte 1845 Potterville. James W. und Sarah Potter stifteten 1915 rund 58 Acre – daraus wurde Potter Park und später Michigans erster Zoo. Die Familie verbindet Hauptstadtgründung und Stadtraum.",
+        "aboutEn": "Theodore E. Potter helped build the first schoolhouse in 1847 when Lansing became Michigan’s capital; his father Linus settled Potterville in 1845. James W. and Sarah Potter donated about 58 acres in 1915—forming Potter Park and later Michigan’s first zoo. The family links capital founding and city space.",
+        "source": "https://web.archive.org/web/20180525063424/https:/potterparkzoo.org/history/",
+        "sourceLabel": "Potter Park Zoo — History (archive)"
       },
       {
         "name": "Chrysler (early MI network)",

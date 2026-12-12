@@ -1319,12 +1319,12 @@
       },
       {
         "name": "秋林 · Churin",
-        "originDe": "Churin (Qiulin) war ein führendes Handelshaus in Harbin.",
-        "originEn": "Churin (Qiulin) was a leading trading house in Harbin.",
-        "aboutDe": "Warenhaus- und Importkapital trug das Vermögen. Harbin war Sitz. Der Name prägt die Stadtgeschichte.",
-        "aboutEn": "Department-store and import capital built their fortune. Harbin was the seat. The name shapes city history.",
-        "source": "https://en.wikipedia.org/wiki/Harbin",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Harbin"
+        "originDe": "Russisches Handelshaus; Harbiner Filiale und Kaufhaus.",
+        "originEn": "Russian trading house; Harbin branch and department store.",
+        "aboutDe": "Iwan Jakowlewitsch Tschurin (1833–1895) gründete 1867 das Handelshaus Tschurin & Co.; die Harbiner Filiale öffnete am 14. Mai 1900 in Xiangfang, das Kaufhaus entstand 1904–1908. 1909 erfand das Haus die Hongchang-Wurst – ein Harbiner Markenzeichen. Tschurin/Qiulin prägt bis heute den Einzelhandel der Stadt.",
+        "aboutEn": "Ivan Yakovlevich Churin (1833–1895) founded Churin & Co. in 1867; the Harbin branch opened on 14 May 1900 in Xiangfang, and the department store was built 1904–1908. In 1909 the firm invented Hongchang sausage—a Harbin staple. Churin/Qiulin still shapes the city’s retail brand.",
+        "source": "https://en.wikipedia.org/wiki/Churin_and_Qiulin",
+        "sourceLabel": "Wikipedia — Churin and Qiulin"
       },
       {
         "name": "霍尔瓦特 · Horvat",

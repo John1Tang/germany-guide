@@ -2125,12 +2125,12 @@
       },
       {
         "name": "Энгельгардты · Engelhardt",
-        "originDe": "Die Engelhardts waren ein Adelsgeschlecht mit Gütern im Smolensker Raum.",
-        "originEn": "The Engelhardts were a noble house with estates in the Smolensk area.",
-        "aboutDe": "Deutschbaltisch-russischer Adel hielt Land und Ämter. Regionalgeschichte nennt den Namen. Smolensk bleibt der Provinzbezug.",
-        "aboutEn": "Baltic-German Russian nobility held land and offices. Regional history names them. Smolensk remains the provincial link.",
-        "source": "https://en.wikipedia.org/wiki/Smolensk",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Smolensk"
+        "originDe": "Baltisch-deutsches Adelsgeschlecht mit Smolensker Zweig und Gütern.",
+        "originEn": "Baltic-German noble house with a Smolensk branch and estates.",
+        "aboutDe": "Wassili Wassiljewitsch Engelhardt erbte nach Potjomkins Tod das Gut Tschischewo im Kreis Duchowschtschina und baute dort die steinerne Pokrow-Kirche. Alexander Nikolajewitsch Engelhardt (1832–1893), Chemiker und Populist, bewirtschaftete das Familiengut Batischtschewo und prägte die Smolensker Agrardebatte. Die Engelhardts bleiben in der Regionalgeschichte verankert.",
+        "aboutEn": "Vasily Vasilyevich Engelhardt inherited the Chizhevo estate in Dukhovshchina district after Potemkin’s death and built the stone Intercession church there. Alexander Nikolayevich Engelhardt (1832–1893), chemist and populist, farmed the family estate Batishchevo and shaped Smolensk agrarian debate. The Engelhardts remain anchored in regional history.",
+        "source": "https://rdhsmolensk.ru/2020/04/07/smolenskie-engelgardty/",
+        "sourceLabel": "Смоленские Энгельгардты"
       },
       {
         "name": "Голицыны · Golitsyn",
@@ -2149,6 +2149,15 @@
         "aboutEn": "The naval career made the name famous. Smolensk origin is attested. Regional memory keeps the name.",
         "source": "https://en.wikipedia.org/wiki/Pavel_Nakhimov",
         "sourceLabel": "https://en.wikipedia.org/wiki/Pavel_Nakhimov"
+      },
+      {
+        "name": "Хлудовы · Khludov",
+        "originDe": "Moskauer Kaufmannsfamilie; Baumwollfabrik in Jarzewo (Smolensker Gouvern.).",
+        "originEn": "Moscow merchant family; cotton mill at Yartsevo (Smolensk Governorate).",
+        "aboutDe": "Alexei Iwanowitsch Chludow (1818–1882), Moskauer Kaufmann 1. Gilde, gründete 1873 die Jarzewoer Baumwollspinnerei und -weberei im Smolensker Gouvernement; das Archiv führt die Fabrik als „Jarzewoer Manufaktur A. Chludow“ (1872–1918). Die Anlage machte Jarzewo zu einem Industrieort der Region. Smolensk bleibt der Gouvernementbezug.",
+        "aboutEn": "Aleksei Ivanovich Khludov (1818–1882), Moscow 1st-guild merchant, founded the Yartsevo cotton spinning and weaving mill in Smolensk Governorate in 1873; archives list the plant as “Yartsevo Manufactory of A. Khludov” (1872–1918). The works made Yartsevo an industrial town of the region. Smolensk remains the guberniya link.",
+        "source": "https://gaso-smolensk.ru/f-98-jarcevskaja-bumagoprjadilnaja-tkackaja-fabrika-tovarishhestva-jarcevskoj-manufaktury-bumazhnyh-izdelij-a-hludova-s-jarcevo-smolenskoj-gubernii-1872-1918/",
+        "sourceLabel": "GASO — Ярцевская мануфактура Хлудова"
       }
     ],
     "vocab": [
@@ -5669,6 +5678,15 @@
         "aboutEn": "The Giray were the ruling dynasty of the Crimean Khanate until 1783. Pre-modern rule shaped the peninsula; Simferopol later inherited capital status under Russian administration.",
         "source": "https://en.wikipedia.org/wiki/Giray_dynasty",
         "sourceLabel": "https://en.wikipedia.org/wiki/Giray_dynasty"
+      },
+      {
+        "name": "Кефели · Kefeli",
+        "originDe": "Karäische Kaufmannsfamilie in Simferopol; Konservenindustrie.",
+        "originEn": "Karaite merchant family in Simferopol; canning industry.",
+        "aboutDe": "Efraim Simonowitsch Kefeli eröffnete 1898 eine Konservenfabrik in Simferopol; Josef-Schelomo Moissejewitsch Kefeli stieg vom Kleinbürger zum Kaufmann und wohnte im eigenen Haus Fontannaja 18. Die Kefelis gehören zu den dokumentierten karäischen Unternehmerhäusern der Gouvernementsstadt.",
+        "aboutEn": "Efraim Simonovich Kefeli opened a canning factory in Simferopol in 1898; Iosif-Shelomo Moiseyevich Kefeli rose from meshchanin to merchant and lived in his own house at Fontannaya 18. The Kefelis rank among the documented Karaite business houses of the guberniya capital.",
+        "source": "https://journal.tversu.ru/index.php/history/article/download/1312/941/1894",
+        "sourceLabel": "Тверской университет — промышленность Симферополя"
       }
     ],
     "vocab": [
@@ -7017,6 +7035,15 @@
         "aboutEn": "Krivonogov merchants appear in Arkhangelsk port and customs sources. White Sea trade tied them to the export city.",
         "source": "https://en.wikipedia.org/wiki/Arkhangelsk",
         "sourceLabel": "https://en.wikipedia.org/wiki/Arkhangelsk"
+      },
+      {
+        "name": "Сурковы · Surkov",
+        "originDe": "Archan­gelsker Brauerei- und Holzdynastie um Albert Juljewitsch Surkow.",
+        "originEn": "Arkhangelsk brewery and timber dynasty around Albert Julius Surkov.",
+        "aboutDe": "Albert Juljewitsch Surkow (1848–1917), aus dem Gouvernement Kowno, wurde 1875 russischer Untertan und Kaufmann in Archangelsk; 1876 baute er Schnaps- und Brauereianlagen, ab 1879 die berühmte Surkow-Brauerei. Mit Schwager Jegor Schergold führte er das Haus „Surkow und Schergold“ in Holz und Handel. Die Fabrik prägt bis heute das Stadtbild.",
+        "aboutEn": "Albert Julius Surkov (1848–1917), from Kovno Governorate, took Russian citizenship and joined Arkhangelsk’s merchant estate in 1875; in 1876 he built distillery and brewery works, from 1879 the famous Surkov brewery. With brother-in-law Yegor Shergold he ran “Surkov and Shergold” in timber and trade. The plant still marks the city.",
+        "source": "https://openarh.ru/istorija/albert-surkov-skromnyj-genij-arhangelskogo-predprinimatelstva",
+        "sourceLabel": "PLUS / openarh — Albert Surkov"
       }
     ],
     "vocab": [
@@ -7183,6 +7210,15 @@
         "aboutEn": "Stepan Vasilyevich Vostrotin was a Krasnoyarsk gold industrialist and State Duma deputy; Yenisei gold and Siberian trade carried his fortune. Krasnoyarsk as governorate city was his political and business reference.",
         "source": "https://en.wikipedia.org/wiki/Stepan_Vostrotin",
         "sourceLabel": "https://en.wikipedia.org/wiki/Stepan_Vostrotin"
+      },
+      {
+        "name": "Щеголевы · Shchegolev",
+        "originDe": "Krasnojarsker Kaufmanns- und Mäzenatendynastie.",
+        "originEn": "Krasnoyarsk merchant and philanthropy dynasty.",
+        "aboutDe": "Isidor (Sidor) Grigorjewitsch Schtschogolew, Kaufmann 1. Gilde, finanzierte nach dem Einsturz des Vorgängerbaus den Wiederaufbau der Mariä-Geburt-Kathedrale in Krasnojarsk; Ikonostase, Gerät und Glocken kosteten etwa 560.000 Rubel Silber, Weihe September 1861. Die Schtschogolews gelten als führende Mäzene der Stadt.",
+        "aboutEn": "Isidor (Sidor) Grigoryevich Shchegolev, 1st-guild merchant, funded the rebuilding of Krasnoyarsk’s Nativity cathedral after the earlier church collapsed; iconostasis, fittings and bells cost about 560,000 silver rubles, consecrated September 1861. The Shchegolevs rank among the city’s leading patrons.",
+        "source": "https://sobor.kerpc.ru/istoriya/",
+        "sourceLabel": "Кафедральный собор Красноярска — история"
       }
     ],
     "vocab": [
@@ -8240,7 +8276,7 @@
         "name": "Чичерины · Chicherin",
         "originDe": "Die Tschitscherins waren ein Adelsgeschlecht mit Tambower Gütergeschichte (u. a. Georgi Tschitscherin).",
         "originEn": "The Chicherins were a noble house with Tambov estate history (including Georgy Chicherin).",
-        "aboutDe": "Die Tschitscherins sind ein altes Adelsgeschlecht, in der Tambower Adelsmatrikel geführt; Georgi Wassiljewitsch Tschitscherin (1872–1936), später Volkskommissar für Auswärtiges, stammte aus diesem Tambower Zweig. Boris Nikolajewitsch Tschitscherin war liberaler Rechtsgelehrter mit Familienbezug zur Region. Tambow bleibt provincialer Bezug des Hauses.",
+        "aboutDe": "Die Tschitscherins sind ein altes Adelsgeschlecht, in der Tambower Adelsmatrikel geführt; Georgi Wassiljewitsch Tschitscherin (1872–1936), später Volkskommissar für Auswärtiges, stammte aus diesem Tambower Zweig. Boris Nikolajewitsch Tschitscherin war liberaler Rechtsgelehrter mit Familienbezug zur Region. Tambow bleibt der provinzielle Bezug des Hauses.",
         "aboutEn": "The Chicherins are an old noble house entered in the Tambov nobility register; Georgy Vasilyevich Chicherin (1872–1936), later People’s Commissar for Foreign Affairs, came from this Tambov branch. Boris Nikolayevich Chicherin was a liberal jurist with family ties to the region. Tambov remains the provincial reference of the house.",
         "source": "https://ru.wikipedia.org/wiki/%D0%A7%D0%B8%D1%87%D0%B5%D1%80%D0%B8%D0%BD%D1%8B",
         "sourceLabel": "https://ru.wikipedia.org/wiki/%D0%A7%D0%B8%D1%87%D0%B5%D1%80%D0%B8%D0%BD%D1%8B"
@@ -10250,6 +10286,15 @@
         "aboutEn": "Khrapovitsky noble lines appear in Vladimir Governorate with estates. Landholding sustained their standing. Vladimir was the governorate reference.",
         "source": "https://en.wikipedia.org/wiki/Vladimir,_Russia",
         "sourceLabel": "https://en.wikipedia.org/wiki/Vladimir,_Russia"
+      },
+      {
+        "name": "Никитины · Nikitin",
+        "originDe": "Wladimirer Kaufmannsdynastie; Lemeschener Manufaktur.",
+        "originEn": "Vladimir merchant dynasty; Lemesheno manufactory.",
+        "aboutDe": "Andrei Nikititsch Nikitin (1805–1887) gründete 1880 die „Lemeschener Manufaktur Andrei Nikitin“ (Baumwollweberei) und 1882 deren Genossenschaft; Sohn Alexander Andrejewitsch war Stadthaupt von Wladimir. Die Dynastie verband Fabrik, Bauaufträge und Stadtämter. Wladimir bleibt Sitz der Familie.",
+        "aboutEn": "Andrei Nikitich Nikitin (1805–1887) founded the “Lemesheno Manufactory of Andrei Nikitin” (cotton weaving) in 1880 and its partnership in 1882; son Aleksandr Andreyevich served as mayor of Vladimir. The dynasty joined factory, contracts and city office. Vladimir remains the family seat.",
+        "source": "https://vladtv.ru/society/175371/",
+        "sourceLabel": "ГТРК Владимир — династия Никитиных"
       }
     ],
     "vocab": [
@@ -12723,12 +12768,12 @@
       },
       {
         "name": "Соколовы · Sokolov",
-        "originDe": "Samaraer Unternehmerfamilie.",
-        "originEn": "Samara entrepreneurial family.",
-        "aboutDe": "Die Sokolows gehörten zu den dokumentierten Samaraer Unternehmerfamilien des späten Zarenreichs; Studien behandeln ihre Firmen und Stadtrollen an der Wolga neben Kurlin und Schichobalow. Industrie- und Handelskapital trug das Haus. Samara war Sitz.",
-        "aboutEn": "The Sokolovs belonged to Samara’s documented late-imperial entrepreneurial families; studies cover their firms and civic roles on the Volga beside Kurlin and Shikhobolov. Industrial and trade capital carried the house. Samara was the seat.",
-        "source": "https://cyberleninka.ru/article/n/samarskie-predprinimateli-sokolovy",
-        "sourceLabel": "https://cyberleninka.ru/article/n/samarskie-predprinimateli-sokolovy"
+        "originDe": "Samaraer Kaufmannsdynastie; Dampfwalzmühle von J. G. und I. J. Sokolow.",
+        "originEn": "Samara merchant dynasty; steam roller mill of Ya. G. and I. Ya. Sokolov.",
+        "aboutDe": "Jakow Gawrilowitsch Sokolow führte das Handelshaus „J. G. Sokolow und Co.“; ab 1906 wurde daraus das Unternehmen von J. G. und I. J. Sokolow, nach seinem Tod 1911 „I. J. Sokolow mit Söhnen“. 1905 ließen sie von Platon Schamanski die steinerne Dampfwalzmühle in Samara bauen – ein Stadtlandmarke. Getreide und Mühlenkapital trugen die Familie.",
+        "aboutEn": "Yakov Gavrilovich Sokolov headed the firm “Ya. G. Sokolov & Co.”; from 1906 it became Ya. G. and I. Ya. Sokolov’s partnership, and after his death in 1911 “I. Ya. Sokolov and Sons.” In 1905 they had Platon Shamansky build the stone steam roller mill in Samara—a city landmark. Grain and milling capital carried the house.",
+        "source": "https://drugoigorod.ru/mill_of_the_sokolovs/",
+        "sourceLabel": "Другой город — мельница Соколовых"
       }
     ],
     "vocab": [

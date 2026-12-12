@@ -3262,12 +3262,12 @@
       },
       {
         "name": "Prosch",
-        "originDe": "Prosch war eine Schweriner Bürgerfamilie.",
-        "originEn": "Prosch was a Schwerin civic family.",
-        "aboutDe": "Die Prosch erscheinen in Schwerins Bürger- und Amtsgeschichte der Residenzstadt Mecklenburgs. Stadtpatronage und Ämter trugen Status. Schwerin war klarer Bezug des Namens.",
-        "aboutEn": "The Prosch appear in Schwerin’s burgher and office history of Mecklenburg’s residence city. Civic patronage and offices carried status. Schwerin was a clear reference of the name.",
-        "source": "https://en.wikipedia.org/wiki/Schwerin",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Schwerin"
+        "originDe": "Mecklenburgisch-schweriner Beamten- und Hofelite.",
+        "originEn": "Mecklenburg–Schwerin administrative and court elite.",
+        "aboutDe": "Karl Friedrich Wilhelm Prosch (1802–1876) war Regierungsrat und Finanzdirektionschef in Schwerin sowie Reichstagsabgeordneter; Eduard Prosch (1804–1878) Kabinettsrat und Intendant der großherzoglichen Sammlungen. Beide verkörpern die Residenzstadt-Elite Mecklenburgs. Schwerin war Amtssitz.",
+        "aboutEn": "Karl Friedrich Wilhelm Prosch (1802–1876) was Regierungsrat and finance-directorate chief in Schwerin and a Reichstag deputy; Eduard Prosch (1804–1878) was cabinet councillor and intendant of the grand-ducal collections. Both embody Mecklenburg’s residence-city elite. Schwerin was their seat of office.",
+        "source": "https://www.deutsche-biographie.de/gnd116305088.html",
+        "sourceLabel": "Deutsche Biographie — Karl Prosch"
       }
     ],
     "vocab": [
