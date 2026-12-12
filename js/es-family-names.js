@@ -1323,21 +1323,21 @@
     "powerful": [
       {
         "name": "Lerma (Francisco de Sandoval y Rojas)",
+        "originDe": "Francisco de Sandoval y Rojas, 1. Herzog von Lerma; Valladolid-Paläste.",
+        "originEn": "Francisco de Sandoval y Rojas, 1st Duke of Lerma; Valladolid palaces.",
+        "aboutDe": "Francisco de Sandoval y Rojas (1553–1625), 1. Herzog von Lerma und Günstling Philipps III., erwarb in Valladolid den ehemaligen Palast der Grafen von Fuensaldaña als Quartier der Lerma-Alcaldes und prägte die königliche Residenzzeit der Stadt. Hofpatronage und Herzogstitel trugen enormen Einfluss. Valladolid war Bühne seiner Macht.",
+        "aboutEn": "Francisco de Sandoval y Rojas (1553–1625), 1st Duke of Lerma and favourite of Philip III, acquired in Valladolid the former palace of the Counts of Fuensaldaña as quarters for the Lerma alcaldes and shaped the city’s royal-residence years. Court patronage and the ducal title carried huge influence. Valladolid was the stage of his power.",
+        "source": "https://en.wikipedia.org/wiki/Francisco_G%C3%B3mez_de_Sandoval,_1st_Duke_of_Lerma",
+        "sourceLabel": "Wikipedia — Duke of Lerma"
+      },
+      {
+        "name": "Sandoval",
         "originDe": "Haus Sandoval y Rojas; Cristóbal, 1. Herzog von Uceda.",
         "originEn": "House of Sandoval y Rojas; Cristóbal, 1st Duke of Uceda.",
         "aboutDe": "Cristóbal Gómez de Sandoval y de la Cerda (1581–1624), Sohn Lermas und 1. Herzog von Uceda, erbte den Günstlingsstatus unter Philipp III. und führte die Linie Sandoval am Hof weiter. Markgrafschaft Denia und verwandte Titel banden das Haus an Kastilien. Valladolid bleibt Bezug der Residenzzeit, getrennt von Lermas eigener Biografie.",
         "aboutEn": "Cristóbal Gómez de Sandoval y de la Cerda (1581–1624), Lerma’s son and 1st Duke of Uceda, inherited the favourite’s role under Philip III and continued the Sandoval line at court. The marquisate of Denia and related titles tied the house to Castile. Valladolid remains the residence-era reference, distinct from Lerma’s own career.",
         "source": "https://es.wikipedia.org/wiki/Casa_de_Sandoval_y_Rojas",
         "sourceLabel": "Wikipedia — Casa de Sandoval y Rojas"
-      },
-      {
-        "name": "Sandoval",
-        "originDe": "Sandoval ist das Stammhaus hinter Lerma mit kastilischem Landvermögen.",
-        "originEn": "Sandoval is the stem house behind Lerma with Castilian landed wealth.",
-        "aboutDe": "Die Sandoval (u. a. Lerma/Sandoval) gehörten zur kastilischen Hochadel-Elite mit starkem Valladolid-Bezug der Habsburgerzeit. Herzogstitel und Hofämter trugen enormen Einfluss. Valladolid als zeitweilige Königsresidenz war Bühne dieser Macht.",
-        "aboutEn": "The Sandoval (including Lerma/Sandoval) belonged to the Castilian high-noble elite with strong Valladolid ties in the Habsburg era. Ducal titles and court offices fed huge influence. Valladolid as occasional royal residence was the stage of that power.",
-        "source": "https://en.wikipedia.org/wiki/Francisco_G%C3%B3mez_de_Sandoval,_1st_Duke_of_Lerma",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Francisco_G%C3%B3mez_de_Sandoval,_1st_Duke_of_Lerma"
       },
       {
         "name": "Enríquez",
