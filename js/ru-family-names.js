@@ -1177,6 +1177,15 @@
         "aboutEn": "Lawyer Iosif Avetovich Akhverdov bought the Grozny oil fields from 1st-guild merchant Shimon Nitabukh and on 6 October 1893 brought in the first industrial well No. 1 at Alkhan-Yurt—the start of the Grozny oil boom. In 1895 “I. A. Akhverdov and Co.” built with Britain’s Steward Limited the city’s first large kerosene plant; the works’ power station ranked among the most modern then in Chechnya.",
         "source": "https://ru.wikipedia.org/wiki/%D0%A2%D0%BE%D0%B2%D0%B0%D1%80%D0%B8%D1%89%D0%B5%D1%81%D1%82%D0%B2%D0%B0_%D0%B3%D1%80%D0%BE%D0%B7%D0%BD%D0%B5%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%BE%D0%B3%D0%BE_%D0%BF%D1%80%D0%BE%D0%B8%D0%B7%D0%B2%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%B0_%D0%98._%D0%90._%D0%90%D1%85%D0%B2%D0%B5%D1%80%D0%B4%D0%BE%D0%B2_%D0%B8_%D0%9A%D0%BE",
         "sourceLabel": "Wikipedia — Товарищество И. А. Ахвердов и Ко"
+      },
+      {
+        "name": "Мирзоевы · Mirzoev",
+        "originDe": "Iwan Minajewitsch Mirsojew; Bakuer Ölindustrieller; erstes Groznyj-Kerosinwerk 1864.",
+        "originEn": "Ivan Minaevich Mirzoev; Baku oil industrialist; first Grozny kerosene plant 1864.",
+        "aboutDe": "Iwan Minajewitsch Mirsojew, titulierter Rat und großer Bakuer Ölunternehmer, pachtete ab 1865 drei Gruppen der Terskischen Kosaken-Ölfelder bei Groznyj und ließ 1864 in der Groznyjer Schlucht das erste Kerosinwerk Tschetscheniens errichten—mit rund 36 000 Pud Öl im Monat. Chemiker Dschewad Melikow aus Baku baute die Anlage; das kleine Privatwerk gilt als erster offizieller Fabrikbetrieb der Region.",
+        "aboutEn": "Ivan Minaevich Mirzoev, titular councillor and a major Baku oil man, leased from 1865 three groups of Terek Cossack oil fields near Grozny and in 1864 had the first kerosene plant in Chechnya built in the Grozny ravine—processing about 36,000 puds of oil a month. Baku chemist Javad Melikov built the works; the small private plant is counted as the region’s first official factory.",
+        "source": "https://checheninfo.ru/19014-chechenskie-hroniki-1864-god-1-yy-zavod-v-chechne.html",
+        "sourceLabel": "ChechenInfo — Mirzoev kerosene plant 1864"
       }
     ],
     "vocab": [
@@ -1197,8 +1206,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "makhachkala": {
     "leadDe": "Für Makhachkala gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -1598,10 +1607,19 @@
         "name": "Тихоновы · Tikhonov",
         "originDe": "Fjodor Iwanowitsch Tichonow; Petrosawodsker Kaufmann; größtes Ladengeschäftsnetz.",
         "originEn": "Fyodor Ivanovich Tikhonov; Petrozavodsk merchant; largest retail network.",
-        "aboutDe": "Fjodor Iwanowitsch Tichonow (1835–1906) führte mit den Brüdern das größte Einzelhandelsnetz Petrosawodsks für Lebensmittel und Industriewaren und besaß einen Wein-Großspeicher sowie ein Holzlager. 1895–1897 war er vom Innenministerium ernannter Stadthaupt; er saß in der Duma und stiftete für Schulen und das Nikolaus-Waisenhaus.",
+        "aboutDe": "Fjodor Iwanowitsch Tichonow (1835–1906) führte mit den Brüdern das größte Einzelhandelsnetz Petrosawodsks für Lebensmittel und Industriewaren und besaß einen Wein-Großspeicher sowie ein Holzlager. 1895–1897 war er vom Innenministerium ernanntes Stadthaupt; er saß in der Duma und stiftete für Schulen und das Nikolaus-Waisenhaus.",
         "aboutEn": "Fyodor Ivanovich Tikhonov (1835–1906) ran with his brothers Petrozavodsk’s largest retail network for food and industrial goods and owned a wholesale wine warehouse and a timber depot. In 1895–1897 he was city head appointed by the Interior Ministry; he sat on the duma and funded schools and the Nicholas orphanage.",
         "source": "https://ru.wikipedia.org/wiki/%D0%A4%D1%91%D0%B4%D0%BE%D1%80_%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%87_%D0%A2%D0%B8%D1%85%D0%BE%D0%BD%D0%BE%D0%B2",
         "sourceLabel": "Wikipedia — Ф. И. Тихонов"
+      },
+      {
+        "name": "Лысановы · Lysanov",
+        "originDe": "Wassili Dmitrijewitsch Lysanow; Petrosawodsker Kaufmann; Brauerei «Olonija».",
+        "originEn": "Vasily Dmitrievich Lysanov; Petrozavodsk merchant; “Olonia” brewery.",
+        "aboutDe": "Wassili Dmitrijewitsch Lysanow (geb. 1857 in Longassy), Getreidegroßhändler und Dampfschiffbesitzer («Tri Swjatitelja»), baute an der Swjatnawolozkaja (heute Lenina) und gründete 1910/11 an der Wladimirskaja-Uferstraße die Brauerei «Olonija»—das erste großstädtische Bierwerk Petrosawodsks. 1910–1913 war er Stadthaupt; er gehörte zu den Gründern der Onega-Dampfschiffsgesellschaft und des Städtischen öffentlichen Banks.",
+        "aboutEn": "Vasily Dmitrievich Lysanov (b. 1857 in Longasy), a wholesale grain trader and steamship owner (“Tri Svyatitelya”), built on Svyatnavolotskaya (today Lenina) and in 1910/11 opened the “Olonia” brewery on Vladimirskaya Embankment—Petrozavodsk’s first large city brewery. In 1910–1913 he was city head; he helped found the Onega Steamship Company and the City Public Bank.",
+        "source": "https://site.kizhi.karelia.ru/library/ryabinin-2007/360.html",
+        "sourceLabel": "Kizhi Museum — Lysanov entrepreneur"
       }
     ],
     "vocab": [
@@ -1622,8 +1640,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "gatchina": {
     "leadDe": "Für Gatchina gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -1759,6 +1777,15 @@
         "aboutEn": "Nikolai Alexandrovich Shilov (1825–1906), a 2nd-guild merchant and hereditary honorary citizen, opened in 1876 the large brickworks on the Izhora near Vaya; his “N.A.Sh.” bricks went into more than half of Gatchina’s buildings of those years, including All Saints Church, the Imperial greenhouses and the Pavlovsky Cathedral. He was churchwarden of the cemetery church; his sons ran a second works at Pegelevo stamped “Z.B.Sh.”.",
         "source": "https://gtn-pravda.ru/2025/08/24/kirpichnaja-istorija-gatchinskoy-zemli-chast-2.html",
         "sourceLabel": "Gatchinskaya Pravda — Shilov brickworks"
+      },
+      {
+        "name": "Варгины · Vargin",
+        "originDe": "Polikarp Prokofjewitsch Wargin; Gatschinaer Kaufmann; erster Gerberg-Traktir.",
+        "originEn": "Polikarp Prokofyevich Vargin; Gatchina merchant; first European-style tavern.",
+        "aboutDe": "Polikarp Prokofjewitsch Wargin (1773–1849), Kaufmann 3. Gilde aus Pawlowsk, eröffnete 1797 an der Großen Prospekt Gatschinas ersten westlich eingerichteten «Gerberg»-Traktir mit Weinkeller, Übernachtung und Billard. Sein Gut am Eck Großer Prospekt / Malogatschinskaja (heute 25-Oktjabrja / Sobornaja) brannte 1838 ab; 1840 stand dort der steinerne klassizistische Wargin-Bau, den er auch als Posthalter und Bauunternehmer nutzte.",
+        "aboutEn": "Polikarp Prokofyevich Vargin (1773–1849), a 3rd-guild merchant from Pavlovsk, opened in 1797 on Gatchina’s Bolshoy Prospect the town’s first Western-style “gerberg” tavern with wine cellar, lodging and billiards. His estate at the corner of Bolshoy Prospect / Malogatchinskaya (today 25 Oktyabrya / Sobornaya) burned in 1838; by 1840 the stone classical Vargin house stood there, which he also used as post-station keeper and building contractor.",
+        "source": "http://gatchina.org/history/article/vargin.htm",
+        "sourceLabel": "Gatchina.org — merchant Polikarp Vargin"
       }
     ],
     "vocab": [
@@ -1779,8 +1806,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "kaliningrad": {
     "leadDe": "Für Kaliningrad gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -1916,6 +1943,15 @@
         "aboutEn": "Johann Conrad Jacobi (1717–1774), from Grünstadt, became a merchant, banker and royal privy councillor of commerce in Königsberg. From 1764 he lived in a palace on Junkerstraße; his house was the centre of the “learned society” around Immanuel Kant, Hippel and Hamann. He ranked among the Pregel city’s most respected notables.",
         "source": "https://de.wikipedia.org/wiki/Johann_Conrad_Jacobi_(Bankier)",
         "sourceLabel": "Wikipedia — Johann Conrad Jacobi (Bankier)"
+      },
+      {
+        "name": "Becker (Stantien & Becker)",
+        "originDe": "Moritz Becker; Bernsteinfirma Stantien & Becker; Sitz Königsberg Klapperwiese.",
+        "originEn": "Moritz Becker; amber firm Stantien & Becker; seat Königsberg Klapperwiese.",
+        "aboutDe": "Moritz Becker (1830–1901) führte mit Wilhelm Stantien ab 1858 den industriellen Bernsteinabbau Ostpreußens und verlegte den Firmensitz zwischen 1870 und 1880 nach Königsberg (Klapperwiese 9a). Mit Geologe Richard Klebs gründete er dort ein Bernsteinmuseum; 1883 zählte das Unternehmen mit rund 2000 Beschäftigten als größtes Industrieunternehmen Ostpreußens, ehe Becker 1899 die Anlagen an den preußischen Staat verkaufte.",
+        "aboutEn": "Moritz Becker (1830–1901) with Wilhelm Stantien from 1858 pioneered industrial amber mining in East Prussia and between 1870 and 1880 moved the firm’s seat to Königsberg (Klapperwiese 9a). With geologist Richard Klebs he founded an amber museum there; by 1883 the company, with about 2,000 employees, ranked as East Prussia’s largest industrial firm before Becker sold the works to the Prussian state in 1899.",
+        "source": "https://de.wikipedia.org/wiki/Stantien_%26_Becker",
+        "sourceLabel": "Wikipedia — Stantien & Becker"
       }
     ],
     "vocab": [
@@ -1936,8 +1972,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "smolensk": {
     "leadDe": "Für Smolensk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -4275,7 +4311,7 @@
       },
       {
         "name": "Березины · Berezin",
-        "originDe": "Semjon Iwanowitsch Beresin; Kurgansk Kaufmann 1. Gilde; Stadtgut Kuibyschewa 59.",
+        "originDe": "Semjon Iwanowitsch Beresin; Kurganer Kaufmann 1. Gilde; Stadtgut Kuibyschewa 59.",
         "originEn": "Semyon Ivanovich Berezin; Kurgan 1st-guild merchant; town estate Kuibysheva 59.",
         "aboutDe": "Semjon Iwanowitsch Beresin, einst leibeigener Bauer aus Wjasniki, handelte ab 1835 in Kurgan und stieg bis 1863 zum Kaufmann 1. Gilde auf; nach dem Stadtbrand 1864 errichtete er das steinerne Stadtgut an der heutigen Kuibyschewa 59. Adoptivsohn Fjodor erbte Talgschmelze, Mühlen und Läden und handelte mit Tee, Zucker, Fettwaren und Mehl; aus dem Vermächtnis der Witwe entstand 1911 die Beresin-Gewerbeschule.",
         "aboutEn": "Semyon Ivanovich Berezin, once a serf from Vyazniki, traded in Kurgan from 1835 and by 1863 rose to 1st-guild merchant; after the 1864 city fire he built the stone town estate at today’s Kuibysheva 59. Adoptive son Fyodor inherited the tallow works, mills and shops and traded tea, sugar, fat goods and flour; from the widow’s bequest came the Berezin craft school in 1911.",
@@ -8383,6 +8419,15 @@
         "aboutEn": "Alexander Ivanovich Tolmachev, a 1st-guild merchant, owned the large town estate at the corner of Kommunalnaya/Nosovskaya with dwellings, shops and stores and a private power station that also supplied neighbouring houses. Brothers Alexander and Stepan Fyodorovich ran a confectionery, bakery and shop at Kommunalnaya 13; another Tolmachev house at Sovetskaya 120 briefly held the State Bank branch.",
         "source": "https://tambovgid.ru/mesta/usadba-tolmachevykh/",
         "sourceLabel": "TambovGid — Tolmachev estate"
+      },
+      {
+        "name": "Шоршоровы · Shorshorov",
+        "originDe": "Minas Lukjanowitsch Schorschorow; Tambower Kaufmann 1. Gilde; Handelshaus und Kaufhaus 1900.",
+        "originEn": "Minas Lukyanovich Shorshorov; Tambov 1st-guild merchant; trading house and 1900 commercial block.",
+        "aboutDe": "Minas Lukjanowitsch Schorschorow († 1918), Kaufmann 1. Gilde aus armenischer Familie, führte das Handelshaus «Schorschorow und Söhne» mit Manufakturwaren und baute um 1900 an der Kommunalnaja / Karl-Marx den großen Schorschorow-Komplex: Pelz- und Konfektionsladen, Hotel «Jewropeiskaja» und Filiale der Wolga-Kama-Bank. Er war Duma-Mitglied und stiftete Uniformen und Bücher für arme Schüler der Tolmatschow-Schule.",
+        "aboutEn": "Minas Lukyanovich Shorshorov (d. 1918), a 1st-guild merchant from an Armenian family, ran the trading house “Shorshorov and Sons” in manufactory goods and around 1900 built the large Shorshorov block at Kommunalnaya / Karl Marx: fur and ready-made clothing shop, Hotel “Evropeiskaya” and a Volga-Kama Bank branch. He sat on the duma and supplied uniforms and books for poor pupils of the Tolmachev school.",
+        "source": "https://tambweb.ru/%D0%A8%D0%9E%D0%A0%D0%A8%D0%9E%CC%81%D0%A0%D0%9E%D0%92_%D0%9C%D0%B8%D0%BD%D0%B0%D1%81_%D0%9B%D1%83%D0%BA%D1%8C%D1%8F%D0%BD%D0%BE%D0%B2%D0%B8%D1%87",
+        "sourceLabel": "Tambov encyclopedia — M. L. Shorshorov"
       }
     ],
     "vocab": [
@@ -8403,8 +8448,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "tomsk": {
     "leadDe": "Für Tomsk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -12008,6 +12053,15 @@
         "aboutEn": "Prince Vasily Mikhailovich Dolgorukov-Krymsky (1722–1782) received Znamenskoe-Gubailovo in 1743 through marriage to Anastasia Volynskaya; under the Dolgorukovs the classical ensemble rose—manor, park, and the \"Black Sea\" pond. The estate stayed in the family into the 1830s and now sits in central Krasnogorsk.",
         "source": "https://usadbagubailovo.ru/about",
         "sourceLabel": "Znamenskoe-Gubailovo estate — about"
+      },
+      {
+        "name": "Миттельштедты · Mittelstedt",
+        "originDe": "K. I. Mittelstedt; Baniki-Färberei; Direktor der Moskauer Färberei-Genossenschaft.",
+        "originEn": "K. I. Mittelstedt; Banki dye works; director of the Moscow dye partnership.",
+        "aboutDe": "Der Meister K. I. Mittelstedt leitete ab den 1850er Jahren die Färberei der Poljakows in Baniki (heutiges Krasnogorsk) und mietete sie 1861; 1872 kaufte er die Anlage für 20 000 Rubel, baute sie aus und beschäftigte zeitweise bis 450 Arbeiter. Später ging er in die Towarischtschestwo der Moskauer Färberei ein und blieb Direktor der Baniki-Fabrik—neben den Poljakow-Webereien der zweite große Industriebetrieb des Fabrikdorfes.",
+        "aboutEn": "Master K. I. Mittelstedt ran the Polyakovs’ dye works at Banki (today’s Krasnogorsk) from the 1850s and leased it from 1861; in 1872 he bought the plant for 20,000 rubles, expanded it and at times employed up to 450 workers. He later joined the Moscow Dye Works partnership and stayed director of the Banki factory—beside the Polyakov weaving mills the factory settlement’s second major industrial plant.",
+        "source": "https://www.krasnogorsk.info/hyst_banki.html",
+        "sourceLabel": "Krasnogorsk.info — Banki history (Mittelstedt)"
       }
     ],
     "vocab": [
@@ -12028,8 +12082,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "moscow": {
     "leadDe": "Für Moscow gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -12616,6 +12670,15 @@
         "aboutEn": "Ivan Fyodorovich Petrov (1850–1933) began in 1867 by reselling gun parts from the Izhevsk works and built his own arms factory on the Zarechnaya side at Pyataya Street; around 1900 up to 230 people worked there and turned out 450–500 guns a month. With son Vasily he ran shops in Izhevsk and many Siberian and Central Asian cities; the family funded Izhevsk churches, the city’s first maternity home and an ambulance carriage.",
         "source": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B2,_%D0%98%D0%B2%D0%B0%D0%BD_%D0%A4%D1%91%D0%B4%D0%BE%D1%80%D0%BE%D0%B2%D0%B8%D1%87_(%D0%BE%D1%80%D1%83%D0%B6%D0%B5%D0%B9%D0%BD%D0%B8%D0%BA)",
         "sourceLabel": "Wikipedia — И. Ф. Петров (оружейник)"
+      },
+      {
+        "name": "Евдокимовы · Evdokimov",
+        "originDe": "Adrian Nikandrowitsch Jewdokimow; Ischewsker Waffenfabrikant; Jagdwaffenfabrik an der Basarnaja.",
+        "originEn": "Adrian Nikandrovich Evdokimov; Izhevsk gunmaker; hunting-arms factory on Bazarnaya.",
+        "aboutDe": "Adrian Nikandrowitsch Jewdokimow (geb. 1845), Sohn des Waffenmeisters Nikandr Petrowitsch, gründete 1867 in der Nagornaja-Seite am Eck Basarnaja / Otschinnikow-Gasse (heute Gorki / Lichwinzew) eine private Jagdwaffenfabrik; zeitweise arbeiteten über hundert Leute und lieferten bis 9300 Gewehre im Monat. Auf dem Werksgelände stand Ischewsks erste Elektrozentrale; die Fabrikgebäude stehen noch und stehen unter Denkmalschutz.",
+        "aboutEn": "Adrian Nikandrovich Evdokimov (b. 1845), son of gunsmith Nikandr Petrovich, founded in 1867 on the Nagornaya side at the corner of Bazarnaya / Ochinnikov Lane (today Gorkogo / Likhvintseva) a private hunting-arms factory; at peak more than a hundred people worked there and turned out up to 9,300 guns a month. The site held Izhevsk’s first electric power station; the factory buildings still stand and are heritage-listed.",
+        "source": "https://izhlife.ru/histories/bogach-novator-i-metsenat-istoriya-izhevskogo-oruzheynogo-fabrikanta-adriana-evdokimova.html",
+        "sourceLabel": "IzhLife — Evdokimov gun factory"
       }
     ],
     "vocab": [
@@ -12636,8 +12699,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "syktyvkar": {
     "leadDe": "Für Syktyvkar gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
