@@ -8217,6 +8217,15 @@
         "aboutEn": "Sergey Isaevich Shalaev worked in Elista’s local self-government from 1983 and for many years was the city’s chief architect. Under his leadership the first stage of Elista’s general plan was drawn up; he designed, among other works, the buildings of the Kalmykia Treasury, the republic’s Supreme Court, the Social Insurance Fund and the “Uralan” entertainment centre. He chaired the regional Union of Architects of Russia and was remembered by the city as a defining figure of its built form.",
         "source": "https://www.elista-gs.ru/novosti/shalaev-sergey-isaevich/",
         "sourceLabel": "Элистинское городское собрание — некролог Шалаев Сергей Исаевич (10.06.2026); «Строитель – созидатель мира» (elista-gs.ru, 10.08.2023)"
+      },
+      {
+        "name": "Жилины · Zhilin",
+        "originDe": "Nikolai Fjodorowitsch Schilin (* um 1939); Verdienter Bauingenieur Russlands; Ehrenbürger der Republik Kalmükien; prägender Bauleiter von Objekten in Elista.",
+        "originEn": "Nikolai Fyodorovich Zhilin (b. c. 1939); Honoured Builder of Russia; honorary citizen of the Republic of Kalmykia; long-serving builder of major Elista projects.",
+        "aboutDe": "Nikolai Fjodorowitsch Schilin stand laut der Stadtverwaltung an den Anfängen des heutigen Elista: unter seiner Mitwirkung entstanden Wohnhäuser in City-Chess, Schulen und Kindergärten sowie die Rekonstruktion des Stadions „Uralan“. Er arbeitete am Zentralen Churul „Goldene Wohnstatt Buddhas Schakjamuni“, an der Oirat-Arena und am Beratungs- und Diagnostiktrakt der Republikkrankenhaus; früher brachte er eine Isolierlinie für Wasserleitungsrohre für Elista und die Dörfer in Betrieb und war 1986 bei „Kalmstroi“ am Großtafelbau beteiligt.",
+        "aboutEn": "Nikolai Fyodorovich Zhilin, in the city leadership’s words, stood at the origins of modern Elista: with his direct involvement rose the houses at City-Chess, schools and kindergartens, and the reconstruction of the “Uralan” stadium. He worked on the Central khurul “Golden Abode of Buddha Shakyamuni”, the Oirat Arena and the consultative-diagnostic wing of the republican hospital; earlier he brought into service a pipe-insulation line for Elista’s and the villages’ water supply and in 1986, at Kalmstroi, helped master large-panel housing.",
+        "source": "https://www.elista-gs.ru/novosti/obmen-opytom-so-starshim-pokoleniem/",
+        "sourceLabel": "Элистинское городское собрание — Обмен опытом со старшим поколением (23.12.2024); «Строитель – созидатель мира» (elista-gs.ru, 10.08.2023)"
       }
     ],
         "vocab": [
@@ -8237,8 +8246,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
-    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
+    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "petropavlovsk-kamchatsky": {
     "leadDe": "Für Petropavlovsk Kamchatsky gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -13054,6 +13063,15 @@
         "aboutEn": "Alexander Ivanovich Goev led the Krasnogorsk Mechanical Plant, the city’s largest industrial enterprise, from 1986 to 2006 and was its general director from 1993. Under his leadership the plant put new night-vision devices, laser microanalysers and, in 1990, the “Shkval” survey-and-sighting systems for helicopters and aircraft into production; in 1988 the “Okno” optoelectronic space-surveillance complex was assembled and in 1999 placed on combat duty. In 2004 the plant received Federal Research and Production Centre status; Goev held a doctorate in technical sciences and in 2004 was named an honorary citizen of Krasnogorsk District.",
         "source": "https://ru.wikipedia.org/wiki/%D0%93%D0%BE%D0%B5%D0%B2,_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80_%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%87",
         "sourceLabel": "Wikipedia — Гоев, Александр Иванович; ruspanteon.ru / KMZ (Zenit) press notes"
+      },
+      {
+        "name": "Попковичи · Popkovich",
+        "originDe": "Roman Semjonowitsch Popkowitsch (1937–2019); erster Stadtoberhaupt von Krasnogorsk; Vorsitzender des Stadtsowjets ab 1990; Leiter der Bezirksverwaltung Krasnogorsk 1991–1995; Ehrenbürger von Krasnogorsk (1996); Träger des Titels „Ehrenbaumeister Russlands“.",
+        "originEn": "Roman Semyonovich Popkovich (1937–2019); first head of Krasnogorsk; chair of the city soviet from 1990; head of Krasnogorsk district administration 1991–1995; honorary citizen of Krasnogorsk (1996); Honorary Builder of Russia.",
+        "aboutDe": "Roman Semjonowitsch Popkowitsch, geboren am 26. Januar 1937, Blockadeüberlebender Leningrads und Generalmajor a. D., diente ab 1985 als Militäringenieur in Krasnogorsk und war 1986 an der Liquidation der Tschernobyl-Katastrophe beteiligt. 1990 wurde er Vorsitzender des Krasnogorsker Stadtsowjets, 1991 bis 1995 Leiter der Bezirksverwaltung — das erste Stadtoberhaupt des Ortes in der Übergangszeit. Kollegen würdigten ihn dafür, den Bezirk in den 1990er Jahren stabil gehalten und vorangebracht zu haben; am 22. Januar 1996 wurde er Ehrenbürger von Krasnogorsk.",
+        "aboutEn": "Roman Semyonovich Popkovich, born 26 January 1937, a Leningrad blockade survivor and major-general of the reserve, served in Krasnogorsk as a military engineer from 1985 and in 1986 took part in the Chernobyl clean-up. In 1990 he became chair of the Krasnogorsk city soviet, and from 1991 to 1995 he headed the district administration — the municipality’s first head in the transition years. Colleagues credit him with holding the district steady and moving it forward through the 1990s; on 22 January 1996 he was named an honorary citizen of Krasnogorsk.",
+        "source": "https://krasnogorsk-adm.ru/news/krasnogorsk-prostilsya-s-romanom-popkovichem.html",
+        "sourceLabel": "Администрация г.о. Красногорск — некролог Романа Попковича (15.07.2019); ru.wikipedia Попкович, Роман Семёнович"
       }
     ],
     "vocab": [
@@ -13074,8 +13092,6 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "moscow": {
     "leadDe": "Für Moscow gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
