@@ -881,8 +881,7 @@
         "aboutEn": "Boris Grigoryevich Oganov was a Vladikavkaz merchant; his town mansion is protected as the “Mansion of merchant B. G. Oganov”. The trading firm “Kirakozov and Oganov” (from 1878) shows the scale of the business.",
         "source": "https://www.culture.ru/institutes/11745/osobnyak-kupca-b-g-oganova",
         "sourceLabel": "https://www.culture.ru/institutes/11745/osobnyak-kupca-b-g-oganova"
-      }
-    ,
+      },
       {
         "name": "Ходяковы · Khodyakov",
         "originDe": "Jakow Ossipowitsch Chodjakow; Kaufmann 1. Gilde; Dampfmühlen in Wladikawkas.",
@@ -891,8 +890,7 @@
         "aboutEn": "Yakov Osipovich Khodyakov (1848–?), a 1st-guild merchant from Alekseevka near Taganrog, built from 1880 a network of steam roller mills in Rostov, Vladikavkaz and Armavir; by 1913 they milled about 192 tonnes of grain a day. In Vladikavkaz his son Ilya Yakovlevich Khodyakov lived permanently, sat three terms on the city duma and was treasurer of the racing society; he ran the local mill.",
         "source": "https://ru.wikipedia.org/wiki/%D0%A5%D0%BE%D0%B4%D1%8F%D0%BA%D0%BE%D0%B2,_%D0%AF%D0%BA%D0%BE%D0%B2_%D0%9E%D1%81%D0%B8%D0%BF%D0%BE%D0%B2%D0%B8%D1%87",
         "sourceLabel": "Wikipedia — Ya. O. Khodyakov"
-      }
-    ,
+      },
       {
         "name": "Прохаско · Prokhasko",
         "originDe": "Franz, Karl und Slawa Prochasko; Böhmen/Tschechien; Wladikawkaser Brauerei 1876.",
@@ -901,8 +899,7 @@
         "aboutEn": "Brothers Franz, Karl and Slava Prokhasko from Bohemia built in 1876 on Mikhailovskaya in Vladikavkaz a brewery on local barley and hops, brewing Bavarian, Pilsen and Ossetian beers among others. With Mozdok barley Karl opened a second plant in Mozdok; Franz later built a third brewery in Georgievsk—Prokhasko beers were counted the city’s most sought-after.",
         "source": "https://osetia.kvaisa.ru/1-rubriki/10-istoriya-i-sovremennost/pervye-promyshlennye-predpriyatiya-vladikavkaza/",
         "sourceLabel": "Osetia Kvaysa — first Vladikavkaz industries (Prokhasko)"
-      }
-    ,
+      },
       {
         "name": "Крейчи · Krejci",
         "originDe": "Anton Filippowitsch Krejtschi; Möbelfabrik an der Markowa 42.",
@@ -911,8 +908,7 @@
         "aboutEn": "Anton Filippovich Krejci opened a furniture workshop in 1882 at the Moskovskaya/Maryinskaya corner and in the last decade of the nineteenth century built on Vokzalny Prospekt (today Markova 42) a steam furniture factory with boiler, planers and lathes. Yearly turnover about 20,000 rubles; in 1914 twenty-seven workers made carved furniture, parquet, doors and window frames for Vladikavkaz house-building—pieces also shown at the Kharkov fair.",
         "source": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D0%B1%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D1%84%D0%B0%D0%B1%D1%80%D0%B8%D0%BA%D0%B0_%D0%90._%D0%A4._%D0%9A%D1%80%D0%B5%D0%B9%D1%87%D0%B8",
         "sourceLabel": "Wikipedia — Furniture factory of A. F. Krejci"
-      }
-    ,
+      },
       {
         "name": "Штейнгель · Steinheil",
         "originDe": "Baron Leonard Wassiljewitsch Schteingel mit Wladimir Iossifowitsch Grosmani; Ziegel-/Dachziegelwerk Wladikawkas 1880.",
@@ -1370,8 +1366,7 @@
         "aboutDe": "Der Astrachaner Kaufmann 1. Gilde Konstantin Petrowitsch Worobjow eröffnete 1892 mehrere Fischereien nördlich von Petrowsk (heute Machatschkala) und baute in Petrowsk-Kawkasski Kühlhaus, Böttcherei und eine künstliche Fischgefrieranlage – die erste industrielle Kälteanwendung im Kaukasus. Mit den Brüdern Iwan und Wassili hatte er die Firma Brüder Worobjow für kaspische Fischerei und Handel gegründet; die Port-Petrowsker Anlagen belieferten südliche russische Städte und prägten die Fischerei-Uferzone der Stadt.",
         "source": "http://historybiz.ru/vorobev-konstantin-petrovich.html",
         "sourceLabel": "History of Russian Entrepreneurship — K. P. Vorobyov"
-      }
-    ,
+      },
       {
         "name": "Вейнеры · Weiner",
         "originDe": "Erben Pjotr Petrowitsch Weiners; Astrachan; Dagestaner Brauerei Port-Petrowsk.",
@@ -2167,8 +2162,7 @@
         "aboutDe": "Kaufmann Grigori Pawlow ließ in Smolensk das Pawlow-Haus (1889, Architekt Michail Meischner) auf einem früher von der Kaufmannsfrau Jelisaweta Pawlowa gekauften Grundstück mit Blick auf die Uspenski-Kathedrale errichten; er wohnte dort mit der Familie und führte im Erdgeschoss einen Modewarenladen. Ihm gehörten mehrere Mietshäuser in der Stadt, deren untere Stockwerke als Läden vermietet wurden; 1903 wurde ein drittes Geschoss aufgesetzt. Das Gebäude ist heutiger Dom Knigi an Bolschaja Sowetskaja und Koslowa.",
         "source": "https://www.smoladmin.ru/o-smolenske/turizm/dostoprimechatelnosti/arhitektura/dom-knigi-byvshij-dom-kupca-pavlova/",
         "sourceLabel": "Smolensk city admin — Dom Knigi (Pavlov house)"
-      }
-    ,
+      },
       {
         "name": "Будниковы · Budnikov",
         "originDe": "Pjotr Andrejewitsch Budnikow; Kaufmann 2. Gilde; Smolensker Kachelwerk 1877.",
@@ -2177,8 +2171,7 @@
         "aboutEn": "Pyotr Andreevich Budnikov, a 2nd-guild merchant, founded in 1877 in Smolensk (Tyuremny Lane, today 12 Let Oktyabrya) a tile and ceramics works for facing and firebrick, stoves, fireplaces, tiles and majolica. In 1896 he had a three-storey Art Nouveau house built on Kadetskaya with polychrome tiles and the Smolensk coat of arms in majolica and gave it over to the officers' club.",
         "source": "https://journal.smolensk-i.ru/103/09/",
         "sourceLabel": "O chyom govorit Smolensk — Budnikov tile works / officers' house"
-      }
-    ,
+      },
       {
         "name": "Игнатьевы · Ignatiev",
         "originDe": "Taras Jefimowitsch Ignatjew; Smolensker Kaufmann; zwei Ziegelwerke in der Stadt.",
@@ -3191,8 +3184,7 @@
         "aboutEn": "Mitrofan Kurbatov was a Verkhneudinsk merchant, thrice city head and hereditary honorary citizen; in 1817 he funded a pontoon bridge over the Uda and later a Selenga dam (gold medal). His Bolshaya Street house was a cultural hub, including for Decembrists.",
         "source": "https://arigus.tv/news/city/76828-gorod-i-lyudi-istoriya-kupechestva-v-verkhneudinske/",
         "sourceLabel": "https://arigus.tv/news/city/76828-gorod-i-lyudi-istoriya-kupechestva-v-verkhneudinske/"
-      }
-    ,
+      },
       {
         "name": "Голдобины · Goldobin",
         "originDe": "Iwan Flegontowitsch Goldobin; Kaufmann 1. Gilde; Wodka, Glas und Mehl in Werchneudinsk.",
@@ -3201,8 +3193,7 @@
         "aboutEn": "Ivan Flegontovich Goldobin (c. 1830–1892), 1st-guild merchant and hereditary honorary citizen, built distilling, glass and milling in Verkhneudinsk district to about 1.3 million rubles; the Nikolaevsky vodka works in 1868 and the Ganzurino glassworks in 1888. In 1879 he bought the town house on Bolshaya (today Lenin 26, Ulan-Ude city history museum) and put a vodka plant on the estate; in 1891 the house hosted the heir Nicholas.",
         "source": "https://ru.wikipedia.org/wiki/%D0%93%D0%BE%D0%BB%D0%B4%D0%BE%D0%B1%D0%B8%D0%BD,_%D0%98%D0%B2%D0%B0%D0%BD_%D0%A4%D0%BB%D0%B5%D0%B3%D0%BE%D0%BD%D1%82%D0%BE%D0%B2%D0%B8%D1%87",
         "sourceLabel": "Wikipedia — I. F. Goldobin"
-      }
-    ,
+      },
       {
         "name": "Кобылкины · Kobylkin",
         "originDe": "Alexander Kusmitsch Kobylkin; Kaufmann 1. Gilde; Glas- und Weinbrennerei auf der Batarejka.",
@@ -3211,6 +3202,24 @@
         "aboutEn": "Alexander Kuzmich Kobylkin (b. 1859), from Nerchinsk meshchane and once a master under Goldobin, became a Verkhneudinsk 1st-guild merchant and around 1900 opened on Batareyka the glassworks plus a distillery and brewery—city historians date the birth of urban industry from this. In 1906 he added his own printing house; he recruited glassblowers from across Siberia and built workers’ housing.",
         "source": "https://www.uumuseum.ru/journey_to_vu/detail.php?ID=861",
         "sourceLabel": "Ulan-Ude City History Museum — Kobylkin industry"
+      },
+      {
+        "name": "Коробейниковы · Korobeynikov",
+        "originDe": "A. A. Korobejnikow; Dampfbrauerei in Werchneudinsk 1902.",
+        "originEn": "A. A. Korobeynikov; steam brewery in Verkhneudinsk 1902.",
+        "aboutDe": "A. A. Korobejnikow gründete 1902 in Werchneudinsk eine Dampfbrauerei mit Dampfantrieb, 22–26 Arbeitern und einer Jahresleistung von etwa 70 000 Wedro Bier. Damit zählt das Korobejnikow-Werk zu den namentlich belegten großgewerblichen Betrieben der Stadt um die Jahrhundertwende.",
+        "aboutEn": "A. A. Korobeynikov founded in 1902 in Verkhneudinsk a steam-powered brewery with 22–26 workers and an annual output of about 70,000 vedro of beer. That places the Korobeynikov works among the city’s named large-scale industrial plants around the turn of the century.",
+        "source": "https://v-udinsk.livejournal.com/21491.html",
+        "sourceLabel": "v_udinsk — merchants K- (Korobeynikov brewery; Sib. merchants encyclopedia)"
+      },
+      {
+        "name": "Клейманы · Kleiman",
+        "originDe": "Brüder Kleiman; Sägemühlen und Mehlwerke in Transbaikalien und Werchneudinsk.",
+        "originEn": "Kleiman brothers; sawmills and flour works in Transbaikalia and Verkhneudinsk.",
+        "aboutDe": "Die Brüder Kleiman gründeten 1902 an der Station Onchoi ein Sägewerk (50–100 Arbeiter, 24 PS Dampf) und 1904 in Werchneudinsk ein kombiniertes Säge- und Mehlwerk mit etwa 200 000 Pud Mehl im Jahr und 50 Arbeitern. Später kam in der Stadt ein weiteres Säge-Mehl-Werk mit ebenfalls etwa 50 Arbeitern hinzu.",
+        "aboutEn": "The Kleiman brothers founded in 1902 at Onokhoy station a sawmill (50–100 workers, 24 hp steam) and in 1904 in Verkhneudinsk a combined saw-and-flour works with about 200,000 pud of flour a year and 50 workers. Later they added another saw-flour plant in the city, also with about 50 workers.",
+        "source": "https://v-udinsk.livejournal.com/21491.html",
+        "sourceLabel": "v_udinsk — merchants K- (Kleiman mills; Sib. merchants encyclopedia)"
       }
     ],
     "vocab": [
@@ -3230,9 +3239,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "kyzyl": {
     "leadDe": "Für Kyzyl gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -3629,8 +3636,7 @@
         "aboutEn": "The trading house “I. Ya. Churin & Co.” ran documented department stores in Blagoveshchensk, including the universal store at Bolshaya Khmelnitskogo 1 and a second heritage-listed shop. Competition with Kunst & Albers shaped Amur retail; the Churin stores were among the city’s largest pre-revolutionary trading premises.",
         "source": "https://nasledieamur.ru/objects/64-2---magazin-td--i-ja--churin-i-ko-",
         "sourceLabel": "ЦСН Амурской области — магазин Чурина"
-      }
-    ,
+      },
       {
         "name": "Косицыны · Kositsyn",
         "originDe": "Brüder Kossizyn; Mukomolnoe Towarischtschestwo; Dampfmühle in Blagoweschtschensk 1908.",
@@ -3639,8 +3645,7 @@
         "aboutEn": "On 13 February (31 January O.S.) 1908 the “Flour-milling Partnership of the Kositsyn Brothers” was founded in Blagoveshchensk. Its mill ground 1,700 pud of grain a day—about 28 tonnes—placing the brothers among the Amur capital’s large industrial millers at the start of the local milling boom.",
         "source": "http://www.amurarhiv.ru/events/significant-dates/13-02-31-01-1908-g-v-blagoveshchenske-osnovano-mukomolnoe-tovarishchestvo-bratev-kositsinykh-s-melni/",
         "sourceLabel": "Amur Oblast State Archive — Kositsyn milling partnership 1908"
-      }
-    ,
+      },
       {
         "name": "Кувшиновы · Kuvshinov",
         "originDe": "Fjodor Kusmitsch Kuwschinow; Molokaner; Handelshaus und größte Dampfmühle Blagoweschtschensks.",
@@ -3649,6 +3654,15 @@
         "aboutEn": "Fyodor Kuzmich Kuvshinov founded on 15 September 1905 the trading house “F. K. Kuvshinov with Sons” (Irkutskaya 14) and started the city’s largest steam mill—250 hp Compound engines, 2,500 pud of fine flour (krupchatka) and 8,000 pud of ordinary flour a day, warehouses for 500,000 pud; the works were noted at the Nizhny Novgorod fair. Sons (including Andrei as managing partner) also ran steamers and shops; the mill building at today’s Gorkogo 15 still stands.",
         "source": "https://asn24.ru/news/culture/139613/",
         "sourceLabel": "ASN24 — Kuvshinov trading house / steam mill 1905"
+      },
+      {
+        "name": "Алексеевы · Alekseev",
+        "originDe": "Wassili Alexejewitsch und Iwan Wassiljewitsch Alexejew; Molokanen; Handelshaus und größte Amur-Dampfmühlen.",
+        "originEn": "Vasily Alexeevich and Ivan Vasilyevich Alekseev; Molokans; trading house and Amur’s largest steam mills.",
+        "aboutDe": "Wassili Alexejewitsch Alexejew, Molokaner und ab 1897 Kaufmann 2. Gilde, setzte 1893 eine Dampfwalzenmühle nach Erlanger-System an der Seja in Blagoweschtschensk in Gang (Jahresumsatz etwa 170 000 Rubel, Medaille Nischni Nowgorod 1896). 1899 gründete er das Handelshaus „W. A. Alexejew mit Söhnen“ (Leiter Sohn Iwan); 1902 folgte die große Steinmühle (rund 7000 Pud täglich, Anlagen etwa 1 Mio. Rubel) — das größte Mühlenunternehmen der Amur-Oblast.",
+        "aboutEn": "Vasily Alexeevich Alekseev, a Molokan and from 1897 a 2nd-guild merchant, started in 1893 an Erlanger-system steam roller mill on the Zeya in Blagoveshchensk (yearly turnover about 170,000 rubles, medal at Nizhny Novgorod 1896). In 1899 he founded the trading house “V. A. Alekseev with Sons” (son Ivan as manager); in 1902 came the large stone mill (about 7,000 pud a day, plant about 1 million rubles) — the Amur oblast’s largest milling firm.",
+        "source": "https://xn--80afg3aiou.xn--p1ai/sources/cultural/relig/relig-x=025$09.php",
+        "sourceLabel": "Amur Seasons — Molokan Alekseev family mills"
       }
     ],
     "vocab": [
@@ -3669,8 +3683,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "birobidzhan": {
     "leadDe": "Für Birobidzhan gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -4463,8 +4477,7 @@
         "aboutEn": "The Kropanins held from 1845 the town estate at today’s Sovetskaya 142; Dmitry Petrovich late in the nineteenth century replaced the wooden house with a stone two-storey dwelling-and-shop and traded ironmongery and hardware on the bazaar square. In 1888–1891 he was a duma member and acting city head; son Matvey continued the hardware trade.",
         "source": "https://kurgan.pro/okn/n061/",
         "sourceLabel": "Kurgan.pro — Kropanin house, Sovetskaya 142"
-      }
-    ,
+      },
       {
         "name": "Балакшины · Balakshin",
         "originDe": "Alexander Nikolajewitsch Balakschin; Jalutorowsk; Kurganer Stärkefabrik und Butter-Genossenschaft.",
@@ -5994,8 +6007,7 @@
         "aboutEn": "Efraim Simonovich Kefeli opened a canning factory in Simferopol in 1898; Iosif-Shelomo Moiseyevich Kefeli rose from meshchanin to merchant and lived in his own house at Fontannaya 18. The Kefelis rank among the documented Karaite business houses of the guberniya capital.",
         "source": "https://journal.tversu.ru/index.php/history/article/download/1312/941/1894",
         "sourceLabel": "Тверской университет — промышленность Симферополя"
-      }
-    ,
+      },
       {
         "name": "Христофоровы · Khristoforov",
         "originDe": "Georgi Nikolajewitsch Christoforow; Kaufmann 1. Gilde; Tunnel-Weinkellerei Simferopol 1853.",
@@ -6004,8 +6016,7 @@
         "aboutEn": "Georgy Nikolaevich Khristoforov (1833–1902), a 1st-guild merchant, bought the military powder cellars on Salgirnaya in Simferopol in 1853 and turned them into one of Crimea's first tunnel wineries. The Partnership of G. N. Khristoforov became the leading Crimean wine trading firm; charter confirmed by the emperor in 1898, by about 1904 with 500,000 gold rubles capital and shops in Moscow, Kiev, Kharkov and Odessa.",
         "source": "https://ru.wikipedia.org/wiki/%D0%A2%D0%BE%D0%B2%D0%B0%D1%80%D0%B8%D1%89%D0%B5%D1%81%D1%82%D0%B2%D0%BE_%D0%93._%D0%9D._%D0%A5%D1%80%D0%B8%D1%81%D1%82%D0%BE%D1%84%D0%BE%D1%80%D0%BE%D0%B2%D0%B0_%D0%B8_%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F",
         "sourceLabel": "Wikipedia — Partnership of G. N. Khristoforov"
-      }
-    ,
+      },
       {
         "name": "Абрикосовы · Abrikosov",
         "originDe": "Towarischtschestwo A. I. Abrikosow; Moskauer Konditorei; Obstfabrik in Simferopol.",
@@ -6014,8 +6025,7 @@
         "aboutEn": "The Partnership of A. I. Abrikosov ran in Simferopol a fruit and preserves factory with about 146,000 rubles yearly turnover—glazed fruit, jams, compotes, tomato and syrup. By the early 1890s that 146,000-ruble turnover outranked S. Granat’s steam mill (120,000 rubles) and the Tauride diocesan candle works among Simferopol’s named large plants.",
         "source": "https://journal.tversu.ru/index.php/history/article/view/1312",
         "sourceLabel": "Martsinovsky — Simferopol factory industry (Abrikosov fruit works)"
-      }
-    ,
+      },
       {
         "name": "Ашкинази · Ashkinazi",
         "originDe": "A. Aschkinasi mit D. Goflin; Tabakfabrik in Simferopol.",
@@ -6024,6 +6034,15 @@
         "aboutEn": "The tobacco factory of A. Ashkinazi and D. Goflin in Simferopol ranked among the city’s largest plants around 1890 and made leaf tobacco and papyrosy for about 62,550 rubles a year. Together with the Abrikosov fruit works and Granat’s steam mill it was one of the named lead plants of the city’s industry.",
         "source": "https://journal.tversu.ru/index.php/history/article/view/1312",
         "sourceLabel": "Martsinovsky — Simferopol factory industry (Ashkinazi–Goflin tobacco)"
+      },
+      {
+        "name": "Гейсы · Geis",
+        "originDe": "Julius Fjodorowitsch und Julius Juljewitsch Geis; Towarischtschestwo „Einem“; Simferopoler Konditorei/Konservenfabrik.",
+        "originEn": "Julius Fyodorovich and Julius Yulyevich Geis; “Einem” partnership; Simferopol confectionery/preserves works.",
+        "aboutDe": "Der Moskauer Kaufmann 1. Gilde Julius Fjodorowitsch Geis und der württembergische Untertan Julius Juljewitsch Geis reichten im Juni 1885 den Statutentwurf für das Towarischtschestwo der Dampffabrik für Schokolade, Konfekt und Teegebäck „Einem“ ein; die Simferopoler Fabrik bestand seit 1880 (ab 1884 im eigenen Gebäude) und sollte glasierte Früchte, Konserven und Kompotte liefern. Mitte der 1880er Jahre arbeiteten dort 6 Meister und 10–100 Arbeiter bei etwa 50 000 Rubel Jahresumsatz; die gesamte Ware ging nach Moskau.",
+        "aboutEn": "Moscow 1st-guild merchant Julius Fyodorovich Geis and Württemberg subject Julius Yulyevich Geis submitted in June 1885 the draft charter for the Partnership of the steam factory of chocolate, sweets and tea biscuits “Einem”; the Simferopol plant had run since 1880 (from 1884 in its own building) and was to make glazed fruit, preserves and compotes. By the mid-1880s six masters and 10–100 workers turned over about 50,000 rubles a year; all output went to Moscow.",
+        "source": "https://journal.tversu.ru/index.php/history/article/view/1312",
+        "sourceLabel": "Martsinovsky — Simferopol factory industry (Einem / Geis)"
       }
     ],
     "vocab": [
@@ -6043,9 +6062,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "magadan": {
     "leadDe": "Für Magadan gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -12565,8 +12582,7 @@
         "aboutDe": "Die Korepows waren eine Kaufmannsdynastie von Zarewokokschaisk (heute Joschkar-Ola): Alexei Abramowitsch war 1844–1845 Stadthaupt, sein Sohn Grigori Alexejewitsch, Kaufmann 2. Gilde, 1875–1878. Im Jahr 1907 übergab Matrjona Iwanowna Korepowa den Handel den Söhnen als Handelshaus der Brüder Korepow; sie übernahmen Bauaufträge für Stadtkrankenhaus und Handwerksschule, und Nikolai Grigorjewitsch war später Stadtstarost und Stadthaupt.",
         "source": "https://i-ola-museum.ru/clauses/issledovaniya/publikatsii-i-stati/dinastiya-korepovykh/",
         "sourceLabel": "Yoshkar-Ola city museum — Korepov dynasty"
-      }
-    ,
+      },
       {
         "name": "Булыгины · Bulygin",
         "originDe": "Wassili Fjodorowitsch Bulygin; Kaufmann 1. Gilde Kasan; Nikolajewski-Brennerei in Zarewokokschajsk.",
@@ -12714,8 +12730,7 @@
         "aboutDe": "Tichon Filippowitsch Bulytschow (1847–1926), Wjatkaer Kaufmann 1. Gilde und Erb-Ehrenbürger, baute eine Flotte von sieben Dampfern auf und führte als Direktionsgeschäftsführer der Wjatka-Wolga-Dampfschiffahrt (Statut 1901) eine Firma mit etwa drei Millionen Rubel Kapital. In Wjatka besaß er eine Flachs-Spinnerei und Weberei mit Lieferungen nach Moskau, handelte mit Getreide und Petroleum und wohnte im gotischen Charuschin-Palais an der Leninstraße; in seiner Kontor erschien das erste Telefon der Stadt.",
         "source": "https://ru.wikipedia.org/wiki/%D0%91%D1%83%D0%BB%D1%8B%D1%87%D1%91%D0%B2,_%D0%A2%D0%B8%D1%85%D0%BE%D0%BD_%D0%A4%D0%B8%D0%BB%D0%B8%D0%BF%D0%BF%D0%BE%D0%B2%D0%B8%D1%87",
         "sourceLabel": "Wikipedia — Tikhon Bulychyov"
-      }
-    ,
+      },
       {
         "name": "Сунцовы · Suntsov",
         "originDe": "Wassili Stepanowitsch Sunzow; Kaufmann 2. Gilde; Seifen-/Leim-/Kerzenwerke in Wjatka.",
@@ -12724,8 +12739,7 @@
         "aboutEn": "Vasily Stepanovich Suntsov (1831–c. 1885), 2nd-guild merchant and in 1867 city head of Vyatka, founded in 1871 with brother Alexander the trading house “Brothers V. and A. Suntsov in Vyatka” and soap, glue and candle factories in the city. Suntsov soap, glue, paints and technical oils were shown at all-Russian and world exhibitions, including Chicago 1893; sons continued the house.",
         "source": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83%D0%BD%D1%86%D0%BE%D0%B2,_%D0%92%D0%B0%D1%81%D0%B8%D0%BB%D0%B8%D0%B9_%D0%A1%D1%82%D0%B5%D0%BF%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%87",
         "sourceLabel": "Wikipedia — V. S. Suntsov"
-      }
-    ,
+      },
       {
         "name": "Лаптевы · Laptev",
         "originDe": "Iwan Ignatjewitsch Laptew; Kaufmann 1. Gilde; Lederfabrik an der Wjatka.",
@@ -13704,8 +13718,7 @@
         "aboutDe": "Makar Borissowitsch Tersijew (1848–1902), armenischer Kaufmann aus Armavir, zog 1889 für die Kaufmannschaft in die erste Maikoper Stadtduma und wurde später wiedergewählt. Am 4. Dezember 1899 gründete er mit dem Neffen Konstantin Jakowlewitsch das Handelshaus „M. und K. Tersijew“ mit Hauptkontor in Maikop (Kapital 60.000 Rubel) für Textilien und Tabak; die Firma brachte auch Singer-Nähmaschinen und Harmonikas in die Stadt.",
         "source": "https://ru.hayazg.info/Терзиев_Макар_Борисович",
         "sourceLabel": "Hayazg — Makar Terziev"
-      }
-    ,
+      },
       {
         "name": "Товаро · Tovaro",
         "originDe": "Wjatscheslaw (Wazlaw) Iwanowitsch Towaro; Böhmen; Maikoper Brauerei 1882.",
@@ -13714,8 +13727,7 @@
         "aboutEn": "Bohemian merchant Vyacheslav (Vaclav) Ivanovich Tovaro founded a brewery in Maykop in 1882 (bottle stamp “Slavyansky V. I. Tovara … Maykop 1882”); Czech brewmaster Anton Rubesh ran a Pilsen-style brew. By 1910 a four-vessel brewhouse was in place; annual output reached about 400,000 decalitres; the 1910 plant is now a republican cultural heritage site.",
         "source": "https://www.yuga.ru/articles/society/8230.html",
         "sourceLabel": "Yuga.ru — Maykop brewery history (Tovaro 1882)"
-      }
-    ,
+      },
       {
         "name": "Чибичевы · Chibichev",
         "originDe": "Serafim Nikititsch Tschibitschew; Nachitschewaner Kleinbürger; Brauerei „Sewernyj Kawkas“.",
