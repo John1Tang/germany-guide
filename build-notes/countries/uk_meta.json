@@ -1,0 +1,225 @@
+{
+  "regions": [
+    {
+      "id": "GB-EE",
+      "name": "Ostengland",
+      "nameEn": "East of England",
+      "capital": "Cambridge"
+    },
+    {
+      "id": "GB-EM",
+      "name": "East Midlands",
+      "nameEn": "East Midlands",
+      "capital": "Nottingham"
+    },
+    {
+      "id": "GB-LN",
+      "name": "Greater London",
+      "nameEn": "Greater London",
+      "capital": "London"
+    },
+    {
+      "id": "GB-NE",
+      "name": "Nordostengland",
+      "nameEn": "North East England",
+      "capital": "Newcastle upon Tyne"
+    },
+    {
+      "id": "GB-NIR",
+      "name": "Nordirland",
+      "nameEn": "Northern Ireland",
+      "capital": "Belfast"
+    },
+    {
+      "id": "GB-NW",
+      "name": "Nordwestengland",
+      "nameEn": "North West England",
+      "capital": "Manchester"
+    },
+    {
+      "id": "GB-SCT",
+      "name": "Schottland",
+      "nameEn": "Scotland",
+      "capital": "Edinburgh"
+    },
+    {
+      "id": "GB-SE",
+      "name": "Südostengland",
+      "nameEn": "South East England",
+      "capital": "Brighton"
+    },
+    {
+      "id": "GB-SW",
+      "name": "Südwestengland",
+      "nameEn": "South West England",
+      "capital": "Bristol"
+    },
+    {
+      "id": "GB-WLS",
+      "name": "Wales",
+      "nameEn": "Wales",
+      "capital": "Cardiff"
+    },
+    {
+      "id": "GB-WM",
+      "name": "West Midlands",
+      "nameEn": "West Midlands",
+      "capital": "Birmingham"
+    },
+    {
+      "id": "GB-YH",
+      "name": "Yorkshire und Humber",
+      "nameEn": "Yorkshire and the Humber",
+      "capital": "Leeds"
+    }
+  ],
+  "cities": [
+    {
+      "id": "newcastle",
+      "de": "Newcastle",
+      "en": "Newcastle upon Tyne",
+      "state": "GB-NE",
+      "x": 415.5,
+      "y": 450.6,
+      "lon": -1.6178,
+      "lat": 54.9783
+    },
+    {
+      "id": "manchester",
+      "de": "Manchester",
+      "en": "Manchester",
+      "state": "GB-NW",
+      "x": 393.3,
+      "y": 542.6,
+      "lon": -2.2426,
+      "lat": 53.4808
+    },
+    {
+      "id": "liverpool",
+      "de": "Liverpool",
+      "en": "Liverpool",
+      "state": "GB-NW",
+      "x": 365.9,
+      "y": 546.9,
+      "lon": -2.9916,
+      "lat": 53.4084
+    },
+    {
+      "id": "leeds",
+      "de": "Leeds",
+      "en": "Leeds",
+      "state": "GB-YH",
+      "x": 418.4,
+      "y": 523.0,
+      "lon": -1.5491,
+      "lat": 53.8008
+    },
+    {
+      "id": "nottingham",
+      "de": "Nottingham",
+      "en": "Nottingham",
+      "state": "GB-EM",
+      "x": 433.1,
+      "y": 574.8,
+      "lon": -1.1581,
+      "lat": 52.9548
+    },
+    {
+      "id": "birmingham",
+      "de": "Birmingham",
+      "en": "Birmingham",
+      "state": "GB-WM",
+      "x": 406.2,
+      "y": 603.8,
+      "lon": -1.8904,
+      "lat": 52.4862
+    },
+    {
+      "id": "cambridge",
+      "de": "Cambridge",
+      "en": "Cambridge",
+      "state": "GB-EE",
+      "x": 481.6,
+      "y": 619.8,
+      "lon": 0.1218,
+      "lat": 52.2053
+    },
+    {
+      "id": "london",
+      "de": "London",
+      "en": "London",
+      "state": "GB-LN",
+      "x": 473.4,
+      "y": 662.9,
+      "lon": -0.1276,
+      "lat": 51.5074
+    },
+    {
+      "id": "brighton",
+      "de": "Brighton",
+      "en": "Brighton",
+      "state": "GB-SE",
+      "x": 474.1,
+      "y": 704.9,
+      "lon": -0.1372,
+      "lat": 50.8225
+    },
+    {
+      "id": "bristol",
+      "de": "Bristol",
+      "en": "Bristol",
+      "state": "GB-SW",
+      "x": 379.7,
+      "y": 667.0,
+      "lon": -2.5879,
+      "lat": 51.4545
+    },
+    {
+      "id": "edinburgh",
+      "de": "Edinburgh",
+      "en": "Edinburgh",
+      "state": "GB-SCT",
+      "x": 361.4,
+      "y": 390.4,
+      "lon": -3.1883,
+      "lat": 55.9533
+    },
+    {
+      "id": "glasgow",
+      "de": "Glasgow",
+      "en": "Glasgow",
+      "state": "GB-SCT",
+      "x": 324.8,
+      "y": 395.0,
+      "lon": -4.2518,
+      "lat": 55.8642
+    },
+    {
+      "id": "cardiff",
+      "de": "Cardiff",
+      "en": "Cardiff",
+      "state": "GB-WLS",
+      "x": 357.1,
+      "y": 665.1,
+      "lon": -3.1791,
+      "lat": 51.4816
+    },
+    {
+      "id": "belfast",
+      "de": "Belfast",
+      "en": "Belfast",
+      "state": "GB-NIR",
+      "x": 262.9,
+      "y": 470.2,
+      "lon": -5.9301,
+      "lat": 54.5973
+    }
+  ],
+  "source": "Natural Earth 1:10m Admin-1 dissolved to 12 ITL1-style regions (9 English regions + Scotland + Wales + Northern Ireland). Public domain.",
+  "viewBox": [
+    0,
+    0,
+    820,
+    980
+  ]
+}

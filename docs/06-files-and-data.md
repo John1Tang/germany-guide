@@ -16,7 +16,8 @@
 | `js/es-data.js` / `es-city-life.js` / `es-famous-people.js` | Spain packs (`GG_ES_*`) |
 | `js/it-data.js` / `it-city-life.js` / `it-famous-people.js` | Italy packs (`GG_IT_*`) |
 | `js/ru-data.js` / `ru-city-life.js` / `ru-famous-people.js` | Russia packs (`GG_RU_*`) |
-| `js/app.js` | Interaction, rendering, speech, hash, field filter, country switcher (World + 6 learning countries) |
+| `js/uk-data.js` / `uk-city-life.js` / `uk-famous-people.js` | UK packs (`GG_UK_*`) |
+| `js/app.js` | Interaction, rendering, speech, hash, field filter, country switcher (World + 7 learning countries) |
 | `images/` | Local photos (offline) |
 | `images/ATTRIBUTION.md` | Wikimedia Commons source, license, author per file |
 | `images/mapping.json` | Helper map from logical food/sight keys → local paths (used by fetch/patch tooling) |

@@ -8,7 +8,8 @@
     USA: { country: 'us', de: 'USA', en: 'United States', color: '#5b82a6' },
     ESP: { country: 'es', de: 'Spanien', en: 'Spain', color: '#b8974a' },
     ITA: { country: 'it', de: 'Italien', en: 'Italy', color: '#4a8576' },
-    RUS: { country: 'ru', de: 'Russland', en: 'Russia', color: '#756890' }
+    RUS: { country: 'ru', de: 'Russland', en: 'Russia', color: '#756890' },
+    GBR: { country: 'uk', de: 'Vereinigtes Königreich', en: 'United Kingdom', color: '#6b7f9c' }
   };
 
   /* Visual theme: cream surround + calm ocean, matches site --bg */
@@ -386,7 +387,8 @@
         DEU: [10.4, 52.4],
         ESP: [-4.2, 39.6],
         ITA: [12.8, 41.2],
-        RUS: [95, 62]
+        RUS: [95, 62],
+        GBR: [-2.5, 54.2]
       };
       otherLabelMeta = [];
       for (var i = 0; i < features.length; i++) {
@@ -649,7 +651,7 @@
 
       ctx.save();
       // Place smaller European highlights first so they claim space before Russia/China/USA
-      var codes = ['DEU', 'ITA', 'ESP', 'CHN', 'USA', 'RUS'];
+      var codes = ['DEU', 'ITA', 'ESP', 'GBR', 'CHN', 'USA', 'RUS'];
       for (var i = 0; i < codes.length; i++) {
         var code = codes[i];
         var meta = HIGHLIGHT[code];
@@ -920,7 +922,7 @@
         if (!c) continue;
         var pt = project(c[0], c[1], rotLon, rotLat, cx, cy, R);
         if (!pt || pt.z < 0.12) continue;
-        var pad = (code === 'DEU' || code === 'ITA' || code === 'ESP') ? 18 : 12;
+        var pad = (code === 'DEU' || code === 'ITA' || code === 'ESP' || code === 'GBR') ? 18 : 12;
         pickCtx.beginPath();
         pickCtx.fillStyle = HIGHLIGHT[code].pick;
         pickCtx.arc(pt.x, pt.y, pad, 0, Math.PI * 2);

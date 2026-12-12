@@ -2,7 +2,7 @@
 
 This folder outlines how the **Germany Guide** offline learning site is implemented today.
 
-It started as the Germany map outline and now also documents the China, United States, Spain, Italy, and Russia maps plus the country switcher (World + six learning countries).
+It started as the Germany map outline and now also documents the China, United States, Spain, Italy, Russia, and United Kingdom maps plus the country switcher (World + seven learning countries).
 
 ## Doc index
 
@@ -15,6 +15,7 @@ It started as the Germany map outline and now also documents the China, United S
 | [05-famous-people.md](05-famous-people.md) | Full-width famous-people band, 50-year spans, field tags, known gaps |
 | [06-files-and-data.md](06-files-and-data.md) | File map, image folders, attribution, data shapes, sourcing & offline constraint |
 | [07-russia.md](07-russia.md) | Russia federal-subject map, disputed-territory note, gaps |
+| [08-uk.md](08-uk.md) | United Kingdom 12-region map, cities, gaps |
 
 ## Short outline of the site
 
@@ -40,9 +41,9 @@ Counts were read from the code on the documentation date; regenerate locally if 
 
 ## Multi-country maps (2026-12-10, Russia 2026-12-11)
 
-In addition to Germany, the site includes interactive maps for **China**, the **United States**, **Spain**, **Italy**, and **Russia**.
+In addition to Germany, the site includes interactive maps for **China**, the **United States**, **Spain**, **Italy**, **Russia**, and the **United Kingdom**.
 
-- Top-left switcher order: Welt · World · Deutschland · Germany · China · China · USA · United States · Spanien · Spain · Italien · Italy · Russland · Russia
+- Top-left switcher order: Welt · World · Deutschland · Germany · China · China · USA · United States · Spanien · Spain · Italien · Italy · Russland · Russia · Vereinigtes Königreich · UK
 - Hash deep links: `#country=es&city=madrid`, `#country=it&city=roma`, `#country=ru&city=moscow` / `#country=russia&city=moscow` (legacy `#city=munich` stays Germany)
-- Separate data packs: `js/es-*.js`, `js/it-*.js`, `js/ru-*.js` (same pattern as `china-*.js` / `us-*.js`)
+- Separate data packs: `js/es-*.js`, `js/it-*.js`, `js/ru-*.js`, `js/uk-*.js` (same pattern as `china-*.js` / `us-*.js`)
 - See [02-map.md](02-map.md) and [06-files-and-data.md](06-files-and-data.md) for details.

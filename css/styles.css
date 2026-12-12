@@ -1041,3 +1041,14 @@ body {
   border: 1px solid rgba(0,0,0,0.18);
   display: inline-block;
 }
+
+.flag-stripe.flag-uk span:nth-child(1) { background: #012169; }
+.flag-stripe.flag-uk span:nth-child(2) { background: #ffffff; }
+.flag-stripe.flag-uk span:nth-child(3) { background: #c8102e; }
+
+#site-title { line-height: 1.25; }
+#site-title .de-title { white-space: nowrap; }
+
+/* UK header: keep Vereinigtes Koenigreich on one line. */
+#site-title.uk-title-oneline { white-space: nowrap; }
+.site-header .brand:has(#site-title.uk-title-oneline) { min-width: min(420px, 100%); flex-basis: 420px; }
