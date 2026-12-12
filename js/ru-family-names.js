@@ -4083,6 +4083,15 @@
         "aboutEn": "Alexei Alexeevich Untevsky, born in 1939 in the village of Trunovskoye in Stavropol Krai, came to Birobidzhan in 1961 with a red diploma and worked as a designer and later as a department head at Dalselmash; in 1976–1982 he directed the construction and then the operation of the motor-repair plant for the BAM. In March 1982 he became acting, and in July 1982 elected, chairman of the Birobidzhan city executive committee and held the post until May 1992. In those years the Bumagina and Ushakova microdistricts and new streets appeared, and in 1984 a feed mill, a motor-repair plant, a brickworks and a precast-concrete plant among others came on stream; schools Nos. 5 and 7, the Palace of Pioneers, the main post office and the oblast philharmonic building were built, the art museum in 1988 and the pedagogical institute in 1989. In 1999 the city duma named him an honorary citizen of Birobidzhan; he died in 2011 and was buried in Birobidzhan.",
         "source": "https://riabir.ru/287438/",
         "sourceLabel": "РИА Биробиджан — Конструктор комбайнов, директор завода, мэр … Унтевский (24.01.2021)"
+      },
+      {
+        "name": "Шнайдерманы · Shneiderman",
+        "originDe": "Jankel Aronowitsch Schneiderman (1930–2018); Direktor der Birobidschaner Schuhfabrik ab 1962; Ehrenbürger von Birobidschan (2011).",
+        "originEn": "Yankel Aronovich Shneiderman (1930–2018); director of the Birobidzhan shoe factory from 1962; honorary citizen of Birobidzhan (2011).",
+        "aboutDe": "Jankel Aronowitsch Schneiderman, geboren 1930 in Nikolajew, kam 1946 mit seiner Familie nach Birobidschan und arbeitete in der dortigen Schuhwerkstatt, aus der die Birobidschaner Schuhfabrik (BOF) hervorging; 1957 wurde er Hauptingenieur und 1962 Direktor. In den 1970er Jahren leitete er den Bau der neuen Fabrik mit einer Projektkapazität von 4,2 Millionen Paar Schuhen im Jahr und rund 3000 Beschäftigten; am Werk entstand ein Berufsschulzentrum, und die Fabrik galt als eine der besten der Branche. 1995 ging er in den Ruhestand und eröffnete eine der ersten privaten Bäckereien der Stadt mit traditionellen jüdischen Rezepten; 2011 wurde er Ehrenbürger von Birobidschan, und an seinem Wohnhaus Gorki-Straße 18 erinnert eine Gedenktafel an ihn.",
+        "aboutEn": "Yankel Aronovich Shneiderman, born in 1930 in Nikolayev, came to Birobidzhan with his family in 1946 and worked in the local shoe workshop that grew into the Birobidzhan Shoe Factory (BOF); in 1957 he became chief engineer and in 1962 its director. In the 1970s he directed construction of the new factory, designed for 4.2 million pairs of shoes a year and about 3,000 employees; a vocational school was opened at the plant, and the factory was recognised as one of the best in its industry. In 1995 he retired and opened one of the city’s first private bakeries, baking to traditional Jewish recipes; in 2011 he was named an honorary citizen of Birobidzhan, and a memorial plaque marks his former home at 18 Gorky Street.",
+        "source": "https://www.gazetaeao.ru/obuvshhik-i-hlebopek/",
+        "sourceLabel": "Издательский дом «Биробиджан» / Биробиджанер штерн — Обувщик и хлебопек (16.05.2018)"
       }
     ],
     "vocab": [
@@ -4103,8 +4112,6 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "khabarovsk": {
     "leadDe": "Für Khabarovsk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
