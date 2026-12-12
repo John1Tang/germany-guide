@@ -606,12 +606,12 @@
     "powerful": [
       {
         "name": "Крымшамхаловы · Krymshamkhalov",
-        "originDe": "Die Krymschamchalows sind eine dokumentierte karatschaiische Fürstenfamilie; Tscherkessk ist die Hauptstadt.",
-        "originEn": "The Krymshamkhalovs are a documented Karachay princely family; Cherkessk is the capital.",
-        "aboutDe": "Fürstenlinien prägten die politische Ordnung im Nordkaukasus. Die moderne Hauptstadt ist der administrative Bezug. Der Familienname ist regional überliefert.",
-        "aboutEn": "Princely lines shaped political order in the North Caucasus. The modern capital is the administrative link. The family name is transmitted regionally.",
-        "source": "https://en.wikipedia.org/wiki/Karachay-Cherkessia",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Karachay-Cherkessia"
+        "originDe": "Karatschaiisches Fürstenhaus; Islam Krymtschamchalow.",
+        "originEn": "Karachay princely house; Islam Krymshamkhalov.",
+        "aboutDe": "Islam Atschachmatowitsch Krymtschamchalow und Hadschi-tau-sultan Krymtschamchalow gehören zum dokumentierten karatschaiischen Fürstenhaus; Familienfotos aus Kart-Dzhurt und genealogische Arbeiten belegen die Linie. Tscherkessk als Hauptstadt von Karatschai-Tscherkessien bleibt der Verwaltungsbezug.",
+        "aboutEn": "Islam Achakhmatovich Krymshamkhalov and Hadzhi-tau-sultan Krymshamkhalov belong to the documented Karachay princely house; family photographs from Kart-Dzhurt and genealogical studies attest the line. Cherkessk as capital of Karachay-Cherkessia remains the administrative reference.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%9A%D1%80%D1%8B%D0%BC%D1%88%D0%B0%D0%BC%D1%85%D0%B0%D0%BB%D0%BE%D0%B2,_%D0%98%D1%81%D0%BB%D0%B0%D0%BC_%D0%90%D1%87%D0%B0%D1%85%D0%BC%D0%B0%D1%82%D0%BE%D0%B2%D0%B8%D1%87",
+        "sourceLabel": "Wikipedia — Ислам Крымшамхалов"
       }
     ],
     "vocab": [
@@ -1655,6 +1655,15 @@
         "aboutEn": "Fedul Grigoryevich Gromov founded the documented family sawmill business on Lake Onega; the Gromovs rank in Petrozavodsk’s timber-industrial elite. Factory and trade capital carried their standing. Petrozavodsk remains the seat.",
         "source": "https://ptzgovorit.ru/encyclopedia/gg/gromovy",
         "sourceLabel": "Энциклопедия Карелия — Громовы"
+      },
+      {
+        "name": "Беляевы · Belyaev",
+        "originDe": "Petrosawodsker/karelische Holzindustrie; Pjotr Beljajew.",
+        "originEn": "Petrozavodsk/Karelian timber; Pyotr Belyaev.",
+        "aboutDe": "Pjotr Abramowitsch Beljajew gründete das „Genossenschaft Pjotr Beljajew“; die Erben betrieben Sägewerke, darunter dokumentierte Anlagen in Karelien (u. a. Porja-Guba). Die Enzyklopädie Karelien führt die Beljajews als Holzdynastie. Petrosawodsk bleibt regionaler Bezug.",
+        "aboutEn": "Pyotr Abramovich Belyaev founded the “Partnership of Pyotr Belyaev”; heirs ran sawmills, including documented plants in Karelia (e.g. Porya Guba). The Karelia encyclopedia lists the Belyaevs as a timber dynasty. Petrozavodsk remains the regional reference.",
+        "source": "https://ptzgovorit.ru/encyclopedia/bb/belyaevy",
+        "sourceLabel": "Энциклопедия Карелия — Беляевы"
       }
     ],
     "vocab": [
@@ -1675,8 +1684,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "gatchina": {
     "leadDe": "Für Gatchina gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -3261,12 +3270,12 @@
     "powerful": [
       {
         "name": "Монгуш · Mongush",
-        "originDe": "Mongusch ist ein häufiger tuwinischer Clanname; dokumentierte Führungsfiguren tragen ihn im Raum Kysyl.",
-        "originEn": "Mongush is a common Tuvan clan name; documented leadership figures bear it in the Kyzyl area.",
-        "aboutDe": "Nur mit Vorsicht als Clan-/Familienname der Region, nicht als erfundene Industriellen-Dynastie. Kysyl ist die Hauptstadt.",
-        "aboutEn": "Only carefully as a regional clan/family name, not an invented industrial dynasty. Kyzyl is the capital.",
-        "source": "https://en.wikipedia.org/wiki/Kyzyl",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Kyzyl"
+        "originDe": "Tuwinischer Clan Mongusch; Buyan-Badyrgy.",
+        "originEn": "Tuvan Mongush clan; Buyan-Badyrgy.",
+        "aboutDe": "Mongusch Buyan-Badyrgy (1892–1932) war ein führender tuwinischer Staatsmann aus dem Clan Mongusch und prägte die frühe tuwinische Staatlichkeit. Studien behandeln Ethnogenese und Geschichte des Clans Mongusch/Mungusch. Kyzyl als Hauptstadt bleibt der politische Bezug.",
+        "aboutEn": "Mongush Buyan-Badyrgy (1892–1932) was a leading Tuvan statesman from the Mongush clan and shaped early Tuvan statehood. Studies cover the ethnogenesis and history of the Mongush/Mungush clan. Kyzyl as capital remains the political reference.",
+        "source": "https://en.wikipedia.org/wiki/Mongush_Buyan-Badyrgy",
+        "sourceLabel": "Wikipedia — Mongush Buyan-Badyrgy"
       }
     ],
     "vocab": [
@@ -3406,6 +3415,15 @@
         "aboutEn": "Vasily Yegorovich Polutov founded the firm in 1869; after his death in 1876 sons Nikolai, Ivan, Alexander, Dmitry and Georgy continued the business. Dmitry Vasilyevich became a Nerchinsk merchant. Chita/Transbaikalia remains the dynasty’s reference.",
         "source": "https://history.wikireading.ru/208077",
         "sourceLabel": "1000 лет русского предпринимательства — Полутовы"
+      },
+      {
+        "name": "Второвы · Vtorov (Chita passage)",
+        "originDe": "Sibirisches Handelshaus Wtorow; Passagen in Tschita.",
+        "originEn": "Siberian trading house Vtorov; passages in Chita.",
+        "aboutDe": "Das Handelshaus der Wtorows errichtete um 1900 dokumentierte Handels­passagen in sibirischen Städten einschließlich Tschita; Architekturstudien behandeln die „Wtorow-Passagen“. Tschita bleibt ein Standort dieses Netzes.",
+        "aboutEn": "The Vtorov trading house built documented commercial passages around 1900 in Siberian cities including Chita; architectural studies cover the “Vtorov passages.” Chita remains a site of that network.",
+        "source": "https://cyberleninka.ru/article/n/vtorovskie-passazhi-v-zastroyke-sibirskih-gorodov-v-kontse-hih-nachale-hh-v",
+        "sourceLabel": "КиберЛенинка — Второвские пассажи"
       }
     ],
     "vocab": [
@@ -3426,8 +3444,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "blagoveshchensk": {
     "leadDe": "Für Blagoveshchensk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -3539,12 +3557,12 @@
     "powerful": [
       {
         "name": "Чурины · Churin",
-        "originDe": "Tschurin (Churin) war ein führendes Handelshaus am Amur.",
-        "originEn": "Churin was a leading trading house on the Amur.",
-        "aboutDe": "Warenhauskapital trug das Vermögen. Blagoweschtschensk war Grenzstadt.",
-        "aboutEn": "Department-store capital built their fortune. Blagoveshchensk was a border city.",
-        "source": "https://en.wikipedia.org/wiki/Blagoveshchensk",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Blagoveshchensk"
+        "originDe": "Handelshaus I. J. Tschurin & Co.; Kaufhaus in Blagoweschtschensk.",
+        "originEn": "Trading house I. Ya. Churin & Co.; department store in Blagoveshchensk.",
+        "aboutDe": "Das Handelshaus „I. J. Tschurin und Co.“ betrieb in Blagoweschtschensk dokumentierte Kaufhäuser, darunter den Universal­laden an der Bolschaja-Chmelnizkogo 1 und einen zweiten Laden als Kulturdenkmal. Konkurrenz mit Kunst & Albers prägte den Amur-Handel. Blagoweschtschensk bleibt Sitz der Filiale.",
+        "aboutEn": "The trading house “I. Ya. Churin & Co.” ran documented department stores in Blagoveshchensk, including the universal store at Bolshaya Khmelnitskogo 1 and a second heritage-listed shop. Competition with Kunst & Albers shaped Amur trade. Blagoveshchensk remains the branch seat.",
+        "source": "https://nasledieamur.ru/objects/64-2---magazin-td--i-ja--churin-i-ko-",
+        "sourceLabel": "ЦСН Амурской области — магазин Чурина"
       },
       {
         "name": "Касьяновы · Kasyanov",
@@ -4946,12 +4964,12 @@
     "powerful": [
       {
         "name": "Демидовы · Demidov",
-        "originDe": "Demidow-Interessen prägten das frühe Altai-/Barnaul-Bergbaugebiet.",
-        "originEn": "Demidov interests shaped the early Altai/Barnaul mining region.",
-        "aboutDe": "Barnaul wuchs als Bergbaustadt unter dem Schatten der Demidow-Hütten. Metallurgiekapital war die frühe Machtform. Der Name ist der klarste frühe Industriebezug.",
-        "aboutEn": "Barnaul grew as a mining city under Demidov works. Metallurgical capital was the early form of power. The name is the clearest early industrial link.",
-        "source": "https://en.wikipedia.org/wiki/Barnaul",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Barnaul"
+        "originDe": "Akinfi Demidow; Barnauler Kupferhütte 1739/1744.",
+        "originEn": "Akinfy Demidov; Barnaul copper works 1739/1744.",
+        "aboutDe": "Akinfi Demidow gründete 1739 das Barnauler Kupferwerk, 1744 in Betrieb; der „Plan des Barnauler Werks“ von 1751 liegt im Altaier Staatsarchiv (Fond 50). Die Werksiedlung wurde zur Stadt Barnaul. Barnaul bleibt klarer Standort der Demidow-Hütten.",
+        "aboutEn": "Akinfy Demidov founded the Barnaul copper works in 1739, started in 1744; the 1751 “Plan of the Barnaul works” is in the Altai state archive (fond 50). The factory settlement became the city of Barnaul. Barnaul remains clearly the Demidov works site.",
+        "source": "https://bsk.nios.ru/enciklodediya/demidovskie-gorno-metallurgicheskie-zavody",
+        "sourceLabel": "БСК — Демидовские заводы"
       },
       {
         "name": "Суховы · Sukhov",
@@ -6066,12 +6084,12 @@
     "powerful": [
       {
         "name": "Демби · Dembi",
-        "originDe": "Dembi war eine Handelsfamilie der japanischen Periode auf Südsachalin (Toyohara).",
-        "originEn": "Dembi was a trading family of the Japanese period on southern Sakhalin (Toyohara).",
-        "aboutDe": "Handelsgeschäfte in der Hafen- und Verwaltungsstadt trugen den Status. Juschno-Sachalinsk erbte diesen urbanen Kern. Der Name erscheint in der Lokalgeschichte Südsachalins.",
-        "aboutEn": "Trade in the port and administrative town sustained their standing. Yuzhno-Sakhalinsk inherited that urban core. The name appears in southern Sakhalin local history.",
-        "source": "https://en.wikipedia.org/wiki/Yuzhno-Sakhalinsk",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Yuzhno-Sakhalinsk"
+        "originDe": "Georgi Filippovich Dembi; Sachalin-Fischerei.",
+        "originEn": "Georgy Filippovich Dembi; Sakhalin fisheries.",
+        "aboutDe": "Georgi Filippovich Dembi (1841–1916, auch George Phillips Denbigh) war ein dokumentierter Unternehmer der Sachalin-Fischerei 1855–1904; die Sachalin-Bibliothek und das virtuelle Museum führen seine Biografie. Süd-Sachalin bleibt der Tätigkeitsraum; Juschno-Sachalinsk erbt den urbanen Kern.",
+        "aboutEn": "Georgy Filippovich Dembi (1841–1916, also George Phillips Denbigh) was a documented Sakhalin fisheries entrepreneur of 1855–1904; the Sakhalin library and virtual museum carry his biography. Southern Sakhalin remains the field of activity; Yuzhno-Sakhalinsk inherits that urban core.",
+        "source": "https://calendar.libsakh.ru/event/671/",
+        "sourceLabel": "Сахалинская библиотека — Демби"
       }
     ],
     "vocab": [
@@ -6378,12 +6396,12 @@
     "powerful": [
       {
         "name": "Билибины · Bilibin",
-        "originDe": "Bilibin ist ein bekannter Name der Tschuktschen-Region um Anadyr (Geologie und öffentliches Leben).",
-        "originEn": "Bilibin is a known name of the Chukotka region around Anadyr (geology and public life).",
-        "aboutDe": "Öffentliche und wissenschaftliche Tätigkeit band den Namen an Anadyr. Die Stadt ist Hauptstadt Tschukotkas. Der Familienname ist in der Regionalgeschichte belegt.",
-        "aboutEn": "Public and scientific work tied the name to Anadyr. The city is Chukotka’s capital. The family name is attested in regional history.",
-        "source": "https://en.wikipedia.org/wiki/Anadyr_(town)",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Anadyr_(town)"
+        "originDe": "Juri Alexandrowitsch Bilibin; Kolyma-Expedition und Tschukotka.",
+        "originEn": "Yuri Alexandrovich Bilibin; Kolyma expedition and Chukotka.",
+        "aboutDe": "Juri Alexandrowitsch Bilibin (1901–1952) leitete 1928 die Erste Kolyma-Expedition und erschloss Goldgebiete im Nordosten; die Stadt Bilibino in Tschukotka trägt seinen Namen. Expeditionsakten liegen im ARAN-Fond 949. Anadyr als Hauptstadt bleibt der regionale Bezug.",
+        "aboutEn": "Yuri Alexandrovich Bilibin (1901–1952) led the First Kolyma Expedition in 1928 and opened gold districts in the Northeast; the town of Bilibino in Chukotka bears his name. Expedition papers are in ARAN fond 949. Anadyr as capital remains the regional reference.",
+        "source": "https://en.wikipedia.org/wiki/Yuri_Bilibin",
+        "sourceLabel": "Wikipedia — Yuri Bilibin"
       }
     ],
     "vocab": [
@@ -9239,13 +9257,13 @@
     },
     "powerful": [
       {
-        "name": "Рукавишниковы · Rukavishnikov",
-        "originDe": "Rukawischnikow erscheint unter Kemerowoer/Kuzbass-Unternehmernamen.",
-        "originEn": "Rukavishnikov appears among Kemerovo/Kuzbass entrepreneur names.",
-        "aboutDe": "Rukawischnikow-Unternehmer erscheinen in der Kuzbass-/Kemerowoer Industriegeschichte mit Bezug zu Kohle und Fabriken. Industriekapital trug den Status in der Bergbaustadt. Kemerowo war Regionalzentrum.",
-        "aboutEn": "Rukavishnikov entrepreneurs appear in Kuzbass/Kemerovo industrial history tied to coal and factories. Industrial capital sustained their standing in the mining city. Kemerovo was the regional centre.",
-        "source": "https://en.wikipedia.org/wiki/Kemerovo",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Kemerovo"
+        "name": "Жарковы · Zharkov",
+        "originDe": "Alexander Alexandrowitsch Scharkow; Gründer des Kemerowoer Bergwerks.",
+        "originEn": "Alexander Alexandrovich Zharkov; founder of the Kemerovo mine.",
+        "aboutDe": "Alexander Alexandrowitsch Scharkow, Bergingenieur, gehörte 1907 zu den Gründern des Kemerowoer Bergwerks und leitete Erkundungen mit N. S. Wjukow und anderen. Die Grube wurde zur Keimzelle der Stadt. Kemerowo bleibt klarer Standort.",
+        "aboutEn": "Alexander Alexandrovich Zharkov, a mining engineer, was among the founders of the Kemerovo mine in 1907 and led exploration with N. S. Vyukov and others. The pit became the nucleus of the city. Kemerovo remains clearly the site.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B5%D0%BC%D0%B5%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA",
+        "sourceLabel": "Wikipedia — Кемеровский рудник"
       }
     ],
     "vocab": [
@@ -9700,12 +9718,12 @@
     "powerful": [
       {
         "name": "Катановы · Katanov",
-        "originDe": "Die Katanows sind eine bekannte chakassische Gelehrtenfamilie; Nikolai Katanow wirkte im Raum Abakan/Minusinsk.",
-        "originEn": "The Katanovs are a well-known Khakas scholarly family; Nikolai Katanov worked in the Abakan/Minusinsk area.",
-        "aboutDe": "Bildungsprestige und öffentliche Ämter trugen den Familiennamen. Abakan als Hauptstadt Chakassiens ist der politische Bezug. Der Name ist in der Regionalgeschichte fest belegt.",
-        "aboutEn": "Educational prestige and public offices carried the family name. Abakan as Khakassia’s capital is the political link. The name is firmly attested in regional history.",
-        "source": "https://en.wikipedia.org/wiki/Nikolai_Katanov",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Nikolai_Katanov"
+        "originDe": "Nikolai Fjodorowitsch Katanow; erster chakassischer Gelehrter.",
+        "originEn": "Nikolai Fyodorovich Katanov; first Khakas scholar.",
+        "aboutDe": "Nikolai Fjodorowitsch Katanow (1862–1922), Turkologe und Ethnograph, wurde bei Isjum am linken Abakan-Ufer geboren. Die chakassische Staatsuniversität und eine Straße in Abakan tragen seinen Namen; ein Denkmal steht in der Stadt. Abakan bleibt der Hauptstadtbezug.",
+        "aboutEn": "Nikolai Fyodorovich Katanov (1862–1922), Turkologist and ethnographer, was born near Izyum on the left bank of the Abakan. Khakas State University and a street in Abakan bear his name; a monument stands in the city. Abakan remains the capital reference.",
+        "source": "https://old.bigenc.ru/text/2051909",
+        "sourceLabel": "БРЭ — Катанов Николай Фёдорович"
       }
     ],
     "vocab": [
@@ -9839,12 +9857,12 @@
     "powerful": [
       {
         "name": "Полежаевы · Polezhayev",
-        "originDe": "Die Polezhajews sind mit der Kultur- und Stadtgeschichte von Saransk/Mordwinien verbunden.",
-        "originEn": "The Polezhayevs are tied to the cultural and city history of Saransk/Mordovia.",
-        "aboutDe": "Öffentliche Wirksamkeit und lokaler Status banden den Namen an die Hauptstadt. Saransk ist der klare Bezug. Die Familie erscheint in regionalen Darstellungen.",
-        "aboutEn": "Public activity and local status tied the name to the capital. Saransk is the clear link. The family appears in regional accounts.",
-        "source": "https://en.wikipedia.org/wiki/Saransk",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Saransk"
+        "originDe": "Alexander Iwanowitsch Polezhajew; Saransker Herkunft.",
+        "originEn": "Alexander Ivanovich Polezhayev; Saransk origin.",
+        "aboutDe": "Alexander Iwanowitsch Polezhajew (1804–1838), Dichter, stammt aus dem Saransker Milieu; ZGARM Fond 17 enthält 1810 den Waisengerichts-Beschluss zur Vormundschaft über Alexander und Konstantin Polezhajew. Ein Denkmal steht in Saransk. Saransk bleibt der Herkunftsbezug.",
+        "aboutEn": "Alexander Ivanovich Polezhayev (1804–1838), the poet, came from the Saransk milieu; TsGARM fond 17 holds the 1810 orphan-court ruling placing Alexander and Konstantin Polezhayev under guardianship. A monument stands in Saransk. Saransk remains the origin link.",
+        "source": "https://saransk.13rus.ru/sight/1/10/",
+        "sourceLabel": "Саранск — памятник Полежаеву"
       }
     ],
     "vocab": [
@@ -10126,12 +10144,30 @@
     "powerful": [
       {
         "name": "Кокоревы · Kokorev",
-        "originDe": "Kokorew-Verbindungen und kostromasche Kaufmannstradition sind dokumentiert; lokal namentliche Häuser prägen die Textilgeschichte.",
-        "originEn": "Kokorev ties and Kostroma merchant tradition are documented; named local houses shape textile history.",
-        "aboutDe": "Textilkapital machte Kostroma reich. Der Eintrag nennt Kokorew als überregionalen Kaufmannsnamen mit Zentralrussland-Bezug.",
-        "aboutEn": "Textile capital made Kostroma rich. The entry names Kokorev as a supra-regional merchant name with central-Russian ties.",
-        "source": "https://en.wikipedia.org/wiki/Kostroma",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Kostroma"
+        "originDe": "Wassili Alexandrowitsch Kokorew; Soligalitsch/Kostroma.",
+        "originEn": "Vasily Alexandrovich Kokorev; Soligalich/Kostroma.",
+        "aboutDe": "Wassili Alexandrowitsch Kokorew (1817–1889), geboren in Soligalitsch im Kostromaer Gouvernement, Sohn eines Salzhändlers und Mitbesitzer der Familien-Salzsiederei, wurde durch Weinpachten zum Großkaufmann und Mäzen. GAKO führt auch die Sudislawler Kokorews (Fond 623). Kostroma bleibt der Gouvernementsbezug.",
+        "aboutEn": "Vasily Alexandrovich Kokorev (1817–1889), born in Soligalich in Kostroma Governorate, son of a salt trader and co-owner of the family saltworks, became a great merchant and patron through wine tax-farming. GAKO also holds the Sudislavl Kokorevs (fond 623). Kostroma remains the guberniya reference.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BA%D0%BE%D1%80%D0%B5%D0%B2,_%D0%92%D0%B0%D1%81%D0%B8%D0%BB%D0%B8%D0%B9_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%BE%D0%B2%D0%B8%D1%87",
+        "sourceLabel": "Wikipedia — Василий Кокорев"
+      },
+      {
+        "name": "Чумаковы · Chumakov",
+        "originDe": "Kostromaer Kaufmannsfamilie; Tabak- und Mühlenwerke.",
+        "originEn": "Kostroma merchant family; tobacco and mill works.",
+        "aboutDe": "Die Tschumakows sind eine dokumentierte Kostromaer Kaufmannsdynastie; GAKO führt den Handelshaus-Fond M. N. Tschumakow mit Tabak-/Machorka-Fabrik und Dampfmühle, dazu Tagebücher Iwan Michailowitschs (1879–1889). Kostroma bleibt Sitz.",
+        "aboutEn": "The Chumakovs are a documented Kostroma merchant dynasty; GAKO holds the M. N. Chumakov trading-house fond with a tobacco/makhorka factory and steam mill, plus Ivan Mikhailovich’s diaries (1879–1889). Kostroma remains the seat.",
+        "source": "https://library.cbr.ru/catalog/lib/books/476471/",
+        "sourceLabel": "ЦБ РФ библиотека — Костромские купцы Чумаковы"
+      },
+      {
+        "name": "Третьяковы · Tretyakov (Kostroma mills)",
+        "originDe": "Pawel und Sergei Tretjakow; Fabrik- und Handelsgeschäft in Kostroma.",
+        "originEn": "Pavel and Sergei Tretyakov; factory and trade in Kostroma.",
+        "aboutDe": "Pawel und Sergei Michailowitsch Tretjakow führten in den 1860er–80ern neben Moskau dokumentierte Fabrik- und Handelstätigkeit in Kostroma; Lokalgeschichte führt sie unter den Mäzenen der Region. Kostroma bleibt der Gouvernementsbezug dieses Zweigs.",
+        "aboutEn": "Pavel and Sergei Mikhailovich Tretyakov ran documented factory and trade activity in Kostroma in the 1860s–80s beside Moscow; local history lists them among the region’s patrons. Kostroma remains the guberniya reference of this branch.",
+        "source": "https://cyberleninka.ru/article/n/moskovskie-kuptsy-i-metsenaty-pavel-i-sergey-tretyakovy-fabrichnaya-i-torgovaya-deyatelnost-v-moskve-i-kostrome-v-1860-1880-e-gody",
+        "sourceLabel": "КиберЛенинка — Третьяковы в Костроме"
       }
     ],
     "vocab": [
@@ -10152,8 +10188,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "yaroslavl": {
     "leadDe": "Für Yaroslavl gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -12250,12 +12286,12 @@
     "powerful": [
       {
         "name": "Чавайн · Chavain",
-        "originDe": "Sergei Tschawain ist ein zentraler mariischer Kulturname; Joschkar-Ola ist die Hauptstadt.",
-        "originEn": "Sergei Chavain is a central Mari cultural name; Yoshkar-Ola is the capital.",
-        "aboutDe": "Kulturelles Prestige band den Namen an die mariische Hauptstadt. Öffentliches Wirken stützt den Stadtbezug. Der Name ist in Mari El dokumentiert.",
-        "aboutEn": "Cultural prestige tied the name to the Mari capital. Public work supports the city link. The name is documented in Mari El.",
-        "source": "https://en.wikipedia.org/wiki/Sergei_Chavain",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Sergei_Chavain"
+        "originDe": "Sergei Grigorjewitsch Tschawain; Begründer der mariischen Literatur.",
+        "originEn": "Sergei Grigoryevich Chavain; founder of Mari literature.",
+        "aboutDe": "Sergei Grigorjewitsch Tschawain (1888–1937) gilt als Begründer der mariischen Literatur; das Staatsarchiv Mari El führt Fond R-713 mit Handschriften und Fotos, die Nationalbibliothek trägt seinen Namen. Joschkar-Ola bleibt Sitz seines literarischen Erbes.",
+        "aboutEn": "Sergei Grigoryevich Chavain (1888–1937) is regarded as the founder of Mari literature; the Mari El state archive holds fond R-713 with manuscripts and photos, and the national library bears his name. Yoshkar-Ola remains the seat of his literary legacy.",
+        "source": "https://gosarhivrme.ru/mhr/node/2946",
+        "sourceLabel": "Госархив Марий Эл — Чавайн"
       }
     ],
     "vocab": [
@@ -12534,6 +12570,15 @@
         "aboutEn": "Andrei Fyodorovich Deryabin (1770–1820), a mining engineer, organised the building of the Izhevsk arms factory; the city remembers him as a founding figure. Mining and arms office tied the name to the site. Izhevsk remains the reference.",
         "source": "https://ar.culture.ru/ru/subject/af-deryabin",
         "sourceLabel": "Культура.РФ — А.Ф. Дерябин"
+      },
+      {
+        "name": "Бодалёвы · Bodalyov",
+        "originDe": "Ischewsker Brauerei I. I. Bodalev.",
+        "originEn": "Izhevsk brewery of I. I. Bodalyov.",
+        "aboutDe": "Iwan Iwanowitsch Bodalev gründete die dokumentierte Ischewsker Brauerei; das Werk und die Unternehmergeschichte der Stadt führen seinen Namen. Bierproduktion band den Stand an Ischewsk. Ischewsk bleibt Sitz.",
+        "aboutEn": "Ivan Ivanovich Bodalyov founded the documented Izhevsk brewery; the plant and the city’s business history carry his name. Brewing tied their standing to Izhevsk. Izhevsk remains the seat.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B8%D0%B2%D0%BE%D0%B2%D0%B0%D1%80%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D0%B7%D0%B0%D0%B2%D0%BE%D0%B4_%D0%98._%D0%98._%D0%91%D0%BE%D0%B4%D0%B0%D0%BB%D1%91%D0%B2%D0%B0",
+        "sourceLabel": "Wikipedia — Пивоваренный завод Бодалёва"
       }
     ],
     "vocab": [
@@ -12554,8 +12599,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "syktyvkar": {
     "leadDe": "Für Syktyvkar gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -13318,12 +13363,12 @@
     "powerful": [
       {
         "name": "Бжедуговы · Bzhedugov",
-        "originDe": "Bschedugow-Adelslinien sind in der adygeischen Geschichte um Maikop überliefert.",
-        "originEn": "Bzhedug noble lines are transmitted in Adyghe history around Maykop.",
-        "aboutDe": "Maikop ist die Hauptstadt Adygejas. Traditionelle Führungshäuser hielten Land und Status. Der Familienname ist regional belegt.",
-        "aboutEn": "Maykop is Adygea’s capital. Traditional leadership houses held land and status. The family name is attested regionally.",
-        "source": "https://en.wikipedia.org/wiki/Maykop",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Maykop"
+        "originDe": "Bschedughische Fürsten; Majkop-Ujesd.",
+        "originEn": "Bzhedug princes; Maykop uyezd.",
+        "aboutDe": "In Akten von 1859 sind bschedughische Fürsten und Adlige des Majkop-Ujesds namentlich geführt, darunter Tarkan, Bat-Girei und Nagoi Khadzhimukow. Die russische Verwaltung des Bschedugh-Besitzes in den 1850er–60ern ist dokumentiert. Majkop bleibt der Hauptstadtbezug Adygejas.",
+        "aboutEn": "1859 records name Bzhedug princes and nobles of Maykop uyezd, including Tarkan, Bat-Girey and Nagoy Khadzhimukov. Russian administration of the Bzhedug domain in the 1850s–60s is documented. Maykop remains Adygea’s capital reference.",
+        "source": "https://cyberleninka.ru/article/n/stanovlenie-rossiyskoy-sistemy-upravleniya-v-bzhedugskom-vladenii-cherkesii-konets-50-h-seredina-60-h-gg-xix-v",
+        "sourceLabel": "КиберЛенинка — бжедугское владение"
       }
     ],
     "vocab": [
