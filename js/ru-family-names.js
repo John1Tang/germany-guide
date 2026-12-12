@@ -277,13 +277,13 @@
         "sourceLabel": "http://www.russiancity.ru/books/b81.htm"
       },
       {
-        "name": "Кобылины · Kobylin",
-        "originDe": "Kobylin-Linien erscheinen im Pskower Raum.",
-        "originEn": "Kobylin lines appear in the Pskov area.",
-        "aboutDe": "Die Kobylins gehören zum altrussischen Dienstadel; von einer Kobylin-Linie stammt das Haus Romanow ab. Güter und Dienst im Nordwesten banden Zweige an Städte wie Pskow. Der Name ist genealogisch mit der frühen Moskauer Elite verknüpft.",
-        "aboutEn": "The Kobylins belong to old Russian service nobility; one Kobylin line is ancestral to the House of Romanov. Estates and service in the northwest tied branches to cities such as Pskov. The name is genealogically linked to the early Muscovite elite.",
-        "source": "https://en.wikipedia.org/wiki/House_of_Romanov",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Pskov"
+        "name": "Поганкины · Pogankin",
+        "originDe": "Sergei Iwanowitsch Pogankin; Gostinaja Sotnja, Pogankin-Paläste.",
+        "originEn": "Sergey Ivanovich Pogankin; Gostinaya Sotnya, Pogankin Chambers.",
+        "aboutDe": "Sergei Iwanowitsch Pogankin, Kaufmann der Gostinaja Sotnja, ließ die Pogankin-Paläste (um 1671–1679) im historischen Zentrum Pskows errichten – die größte zivile Steinbauanlage des 17. Jahrhunderts in der Stadt. Söhne Jakim, Iwan und Georgi sowie Enkel setzten die Dynastie fort. Pskow war klarer Sitz.",
+        "aboutEn": "Sergey Ivanovich Pogankin, a Gostinaya Sotnya merchant, commissioned the Pogankin Chambers (c. 1671–1679) in historic Pskov—the city’s largest seventeenth-century civil stone complex. Sons Yakim, Ivan and Georgy and later grandsons continued the house. Pskov was clearly the seat.",
+        "source": "https://museumpskov.ru/locations?slug=pogankiny_palaty",
+        "sourceLabel": "Pskov Museum — Поганкины палаты"
       }
     ],
     "vocab": [
@@ -2299,6 +2299,15 @@
         "aboutEn": "The Nekrasovs appear in Bryansk merchant genealogy beside Chamov and Beschasnov as a named trading family. Seventeenth- and eighteenth-century city and customs records carry the name. Bryansk is the documented business seat.",
         "source": "https://www.puteshestvie32.ru/content/bryanshchina-kupecheskaya",
         "sourceLabel": "https://www.puteshestvie32.ru/content/bryanshchina-kupecheskaya"
+      },
+      {
+        "name": "Могилевцевы · Mogilevtsev",
+        "originDe": "Pawel und Semjon Mogilewzew; Sägewerke an der Desna, Ehrenbürger Brjanks.",
+        "originEn": "Pavel and Semyon Mogilevtsev; Desna sawmills, Bryansk honorary citizens.",
+        "aboutDe": "Die Brüder Pawel Semjonowitsch (1844–1909) und Semjon Semjonowitsch (1842–1917) Mogilewzew, aus Brjanker Kaufmannsgeschlecht, betrieben ab 1864 Sägewerke an der Desna und gründeten 1885 die Genossenschaft mit 400.000 Rubel Kapital. Beide wurden Ehrenbürger Brjanks (1905/1906); Onkel Nikolai Wassiljewitsch war ab 1856 Stadthaupt. Brjansk war klarer Sitz.",
+        "aboutEn": "Brothers Pavel Semyonovich (1844–1909) and Semyon Semyonovich (1842–1917) Mogilevtsev, of a Bryansk merchant line, built sawmills on the Desna from 1864 and in 1885 formed a partnership with 400,000 rubles capital. Both became honorary citizens of Bryansk (1905/1906); uncle Nikolai Vasilyevich was city head from 1856. Bryansk was clearly the seat.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%91%D1%80%D0%B0%D1%82%D1%8C%D1%8F_%D0%9C%D0%BE%D0%B3%D0%B8%D0%BB%D0%B5%D0%B2%D1%86%D0%B5%D0%B2%D1%8B",
+        "sourceLabel": "Wikipedia — Братья Могилевцевы"
       }
     ],
     "vocab": [
@@ -2318,9 +2327,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "kursk": {
     "leadDe": "Für Kursk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -2770,24 +2777,6 @@
         "aboutEn": "The Chertkovs were a noble house with land in southern central Russia including the Voronezh area; Vladimir Chertkov became known as Tolstoy’s associate. Landed power sustained their standing. Voronezh was the regional capital of that estate space.",
         "source": "https://en.wikipedia.org/wiki/Vladimir_Chertkov",
         "sourceLabel": "https://en.wikipedia.org/wiki/Voronezh"
-      },
-      {
-        "name": "Александровы · Alexandrov",
-        "originDe": "Alexandrow-Kaufleute erscheinen in Voronezher Stadtquellen.",
-        "originEn": "Alexandrov merchants appear in Voronezh city sources.",
-        "aboutDe": "Alexandrow-Kaufleute erscheinen in Voronezher Stadt- und Handelsquellen des 19. Jahrhunderts. Wolga-Don-Handel baute bürgerliches Vermögen auf in der Gouvernementsstadt.",
-        "aboutEn": "Alexandrov merchants appear in nineteenth-century Voronezh city and trade sources. Volga–Don trade built merchant wealth in the governorate city.",
-        "source": "https://en.wikipedia.org/wiki/Voronezh",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Voronezh"
-      },
-      {
-        "name": "Сомовы · Somov",
-        "originDe": "Somow-Adelslinien erscheinen im Voronezher Raum.",
-        "originEn": "Somov noble lines appear in the Voronezh area.",
-        "aboutDe": "Die Somows gehörten zum Voronezher Landadel; Güter und Dienstadel trugen den Status. Genealogische Nachschlagewerke führen sie im Gouvernement. Voronezh war Gouvernementsstadt.",
-        "aboutEn": "The Somovs belonged to Voronezh landed nobility; estates and service nobility sustained their standing. Genealogical references list them in the governorate. Voronezh was the governorate city.",
-        "source": "https://en.wikipedia.org/wiki/Voronezh",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Voronezh"
       }
     ],
     "vocab": [
@@ -2807,7 +2796,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "rostov-on-don": {
     "leadDe": "Für Rostov On Don gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -6585,12 +6576,12 @@
     "powerful": [
       {
         "name": "Тайшины · Taishin",
-        "originDe": "Die Taishins waren eine dokumentierte Fürstenlinie im Raum Salechard/Obdorsk.",
-        "originEn": "The Taishins were a documented princely line in the Salekhard/Obdorsk area.",
-        "aboutDe": "Traditionelle Führung, nicht Industrieclan. Salechard ist die moderne Hauptstadt.",
-        "aboutEn": "Traditional leadership, not an industrial clan. Salekhard is the modern capital.",
-        "source": "https://en.wikipedia.org/wiki/Salekhard",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Salekhard"
+        "originDe": "Iwan Matwejewitsch Taishin; Obdorsker Fürsten, Salechard/Obdorsk.",
+        "originEn": "Ivan Matveyevich Taishin; Obdorsk princes, Salekhard/Obdorsk.",
+        "aboutDe": "Die Taishins waren die getaufte chantyische Fürstendynastie von Obdorsk (heute Salechard); Katharina II. anerkannte 1768 ihren Fürstentitel. Fürst Matwei erhielt 1831 eine Goldmedaille „Za poleznoe“; letzter Träger Iwan Matwejewitsch Taishin starb 1886, wonach der Titel erlosch. Residenz lag in Gornoknjazewsk bei Obdorsk/Salechard.",
+        "aboutEn": "The Taishins were the baptised Khanty princely dynasty of Obdorsk (today Salekhard); Catherine II recognised their princely title in 1768. Prince Matvey received an 1831 gold medal “For useful service”; the last holder, Ivan Matveyevich Taishin, died in 1886 and the title lapsed. Their residence was at Gornoknyazevsk near Obdorsk/Salekhard.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B0%D0%B9%D1%88%D0%B8%D0%BD%D1%8B",
+        "sourceLabel": "Wikipedia — Тайшины"
       },
       {
         "name": "Вануйто · Vanuito",
@@ -6620,7 +6611,7 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
     "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "naryan-mar": {
@@ -7011,48 +7002,48 @@
     "powerful": [
       {
         "name": "Романовы (Петербург)",
-        "originDe": "Ab Peter I. war Petersburg Residenz der Romanows.",
-        "originEn": "From Peter I, Petersburg was the Romanov residence.",
-        "aboutDe": "Schlossachsen bis Peterhof sind dynastische Machtarchitektur. Der Hof zog Adel an die Newa. Ohne Romanows gibt es kein imperial Petersburg.",
-        "aboutEn": "Palace axes to Peterhof are dynastic power architecture. The court drew nobility to the Neva. Without the Romanovs there is no imperial Petersburg.",
+        "originDe": "Peter I.; Hauptstadt ab 1712, Winterpalast.",
+        "originEn": "Peter I; capital from 1712, Winter Palace.",
+        "aboutDe": "Peter I. gründete 1703 Sankt Petersburg und verlegte 1712 den Regierungssitz an die Newa; die Romanows machten die Stadt zur imperialen Residenz mit Winterpalast und Achsen nach Peterhof. Hof, Behörden und Adel konzentrierten Macht und Vermögen an der Newa. Ohne die Dynastie gibt es kein imperiales Petersburg.",
+        "aboutEn": "Peter I founded Saint Petersburg in 1703 and in 1712 moved the seat of government to the Neva; the Romanovs made the city the imperial residence with the Winter Palace and axes to Peterhof. Court, ministries and nobility concentrated power and wealth on the Neva. Without the dynasty there is no imperial Petersburg.",
         "source": "https://en.wikipedia.org/wiki/House_of_Romanov",
-        "sourceLabel": "https://en.wikipedia.org/wiki/House_of_Romanov"
+        "sourceLabel": "Wikipedia — House of Romanov"
       },
       {
         "name": "Строгановы · Stroganov",
-        "originDe": "Die Stroganows waren eine der reichsten russischen Kaufmanns-/Adelsfamilien mit Petersburg-Bezug.",
-        "originEn": "The Stroganovs were among Russia’s richest merchant/noble families with Petersburg ties.",
-        "aboutDe": "Salz-, Pelz- und Industriegewinne trugen Paläste und Sammlungen. Der Stroganow-Palast zeigt ihr Kapital. Sie verbinden Ural-Reichtum mit Hofnähe.",
-        "aboutEn": "Salt, fur and industrial profits fed palaces and collections. Stroganov Palace shows their capital. They link Urals wealth to court proximity.",
-        "source": "https://en.wikipedia.org/wiki/Stroganov_family",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Stroganov_family"
+        "originDe": "Sergei Grigorjewitsch Stroganow; Rastrelli-Palast Newski 17.",
+        "originEn": "Sergey Grigoryevich Stroganov; Rastrelli palace Nevsky 17.",
+        "aboutDe": "Baron Sergei Grigorjewitsch Stroganow ließ 1753–1754 von Francesco Rastrelli den Stroganow-Palast am Newski-Prospekt 17 / Moika errichten. Salz-, Pelz- und Hüttengewinne der Ural-Dynastie finanzierten Palast und Sammlungen; das Haus ist heute Filiale des Russischen Museums. Petersburg war klarer Residenzsitz.",
+        "aboutEn": "Baron Sergey Grigoryevich Stroganov had Francesco Rastrelli build the Stroganov Palace at Nevsky Prospect 17 / Moika in 1753–1754. Salt, fur and Urals smelting profits funded the palace and collections; the house is now a Russian Museum branch. Petersburg was clearly the residential seat.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%A1%D1%82%D1%80%D0%BE%D0%B3%D0%B0%D0%BD%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%B4%D0%B2%D0%BE%D1%80%D0%B5%D1%86",
+        "sourceLabel": "Wikipedia — Строгановский дворец"
       },
       {
         "name": "Юсуповы · Yusupov",
-        "originDe": "Die Jusupows waren ein fürstliches Haus mit berühmtem Petersburg-Palast.",
-        "originEn": "The Yusupovs were a princely house with a famous Petersburg palace.",
-        "aboutDe": "Riesiger Landbesitz machte sie zu den reichsten Adeligen. Der Moika-Palast ist Schauplatz dynastischer Geschichte. Jusupow symbolisiert spätimperialen Fürstenreichtum.",
-        "aboutEn": "Vast estates made them among the richest nobles. The Moika palace is a stage of dynastic history. Yusupov symbolises late-imperial princely wealth.",
-        "source": "https://en.wikipedia.org/wiki/House_of_Yusupov",
-        "sourceLabel": "https://en.wikipedia.org/wiki/House_of_Yusupov"
+        "originDe": "Felix Jusupow; Moika-Palast, eines der reichsten Fürstenhäuser.",
+        "originEn": "Felix Yusupov; Moika Palace, among the richest princely houses.",
+        "aboutDe": "Die Jusupows zählten zu den reichsten Fürsten Russlands; ihr Moika-Palast in Petersburg war Familiensitz. Fürst Felix Felixowitsch Jusupow war 1916 Mitverschwörer bei der Ermordung Rasputins im Moika-Palast. Landrenten und Hofnähe trugen das Vermögen an der Residenz.",
+        "aboutEn": "The Yusupovs ranked among Russia’s richest princes; their Moika Palace in Petersburg was a family seat. Prince Felix Felixovich Yusupov was among the conspirators in the 1916 murder of Rasputin at the Moika Palace. Land rents and court proximity carried the fortune at the residence.",
+        "source": "https://en.wikipedia.org/wiki/Felix_Yusupov",
+        "sourceLabel": "Wikipedia — Felix Yusupov"
       },
       {
         "name": "Шереметевы · Sheremetev",
-        "originDe": "Die Scheremetews waren ein Grafengeschlecht mit Palästen in Petersburg.",
-        "originEn": "The Sheremetevs were a comital house with Petersburg palaces.",
-        "aboutDe": "Hofdienst und Güter schufen anhaltenden Reichtum. Theatermäzenatentum verstärkte Prestige. Sie gehören zur Dienstadelselite der Residenz.",
-        "aboutEn": "Court service and estates created lasting wealth. Theatre patronage boosted prestige. They belong to the residence’s service-noble elite.",
-        "source": "https://en.wikipedia.org/wiki/Sheremetev",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Sheremetev"
+        "originDe": "Boris Petrowitsch Scheremetew; Fontanny Dom an der Fontanka.",
+        "originEn": "Boris Petrovich Sheremetev; Fountain House on the Fontanka.",
+        "aboutDe": "Peter I. schenkte 1712 Feldmarschall Boris Petrowitsch Scheremetew das Grundstück an der Fontanka; fünf Generationen der Grafenlinie bewohnten den Fontanny Dom (Scheremetew-Palast, Fontanka 34). Hofdienst, Güter und Theaterpatronage (auch Ostankino) trugen eines der größten Adelsvermögen. Petersburg war Residenzsitz.",
+        "aboutEn": "In 1712 Peter I granted Field Marshal Boris Petrovich Sheremetev the Fontanka plot; five generations of the comital line occupied the Fountain House (Sheremetev Palace, Fontanka 34). Court service, estates and theatre patronage (also Ostankino) carried one of the greatest noble fortunes. Petersburg was the residential seat.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%A4%D0%BE%D0%BD%D1%82%D0%B0%D0%BD%D0%BD%D1%8B%D0%B9_%D0%B4%D0%BE%D0%BC",
+        "sourceLabel": "Wikipedia — Фонтанный дом"
       },
       {
         "name": "Нарышкины · Naryshkin",
-        "originDe": "Die Naryschkins waren ein Bojaren-/Adelsgeschlecht, verwandt mit den Romanows, mit starkem Petersburg-Hofbezug.",
-        "originEn": "The Naryshkins were a boyar/noble house related to the Romanovs with strong Petersburg court ties.",
-        "aboutDe": "Verwandtschaft zur Dynastie brachte Ämter und Vermögen. Paläste und Hofkarrieren halten den Namen sichtbar. Es ist eine klar benannte Residenzfamilie.",
-        "aboutEn": "Kinship to the dynasty brought offices and wealth. Palaces and court careers keep the name visible. It is a clearly named residence family.",
-        "source": "https://en.wikipedia.org/wiki/Naryshkin_family",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Naryshkin_family"
+        "originDe": "Natalja Kirillowna Naryschkina; Mutter Peters I., Aufstieg des Hauses.",
+        "originEn": "Natalya Kirillovna Naryshkina; mother of Peter I, rise of the house.",
+        "aboutDe": "Natalja Kirillowna Naryschkina, Mutter Peters I., hob das zuvor kleinadlige Haus in den Bojarenrang; unter Peter besaßen Naryschkins große Güter und Petersburg-Residenzen. Der Baustil „Naryschkin-Barock“ trägt den Namen. Verwandtschaft zur Dynastie brachte Ämter und Vermögen an der Residenz.",
+        "aboutEn": "Natalya Kirillovna Naryshkina, mother of Peter I, raised the formerly minor house into the boyar rank; under Peter the Naryshkins held great estates and Petersburg residences. The “Naryshkin Baroque” style takes their name. Kinship to the dynasty brought offices and wealth at the residence.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B0%D1%80%D1%8B%D1%88%D0%BA%D0%B8%D0%BD%D1%8B",
+        "sourceLabel": "Wikipedia — Нарышкины"
       }
     ],
     "vocab": [
@@ -7530,12 +7521,12 @@
     "powerful": [
       {
         "name": "Тундутовы · Tundutov",
-        "originDe": "Die Tundutows waren ein kalmückisches Fürsten-/Elitehaus mit Bezug zur Kalmückischen Steppe; Elista ist die moderne Hauptstadt.",
-        "originEn": "The Tundutovs were a Kalmyk princely/elite house tied to the Kalmyk steppe; Elista is the modern capital.",
-        "aboutDe": "Traditionelle Führungslinien werden in der Kalmückien-Geschichte namentlich geführt. Elista ist der heutige politische Bezug.",
-        "aboutEn": "Traditional leadership lines are named in Kalmykia history. Elista is today’s political link.",
-        "source": "https://en.wikipedia.org/wiki/Elista",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Elista"
+        "originDe": "Dschambo-Taisha Tundutow; 1. Astrachaner Kalmückenregiment 1812.",
+        "originEn": "Dzhambo-taisha Tundutov; 1st Astrakhan Kalmyk regiment 1812.",
+        "aboutDe": "Fürst Dschambo-Taisha Tundutow befehligte im Vaterländischen Krieg 1812 das Erste Astrachaner Kalmückenregiment. 2013 wurde an der Einfahrt nach Elista (9. km der Straße nach Troizkoje) ein Denkmal für ihn eröffnet. Der Name bindet kalmückische Militärführung an die heutige Hauptstadt.",
+        "aboutEn": "Prince Dzhambo-taisha Tundutov commanded the First Astrakhan Kalmyk Regiment in the Patriotic War of 1812. In 2013 a monument to him was unveiled at the entrance to Elista (km 9 on the road to Troitskoye). The name ties Kalmyk military leadership to today’s capital.",
+        "source": "https://www.kalmykiatour.com/2013/otkrytie-pamyatnika-knyazyu-tundutovu-geroyu-otechestvennoj-vojny-1812-goda/",
+        "sourceLabel": "Kalmykia Tour — monument to Tundutov"
       },
       {
         "name": "Бадмаевы · Badmayev",
@@ -7990,48 +7981,30 @@
     "powerful": [
       {
         "name": "Демидовы · Demidov",
-        "originDe": "Die Demidows waren Ural-Bergbau-Magnaten der Region Jekaterinburg.",
-        "originEn": "The Demidovs were Urals mining magnates of the Yekaterinburg region.",
-        "aboutDe": "Eisen- und Hüttenwerke schufen eines der größten Industrievermögen Russlands. Familienmacht prägte den Ural. Demidow ist das Symbol uralischen Reichtums.",
-        "aboutEn": "Iron and smelting works created one of Russia’s greatest industrial fortunes. Family power shaped the Urals. Demidov is the symbol of Urals wealth.",
+        "originDe": "Nikita Demidow; Tula/Ural-Hütten, Adel unter Peter I.",
+        "originEn": "Nikita Demidov; Tula/Urals ironworks, ennobled under Peter I.",
+        "aboutDe": "Nikita Demidow (1656–1725) begründete das Hüttenvermögen in Tula und im Ural und wurde von Peter I. geadelt; Sohn Akinfi erweiterte die Bergwerke. Die Demidow-Hütten prägten die Industriezone, deren Verwaltungszentrum Jekaterinburg wurde. Eisen und Kupfer trugen eines der größten Industrievermögen Russlands.",
+        "aboutEn": "Nikita Demidov (1656–1725) founded the ironworks fortune in Tula and the Urals and was ennobled by Peter I; son Akinfiy expanded the mines. Demidov works shaped the industrial zone whose administrative centre became Yekaterinburg. Iron and copper carried one of Russia’s greatest industrial fortunes.",
         "source": "https://en.wikipedia.org/wiki/Demidov",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Demidov"
-      },
-      {
-        "name": "Турчаниновы · Turchaninov",
-        "originDe": "Turtschaninow war eine weitere Ural-Hüttenfamilie.",
-        "originEn": "Turchaninov was another Urals smelting family.",
-        "aboutDe": "Hüttenwerke im Ural trugen Adels- und Unternehmerstatus. Jekaterinburg organisierte das Bergamt.",
-        "aboutEn": "Smelters in the Urals fed noble and entrepreneurial status. Yekaterinburg organised the mining board. The name belongs to the documented mining elite.",
-        "source": "https://en.wikipedia.org/wiki/Yekaterinburg",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Yekaterinburg"
+        "sourceLabel": "Wikipedia — Demidov"
       },
       {
         "name": "Харитоновы · Kharitonov",
-        "originDe": "Die Charitonows waren eine Kaufmannsfamilie in Jekaterinburg; das Charitonow-Haus ist Stadterbe.",
-        "originEn": "The Kharitonovs were a merchant family in Yekaterinburg; the Kharitonov House is city heritage.",
-        "aboutDe": "Ural-Handel und das Bergbaumilieu bauten bürgerliche Vermögen auf; das Stadtpalais zeigt den Stand. Jekaterinburg ist der klare Stadtbezug.",
-        "aboutEn": "Urals trade and the mining milieu built merchant fortunes; the mansion shows status. Yekaterinburg is the clear city link.",
-        "source": "https://en.wikipedia.org/wiki/Yekaterinburg",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Yekaterinburg"
+        "originDe": "Rastorgujew–Charitonow-Villa; Lew Rastorgujew, Charitonow-Erben.",
+        "originEn": "Rastorguyev–Kharitonov estate; Lev Rastorguyev, Kharitonov heirs.",
+        "aboutDe": "Die Villa Rastorgujew–Charitonow auf dem Wosnessenskaja-Hügel (K. Liebknecht 44) wurde 1794–1824 erbaut; Kaufmann Lew Iwanowitsch Rastorgujew kaufte 1798 das Grundstück und errichtete die Steinhäuser, später Charitonow-Erben. Der klassizistische Gutshof mit Park ist eines der wichtigsten Ensembles Jekaterinburgs.",
+        "aboutEn": "The Rastorguyev–Kharitonov estate on Voznesenskaya Hill (K. Liebknecht 44) was built 1794–1824; merchant Lev Ivanovich Rastorguyev bought the plot in 1798 and raised the stone houses, later held by Kharitonov heirs. The neoclassical town estate with park is one of Yekaterinburg’s chief ensembles.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%A3%D1%81%D0%B0%D0%B4%D1%8C%D0%B1%D0%B0_%D0%A0%D0%B0%D1%81%D1%82%D0%BE%D1%80%D0%B3%D1%83%D0%B5%D0%B2%D1%8B%D1%85_%E2%80%94_%D0%A5%D0%B0%D1%80%D0%B8%D1%82%D0%BE%D0%BD%D0%BE%D0%B2%D1%8B%D1%85",
+        "sourceLabel": "Wikipedia — Усадьба Расторгуевых — Харитоновых"
       },
       {
         "name": "Рязановы · Ryazanov",
-        "originDe": "Die Rjasanows waren eine weitere dokumentierte Kaufmannsfamilie Jekaterinburgs.",
-        "originEn": "The Ryazanovs were another documented Yekaterinburg merchant family.",
-        "aboutDe": "Die Rjasanows waren Jekaterinburger Kaufleute; das Rjasanow-Haus ist Stadterbe. Ural-Handel trug das Vermögen. Jekaterinburg war klarer Sitz.",
-        "aboutEn": "The Ryazanovs were Yekaterinburg merchants; the Ryazanov House is city heritage. Urals trade built their fortune. Yekaterinburg was clearly the seat.",
-        "source": "https://en.wikipedia.org/wiki/Yekaterinburg",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Yekaterinburg"
-      },
-      {
-        "name": "Злоказовы · Zlokazov",
-        "originDe": "Die Slokasows waren eine Industriellen-/Kaufmannsfamilie im Uralraum mit Jekaterinburg-Bezug.",
-        "originEn": "The Zlokazovs were an industrial/merchant family in the Urals with Yekaterinburg ties.",
-        "aboutDe": "Die Slokasows erscheinen in Ural-Unternehmerlisten als Fabrik- und Handelshaus um Jekaterinburg. Fabrik- und Handelsvermögen prägte die Region. Jekaterinburg war Geschäftszentrum.",
-        "aboutEn": "The Zlokazovs appear in Urals entrepreneur lists as a factory and trading house around Yekaterinburg. Factory and trade wealth shaped the region. Yekaterinburg was the business centre.",
-        "source": "https://en.wikipedia.org/wiki/Yekaterinburg",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Yekaterinburg"
+        "originDe": "Terenti / Jakim Rjasanow; Salzsiederei, Gold, Villen an der Iset.",
+        "originEn": "Terenty / Yakim Ryazanov; tallow works, gold, Iset town estates.",
+        "aboutDe": "Die Rjasanows, altgläubige Kaufleute aus Schartasch, gehörten zu den reichsten Häusern Jekaterinburgs; Kapital kam aus Salzsiederei und später Gold. Terenti M. Rjasanow begann 1815 den Bau der Großen Rjasanow-Villa (heute Kuibyschew/Sibirski-Prospekt) mit Architekt M. P. Malachow; Jakim Merkurjewitsch (1777–1849), Kaufmann 1. Gilde, war dreimal Stadthaupt. Jekaterinburg war klarer Sitz.",
+        "aboutEn": "The Ryazanovs, Old Believer merchants from Shartash, ranked among Yekaterinburg’s richest houses; capital came from tallow rendering and later gold. Terenty M. Ryazanov began the Great Ryazanov estate in 1815 (today Kuibyshev/Sibirsky Prospect) with architect M. P. Malakhov; Yakim Merkuryevich (1777–1849), 1st-guild merchant, was city head three times. Yekaterinburg was clearly the seat.",
+        "source": "https://xn-----8kca8cc4agt0f.xn--p1ai/places/detail/usadby-roda-ryazanovykh/",
+        "sourceLabel": "Мы — с Урала — Усадьбы рода Рязановых"
       }
     ],
     "vocab": [
@@ -8051,7 +8024,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "khanty-mansiysk": {
     "leadDe": "Für Khanty Mansiysk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -8804,47 +8779,31 @@
     },
     "powerful": [
       {
-        "name": "Утямышевы · Utyamyshev",
-        "originDe": "Die Utjamychews sind eine dokumentierte tatarische Fürstenlinie der Elite von Kasan.",
-        "originEn": "The Utyamyshevs are a documented Tatar princely line of Kazan’s elite.",
-        "aboutDe": "Kasan als Khanats- und spätere tatarische Hauptstadt bundelte solche Häuser. Land- und Amtsrechte sicherten Status. Der Name bleibt regional belegt.",
-        "aboutEn": "Kazan as khanate and later Tatar capital pooled such houses. Land and office rights secured status. The name remains attested regionally."
-      },
-      {
         "name": "Апанаевы · Apanayev",
-        "originDe": "Die Apanajews waren eine reiche tatarische Kaufmannsfamilie in Kasan.",
-        "originEn": "The Apanayevs were a wealthy Tatar merchant family in Kazan.",
-        "aboutDe": "Handel und Stadtstiftungen prägten das tatarische Bürgertum. Moscheen und Häuser tragen Spuren der Familie. Apanajew ist ein klarer Kasaner Dynastiename.",
-        "aboutEn": "Trade and civic endowments shaped the Tatar bourgeoisie. Mosques and houses carry family traces. Apanayev is a clear Kazan dynasty name.",
-        "source": "https://en.wikipedia.org/wiki/Kazan",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Kazan"
+        "originDe": "Apanajew-Mahalla; Unterhalt der Apanajew-Moschee, Starotatarische Sloboda.",
+        "originEn": "Apanayev mahalla; upkeep of Apanayev Mosque, Old Tatar Sloboda.",
+        "aboutDe": "In der Starotatarischen Sloboda Kasans lebten die Kaufleute Apanajew in der Mahalla der späteren Apanajew-Moschee (Kayum-Nasyri-Str. 29); die 1768–1771 von J. Sultangalejew erbaute Moschee erhielt ihren Namen nach den Apanajews, die ihren Unterhalt finanzierten. Handel und Stiftungen prägten das tatarische Bürgertum Kasans.",
+        "aboutEn": "In Kazan’s Old Tatar Sloboda the Apanayev merchants lived in the mahalla of the later Apanayev Mosque (Kayum Nasyri St 29); the mosque built 1768–1771 by Y. Sultangaleev took its name from the Apanayevs who funded its upkeep. Trade and endowments shaped Kazan’s Tatar bourgeoisie.",
+        "source": "https://tatarica.org/ru/razdely/kultura/iskusstvo/arhitektura/zdaniya-i-sooruzheniya/apanaevskaya-mechet",
+        "sourceLabel": "Tatarica — Апанаевская мечеть"
       },
       {
         "name": "Юнусовы · Yunusov",
-        "originDe": "Die Junussows waren eine weitere bekannte tatarische Kaufmannsdynastie Kasans.",
-        "originEn": "The Yunusovs were another well-known Tatar merchant dynasty of Kazan.",
-        "aboutDe": "Fernhandel trug städtisches Vermögen. Familiennetzwerke prägten die Altstadt. Der Name ist in der Lokalgeschichte dokumentiert.",
-        "aboutEn": "Long-distance trade fed urban wealth. Family networks shaped the old town. The name is documented in local history.",
-        "source": "https://en.wikipedia.org/wiki/Kazan",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Kazan"
+        "originDe": "Gubaidulla Junussow; Seifen-/Lederwerke, Junussow-Platz, Sennaja-Moschee.",
+        "originEn": "Gubaidulla Yunusov; soap/leather works, Yunusov Square, Sennaya Mosque.",
+        "aboutDe": "Gubaidulla Muchamadrachimowitsch Junussow (1776–1842), Kaufmann 1. Gilde, besaß Seifen- und zwei Lederwerke und handelte bis nach China; Ende der 1830er überstieg sein Kapital 3 Mio. Rubel. Die Fläche vor seiner Villa heißt Junussow-Platz; 1849 entstand die Sennaja-/Junussow-Moschee. Kasan war klarer Sitz der Dynastie.",
+        "aboutEn": "Gubaidulla Mukhammadrakhimovich Yunusov (1776–1842), 1st-guild merchant, owned a soap works and two leather plants and traded as far as China; by the late 1830s his capital exceeded 3 million rubles. The square before his mansion is Yunusov Square; in 1849 the Sennaya/Yunusov Mosque rose. Kazan was clearly the dynasty’s seat.",
+        "source": "https://tatarica.org/ru/razdely/istoriya/novoe-vremya/personalii/yunusovy",
+        "sourceLabel": "Tatarica — Юнусовы"
       },
       {
         "name": "Оконишниковы · Okonishnikov",
-        "originDe": "Die Okonischnikows waren eine russische Kaufmannsfamilie in Kasan.",
-        "originEn": "The Okonishnikovs were a Russian merchant family in Kazan.",
-        "aboutDe": "Stadtpalais und Handel zeigen Status. Kasan als Wolga-Handelsstadt war ihr Umfeld. Der Name ist lokal belegt.",
-        "aboutEn": "Town mansions and trade show status. Kazan as a Volga trading city was their setting. The name is locally attested.",
-        "source": "https://en.wikipedia.org/wiki/Kazan",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Kazan"
-      },
-      {
-        "name": "Ушковы · Ushkov",
-        "originDe": "Uschkow war eine Industriellenfamilie mit Kasan-/Wolga-Bezug.",
-        "originEn": "Ushkov was an industrial family with Kazan/Volga ties.",
-        "aboutDe": "Die Uschkows waren eine Wolga-Industriellenfamilie mit Chemiewerken und Fabriken im Raum Kasan. Industriekapital trug Vermögen. Kasan lag in ihrem Wirkungsraum.",
-        "aboutEn": "The Ushkovs were a Volga industrial family with chemical plants and factories in the Kazan area. Industrial capital carried wealth. Kazan lay in their sphere of activity.",
-        "source": "https://en.wikipedia.org/wiki/Kazan",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Kazan"
+        "originDe": "Iwan Petrowitsch Okonischnikow; Handelsfirma 1891, größte Mühle des Gouvernements.",
+        "originEn": "Ivan Petrovich Okonishnikov; trading house 1891, governorate’s largest mill.",
+        "aboutDe": "Iwan Petrowitsch Okonischnikow (1824–1904) gründete 1891 mit Söhnen Michail und Konstantin das Handelshaus „Iwan Okonischnikow und Söhne“ (300.000 Rubel) für Grütz-/Mehlhandel; Kontor in seinem Haus an der Bolschaja Prolomnaja (heute Bauman). 1895 bauten sie in Petschischtschi die größte Walzenmühle des Kasaner Gouvernements (Goldmedaille Paris 1900). Kasan war Sitz.",
+        "aboutEn": "Ivan Petrovich Okonishnikov (1824–1904) founded in 1891 with sons Mikhail and Konstantin the trading house “Ivan Okonishnikov and Sons” (300,000 rubles) for flour goods; the office was in his house on Bolshaya Prolomnaya (today Bauman). In 1895 they built at Pechishchi the largest roller mill in Kazan Governorate (gold medal, Paris 1900). Kazan was the seat.",
+        "source": "https://xn--80abkcbbjhf1atbh1aqfc.xn--p1ai/okonishnikovy",
+        "sourceLabel": "Наследие предпринимателей — Оконишниковы"
       }
     ],
     "vocab": [
@@ -8864,7 +8823,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "ulyanovsk": {
     "leadDe": "Für Ulyanovsk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -12252,39 +12213,39 @@
       },
       {
         "name": "Морозовы · Morozov",
-        "originDe": "Die Morosows waren eine großen Moskauer Kaufmanns-/Textildynastie der Altgläubigen.",
-        "originEn": "The Morozovs were a major Moscow Old Believer merchant/textile dynasty.",
-        "aboutDe": "Fabriken und Mäzenatentum prägten das Moskauer Bürgertum. Theaterförderung zeigte kulturelles Kapital. Morosow steht für vorrevolutionären Industrie-Reichtum.",
-        "aboutEn": "Factories and patronage shaped Moscow’s bourgeoisie. Theatre funding showed cultural capital. Morozov stands for pre-revolutionary industrial wealth.",
-        "source": "https://en.wikipedia.org/wiki/Morozov_family",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Morozov_family"
+        "originDe": "Sawwa Timofejewitsch Morosow; Textilfabriken, Mäzen des MChAT.",
+        "originEn": "Savva Timofeyevich Morozov; textile mills, MKhAT patron.",
+        "aboutDe": "Sawwa Timofejewitsch Morosow (1862–1905), Erbe der altgläubigen Textildynastie aus Sujewo, leitete die Nikolskaja-Manufaktur und finanzierte den Bau des Moskauer Künstlertheaters (MChAT). Ahnherr Sawwa Wassiljewitsch kaufte sich und fünf Söhne aus der Leibeigenschaft und baute vier Fabriken. Moskau war Zentrum von Handelshaus und Mäzenatentum.",
+        "aboutEn": "Savva Timofeyevich Morozov (1862–1905), heir of the Old Believer textile dynasty from Zuyevo, ran the Nikolskaya manufactory and funded the building of the Moscow Art Theatre (MKhAT). Ancestor Savva Vasilyevich bought himself and five sons out of serfdom and built four factories. Moscow was the centre of the trading house and patronage.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D1%80%D0%BE%D0%B7%D0%BE%D0%B2,_%D0%A1%D0%B0%D0%B2%D0%B2%D0%B0_%D0%A2%D0%B8%D0%BC%D0%BE%D1%84%D0%B5%D0%B5%D0%B2%D0%B8%D1%87",
+        "sourceLabel": "Wikipedia — Савва Тимофеевич Морозов"
       },
       {
         "name": "Третьяковы · Tretyakov",
-        "originDe": "Die Tretjakows waren Moskauer Kaufmannsmäzene der berühmten Galerie.",
-        "originEn": "The Tretyakovs were Moscow merchant patrons of the famous gallery.",
-        "aboutDe": "Pawel Tretjakow stiftete die Sammlung, die zur Nationalgalerie wurde. Handelsvermögen wurde Kulturmacht. Der Name definiert Moskaus Kunstmäzenatentum.",
-        "aboutEn": "Pavel Tretyakov endowed the collection that became a national gallery. Trading wealth became cultural power. The name defines Moscow art patronage.",
+        "originDe": "Pawel Michailowitsch Tretjakow; Galerie, Kaufmannsbank.",
+        "originEn": "Pavel Mikhailovich Tretyakov; gallery, merchant bank.",
+        "aboutDe": "Pawel Michailowitsch Tretjakow (1832–1898), Moskauer Kaufmann und Mitgründer der Moskauer Kaufmannsbank, sammelte ab 1854 russische Kunst und schenkte die Sammlung der Stadt; daraus wurde die Tretjakow-Galerie. Handelsvermögen (ca. 4,4 Mio. Rubel) wurde Kulturmacht. Moskau trägt seinen Namen in Galerie und Gasse.",
+        "aboutEn": "Pavel Mikhailovich Tretyakov (1832–1898), Moscow merchant and co-founder of the Moscow Merchant Bank, collected Russian art from 1854 and gave the collection to the city—forming the Tretyakov Gallery. Trading wealth (about 4.4 million rubles) became cultural power. Moscow keeps his name in the gallery and Tretyakov Drive.",
         "source": "https://en.wikipedia.org/wiki/Pavel_Tretyakov",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Pavel_Tretyakov"
+        "sourceLabel": "Wikipedia — Pavel Tretyakov"
       },
       {
         "name": "Рябушинские · Ryabushinsky",
-        "originDe": "Die Rjabulinskis waren Moskauer Bank-/Industrieunternehmer der Altgläubigen.",
-        "originEn": "The Ryabushinskys were Moscow Old Believer banking/industrial entrepreneurs.",
-        "aboutDe": "Banken und Fabriken vernetzten sie mit der nationalen Elite. Jugendstil-Villen zeigen ihren Status. Sie gehören zur Spitze des Moskauer Großbürgertums.",
-        "aboutEn": "Banks and factories linked them to the national elite. Art Nouveau villas show their status. They rank at the top of Moscow’s grande bourgeoisie.",
-        "source": "https://en.wikipedia.org/wiki/Ryabushinsky_family",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Ryabushinsky_family"
+        "originDe": "Stepan Pawlowitsch Rjabuschinski; Schechtel-Villa Malaja Nikitskaja.",
+        "originEn": "Stepan Pavlovich Ryabushinsky; Shekhtel mansion, Malaya Nikitskaya.",
+        "aboutDe": "Stepan Pawlowitsch Rjabuschinski, Bankier und Fabrikant, ließ 1900–1903 von Fjodor Schechtel die Jugendstil-Villa in der Malaja Nikitskaja 6 errichten (heute Gorki-Museum). Die Brüder Rjabuschinski führten Banken und Textilwerke an der Spitze des Moskauer Großbürgertums. Moskau war klarer Sitz.",
+        "aboutEn": "Stepan Pavlovich Ryabushinsky, banker and manufacturer, had Fyodor Shekhtel build the 1900–1903 Art Nouveau mansion at Malaya Nikitskaya 6 (now the Gorky Museum). The Ryabushinsky brothers ran banks and textile mills at the top of Moscow’s grande bourgeoisie. Moscow was clearly the seat.",
+        "source": "https://um.mos.ru/houses/osobnyak-ryabushinskogo/",
+        "sourceLabel": "Узнай Москву — Особняк Рябушинского"
       },
       {
         "name": "Мамонтовы · Mamontov",
-        "originDe": "Die Mamontows waren Moskauer Kaufmannsmäzene (Sawwa Mamontow).",
-        "originEn": "The Mamontovs were Moscow merchant patrons (Savva Mamontov).",
-        "aboutDe": "Eisenbahn- und Industrievermögen finanzierte die Künstlerkolonie Abramtsewo. Mäzenatentum machte den Namen kulturgeschichtlich berühmt. Es ist eine klar benannte Moskauer Dynastie.",
-        "aboutEn": "Rail and industrial wealth funded the Abramtsevo artists’ colony. Patronage made the name culturally famous. It is a clearly named Moscow dynasty.",
+        "originDe": "Sawwa Iwanowitsch Mamontow; Moskau-Jaroslawl-Bahn, Abramtsewo.",
+        "originEn": "Savva Ivanovich Mamontov; Moscow–Yaroslavl Railway, Abramtsevo.",
+        "aboutDe": "Sawwa Iwanowitsch Mamontow (1841–1918) erbte Anteile an der Moskau-Jaroslawl-Bahn, wurde 1872 deren Vorsitzender und baute Strecken nach Wologda und Kostroma. 1870 kaufte er Abramtsewo nördlich von Moskau und gründete die Künstlerkolonie; er finanzierte auch die Privatoper. Eisenbahnvermögen und Mäzenatentum banden den Namen an Moskau.",
+        "aboutEn": "Savva Ivanovich Mamontov (1841–1918) inherited shares in the Moscow–Yaroslavl Railway, became its chairman in 1872 and built lines toward Vologda and Kostroma. In 1870 he bought Abramtsevo north of Moscow and founded the artists’ colony; he also funded the Private Opera. Railway wealth and patronage tied the name to Moscow.",
         "source": "https://en.wikipedia.org/wiki/Savva_Mamontov",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Savva_Mamontov"
+        "sourceLabel": "Wikipedia — Savva Mamontov"
       }
     ],
     "vocab": [
