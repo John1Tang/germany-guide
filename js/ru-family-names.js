@@ -7363,13 +7363,22 @@
         "sourceLabel": "Администрация Нарьян-Мара — Почетный гражданин… Александр Савальский (11.01.2025)"
       },
       {
-                "name": "Сенокосовы · Senokosov",
+        "name": "Сенокосовы · Senokosov",
         "originDe": "Grigori Stepanowitsch Senokossow (1928–2018); Direktor der Narjan-Marer Kraftstation 1962–2009; Verdienter Energetiker der RF; Ehrenbürger von Narjan-Mar (1995).",
         "originEn": "Grigory Stepanovich Senokosov (1928–2018); director of the Naryan-Mar power station 1962–2009; Honoured Power Engineer of the Russian Federation; honorary citizen of Naryan-Mar (1995).",
         "aboutDe": "Grigori Stepanowitsch Senokossow, geboren am 2. Januar 1928, kam 1953 nach Narjan-Mar und arbeitete von 1953 bis 1962 als Elektroingenieur im Narjan-Marer Seehafen; 1962 wurde er Direktor der städtischen Kraftstation und blieb es bis 2009, 47 Jahre lang. Unter seiner Leitung wurde die Station 1965 auf 3220 kW ausgebaut, später kamen weitere Dieselaggregate und ab den 1970er Jahren Gasturbinen hinzu; 1971 trieb er die Kabelverlegung zur Fernsehstation „Orbita“ in Telwiska voran, die das Fernsehen für die Stadt und den Kreis ermöglichte. 1995 wurde er Ehrenbürger von Narjan-Mar; ausgezeichnet wurde er unter anderem mit dem Orden „Ehrenzeichen“, und sein Enkel Jewgeni führt das Unternehmen weiter.",
         "aboutEn": "Grigory Stepanovich Senokosov, born 2 January 1928, came to Naryan-Mar in 1953 and worked from 1953 to 1962 as an electrical engineer at the Naryan-Mar sea port; in 1962 he became director of the city power station and held the post until 2009, for 47 years. Under his leadership the station was expanded to 3,220 kW by 1965, later gaining more diesels and from the 1970s gas turbines; in 1971 he drove the cable laying to the “Orbita” television station at Telviska that brought television to the city and the okrug. In 1995 he was named an honorary citizen of Naryan-Mar; he was awarded, among other honours, the Order of the Badge of Honour, and his grandson Evgeny still runs the enterprise.",
         "source": "http://nvinder.ru/article/vypusk-no-87-20718-ot-16-avgusta-2018-g/33196-vernoe-serdce-grigoriya-senokosova",
         "sourceLabel": "Няръяна вындер — Верное сердце Григория Сенокосова (16.08.2018); история ГУП НАО «Нарьян-Марская электростанция» (https://nm-energy.ru/o-predpriyatii/istoriya-predpriyatiya/); NAO24 / памятные даты НАО (рождение 2.01.1928)"
+      },
+      {
+        "name": "Артеевы · Arteev",
+        "originDe": "Anatoli Dmitrijewitsch Artejew (1931–2007); stellvertretender Vorsitzender des Narjan-Marer Stadtexekutivkomitees (ab 1959); Zweiter Sekretär des Nenezischen Kreisparteikomitees 1959–1988; Ehrenbürger von Narjan-Mar (2007).",
+        "originEn": "Anatoly Dmitrievich Arteev (1931–2007); deputy chair of the Naryan-Mar city executive committee (from 1959); second secretary of the Nenets okrug party committee 1959–1988; honorary citizen of Naryan-Mar (2007).",
+        "aboutDe": "Anatoli Dmitrijewitsch Artejew kam 1953 nach Narjan-Mar und arbeitete im Seehafen, zuletzt als stellvertretender Hafenleiter für den Betrieb; im März 1959 wurde er stellvertretender Vorsitzender des Stadtexekutivkomitees und bald Zweiter Sekretär der Kreisparteiorganisation. In den 1970er Jahren organisierte er maßgeblich die Verlegung der Gasleitung vom Feld Wassilkowo und die Gasversorgung der Stadt; in seinem Verantwortungsbereich lagen auch der Ausbau der örtlichen Luftfahrt und des Flughafens, der Bau der Fernsehstation „Orbita“ in Telwiska und die Brücken über die Katschgortiner und Lessosawodsker Flussarme. 2007 wurde er Ehrenbürger von Narjan-Mar.",
+        "aboutEn": "Anatoly Dmitrievich Arteev came to Naryan-Mar in 1953 and worked at the sea port, rising to deputy port chief for operations; in March 1959 he became deputy chair of the city executive committee and soon second secretary of the okrug party organisation. In the 1970s he took a leading part in laying the gas pipeline from the Vasilkovo field and in gasifying the city; his remit also covered the growth of local aviation and the airport, construction of the “Orbita” television station at Telviska, and bridges over the Kachgortin and Lesozavodskaya channels. In 2007 he was named an honorary citizen of Naryan-Mar.",
+        "source": "https://nao-news.net/society/2026/04/18/75294.html",
+        "sourceLabel": "nao-news.net — 95 лет со дня рождения Анатолия Артеева (18.04.2026; по материалам adm-nmar.ru)"
       }
     ],
     "vocab": [
@@ -7390,8 +7399,6 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "yakutsk": {
     "leadDe": "Für Yakutsk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -13041,8 +13048,8 @@
       },
       {
         "name": "Гоевы · Goev",
-        "originDe": "Alexander Iwanowitsch Gojew (1947–2014); Generaldirektor des Krasnogorsker Mechanischen Werks (KMZ) 1986–2006; Ehrenbürger des Krasnogorsker Bezirks (2004).",
-        "originEn": "Alexander Ivanovich Goev (1947–2014); general director of the Krasnogorsk Mechanical Plant (KMZ) 1986–2006; honorary citizen of Krasnogorsk District (2004).",
+        "originDe": "Alexander Iwanowitsch Gojew (1947–2014); Direktor des Krasnogorsker Mechanischen Werks (KMZ) 1986–2006 (ab 1993 Generaldirektor); Ehrenbürger des Krasnogorsker Bezirks (2004).",
+        "originEn": "Alexander Ivanovich Goev (1947–2014); director of the Krasnogorsk Mechanical Plant (KMZ) 1986–2006 (general director from 1993); honorary citizen of Krasnogorsk District (2004).",
         "aboutDe": "Alexander Iwanowitsch Gojew leitete von 1986 bis 2006 das Krasnogorsker Mechanische Werk, den größten Industriebetrieb der Stadt, und war ab 1993 dessen Generaldirektor. Unter seiner Leitung wurden neue Nachtsichtgeräte, Laser-Mikroanalysatoren und 1990 die Überblick-Zielkomplexe „Schkwal“ für Hubschrauber und Flugzeuge in die Fertigung genommen; 1988 wurde der optoelektronische Weltraumüberwachungskomplex „Okno“ montiert und 1999 in den Kampfeinsatz genommen. 2004 erhielt das Werk den Status eines föderalen Wissenschafts- und Produktionszentrums; Gojew war Doktor der technischen Wissenschaften und wurde 2004 Ehrenbürger des Krasnogorsker Bezirks.",
         "aboutEn": "Alexander Ivanovich Goev led the Krasnogorsk Mechanical Plant, the city’s largest industrial enterprise, from 1986 to 2006 and was its general director from 1993. Under his leadership the plant put new night-vision devices, laser microanalysers and, in 1990, the “Shkval” survey-and-sighting systems for helicopters and aircraft into production; in 1988 the “Okno” optoelectronic space-surveillance complex was assembled and in 1999 placed on combat duty. In 2004 the plant received Federal Research and Production Centre status; Goev held a doctorate in technical sciences and in 2004 was named an honorary citizen of Krasnogorsk District.",
         "source": "https://ru.wikipedia.org/wiki/%D0%93%D0%BE%D0%B5%D0%B2,_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80_%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%87",
