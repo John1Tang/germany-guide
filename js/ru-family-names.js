@@ -907,10 +907,20 @@
         "name": "Крейчи · Krejci",
         "originDe": "Anton Filippowitsch Krejtschi; Möbelfabrik an der Markowa 42.",
         "originEn": "Anton Filippovich Krejci; furniture factory at Markova 42.",
-        "aboutDe": "Anton Filippowitsch Krejtschi eröffnete 1882 an der Ecke Moskowskaja/Marjinskaja eine Möbelwerkstatt und baute im letzten Jahrzehnt des 19. Jahrhunderts an der Woksalnyj-Prospekt (heutige Markowa 42) eine Dampfmöbelfabrik mit Kessel, Hobel- und Drehbänken. Jahresumsatz etwa 20 000 Rubel; 1914 arbeiteten 27 Mann an geschnitzten Möbeln, Parkett, Türen und Fensterrahmen für den Wladikawkaser Hausbau—Stücke liefen auch auf der Charkower Messe.",
+        "aboutDe": "Anton Filippowitsch Krejtschi eröffnete 1882 an der Ecke Moskowskaja/Marjinskaja eine Möbelwerkstatt und baute im letzten Jahrzehnt des 19. Jahrhunderts am Woksalnyj-Prospekt (heutige Markowa 42) eine Dampfmöbelfabrik mit Kessel, Hobel- und Drehbänken. Jahresumsatz etwa 20 000 Rubel; 1914 arbeiteten 27 Mann an geschnitzten Möbeln, Parkett, Türen und Fensterrahmen für den Wladikawkaser Hausbau—Stücke liefen auch auf der Charkower Messe.",
         "aboutEn": "Anton Filippovich Krejci opened a furniture workshop in 1882 at the Moskovskaya/Maryinskaya corner and in the last decade of the nineteenth century built on Vokzalny Prospekt (today Markova 42) a steam furniture factory with boiler, planers and lathes. Yearly turnover about 20,000 rubles; in 1914 twenty-seven workers made carved furniture, parquet, doors and window frames for Vladikavkaz house-building—pieces also shown at the Kharkov fair.",
         "source": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D0%B1%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D1%84%D0%B0%D0%B1%D1%80%D0%B8%D0%BA%D0%B0_%D0%90._%D0%A4._%D0%9A%D1%80%D0%B5%D0%B9%D1%87%D0%B8",
         "sourceLabel": "Wikipedia — Furniture factory of A. F. Krejci"
+      }
+    ,
+      {
+        "name": "Штейнгель · Steinheil",
+        "originDe": "Baron Leonard Wassiljewitsch Schteingel mit Wladimir Iossifowitsch Grosmani; Ziegel-/Dachziegelwerk Wladikawkas 1880.",
+        "originEn": "Baron Leonard Vasilyevich Steinheil with Vladimir Iosifovich Grozmani; brick/tile works Vladikavkaz 1880.",
+        "aboutDe": "Baron Leonard Wassiljewitsch Schteingel und der Zivilingenieur Wladimir Iossifowitsch Grosmani eröffneten 1880 in Wladikawkas (Zerkownaja, eigenes Haus) ein Ziegel- und Dachziegelwerk; Stempel „Schteingel“/„Grosmani“ tragen die Ziegel der Stadtmitte. 1914 arbeiteten 150 Mann an einem 16-PS-Ölmotor und erzeugten für 70 000 Rubel—Tausend Ziegel kosteten 9 Rubel.",
+        "aboutEn": "Baron Leonard Vasilyevich Steinheil and civil engineer Vladimir Iosifovich Grozmani opened in 1880 in Vladikavkaz (Tserkovnaya, their own house) a brick and tile works; stamps “Steinheil”/“Grozmani” mark bricks of the city centre. In 1914 one hundred fifty workers on a 16 hp oil engine produced 70,000 rubles’ worth—a thousand bricks cost 9 rubles.",
+        "source": "https://cegla.ru/istoricheskaya-spravka/kirpichi-s-klejmami-shtejngel-i-grozmani/",
+        "sourceLabel": "Cegla — Steinheil & Grozmani brick stamps / 1914 factory list"
       }
     ],
     "vocab": [
@@ -930,9 +940,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "magas": {
     "leadDe": "Für Magas gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -3482,16 +3490,7 @@
         "source": "https://www.chita.ru/text/gorod/2023/09/06/72655178/",
         "sourceLabel": "ЧИТА.ру — Пассаж Второва (Анохина 63)"
       }
-    ,
-      {
-        "name": "Лукины · Lukin",
-        "originDe": "Michail Timofejewitsch Lukin; Kaufmann 2. Gilde aus Sretensk; Bier-, Seifen- und Sodawerke in Tschita.",
-        "originEn": "Mikhail Timofeevich Lukin; 2nd-guild merchant from Sretensk; beer, soap and soda works in Chita.",
-        "aboutDe": "Michail Timofejewitsch Lukin (1875–?), Kaufmann 2. Gilde aus Sretensk, besaß in Tschita die Brauerei auf der Bolschoi-Insel mit Kwass-Abteilung, ein Depot für Mineralwasser „Schiwanda“ und 1912 mit R. M. Sawrassow das erste Soda- und Seifenwerk der Stadt—dort lief auch Tschitas erster kerosingetriebener Lastwagen. Er war Duma-Mitglied (1910–14) und Agent der Sankt-Petersburger Versicherungsgesellschaft.",
-        "aboutEn": "Mikhail Timofeevich Lukin (1875–?), a 2nd-guild merchant from Sretensk, owned in Chita the brewery on Bolshoi Island with a kvass section, a depot for “Shivanda” mineral water, and in 1912 with R. M. Savrasov the city’s first soda and soap works—where Chita’s first kerosene truck also ran. He sat on the city duma (1910–14) and was agent of the St Petersburg insurance society.",
-        "source": "https://ez.chita.ru/encycl/person/?id=3057",
-        "sourceLabel": "Encyclopedia of Transbaikalia — M. T. Lukin"
-      }
+    
     ],
     "vocab": [
       {
@@ -3511,8 +3510,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
-    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
+    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "blagoveshchensk": {
     "leadDe": "Für Blagoveshchensk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -3646,8 +3645,8 @@
         "name": "Кувшиновы · Kuvshinov",
         "originDe": "Fjodor Kusmitsch Kuwschinow; Molokaner; Handelshaus und größte Dampfmühle Blagoweschtschensks.",
         "originEn": "Fyodor Kuzmich Kuvshinov; Molokan; trading house and Blagoveshchensk’s largest steam mill.",
-        "aboutDe": "Fjodor Kusmitsch Kuwschinow gründete am 15. September 1905 das Handelshaus „F. K. Kuwschinow mit Söhnen“ (Irkutskaja 14) und setzte die größte Dampfmühle der Stadt in Gang—250 PS Compound-Maschinen, 2500 Pud Grieß und 8000 Pud Mehl Tagesleistung, Speicher für 500 000 Pud; das Werk wurde auf der Nischni-Nowgoroder Messe ausgezeichnet. Die Söhne (u. a. Andrej als Geschäftsführer) führten auch Dampfer, Sägerei und Läden; das Mühlengebäude an der heutigen Gorkogo 15 steht noch.",
-        "aboutEn": "Fyodor Kuzmich Kuvshinov founded on 15 September 1905 the trading house “F. K. Kuvshinov with Sons” (Irkutskaya 14) and started the city’s largest steam mill—250 hp Compound engines, 2,500 pud of fine flour and 8,000 pud of ordinary flour a day, warehouses for 500,000 pud; the works were noted at the Nizhny Novgorod fair. Sons (including Andrei as managing partner) also ran steamers, a sawmill and shops; the mill building at today’s Gorkogo 15 still stands.",
+        "aboutDe": "Fjodor Kusmitsch Kuwschinow gründete am 15. September 1905 das Handelshaus „F. K. Kuwschinow mit Söhnen“ (Irkutskaja 14) und setzte die größte Dampfmühle der Stadt in Gang—250 PS Compound-Maschinen, 2500 Pud Feinmehl (Kruptschatka) und 8000 Pud Mehl einfachen Mahlgrads Tagesleistung, Speicher für 500 000 Pud; das Werk wurde auf der Nischni-Nowgoroder Messe ausgezeichnet. Die Söhne (u. a. Andrej als Geschäftsführer) führten auch Dampfer und Läden; das Mühlengebäude an der heutigen Gorkogo 15 steht noch.",
+        "aboutEn": "Fyodor Kuzmich Kuvshinov founded on 15 September 1905 the trading house “F. K. Kuvshinov with Sons” (Irkutskaya 14) and started the city’s largest steam mill—250 hp Compound engines, 2,500 pud of fine flour (krupchatka) and 8,000 pud of ordinary flour a day, warehouses for 500,000 pud; the works were noted at the Nizhny Novgorod fair. Sons (including Andrei as managing partner) also ran steamers and shops; the mill building at today’s Gorkogo 15 still stands.",
         "source": "https://asn24.ru/news/culture/139613/",
         "sourceLabel": "ASN24 — Kuvshinov trading house / steam mill 1905"
       }
@@ -6016,6 +6015,16 @@
         "source": "https://journal.tversu.ru/index.php/history/article/view/1312",
         "sourceLabel": "Martsinovsky — Simferopol factory industry (Abrikosov fruit works)"
       }
+    ,
+      {
+        "name": "Ашкинази · Ashkinazi",
+        "originDe": "A. Aschkinasi mit D. Goflin; Tabakfabrik in Simferopol.",
+        "originEn": "A. Ashkinazi with D. Goflin; tobacco factory in Simferopol.",
+        "aboutDe": "Die Tabakfabrik von A. Aschkinasi und D. Goflin in Simferopol gehörte zu den größten Betrieben der Stadt um 1890 und stellte Blattabak und Papyrosy für etwa 62 550 Rubel im Jahr her. Zusammen mit der Abrikosow-Obstfabrik und der Dampfmühle Granat zählte sie zu den namentlich genannten Leitbetrieben der städtischen Industrie.",
+        "aboutEn": "The tobacco factory of A. Ashkinazi and D. Goflin in Simferopol ranked among the city’s largest plants around 1890 and made leaf tobacco and papyrosy for about 62,550 rubles a year. Together with the Abrikosov fruit works and Granat’s steam mill it was one of the named lead plants of the city’s industry.",
+        "source": "https://journal.tversu.ru/index.php/history/article/view/1312",
+        "sourceLabel": "Martsinovsky — Simferopol factory industry (Ashkinazi–Goflin tobacco)"
+      }
     ],
     "vocab": [
       {
@@ -6035,8 +6044,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "magadan": {
     "leadDe": "Für Magadan gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
