@@ -855,15 +855,6 @@
         "aboutEn": "Boris Grigoryevich Oganov was a Vladikavkaz merchant; his town mansion is protected as the “Mansion of merchant B. G. Oganov”. The trading firm “Kirakozov and Oganov” (from 1878) shows the scale of the business.",
         "source": "https://www.culture.ru/institutes/11745/osobnyak-kupca-b-g-oganova",
         "sourceLabel": "https://www.culture.ru/institutes/11745/osobnyak-kupca-b-g-oganova"
-      },
-      {
-        "name": "Дударовы · Dudorov",
-        "originDe": "Tagaurische Aldar-Familie am Terek bei Wladi­kawkas.",
-        "originEn": "Tagaur aldar family on the Terek near Vladikavkaz.",
-        "aboutDe": "Die Dudarows waren Aldare des Tagaur-Gesellschafts am Terek (Lars, Balta, Chmi) und stellten Offiziere bis zum Generalleutnant. Ihre Besitzungen kontrollierten Zugänge zur Darjal-Schlucht nördlich von Wladikawkas.",
-        "aboutEn": "The Dudorovs were aldar of the Tagaur society on the Terek (Lars, Balta, Chmi) and produced officers up to lieutenant general. Their holdings controlled approaches to the Darial gorge north of Vladikavkaz.",
-        "source": "https://ru.wikipedia.org/wiki/%D0%94%D1%83%D0%B4%D0%B0%D1%80%D0%BE%D0%B2%D1%8B",
-        "sourceLabel": "https://ru.wikipedia.org/wiki/%D0%94%D1%83%D0%B4%D0%B0%D1%80%D0%BE%D0%B2%D1%8B"
       }
     ],
     "vocab": [
@@ -884,8 +875,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "magas": {
     "leadDe": "Für Magas gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -1138,8 +1129,8 @@
         "name": "Кадыровы · Kadyrov",
         "originDe": "Achmat-Hadschi Kadyrow; erster Präsident Tschetscheniens, Moschee „Herz Tschetscheniens“.",
         "originEn": "Akhmat-Hadji Kadyrov; first president of Chechnya, “Heart of Chechnya” mosque.",
-        "aboutDe": "Achmat-Hadschi Kadyrow (1951–2004) war Mufti und ab 2003 erster Präsident der Tschetschenischen Republik; nach seinem Tod wurde die 2006–2008 erbaute Freitagsmoschee „Herz Tschetscheniens“ in Grosny nach ihm benannt (Eröffnung 17. Oktober 2008, ca. 10. 000 Plätze). Die Familie hält seither die politische Führung der Republik mit Sitz in Grosny.",
-        "aboutEn": "Akhmat-Hadji Kadyrov (1951–2004) was mufti and from 2003 first president of the Chechen Republic; after his death the Friday mosque “Heart of Chechnya,” built in Grozny in 2006–2008, was named for him (opened 17 October 2008, about 10,000 capacity). The family has since held the republic’s political leadership with Grozny as seat. Grozny is clearly the link of office and endowment.",
+        "aboutDe": "Achmat-Hadschi Kadyrow (1951–2004) war Mufti und ab 2003 erster Präsident der Tschetschenischen Republik; nach seinem Tod wurde die 2006–2008 erbaute Freitagsmoschee „Herz Tschetscheniens“ in Grosny nach ihm benannt (Eröffnung 17. Oktober 2008, ca. 10.000 Plätze). Die Familie hält seither die politische Führung der Republik mit Sitz in Grosny.",
+        "aboutEn": "Akhmat-Hadji Kadyrov (1951–2004) was mufti and from 2003 first president of the Chechen Republic; after his death the Friday mosque “Heart of Chechnya,” built in Grozny in 2006–2008, was named for him (opened 17 October 2008, about 10,000 capacity). The family has since held the republic’s political leadership with Grozny as seat.",
         "source": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B5%D1%80%D0%B4%D1%86%D0%B5_%D0%A7%D0%B5%D1%87%D0%BD%D0%B8",
         "sourceLabel": "Wikipedia — Сердце Чечни"
       },
@@ -1147,8 +1138,8 @@
         "name": "Чермоевы · Chermoyev",
         "originDe": "Tapa Arzujewitsch Tschermojew (1882–1937); Ölunternehmer, Premier der Bergrepublik.",
         "originEn": "Tapa Artsuevich Chermoyev (1882–1937); oil industrialist, Mountain Republic premier.",
-        "aboutDe": "Tapa (Abdul Medschid) Arzujewitsch Tschermojew wurde am 15. März 1882 in Grosny geboren; Vater General Arzu Tschermojew ließ sich nach dem Russisch-Türkischen Krieg dort nieder. Tapa, erblicher Adel ab 1899, wurde Ölunternehmer und vom 11. Mai bis 15. Dezember 1918 Premier der Republik der Bergvölker des Nordkaukasus. Grosny war Geburtsort und frühe Bühne der Dynastie.",
-        "aboutEn": "Tapa (Abdul Mejid) Artsuevich Chermoyev was born in Grozny on 15 March 1882; father General Artsu Chermoyev settled there after the Russo-Turkish War. Tapa, hereditary nobility from 1899, became an oil industrialist and from 11 May to 15 December 1918 premier of the Mountain Republic of the North Caucasus. Grozny was the dynasty’s birthplace and early stage.",
+        "aboutDe": "Tapa (Abdul Medschid) Arzujewitsch Tschermojew wurde am 15. März 1882 in Grosny geboren; Vater General Arzu Tschermojew ließ sich nach dem Russisch-Türkischen Krieg dort nieder. Tapa, erblicher Adel ab 1899, wurde Ölunternehmer und vom 11. Mai bis 15. Dezember 1918 Premier der Republik der Bergvölker des Nordkaukasus.",
+        "aboutEn": "Tapa (Abdul Mejid) Artsuevich Chermoyev was born in Grozny on 15 March 1882; father General Artsu Chermoyev settled there after the Russo-Turkish War. Tapa, hereditary nobility from 1899, became an oil industrialist and from 11 May to 15 December 1918 premier of the Mountain Republic of the North Caucasus.",
         "source": "https://ru.wikipedia.org/wiki/%D0%A7%D0%B5%D1%80%D0%BC%D0%BE%D0%B5%D0%B2,_%D0%A2%D0%B0%D0%BF%D0%B0_%D0%90%D1%80%D1%86%D1%83%D0%B5%D0%B2%D0%B8%D1%87",
         "sourceLabel": "Wikipedia — Чермоев, Тапа Арцуевич"
       }
@@ -1281,26 +1272,7 @@
         }
       ]
     },
-    "powerful": [
-      {
-        "name": "Шамхалы · Shamkhal",
-        "originDe": "Die Schamchale von Tarki prägten den Dagestaner Raum um Machatschkala.",
-        "originEn": "The Shamkhals of Tarki shaped the Dagestani space around Makhachkala.",
-        "aboutDe": "Die Schamchale von Tarki herrschten vom 16. bis 19. Jahrhundert über einen großen Teil Dagestans; ihre Residenz Tarki lag unmittelbar bei der späteren Stadt Machatschkala. Russische Verträge und Feldzüge endeten die Fürstenmacht, doch der Titel prägte die Region. Machatschkala wuchs als russische Hafen- und Verwaltungstadt neben diesem alten Zentrum.",
-        "aboutEn": "The Shamkhals of Tarki ruled much of Dagestan from the 16th to 19th centuries; their residence at Tarki sat immediately beside later Makhachkala. Russian treaties and campaigns ended the princely power, yet the title shaped the region. Makhachkala grew as a Russian port and administrative city next to that older centre.",
-        "source": "https://en.wikipedia.org/wiki/Shamkhalate_of_Tarki",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Shamkhalate_of_Tarki"
-      },
-      {
-        "name": "Далгаты · Dalgat",
-        "originDe": "Baschir Kerimowitsch Dalgat (1870–1934); Jurist, Ethnograph, Staatsanwalt der DagSSR.",
-        "originEn": "Bashir Kerimovich Dalgat (1870–1934); jurist, ethnographer, Dagestan ASSR prosecutor.",
-        "aboutDe": "Baschir Kerimowitsch Dalgat (5. 10. 1870 Urachi – 1934 Machatschkala), Darginer, studierte in Sankt Petersburg und wurde Kaukasologe, Ethnograph und Jurist. 1924–1925 war er Staatsanwalt der Dagestanischen ASSR und leitete die Justizabteilung des DagCIK; er starb in Machatschkala. Amt und Werk binden die Familie an die Hauptstadt.",
-        "aboutEn": "Bashir Kerimovich Dalgat (5 Oct 1870 Uraji – 1934 Makhachkala), a Dargin, studied in St Petersburg and became a Caucasologist, ethnographer and jurist. In 1924–1925 he was prosecutor of the Dagestan ASSR and headed the DagCIK justice department; he died in Makhachkala. Office and scholarship tie the family to the capital.",
-        "source": "https://ru.wikipedia.org/wiki/%D0%94%D0%B0%D0%BB%D0%B3%D0%B0%D1%82,_%D0%91%D0%B0%D1%88%D0%B8%D1%80_%D0%9A%D0%B5%D1%80%D0%B8%D0%BC%D0%BE%D0%B2%D0%B8%D1%87",
-        "sourceLabel": "Wikipedia — Далгат, Башир Керимович"
-      }
-    ],
+    "powerful": [],
     "vocab": [
       {
         "de": "der Familienname",
@@ -1319,8 +1291,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Für diese Stadt sind hier keine besonders gut belegten, namentlich genannten mächtigen oder vermögenden Familien hinterlegt; die Plätze bleiben leer, statt sie mit ungeprüften Namen aufzufüllen.",
+    "powerfulNoteEn": "No especially well-documented, named powerful or wealthy families are stored here for this city; slots stay empty rather than padding with unverified names."
   },
   "murmansk": {
     "leadDe": "Für Murmansk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -1579,15 +1551,6 @@
         "sourceLabel": "Encyclopedia Karelia — Gromovs"
       },
       {
-        "name": "Беляевы · Belyaev",
-        "originDe": "Petrosawodsker/karelische Holzindustrie; Pjotr Beljajew.",
-        "originEn": "Petrozavodsk/Karelian timber; Pyotr Belyaev.",
-        "aboutDe": "Pjotr Abramowitsch Beljajew gründete das «Towarischtschestwo Pjotra Beljajewa»; die Erben führten Sägewerke in Karelien, darunter das belegte Werk in Porja Guba. Die Firma lieferte Onega-Holz nach Petersburg und ins Ausland über den olonetzischen Holzhandel mit Schwerpunkt Petrosawodsk.",
-        "aboutEn": "Pyotr Abramovich Belyaev founded the “Partnership of Pyotr Belyaev”; heirs ran sawmills in Karelia, including the documented plant at Porya Guba. The firm shipped Onega timber to Petersburg and abroad through the Olonets timber trade centred on Petrozavodsk.",
-        "source": "https://ptzgovorit.ru/encyclopedia/bb/belyaevy",
-        "sourceLabel": "Энциклопедия Карелия — Беляевы"
-      },
-      {
         "name": "Пименовы · Pimenov",
         "originDe": "Mark Pimenowitsch Pimenow; Stadthaupt; Pimenow-Waisenhaus; Brücke über die Lossosinka.",
         "originEn": "Mark Pimenovich Pimenov; city head; Pimenov orphanage; bridge over the Lososinka.",
@@ -1615,8 +1578,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "gatchina": {
     "leadDe": "Für Gatchina gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -1875,15 +1838,6 @@
     },
     "powerful": [
       {
-        "name": "Dönhoff",
-        "originDe": "Ostpreußisches Adelsgeschlecht; Stammsitz Friedrichstein bei Königsberg.",
-        "originEn": "East Prussian noble house; seat Friedrichstein near Königsberg.",
-        "aboutDe": "Die Dönhoffs erwarben 1666 das Gut Friedrichstein östlich von Königsberg und hielten es bis 1945; Otto Magnus von Dönhoff ließ 1709–1714 das barocke Schloss Friedrichstein bauen. Marion Gräfin Dönhoff wuchs dort auf.",
-        "aboutEn": "The Dönhoffs acquired the Friedrichstein estate east of Königsberg in 1666 and held it until 1945; Otto Magnus von Dönhoff built the baroque Friedrichstein Palace in 1709–1714. Marion Countess Dönhoff grew up there.",
-        "source": "https://en.wikipedia.org/wiki/Friedrichstein_Palace",
-        "sourceLabel": "Wikipedia — Friedrichstein Palace"
-      },
-      {
         "name": "von Hippel",
         "originDe": "Von Hippel war eine Königsberger Beamten-/Gelehrtenfamilie.",
         "originEn": "Von Hippel was a Königsberg official/scholarly family.",
@@ -1920,8 +1874,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "smolensk": {
     "leadDe": "Für Smolensk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -2191,7 +2145,7 @@
         "name": "Могилевцевы · Mogilevtsev",
         "originDe": "Pawel und Semjon Mogilewzew; Sägewerke an der Desna, Ehrenbürger Brjanks.",
         "originEn": "Pavel and Semyon Mogilevtsev; Desna sawmills, Bryansk honorary citizens.",
-        "aboutDe": "Die Brüder Pawel Semjonowitsch (1844–1909) und Semjon Semjonowitsch (1842–1917) Mogilewzew, aus Brjanker Kaufmannsgeschlecht, betrieben ab 1864 Sägewerke an der Desna und gründeten 1885 die Genossenschaft mit 400. 000 Rubel Kapital. Beide wurden Ehrenbürger Brjanks (1905/1906); Onkel Nikolai Wassiljewitsch war ab 1856 Stadthaupt.",
+        "aboutDe": "Die Brüder Pawel Semjonowitsch (1844–1909) und Semjon Semjonowitsch (1842–1917) Mogilewzew, aus Brjanker Kaufmannsgeschlecht, betrieben ab 1864 Sägewerke an der Desna und gründeten 1885 die Genossenschaft mit 400.000 Rubel Kapital. Beide wurden Ehrenbürger Brjanks (1905/1906); Onkel Nikolai Wassiljewitsch war ab 1856 Stadthaupt.",
         "aboutEn": "Brothers Pavel Semyonovich (1844–1909) and Semyon Semyonovich (1842–1917) Mogilevtsev, of a Bryansk merchant line, built sawmills on the Desna from 1864 and in 1885 formed a partnership with 400,000 rubles capital. Both became honorary citizens of Bryansk (1905/1906); uncle Nikolai Vasilyevich was city head from 1856.",
         "source": "https://ru.wikipedia.org/wiki/%D0%91%D1%80%D0%B0%D1%82%D1%8C%D1%8F_%D0%9C%D0%BE%D0%B3%D0%B8%D0%BB%D0%B5%D0%B2%D1%86%D0%B5%D0%B2%D1%8B",
         "sourceLabel": "Wikipedia — Братья Могилевцевы"
@@ -2330,7 +2284,7 @@
         "name": "Анненковы · Annenkov",
         "originDe": "Iwan Petrowitsch Annenkow (1711–1784); Kursker Adelsmarschall, Gut Karmanowo.",
         "originEn": "Ivan Petrovich Annenkov (1711–1784); Kursk marshal of nobility, Karmanovo estate.",
-        "aboutDe": "Iwan Petrowitsch Annenkow (1711–1784), Kursker Gutsbesitzer und Gouvernements-Adelsmarschall, verdreifachte in 40 Jahren seine Güter auf rund 4. 000 Desjatinen und etwa 150 Leibeigene; Hauptsitz war Karmanowo, daneben Scherebzowo, Lebjaschje und Mokwa. Er unterhielt ein Leibeigenentheater und ließ Archivquellen zur Kursker Geschichte kopieren.",
+        "aboutDe": "Iwan Petrowitsch Annenkow (1711–1784), Kursker Gutsbesitzer und Gouvernements-Adelsmarschall, verdreifachte in 40 Jahren seine Güter auf rund 4.000 Desjatinen und etwa 150 Leibeigene; Hauptsitz war Karmanowo, daneben Scherebzowo, Lebjaschje und Mokwa. Er unterhielt ein Leibeigenentheater und ließ Archivquellen zur Kursker Geschichte kopieren.",
         "aboutEn": "Ivan Petrovich Annenkov (1711–1784), Kursk landowner and provincial marshal of the nobility, tripled his estates in 40 years to about 4,000 desyatins and some 150 serfs; the head seat was Karmanovo, with Zherebtsovo, Lebyazhye and Mokva besides. He kept a serf theatre and had archival sources on Kursk history copied.",
         "source": "https://nashural.ru/russia/usadba-annenkova/",
         "sourceLabel": "Наш Урал — Усадьба Анненковых (Карманово)"
@@ -2512,8 +2466,8 @@
         "name": "Добрынины · Dobrynin",
         "originDe": "Fjodor Nikolajewitsch Dobrynin; Kaufmann 1. Gilde, Mitgründer der Charkower Landbank.",
         "originEn": "Fyodor Nikolayevich Dobrynin; 1st-guild merchant, co-founder of the Kharkov land bank.",
-        "aboutDe": "Fjodor Nikolajewitsch Dobrynin, Belgoroder Kaufmann 1. Gilde und Urgroßenkel Nikolai Tschumitschews, war 1871 Mitgründer der Charkower Landbank (Stammkapital 1 Mio. Rubel) für Hypotheken in Charkow, Kursk, Woronesch und benachbarten Gouvernements. Die Heirat Elisawetas, Enkelin Tschumitschews, mit Nikolai Nikititsch Dobrynin verband die Dynastien. Belgorod blieb der Familienort.",
-        "aboutEn": "Fyodor Nikolayevich Dobrynin, Belgorod 1st-guild merchant and great-grandson of Nikolai Chumichev, co-founded in 1871 the Kharkov land bank (charter capital 1 million rubles) for mortgages in Kharkov, Kursk, Voronezh and neighbouring governorates. The marriage of Elizaveta, Chumichev’s granddaughter, to Nikolai Nikitich Dobrynin linked the dynasties. Belgorod remained the family place.",
+        "aboutDe": "Fjodor Nikolajewitsch Dobrynin, Belgoroder Kaufmann 1. Gilde und Urgroßenkel Nikolai Tschumitschews, war 1871 Mitgründer der Charkower Landbank (Stammkapital 1 Mio. Rubel) für Hypotheken in Charkow, Kursk, Woronesch und benachbarten Gouvernements. Die Heirat Elisawetas, Enkelin Tschumitschews, mit Nikolai Nikititsch Dobrynin verband die Dynastien.",
+        "aboutEn": "Fyodor Nikolayevich Dobrynin, Belgorod 1st-guild merchant and great-grandson of Nikolai Chumichev, co-founded in 1871 the Kharkov land bank (charter capital 1 million rubles) for mortgages in Kharkov, Kursk, Voronezh and neighbouring governorates. The marriage of Elizaveta, Chumichev’s granddaughter, to Nikolai Nikitich Dobrynin linked the dynasties.",
         "source": "https://ntb.bstu.ru/jirbis2/images/sait/belogorie/files/znamenitosti/3.html",
         "sourceLabel": "История Белгородчины — Добрынин / Чумичев"
       },
@@ -2697,7 +2651,7 @@
         "originDe": "Wilhelm Germanowitsch Stoll; mechanisches Werk ab 1869; Augenheilanstalt.",
         "originEn": "Wilhelm Germanovich Stoll; mechanical works from 1869; eye hospital.",
         "aboutDe": "Wilhelm Germanowitsch Stoll (1842–um 1920), Sohn des Woronescher Stadtarztes, eröffnete 1869 eine Werkstatt für Landmaschinen; 1879 entstand das «Towarischtschestwo mechanitscheskogo sawoda W. G. Stoll i Ko». Das Werk an der heutigen Karl-Marx-Straße lieferte Mühlen-, Öl- und Kraftanlagen und wurde eines der größten Landtechnikunternehmen Russlands; Stoll finanzierte die Augenheilanstalt und eine Schule für blinde Mädchen in Woronesch.",
-        "aboutEn": "Wilhelm Germanovich Stoll (1842–c. 1920), son of Voronezh's chief city physician, opened a farm-machinery workshop in 1869; in 1879 it became the partnership \"Mechanical Works of W. G. Stoll & Co. \" The plant on today's Karl Marx Street supplied mill, oil-press and engine equipment and ranked among Russia's largest farm-machinery firms; Stoll funded the eye hospital and a school for blind girls in Voronezh.",
+        "aboutEn": "Wilhelm Germanovich Stoll (1842–c. 1920), son of Voronezh's chief city physician, opened a farm-machinery workshop in 1869; in 1879 it became the partnership \"Mechanical Works of W. G. Stoll & Co.\" The plant on today's Karl Marx Street supplied mill, oil-press and engine equipment and ranked among Russia's largest farm-machinery firms; Stoll funded the eye hospital and a school for blind girls in Voronezh.",
         "source": "https://vrnency.ru/vol-1/ve-1-s/a-00316-s",
         "sourceLabel": "Voronezh Encyclopedia — Stoll plant"
       },
@@ -3283,15 +3237,6 @@
     },
     "powerful": [
       {
-        "name": "Полутовы · Polutov",
-        "originDe": "Transbaikaler Kaufmannsdynastie; Wassili Jegorowitsch Polutow.",
-        "originEn": "Transbaikal merchant dynasty; Vasily Yegorovich Polutov.",
-        "aboutDe": "Wassili Jegorowitsch Polutow gründete 1869 die Firma; nach seinem Tod 1876 führten die Söhne Nikolai, Iwan, Alexander, Dmitri und Georgi das Geschäft. Dmitri Wassiljewitsch wurde Nerchinsker Kaufmann.",
-        "aboutEn": "Vasily Yegorovich Polutov founded the firm in 1869; after his death in 1876 sons Nikolai, Ivan, Alexander, Dmitry and Georgy continued the business. Dmitry Vasilyevich became a Nerchinsk merchant.",
-        "source": "https://history.wikireading.ru/208077",
-        "sourceLabel": "1000 лет русского предпринимательства — Полутовы"
-      },
-      {
         "name": "Второвы · Vtorov (Chita passage)",
         "originDe": "Alexander Fjodorowitsch Wtorow; Passagenbau in Tschita 1911–1912.",
         "originEn": "Alexander Fyodorovich Vtorov; passage building in Chita 1911–1912.",
@@ -3319,8 +3264,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "blagoveshchensk": {
     "leadDe": "Für Blagoveshchensk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -3434,8 +3379,8 @@
         "name": "Чурины · Churin",
         "originDe": "Handelshaus I. J. Tschurin & Co.; Kaufhaus in Blagoweschtschensk.",
         "originEn": "Trading house I. Ya. Churin & Co.; department store in Blagoveshchensk.",
-        "aboutDe": "Das Handelshaus „I. J. Tschurin & Co. “ betrieb in Blagoweschtschensk dokumentierte Kaufhäuser, darunter den Universalladen an der Bolschaja-Chmelnizkogo 1 und einen zweiten denkmalgeschützten Laden. Konkurrenz mit Kunst & Albers prägte den Amur-Einzelhandel; die Tschurin-Häuser zählten zu den größten vorrevolutionären Handelsbauten der Stadt.",
-        "aboutEn": "The trading house “I. Ya. Churin & Co. ” ran documented department stores in Blagoveshchensk, including the universal store at Bolshaya Khmelnitskogo 1 and a second heritage-listed shop. Competition with Kunst & Albers shaped Amur retail; the Churin stores were among the city’s largest pre-revolutionary trading premises.",
+        "aboutDe": "Das Handelshaus „I. J. Tschurin & Co.“ betrieb in Blagoweschtschensk dokumentierte Kaufhäuser, darunter den Universalladen an der Bolschaja-Chmelnizkogo 1 und einen zweiten denkmalgeschützten Laden. Konkurrenz mit Kunst & Albers prägte den Amur-Einzelhandel; die Tschurin-Häuser zählten zu den größten vorrevolutionären Handelsbauten der Stadt.",
+        "aboutEn": "The trading house “I. Ya. Churin & Co.” ran documented department stores in Blagoveshchensk, including the universal store at Bolshaya Khmelnitskogo 1 and a second heritage-listed shop. Competition with Kunst & Albers shaped Amur retail; the Churin stores were among the city’s largest pre-revolutionary trading premises.",
         "source": "https://nasledieamur.ru/objects/64-2---magazin-td--i-ja--churin-i-ko-",
         "sourceLabel": "ЦСН Амурской области — магазин Чурина"
       }
@@ -3749,7 +3694,7 @@
         "originDe": "Fjodor Iwanowitsch Chmelewzew (1863–1941); Kaufmann 1. Gilde, Pelzhandel, Ehrenbürger.",
         "originEn": "Fyodor Ivanovich Khmelevtsev (1863–1941); 1st-guild merchant, fur trade, honorary citizen.",
         "aboutDe": "Fjodor Iwanowitsch Chmelewzew (1863–1941) stammte aus einer Newjansker Kaufmannsfamilie; mit Brüdern führte er Pelzeinkauf am Amur, Skornereien und Läden und blieb Kaufmann 1. Gilde in Chabarowsk. 1895 wurde er persönlicher Ehrenbürger, 1906 Duma-Abgeordneter; sein Mietshaus steht in der Stadt.",
-        "aboutEn": "Fyodor Ivanovich Khmelevtsev (1863–1941) came from a Nevyansk merchant family; with his brothers he ran Amur fur buying, fur workshops and shops and remained a 1st-guild merchant in Khabarovsk. In 1895 he became a personal honorary citizen and in 1906 a city-duma deputy; his apartment house still stands in the city. Fur trade and civic patronage are the Khabarovsk link.",
+        "aboutEn": "Fyodor Ivanovich Khmelevtsev (1863–1941) came from a Nevyansk merchant family; with his brothers he ran Amur fur buying, fur workshops and shops and remained a 1st-guild merchant in Khabarovsk. In 1895 he became a personal honorary citizen and in 1906 a city-duma deputy; his apartment house still stands in the city.",
         "source": "https://fessl.ru/resources/elektronnye-resursy/pochjotnye-grazhdane/499-pochjotnye-do-1917",
         "sourceLabel": "FESSL — Honourary citizens of Khabarovsk to 1917"
       }
@@ -3895,7 +3840,7 @@
         "originDe": "Fernost-Unternehmerdynastie mit Sitzbezug Wladiwostok.",
         "originEn": "Far East entrepreneurial dynasty tied to Vladivostok.",
         "aboutDe": "Leonti Semjonowitsch Skidelski (um 1845–1916), Kaufmann 1. Gilde, baute ab 1893 Bahnstrecken, Hafenanlagen und Mietshäuser in Wladiwostok, eröffnete das erste Pfandhaus der Region und hinterließ den Söhnen etwa 9,5 Mio. Rubel in Kohle-, Holz- und Industriebetrieben. Die Firma lieferte Kohle und Holz an Militär und KWShD.",
-        "aboutEn": "Leonty Semyonovich Skidelsky (c. 1845–1916), 1st-guild merchant, from 1893 built railway sections, port works and apartment houses in Vladivostok, opened the region’s first pawnshop and left sons about 9. 5 million rubles in coal, timber and industrial plants. The firm supplied coal and timber to the military and CER.",
+        "aboutEn": "Leonty Semyonovich Skidelsky (c. 1845–1916), 1st-guild merchant, from 1893 built railway sections, port works and apartment houses in Vladivostok, opened the region’s first pawnshop and left sons about 9.5 million rubles in coal, timber and industrial plants. The firm supplied coal and timber to the military and CER.",
         "source": "https://alltopprim.ru/archives/908",
         "sourceLabel": "https://alltopprim.ru/archives/908"
       },
@@ -3903,8 +3848,8 @@
         "name": "Kunst & Albers · Кунст и Альберс",
         "originDe": "Deutsches Handelshaus; erstes Kaufhaus Wladiwostoks.",
         "originEn": "German trading house; Vladivostok’s first department store.",
-        "aboutDe": "Gustav Kunst und Gustav Albers gründeten 1864/65 in Wladiwostok das Handelshaus Kunst und Albers; 1884 entstand ein Steinkaufhaus mit 18 Abteilungen, später das größte Handelsunternehmen des russischen Fernen Ostens. Adolph Dattan wurde Teilhaber. Wladiwostok war Stammsitz.",
-        "aboutEn": "Gustav Kunst and Gustav Albers founded Kunst and Albers in Vladivostok in 1864/65; in 1884 a stone department store with 18 departments opened, later the largest trading firm in the Russian Far East. Adolph Dattan became a partner. Vladivostok was the home seat.",
+        "aboutDe": "Gustav Kunst und Gustav Albers gründeten 1864/65 in Wladiwostok das Handelshaus Kunst und Albers; 1884 entstand ein Steinkaufhaus mit 18 Abteilungen, später das größte Handelsunternehmen des russischen Fernen Ostens. Adolph Dattan wurde Teilhaber.",
+        "aboutEn": "Gustav Kunst and Gustav Albers founded Kunst and Albers in Vladivostok in 1864/65; in 1884 a stone department store with 18 departments opened, later the largest trading firm in the Russian Far East. Adolph Dattan became a partner.",
         "source": "https://en.wikipedia.org/wiki/Kunst_and_Albers",
         "sourceLabel": "https://en.wikipedia.org/wiki/Kunst_and_Albers"
       }
@@ -4383,7 +4328,7 @@
         "name": "Штумпфы · Stumpf",
         "originDe": "Filipp Filippovitsch Schtumpf (1864–1921); Agronom, Fabriken, Börsenkomitee.",
         "originEn": "Philipp Philippovich Stumpf (1864–1921); agronomist, factories, exchange committee.",
-        "aboutDe": "Filipp Filippovitsch Schtumpf (1864–1921) kam 1898 als Hauptagronom der Steppe nach Omsk; er pachtete bei Troizkoje über 7. 000 ha Musterwirtschaft, besaß Butter- und Käsefabriken und war Vorsitzender des Börsenkomitees sowie Stadtduma-Abgeordneter. Sein Holzhaus an der Plotnikowskaja (heute Walichanowa 10) beherbergt das Belov-Museum.",
+        "aboutDe": "Filipp Filippovitsch Schtumpf (1864–1921) kam 1898 als Hauptagronom der Steppe nach Omsk; er pachtete bei Troizkoje über 7.000 ha Musterwirtschaft, besaß Butter- und Käsefabriken und war Vorsitzender des Börsenkomitees sowie Stadtduma-Abgeordneter. Sein Holzhaus an der Plotnikowskaja (heute Walichanowa 10) beherbergt das Belov-Museum.",
         "aboutEn": "Philipp Philippovich Stumpf (1864–1921) came to Omsk in 1898 as chief agronomist of the Steppe Territory; he leased over 7,000 ha of model farming near Troitskoye, owned butter and cheese factories, and chaired the exchange committee as a city-duma deputy. His wooden house on Plotnikovskaya (today Valikhanova 10) now holds the Belov Museum.",
         "source": "http://belovmuseum.ru/about/shtumpf-house",
         "sourceLabel": "Омский музей Кондратия Белова — Дом Штумпфа"
@@ -4392,8 +4337,8 @@
         "name": "Мариупольские · Mariupolsky",
         "originDe": "Minej Jakowlewitsch Mariupolski; Getreidegroßhandel, Brauerei, AG 1913.",
         "originEn": "Miney Yakovlevich Mariupolsky; wholesale grain, brewery, joint-stock company 1913.",
-        "aboutDe": "Minej Jakowlewitsch Mariupolski kam Ende der 1890er nach Omsk und gründete 1902 mit dem Bruder das Handelshaus «S. und M. Mariupolski», ab 1906 «Minej Mariupolski und Co. »: Getreidegroßhandel, gepachtete Mühle, modernste Bier- und Mineralwasserfabrik mit eigenen Kühlwagen und etwa 185 Läden. 1913 entstand die AG «M. Mariupolski und Söhne» (Bilanz 1915 über 1,17 Mio. Rubel).",
-        "aboutEn": "Miney Yakovlevich Mariupolsky moved to Omsk in the late 1890s and in 1902 with his brother founded the trading house “Z. and M. Mariupolsky,” from 1906 “Miney Mariupolsky & Co. ”: wholesale grain, a leased mill, a modern beer and mineral-water plant with its own refrigerator cars and about 185 shops. In 1913 the joint-stock company “M. Mariupolsky and Sons” formed (1915 balance over 1. 17 million rubles).",
+        "aboutDe": "Minej Jakowlewitsch Mariupolski kam Ende der 1890er nach Omsk und gründete 1902 mit dem Bruder das Handelshaus «S. und M. Mariupolski», ab 1906 «Minej Mariupolski und Co.»: Getreidegroßhandel, gepachtete Mühle, modernste Bier- und Mineralwasserfabrik mit eigenen Kühlwagen und etwa 185 Läden. 1913 entstand die AG «M. Mariupolski und Söhne» (Bilanz 1915 über 1,17 Mio. Rubel).",
+        "aboutEn": "Miney Yakovlevich Mariupolsky moved to Omsk in the late 1890s and in 1902 with his brother founded the trading house “Z. and M. Mariupolsky,” from 1906 “Miney Mariupolsky & Co.”: wholesale grain, a leased mill, a modern beer and mineral-water plant with its own refrigerator cars and about 185 shops. In 1913 the joint-stock company “M. Mariupolsky and Sons” formed (1915 balance over 1.17 million rubles).",
         "source": "https://kraeved.omsklib.ru/index.php/articles/people/my-filter-3/111-mariupolskij-minej-yakovlevich",
         "sourceLabel": "Омская краеведческая — Мариупольский Миней Яковлевич"
       }
@@ -4538,7 +4483,7 @@
         "name": "Маштаковы · Mashtakov",
         "originDe": "Die Maschtakow-Brüder gehörten zu den erfolgreichsten Kaufleuten von Nowo-Nikolajewsk.",
         "originEn": "The Mashtakov brothers ranked among the most successful merchants of Novo-Nikolayevsk.",
-        "aboutDe": "Die Maschtakow-Brüder (u. a. Grigori Danilowitsch, 1. Gilde) gehörten zu den erfolgreichsten Kaufleuten von Nowo-Nikolajewsk; 1908 machte allein Grigoris Manufakturgeschäft am Nikolajewski-Prospekt über 161. 000 Rubel Umsatz. Immobilien an mehreren Straßen wurden 1917 kommunalisiert. Nowosibirsk erbte sie als Gründerkaufleute der Bahnstadt.",
+        "aboutDe": "Die Maschtakow-Brüder (u. a. Grigori Danilowitsch, 1. Gilde) gehörten zu den erfolgreichsten Kaufleuten von Nowo-Nikolajewsk; 1908 machte allein Grigoris Manufakturgeschäft am Nikolajewski-Prospekt über 161.000 Rubel Umsatz. Immobilien an mehreren Straßen wurden 1917 kommunalisiert. Nowosibirsk erbte sie als Gründerkaufleute der Bahnstadt.",
         "aboutEn": "The Mashtakov brothers (including 1st-guild Grigory Danilovich) ranked among Novo-Nikolayevsk’s most successful merchants; in 1908 Grigory’s manufactures shop on Nikolaevsky Prospekt alone turned over over 161,000 rubles. Properties on several streets were municipalised in 1917. Novosibirsk inherited them as founding merchants of the railway town.",
         "source": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D1%88%D1%82%D0%B0%D0%BA%D0%BE%D0%B2%D1%8B",
         "sourceLabel": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D1%88%D1%82%D0%B0%D0%BA%D0%BE%D0%B2%D1%8B"
@@ -4897,7 +4842,7 @@
         "name": "Морозовы · Morozov (Barnaul)",
         "originDe": "Andrei Grigorjewitsch Morosow; Handelshaus mit Millionenumsatz.",
         "originEn": "Andrei Grigorievich Morozov; trading house with million-ruble turnover.",
-        "aboutDe": "Andrei Grigorjewitsch Morosow, Kaufmann 1. Gilde aus dem Bauerntum der Wladimirer Gouvernements, gründete das Handelshaus „A. G. Morosow mit Söhnen“ (Stammkapital 100. 000 Rubel) mit acht Läden in Barnaul und Filialen in Bijsk, Kamen, Kusnezk und anderswo; 1914 lag der Jahresumsatz bei rund vier Millionen Rubel. Das steinerne Haus von 1873 und das Kaufhaus prägen noch das Stadtbild.",
+        "aboutDe": "Andrei Grigorjewitsch Morosow, Kaufmann 1. Gilde aus dem Bauerntum der Wladimirer Gouvernements, gründete das Handelshaus „A. G. Morosow mit Söhnen“ (Stammkapital 100.000 Rubel) mit acht Läden in Barnaul und Filialen in Bijsk, Kamen, Kusnezk und anderswo; 1914 lag der Jahresumsatz bei rund vier Millionen Rubel. Das steinerne Haus von 1873 und das Kaufhaus prägen noch das Stadtbild.",
         "aboutEn": "Andrei Grigorievich Morozov, 1st-guild merchant from Vladimir Governorate peasantry, founded the trading house “A. G. Morozov with Sons” (charter capital 100,000 rubles) with eight shops in Barnaul and branches in Biysk, Kamen, Kuznetsk and elsewhere; in 1914 annual turnover reached about four million rubles. The 1873 stone house and department store still mark the cityscape.",
         "source": "https://xn--80aabjhkiabkj9b0amel2g.xn--p1ai/post/byvshiy-torgovyy-kompleks-kupca-morozova-1893",
         "sourceLabel": "Исторический багаж — Торговый комплекс купца Морозова"
@@ -5227,8 +5172,8 @@
         "name": "Борисовы-Морозовы · Borisov-Morozov",
         "originDe": "Pawel Prokofjewitsch Borissow-Morosow; Kaufmann 1. Gilde, Fabrikant.",
         "originEn": "Pavel Prokofyevich Borisov-Morozov; 1st-guild merchant and manufacturer.",
-        "aboutDe": "Pawel Prokofjewitsch Borissow-Morosow, Kaufmann 1. Gilde, besaß in Saratow Ziegel-, Ölmühlen-, Seifen- und Glyzerinwerke und übernahm in den 1890ern das Eckhaus an Alexandrowskaja/Moskowskaja (heute Gorki 51) von der Kaufmannsfrau Matrjona Sykowa; die Initialen „PB“ am Attika bleiben sichtbar. 1906 musste er an I. S. Lewkowitsch verkaufen. Saratow war Produktions- und Wohnsitz.",
-        "aboutEn": "Pavel Prokofyevich Borisov-Morozov, 1st-guild merchant, owned brick, oil-press, soap and glycerine works in Saratov and in the 1890s took over the corner house on Aleksandrovskaya/Moskovskaya (today Gorky 51) from merchant Matryona Zykova; the attic initials “PB” remain. In 1906 he had to sell to I. Z. Levkovich. Saratov was his production and residence seat.",
+        "aboutDe": "Pawel Prokofjewitsch Borissow-Morosow, Kaufmann 1. Gilde, besaß in Saratow Ziegel-, Ölmühlen-, Seifen- und Glyzerinwerke und übernahm in den 1890ern das Eckhaus an Alexandrowskaja/Moskowskaja (heute Gorki 51) von der Kaufmannsfrau Matrjona Sykowa; die Initialen „PB“ am Attika bleiben sichtbar. 1906 musste er an I. S. Lewkowitsch verkaufen.",
+        "aboutEn": "Pavel Prokofyevich Borisov-Morozov, 1st-guild merchant, owned brick, oil-press, soap and glycerine works in Saratov and in the 1890s took over the corner house on Aleksandrovskaya/Moskovskaya (today Gorky 51) from merchant Matryona Zykova; the attic initials “PB” remain. In 1906 he had to sell to I. Z. Levkovich.",
         "source": "https://prosar.ru/page-joy.php?story=3631",
         "sourceLabel": "Про Саратов — Дом П. П. Борисова-Морозова"
       }
@@ -5548,7 +5493,7 @@
         "name": "Воронины · Voronin",
         "originDe": "Woronin-Kaufleute sind in Zarizyner Handelslisten genannt.",
         "originEn": "Voronin merchants are named in Tsaritsyn trade lists.",
-        "aboutDe": "Die Woronins (Wassili Alexejewitsch, Konstantin, Alexander) waren die reichsten Zarizyner Kaufleute; 1892 wurde ihr Immobilienvermögen auf etwa 40. 000 Rubel geschätzt – weit über Lapschin und Repnikow. Sie bauten die Hotel „Stolitschnyje Nomera“ (heute Hotel Wolgograd), stifteten Krankenhaus und Handelsschule. Alexander übergab sein Wohnhaus im Ersten Weltkrieg als Lazarett.",
+        "aboutDe": "Die Woronins (Wassili Alexejewitsch, Konstantin, Alexander) waren die reichsten Zarizyner Kaufleute; 1892 wurde ihr Immobilienvermögen auf etwa 40.000 Rubel geschätzt – weit über Lapschin und Repnikow. Sie bauten die Hotel „Stolitschnyje Nomera“ (heute Hotel Wolgograd), stifteten Krankenhaus und Handelsschule. Alexander übergab sein Wohnhaus im Ersten Weltkrieg als Lazarett.",
         "aboutEn": "The Voronins (Vasily Alexeyevich, Konstantin, Alexander) were Tsaritsyn’s richest merchants; in 1892 their real estate was valued at about 40,000 rubles—far above Lapshin and Repnikov. They built the Stolichnye Nomera hotel (today Hotel Volgograd) and endowed a hospital and commercial school. Alexander gave his residence as a WWI military hospital.",
         "source": "https://vlg.aif.ru/culture/history/vo-blago-zemlyakov-kak-bogateyshie-kupcy-caricyna-razvivali-gorod",
         "sourceLabel": "https://vlg.aif.ru/culture/history/vo-blago-zemlyakov-kak-bogateyshie-kupcy-caricyna-razvivali-gorod"
@@ -5691,33 +5636,6 @@
     },
     "powerful": [
       {
-        "name": "Татищевы · Tatishchev",
-        "originDe": "Adelsfamilie; Nikita Alexejewitsch als Taurischer Gouverneur.",
-        "originEn": "Noble family; Nikita Alekseyevich as Taurida governor.",
-        "aboutDe": "Nikita Alexejewitsch Tatischtschew war von Mai 1919 Taurischer Gouverneur mit Sitz in der Gouvernementsverwaltung um Simferopol. Am 15. August 1919 richtete er einen Aufruf an die tatarische Bevölkerung der Krim.",
-        "aboutEn": "Nikita Alekseyevich Tatishchev served from May 1919 as Taurida governor based in the guberniya administration around Simferopol. On 15 August 1919 he issued an appeal to Crimea’s Tatar population.",
-        "source": "https://docs.historyrussia.org/ru/nodes/94715-obraschenie-tavricheskogo-gubernatora-n-a-tatischeva-k-tatarskomu-naseleniyu-kryma-15-avgusta-1919-g",
-        "sourceLabel": "ЭБИД — обращение губернатора Н. А. Татищева"
-      },
-      {
-        "name": "Потемкины · Potemkin",
-        "originDe": "Potjomkin prägte die Krim-Annexion; Simferopol wurde Hauptstadt.",
-        "originEn": "Potemkin shaped the Crimean annexation; Simferopol became capital.",
-        "aboutDe": "Grigori Potjomkin (Potemkin) leitete unter Katharina II. die Eingliederung der Krim. Simferopol wurde administrativer Kern des neuen Gouvernements Taurien.",
-        "aboutEn": "Grigory Potemkin directed the annexation of Crimea under Catherine II. Simferopol became the administrative core of the new Taurida Governorate.",
-        "source": "https://en.wikipedia.org/wiki/Grigory_Potemkin",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Grigory_Potemkin"
-      },
-      {
-        "name": "Крымские Гиреи · Giray",
-        "originDe": "Das Haus Giray war die Khanatsdynastie der Krim.",
-        "originEn": "The House of Giray was the Crimean khanate dynasty.",
-        "aboutDe": "Die Giray waren die Herrscherdynastie des Khanats der Krim bis 1783. Vormoderne Herrschaft prägte die Halbinsel; Simferopol erbte später Hauptstadtstatus unter russischer Verwaltung.",
-        "aboutEn": "The Giray were the ruling dynasty of the Crimean Khanate until 1783. Pre-modern rule shaped the peninsula; Simferopol later inherited capital status under Russian administration.",
-        "source": "https://en.wikipedia.org/wiki/Giray_dynasty",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Giray_dynasty"
-      },
-      {
         "name": "Кефели · Kefeli",
         "originDe": "Karäische Kaufmannsfamilie in Simferopol; Konservenindustrie.",
         "originEn": "Karaite merchant family in Simferopol; canning industry.",
@@ -5753,7 +5671,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "magadan": {
     "leadDe": "Für Magadan gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -5991,17 +5911,7 @@
         }
       ]
     },
-    "powerful": [
-      {
-        "name": "Демби · Dembi",
-        "originDe": "Georgi Filippovich Dembi; Sachalin-Fischerei.",
-        "originEn": "Georgy Filippovich Dembi; Sakhalin fisheries.",
-        "aboutDe": "Georgi Filippovich Dembi (1841–1916, auch George Phillips Denbigh) war ein dokumentierter Unternehmer der Sachalin-Fischerei 1855–1904. Die Sachalin-Bibliothek und das virtuelle Museum führen seine Biografie; seine Fischerei und sein Handel lagen in den südlichen Inselstädten, deren späterer urbaner Kern Juschno-Sachalinsk ist.",
-        "aboutEn": "Georgy Filippovich Dembi (1841–1916, also George Phillips Denbigh) was a documented Sakhalin fisheries entrepreneur of 1855–1904. The Sakhalin library and virtual museum carry his biography; his fisheries and trade sat in the southern island towns whose later urban core is Yuzhno-Sakhalinsk.",
-        "source": "https://calendar.libsakh.ru/event/671/",
-        "sourceLabel": "Сахалинская библиотека — Демби"
-      }
-    ],
+    "powerful": [],
     "vocab": [
       {
         "de": "der Familienname",
@@ -6020,8 +5930,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Für diese Stadt sind hier keine besonders gut belegten, namentlich genannten mächtigen oder vermögenden Familien hinterlegt; die Plätze bleiben leer, statt sie mit ungeprüften Namen aufzufüllen.",
+    "powerfulNoteEn": "No especially well-documented, named powerful or wealthy families are stored here for this city; slots stay empty rather than padding with unverified names."
   },
   "sevastopol": {
     "leadDe": "Für Sevastopol gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -6432,17 +6342,7 @@
         }
       ]
     },
-    "powerful": [
-      {
-        "name": "Тайшины · Taishin",
-        "originDe": "Iwan Matwejewitsch Taishin; Obdorsker Fürsten, Salechard/Obdorsk.",
-        "originEn": "Ivan Matveyevich Taishin; Obdorsk princes, Salekhard/Obdorsk.",
-        "aboutDe": "Die Taishins waren die getaufte chantyische Fürstendynastie von Obdorsk (heute Salechard); Katharina II. anerkannte 1768 ihren Fürstentitel. Fürst Matwei erhielt 1831 eine Goldmedaille „Za poleznoe“; letzter Träger Iwan Matwejewitsch Taishin starb 1886, wonach der Titel erlosch. Residenz lag in Gornoknjazewsk bei Obdorsk/Salechard.",
-        "aboutEn": "The Taishins were the baptised Khanty princely dynasty of Obdorsk (today Salekhard); Catherine II recognised their princely title in 1768. Prince Matvey received an 1831 gold medal “For useful service”; the last holder, Ivan Matveyevich Taishin, died in 1886 and the title lapsed. Their residence was at Gornoknyazevsk near Obdorsk/Salekhard.",
-        "source": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B0%D0%B9%D1%88%D0%B8%D0%BD%D1%8B",
-        "sourceLabel": "Wikipedia — Тайшины"
-      }
-    ],
+    "powerful": [],
     "vocab": [
       {
         "de": "der Familienname",
@@ -6461,8 +6361,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Für diese Stadt sind hier keine besonders gut belegten, namentlich genannten mächtigen oder vermögenden Familien hinterlegt; die Plätze bleiben leer, statt sie mit ungeprüften Namen aufzufüllen.",
+    "powerfulNoteEn": "No especially well-documented, named powerful or wealthy families are stored here for this city; slots stay empty rather than padding with unverified names."
   },
   "naryan-mar": {
     "leadDe": "Für Naryan Mar gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -6715,7 +6615,7 @@
         "name": "Громовы · Gromov / Gromova",
         "originDe": "Anna Iwanowna Gromowa; Lena-Dampfschiffe, Pelz- und Warenhandel in Jakutien.",
         "originEn": "Anna Ivanovna Gromova; Lena steamships, fur and goods trade in Yakutia.",
-        "aboutDe": "Anna Iwanowna Gromowa, Tochter des Irkutsker Kaufmanns Iwan Gromow, erbte 1896 Vermögen über 1 Mio. Rubel und kaufte 1897 den Dampfer «Lena»; 1911 besaß die Firma 4 Dampfer und 5 Lastkähne, Umsatz 1910 über 350. 000 Rubel. Sie handelte mit Tee, Mehl und Manufakturwaren, kaufte Pelze und Mammutelfenbein und kreditierte den Jakutsker Sommerjahrmarkt.",
+        "aboutDe": "Anna Iwanowna Gromowa, Tochter des Irkutsker Kaufmanns Iwan Gromow, erbte 1896 Vermögen über 1 Mio. Rubel und kaufte 1897 den Dampfer «Lena»; 1911 besaß die Firma 4 Dampfer und 5 Lastkähne, Umsatz 1910 über 350.000 Rubel. Sie handelte mit Tee, Mehl und Manufakturwaren, kaufte Pelze und Mammutelfenbein und kreditierte den Jakutsker Sommerjahrmarkt.",
         "aboutEn": "Anna Ivanovna Gromova, daughter of Irkutsk merchant Ivan Gromov, inherited over 1 million rubles in 1896 and in 1897 bought the steamer Lena; by 1911 the firm owned 4 steamers and 5 barges, with 1910 turnover over 350,000 rubles. She traded tea, flour and manufactures, bought furs and mammoth ivory and credited buyers at the Yakutsk summer fair.",
         "source": "https://xn--80aayahbbk3bv2l.xn--p1ai/51892-2/",
         "sourceLabel": "Маяк Арктики — Громова"
@@ -6863,8 +6763,8 @@
         "name": "Строгановы · Stroganov",
         "originDe": "Sergei Grigorjewitsch Stroganow; Rastrelli-Palast Newski 17.",
         "originEn": "Sergey Grigoryevich Stroganov; Rastrelli palace Nevsky 17.",
-        "aboutDe": "Baron Sergei Grigorjewitsch Stroganow ließ 1753–1754 von Francesco Rastrelli den Stroganow-Palast am Newski-Prospekt 17 / Moika errichten. Salz-, Pelz- und Hüttengewinne der Ural-Dynastie finanzierten Palast und Sammlungen; das Haus ist heute Filiale des Russischen Museums. Petersburg war klarer Residenzsitz.",
-        "aboutEn": "Baron Sergey Grigoryevich Stroganov had Francesco Rastrelli build the Stroganov Palace at Nevsky Prospect 17 / Moika in 1753–1754. Salt, fur and Urals smelting profits funded the palace and collections; the house is now a Russian Museum branch. Petersburg was clearly the residential seat.",
+        "aboutDe": "Baron Sergei Grigorjewitsch Stroganow ließ 1753–1754 von Francesco Rastrelli den Stroganow-Palast am Newski-Prospekt 17 / Moika errichten. Salz-, Pelz- und Hüttengewinne der Ural-Dynastie finanzierten Palast und Sammlungen; das Haus ist heute Filiale des Russischen Museums.",
+        "aboutEn": "Baron Sergey Grigoryevich Stroganov had Francesco Rastrelli build the Stroganov Palace at Nevsky Prospect 17 / Moika in 1753–1754. Salt, fur and Urals smelting profits funded the palace and collections; the house is now a Russian Museum branch.",
         "source": "https://ru.wikipedia.org/wiki/%D0%A1%D1%82%D1%80%D0%BE%D0%B3%D0%B0%D0%BD%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%B4%D0%B2%D0%BE%D1%80%D0%B5%D1%86",
         "sourceLabel": "Wikipedia — Строгановский дворец"
       },
@@ -6872,8 +6772,8 @@
         "name": "Юсуповы · Yusupov",
         "originDe": "Felix Jusupow; Moika-Palast, eines der reichsten Fürstenhäuser.",
         "originEn": "Felix Yusupov; Moika Palace, among the richest princely houses.",
-        "aboutDe": "Die Jusupows zählten zu den reichsten Fürsten Russlands; ihr Moika-Palast in Petersburg war Familiensitz. Fürst Felix Felixowitsch Jusupow war 1916 Mitverschwörer bei der Ermordung Rasputins im Moika-Palast. Landrenten und Hofnähe trugen das Vermögen an der Residenz.",
-        "aboutEn": "The Yusupovs ranked among Russia’s richest princes; their Moika Palace in Petersburg was a family seat. Prince Felix Felixovich Yusupov was among the conspirators in the 1916 murder of Rasputin at the Moika Palace. Land rents and court proximity carried the fortune at the residence.",
+        "aboutDe": "Die Jusupows zählten zu den reichsten Fürsten Russlands; ihr Moika-Palast am Moika-Ufer in Petersburg beherbergte die Familiensammlungen. Fürst Felix Felixowitsch Jusupow war 1916 Mitverschwörer bei der Ermordung Rasputins in diesem Palast.",
+        "aboutEn": "The Yusupovs ranked among Russia’s richest princes; their Moika Palace on the Moika embankment in Petersburg housed the family collections. Prince Felix Felixovich Yusupov was among the conspirators in the 1916 murder of Rasputin at that palace.",
         "source": "https://en.wikipedia.org/wiki/Felix_Yusupov",
         "sourceLabel": "Wikipedia — Felix Yusupov"
       },
@@ -6881,8 +6781,8 @@
         "name": "Шереметевы · Sheremetev",
         "originDe": "Boris Petrowitsch Scheremetew; Fontanny Dom an der Fontanka.",
         "originEn": "Boris Petrovich Sheremetev; Fountain House on the Fontanka.",
-        "aboutDe": "Peter I. schenkte 1712 Feldmarschall Boris Petrowitsch Scheremetew das Grundstück an der Fontanka; fünf Generationen der Grafenlinie bewohnten den Fontanny Dom (Scheremetew-Palast, Fontanka 34). Hofdienst, Güter und Theaterpatronage (auch Ostankino) trugen eines der größten Adelsvermögen. Petersburg war Residenzsitz.",
-        "aboutEn": "In 1712 Peter I granted Field Marshal Boris Petrovich Sheremetev the Fontanka plot; five generations of the comital line occupied the Fountain House (Sheremetev Palace, Fontanka 34). Court service, estates and theatre patronage (also Ostankino) carried one of the greatest noble fortunes. Petersburg was the residential seat.",
+        "aboutDe": "Peter I. schenkte 1712 Feldmarschall Boris Petrowitsch Scheremetew das Grundstück an der Fontanka; fünf Generationen der Grafenlinie bewohnten den Fontanny Dom (Scheremetew-Palast, Fontanka 34). Hofdienst, Güter und Theaterpatronage (auch Ostankino) trugen eines der größten Adelsvermögen.",
+        "aboutEn": "In 1712 Peter I granted Field Marshal Boris Petrovich Sheremetev the Fontanka plot; five generations of the comital line occupied the Fountain House (Sheremetev Palace, Fontanka 34). Court service, estates and theatre patronage (also Ostankino) carried one of the greatest noble fortunes.",
         "source": "https://ru.wikipedia.org/wiki/%D0%A4%D0%BE%D0%BD%D1%82%D0%B0%D0%BD%D0%BD%D1%8B%D0%B9_%D0%B4%D0%BE%D0%BC",
         "sourceLabel": "Wikipedia — Фонтанный дом"
       },
@@ -7236,7 +7136,7 @@
         "name": "Щеголевы · Shchegolev",
         "originDe": "Krasnojarsker Kaufmanns- und Mäzenatendynastie.",
         "originEn": "Krasnoyarsk merchant and philanthropy dynasty.",
-        "aboutDe": "Isidor (Sidor) Grigorjewitsch Schtschogolew, Kaufmann 1. Gilde, finanzierte nach dem Einsturz des Vorgängerbaus den Wiederaufbau der Mariä-Geburt-Kathedrale in Krasnojarsk; Ikonostase, Gerät und Glocken kosteten etwa 560. 000 Rubel Silber, Weihe September 1861. Die Schtschogolews gelten als führende Mäzene der Stadt.",
+        "aboutDe": "Isidor (Sidor) Grigorjewitsch Schtschogolew, Kaufmann 1. Gilde, finanzierte nach dem Einsturz des Vorgängerbaus den Wiederaufbau der Mariä-Geburt-Kathedrale in Krasnojarsk; Ikonostase, Gerät und Glocken kosteten etwa 560.000 Rubel Silber, Weihe September 1861. Die Schtschogolews gelten als führende Mäzene der Stadt.",
         "aboutEn": "Isidor (Sidor) Grigoryevich Shchegolev, 1st-guild merchant, funded the rebuilding of Krasnoyarsk’s Nativity cathedral after the earlier church collapsed; iconostasis, fittings and bells cost about 560,000 silver rubles, consecrated September 1861. The Shchegolevs rank among the city’s leading patrons.",
         "source": "https://sobor.kerpc.ru/istoriya/",
         "sourceLabel": "Кафедральный собор Красноярска — история"
@@ -7368,17 +7268,7 @@
         }
       ]
     },
-    "powerful": [
-      {
-        "name": "Тундутовы · Tundutov",
-        "originDe": "Dschambo-Taisha Tundutow; 1. Astrachaner Kalmückenregiment 1812.",
-        "originEn": "Dzhambo-taisha Tundutov; 1st Astrakhan Kalmyk regiment 1812.",
-        "aboutDe": "Fürst Dschambo-Taisha Tundutow befehligte im Vaterländischen Krieg 1812 das Erste Astrachaner Kalmückenregiment. 2013 wurde an der Einfahrt nach Elista (9. km der Straße nach Troizkoje) ein Denkmal für ihn eröffnet. Der Name bindet kalmückische Militärführung an die heutige Hauptstadt.",
-        "aboutEn": "Prince Dzhambo-taisha Tundutov commanded the First Astrakhan Kalmyk Regiment in the Patriotic War of 1812. In 2013 a monument to him was unveiled at the entrance to Elista (km 9 on the road to Troitskoye). The name ties Kalmyk military leadership to today’s capital.",
-        "source": "https://www.kalmykiatour.com/2013/otkrytie-pamyatnika-knyazyu-tundutovu-geroyu-otechestvennoj-vojny-1812-goda/",
-        "sourceLabel": "Kalmykia Tour — monument to Tundutov"
-      }
-    ],
+    "powerful": [],
     "vocab": [
       {
         "de": "der Familienname",
@@ -7397,8 +7287,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Für diese Stadt sind hier keine besonders gut belegten, namentlich genannten mächtigen oder vermögenden Familien hinterlegt; die Plätze bleiben leer, statt sie mit ungeprüften Namen aufzufüllen.",
+    "powerfulNoteEn": "No especially well-documented, named powerful or wealthy families are stored here for this city; slots stay empty rather than padding with unverified names."
   },
   "petropavlovsk-kamchatsky": {
     "leadDe": "Für Petropavlovsk Kamchatsky gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -7513,7 +7403,7 @@
         "originDe": "Petropawlowsker Kaufmann 1. Gilde.",
         "originEn": "Petropavlovsk 1st-guild merchant.",
         "aboutDe": "A. F. Filippeus, Hofrat und Petropawlowsker Kaufmann 1. Gilde, gründete 1867–69 die Transportfirma „Filippeus i K. “ am russischen Fernen Osten und kaufte 1870 den Dampfer „Kamtschatka“. Routen verbanden Japan, Wladiwostok, Ajan und Petropawlowsk. Petropawlowsk-Kamtschatski war sein Hafenstützpunkt bis zu seinem Tod 1889.",
-        "aboutEn": "A. F. Philippeus, court councillor and Petropavlovsk 1st-guild merchant, founded the Far East transport firm “Philippeus & Co. ” in 1867–69 and bought the steamer Kamchatka in 1870. Routes linked Japan, Vladivostok, Ayan and Petropavlovsk. Petropavlovsk-Kamchatsky was his port base until his death in 1889.",
+        "aboutEn": "A. F. Philippeus, court councillor and Petropavlovsk 1st-guild merchant, founded the Far East transport firm “Philippeus & Co.” in 1867–69 and bought the steamer Kamchatka in 1870. Routes linked Japan, Vladivostok, Ayan and Petropavlovsk. Petropavlovsk-Kamchatsky was his port base until his death in 1889.",
         "source": "https://www.npacific.ru/np/library/encicl/21/0001.htm",
         "sourceLabel": "https://www.npacific.ru/np/library/encicl/21/0001.htm"
       }
@@ -7648,20 +7538,11 @@
     },
     "powerful": [
       {
-        "name": "Яушевы · Yaushev",
-        "originDe": "Die Jauschews waren eine bedeutende tatarische Kaufmannsdynastie im Ural-/Ufa-Raum.",
-        "originEn": "The Yaushevs were a major Tatar merchant dynasty in the Urals/Ufa area.",
-        "aboutDe": "Gaisa Muchammadjusupowitsch Jauschew (gest. 1870), Kaufmann 1. Gilde in Troizk, gründete in den 1850ern Gerbereien und Seifenwerke und stiftete für die 3. Freitagsmoschee; Nachfahren wie Abdul-Wali besaßen Betriebe in Orsk, Troizk, Tscheljabinsk und Taschkent. Die Dynastie wirkte auch im Ufaer Raum der Ural-Kaufleute.",
-        "aboutEn": "Gaisa Muhammad-Yusupovich Yaushev (d. 1870), 1st-guild merchant in Troitsk, founded tanneries and soap works in the 1850s and gave for the 3rd cathedral mosque; descendants such as Abdul-Vali owned plants in Orsk, Troitsk, Chelyabinsk and Tashkent. The dynasty also figured in the Ufa sphere of Urals merchants.",
-        "source": "https://tatarica.org/ru/razdely/istoriya/novoe-vremya/personalii/yaushevy",
-        "sourceLabel": "https://tatarica.org/ru/razdely/istoriya/novoe-vremya/personalii/yaushevy"
-      },
-      {
         "name": "Усмановы · Usmanov",
         "originDe": "Ufaer tatarische Kaufmannsfamilie.",
         "originEn": "Ufa Tatar merchant family.",
-        "aboutDe": "Gabidulla Galiullowitsch Usmanow gründete in Ufa das Handelshaus „Usmanowy i K°“, besaß eine Seifenfabrik und ein zweistöckiges Geschäft an der Oberen Handelsplatz; 1912 wurde sein Ufaer Vermögen auf 39. 000 Rubel geschätzt. Mit Brüdern handelte er Manufaktur und Kolonialwaren auch in Sterlitamak.",
-        "aboutEn": "Gabidulla Galiullovich Usmanov founded the trading house “Usmanovy & Co. ” in Ufa, owned a soap works and a two-storey shop on Upper Trading Square; in 1912 his Ufa property was valued at 39,000 rubles. With brothers he also traded manufactures and groceries in Sterlitamak.",
+        "aboutDe": "Gabidulla Galiullowitsch Usmanow gründete in Ufa das Handelshaus „Usmanowy i K°“, besaß eine Seifenfabrik und ein zweistöckiges Geschäft an der Oberen Handelsplatz; 1912 wurde sein Ufaer Vermögen auf 39.000 Rubel geschätzt. Mit Brüdern handelte er Manufaktur und Kolonialwaren auch in Sterlitamak.",
+        "aboutEn": "Gabidulla Galiullovich Usmanov founded the trading house “Usmanovy & Co.” in Ufa, owned a soap works and a two-storey shop on Upper Trading Square; in 1912 his Ufa property was valued at 39,000 rubles. With brothers he also traded manufactures and groceries in Sterlitamak.",
         "source": "https://bashenc.online/ru/articles/77348/",
         "sourceLabel": "https://bashenc.online/ru/articles/77348/"
       },
@@ -7678,8 +7559,8 @@
         "name": "Стахеевы · Stakheev (Ufa office)",
         "originDe": "Handels-Industrie-Genossenschaft Iwan Stachejew; Ufaer Kontor.",
         "originEn": "Ivan Stakheev trading-industrial partnership; Ufa office.",
-        "aboutDe": "Das Handels- und Industrieunternehmen „Iwan Stachejew und Co. “ unterhielt 1907–1913 eine dokumentierte Ufaer Kontor. Archivfonds I-314 umfasst drei Akten zu dieser Ufaer Filiale der Stachejews.",
-        "aboutEn": "The trading-industrial partnership “Ivan Stakheev & Co. ” kept a documented Ufa office in 1907–1913. Archive fund I-314 holds three files for that Ufa branch of the Stakheev firm.",
+        "aboutDe": "Das Handels- und Industrieunternehmen „Iwan Stachejew und Co.“ unterhielt 1907–1913 eine dokumentierte Ufaer Kontor. Archivfonds I-314 umfasst drei Akten zu dieser Ufaer Filiale der Stachejews.",
+        "aboutEn": "The trading-industrial partnership “Ivan Stakheev & Co.” kept a documented Ufa office in 1907–1913. Archive fund I-314 holds three files for that Ufa branch of the Stakheev firm.",
         "source": "https://ufagen.ru/fund/6782",
         "sourceLabel": "ufagen — Уфимская контора Стахеевых"
       }
@@ -7702,8 +7583,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "yekaterinburg": {
     "leadDe": "Für Yekaterinburg gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -7814,15 +7695,6 @@
     },
     "powerful": [
       {
-        "name": "Демидовы · Demidov",
-        "originDe": "Nikita Demidow; Tula/Ural-Hütten, Adel unter Peter I.",
-        "originEn": "Nikita Demidov; Tula/Urals ironworks, ennobled under Peter I.",
-        "aboutDe": "Nikita Demidow (1656–1725) begründete das Hüttenvermögen in Tula und im Ural und wurde von Peter I. geadelt; Sohn Akinfi erweiterte die Bergwerke. Die Demidow-Hütten prägten die Industriezone, deren Verwaltungszentrum Jekaterinburg wurde. Eisen und Kupfer trugen eines der größten Industrievermögen Russlands.",
-        "aboutEn": "Nikita Demidov (1656–1725) founded the ironworks fortune in Tula and the Urals and was ennobled by Peter I; son Akinfiy expanded the mines. Demidov works shaped the industrial zone whose administrative centre became Yekaterinburg. Iron and copper carried one of Russia’s greatest industrial fortunes.",
-        "source": "https://en.wikipedia.org/wiki/Demidov",
-        "sourceLabel": "Wikipedia — Demidov"
-      },
-      {
         "name": "Харитоновы · Kharitonov",
         "originDe": "Rastorgujew–Charitonow-Villa; Lew Rastorgujew, Charitonow-Erben.",
         "originEn": "Rastorguyev–Kharitonov estate; Lev Rastorguyev, Kharitonov heirs.",
@@ -7853,7 +7725,7 @@
         "name": "Агафуровы · Agafurov",
         "originDe": "Kamaletdin und Sainetdin Agafurow; Handelshaus 1884, Laden Uspenskaja/Wainera 16.",
         "originEn": "Kamaletdin and Zainetdin Agafurov; trading house 1884, store Uspenskaya/Vainera 16.",
-        "aboutDe": "Chisametdin Agafurow, Unteroffizier a. D. , wurde in den 1870ern Kaufmann 2. Gilde; 1884 gründeten die Söhne Kamaletdin und Sainetdin das Handelshaus «Bratja Agafurowy» für Gold-/Silberwaren, Galanterie und Kolonialwaren. Ihr großer Laden und das Kontor lagen im Haus Uspenskaja (heute Wainera 16) in Jekaterinburg. Die Stadt war klarer Handelssitz.",
+        "aboutDe": "Chisametdin Agafurow, Unteroffizier a. D., wurde in den 1870ern Kaufmann 2. Gilde; 1884 gründeten die Söhne Kamaletdin und Sainetdin das Handelshaus «Bratja Agafurowy» für Gold-/Silberwaren, Galanterie und Kolonialwaren. Ihr großer Laden und das Kontor lagen im Haus Uspenskaja (heute Wainera 16) in Jekaterinburg.",
         "aboutEn": "Khisametdin Agafurov, a retired NCO, became a 2nd-guild merchant in the 1870s; in 1884 sons Kamaletdin and Zainetdin founded the trading house “Brothers Agafurov” for gold/silver, haberdashery and colonial goods. Their large shop and office occupied the house on Uspenskaya (today Vainera 16) in Yekaterinburg.",
         "source": "https://domna.pro/history",
         "sourceLabel": "Домна — историческая справка, Вайнера 16 / Братья Агафуровы"
@@ -7876,7 +7748,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "khanty-mansiysk": {
     "leadDe": "Für Khanty Mansiysk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -7990,7 +7864,7 @@
         "name": "Земцовы · Zemtsov",
         "originDe": "Wassili Trofimowitsch Semzow; Fisch-, Wein- und Getreidehandel in Samarowo.",
         "originEn": "Vasily Trofimovich Zemtsov; fish, wine and grain trade in Samarovo.",
-        "aboutDe": "Wassili Trofimowitsch Semzow, aus dem Rjasaner Dorf Ljubitschi nach Tobolsker Norden gezogen, ließ sich in Samarowo (heute Chanty-Mansijsk) nieder und betrieb Fischfang, Weinlager und Getreidehandel mit Barkentransport aus südlichen Kreisen; 1896 lieferte er 25. 000 Pud Mehl in die Samarower Wolost. Zeitgenossen rühmten seine moderaten Mehlpreise in Hungerjahren.",
+        "aboutDe": "Wassili Trofimowitsch Semzow, aus dem Rjasaner Dorf Ljubitschi nach Tobolsker Norden gezogen, ließ sich in Samarowo (heute Chanty-Mansijsk) nieder und betrieb Fischfang, Weinlager und Getreidehandel mit Barkentransport aus südlichen Kreisen; 1896 lieferte er 25.000 Pud Mehl in die Samarower Wolost. Zeitgenossen rühmten seine moderaten Mehlpreise in Hungerjahren.",
         "aboutEn": "Vasily Trofimovich Zemtsov, who moved from the Ryazan village of Lyubichi to the Tobolsk North, settled in Samarovo (today Khanty-Mansiysk) and ran fishing, a wine warehouse and grain trade by barge from southern districts; in 1896 he delivered 25,000 puds of flour into Samarovo volost. Contemporaries praised his moderate flour prices in famine years.",
         "source": "https://xn----dtbdzdfqbczhet1kob.xn--p1ai/2019/10/05/vasilij-zemtsov-i-samarovskaya-rybolovnaya-shkola/",
         "sourceLabel": "остяко-вогульск.рф — Василий Земцов и Самарово"
@@ -8129,7 +8003,7 @@
         "name": "Замятины · Zamyatin",
         "originDe": "Iwan Alexejewitsch Samjatin (geb. 1834); Stadtvilla Frunse 7a, Lipetzker Kaufmannsführer.",
         "originEn": "Ivan Alexeyevich Zamyatin (b. 1834); Frunze 7a town mansion, Lipetsk merchant leader.",
-        "aboutDe": "Iwan Alexejewitsch Samjatin (geb. 7. 11. 1834), Sohn Alexei Judinowitschs, wurde Mitte der 1860er Jahre Herr der Stadtvilla an der heutigen Frunse 7a – eines der markantesten klassizistisch-eklektischen Kaufmannshäuser Lipetzks. Die Samjatins zählten zu den führenden Kaufmannsfamilien der Stadt; Iwan meldete 1891 Kapital der 2. Gilde.",
+        "aboutDe": "Iwan Alexejewitsch Samjatin (geb. 7.11.1834), Sohn Alexei Judinowitschs, wurde Mitte der 1860er Jahre Herr der Stadtvilla an der heutigen Frunse 7a – eines der markantesten klassizistisch-eklektischen Kaufmannshäuser Lipetzks. Die Samjatins zählten zu den führenden Kaufmannsfamilien der Stadt; Iwan meldete 1891 Kapital der 2. Gilde.",
         "aboutEn": "Ivan Alexeyevich Zamyatin (b. 7 Nov 1834), son of Alexey Yudinovich, by the mid-1860s owned the town mansion at today’s Frunze 7a—one of Lipetsk’s most striking classical-eclectic merchant houses. The Zamyatins ranked among the city’s leading merchant families; Ivan declared 2nd-guild capital in 1891.",
         "source": "https://rodoslovlipetsk.ucoz.net/index/dom_kupca_zamjatina_v_lipecke_istorija_usadby_i_ee_vladelcy_chast_2/0-95",
         "sourceLabel": "rodoslovlipetsk — Дом купца Замятина, часть 2"
@@ -8286,7 +8160,7 @@
         "name": "Носовы · Nosov",
         "originDe": "Andrei Michailowitsch Nosow (1814–1893); Viehandel, Philanthropie, Ehrenbürger.",
         "originEn": "Andrei Mikhailovich Nosov (1814–1893); cattle trade, philanthropy, honorary citizen.",
-        "aboutDe": "Andrei Michailowitsch Nosow (1814–1893), Kaufmann und Ehrenbürger von Tambow (1883), wurde mit Viehandel reich, erwarb über 6. 000 Desjatinen im Kreis Borissoglebsk und stiftete 1869 die städtische Armenanstalt mit vier Steinhäusern sowie Nachtasyl, Gratisambulanz und Handwerksschule – rund 700 Versorgte. Tambow trug seinen Namen in Straße und Platz.",
+        "aboutDe": "Andrei Michailowitsch Nosow (1814–1893), Kaufmann und Ehrenbürger von Tambow (1883), wurde mit Viehandel reich, erwarb über 6.000 Desjatinen im Kreis Borissoglebsk und stiftete 1869 die städtische Armenanstalt mit vier Steinhäusern sowie Nachtasyl, Gratisambulanz und Handwerksschule – rund 700 Versorgte. Tambow trug seinen Namen in Straße und Platz.",
         "aboutEn": "Andrei Mikhailovich Nosov (1814–1893), merchant and honorary citizen of Tambov (1883), grew rich on cattle trade, bought over 6,000 desyatins in Borisoglebsk district, and in 1869 founded the city almshouse with four stone blocks plus overnight shelter, free clinic and craft school—about 700 people supported. Tambov bore his name in street and square.",
         "source": "https://tambweb.ru/%D0%9D%D0%9E%CC%81%D0%A1%D0%9E%D0%92_%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B9_%D0%9C%D0%B8%D1%85%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%D0%B8%D1%87",
         "sourceLabel": "Тамбовская энциклопедия — Носов Андрей Михайлович"
@@ -8609,7 +8483,7 @@
         "name": "Оконишниковы · Okonishnikov",
         "originDe": "Iwan Petrowitsch Okonischnikow; Handelsfirma 1891, größte Mühle des Gouvernements.",
         "originEn": "Ivan Petrovich Okonishnikov; trading house 1891, governorate’s largest mill.",
-        "aboutDe": "Iwan Petrowitsch Okonischnikow (1824–1904) gründete 1891 mit Söhnen Michail und Konstantin das Handelshaus „Iwan Okonischnikow und Söhne“ (300. 000 Rubel) für Grütz-/Mehlhandel; Kontor in seinem Haus an der Bolschaja Prolomnaja (heute Bauman). 1895 bauten sie in Petschischtschi die größte Walzenmühle des Kasaner Gouvernements (Goldmedaille Paris 1900).",
+        "aboutDe": "Iwan Petrowitsch Okonischnikow (1824–1904) gründete 1891 mit Söhnen Michail und Konstantin das Handelshaus „Iwan Okonischnikow und Söhne“ (300.000 Rubel) für Grütz-/Mehlhandel; Kontor in seinem Haus an der Bolschaja Prolomnaja (heute Bauman). 1895 bauten sie in Petschischtschi die größte Walzenmühle des Kasaner Gouvernements (Goldmedaille Paris 1900).",
         "aboutEn": "Ivan Petrovich Okonishnikov (1824–1904) founded in 1891 with sons Mikhail and Konstantin the trading house “Ivan Okonishnikov and Sons” (300,000 rubles) for flour goods; the office was in his house on Bolshaya Prolomnaya (today Bauman). In 1895 they built at Pechishchi the largest roller mill in Kazan Governorate (gold medal, Paris 1900).",
         "source": "https://xn--80abkcbbjhf1atbh1aqfc.xn--p1ai/okonishnikovy",
         "sourceLabel": "Наследие предпринимателей — Оконишниковы"
@@ -8618,8 +8492,8 @@
         "name": "Ушковы · Ushkov",
         "originDe": "P. K. Uschkow; Chemiewerk in Kasan (Admiralteiskaja Sloboda); Haus Uschkowa, Kremljowskaja.",
         "originEn": "P. K. Ushkov; Kazan chemical plant (Admiralteyskaya Sloboda); Ushkova house, Kremlevskaya.",
-        "aboutDe": "Das «To­warischtschestwo chemitscheskich sawodow P. K. Uschkowa» betrieb neben Bondjuga/Kokschan ein Chemiewerk in Kasan (Bolschaja Admiralteiskaja Sloboda) und eine Verkaufskontor in der Stadt. 1904–1907 ließ S. N. Uschkowa, Ehefrau des Unternehmers A. K. Uschkow, nach Plan von K. L. Müfke den Palast an der Kremljowskaja errichten (heute Nationalbibliothek Tatarstans). Kasan war klarer Stadt- und Werkssitz der Dynastie.",
-        "aboutEn": "The Partnership of P. K. Ushkov Chemical Works ran, besides Bondyuga/Kokshan, a chemical plant in Kazan (Bolshaya Admiralteyskaya Sloboda) and a sales office in the city. In 1904–1907 Z. N. Ushkova, wife of industrialist A. K. Ushkov, had K. L. Myufke build the mansion on Kremlevskaya Street (now the National Library of Tatarstan). Kazan was clearly a city and plant seat of the dynasty.",
+        "aboutDe": "Das «To­warischtschestwo chemitscheskich sawodow P. K. Uschkowa» betrieb neben Bondjuga/Kokschan ein Chemiewerk in Kasan (Bolschaja Admiralteiskaja Sloboda) und eine Verkaufskontor in der Stadt. 1904–1907 ließ S. N. Uschkowa, Ehefrau des Unternehmers A. K. Uschkow, nach Plan von K. L. Müfke den Palast an der Kremljowskaja errichten (heute Nationalbibliothek Tatarstans).",
+        "aboutEn": "The Partnership of P. K. Ushkov Chemical Works ran, besides Bondyuga/Kokshan, a chemical plant in Kazan (Bolshaya Admiralteyskaya Sloboda) and a sales office in the city. In 1904–1907 Z. N. Ushkova, wife of industrialist A. K. Ushkov, had K. L. Myufke build the mansion on Kremlevskaya Street (now the National Library of Tatarstan).",
         "source": "https://tatarica.org/ru/razdely/kultura/iskusstvo/arhitektura/zdaniya-i-sooruzheniya/ushkovoj-dom",
         "sourceLabel": "Tatarica — Ушковой дом; also Ushkov partnership sketch"
       },
@@ -8782,8 +8656,8 @@
         "name": "Карамзины · Karamzin",
         "originDe": "Simbirsker Adelsfamilie; N. M. Karamzin.",
         "originEn": "Simbirsk noble family; N. M. Karamzin.",
-        "aboutDe": "Nikolai Michailowitsch Karamzin (1766–1826), Autor der Geschichte des russischen Staates, nannte 1815 das Gouvernement Simbirsk als Geburtsort. Das zweistöckige Haus seines älteren Bruders Wassili Michailowitsch am Wenez (Ecke heutige Proletarskaja/Plastowa) blickte auf die Wolga; 1804 an die Krone verkauft, ist es der bestbelegte Karamzin-Stadtsitz in Simbirsk/Uljanowsk.",
-        "aboutEn": "Nikolai Mikhailovich Karamzin (1766–1826), author of the History of the Russian State, named Simbirsk Governorate as his birthplace in his 1815 autobiography. His elder brother Vasily Mikhailovich’s two-storey house on the Venets (corner of today’s Proletarskaya / Plastova) faced the Volga; sold to the treasury in 1804, it is the best-documented Karamzin town seat in Simbirsk/Ulyanovsk.",
+        "aboutDe": "Nikolai Michailowitsch Karamzin (1766–1826), Autor der Geschichte des russischen Staates, nannte 1815 das Gouvernement Simbirsk als Geburtsort. Das zweistöckige Haus seines älteren Bruders Wassili Michailowitsch am Wenez (Ecke heutige Proletarskaja/Plastowa) blickte auf die Wolga; 1804 an die Krone verkauft, ist es das bestbelegte Karamzin-Stadthaus in Simbirsk/Uljanowsk.",
+        "aboutEn": "Nikolai Mikhailovich Karamzin (1766–1826), author of the History of the Russian State, named Simbirsk Governorate as his birthplace in his 1815 autobiography. His elder brother Vasily Mikhailovich’s two-storey house on the Venets (corner of today’s Proletarskaya / Plastova) faced the Volga; sold to the treasury in 1804, it is the best-documented Karamzin town house in Simbirsk/Ulyanovsk.",
         "source": "https://www.karamzin.mukcbs.org/",
         "sourceLabel": "Karamzin house museum — Venets"
       }
@@ -8921,7 +8795,7 @@
         "name": "Финогеевы · Finogeev",
         "originDe": "Fjodor Iwanowitsch Finogejew (1808–1874); Tuchfabriken, Kaufmann 1. Gilde.",
         "originEn": "Fyodor Ivanovich Finogeev (1808–1874); cloth factories, 1st-guild merchant.",
-        "aboutDe": "Fjodor Iwanowitsch Finogejew (1808–1874), Kaufmann 1. Gilde und erblicher Ehrenbürger, eröffnete eines der ersten vornehmen Geschäfte in Pensa und pachtete in den 1850ern die Tuchfabrik der Solotarjows in Nowaja Solotarjowka (bis 250. 000 Arschin Militärstoff) sowie eine zweite Fabrik in der Stadt – zusammen bis 860 Arbeiter. Sohn Iwan führte das große Galanteriewarengeschäft.",
+        "aboutDe": "Fjodor Iwanowitsch Finogejew (1808–1874), Kaufmann 1. Gilde und erblicher Ehrenbürger, eröffnete eines der ersten vornehmen Geschäfte in Pensa und pachtete in den 1850ern die Tuchfabrik der Solotarjows in Nowaja Solotarjowka (bis 250.000 Arschin Militärstoff) sowie eine zweite Fabrik in der Stadt – zusammen bis 860 Arbeiter. Sohn Iwan führte das große Galanteriewarengeschäft.",
         "aboutEn": "Fyodor Ivanovich Finogeev (1808–1874), 1st-guild merchant and hereditary honorary citizen, opened one of Penza’s first respectable shops and in the 1850s leased the Zolotarevs’ cloth factory at Novaya Zolotaryovka (up to 250,000 arshins of army cloth) plus a second city factory—together up to 860 workers. Son Ivan ran the large haberdashery.",
         "source": "https://penza-enc.ru/wiki/%D0%A4%D0%B8%D0%BD%D0%BE%D0%B3%D0%B5%D0%B5%D0%B2%D1%8B",
         "sourceLabel": "Пензенская энциклопедия — Финогеевы"
@@ -8939,8 +8813,8 @@
         "name": "Казицыны · Kazitsyn",
         "originDe": "D. W. Kasizyn; Seifensiederei in Pensa ab 1785.",
         "originEn": "D. V. Kazitsyn; soap works in Penza from 1785.",
-        "aboutDe": "Der Pensaer Kaufmann D. W. Kasizyn gründete 1785 eine Seifensiederei mit drei Siedekesseln, einem Talgtiegel und acht Bottichen; 15 Arbeiter erzeugten jährlich bis 4. 000 Pud Seife. 1798 eröffnete er zudem eine Gerberei mit 12 Bottichen. Die Betriebe zählten zu den frühen städtischen Manufakturen Pensas.",
-        "aboutEn": "Penza merchant D. V. Kazitsyn founded in 1785 a soap works with three boiling kettles, a tallow pot and eight vats; 15 workers produced up to 4,000 puds of soap a year. In 1798 he also opened a tannery with 12 vats. The works ranked among Penza’s early urban manufactories. Penza was clearly the production site.",
+        "aboutDe": "Der Pensaer Kaufmann D. W. Kasizyn gründete 1785 eine Seifensiederei mit drei Siedekesseln, einem Talgtiegel und acht Bottichen; 15 Arbeiter erzeugten jährlich bis 4.000 Pud Seife. 1798 eröffnete er zudem eine Gerberei mit 12 Bottichen. Die Betriebe zählten zu den frühen städtischen Manufakturen Pensas.",
+        "aboutEn": "Penza merchant D. V. Kazitsyn founded in 1785 a soap works with three boiling kettles, a tallow pot and eight vats; 15 workers produced up to 4,000 puds of soap a year. In 1798 he also opened a tannery with 12 vats. The works ranked among Penza’s early urban manufactories.",
         "source": "https://penzanews.ru/region/encyclopedia/9768-2009",
         "sourceLabel": "ПензаNews — Пенза промышленная / Казицын"
       }
@@ -9079,7 +8953,7 @@
         "originDe": "Alexander Alexandrowitsch Scharkow; Gründer des Kemerowoer Bergwerks.",
         "originEn": "Alexander Alexandrovich Zharkov; founder of the Kemerovo mine.",
         "aboutDe": "Alexander Alexandrowitsch Scharkow, Bergingenieur, gehörte 1907 zu den Gründern des Kemerowoer Bergwerks und leitete Erkundungen mit N. S. Wjukow und anderen. Die Grube wurde zur Keimzelle der Stadt.",
-        "aboutEn": "Alexander Alexandrovich Zharkov, a mining engineer, was among the founders of the Kemerovo mine in 1907 and led exploration with N. S. Vyukov and others. The pit became the nucleus of the city. Kemerovo remains clearly the site.",
+        "aboutEn": "Alexander Alexandrovich Zharkov, a mining engineer, was among the founders of the Kemerovo mine in 1907 and led exploration with N. S. Vyukov and others. The pit became the nucleus of the city.",
         "source": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B5%D0%BC%D0%B5%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA",
         "sourceLabel": "Wikipedia — Кемеровский рудник"
       }
@@ -9236,7 +9110,7 @@
         "originDe": "Alexei Nikolajewitsch Perelygin; Eisengießerei 1854 (Tekmasch), Haus Moskowskaja 29.",
         "originEn": "Alexey Nikolayevich Perelygin; iron foundry 1854 (Tekmash), Moskovskaya 29 house.",
         "aboutDe": "Alexei Nikolajewitsch Perelygin, Erb-Ehrenbürger und Kaufmann, gründete 1854 mit dem älteren Bruder Pjotr die Orjoler Eisengießerei (heute Tekmasch). 1856 ließ er nach Plan von N. T. Jefimow das steinerne Haus Moskowskaja 29 bauen; gusseiserne Balkone und Vordächer stammen aus der eigenen Fabrik.",
-        "aboutEn": "Alexey Nikolayevich Perelygin, hereditary honorary citizen and merchant, founded Oryol’s iron foundry (today Tekmash) with elder brother Pyotr in 1854. In 1856 he built the stone house at Moskovskaya 29 to N. T. Yefimov’s design; cast-iron balconies and canopies came from their own works. Oryol was clearly the industrial family’s seat.",
+        "aboutEn": "Alexey Nikolayevich Perelygin, hereditary honorary citizen and merchant, founded Oryol’s iron foundry (today Tekmash) with elder brother Pyotr in 1854. In 1856 he built the stone house at Moskovskaya 29 to N. T. Yefimov’s design; cast-iron balconies and canopies came from their own works.",
         "source": "https://cand-orel.livejournal.com/2534223.html",
         "sourceLabel": "cand_orel — Орёл, Московская 29"
       },
@@ -9390,8 +9264,8 @@
         "name": "Сибиряковы · Sibiryakov",
         "originDe": "Alexander Michailowitsch Sibirjakow; Gold, Lena-Dampfschiffahrt, Stiftungen.",
         "originEn": "Alexander Mikhailovich Sibiryakov; gold, Lena shipping, endowments.",
-        "aboutDe": "Alexander Michailowitsch Sibirjakow (1849–1933), in Irkutsk geboren, erbte Anteile an der Pribrechno-Witim-Goldgesellschaft und der Lena-Witim-Dampfschiffahrt; sein Vater Michail, Kaufmann 1. Gilde, hinterließ etwa 4 Mio. Rubel. 1878 stiftete Alexander 100. 000 Rubel für die Tomsker Universität und finanzierte Nordostpassage-Fahrten Nordenskiölds. Irkutsk war Stammsitz der Dynastie.",
-        "aboutEn": "Alexander Mikhailovich Sibiryakov (1849–1933), born in Irkutsk, inherited shares in the Pribrezhno-Vitim gold company and the Lena–Vitim steamship line; his father Mikhail, a 1st-guild merchant, left about 4 million rubles. In 1878 Alexander gave 100,000 rubles toward Tomsk University and funded Nordenskiöld’s Kara Sea voyages. Irkutsk was the dynasty’s home seat.",
+        "aboutDe": "Alexander Michailowitsch Sibirjakow (1849–1933), in Irkutsk geboren, erbte Anteile an der Pribrechno-Witim-Goldgesellschaft und der Lena-Witim-Dampfschiffahrt; sein Vater Michail, Kaufmann 1. Gilde, hinterließ etwa 4 Mio. Rubel. 1878 stiftete Alexander 100.000 Rubel für die Tomsker Universität und finanzierte Nordostpassage-Fahrten Nordenskiölds.",
+        "aboutEn": "Alexander Mikhailovich Sibiryakov (1849–1933), born in Irkutsk, inherited shares in the Pribrezhno-Vitim gold company and the Lena–Vitim steamship line; his father Mikhail, a 1st-guild merchant, left about 4 million rubles. In 1878 Alexander gave 100,000 rubles toward Tomsk University and funded Nordenskiöld’s Kara Sea voyages.",
         "source": "https://elib.tomsk.ru/page/22511/",
         "sourceLabel": "Томская эл. библиотека — А. М. Сибиряков"
       },
@@ -9408,7 +9282,7 @@
         "name": "Баснины · Basnin",
         "originDe": "Wassili Nikolajewitsch Basnin (1799–1876); Kaufmann 1. Gilde, Bibliothek, Sibirische Abteilung RGO.",
         "originEn": "Vasily Nikolayevich Basnin (1799–1876); 1st-guild merchant, library, Siberian branch of RGS.",
-        "aboutDe": "Wassili Nikolajewitsch Basnin (1799–1876), Kaufmann 1. Gilde einer alten Irkutsker Dynastie, baute eine der besten Privatbibliotheken Sibiriens (geschätzt 12–15. 000 Bände) auf und war Mitgründer der Sibirischen Abteilung der Russischen Geographischen Gesellschaft. 1858 verließ er Irkutsk; Reste der Sammlung liegen heute in der Universitätsbibliothek.",
+        "aboutDe": "Wassili Nikolajewitsch Basnin (1799–1876), Kaufmann 1. Gilde einer alten Irkutsker Dynastie, baute eine der besten Privatbibliotheken Sibiriens (geschätzt 12–15.000 Bände) auf und war Mitgründer der Sibirischen Abteilung der Russischen Geographischen Gesellschaft. 1858 verließ er Irkutsk; Reste der Sammlung liegen heute in der Universitätsbibliothek.",
         "aboutEn": "Vasily Nikolayevich Basnin (1799–1876), 1st-guild merchant of an old Irkutsk dynasty, built one of Siberia’s finest private libraries (estimated 12–15,000 volumes) and co-founded the Siberian branch of the Russian Geographical Society. He left Irkutsk in 1858; part of the collection is now in the university library.",
         "source": "http://www.library.isu.ru/ru/collections/rarity/Basnin.html",
         "sourceLabel": "НБ ИГУ — коллекция В. Н. Баснина"
@@ -9417,7 +9291,7 @@
         "name": "Кузнецовы · Kuznetsov",
         "originDe": "Jefim Andrejewitsch Kusnezow; Stadthaupt, Wodkabrennerei, Domstiftung.",
         "originEn": "Yefim Andreyevich Kuznetsov; city head, vodka works, cathedral endowment.",
-        "aboutDe": "Jefim Andrejewitsch Kusnezow, Kaufmann 1. Gilde aus Tobolsk, kaufte 1817 in Irkutsk eine Wodkabrennerei und war 1826–1829 sowie 1832–1835 Stadthaupt. Er stiftete u. a. 100. 000 Rubel für das Institut edler Mädchen und 250. 000 Rubel für den künftigen Dom.",
+        "aboutDe": "Jefim Andrejewitsch Kusnezow, Kaufmann 1. Gilde aus Tobolsk, kaufte 1817 in Irkutsk eine Wodkabrennerei und war 1826–1829 sowie 1832–1835 Stadthaupt. Er stiftete u. a. 100.000 Rubel für das Institut edler Mädchen und 250.000 Rubel für den künftigen Dom.",
         "aboutEn": "Yefim Andreyevich Kuznetsov, a 1st-guild merchant from Tobolsk, bought a vodka works in Irkutsk in 1817 and was city head in 1826–1829 and 1832–1835. He gave 100,000 rubles toward the Institute for Noble Maidens and 250,000 rubles toward the future cathedral.",
         "source": "http://historybiz.ru/kuznecov-efim-andreevich.html",
         "sourceLabel": "historybiz — Кузнецов Ефим Андреевич"
@@ -9558,17 +9432,7 @@
         }
       ]
     },
-    "powerful": [
-      {
-        "name": "Катановы · Katanov",
-        "originDe": "Nikolai Fjodorowitsch Katanow; erster chakassischer Gelehrter.",
-        "originEn": "Nikolai Fyodorovich Katanov; first Khakas scholar.",
-        "aboutDe": "Nikolai Fjodorowitsch Katanow (1862–1922), Turkologe und Ethnograph, wurde bei Isjum am linken Abakan-Ufer geboren. Die chakassische Staatsuniversität und eine Straße in Abakan tragen seinen Namen; ein Denkmal steht in der Stadt.",
-        "aboutEn": "Nikolai Fyodorovich Katanov (1862–1922), Turkologist and ethnographer, was born near Izyum on the left bank of the Abakan. Khakas State University and a street in Abakan bear his name; a monument stands in the city.",
-        "source": "https://old.bigenc.ru/text/2051909",
-        "sourceLabel": "БРЭ — Катанов Николай Фёдорович"
-      }
-    ],
+    "powerful": [],
     "vocab": [
       {
         "de": "der Familienname",
@@ -9587,8 +9451,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Für diese Stadt sind hier keine besonders gut belegten, namentlich genannten mächtigen oder vermögenden Familien hinterlegt; die Plätze bleiben leer, statt sie mit ungeprüften Namen aufzufüllen.",
+    "powerfulNoteEn": "No especially well-documented, named powerful or wealthy families are stored here for this city; slots stay empty rather than padding with unverified names."
   },
   "saransk": {
     "leadDe": "Für Saransk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -9697,17 +9561,7 @@
         }
       ]
     },
-    "powerful": [
-      {
-        "name": "Полежаевы · Polezhayev",
-        "originDe": "Alexander Iwanowitsch Polezhajew; Saransker Herkunft.",
-        "originEn": "Alexander Ivanovich Polezhayev; Saransk origin.",
-        "aboutDe": "Alexander Iwanowitsch Polezhajew (1804–1838), Dichter, stammt aus dem Saransker Milieu; ZGARM Fond 17 enthält 1810 den Waisengerichts-Beschluss zur Vormundschaft über Alexander und Konstantin Polezhajew. Ein Denkmal steht in Saransk.",
-        "aboutEn": "Alexander Ivanovich Polezhayev (1804–1838), the poet, came from the Saransk milieu; TsGARM fond 17 holds the 1810 orphan-court ruling placing Alexander and Konstantin Polezhayev under guardianship. A monument stands in Saransk.",
-        "source": "https://saransk.13rus.ru/sight/1/10/",
-        "sourceLabel": "Саранск — памятник Полежаеву"
-      }
-    ],
+    "powerful": [],
     "vocab": [
       {
         "de": "der Familienname",
@@ -9726,8 +9580,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Für diese Stadt sind hier keine besonders gut belegten, namentlich genannten mächtigen oder vermögenden Familien hinterlegt; die Plätze bleiben leer, statt sie mit ungeprüften Namen aufzufüllen.",
+    "powerfulNoteEn": "No especially well-documented, named powerful or wealthy families are stored here for this city; slots stay empty rather than padding with unverified names."
   },
   "kaluga": {
     "leadDe": "Für Kaluga gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -9842,7 +9696,7 @@
         "originDe": "Pjotr und Iwan Maximowitsch Solotarjow; Eisenwerk an der Pessotschenka 1744.",
         "originEn": "Pyotr and Ivan Maximovich Zolotarev; ironworks on the Pesochenka 1744.",
         "aboutDe": "Die Brüder Pjotr und Iwan Maximowitsch Solotarjow, Söhne des Silberschmieds Maxim Kusmitsch, gehörten zu den reichsten Kalugaer Kaufleuten und führten Handel bis Sankt Petersburg und Deutschland. 1744 gründeten sie ein Hammerwerk an der Pessotschenka; daraus wuchsen mehrere kleine Eisenhütten, die später auch Gontscharows und Malzows berührten.",
-        "aboutEn": "Brothers Pyotr and Ivan Maximovich Zolotarev, sons of silversmith Maxim Kuzmich, ranked among Kaluga’s richest merchants and traded as far as St Petersburg and Germany. In 1744 they founded a hammer works on the Pesochenka; from it grew several small ironworks later also linked to the Goncharovs and Maltsovs. Kaluga was seat and production site.",
+        "aboutEn": "Brothers Pyotr and Ivan Maximovich Zolotarev, sons of silversmith Maxim Kuzmich, ranked among Kaluga’s richest merchants and traded as far as St Petersburg and Germany. In 1744 they founded a hammer works on the Pesochenka; from it grew several small ironworks later also linked to the Goncharovs and Maltsovs.",
         "source": "https://www.kp40.ru/news/kbj/18205/",
         "sourceLabel": "Калужский перекрёсток — Купцы Золотаревы"
       },
@@ -9859,8 +9713,8 @@
         "name": "Гончаровы · Goncharov",
         "originDe": "Afanassi Abramowitsch Gontscharow (1702–1784); Polotnjany Sawod.",
         "originEn": "Afanasy Abramovich Goncharov (1702–1784); Polotnyany Zavod.",
-        "aboutDe": "Afanassi Abramowitsch Gontscharow (1702–1784), Kalugaer Possad-Kaufmann, wurde 1735 Alleineigentümer der 1718 mit Timofei Karamyschew gegründeten Segeltuch- und Papierfabriken an der Suchodrew – Polotnjany Sawod. Das Segeltuch ging bis nach England; 1742 erhielt er den Rang eines Kollegienassessors und erblichen Adel. Das Gut bei Kaluga blieb Familiensitz.",
-        "aboutEn": "Afanasy Abramovich Goncharov (1702–1784), a Kaluga posad merchant, became in 1735 sole owner of the sailcloth and paper factories on the Sukhodrev founded in 1718 with Timofei Karamyshev—Polotnyany Zavod. The sailcloth reached England; in 1742 he received the rank of collegiate assessor and hereditary nobility. The estate near Kaluga remained the family seat.",
+        "aboutDe": "Afanassi Abramowitsch Gontscharow (1702–1784), Kalugaer Possad-Kaufmann, wurde 1735 Alleineigentümer der 1718 mit Timofei Karamyschew gegründeten Segeltuch- und Papierfabriken an der Suchodrew – Polotnjany Sawod. Das Segeltuch ging bis nach England; 1742 erhielt er den Rang eines Kollegienassessors und erblichen Adel.",
+        "aboutEn": "Afanasy Abramovich Goncharov (1702–1784), a Kaluga posad merchant, became in 1735 sole owner of the sailcloth and paper factories on the Sukhodrev founded in 1718 with Timofei Karamyshev—Polotnyany Zavod. The sailcloth reached England; in 1742 he received the rank of collegiate assessor and hereditary nobility.",
         "source": "https://belinkaluga.ru/knizhnaya-vystavka-polotnyanyj-zavod-pomeste-goncharovyh/",
         "sourceLabel": "Калужская ОНБ — Полотняный Завод / Гончаровы"
       },
@@ -9869,7 +9723,7 @@
         "originDe": "Grigori Iwanowitsch Schtschepotschkin (1707–1781); Polotnjany Sawod.",
         "originEn": "Grigory Ivanovich Schepochkin (1707–1781); Polotnyany Zavod.",
         "aboutDe": "Grigori Iwanowitsch Schtschepotschkin (1707–1781), aus dem Steuerpflichtigenstand, war Mitgründer der Segeltuch- und Papierfabriken an der Suchodrew neben Timofei Karamyschew und Afanassi Gontscharow; Sohn Pawel Grigorjewitsch führte die Segeltuchfabrik in Polotnjany Sawod weiter. Der Clan wurde 1788 in die Kalugaer Adelsbücher eingetragen.",
-        "aboutEn": "Grigory Ivanovich Schepochkin (1707–1781), from the tax-paying estates, co-founded the sailcloth and paper factories on the Sukhodrev with Timofei Karamyshev and Afanasy Goncharov; son Pavel Grigorievich continued the sailcloth factory at Polotnyany Zavod. The clan entered the Kaluga nobility books in 1788. Kaluga/Polotnyany Zavod was the production site.",
+        "aboutEn": "Grigory Ivanovich Schepochkin (1707–1781), from the tax-paying estates, co-founded the sailcloth and paper factories on the Sukhodrev with Timofei Karamyshev and Afanasy Goncharov; son Pavel Grigorievich continued the sailcloth factory at Polotnyany Zavod. The clan entered the Kaluga nobility books in 1788.",
         "source": "https://ru.wikipedia.org/wiki/%D0%A9%D0%B5%D0%BF%D0%BE%D1%87%D0%BA%D0%B8%D0%BD%D1%8B",
         "sourceLabel": "Wikipedia — Щепочкины"
       }
@@ -10013,20 +9867,11 @@
         "sourceLabel": "ЦБ РФ библиотека — Костромские купцы Чумаковы"
       },
       {
-        "name": "Третьяковы · Tretyakov (Kostroma mills)",
-        "originDe": "Pawel und Sergei Tretjakow; Fabrik- und Handelsgeschäft in Kostroma.",
-        "originEn": "Pavel and Sergei Tretyakov; factory and trade in Kostroma.",
-        "aboutDe": "Pawel und Sergei Michailowitsch Tretjakow führten in den 1860er–80ern neben Moskau dokumentierte Fabrik- und Handelstätigkeit in Kostroma. Lokalgeschichte führt sie unter den Mäzenen Kostromas jener Zeit.",
-        "aboutEn": "Pavel and Sergei Mikhailovich Tretyakov ran documented factory and trade activity in Kostroma in the 1860s–80s beside their Moscow base. Local history lists them among Kostroma’s patrons of the period.",
-        "source": "https://cyberleninka.ru/article/n/moskovskie-kuptsy-i-metsenaty-pavel-i-sergey-tretyakovy-fabrichnaya-i-torgovaya-deyatelnost-v-moskve-i-kostrome-v-1860-1880-e-gody",
-        "sourceLabel": "КиберЛенинка — Третьяковы в Костроме"
-      },
-      {
         "name": "Кашины · Kashin",
         "originDe": "Konstantin Jakowlewitsch Kaschin; Mitgründer der Neuen Kostromaer Leinenmanufaktur 1866.",
         "originEn": "Konstantin Yakovlevich Kashin; co-founder of the New Kostroma Linen Manufactory 1866.",
-        "aboutDe": "Konstantin Jakowlewitsch Kaschin, einer der ersten russischen Spinner, gründete am 16. /28. Dezember 1866 mit Pawel und Sergei Tretjakow sowie Wladimir Konschin die Genossenschaft der Neuen Kostromaer Leinenmanufaktur – später die größte reine Leinenfabrik Russlands (1912: über 52. 000 Spindeln, 5. 123 Arbeiter).",
-        "aboutEn": "Konstantin Yakovlevich Kashin, one of Russia’s first spinners, founded on 16/28 December 1866 with Pavel and Sergei Tretyakov and Vladimir Konshin the partnership of the New Kostroma Linen Manufactory—later Russia’s largest pure-linen factory (1912: over 52,000 spindles, 5,123 workers). Kostroma remained the production site and namesake.",
+        "aboutDe": "Konstantin Jakowlewitsch Kaschin, einer der ersten russischen Spinner, gründete am 16. /28. Dezember 1866 mit Pawel und Sergei Tretjakow sowie Wladimir Konschin die Genossenschaft der Neuen Kostromaer Leinenmanufaktur – später die größte reine Leinenfabrik Russlands (1912: über 52.000 Spindeln, 5.123 Arbeiter).",
+        "aboutEn": "Konstantin Yakovlevich Kashin, one of Russia’s first spinners, founded on 16/28 December 1866 with Pavel and Sergei Tretyakov and Vladimir Konshin the partnership of the New Kostroma Linen Manufactory. It later became Russia’s largest pure-linen factory (1912: over 52,000 spindles, 5,123 workers).",
         "source": "https://muzeydela.ru/novosti/segodnya-novoy-kostromskoy-lnyanoy-manufakture-ispolnilos-155-let-/",
         "sourceLabel": "Музей дела — Новая Костромская льняная мануфактура"
       },
@@ -10058,8 +9903,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "yaroslavl": {
     "leadDe": "Für Yaroslavl gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -10491,15 +10336,6 @@
     },
     "powerful": [
       {
-        "name": "Ляпуновы · Lyapunov",
-        "originDe": "Prokopi Petrowitsch Ljapunow (?–1611); dumny dworjanin, Gut Isady.",
-        "originEn": "Prokopy Petrovich Lyapunov (?–1611); duma noble, Isady estate.",
-        "aboutDe": "Prokopi Petrowitsch Ljapunow (? –1. 8. 1611), aus dem Rjasaner Adelsgeschlecht, wurde dumny dworjanin und führender Politiker der Smuta; die Familie zählt zu den prominentesten Rjasaner Dienstadelsgeschlechtern neben den Ismajlows. Stammsitz war das Dorf Isady an der Oka bei Staraja Rjasan – mit Anlegestelle und späterer Kirche.",
-        "aboutEn": "Prokopy Petrovich Lyapunov (? –1 Aug 1611), of the Ryazan noble house, became a duma noble and a leading politician of the Time of Troubles; the family ranks among Ryazan’s foremost service-noble houses beside the Izmaylovs. The ancestral seat was the village of Isady on the Oka near Staraya Ryazan—with a landing and later church.",
-        "source": "https://isadi.ru/lyapunov/",
-        "sourceLabel": "Село Исады — Прокопий Ляпунов"
-      },
-      {
         "name": "Селивановы · Selivanov",
         "originDe": "Michail Michailowitsch Seliwanow (1848–1900); Getreide, Wein, Ziegelbauten.",
         "originEn": "Mikhail Mikhailovich Selivanov (1848–1900); grain, wine, brick buildings.",
@@ -10512,7 +10348,7 @@
         "name": "Живаго · Zhivago",
         "originDe": "Sergei Afanassjewitsch Schiwago (1794–1866); Rjasaner öffentliche Bank 1863.",
         "originEn": "Sergey Afanasyevich Zhivago (1794–1866); Ryazan public bank 1863.",
-        "aboutDe": "Sergei Afanassjewitsch Schiwago (1794–1866), Kaufmann 1. Gilde und Erb-Ehrenbürger, gründete 1863 die erste öffentliche Bank Rjasan’s mit 20. 000 Rubel Startkapital unter der Auflage, 80 % der Erträge der Wohltätigkeit zuzuführen. Aus Bankmitteln entstanden Geburtsklinik, Waisenhaus, Handwerksschule und Krankenhaus; im ehemaligen Bankgebäude sitzt heute die Gebietsregierung.",
+        "aboutDe": "Sergei Afanassjewitsch Schiwago (1794–1866), Kaufmann 1. Gilde und Erb-Ehrenbürger, gründete 1863 die erste öffentliche Bank Rjasan’s mit 20.000 Rubel Startkapital unter der Auflage, 80 % der Erträge der Wohltätigkeit zuzuführen. Aus Bankmitteln entstanden Geburtsklinik, Waisenhaus, Handwerksschule und Krankenhaus; im ehemaligen Bankgebäude sitzt heute die Gebietsregierung.",
         "aboutEn": "Sergey Afanasyevich Zhivago (1794–1866), 1st-guild merchant and hereditary honorary citizen, founded Ryazan’s first public bank in 1863 with 20,000 rubles seed capital on condition that 80% of profits go to charity. Bank funds created a maternity hospital, orphanage, craft school and hospital; the former bank building now houses the regional government.",
         "source": "https://xn---62-9cdulg5byb.xn--p1ai/2024/11/13/nasledie-ryazanskih-kupczov-kak-pyat-dinastij-sformirovali-gorodskuyu-zhizn/",
         "sourceLabel": "Рязанский бизнес-портал — пять купеческих династий"
@@ -10521,7 +10357,7 @@
         "name": "Мальшины · Malshin",
         "originDe": "Pjotr Alexejewitsch Malchin (1752–1821); Salzsiederei, Stadthaupt, Malschinsche Armenhaus.",
         "originEn": "Pyotr Alexeyevich Malshin (1752–1821); tallow works, city head, Malshin almshouse.",
-        "aboutDe": "Pjotr Alexejewitsch Malchin (1752–1821), Kaufmann 1. Gilde, besaß die größte Salzsiederei der Rjasaner Gouvernements und eine Flachsbrecherei; 1791–1794 war er Stadthaupt. Er stiftete u. a. 5. 000 Rubel für die Hauptschule, sanierte den Uspenski-Dom und erbaute 1809 die Malschinsche Armenhauskirche. Die Stadtvilla lag am heutigen Kreuzungspunkt Swobody/Lenin.",
+        "aboutDe": "Pjotr Alexejewitsch Malchin (1752–1821), Kaufmann 1. Gilde, besaß die größte Salzsiederei der Rjasaner Gouvernements und eine Flachsbrecherei; 1791–1794 war er Stadthaupt. Er stiftete u. a. 5.000 Rubel für die Hauptschule, sanierte den Uspenski-Dom und erbaute 1809 die Malschinsche Armenhauskirche. Die Stadtvilla lag am heutigen Kreuzungspunkt Swobody/Lenin.",
         "aboutEn": "Pyotr Alexeyevich Malshin (1752–1821), 1st-guild merchant, owned the largest tallow works in Ryazan Governorate and a flax scutching plant; he was city head in 1791–1794. He gave 5,000 rubles for the main public school, funded Uspensky Cathedral repairs and in 1809 built the Malshin almshouse church. His town mansion stood at today’s Svobody/Lenin corner.",
         "source": "https://muzeydela.ru/map/malshin-petr-alekseevich/",
         "sourceLabel": "Muzeydela — Мальшин Пётр Алексеевич"
@@ -10545,8 +10381,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "ivanovo": {
     "leadDe": "Für Ivanovo gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -11172,7 +11008,7 @@
         "name": "Ефремовы · Efremov",
         "originDe": "Jefrem Jefimow (1795–1862); Handelshaus, Mühlen und Sägewerk.",
         "originEn": "Yefrem Yefimov (1795–1862); trading house, mills and sawmill.",
-        "aboutDe": "Jefrem Jefimow (1795–1862) aus Schinerposi gründete 1840 die Familienfirma; Söhne Prokopi (1821–1907) und Michail (1823–1894), Kaufleute 1. /2. Gilde, besaßen die größten Getreidespeicher Tscheboksarys, Wasser- und Windmühlen und ab 1890 ein Sägewerk; Forstbesitz im Wetluschski-Kreis 56. 700 Desjatinen. 1906 entstand das Handelshaus „P. J. Jefremow mit Söhnen“ (Kapital 325. 000 Rubel, Umsatz 1909: 500. 000).",
+        "aboutDe": "Jefrem Jefimow (1795–1862) aus Schinerposi gründete 1840 die Familienfirma; Söhne Prokopi (1821–1907) und Michail (1823–1894), Kaufleute 1. /2. Gilde, besaßen die größten Getreidespeicher Tscheboksarys, Wasser- und Windmühlen und ab 1890 ein Sägewerk; Forstbesitz im Wetluschski-Kreis 56.700 Desjatinen. 1906 entstand das Handelshaus „P. J. Jefremow mit Söhnen“ (Kapital 325.000 Rubel, Umsatz 1909: 500.000).",
         "aboutEn": "Yefrem Yefimov (1795–1862) from Shinerposi founded the family firm in 1840; sons Prokopy (1821–1907) and Mikhail (1823–1894), 1st/2nd-guild merchants, owned Cheboksary’s largest grain warehouses, water and wind mills and from 1890 a sawmill; forest holdings in Vetluzhsky district reached 56,700 desyatins. In 1906 the trading house “P. Y. Efremov with Sons” formed (capital 325,000 rubles; 1909 turnover 500,000).",
         "source": "https://xn--d1abicaihnmk6e2d.xn--80aafhebudawu3c5a9cs.xn--p1ai/a/article/2158.html",
         "sourceLabel": "Энциклопедия Чебоксарского района — Ефремовы"
@@ -11477,8 +11313,8 @@
         "name": "Сметанины · Smetanin",
         "originDe": "Grigori Maximowitsch Smetanin; Stadthaupt 1893–1900.",
         "originEn": "Grigory Maksimovich Smetanin; city head 1893–1900.",
-        "aboutEn": "Grigory Maksimovich Smetanin (1845–1900), 1st-guild merchant and hereditary honorary citizen, was city head of Novgorod from 1893 to 1900 and sat on the city duma and guberniya zemstvo. He built grain-trade wealth after moving from Belozersk via Kresttsy; the Smetanin houses at Bolshaya Moskovskaya 8 and 10 in Veliky Novgorod document the family’s town seat.",
-        "aboutDe": "Grigori Maximowitsch Smetanin (1845–1900), Kaufmann 1. Gilde und erblicher Ehrenbürger, war 1893–1900 Stadthaupt von Nowgorod und saß in Stadtduma und Gouvernements-Semstwo. Er baute Getreidehandelsvermögen auf, nachdem er über Krestzy aus Belosersk gekommen war; die Smetanin-Häuser an der Bolschaja Moskowskaja 8 und 10 in Weliki Nowgorod belegen den Stadtsitz der Familie.",
+        "aboutEn": "Grigory Maksimovich Smetanin (1845–1900), 1st-guild merchant and hereditary honorary citizen, was city head of Novgorod from 1893 to 1900 and sat on the city duma and guberniya zemstvo. He built grain-trade wealth after moving from Belozersk via Kresttsy; the family owned the houses at Bolshaya Moskovskaya 8 and 10 in Veliky Novgorod.",
+        "aboutDe": "Grigori Maximowitsch Smetanin (1845–1900), Kaufmann 1. Gilde und erblicher Ehrenbürger, war 1893–1900 Stadthaupt von Nowgorod und saß in Stadtduma und Gouvernements-Semstwo. Er baute Getreidehandelsvermögen auf, nachdem er über Krestzy aus Belosersk gekommen war; der Familie gehörten die Häuser an der Bolschaja Moskowskaja 8 und 10 in Weliki Nowgorod.",
         "source": "https://ru.wikipedia.org/wiki/Сметанин,_Григорий_Максимович",
         "sourceLabel": "Wikipedia — Grigory Smetanin"
       }
@@ -11770,33 +11606,6 @@
     },
     "powerful": [
       {
-        "name": "Шереметевы · Sheremetev",
-        "originDe": "Fjodor Iwanowitsch Scheremetew; Kauf Arkhangelskoje um 1640.",
-        "originEn": "Fyodor Ivanovich Sheremetev; bought Arkhangelskoye c. 1640.",
-        "aboutDe": "Anfang der 1640er Jahre kaufte der Bojar Fjodor Iwanowitsch Scheremetew das Dorf Upolosy; unter ihm erscheint der Name Arkhangelskoje nach der Kirche des Erzengels Michael (ältestes erhaltenes Bauwerk 1646). Die Villa liegt heute im Stadtkreis Krasnogorsk nahe der Stadt.",
-        "aboutEn": "In the early 1640s boyar Fyodor Ivanovich Sheremetev bought the village of Upolozy; under him the name Arkhangelskoye appears after the Church of the Archangel Michael (oldest surviving building 1646). The estate today lies in Krasnogorsk urban okrug near the city.",
-        "source": "https://arhangelskoe.su/the_museum/history/",
-        "sourceLabel": "Museum Arkhangelskoye — estate history"
-      },
-      {
-        "name": "Голицыны · Golitsyn",
-        "originDe": "Fürsten Golizyn; Arkhangelskoje 1703–1810, klassizistischer Palastpark.",
-        "originEn": "Golitsyn princes; Arkhangelskoye 1703–1810, neoclassical palace park.",
-        "aboutDe": "Von 1703 bis 1810 gehörte die Villa Arkhangelskoje den Fürsten Golizyn; unter ihnen entstand der klassizistische Palastpark (u. a. Jacob Guerne) am Moskwa-Altarm. Die Anlage liegt im Stadtkreis Krasnogorsk, etwa 2 km südwestlich der Stadt Krasnogorsk.",
-        "aboutEn": "From 1703 to 1810 the Arkhangelskoye estate belonged to the Golitsyn princes; under them the neoclassical palace park (incl. Jacob Guerne) rose on the Moscow River oxbow. The ensemble sits in Krasnogorsk urban okrug, about 2 km southwest of Krasnogorsk.",
-        "source": "https://en.wikipedia.org/wiki/Arkhangelskoye_Palace",
-        "sourceLabel": "Wikipedia — Arkhangelskoye Palace"
-      },
-      {
-        "name": "Юсуповы · Yusupov",
-        "originDe": "Nikolai Borissowitsch Jussupow; Kauf Arkhangelskoje 1810.",
-        "originEn": "Nikolai Borisovich Yusupov; bought Arkhangelskoye 1810.",
-        "aboutDe": "Fürst Nikolai Borissowitsch Jussupow kaufte 1810 Arkhangelskoje von den Golizyns; die Villa blieb bis zur Revolution 1917 im Jussupow-Besitz und wurde zu einem der berühmtesten Palastparks bei Moskau ausgebaut. Die Anlage liegt im Stadtkreis Krasnogorsk, 2 km südwestlich der Stadt. Kunstsammlung und großer Gutsbesitz trugen eines der größten Adelsvermögen Russlands.",
-        "aboutEn": "Prince Nikolai Borisovich Yusupov bought Arkhangelskoye from the Golitsyns in 1810; the estate stayed in Yusupov hands until the 1917 revolution and was developed into one of the most famous palace parks near Moscow. It lies in Krasnogorsk urban okrug, 2 km southwest of the city. Art collecting and large estates sustained one of Russia’s greatest noble fortunes.",
-        "source": "https://en.wikipedia.org/wiki/Arkhangelskoye_Palace",
-        "sourceLabel": "Wikipedia — Arkhangelskoye Palace"
-      },
-      {
         "name": "Поляковы · Polyakov",
         "originDe": "Alexander Jakowlewitsch Poljakow; Snamenka-Manufaktur; Gut Snamenkoe-Gubajlowo.",
         "originEn": "Alexander Yakovlevich Polyakov; Znamenskaya manufactory; Znamenskoe-Gubailovo estate.",
@@ -11832,7 +11641,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "moscow": {
     "leadDe": "Für Moscow gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -11965,7 +11776,7 @@
         "originDe": "Pawel Michailowitsch Tretjakow; Galerie, Kaufmannsbank.",
         "originEn": "Pavel Mikhailovich Tretyakov; gallery, merchant bank.",
         "aboutDe": "Pawel Michailowitsch Tretjakow (1832–1898), Moskauer Kaufmann und Mitgründer der Moskauer Kaufmannsbank, sammelte ab 1854 russische Kunst und schenkte die Sammlung der Stadt; daraus wurde die Tretjakow-Galerie. Handelsvermögen (ca. 4,4 Mio. Rubel) wurde Kulturmacht. Moskau trägt seinen Namen in Galerie und Gasse.",
-        "aboutEn": "Pavel Mikhailovich Tretyakov (1832–1898), Moscow merchant and co-founder of the Moscow Merchant Bank, collected Russian art from 1854 and gave the collection to the city—forming the Tretyakov Gallery. Trading wealth (about 4. 4 million rubles) became cultural power. Moscow keeps his name in the gallery and Tretyakov Drive.",
+        "aboutEn": "Pavel Mikhailovich Tretyakov (1832–1898), Moscow merchant and co-founder of the Moscow Merchant Bank, collected Russian art from 1854 and gave the collection to the city—forming the Tretyakov Gallery. Trading wealth (about 4.4 million rubles) became cultural power. Moscow keeps his name in the gallery and Tretyakov Drive.",
         "source": "https://en.wikipedia.org/wiki/Pavel_Tretyakov",
         "sourceLabel": "Wikipedia — Pavel Tretyakov"
       },
@@ -12114,17 +11925,7 @@
         }
       ]
     },
-    "powerful": [
-      {
-        "name": "Чавайн · Chavain",
-        "originDe": "Sergei Grigorjewitsch Tschawain; Begründer der mariischen Literatur.",
-        "originEn": "Sergei Grigoryevich Chavain; founder of Mari literature.",
-        "aboutDe": "Sergei Grigorjewitsch Tschawain (1888–1937) schrieb 1905 das erste mariische Literatur-Gedicht «Oto» (Hain) und später die erste Erzählung, das erste Drama und epische Prosa der Mari; er war der erste Mari im Sowjetischen Schriftstellerverband. Die Nationalbibliothek Mari Els in Joschkar-Ola (Puschkina 28) trägt seinen Namen; das Staatsarchiv führt Fond R-713 mit Handschriften und Fotos.",
-        "aboutEn": "Sergei Grigoryevich Chavain (1888–1937) wrote the first Mari literary poem “Oto” (Grove) in 1905 and later the first Mari story, play and epic prose; he was the first Mari member of the Soviet Writers’ Union. The National Library of Mari El in Yoshkar-Ola (Pushkina 28) bears his name; the state archive holds fond R-713 with his manuscripts and photos.",
-        "source": "https://nbmariel.ru/krayevedeniye/chavajn-liniya-zhizni/",
-        "sourceLabel": "National Library Mari El — Chavain"
-      }
-    ],
+    "powerful": [],
     "vocab": [
       {
         "de": "der Familienname",
@@ -12143,8 +11944,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Für diese Stadt sind hier keine besonders gut belegten, namentlich genannten mächtigen oder vermögenden Familien hinterlegt; die Plätze bleiben leer, statt sie mit ungeprüften Namen aufzufüllen.",
+    "powerfulNoteEn": "No especially well-documented, named powerful or wealthy families are stored here for this city; slots stay empty rather than padding with unverified names."
   },
   "kirov": {
     "leadDe": "Für Kirov gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -12545,8 +12346,8 @@
         "name": "Жеребцовы · Zherebtsov",
         "originDe": "Pjotr Wassiljewitsch Scherebzow (1847–1896); Stadthaupt von Ust-Sysolsk 1885–1889.",
         "originEn": "Pyotr Vasilyevich Zherebtsov (1847–1896); town head of Ust-Sysolsk 1885–1889.",
-        "aboutDe": "Pjotr Wassiljewitsch Scherebzow (25. 6. 1847–11. 9. 1896) wurde in Ust-Sysolsk geboren und starb dort; 1885–1889 war er Stadthaupt der späteren Komi-Hauptstadt. Amt und Ortsbindung belegen die Familie als führende Bürgerdynastie von Ust-Sysolsk/Syktywkar.",
-        "aboutEn": "Pyotr Vasilyevich Zherebtsov (25 June 1847–11 September 1896) was born and died in Ust-Sysolsk; in 1885–1889 he was town head of what became the Komi capital. Office and local birth document the family as a leading civic house of Ust-Sysolsk/Syktyvkar.",
+        "aboutDe": "Pjotr Wassiljewitsch Scherebzow (25.6.1847–11.9.1896) wurde in Ust-Sysolsk geboren und starb dort. 1885–1889 war er Stadthaupt der Siedlung, die später zur Komi-Hauptstadt Syktywkar wurde.",
+        "aboutEn": "Pyotr Vasilyevich Zherebtsov (25 June 1847–11 September 1896) was born and died in Ust-Sysolsk. In 1885–1889 he was town head of the settlement that later became the Komi capital Syktyvkar.",
         "source": "https://xn--80adxb5abi4ec.xn--p1ai/attachments/category/3326/1885%20%E2%80%93%201889%20%D0%96%D0%B5%D1%80%D0%B5%D0%B1%D1%86%D0%BE%D0%B2%20%D0%9F.%D0%92",
         "sourceLabel": "Республика Коми — Жеребцов П. В. (городской голова)"
       },
@@ -12690,15 +12491,6 @@
     },
     "powerful": [
       {
-        "name": "Строгановы · Stroganov",
-        "originDe": "Die Stroganows prägten den Permer Land/Ural-Raum vor Petersburg-Ruhm.",
-        "originEn": "The Stroganovs shaped the Perm land/Urals area before Petersburg fame.",
-        "aboutDe": "Anikej Stroganow und seine Nachfahren erhielten unter Iwan IV. Salz- und Kolonisationsprivilegien im Ural und finanzierten ab den 1580ern Jermaks Eroberung Sibiriens. Salzwerke und Landmacht machten sie zu den reichsten Kaufleuten des Zarentums. Perm und das Kama-Gebiet bleiben Kern ihrer Güter und Salzwerke.",
-        "aboutEn": "Anikey Stroganov and his descendants received salt and colonisation privileges in the Urals under Ivan IV and from the 1580s financed Yermak’s conquest of Siberia. Salt works and landed power made them the richest merchants of the Tsardom. Perm and the Kama region remain the heartland of their estates and salt works.",
-        "source": "https://en.wikipedia.org/wiki/Stroganov_family",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Stroganov_family"
-      },
-      {
         "name": "Грибушины · Gribushin",
         "originDe": "Gribuschin-Kaufleute sind in Perm dokumentiert.",
         "originEn": "Gribushin merchants are documented in Perm.",
@@ -12752,7 +12544,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "samara": {
     "leadDe": "Für Samara gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -12876,7 +12670,7 @@
         "originDe": "Die Schichobalows waren eine reiche Kaufmannsfamilie Samaras.",
         "originEn": "The Shikhobolovs were a rich merchant family of Samara.",
         "aboutDe": "Anton Nikolajewitsch Schichobalow (1827–1908), Kaufmann 1. Gilde und Kommerzienrat, stieg vom Bauernsohn und Talghändler zu einem der reichsten Wolga-Kaufleute auf und spendete rund 1,5 Mio. Rubel. Die Familie kam 1833 nach einem Brand aus Mordwinien nach Samara.",
-        "aboutEn": "Anton Nikolayevich Shikhobolov (1827–1908), 1st-guild merchant and commerce councillor, rose from a peasant son and tallow trader to one of the Volga’s richest merchants and gave about 1. 5 million rubles in charity. The family moved to Samara from Mordovia after a fire in 1833.",
+        "aboutEn": "Anton Nikolayevich Shikhobolov (1827–1908), 1st-guild merchant and commerce councillor, rose from a peasant son and tallow trader to one of the Volga’s richest merchants and gave about 1.5 million rubles in charity. The family moved to Samara from Mordovia after a fire in 1833.",
         "source": "https://rusfond.ru/encyclopedia/33",
         "sourceLabel": "https://rusfond.ru/encyclopedia/33"
       },
@@ -12902,8 +12696,8 @@
         "name": "Соколовы · Sokolov",
         "originDe": "Samaraer Kaufmannsdynastie; Dampfwalzmühle von J. G. und I. J. Sokolow.",
         "originEn": "Samara merchant dynasty; steam roller mill of Ya. G. and I. Ya. Sokolov.",
-        "aboutDe": "Jakow Gawrilowitsch Sokolow führte das Handelshaus „J. G. Sokolow und Co. “; ab 1906 wurde daraus das Unternehmen von J. G. und I. J. Sokolow, nach seinem Tod 1911 „I. J. Sokolow mit Söhnen“. 1905 ließen sie von Platon Schamanski die steinerne Dampfwalzmühle in Samara bauen – ein Stadtlandmarke. Getreide und Mühlenkapital trugen die Familie.",
-        "aboutEn": "Yakov Gavrilovich Sokolov headed the firm “Ya. G. Sokolov & Co. ”; from 1906 it became Ya. G. and I. Ya. Sokolov’s partnership, and after his death in 1911 “I. Ya. Sokolov and Sons. ” In 1905 they had Platon Shamansky build the stone steam roller mill in Samara—a city landmark. Grain and milling capital carried the house.",
+        "aboutDe": "Jakow Gawrilowitsch Sokolow führte das Handelshaus „J. G. Sokolow und Co.“; ab 1906 wurde daraus das Unternehmen von J. G. und I. J. Sokolow, nach seinem Tod 1911 „I. J. Sokolow mit Söhnen“. 1905 ließen sie von Platon Schamanski die steinerne Dampfwalzmühle in Samara bauen – ein Stadtlandmarke. Getreide und Mühlenkapital trugen die Familie.",
+        "aboutEn": "Yakov Gavrilovich Sokolov headed the firm “Ya. G. Sokolov & Co.”; from 1906 it became Ya. G. and I. Ya. Sokolov’s partnership, and after his death in 1911 “I. Ya. Sokolov and Sons. ” In 1905 they had Platon Shamansky build the stone steam roller mill in Samara—a city landmark. Grain and milling capital carried the house.",
         "source": "https://drugoigorod.ru/mill_of_the_sokolovs/",
         "sourceLabel": "Другой город — мельница Соколовых"
       }
@@ -13039,8 +12833,8 @@
         "name": "Воронцовы · Vorontsov",
         "originDe": "Michail Semjonowitsch Woronzow; Kaukasus-Statthalter, Woronzow-Hain in Stawropol.",
         "originEn": "Mikhail Semyonovich Vorontsov; Caucasus viceroy, Vorontsov Grove in Stavropol.",
-        "aboutDe": "Graf Michail Semjonowitsch Woronzow wurde 1844 Oberbefehlshaber und Statthalter im Kaukasus; unter ihm wurde die Kaukasus-Oblast zur Stawropoler Gouvernements umbenannt, 1850 erschienen die „Stawropolskie gubernskie wedomosti“, und aus dem Stadtforst entstand der Woronzow-Hain – heutiger Zentralpark. Gymnasial-Pensionate für Bergvölker und die Gouvernementsdruckerei gehen auf seine Verwaltung zurück. Stawropol blieb Gouvernementsstadt seines Wirkens.",
-        "aboutEn": "Count Mikhail Semyonovich Vorontsov became commander-in-chief and viceroy in the Caucasus in 1844; under him the Caucasus Oblast was renamed Stavropol Governorate, the Stavropolskie gubernskie vedomosti began in 1850, and the city forest became the Vorontsov Grove—today’s Central Park. Boarding places for highlanders’ children and the guberniya press date from his administration. Stavropol remained the governorate city of his work.",
+        "aboutDe": "Graf Michail Semjonowitsch Woronzow wurde 1844 Oberbefehlshaber und Statthalter im Kaukasus; unter ihm wurde die Kaukasus-Oblast zur Stawropoler Gouvernements umbenannt, 1850 erschienen die „Stawropolskie gubernskie wedomosti“, und aus dem Stadtforst entstand der Woronzow-Hain – heutiger Zentralpark. Gymnasial-Pensionate für Bergvölker und die Gouvernementsdruckerei gehen auf seine Verwaltung zurück.",
+        "aboutEn": "Count Mikhail Semyonovich Vorontsov became commander-in-chief and viceroy in the Caucasus in 1844; under him the Caucasus Oblast was renamed Stavropol Governorate, the Stavropolskie gubernskie vedomosti began in 1850, and the city forest became the Vorontsov Grove—today’s Central Park. Boarding places for highlanders’ children and the guberniya press date from his administration.",
         "source": "https://vechorka.ru/article/grafskie-korni-starinnogo-parka",
         "sourceLabel": "Вечерний Ставрополь — Воронцовская роща"
       },
@@ -13057,7 +12851,7 @@
         "name": "Тамамшевы · Tamamshev",
         "originDe": "Gawriil Iwanowitsch Tamamschew; Kaufmann 1. Gilde, Stawropoler Wasserleitung 1840.",
         "originEn": "Gavriil Ivanovich Tamamshev; 1st-guild merchant, Stavropol water conduit 1840.",
-        "aboutDe": "Gawriil Iwanowitsch Tamamschew, armenischer Kaufmann 1. Gilde und Ehrenbürger von Tiflis und Stawropol, finanzierte 1839–1840 die Tongrohr-Wasserleitung vom Aulchik-Quell zum Gostiny-Rjad an der Festungsberg-Ostseite; am 13. November 1840 flossen täglich etwa 12. 000 Eimer. Er baute Haus und Obstgarten am Basar und besaß eine steinerne Ladenzeile. Stawropol verdankt ihm die erste moderne Wasserversorgung.",
+        "aboutDe": "Gawriil Iwanowitsch Tamamschew, armenischer Kaufmann 1. Gilde und Ehrenbürger von Tiflis und Stawropol, finanzierte 1839–1840 die Tongrohr-Wasserleitung vom Aulchik-Quell zum Gostiny-Rjad an der Festungsberg-Ostseite; am 13. November 1840 flossen täglich etwa 12.000 Eimer. Er baute Haus und Obstgarten am Basar und besaß eine steinerne Ladenzeile. Stawropol verdankt ihm die erste moderne Wasserversorgung.",
         "aboutEn": "Gavriil Ivanovich Tamamshev, Armenian 1st-guild merchant and honorary citizen of Tiflis and Stavropol, funded the 1839–1840 clay-pipe water conduit from the Aulchik spring to Gostiny Ryad on the east slope of Fortress Hill; on 13 November 1840 about 12,000 buckets a day began to flow. He built a house and orchard by the bazaar and owned a stone shop row. Stavropol owes him its first modern water supply.",
         "source": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B0%D0%BC%D0%B0%D0%BC%D1%88%D0%B5%D0%B2,_%D0%93%D0%B0%D0%B2%D1%80%D0%B8%D0%B8%D0%BB_%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%87",
         "sourceLabel": "Wikipedia — Тамамшев, Гавриил Иванович"
