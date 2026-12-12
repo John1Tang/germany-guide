@@ -1174,6 +1174,15 @@
         "aboutEn": "Ilez Maksharipovich Miziev was appointed in 1996 to head the directorate for construction of Ingushetia’s new capital Magas and was the city’s first mayor. Under his leadership the approach road, the bridge over the Sunzha, water wells and treatment works, sewerage, and electric and gas networks were built; at the same time the presidential residence and the parliament and government buildings rose — the residence opened on 4 January 1999. For building Magas he was named Honoured Builder of the Republic of Ingushetia and an honorary citizen of the city; he retired in 2001.",
         "source": "https://gazetaingush.ru/obshchestvo/ilez-miziev-zasluzhennyy-stroitel-ingushetii-pervyy-mer-i-pochyotnyy-grazhdanin-g-magasa",
         "sourceLabel": "Газета «Ингушетия» — Илез Мизиев, первый мэр и почётный гражданин г. Магаса (11.01.2022); ru.wikipedia Главы Магаса"
+      },
+      {
+        "name": "Саговы · Sagov",
+        "originDe": "Aslambek Idrissowitsch Sagow (* 1961); Leiter der Verwaltung von Magas Dezember 2008–Juli 2011; zuvor Bankkaufmann in der Republik Inguschetien.",
+        "originEn": "Aslambek Idrisovich Sagov (b. 1961); head of the Magas city administration December 2008–July 2011; previously a banker in Ingushetia.",
+        "aboutDe": "Aslambek Idrissowitsch Sagow, geboren am 26. September 1961 in Nasran, wurde am 3. Dezember 2008 von Präsident Jewkurow zum Leiter der Stadtverwaltung von Magas ernannt und blieb bis Juli 2011 im Amt. In einem Interview 2011 schilderte er, dass die Einwohnerzahl seit seinem Amtsantritt von etwa 600 auf rund 6000 gestiegen sei; er stoppte den Bau im „Strojvariant“ zugunsten schlüsselfertiger Wohnungen, führte Dutzende Verfahren gegen rechtswidrige Grundstücksvergaben und arbeitete am Generalplan und an der Detailplanung der Stadt.",
+        "aboutEn": "Aslambek Idrisovich Sagov, born 26 September 1961 in Nazran, was appointed head of Magas’s city administration by President Yevkurov on 3 December 2008 and served until July 2011. In a 2011 interview he said the city’s population had grown from about 600 when he took office to around 6,000; he stopped “stroyvariant” self-finish housing in favour of turnkey flats, brought dozens of cases against unlawful plot allocations, and worked on the city’s general plan and detailed layout.",
+        "source": "https://vestikavkaza.ru/interview/39716.html",
+        "sourceLabel": "Вестник Кавказа — интервью Асламбека Сагова (06.07.2011); РИА Новости 03.12.2008; bujet.ru / Главы Магаса (Wikipedia)"
       }
     ],
     "vocab": [
@@ -1194,8 +1203,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "grozny": {
     "leadDe": "Für Grozny gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -8219,13 +8228,13 @@
         "sourceLabel": "Элистинское городское собрание — некролог Шалаев Сергей Исаевич (10.06.2026); «Строитель – созидатель мира» (elista-gs.ru, 10.08.2023)"
       },
       {
-        "name": "Жилины · Zhilin",
-        "originDe": "Nikolai Fjodorowitsch Schilin (* um 1939); Verdienter Bauingenieur Russlands; Ehrenbürger der Republik Kalmükien; prägender Bauleiter von Objekten in Elista.",
-        "originEn": "Nikolai Fyodorovich Zhilin (b. c. 1939); Honoured Builder of Russia; honorary citizen of the Republic of Kalmykia; long-serving builder of major Elista projects.",
-        "aboutDe": "Nikolai Fjodorowitsch Schilin stand laut der Stadtverwaltung an den Anfängen des heutigen Elista: unter seiner Mitwirkung entstanden Wohnhäuser in City-Chess, Schulen und Kindergärten sowie die Rekonstruktion des Stadions „Uralan“. Er arbeitete am Zentralen Churul „Goldene Wohnstatt Buddhas Schakjamuni“, an der Oirat-Arena und am Beratungs- und Diagnostiktrakt der Republikkrankenhaus; früher brachte er eine Isolierlinie für Wasserleitungsrohre für Elista und die Dörfer in Betrieb und war 1986 bei „Kalmstroi“ am Großtafelbau beteiligt.",
-        "aboutEn": "Nikolai Fyodorovich Zhilin, in the city leadership’s words, stood at the origins of modern Elista: with his direct involvement rose the houses at City-Chess, schools and kindergartens, and the reconstruction of the “Uralan” stadium. He worked on the Central khurul “Golden Abode of Buddha Shakyamuni”, the Oirat Arena and the consultative-diagnostic wing of the republican hospital; earlier he brought into service a pipe-insulation line for Elista’s and the villages’ water supply and in 1986, at Kalmstroi, helped master large-panel housing.",
-        "source": "https://www.elista-gs.ru/novosti/obmen-opytom-so-starshim-pokoleniem/",
-        "sourceLabel": "Элистинское городское собрание — Обмен опытом со старшим поколением (23.12.2024); «Строитель – созидатель мира» (elista-gs.ru, 10.08.2023)"
+        "name": "Гаряевы · Garyaev",
+        "originDe": "Sandschi Dschandschajewitsch Garjajew (1916–2004); Vorsitzender des Exekutivkomitees des Elister Stadtsowjets 1970–1979; einer der frühen Stadtoberhäupter nach Wiederherstellung der kalmückischen Autonomie; Ehrenbürger von Elista (1995).",
+        "originEn": "Sandzhi Dzhandzhayevich Garyaev (1916–2004); chair of the Elista city soviet executive committee 1970–1979; one of the city’s early post-restoration leaders; honorary citizen of Elista (1995).",
+        "aboutDe": "Sandschi Dschandschajewitsch Garjajew, Frontsoldat der Schlacht von Stalingrad, kehrte nach dem Ukas zur Wiederherstellung der kalmückischen Autonomie nach Elista zurück und wirkte am Wiederaufbau von Stadt und Republik mit; zuvor war er unter anderem stellvertretender Minister für örtliche Industrie. Von 1970 bis 1979 leitete er als Vorsitzender des Stadtexekutivkomitees die Stadtverwaltung von Elista. Am 7. September 1995 wurde er Ehrenbürger von Elista; ausgezeichnet wurde er unter anderem mit dem Orden des Vaterländischen Krieges I. Klasse, dem Rotbannerorden und dem Orden „Ehrenzeichen“.",
+        "aboutEn": "Sandzhi Dzhandzhayevich Garyaev, a veteran of the Battle of Stalingrad, returned to Elista after the decree restoring Kalmyk autonomy and took part in rebuilding the city and the republic; earlier he had served, among other posts, as deputy minister of local industry. From 1970 to 1979 he headed Elista’s city administration as chair of the city executive committee. On 7 September 1995 he was named an honorary citizen of Elista; his decorations included the Order of the Patriotic War, First Class, the Order of the Red Banner and the Order of the Badge of Honour.",
+        "source": "https://gorod-elista.ru/novosti/oni-svoim-trudom-vnesli-neocenimyj-vklad-v-razvitie-goroda-elisty",
+        "sourceLabel": "gorod-elista.ru — Они своим трудом внесли неоценимый вклад… (31.08.2022); Хальмг унн — Жизнь дана на добрые дела (21.01.2016)"
       }
     ],
         "vocab": [
