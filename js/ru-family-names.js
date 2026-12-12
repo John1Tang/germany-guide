@@ -286,13 +286,13 @@
         "sourceLabel": "Pleskov60 — Trubinsky chambers"
       },
       {
-        "name": "Подзноевы · Podznoev",
-        "originDe": "Matwej Sergejewitsch Podsnojew; Pskower Kaufmann 2. Gilde; Hof an der Nekrassowa 1/3.",
-        "originEn": "Matvey Sergeyevich Podznoev; Pskov 2nd-guild merchant; courtyard at Nekrasova 1/3.",
-        "aboutDe": "Matwej Sergejewitsch Podsnojew, Kaufmann 2. Gilde, kaufte 1799 den steinernen Hof mit Flügel, Diensten und Garten an der heutigen Nekrassowa 1/3 neben den Pogankin-Palästen für 750 Rubel. Die Familie führte dort bis 1917 Wohnpaläste und Warenkeller; 1875 vermerkte ein Verzeichnis die «Wohnpalast Podsnojew» zur Vermietung und Warenlager in den Kellern.",
-        "aboutEn": "Matvey Sergeyevich Podznoev, a 2nd-guild merchant, bought in 1799 the stone courtyard with wing, outbuildings and garden at today’s Nekrasova 1/3 beside the Pogankin chambers for 750 rubles. The family kept residential chambers and goods cellars there until 1917; an 1875 list noted the “Podznoev living chamber” to let and warehouses in the basements.",
-        "source": "https://www.pleskov60.ru/dvor-podznoyeva.html",
-        "sourceLabel": "Pleskov60 — Podznoev courtyard"
+        "name": "Постниковы · Postnikov",
+        "originDe": "Pskower Kaufmannsdynastie; Paläste «Postnikow-Hof»; Wassili Postnikow Burgermeister.",
+        "originEn": "Pskov merchant dynasty; Postnikov courtyard chambers; Vasily Postnikov burgomaster.",
+        "aboutDe": "Die Postnikows zählten Ende des 17. Jahrhunderts zu den reichsten Pskower Kaufleuten und ließen die steinernen Paläste des Postnikow-Hofs (heute Museum «Dwor Postnikowa», O. Koschewoi 2) errichten. Wassili Postnikow war 1726–1727 Pskower Burgermeister; Anton Postnikow verkaufte die Paläste 1784 an eine Bankkontor, nachdem die Familie sie noch vermietet hatte.",
+        "aboutEn": "The Postnikovs ranked among Pskov’s richest merchants in the late seventeenth century and had the stone chambers of the Postnikov courtyard built (today the museum “Dvor Postnikova,” O. Koshevogo 2). Vasily Postnikov was Pskov burgomaster in 1726–1727; Anton Postnikov sold the chambers to a bank office in 1784 after the family had still been letting them.",
+        "source": "https://museumpskov.ru/locations?slug=dvor_postnikova",
+        "sourceLabel": "Pskov Museum — Двор Постникова"
       }
     ],
     "vocab": [
@@ -7671,6 +7671,15 @@
         "aboutEn": "The Chizhovs were documented Ufa timber merchants with landholdings, honorary citizenship and charity. Regional studies by Zinaida Gudkova cover their forestry enterprises on the Belaya tied to the city of Ufa.",
         "source": "https://belprost.ru/articles/kraevedenie/2026-05-12/zinaida-gudkova-ufimskie-lesopromyshlenniki-chizhovy-3200733",
         "sourceLabel": "belprost — Уфимские лесопромышленники Чижовы"
+      },
+      {
+        "name": "Стахеевы · Stakheev",
+        "originDe": "Iwan Grigorjewitsch Stachejew; Ufaer Handelshaus; Getreide, Öl und Flotte.",
+        "originEn": "Ivan Grigoryevich Stakheev; Ufa trading house; grain, oil and river fleet.",
+        "aboutDe": "Die Stachejews bauten Kapital mit Wolga-Getreidehandel auf und gründeten 1904 das Handelshaus «I. G. Stachejew», eine der größten Getreidefirmen der Wolga-Kama-Region mit Dampfschleppern, Lastkähnen und Öltankern. In Ufa gehörte ihnen die große Stadtvilla an der Kommunistitscheskaja 45 mit Flügeln, Warenspeicher und Bad.",
+        "aboutEn": "The Stakheevs built capital on Volga grain trade and in 1904 founded the trading house “I. G. Stakheev,” one of the largest grain firms of the Volga–Kama region with tugboats, barges and oil tankers. In Ufa they owned the large town estate at Kommunisticheskaya 45 with wings, a goods warehouse and a bathhouse.",
+        "source": "https://posredi.ru/enc_s_staheevih_dom.html",
+        "sourceLabel": "Posredi Rossii — Stakheev house, Ufa"
       }
     ],
     "vocab": [
@@ -7691,8 +7700,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "yekaterinburg": {
     "leadDe": "Für Yekaterinburg gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -8798,6 +8807,15 @@
         "aboutDe": "Alexander Satschkow, Simbirsker Kaufmann 1. Gilde, Ehrenfriedensrichter und Waisenhaus-Kurator, kaufte 1908 die große Pokrowskaja/Annenski-Usadba und ließ sie von August Schode in Backstein mit Garage, Stallungen und Eiskeller ausbauen. Das Satschkow-Haus an der heutigen Lwa-Tolstogo 73 ist ein regionales Kulturdenkmal und eine der großen Kaufmannsvillen der späten Zarenzeit in der Stadt.",
         "source": "https://ru.wikipedia.org/wiki/%D0%94%D0%BE%D0%BC_%D0%90._%D0%90._%D0%A1%D0%B0%D1%87%D0%BA%D0%BE%D0%B2%D0%B0",
         "sourceLabel": "Wikipedia — Sachkov House (Ulyanovsk)"
+      },
+      {
+        "name": "Кирпичниковы · Kirpichnikov",
+        "originDe": "Alexei Petrowitsch Kirpitschnikow; Simbirsker Kaufmann 2. Gilde; Läden und Stadthaupt.",
+        "originEn": "Alexei Petrovich Kirpichnikov; Simbirsk 2nd-guild merchant; shops and city head.",
+        "aboutDe": "Alexei Petrowitsch Kirpitschnikow (1810–1886), einer der reichsten Simbirsker Händler, besaß zwei steinerne Stadthäuser und mehrere steinerne Läden im Gostiny Dwor für Salz, Droguerie und Galanterie; 1865 war er Stadthaupt und später Vizedirektor der städtischen Bank. Er stiftete Häuser für Armenhaus und Waisenhaus und vermachte der Stadt 200.000 Rubel zu deren Unterhalt.",
+        "aboutEn": "Alexei Petrovich Kirpichnikov (1810–1886), one of Simbirsk’s richest traders, owned two stone town houses and several stone shops in the Gostiny Dvor for salt, drugstore and haberdashery goods; in 1865 he was city head and later deputy director of the city bank. He gave houses for an almshouse and orphanage and left the city 200,000 rubles for their upkeep.",
+        "source": "https://ulpravda.ru/rubrics/nash-krai/chto-ostavili-ulianovtsam-blagotvoriteli-kirpichnikovy",
+        "sourceLabel": "Ulpravda — Kirpichnikov patrons"
       }
     ],
     "vocab": [
@@ -8818,8 +8836,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "penza": {
     "leadDe": "Für Penza gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -10381,6 +10399,15 @@
         "aboutEn": "Andrei Nikitich Nikitin (1805–1887) founded the “Lemesheno Manufactory of Andrei Nikitin” (cotton weaving) in 1880 and its partnership in 1882; son Aleksandr Andreyevich served as mayor of Vladimir. The dynasty joined factory, contracts and city office.",
         "source": "https://vladtv.ru/society/175371/",
         "sourceLabel": "ГТРК Владимир — династия Никитиных"
+      },
+      {
+        "name": "Лосевы · Losev",
+        "originDe": "Luka und Matwej Lossew; Wladimirer Kaufleute; Sobinka-Manufaktur; Stadtpatrone.",
+        "originEn": "Luka and Matvey Losev; Vladimir merchants; Sobinka manufactory; city patrons.",
+        "aboutDe": "Die Brüder Luka und Matwej Wassiljewitsch Lossew, aus Wladimirer Kaufmannschaft 3. Gilde, gründeten 1858 mit Partnern die Sobinkaer Baumwollmanufaktur und wurden Ehrenbürger Wladimirs, nachdem sie 5000 Rubel für die Pumpe des ersten Stadt-Wasserwerks gaben. Alexander Lukitsch Lossew finanzierte in Wladimir das Blindenheim in der Strelezkaja-Sloboda und 50.000 Rubel für das Realgymnasium.",
+        "aboutEn": "Brothers Luka and Matvey Vasilyevich Losev, from Vladimir 3rd-guild merchants, founded the Sobinka cotton manufactory with partners in 1858 and became honorary citizens of Vladimir after giving 5000 rubles for the pump of the city’s first waterworks. Alexander Lukich Losev funded in Vladimir the school-home for the blind in Streletskaya Sloboda and 50,000 rubles toward the real school.",
+        "source": "https://vedom.ru/news/2022/11/22/57704-kupcy-losevy-voshli-v-istoriyu-vladimirskoy-gubernii",
+        "sourceLabel": "Vedom — Losev merchants"
       }
     ],
     "vocab": [
@@ -10401,8 +10428,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "ryazan": {
     "leadDe": "Für Ryazan gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -11533,6 +11560,15 @@
         "aboutDe": "Grigori Maximowitsch Smetanin (1845–1900), Kaufmann 1. Gilde und erblicher Ehrenbürger, war 1893–1900 Stadthaupt von Nowgorod und saß in Stadtduma und Gouvernements-Semstwo. Er baute Getreidehandelsvermögen auf, nachdem er über Krestzy aus Belosersk gekommen war; der Familie gehörten die Häuser an der Bolschaja Moskowskaja 8 und 10 in Weliki Nowgorod.",
         "source": "https://ru.wikipedia.org/wiki/Сметанин,_Григорий_Максимович",
         "sourceLabel": "Wikipedia — Grigory Smetanin"
+      },
+      {
+        "name": "Журавлёвы · Zhuravlev",
+        "originDe": "Jakow Iwanowitsch Schurawljow; Nowgoroder Kaufmann, Bankdirektor und Stadthaupt.",
+        "originEn": "Yakov Ivanovich Zhuravlev; Novgorod merchant, bank director and city head.",
+        "aboutDe": "Jakow Iwanowitsch Schurawljow (1837–1908), ab 1863 Nowgoroder Kaufmann, handelte mit Silber, Eisen- und Drogueriewaren und war 1869–1871 Direktor der städtischen öffentlichen Bank. Er saß jahrzehntelang in der Duma und war insgesamt etwa siebzehn Jahre Stadthaupt; sein steinernes Eckhaus steht an der Bolschaja Moskowskaja 34 / Rogatiza 13.",
+        "aboutEn": "Yakov Ivanovich Zhuravlev (1837–1908), a Novgorod merchant from 1863, traded silver, iron and drugstore goods and was director of the city public bank in 1869–1871. He sat for decades on the duma and was city head for about seventeen years in all; his stone corner house stands at Bolshaya Moskovskaya 34 / Rogatitsa 13.",
+        "source": "https://novtop.ru/index.php/chastnye-doma/dom-zhuravleva-s-fligelem",
+        "sourceLabel": "Novtop — Zhuravlev house"
       }
     ],
     "vocab": [
@@ -11553,8 +11589,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "tver": {
     "leadDe": "Für Tver gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -11690,6 +11726,24 @@
         "aboutEn": "Vasily Petrovich Avaev (1811–1877), a Tver 1st-guild merchant, traded grain and sat on the State Bank branch discount committee; his town house stands at today’s Tverskaya Square 8 (formerly Khlebnaya). He gave over 140,000 rubles for a free hospital for the poor and left funds that endowed the Avaev almshouse.",
         "source": "https://ru.wikipedia.org/wiki/%D0%90%D0%B2%D0%B0%D0%B5%D0%B2,_%D0%92%D0%B0%D1%81%D0%B8%D0%BB%D0%B8%D0%B9_%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D0%B8%D1%87",
         "sourceLabel": "Wikipedia — В. П. Аваев"
+      },
+      {
+        "name": "Берги · Berg",
+        "originDe": "Pawel Wassiljewitsch Berg; Kaufmann 1. Gilde; Rozhdestwenskaja-Manufaktur in Twer.",
+        "originEn": "Pavel Vasilyevich Berg; 1st-guild merchant; Rozhdestvenskaya manufactory in Tver.",
+        "aboutDe": "Pawel Wassiljewitsch Berg, Moskauer Kaufmann 1. Gilde und Oberst a. D., kaufte 1878 die 1853 von Kaulin und Salogin gegründete Rozhdestwenskaja-Manufaktur in Twer. Unter den Bergs umfasste der Komplex Baumwollspinnerei und Weberei sowie Maschinen-, Säge- und Ziegelwerke an der heutigen Spartaka 47 und beschäftigte über 1500 ständige Arbeiter.",
+        "aboutEn": "Pavel Vasilyevich Berg, a Moscow 1st-guild merchant and retired colonel, bought in 1878 the Rozhdestvenskaya manufactory in Tver founded in 1853 by Kaulin and Zalogin. Under the Bergs the complex of cotton spinning and weaving plus machine, saw and brick works at today’s Spartaka 47 employed more than 1500 permanent workers.",
+        "source": "https://genealogyrus.ru/post/kto-takiye-berg",
+        "sourceLabel": "Genealogyrus — Berg / Rozhdestvenskaya manufactory"
+      },
+      {
+        "name": "Коняевы · Konyaev",
+        "originDe": "Alexei Andrejewitsch Konjajew; Twerer Dampfmühlen-Partnerschaft an der Wolga.",
+        "originEn": "Alexei Andreyevich Konyaev; Tver steam-mill partnership on the Volga.",
+        "aboutDe": "Das Handelshaus der Brüder Konjajew mietete 1879 von der Stadt Twer für 90 Jahre ein Wolgaufergrundstück und baute eine fünfgeschossige Dampfmühle mit Lagern und Kai; 1882 legten sie ein Anschlussgleis zur Nikolaus-Bahn. 1896 wurde daraus die Partnerschaft der Dampfmühle der Brüder Konjajew unter Direktor Alexei Andrejewitsch Konjajew; sie mahlte und handelte Mehl und Getreide bis zur Verstaatlichung 1918.",
+        "aboutEn": "The Trading House of the Konyaev brothers leased from the city of Tver in 1879 a Volga embankment plot for 90 years and built a five-storey steam flour mill with warehouses and a pier; in 1882 they laid a spur to the Nikolaevskaya railway. In 1896 it became the Partnership of the Konyaev Brothers’ Steam Flour Mill under director Alexei Andreyevich Konyaev; it milled and traded flour and grain until nationalization in 1918.",
+        "source": "https://tver24.com/2025/08/melnitsa-bratev-konyaevyh-mukomolnoe-proizvodstvo-v-dorevolyutsionnoj-tveri/",
+        "sourceLabel": "Tver24 — Konyaev brothers’ mill (GATO)"
       }
     ],
     "vocab": [
@@ -11709,9 +11763,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "krasnogorsk": {
     "leadDe": "Für Krasnogorsk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
