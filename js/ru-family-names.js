@@ -7040,6 +7040,15 @@
         "aboutEn": "Ilya Valentinovich Davidenko was born on 4 August 1974 in Anadyr, attended secondary school No. 3 there and worked in commercial enterprises in the city in the 1990s; at 28 he headed the Pension Fund office for Anadyr and Anadyrsky District. From 2004 to 2008 he was deputy head of the Anadyr urban okrug administration, then head of Providensky District from 2009 and first deputy governor of Chukotka from 2013. From 1 April 2014 he was acting head of the Anadyr urban okrug and on 14 September 2014 was elected head with 83.08 percent of the vote; at the end of December 2018 he resigned because he was moving to another region.",
         "source": "https://bujet.ru/whitepages/304624/",
         "sourceLabel": "bujet.ru — Давиденко Илья Валентинович; resignation: Коммерсантъ, 31.12.2018 (https://www.kommersant.ru/doc/3848825)"
+      },
+      {
+        "name": "Тюхтиевы · Tyukhtiy",
+        "originDe": "Wiktor Anatoljewitsch Tjuchtij (* 1959); Generaldirektor von AO „Anadyrski morskoi port“ seit 2002; Vorsitzender des Stadtrats von Anadyr; Ehrenbürger des Tschuktschischen AO.",
+        "originEn": "Viktor Anatolyevich Tyukhtiy (b. 1959); general director of JSC Anadyr Sea Port since 2002; chair of the Anadyr city council of deputies; honorary citizen of Chukotka Autonomous Okrug.",
+        "aboutDe": "Wiktor Anatoljewitsch Tjuchtij, geboren am 5. Mai 1959 in Ananjew (Odessa), kam 1981 nach dem Studium am Odessaer Institut für Ingenieure der Seeflotte zum Anadyrer Seehafen und durchlief dort verschiedene Positionen, bevor er 2002 Generaldirektor wurde. Unter seiner Leitung gehören zum Unternehmen die Häfen Anadyr, Prowidenija und Egwekinot — laut einem Interview 2025 rund 240 000 Tonnen Umschlag in einer Navigation und etwa 20 eigene Schiffe, darunter die Personenschiffe „Kamtschatka“ und „Kapitan Sotnikow“. Er ist Vorsitzender des Anadyrer Stadtrats und trägt unter anderem den Titel Ehrenarbeiter des Verkehrs Russlands.",
+        "aboutEn": "Viktor Anatolyevich Tyukhtiy, born 5 May 1959 in Ananyev (Odessa), joined the Anadyr sea port in 1981 after graduating from the Odessa Institute of Marine Engineers and held successive posts there before becoming general director in 2002. Under his leadership the enterprise includes the ports of Anadyr, Provideniya and Egvekinot — about 240,000 tonnes handled in a navigation year and roughly 20 own vessels, including the passenger ships Kamchatka and Kapitan Sotnikov, according to a 2025 interview. He chairs the Anadyr city council of deputies and holds, among other honours, the title Honorary Transport Worker of Russia.",
+        "source": "https://morport.com/rus/about/board/tyuhtiy-viktor-anatolevich",
+        "sourceLabel": "АСОП — Тюхтий Виктор Анатольевич; Администрация Анадыря — Совет депутатов; Крайний север — Когда загудят теплоходы (06.06.2025)"
       }
     ],
     "vocab": [
@@ -7060,8 +7069,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "salekhard": {
     "leadDe": "Für Salekhard gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
