@@ -5322,10 +5322,10 @@
         "name": "Edge",
         "originDe": "Edge war New Jersey-Gouverneur und Senator mit Trenton-Sitz.",
         "originEn": "Edge was New Jersey governor and senator with Trenton seat.",
-        "aboutDe": "Staatspolitik band den Namen an die Hauptstadt. Trenton war Bühne. Einfluss ist belegt.",
-        "aboutEn": "State politics tied the name to the capital. Trenton was the stage.",
+        "aboutDe": "Walter Evans Edge (1873–1956) war zweimal Gouverneur von New Jersey und US-Senator; Trenton als Hauptstadt war Bühne seiner Amtszeiten. Die Edge-Familie zählt zur dokumentierten Politikelite des Staates.",
+        "aboutEn": "Walter Evans Edge (1873–1956) was twice governor of New Jersey and a U.S. senator; Trenton as capital was the stage of his terms. The Edge family ranks in the state’s documented political elite.",
         "source": "https://en.wikipedia.org/wiki/Walter_Evans_Edge",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Walter_Evans_Edge"
+        "sourceLabel": "Wikipedia — Walter Evans Edge"
       },
       {
         "name": "Kean",
@@ -5340,10 +5340,10 @@
         "name": "Whitman",
         "originDe": "Whitman war New Jersey-Gouverneurin mit Trenton-Amtssitz.",
         "originEn": "Whitman was New Jersey governor with Trenton as seat.",
-        "aboutDe": "Staatspolitik band den Namen an die Hauptstadt. Trenton war Bühne.",
-        "aboutEn": "State politics tied the name to the capital. Trenton was the stage.",
+        "aboutDe": "Christine Todd Whitman war 1994–2001 Gouverneurin von New Jersey mit Amtssitz in Trenton; die Whitman-Familie gehört zur dokumentierten Politik- und Verwaltungselite der Hauptstadt.",
+        "aboutEn": "Christine Todd Whitman was governor of New Jersey 1994–2001 with her seat in Trenton; the Whitman family ranks in the capital’s documented political and administrative elite.",
         "source": "https://en.wikipedia.org/wiki/Christine_Todd_Whitman",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Christine_Todd_Whitman"
+        "sourceLabel": "Wikipedia — Christine Todd Whitman"
       }
     ],
     "vocab": [

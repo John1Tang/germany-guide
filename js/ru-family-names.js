@@ -457,6 +457,24 @@
         "aboutEn": "The trading house “S. and I. Avedov” ranked among Yekaterinodar’s known firms; period postcards and local history carry the name. Kuban trade carried their standing. Krasnodar remains the seat.",
         "source": "http://www.myekaterinodar.ru/ekaterinodar/cards/ekaterinodar-torgovyiy-dom/",
         "sourceLabel": "myekaterinodar — Торговый дом Аведовых"
+      },
+      {
+        "name": "Мазаевы · Mazayev",
+        "originDe": "Kuban-Viehzüchter und Mäzene; Felizyn-Museum.",
+        "originEn": "Kuban stockbreeders and patrons; Felitsyn Museum.",
+        "aboutDe": "Die Masajews zogen 1867 an den Kuban, bauten große Land- und Merinoschafbetriebe auf; Konstantin Masajew übergab 1909 die Sammlung des Vaters dem Jekaterinodarer Museum (heute Felizyn-Museum). Krasnodar bleibt der städtische Bezug der Mäzenatenschaft.",
+        "aboutEn": "The Mazayevs moved to the Kuban in 1867 and built large land and Merino sheep holdings; Konstantin Mazayev gave his father’s collection to the Yekaterinodar museum (today Felitsyn Museum) in 1909. Krasnodar remains the civic reference of their patronage.",
+        "source": "https://cyberleninka.ru/article/n/kollektsiya-blagotvoriteley-mazaevyh-v-fondah-krasnodarskogo-gosudarstvennogo-istoriko-arheologicheskogo-muzeya-zapovednika-im-e-d",
+        "sourceLabel": "КиберЛенинка — коллекция Мазаевых"
+      },
+      {
+        "name": "Рубежанские · Rubezhansky",
+        "originDe": "Jekaterinodarer Kaufmann; Rubezhanski-Villa.",
+        "originEn": "Yekaterinodar merchant; Rubezhansky mansion.",
+        "aboutDe": "W. K. Rubezhanski gehörte zu den dokumentierten Unternehmern Jekaterinodars; sein Stadtpalais ist in Lokalgeschichte und Architekturführern beschrieben. Handel und Stadtbau trugen den Stand. Krasnodar (Jekaterinodar) bleibt Sitz.",
+        "aboutEn": "V. K. Rubezhansky ranked among Yekaterinodar’s documented entrepreneurs; his town mansion is described in local history and architecture guides. Trade and city building carried their standing. Krasnodar (Yekaterinodar) remains the seat.",
+        "source": "http://www.myekaterinodar.ru/ekaterinodar/articles/ekaterinodar-osobnyak-v-k-rubezhanskogo/",
+        "sourceLabel": "myekaterinodar — особняк Рубежанского"
       }
     ],
     "vocab": [
@@ -476,9 +494,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "cherkessk": {
     "leadDe": "Für Cherkessk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -4149,10 +4165,10 @@
       },
       {
         "name": "Текутьевы · Tekutyev",
-        "originDe": "Tjumenер Kaufmann und Stadthaupt; Andrei Iwanowitsch Tekutjew.",
-        "originEn": "Tyumen merchant and mayor; Andrei Ivanovich Tekutyev.",
-        "aboutDe": "Andrei Iwanowitsch Tekutjew (1838–1916) war Tjumener Kaufmann und Stadthaupt; 1857 heiratete er Jewdokija Jakowlewna Petruschina. Stiftungen und Stadtämter prägen die Lokalgeschichte. Tjumen bleibt Sitz.",
-        "aboutEn": "Andrei Ivanovich Tekutyev (1838–1916) was a Tyumen merchant and city head; in 1857 he married Evdokia Yakovlevna Petrushina. Charity and city office shape local history. Tyumen remains the seat.",
+        "originDe": "Tjumenер Kaufmann, Stadthaupt und Mäzen.",
+        "originEn": "Tyumen merchant, city head and patron.",
+        "aboutDe": "Andrei Iwanowitsch Tekutjew (1838–1916) war der bekannteste Tjumener Mäzen der Jahrhundertwende: Gerbereien, Dampfschiffahrt und Stiftungen (Theater, Schulen, Kirche) trugen seinen Namen. Er wurde Ehrenbürger und prägte das Stadtbild. Tjumen war Sitz seines Vermögens.",
+        "aboutEn": "Andrei Ivanovich Tekutyev (1838–1916) was Tyumen’s best-known turn-of-the-century patron: tanneries, steamboats and endowments (theatre, schools, church) carried his name. He became an honorary citizen and shaped the cityscape. Tyumen was the seat of his fortune.",
         "source": "https://elar.urfu.ru/bitstream/10995/127596/1/978-5-91357-030-7_2023_024.pdf",
         "sourceLabel": "URFU — Тюменские купцы-благотворители"
       },
@@ -4175,13 +4191,13 @@
         "sourceLabel": "Wikipedia — Semyon Remezov"
       },
       {
-        "name": "Голдобины · Goldobin",
-        "originDe": "Tjumenер/sibirische Kaufmannsfamilie; Verbindung zu Kolokolnikow.",
-        "originEn": "Tyumen/Siberian merchant family; link to Kolokolnikov.",
-        "aboutDe": "Maria Nikolajewna Goldobina heiratete 1894 Stepan Iwanowitsch Kolokolnikow; die Goldobins gehören zum dokumentierten sibirischen Kaufmannsmilieu um Tjumen. Heirats- und Handelsnetze banden den Namen an die Stadt. Tjumen bleibt der Bezug.",
-        "aboutEn": "Maria Nikolayevna Goldobina married Stepan Ivanovich Kolokolnikov in 1894; the Goldobins belong to the documented Siberian merchant milieu around Tyumen. Marriage and trade networks tied the name to the city. Tyumen remains the reference.",
-        "source": "https://vestnik.utmn.ru/upload/iblock/92d/262_278.pdf",
-        "sourceLabel": "UTMN Vestnik — Колокольникова/Голдобины"
+        "name": "Колмаковы · Kolmakov",
+        "originDe": "Tjumenер Kaufmannsfamilie; Kolmakow-Häuser.",
+        "originEn": "Tyumen merchant family; Kolmakov houses.",
+        "aboutDe": "Die Kolmakows hinterließen in Tjumen dokumentierte Kaufmannsbauten: das Haus mit Läden der Kolmakow-Villa an der Republikstraße 44 (Backstein-Eklektizismus, Ende 19. Jh.) und die Villa A. W. Kolmakow (1894) an der 25-Oktjabrja-Straße 25. Handel und Stadtbau trugen den Stand. Tjumen bleibt Sitz.",
+        "aboutEn": "The Kolmakovs left documented merchant buildings in Tyumen: the house-with-shops of the Kolmakov estate at Respubliki 44 (brick eclecticism, late 19th c.) and A. V. Kolmakov’s 1894 estate at 25 Oktyabrya 25. Trade and city building carried their standing. Tyumen remains the seat.",
+        "source": "https://gorod-t.info/space/arkhitekturnoe-nasledie/746/",
+        "sourceLabel": "ГородТ — усадьба купцов Колмаковых"
       }
     ],
     "vocab": [
@@ -5093,6 +5109,15 @@
         "aboutEn": "The Timashevs rank among documented Orenburg nobles with offices in frontier administration and estates in the guberniya. Alexander Yegorovich Timashev became imperial interior minister. Orenburg remains the family’s regional reference.",
         "source": "https://en.wikipedia.org/wiki/Alexander_Timashev",
         "sourceLabel": "Wikipedia — Alexander Timashev"
+      },
+      {
+        "name": "Хусаиновы · Khusainov",
+        "originDe": "Orenburger tatarische Kaufmannsbrüder; Handel und Stiftungen.",
+        "originEn": "Orenburg Tatar merchant brothers; trade and charity.",
+        "aboutDe": "Die Brüder Achmet, Gabdulgani und Machmut Chussainow führten in der zweiten Hälfte des 19. Jahrhunderts ein dokumentiertes Handels- und Stiftungsunternehmen mit Bezug Orenburg/Ural-Volga; Dissertationen und die Tatarica behandeln ihre öffentliche Tätigkeit. Orenburg bleibt ein Bezug der Dynastie.",
+        "aboutEn": "Brothers Akhmet, Gabdulgani and Makhmut Khusainov ran a documented trading and charitable enterprise in the later 19th century with an Orenburg/Volga–Urals base; dissertations and Tatarica cover their public work. Orenburg remains a reference of the dynasty.",
+        "source": "https://tatarica.org/ru/razdely/istoriya/novoe-vremya/personalii/husainovy",
+        "sourceLabel": "Tatarica — Хусаиновы"
       }
     ],
     "vocab": [
@@ -5112,9 +5137,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "saratov": {
     "leadDe": "Für Saratov gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -6146,12 +6169,12 @@
       },
       {
         "name": "Нахимовы · Nakhimov",
-        "originDe": "Nachimow ist untrennbar mit Sewastopol verbunden.",
-        "originEn": "Nakhimov is inseparable from Sevastopol.",
-        "aboutDe": "Die Verteidigung 1854/55 machte den Namen zum Stadtsymbol. Marinekommando band ihn an den Hafen. Sewastopol trägt sein Denkmal.",
-        "aboutEn": "The 1854/55 defence made the name a city symbol. Naval command tied him to the port. Sevastopol carries his monument.",
-        "source": "https://en.wikipedia.org/wiki/Pavel_Nakhimov",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Pavel_Nakhimov"
+        "originDe": "Admiral Nachimow; Verteidigung Sewastopols 1854–55.",
+        "originEn": "Admiral Nakhimov; defence of Sevastopol 1854–55.",
+        "aboutDe": "Pawel Stepanowitsch Nachimow (1802–1855) leitete 1854–55 die Verteidigung Sewastopols zu Lande und zur See und fiel während der Belagerung. Der Nachimow-Platz und das Denkmal prägen die Stadt. Sewastopol bleibt der dokumentierte Bezug seines Namens.",
+        "aboutEn": "Pavel Stepanovich Nakhimov (1802–1855) directed Sevastopol’s defence on land and sea in 1854–55 and fell during the siege. Nakhimov Square and his monument shape the city. Sevastopol remains the documented reference of his name.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B8%D0%BA_%D0%9D%D0%B0%D1%85%D0%B8%D0%BC%D0%BE%D0%B2%D1%83_(%D0%A1%D0%B5%D0%B2%D0%B0%D1%81%D1%82%D0%BE%D0%BF%D0%BE%D0%BB%D1%8C)",
+        "sourceLabel": "Wikipedia — Памятник Нахимову (Севастополь)"
       },
       {
         "name": "Корниловы · Kornilov",
@@ -8851,12 +8874,12 @@
       },
       {
         "name": "Бестужевы · Bestuzhev",
-        "originDe": "Bestuschew erscheint unter Simbirsker Adelsnamen.",
-        "originEn": "Bestuzhev appears among Simbirsk noble names.",
-        "aboutDe": "Bestuschew-Linien erscheinen im Simbirsker Adel mit Gütern und Dienst. Land- und Amtsmacht trugen den Status. Uljanowsk bleibt Gouvernementsbezug.",
-        "aboutEn": "Bestuzhev lines appear in Simbirsk nobility with estates and service. Land and office power sustained their standing. Ulyanovsk remains the governorate reference.",
-        "source": "https://en.wikipedia.org/wiki/Ulyanovsk",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Ulyanovsk"
+        "originDe": "Simbirsker Adelsfamilie; Güter Pokrowskoje und Podlesnaja Sloboda.",
+        "originEn": "Simbirsk noble family; Pokrovskoye and Podlesnaya Sloboda estates.",
+        "aboutDe": "P. B. Bestuschew besaß 1861 das Dorf Pokrowskoje (Nowaja Bestuschewka); N. B. Bestuschew hielt Podlesnaja Sloboda. B. P. Bestuschew hatte 1840 in Stepnaja Repjewka 1050 Desjatinen. Uljanowsk (Simbirsk) bleibt der Gouvernementsbezug der Familie.",
+        "aboutEn": "P. B. Bestuzhev held the village Pokrovskoye (Novaya Bestuzhevka) in 1861; N. B. Bestuzhev held Podlesnaya Sloboda. In 1840 B. P. Bestuzhev had 1,050 desyatins at Stepnaya Repyevka. Ulyanovsk (Simbirsk) remains the family’s guberniya reference.",
+        "source": "https://ulpravda.ru/rubrics/nash-krai/obnischavshaia-dvorianka-chto-ulianovtsam-ostavili-posle-sebia-bestuzhevy",
+        "sourceLabel": "Улправда — Бестужевы"
       },
       {
         "name": "Гончаровы · Goncharov",
@@ -11046,12 +11069,12 @@
       },
       {
         "name": "Ливенцовы · Liventsov",
-        "originDe": "Tulaer Kaufmanns- und Metalldynastie des 18. Jahrhunderts.",
-        "originEn": "Tula merchant and metal dynasty of the 18th century.",
-        "aboutDe": "Die Liwenżows zählten im 18. Jahrhundert zu Tulas führenden Handels- und Kreditgebern und investierten in Metallurgie neben den Demidows und Bataschows. Stadt- und Gouvernementsquellen führen sie als Unternehmerdynastie. Tula bleibt der Industriestandort.",
-        "aboutEn": "The Liventsovs ranked among Tula’s leading 18th-century traders and creditors and invested in metallurgy beside the Demidovs and Batashevs. City and guberniya sources list them as an entrepreneurial dynasty. Tula remains the industrial seat.",
-        "source": "https://www.n71.ru/news/section129291/137383/",
-        "sourceLabel": "Центр71 — Ливенцовы"
+        "originDe": "Tulaer Kaufmann; Partner am Nikolaje-Pawdinski-Werk.",
+        "originEn": "Tula merchant; partner in the Nikolaye-Pavdinsky works.",
+        "aboutDe": "Wassili Artjemjewitsch Liwenżow („Wassili der Jüngere“) trat 1759 als Geldgeber und Konzessionsnehmer in die Gesellschaft mit Maxim Pochodjaschin ein; 1763 ging das Nikolaje-Pawdinski-Eisenwerk in Betrieb. Die Liwenżows zählten zu Tulas Kredit- und Metallinvestoren. Tula bleibt der Ausgangspunkt.",
+        "aboutEn": "Vasily Artemyevich Liventsov (“Vasily the Younger”) entered in 1759 as financier and permit-holder in partnership with Maxim Pokhodyashin; the Nikolaye-Pavdinsky ironworks started in 1763. The Liventsovs ranked among Tula’s credit and metal investors. Tula remains the starting point.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B8%D0%B2%D0%B5%D0%BD%D1%86%D0%BE%D0%B2,_%D0%92%D0%B0%D1%81%D0%B8%D0%BB%D0%B8%D0%B9_%D0%90%D1%80%D1%82%D0%B5%D0%BC%D1%8C%D0%B5%D0%B2%D0%B8%D1%87",
+        "sourceLabel": "Wikipedia — Ливенцов, Василий Артёмьевич"
       },
       {
         "name": "Лугинины · Luginin",

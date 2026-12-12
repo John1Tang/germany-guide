@@ -1992,12 +1992,12 @@
       },
       {
         "name": "刘铭传 · Liu Mingchuan",
-        "originDe": "Liu Mingchuan war Huai-Armee-General aus Anhui mit Hefei-Provinzbezug.",
-        "originEn": "Liu Mingchuan was a Huai Army general from Anhui with Hefei provincial ties.",
-        "aboutDe": "Militärmacht der späten Qing band ihn an die Region. Hefei ist Hauptstadtbezug.",
-        "aboutEn": "Late-Qing military power tied him to the region. Hefei is the capital link.",
+        "originDe": "Hefei/Feixi; Liu Mingchuan und Huai-Armee.",
+        "originEn": "Hefei/Feixi; Liu Mingchuan and the Huai Army.",
+        "aboutDe": "Liu Mingchuan (1836–1896), aus Hefeis Westgemeinde (heutiges Feixi), führte das Ming-Bataillon der Huai-Armee und wurde 1885 erster Gouverneur der neuen Provinz Taiwan; Bahn, Kohle, Telegraph und Schulen trugen ihm den Ruf als „Vater der taiwanischen Modernisierung“ ein. Hefei bleibt der Herkunftsort.",
+        "aboutEn": "Liu Mingchuan (1836–1896), from Hefei’s western countryside (today’s Feixi), led the Ming battalion of the Huai Army and in 1885 became first governor of the new province of Taiwan; railways, coal, telegraph and schools earned him the name “father of Taiwan’s modernization.” Hefei remains the place of origin.",
         "source": "https://en.wikipedia.org/wiki/Liu_Mingchuan",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Liu_Mingchuan"
+        "sourceLabel": "Wikipedia — Liu Mingchuan"
       },
       {
         "name": "段祺瑞 · Duan Qirui",
@@ -2010,12 +2010,12 @@
       },
       {
         "name": "张树声 · Zhang Shusheng",
-        "originDe": "Zhang Shusheng war Huai-Armee-Führer aus Anhui.",
-        "originEn": "Zhang Shusheng was a Huai Army leader from Anhui.",
-        "aboutDe": "Provinz- und Küstenämter trugen Macht. Hefei ist Herkunftshauptstadtbezug.",
-        "aboutEn": "Provincial and coastal offices carried power. Hefei is the home-capital link.",
-        "source": "https://en.wikipedia.org/wiki/Zhang_Shusheng",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Zhang_Shusheng"
+        "originDe": "Hefei; Zhang Shusheng und Shu-Bataillone der Huai-Armee.",
+        "originEn": "Hefei; Zhang Shusheng and the Shu battalions of the Huai Army.",
+        "aboutDe": "Zhang Shusheng (1824–1884), aus Hefei, baute ab 1862 mit Li Hongzhang die „Shu“-Bataillone der Huai-Armee auf und wurde u. a. Generalgouverneur von Liangguang (1879–82, erneut 1883–84) sowie zeitweise von Zhili. Die Beamten- und Militärkarriere band den Namen an Anhui. Hefei bleibt Herkunftsort.",
+        "aboutEn": "Zhang Shusheng (1824–1884), from Hefei, built the “Shu” battalions of the Huai Army with Li Hongzhang from 1862 and served as Liangguang governor-general (1879–82, again 1883–84) and briefly of Zhili. The official and military career tied the name to Anhui. Hefei remains the place of origin.",
+        "source": "https://zh.wikipedia.org/wiki/%E5%BC%B5%E6%A8%B9%E8%81%B2",
+        "sourceLabel": "Wikipedia — 张树声"
       },
       {
         "name": "周馥 · Zhou Fu",
@@ -3192,12 +3192,12 @@
     "powerful": [
       {
         "name": "潘振承 · Pan Zhencheng",
-        "originDe": "Guangzhou; Chen unter den Dreizehn Hongs.",
-        "originEn": "Guangzhou; Chen among the Thirteen Hongs.",
-        "aboutDe": "Chen-Häuser gehörten zu den lizenzierten Dreizehn Hongs (Cohong) von Guangzhou, die bis 1842 den Außenhandel monopolisierten. Faktoreien am Perlfluss prägten die Hafenlandschaft und den Reichtum der Stadt. Guangzhou bleibt der Sitz dieser Handelshäuser.",
-        "aboutEn": "Chen houses ranked among Guangzhou’s licensed Thirteen Hongs (Cohong), which monopolised foreign trade until 1842. Factories on the Pearl River shaped the port landscape and the city’s wealth. Guangzhou remains the seat of these trading houses.",
-        "source": "https://en.wikipedia.org/wiki/Thirteen_Factories",
-        "sourceLabel": "Wikipedia — Thirteen Factories"
+        "originDe": "Pan Zhencheng (Puankhequa); Tongwen-Hong der Dreizehn Faktoreien.",
+        "originEn": "Pan Zhencheng (Puankhequa); Tongwen hong of the Thirteen Factories.",
+        "aboutDe": "Pan Zhencheng (1714–1788), auch Puankhequa / Pan Qiguan, aus Fujian, gründete das Tongwen-Hong in Guangzhou und wurde ab 1760 führender Kaufmann des Cohong bis zu seinem Tod. Tee, Seide und Geschäfte mit der britischen Ostindien-Kompanie trugen das Vermögen. Guangzhou bleibt Sitz der Dynastie.",
+        "aboutEn": "Pan Zhencheng (1714–1788), also Puankhequa / Pan Qiguan, from Fujian, founded the Tongwen hong in Guangzhou and from 1760 was a leading Cohong merchant until his death. Tea, silk and trade with the British East India Company carried the fortune. Guangzhou remains the dynasty’s seat.",
+        "source": "https://en.wikipedia.org/wiki/Puankhequa",
+        "sourceLabel": "Wikipedia — Puankhequa"
       },
       {
         "name": "伍秉鉴 · Howqua / Wu Bingjian",
@@ -3217,12 +3217,12 @@
       },
       {
         "name": "梁经国 · Liang Jingguo",
-        "originDe": "Liang Jingguo (Tianbao-Hang) war ein weiteres namentliches Hong-Haus in Guangzhou.",
-        "originEn": "Liang Jingguo (Tianbao hong) was another named hong house in Guangzhou.",
-        "aboutDe": "Lizenzierter Außenhandel band die Liang an den Hafen. Faktoreivermögen prägte die Stadtelite. Der Name steht neben Howqua und Pan.",
-        "aboutEn": "Licensed foreign trade tied the Liang to the port. Factory wealth shaped the city elite. The name stands beside Howqua and Pan.",
+        "originDe": "Guangzhou; Liang Jingguo und Tianbao-Hong.",
+        "originEn": "Guangzhou; Liang Jingguo and the Tianbao hong.",
+        "aboutDe": "Liang Jingguo führte das Tianbao-Hong unter den lizenzierten Dreizehn Faktoreien von Guangzhou. Tee- und Seidenhandel mit Europa band die Familie an den Perlflusshafen. Guangzhou bleibt der Sitz neben Howqua und Pan.",
+        "aboutEn": "Liang Jingguo ran the Tianbao hong among Guangzhou’s licensed Thirteen Factories. Tea and silk trade with Europe tied the family to the Pearl River port. Guangzhou remains the seat beside Howqua and Pan.",
         "source": "https://en.wikipedia.org/wiki/Thirteen_Factories",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Thirteen_Factories"
+        "sourceLabel": "Wikipedia — Thirteen Factories"
       },
       {
         "name": "卢观恒 · Lu Guanheng",
@@ -5092,12 +5092,12 @@
       },
       {
         "name": "马麒 · Ma Qi",
-        "originDe": "Ma Qi war frühere Ma-Führungsfigur Qinghais mit Xining-Sitz.",
-        "originEn": "Ma Qi was an earlier Ma leader of Qinghai with Xining seat.",
-        "aboutDe": "Familienmacht band den Namen an die Hauptstadt. Xining war Bühne.",
-        "aboutEn": "Family power tied the name to the capital. Xining was the stage.",
+        "originDe": "Xining; Ma Qi, Gansu-Ninghai-Militärgouverneur.",
+        "originEn": "Xining; Ma Qi, Gansu–Ninghai military governor.",
+        "aboutDe": "Ma Qi (1869–1931) wurde 1915 zum Gansu-Ninghai-Militärgouverneur (甘边宁海镇守使) und Qinghai-Mongol-Tibet-Kommissar ernannt; der Amtssitz lag in Xining. Militär und Steuer der Region liefen über sein Kommando; Sohn Ma Bufang erbte die Macht. Xining bleibt der Sitz.",
+        "aboutEn": "Ma Qi (1869–1931) was appointed in 1915 as Gansu–Ninghai military governor (甘边宁海镇守使) and Qinghai Mongol–Tibetan pacification commissioner; the yamen sat in Xining. Regional military and tax power ran through his command; son Ma Bufang inherited it. Xining remains the seat.",
         "source": "https://en.wikipedia.org/wiki/Ma_Qi",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Ma_Qi"
+        "sourceLabel": "Wikipedia — Ma Qi"
       },
       {
         "name": "马步青 · Ma Buqing",
@@ -5109,13 +5109,13 @@
         "sourceLabel": "https://en.wikipedia.org/wiki/Ma_Buqing"
       },
       {
-        "name": "黎丹 · Li Dan",
-        "originDe": "Li Dan war Beamter/Berater im Qinghai-Ma-Regime mit Xining-Bezug.",
-        "originEn": "Li Dan was an official/adviser in the Qinghai Ma regime with Xining ties.",
-        "aboutDe": "Amtsarbeit band ihn an die Hauptstadt. Xining war Wirkungsort.",
-        "aboutEn": "Office work tied him to the capital. Xining was the stage.",
-        "source": "https://en.wikipedia.org/wiki/Xining",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Xining"
+        "name": "赵墨林 · Zhao Molin",
+        "originDe": "Xining/Qinghai; Shanxi-Kaufmann und Handelskammerpräsident.",
+        "originEn": "Xining/Qinghai; Shanxi merchant and chamber president.",
+        "aboutDe": "Zhao Molin aus Xiangfen (Linfen, Shanxi) kam als Jugendlicher zum Handel nach Qinghai und wurde letzter Vorsitzender der Qinghai-Gesamthandelskammer vor 1949. Shanxi-Shaanxi-Kaufleute betrieben in Xining und Dan’ga’er dokumentierte Xiejiā-Handelshäuser. Xining bleibt der Bezug.",
+        "aboutEn": "Zhao Molin from Xiangfen (Linfen, Shanxi) came to Qinghai as a youth to trade and became the last chairman of the Qinghai general chamber of commerce before 1949. Shanxi–Shaanxi merchants ran documented xiejia trading houses in Xining and Dan’ga’er. Xining remains the reference.",
+        "source": "http://www.shanxishangren.com/space/html/52/n-7852.html",
+        "sourceLabel": "晋商 — 赵墨林与青海商会"
       },
       {
         "name": "基生兰 · Ji Shenglan",
