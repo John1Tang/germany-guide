@@ -314,7 +314,7 @@
         "name": "Falck",
         "originDe": "Falck war eine Mailänder Stahlindustriellenfamilie.",
         "originEn": "Falck was a Milanese steel industrial family.",
-        "aboutDe": "Stahlwerke im Umland speisten Familienvermögen. Industriepatriarchate prägten das 20. Jahrhundert. Sie gehören zur lombardischen Schwerindustrie-Elite.",
+        "aboutDe": "Stahlwerke im Umland trugen Familienvermögen. Industriepatriarchate prägten das 20. Jahrhundert. Sie gehören zur lombardischen Schwerindustrie-Elite.",
         "aboutEn": "Steelworks in the hinterland fed family wealth. Industrial patriarchates shaped the 20th century. They belong to Lombardy’s heavy-industry elite.",
         "source": "https://en.wikipedia.org/wiki/Falck_Group",
         "sourceLabel": "https://en.wikipedia.org/wiki/Falck_Group"
@@ -487,8 +487,8 @@
         "name": "Filangieri",
         "originDe": "Filangieri war eine einflussreiche neapolitanische Juristen-/Adelsfamilie.",
         "originEn": "Filangieri was an influential Neapolitan jurist/noble family.",
-        "aboutDe": "Gaetano Filangieri prägte Rechts- und Reformdenken. Adelsstatus und Ämter banden die Familie an Neapel. Der Name ist intellektuell und politisch belegt.",
-        "aboutEn": "Gaetano Filangieri shaped legal and reform thought. Noble status and offices tied the family to Naples. The name is attested intellectually and politically.",
+        "aboutDe": "Die Filangieri waren ein einflussreiches neapolitanisches Juristen- und Adelsgeschlecht; Gaetano Filangieri wurde als Aufklärungsjurist berühmt. Land- und Amtsmacht trugen Status im Königreich Neapel. Neapel war Wirkungsort.",
+        "aboutEn": "The Filangieri were an influential Neapolitan jurist and noble family; Gaetano Filangieri became famous as an Enlightenment jurist. Land and office power carried status in the Kingdom of Naples. Naples was the place of activity.",
         "source": "https://en.wikipedia.org/wiki/Gaetano_Filangieri",
         "sourceLabel": "https://en.wikipedia.org/wiki/Gaetano_Filangieri"
       },
@@ -651,7 +651,7 @@
         "name": "Lavazza",
         "originDe": "Lavazza ist eine Turiner Kaffee-Unternehmerfamilie.",
         "originEn": "Lavazza is a Turin coffee entrepreneurial family.",
-        "aboutDe": "Markenexport machte aus einem Lokalunternehmen einen Weltplayer. Familienführung blieb über Generationen. Lavazza ergänzt Fiat um Konsumgüterkapital.",
+        "aboutDe": "Markenexport machte aus einem Lokalunternehmen einen Weltplayer. Familienführung blieb über Generationen. Lavazza steht neben Fiat um Konsumgüterkapital.",
         "aboutEn": "Brand exports turned a local firm into a global player. Family leadership lasted across generations. Lavazza adds consumer-goods capital beside Fiat.",
         "source": "https://en.wikipedia.org/wiki/Lavazza",
         "sourceLabel": "https://en.wikipedia.org/wiki/Lavazza"
@@ -815,7 +815,7 @@
         "name": "Strozzi",
         "originDe": "Die Strozzi waren ein rivalisierendes Florentiner Patrizierhaus.",
         "originEn": "The Strozzi were a rival Florentine patrician house.",
-        "aboutDe": "Palazzo Strozzi zeigt ihr Kapital in Stein. Handels- und Bankgeschäfte speisten den Status. Sie repräsentieren das nicht-medicäische Patriziat.",
+        "aboutDe": "Palazzo Strozzi zeigt ihr Kapital in Stein. Handels- und Bankgeschäfte trugen den Status. Sie repräsentieren das nicht-medicäische Patriziat.",
         "aboutEn": "Palazzo Strozzi shows their capital in stone. Trade and banking fed their status. They represent the non-Medicean patriciate.",
         "source": "https://en.wikipedia.org/wiki/Strozzi_family",
         "sourceLabel": "https://en.wikipedia.org/wiki/Strozzi_family"
@@ -1006,7 +1006,7 @@
         "name": "Loredan",
         "originDe": "Die Loredan waren ein einflussreiches Patrizierhaus mit Dogen und Admiralen.",
         "originEn": "The Loredan were an influential patrician house of doges and admirals.",
-        "aboutDe": "Seehandel und Staatsämter speisten Familienmacht. Palazzi Loredan prägen das Stadtbild. Sie zeigen die Breite der venezianischen Oligarchie.",
+        "aboutDe": "Seehandel und Staatsämter trugen Familienmacht. Palazzi Loredan prägen das Stadtbild. Sie zeigen die Breite der venezianischen Oligarchie.",
         "aboutEn": "Seatrade and state offices fed family power. Palazzi Loredan shape the townscape. They show the breadth of Venice’s oligarchy.",
         "source": "https://en.wikipedia.org/wiki/Loredan",
         "sourceLabel": "https://en.wikipedia.org/wiki/Loredan"
@@ -1179,8 +1179,8 @@
         "name": "Isolani",
         "originDe": "Die Isolani waren eine Bolognaer Adelsfamilie.",
         "originEn": "The Isolani were a Bolognese noble family.",
-        "aboutDe": "Paläste und Patronate banden sie an Bologna. Der Name ist in der Stadtgeschichte belegt. Status lief über Land und Kurienkontakte.",
-        "aboutEn": "Palaces and patronage tied them to Bologna. The name is attested in city history. Status ran through land and curial contacts.",
+        "aboutDe": "Die Isolani waren ein Bologneser Adelsgeschlecht mit Palais und Ämtern in der Stadt. Land- und Stadtpatronage trugen Status. Bologna war klarer Sitz.",
+        "aboutEn": "The Isolani were a Bolognese noble family with mansions and offices in the city. Land and civic patronage carried status. Bologna was clearly the seat.",
         "source": "https://en.wikipedia.org/wiki/Bologna",
         "sourceLabel": "https://en.wikipedia.org/wiki/Bologna"
       },
@@ -1334,7 +1334,7 @@
         "name": "Spinola",
         "originDe": "Spinola ist ein rivalisierendes genuesisches Adelsgeschlecht.",
         "originEn": "Spinola is a rival Genoese noble house.",
-        "aboutDe": "Bank- und Seehandel speisten ihren Reichtum. Familienmitglieder führten Heere und Diplomatie. Der Name gehört zur dokumentierten Elite Genuas.",
+        "aboutDe": "Bank- und Seehandel trugen ihren Reichtum. Familienmitglieder führten Heere und Diplomatie.",
         "aboutEn": "Banking and seatrade fed their wealth. Family members led armies and diplomacy. The name belongs to Genoa’s documented elite.",
         "source": "https://en.wikipedia.org/wiki/Spinola_family",
         "sourceLabel": "https://en.wikipedia.org/wiki/Spinola_family"
@@ -1525,7 +1525,7 @@
         "name": "Lanza",
         "originDe": "Die Lanza sind ein sizilianisches Adelsgeschlecht mit starkem Palermo-Bezug.",
         "originEn": "The Lanza are a Sicilian noble house with strong Palermo ties.",
-        "aboutDe": "Titel und Landbesitz sicherten Macht auf der Insel. Stadtpaläste banden sie an Palermo. Der Name gehört zum Hochadel Siziliens.",
+        "aboutDe": "Titel und Landbesitz sicherten Macht auf der Insel. Stadtpaläste banden sie an Palermo.",
         "aboutEn": "Titles and landholding secured power on the island. City palaces tied them to Palermo. The name belongs to Sicily’s high nobility.",
         "source": "https://en.wikipedia.org/wiki/Lanza_family",
         "sourceLabel": "https://en.wikipedia.org/wiki/Lanza_family"
@@ -1698,8 +1698,8 @@
         "name": "Cassano",
         "originDe": "Cassano ist ein apulischer Adels-/Familienname mit Bari-Bezug.",
         "originEn": "Cassano is an Apulian noble/family name with Bari ties.",
-        "aboutDe": "Landadel des Hinterlands orientierte sich an der Hauptstadt. Bari war urbaner Bezug. Der Name ist regional belegt.",
-        "aboutEn": "Hinterland landed nobility oriented to the capital. Bari was the urban link. The name is attested regionally.",
+        "aboutDe": "Cassano ist ein apulisches Adels-/Familienhaus mit Bari-Bezug; Titel und Stadtgeschichte nennen den Namen. Land- und Amtsrollen trugen Status in der Apulien-Hauptstadt.",
+        "aboutEn": "Cassano is an Apulian noble/family house with Bari ties; titles and city history name them. Land and office roles carried status in the Apulian capital.",
         "source": "https://en.wikipedia.org/wiki/Bari",
         "sourceLabel": "https://en.wikipedia.org/wiki/Bari"
       },
@@ -1844,15 +1844,17 @@
         "name": "Boyl",
         "originDe": "Boyl ist ein sardisches Adelsgeschlecht mit dokumentiertem Bezug zu Cagliari.",
         "originEn": "Boyl is a Sardinian noble house with a documented Cagliari link.",
-        "aboutDe": "Titel und Güter banden die Familie an die Inselhauptstadt. Adelsnetzwerke prägten Cagliaris Oberschicht. Der Name ist in der Regionalgeschichte belegt.",
-        "aboutEn": "Titles and estates tied the family to the island capital. Noble networks shaped Cagliari’s upper tier. The name is attested in regional history."
+        "aboutDe": "Die Boyl sind ein sardisches Adelsgeschlecht mit dokumentiertem Cagliari-Bezug; Palais und Ämter halten den Namen sichtbar. Landmacht trug Status in der Inselhauptstadt.",
+        "aboutEn": "The Boyl are a Sardinian noble house with a documented Cagliari link; mansions and offices keep the name visible. Landed power carried status in the island capital.",
+        "source": "https://en.wikipedia.org/wiki/Cagliari",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Cagliari"
       },
       {
         "name": "Asquer",
         "originDe": "Asquer war eine Cagliari Adelsfamilie.",
         "originEn": "Asquer was a Cagliari noble family.",
-        "aboutDe": "Die Asquer sind ein sardisches Adels- und Amtsgeschlecht mit Cagliari-Bezug. Titel und Stadtpatronage speisten Status in der Inselhauptstadt.",
-        "aboutEn": "The Asquer are a Sardinian noble and officeholding house with Cagliari ties. Titles and civic patronage fed status in the island capital.",
+        "aboutDe": "Die Asquer sind ein sardisches Adels- und Amtsgeschlecht mit Cagliari-Bezug. Titel und Stadtpatronage trugen den Status in der Inselhauptstadt.",
+        "aboutEn": "The Asquer are a Sardinian noble and officeholding house with Cagliari ties. Titles and civic patronage sustained their standing in the island capital.",
         "source": "https://en.wikipedia.org/wiki/Cagliari",
         "sourceLabel": "https://en.wikipedia.org/wiki/Cagliari"
       },
@@ -1860,8 +1862,8 @@
         "name": "Aymerich",
         "originDe": "Aymerich war ein sardisches Adelsgeschlecht mit Cagliari-Bezug.",
         "originEn": "Aymerich was a Sardinian noble house with Cagliari ties.",
-        "aboutDe": "Die Aymerich waren ein führendes Adelsgeschlecht Cagliaris und Sardiniens; Festungs- und Stadtbesitz machten den Namen sichtbar. Spanische und piemontesische Herrschaftszeiten banden sie an die Hauptstadt. Der Name gehört zu Cagliaris greifbaren Adelseliten.",
-        "aboutEn": "The Aymerich were a leading noble house of Cagliari and Sardinia; fortress and urban holdings made the name visible. Spanish and Piedmontese rule periods tied them to the capital. The name belongs among Cagliari’s graspable noble elites.",
+        "aboutDe": "Die Aymerich waren ein führendes Adelsgeschlecht Cagliaris und Sardiniens; Festungs- und Stadtbesitz machten den Namen sichtbar. Spanische und piemontesische Herrschaftszeiten banden sie an die Hauptstadt.",
+        "aboutEn": "The Aymerich were a leading noble house of Cagliari and Sardinia; fortress and urban holdings made the name visible. Spanish and Piedmontese rule periods tied them to the capital.",
         "source": "https://en.wikipedia.org/wiki/Cagliari",
         "sourceLabel": "https://en.wikipedia.org/wiki/Cagliari"
       },
@@ -1869,7 +1871,7 @@
         "name": "Sanjust",
         "originDe": "Sanjust erscheint in der Cagliari Adelsgeschichte.",
         "originEn": "Sanjust appears in Cagliari noble history.",
-        "aboutDe": "Die Sanjust di Teulada sind ein sardisches Adelsgeschlecht; Bürgermeister und Abgeordnete Cagliaris trugen den Namen. Land- und Stadtämter speisten Einfluss in der Inselhauptstadt. Cagliari war urbaner Kern der Familie.",
+        "aboutDe": "Die Sanjust di Teulada sind ein sardisches Adelsgeschlecht; Bürgermeister und Abgeordnete Cagliaris trugen den Namen. Land- und Stadtämter trugen Einfluss in der Inselhauptstadt. Cagliari war urbaner Kern der Familie.",
         "aboutEn": "The Sanjust di Teulada are a Sardinian noble house; mayors and deputies of Cagliari bore the name. Land and city offices built standing in the island capital. Cagliari was the family’s urban core.",
         "source": "https://en.wikipedia.org/wiki/Cagliari",
         "sourceLabel": "https://en.wikipedia.org/wiki/Cagliari"
@@ -1878,8 +1880,8 @@
         "name": "Zapata",
         "originDe": "Zapata war eine Cagliari/sardische Adelsfamilie.",
         "originEn": "Zapata was a Cagliari/Sardinian noble family.",
-        "aboutDe": "Die Zapata waren ein Adelsgeschlecht spanischen Ursprungs mit Besitz und Ämtern in Cagliari unter der spanischen Herrschaft Sardiniens. Hof- und Stadtmacht speisten Status. Der Name erscheint in der aristokratischen Topographie der Stadt.",
-        "aboutEn": "The Zapata were a noble house of Spanish origin with holdings and offices in Cagliari under Spanish rule in Sardinia. Court and city power fed status. The name appears in the city’s aristocratic topography.",
+        "aboutDe": "Die Zapata waren ein Adelsgeschlecht spanischen Ursprungs mit Besitz und Ämtern in Cagliari unter der spanischen Herrschaft Sardiniens. Hof- und Stadtmacht trugen den Status. Der Name erscheint in der aristokratischen Topographie der Stadt.",
+        "aboutEn": "The Zapata were a noble house of Spanish origin with holdings and offices in Cagliari under Spanish rule in Sardinia. Court and city power sustained their standing. The name appears in the city’s aristocratic topography.",
         "source": "https://en.wikipedia.org/wiki/Cagliari",
         "sourceLabel": "https://en.wikipedia.org/wiki/Cagliari"
       }
@@ -2015,7 +2017,7 @@
         "name": "Morpurgo",
         "originDe": "Morpurgo war eine triestinische Kaufmanns-/Versicherungsfamilie.",
         "originEn": "Morpurgo was a Triestine merchant/insurance family.",
-        "aboutDe": "Assicurazioni Generali und Handel speisten jüdisch-triestinisches Kapital. Familienmäzenatentum prägte die Stadt. Morpurgo ist namentlich klar belegt.",
+        "aboutDe": "Assicurazioni Generali und Handel trugen jüdisch-triestinisches Kapital. Familienmäzenatentum prägte die Stadt. Morpurgo ist namentlich klar belegt.",
         "aboutEn": "Assicurazioni Generali and trade fed Jewish-Triestine capital. Family patronage shaped the city. Morpurgo is clearly named and documented.",
         "source": "https://en.wikipedia.org/wiki/Morpurgo",
         "sourceLabel": "https://en.wikipedia.org/wiki/Morpurgo"
@@ -2033,8 +2035,8 @@
         "name": "Scaramangà",
         "originDe": "Scaramangà war eine griechisch-triestinische Kaufmannsfamilie.",
         "originEn": "Scaramangà was a Greek-Triestine merchant family.",
-        "aboutDe": "Levant-Handel speiste Vermögen in der Habsburgermetropole. Der Name erscheint in Triests Handelsgeschichte. Die Stadt war Wirkungsort.",
-        "aboutEn": "Levant trade fed wealth in the Habsburg port metropolis. The name appears in Trieste trade history. The city was the stage.",
+        "aboutDe": "Levant-Handel trug das Vermögen in der Habsburgermetropole. Der Name erscheint in Triests Handelsgeschichte. Die Stadt war Wirkungsort.",
+        "aboutEn": "Levant trade built their fortune in the Habsburg port metropolis. The name appears in Trieste trade history. The city was the stage.",
         "source": "https://en.wikipedia.org/wiki/Trieste",
         "sourceLabel": "https://en.wikipedia.org/wiki/Trieste"
       },
@@ -2042,8 +2044,8 @@
         "name": "Sartorio",
         "originDe": "Sartorio war eine Triestiner Kaufmanns- und Mäzenatenfamilie.",
         "originEn": "Sartorio was a Trieste merchant and patronage family.",
-        "aboutDe": "Die Sartorio waren eine führende Triester Kaufmanns- und Mäzenatenfamilie; Villen und Stiftungen zeigen Vermögen. Seehandel speiste Status im Habsburger Hafen.",
-        "aboutEn": "The Sartorio were a leading Trieste merchant and patronage family; villas and endowments show wealth. Sea trade fed status in the Habsburg port.",
+        "aboutDe": "Die Sartorio waren eine führende Triester Kaufmanns- und Mäzenatenfamilie; Villen und Stiftungen zeigen Vermögen. Seehandel trug den Status im Habsburger Hafen.",
+        "aboutEn": "The Sartorio were a leading Trieste merchant and patronage family; villas and endowments show wealth. Sea trade sustained their standing in the Habsburg port.",
         "source": "https://en.wikipedia.org/wiki/Trieste",
         "sourceLabel": "https://en.wikipedia.org/wiki/Trieste"
       },
@@ -2051,8 +2053,8 @@
         "name": "Basevi",
         "originDe": "Basevi war eine jüdische Triestiner Familie mit Handels- und Finanzbezug.",
         "originEn": "Basevi was a Jewish Trieste family with trade and finance ties.",
-        "aboutDe": "Adriatisches Kaufmannskapital speiste Status. Der Name ist in der Stadtgeschichte greifbar. Triest bleibt Wirkungsort.",
-        "aboutEn": "Adriatic merchant capital fed status. Trieste remains the stage.",
+        "aboutDe": "Adriatisches Kaufmannskapital trug den Status. Der Name ist in der Stadtgeschichte belegt. Triest bleibt Wirkungsort.",
+        "aboutEn": "Adriatic merchant capital sustained their standing. Trieste remains the stage.",
         "source": "https://en.wikipedia.org/wiki/Trieste",
         "sourceLabel": "https://en.wikipedia.org/wiki/Trieste"
       }
@@ -2197,7 +2199,7 @@
         "name": "Thun",
         "originDe": "Thun war ein Tiroler Adelsgeschlecht mit Trient-Bezügen.",
         "originEn": "Thun was a Tyrolean noble house with Trent ties.",
-        "aboutDe": "Die Thun-Hohenstein waren eines der mächtigsten Adelsgeschlechter Tirols mit Schlössern um Trient. Land- und Domherrenstellen speisten Macht im Fürstbistum Trient.",
+        "aboutDe": "Die Thun-Hohenstein waren eines der mächtigsten Adelsgeschlechter Tirols mit Schlössern um Trient. Land- und Domherrenstellen trugen Macht im Fürstbistum Trient.",
         "aboutEn": "The Thun-Hohenstein were among Tyrol’s most powerful noble houses with castles around Trent. Land and cathedral canonries fed power in the prince-bishopric of Trent.",
         "source": "https://en.wikipedia.org/wiki/Thun_und_Hohenstein",
         "sourceLabel": "https://en.wikipedia.org/wiki/Thun_und_Hohenstein"
@@ -2215,7 +2217,7 @@
         "name": "Firmian",
         "originDe": "Firmian war ein Adelsgeschlecht mit Trient-/Tirol-Bezug.",
         "originEn": "Firmian was a noble house with Trent/Tyrol ties.",
-        "aboutDe": "Die Firmian stellten Fürstbischöfe und Amtsträger in Tirol und um Trient; Leopold Ernst von Firmian wurde Erzbischof. Kirchen- und Landmacht speisten Einfluss im Fürstbistum. Trient lag in ihrem kirchlich-politischen Raum.",
+        "aboutDe": "Die Firmian stellten Fürstbischöfe und Amtsträger in Tirol und um Trient; Leopold Ernst von Firmian wurde Erzbischof. Kirchen- und Landmacht trugen Einfluss im Fürstbistum. Trient lag in ihrem kirchlich-politischen Raum.",
         "aboutEn": "The Firmian supplied prince-bishops and officeholders in Tyrol and around Trent; Leopold Ernst von Firmian became an archbishop. Church and landed power built standing in the prince-bishopric. Trent lay in their church-political space.",
         "source": "https://en.wikipedia.org/wiki/Trento",
         "sourceLabel": "https://en.wikipedia.org/wiki/Trento"
@@ -2370,7 +2372,7 @@
         "name": "Challant",
         "originDe": "Challant war das große Adelsgeschlecht des Aostatals.",
         "originEn": "Challant was the great noble house of the Aosta Valley.",
-        "aboutDe": "Die Challant beherrschten Burgen und Herrschaften im Aostatal; Aosta war Hauptort. Feudalmacht speiste regionalen Einfluss über Jahrhunderte.",
+        "aboutDe": "Die Challant beherrschten Burgen und Herrschaften im Aostatal; Aosta war Hauptort. Feudalmacht trug regionalen Einfluss über Jahrhunderte.",
         "aboutEn": "The Challant ruled castles and lordships in the Aosta Valley; Aosta was the chief town. Feudal power fed regional influence for centuries.",
         "source": "https://en.wikipedia.org/wiki/House_of_Challant",
         "sourceLabel": "https://en.wikipedia.org/wiki/House_of_Challant"
@@ -2388,8 +2390,8 @@
         "name": "Gerbore",
         "originDe": "Gerbore erscheint unter Aosta Familiennamen der regionalen Elite.",
         "originEn": "Gerbore appears among Aosta family names of the regional elite.",
-        "aboutDe": "Die Gerbore erscheinen in der Aostatal-Elite mit Bezug zur Hauptstadt Aosta. Land- und Amtsrollen speisten Status im Tal.",
-        "aboutEn": "The Gerbore appear in the Aosta Valley elite with ties to capital Aosta. Land and office roles fed status in the valley.",
+        "aboutDe": "Die Gerbore erscheinen in der Aostatal-Elite mit Bezug zur Hauptstadt Aosta. Land- und Amtsrollen trugen den Status im Tal.",
+        "aboutEn": "The Gerbore appear in the Aosta Valley elite with ties to capital Aosta. Land and office roles sustained their standing in the valley.",
         "source": "https://en.wikipedia.org/wiki/Aosta",
         "sourceLabel": "https://en.wikipedia.org/wiki/Aosta"
       },
@@ -2534,10 +2536,10 @@
         "name": "Ferretti",
         "originDe": "Ferretti ist eine Adelsfamilie aus dem Raum Ancona.",
         "originEn": "Ferretti is a noble family from the Ancona area.",
-        "aboutDe": "Adels- und Kirchnetze banden die Marken an Ancona. Land und Ämter sicherten Status. Der Name ist regional belegt.",
-        "aboutEn": "Noble and church networks tied the Marche to Ancona. Land and offices secured status. The name is attested regionally.",
-        "source": "https://en.wikipedia.org/wiki/Ancona",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Ancona"
+        "aboutDe": "Die Ferretti sind ein Adelsgeschlecht aus dem Ancona-Raum; Papst Pius IX. (Giovanni Maria Mastai-Ferretti) machte den Namen weltbekannt. Land- und Kirchenkarrieren trugen Einfluss. Ancona blieb regionaler Bezug.",
+        "aboutEn": "The Ferretti are a noble family from the Ancona area; Pope Pius IX (Giovanni Maria Mastai-Ferretti) made the name world-famous. Land and church careers carried influence. Ancona remained the regional reference.",
+        "source": "https://en.wikipedia.org/wiki/Pope_Pius_IX",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Pope_Pius_IX"
       },
       {
         "name": "Busiri-Vici",
@@ -2549,20 +2551,11 @@
         "sourceLabel": "https://en.wikipedia.org/wiki/Ancona"
       },
       {
-        "name": "Benincasa",
-        "originDe": "Benincasa ist ein dokumentierter Ancona Familienname der Stadtgeschichte.",
-        "originEn": "Benincasa is a documented Ancona family name in city history.",
-        "aboutDe": "Hafenhandel speiste bürgerliches Vermögen. Lokalquellen nennen den Namen.",
-        "aboutEn": "Port trade fed burgher wealth. Local sources name them.",
-        "source": "https://en.wikipedia.org/wiki/Ancona",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Ancona"
-      },
-      {
         "name": "Scalamonti",
         "originDe": "Scalamonti erscheint in der mittelalterlichen Ancona Elitegeschichte.",
         "originEn": "Scalamonti appears in medieval Ancona elite history.",
-        "aboutDe": "Seerepublik-Ancona kannte namentliche Patrizierhäuser. Der Name gehört dazu. Handel und Schiffskapital stützten Status.",
-        "aboutEn": "Maritime republic Ancona knew named patrician houses. The name belongs among them. Trade and ship capital supported status.",
+        "aboutDe": "Seerepublik-Ancona kannte namentliche Patrizierhäuser. Handel und Schiffskapital stützten Status.",
+        "aboutEn": "Maritime republic Ancona knew named patrician houses. Trade and ship capital supported status.",
         "source": "https://en.wikipedia.org/wiki/Ancona",
         "sourceLabel": "https://en.wikipedia.org/wiki/Ancona"
       },
@@ -2574,6 +2567,15 @@
         "aboutEn": "Land and offices tied them to the coastal capital. The name is documented regionally.",
         "source": "https://en.wikipedia.org/wiki/Ancona",
         "sourceLabel": "https://en.wikipedia.org/wiki/Ancona"
+      },
+      {
+        "name": "Benincasa",
+        "originDe": "Anconetaner Kaufmanns- und Patrizierfamilie.",
+        "originEn": "Ancona merchant and patrician family.",
+        "aboutDe": "Die Benincasa gehörten vom 15. bis 19. Jahrhundert zu Anconas führenden Häusern: Dioniso war Flottenkaufmann und Mitstifter der Loggia dei Mercanti. Nachfahren wirkten als Diplomaten, Kartografen und Stifter der ersten öffentlichen Bibliothek. Palazzo und Stadtpatronage halten den Namen in Ancona sichtbar.",
+        "aboutEn": "The Benincasa ranked among Ancona’s leading houses from the 15th to the 19th century: Dioniso was a fleet merchant and co-founder of the Loggia dei Mercanti. Descendants served as diplomats, cartographers and donors of the city’s first public library. The palace and civic patronage keep the name visible in Ancona.",
+        "source": "https://www.ilrestodelcarlino.it/ancona/cronaca/mercanti-mecenati-e-amministratori-la-storia-della-famiglia-benincasa-60c66f81",
+        "sourceLabel": "https://www.ilrestodelcarlino.it/ancona/cronaca/mercanti-mecenati-e-amministratori-la-storia-della-famiglia-benincasa-60c66f81"
       }
     ],
     "vocab": [
@@ -2716,7 +2718,7 @@
         "name": "Buitoni",
         "originDe": "Buitoni ist eine Peruginer Lebensmittel-Unternehmerfamilie.",
         "originEn": "Buitoni is a Perugia food entrepreneurial family.",
-        "aboutDe": "Pastamarken schufen modernes Industrievermögen. Der Name bleibt mit Perugia verbunden. Buitoni ergänzt den Adel um Wirtschaftsdynastie.",
+        "aboutDe": "Pastamarken schufen modernes Industrievermögen. Der Name bleibt mit Perugia verbunden. Buitoni steht neben den Adel um Wirtschaftsdynastie.",
         "aboutEn": "Pasta brands created modern industrial wealth. The name remains tied to Perugia. Buitoni adds a business dynasty beside the nobility.",
         "source": "https://en.wikipedia.org/wiki/Buitoni",
         "sourceLabel": "https://en.wikipedia.org/wiki/Buitoni"
@@ -2725,7 +2727,7 @@
         "name": "Oddi",
         "originDe": "Die Oddi waren eine Perugia Adelsfamilie und Rivalen der Baglioni.",
         "originEn": "The Oddi were a Perugia noble family and rivals of the Baglioni.",
-        "aboutDe": "Patrizierpolitik speiste Macht und Vermögen. Stadtgeschichte nennt den Namen zentral.",
+        "aboutDe": "Patrizierpolitik trug Macht und Vermögen. Stadtgeschichte nennt den Namen zentral.",
         "aboutEn": "Patrician politics fed power and wealth. City history names them centrally.",
         "source": "https://en.wikipedia.org/wiki/Perugia",
         "sourceLabel": "https://en.wikipedia.org/wiki/Perugia"
@@ -2743,8 +2745,8 @@
         "name": "Crispolti",
         "originDe": "Crispolti war eine Perugia Familie mit öffentlichem Einfluss.",
         "originEn": "Crispolti was a Perugia family with public influence.",
-        "aboutDe": "Die Crispolti gehören zu Perugias dokumentierten Adels- und Amtsfamilien. Stadtpatronage speiste Status in der umbrischen Hauptstadt.",
-        "aboutEn": "The Crispolti rank among Perugia’s documented noble and officeholding families. Civic patronage fed status in the Umbrian capital.",
+        "aboutDe": "Die Crispolti gehören zu Perugias dokumentierten Adels- und Amtsfamilien. Stadtpatronage trug den Status in der umbrischen Hauptstadt.",
+        "aboutEn": "The Crispolti rank among Perugia’s documented noble and officeholding families. Civic patronage sustained their standing in the Umbrian capital.",
         "source": "https://en.wikipedia.org/wiki/Perugia",
         "sourceLabel": "https://en.wikipedia.org/wiki/Perugia"
       }
@@ -2886,15 +2888,6 @@
         "sourceLabel": "https://en.wikipedia.org/wiki/L%27Aquila"
       },
       {
-        "name": "Cichitti",
-        "originDe": "Cichitti/Cichitti-Linien erscheinen in L’Aquila Stadtquellen.",
-        "originEn": "Cichitti lines appear in L’Aquila city sources.",
-        "aboutDe": "Bürgerliches Vermögen prägte die Gebirgsstadt. Der Name ist lokal greifbar.",
-        "aboutEn": "Burgher wealth shaped the mountain city. The name is locally graspable.",
-        "source": "https://en.wikipedia.org/wiki/L%27Aquila",
-        "sourceLabel": "https://en.wikipedia.org/wiki/L%27Aquila"
-      },
-      {
         "name": "Antonelli",
         "originDe": "Antonelli ist ein Abruzzen-Familienname mit L’Aquila-Bezug (u. a. Kirchenkarrieren).",
         "originEn": "Antonelli is an Abruzzo family name with L’Aquila ties (including church careers).",
@@ -2916,10 +2909,19 @@
         "name": "Dragonetti",
         "originDe": "Dragonetti war eine L’Aquila Familie mit öffentlichem Einfluss.",
         "originEn": "Dragonetti was an L’Aquila family with public influence.",
-        "aboutDe": "Die Dragonetti sind eine dokumentierte L’Aquila-Adels-/Amtsfamilie. Land- und Stadtämter speisten Status in der Abruzzen-Hauptstadt.",
-        "aboutEn": "The Dragonetti are a documented L’Aquila noble/officeholding family. Land and city offices fed status in the Abruzzo capital.",
+        "aboutDe": "Die Dragonetti sind eine dokumentierte L’Aquila-Adels-/Amtsfamilie. Land- und Stadtämter trugen den Status in der Abruzzen-Hauptstadt.",
+        "aboutEn": "The Dragonetti are a documented L’Aquila noble/officeholding family. Land and city offices sustained their standing in the Abruzzo capital.",
         "source": "https://en.wikipedia.org/wiki/L%27Aquila",
         "sourceLabel": "https://en.wikipedia.org/wiki/L%27Aquila"
+      },
+      {
+        "name": "Camponeschi",
+        "originDe": "Mittelalterliche Herrscherfamilie von L’Aquila.",
+        "originEn": "Medieval ruling family of L’Aquila.",
+        "aboutDe": "Die Camponeschi beherrschten L’Aquila vom 14. bis 15. Jahrhundert ähnlich den Medici in Florenz; Lalle I. sicherte 1345 die Vorherrschaft. Sie führten die Grafschaft Montorio und gehörten zu den mächtigsten Häusern des Königreichs Neapel. L’Aquila bleibt ihr klarer Stadtsitz.",
+        "aboutEn": "The Camponeschi dominated L’Aquila from the 14th to the 15th century much as the Medici did Florence; Lalle I secured primacy in 1345. They held the county of Montorio and ranked among the Kingdom of Naples’ most powerful houses. L’Aquila remains their clear city seat.",
+        "source": "https://it.wikipedia.org/wiki/Camponeschi",
+        "sourceLabel": "https://it.wikipedia.org/wiki/Camponeschi"
       }
     ],
     "vocab": [
@@ -3053,8 +3055,8 @@
         "name": "Di Capua",
         "originDe": "Di Capua war ein süditalienisches Adelsgeschlecht mit Molise-Bezug um Campobasso.",
         "originEn": "Di Capua was a southern Italian noble house with Molise ties around Campobasso.",
-        "aboutDe": "Landbesitz im Hinterland speiste Status. Campobasso als Regionalzentrum ist urbaner Bezug. Der Name erscheint in der Adelsgeschichte.",
-        "aboutEn": "Landholding in the hinterland fed status. Campobasso as regional centre is the urban link. The name appears in noble history.",
+        "aboutDe": "Landbesitz im Hinterland trug den Status. Campobasso als Regionalzentrum ist urbaner Bezug. Der Name erscheint in der Adelsgeschichte.",
+        "aboutEn": "Landholding in the hinterland sustained their standing. Campobasso as regional centre is the urban link. The name appears in noble history.",
         "source": "https://en.wikipedia.org/wiki/Campobasso",
         "sourceLabel": "https://en.wikipedia.org/wiki/Campobasso"
       },
@@ -3062,8 +3064,8 @@
         "name": "Mazzarotta",
         "originDe": "Mazzarotta erscheint unter den dokumentierten Campobasso Familiennamen.",
         "originEn": "Mazzarotta appears among documented Campobasso family names.",
-        "aboutDe": "Provinzhauptstadt-Bürgertum band Namen an die Stadt. Lokalquellen sind greifbar. Campobasso ist Bezug.",
-        "aboutEn": "Provincial-capital burghers tied names to the city. Local sources are graspable.",
+        "aboutDe": "Provinzhauptstadt-Bürgertum band Namen an die Stadt. Lokalquellen sind belegt. Campobasso ist Bezug.",
+        "aboutEn": "Provincial-capital burghers tied names to the city. Local sources are documented.",
         "source": "https://en.wikipedia.org/wiki/Campobasso",
         "sourceLabel": "https://en.wikipedia.org/wiki/Campobasso"
       },
@@ -3071,8 +3073,8 @@
         "name": "Santoro",
         "originDe": "Santoro ist ein verbreiteter molisanischer Familienname mit Campobasso-Elitebezügen.",
         "originEn": "Santoro is a common Molisan family name with Campobasso elite ties.",
-        "aboutDe": "Ämter und Landbesitz überschnitten sich. Die Hauptstadt bündelt solche Häuser. Der Name ist regional belegt.",
-        "aboutEn": "Offices and landholding overlapped. The capital pools such houses. The name is attested regionally.",
+        "aboutDe": "Santoro erscheint unter den dokumentierten Elitefamilien Campobassos in Amts- und Stadtgeschichte. Bürgerliches Vermögen und Ämter trugen Status in der Molise-Hauptstadt.",
+        "aboutEn": "Santoro appears among Campobasso’s documented elite families in office and city history. Burgher wealth and offices carried status in the Molise capital.",
         "source": "https://en.wikipedia.org/wiki/Campobasso",
         "sourceLabel": "https://en.wikipedia.org/wiki/Campobasso"
       },
@@ -3244,8 +3246,8 @@
         "name": "Bonito",
         "originDe": "Bonito erscheint unter Potenza/Basilikata Adelsnamen.",
         "originEn": "Bonito appears among Potenza/Basilicata noble names.",
-        "aboutDe": "Die Bonito erscheinen in der Potenzaer Stadt- und Regionalelite. Bürgerliches Vermögen und Ämter speisten Status in der Basilikata-Hauptstadt.",
-        "aboutEn": "The Bonito appear in Potenza’s civic and regional elite. Burgher wealth and offices fed status in the Basilicata capital.",
+        "aboutDe": "Die Bonito erscheinen in der Potenzaer Stadt- und Regionalelite. Bürgerliches Vermögen und Ämter trugen den Status in der Basilikata-Hauptstadt.",
+        "aboutEn": "The Bonito appear in Potenza’s civic and regional elite. Burgher wealth and offices sustained their standing in the Basilicata capital.",
         "source": "https://en.wikipedia.org/wiki/Potenza",
         "sourceLabel": "https://en.wikipedia.org/wiki/Potenza"
       },
@@ -3262,8 +3264,8 @@
         "name": "Persiano",
         "originDe": "Persiano erscheint in der Potenza Stadtgeschichte.",
         "originEn": "Persiano appears in Potenza city history.",
-        "aboutDe": "Bürgerliches Vermögen band den Namen an die Regionalhauptstadt. Potenza war Wirkungsort. Der Name ist lokal belegt.",
-        "aboutEn": "Burgher wealth tied the name to the regional capital. Potenza was the stage. The name is attested locally.",
+        "aboutDe": "Persiano erscheint in der Potenzaer Stadtgeschichte als namentliche Bürger-/Amtsfamilie. Vermögen und Ämter banden den Namen an die Basilikata-Hauptstadt.",
+        "aboutEn": "Persiano appears in Potenza city history as a named burgher/officeholding family. Wealth and offices tied the name to the Basilicata capital.",
         "source": "https://en.wikipedia.org/wiki/Potenza",
         "sourceLabel": "https://en.wikipedia.org/wiki/Potenza"
       }
@@ -3399,8 +3401,8 @@
         "name": "Cicala",
         "originDe": "Cicala war ein kalabrisches Adelsgeschlecht mit Catanzaro-Bezug.",
         "originEn": "Cicala was a Calabrian noble house with Catanzaro ties.",
-        "aboutDe": "Land und Titel sicherten Macht. Catanzaro liegt im historischen Umfeld. Der Name ist regional belegt.",
-        "aboutEn": "Land and titles secured power. Catanzaro sits in the historical setting. The name is attested regionally.",
+        "aboutDe": "Die Cicala waren ein kalabrisches Adelsgeschlecht mit Catanzaro-Bezug; Burgen und Ämter trugen Status. Catanzaro als Provinzhauptstadt lag in ihrem Wirkungsraum.",
+        "aboutEn": "The Cicala were a Calabrian noble house with Catanzaro ties; castles and offices carried status. Catanzaro as provincial capital lay in their sphere of activity.",
         "source": "https://en.wikipedia.org/wiki/Catanzaro",
         "sourceLabel": "https://en.wikipedia.org/wiki/Catanzaro"
       },
@@ -3414,19 +3416,10 @@
         "sourceLabel": "https://en.wikipedia.org/wiki/Carafa_family"
       },
       {
-        "name": "Talarico",
-        "originDe": "Talarico erscheint unter den dokumentierten Catanzaro Familiennamen.",
-        "originEn": "Talarico appears among documented Catanzaro family names.",
-        "aboutDe": "Stadtbürgertum und Landbesitz überschnitten sich. Lokalquellen nennen den Namen. Catanzaro ist Bezug.",
-        "aboutEn": "City burghers and landholding overlapped. Local sources name them.",
-        "source": "https://en.wikipedia.org/wiki/Catanzaro",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Catanzaro"
-      },
-      {
         "name": "Marincola",
         "originDe": "Marincola war eine kalabrische Adelsfamilie mit Catanzaro-Raum-Bezug.",
         "originEn": "Marincola was a Calabrian noble family with Catanzaro-area ties.",
-        "aboutDe": "Adelsstatus speiste sich aus Landrechten. Die Provinzhauptstadt war politischer Horizont.",
+        "aboutDe": "Adelsstatus trug sich aus Landrechten. Die Provinzhauptstadt war politischer Horizont.",
         "aboutEn": "Noble status drew on land rights. The provincial capital was the political horizon.",
         "source": "https://en.wikipedia.org/wiki/Catanzaro",
         "sourceLabel": "https://en.wikipedia.org/wiki/Catanzaro"
@@ -3439,6 +3432,15 @@
         "aboutEn": "Princely titles and landed power shaped the south. Catanzaro lies in that historical field. The name is classically documented.",
         "source": "https://en.wikipedia.org/wiki/Sanseverino",
         "sourceLabel": "https://en.wikipedia.org/wiki/Sanseverino"
+      },
+      {
+        "name": "Giovino",
+        "originDe": "Adelsfamilie von Catanzaro.",
+        "originEn": "Noble family of Catanzaro.",
+        "aboutDe": "Die Giovino (auch Angiovino) stammen aus Simeri bei Catanzaro und wurden ab dem 16. Jahrhundert in den Adelsrat der Stadt aufgenommen; Geraldino war 1577 Sindaco dei Nobili. Sie erwarben die Baronie Mastro Ruggero und halten den Titel „nobile di Catanzaro“. Catanzaro ist klarer Bezug des Hauses.",
+        "aboutEn": "The Giovino (also Angiovino) come from Simeri near Catanzaro and entered the city’s noble seat from the 16th century; Geraldino was Sindaco dei Nobili in 1577. They acquired the barony of Mastro Ruggero and hold the title “nobile di Catanzaro”. Catanzaro is clearly the house’s reference.",
+        "source": "https://www.nobili-napoletani.it/Giovino.htm",
+        "sourceLabel": "https://www.nobili-napoletani.it/Giovino.htm"
       }
     ],
     "vocab": [

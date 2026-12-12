@@ -114,7 +114,7 @@
         "name": "Medinaceli",
         "originDe": "Das Haus Medinaceli ist ein spanisches Grande-Geschlecht mit starken andalusischen und sevillanischen Bezügen.",
         "originEn": "The House of Medinaceli is a Spanish grandee lineage with strong Andalusian and Sevillian ties.",
-        "aboutDe": "Paläste und Titel sicherten Land- und Hofmacht. Sevilla lag in ihrem Einflussraum des Südens. Der Name gehört zur dokumentierten Grandeza.",
+        "aboutDe": "Paläste und Titel sicherten Land- und Hofmacht. Sevilla lag in ihrem Einflussraum des Südens.",
         "aboutEn": "Palaces and titles secured landed and court power. Seville lay in their southern sphere. The name belongs to documented grandeeship.",
         "source": "https://en.wikipedia.org/wiki/Duke_of_Medinaceli",
         "sourceLabel": "https://en.wikipedia.org/wiki/Duke_of_Medinaceli"
@@ -123,7 +123,7 @@
         "name": "Alba (Sevilla/Andalusien)",
         "originDe": "Das Haus Alba hält historische andalusische Güter und Bezüge auch zu Sevilla.",
         "originEn": "The House of Alba holds historic Andalusian estates and ties also to Seville.",
-        "aboutDe": "Landmacht im Süden speiste den Adelssitz. Sevilla als Metropole Andalusiens rahmt diesen Einfluss. Alba ist namentlich klar belegt.",
+        "aboutDe": "Landmacht im Süden trug den Adelssitz. Sevilla als Metropole Andalusiens rahmt diesen Einfluss. Alba ist namentlich klar belegt.",
         "aboutEn": "Landed power in the south fed the noble seat. Seville as Andalusia’s metropolis frames this influence. Alba is clearly named and documented.",
         "source": "https://en.wikipedia.org/wiki/House_of_Alba",
         "sourceLabel": "https://en.wikipedia.org/wiki/House_of_Alba"
@@ -141,8 +141,8 @@
         "name": "Medina Sidonia",
         "originDe": "Das Haus Medina Sidonia ist ein andalusisches Grande-Geschlecht mit Sevillabezug.",
         "originEn": "The House of Medina Sidonia is an Andalusian grandee lineage with Seville ties.",
-        "aboutDe": "Adelsmacht und Atlantikinteressen überschnitten sich in Andalusien. Sevilla war Handels- und Amtsbühne. Der Name ergänzt Medinaceli, Alba und Ybarra.",
-        "aboutEn": "Noble power and Atlantic interests overlapped in Andalusia. Seville was a trade and office stage. The name complements Medinaceli, Alba and Ybarra.",
+        "aboutDe": "Adelsmacht und Atlantikinteressen überschnitten sich in Andalusien. Sevilla war Handels- und Amtsbühne.",
+        "aboutEn": "Noble power and Atlantic interests overlapped in Andalusia. Seville was a trade and office stage.",
         "source": "https://en.wikipedia.org/wiki/Duke_of_Medina_Sidonia",
         "sourceLabel": "https://en.wikipedia.org/wiki/Duke_of_Medina_Sidonia"
       },
@@ -296,16 +296,16 @@
         "name": "Villahermosa",
         "originDe": "Die Herzöge von Villahermosa sind ein aragonesisches Grande-Geschlecht mit Bezug zum Raum Zaragoza.",
         "originEn": "The Dukes of Villahermosa are an Aragonese grandee house tied to the Zaragoza area.",
-        "aboutDe": "Adelsvermögen und Landsitze prägten die Region. Zaragoza als Hauptstadt Aragoniens ist der urbane Bezug. Der Name ist in der spanischen Adelsgeschichte belegt.",
-        "aboutEn": "Noble wealth and estates shaped the region. Zaragoza as Aragon’s capital is the urban link. The name is attested in Spanish noble history.",
-        "source": "https://es.wikipedia.org/wiki/Palacio_de_los_duques_de_Villahermosa_(Pedrola)",
-        "sourceLabel": "https://es.wikipedia.org/wiki/Palacio_de_los_duques_de_Villahermosa_(Pedrola)"
+        "aboutDe": "Die Herzöge von Villahermosa gehören zum aragonesischen Grandeza-Hochadel mit Gütern um Saragossa. Herzogstitel und Landrenten trugen europaweiten Status. Saragossa war urbaner Bezug des Hauses.",
+        "aboutEn": "The Dukes of Villahermosa rank among Aragonese grandee high nobility with estates around Zaragoza. Ducal titles and land rents carried Europe-wide status. Zaragoza was the house’s urban reference.",
+        "source": "https://en.wikipedia.org/wiki/Duke_of_Villahermosa",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Duke_of_Villahermosa"
       },
       {
         "name": "Luna",
         "originDe": "Das Haus Luna war ein mächtiges aragonesisches Adelsgeschlecht.",
         "originEn": "The House of Luna was a powerful Aragonese noble lineage.",
-        "aboutDe": "Mittelalterliche und frühneuzeitliche Macht band sie an Zaragoza und Aragon. Land und Ämter sicherten Status. Der Name gehört zu den klarsten Häusern der Region.",
+        "aboutDe": "Mittelalterliche und frühneuzeitliche Macht band sie an Zaragoza und Aragon. Land und Ämter sicherten Status.",
         "aboutEn": "Medieval and early-modern power tied them to Zaragoza and Aragon. Land and offices secured status. The name ranks among the region’s clearest houses.",
         "source": "https://en.wikipedia.org/wiki/House_of_Luna",
         "sourceLabel": "https://en.wikipedia.org/wiki/House_of_Luna"
@@ -314,8 +314,8 @@
         "name": "Albarracín",
         "originDe": "Die Herren von Albarracín prägten den aragonesischen Grenzadel.",
         "originEn": "The lords of Albarracín shaped Aragonese frontier nobility.",
-        "aboutDe": "Burgen und Herrschaften banden den Namen an Aragon. Zaragoza als Königsstadt ist der weitere Bezug. Der Name ist regional belegt.",
-        "aboutEn": "Castles and lordships tied the name to Aragon. Zaragoza as royal city is the wider link. The name is attested regionally.",
+        "aboutDe": "Die Herren von Albarracín prägten den aragonesischen Grenzadel; die Stadt Albarracín und der Raum um Saragossa gehörten zu ihrem Herrschaftsfeld. Feudalmacht trug regionalen Status. Saragossa blieb politischer Bezug Aragoniens.",
+        "aboutEn": "The lords of Albarracín shaped Aragonese frontier nobility; the town of Albarracín and the Zaragoza area belonged to their lordship field. Feudal power carried regional status. Zaragoza remained Aragon’s political reference.",
         "source": "https://en.wikipedia.org/wiki/Albarrac%C3%ADn",
         "sourceLabel": "https://en.wikipedia.org/wiki/Albarrac%C3%ADn"
       },
@@ -323,8 +323,8 @@
         "name": "Sástago",
         "originDe": "Die Grafen von Sástago gehören zum aragonesischen Hochadel um Zaragoza.",
         "originEn": "The Counts of Sástago belong to the Aragonese high nobility around Zaragoza.",
-        "aboutDe": "Adelstitel und Landrenten speisten Vermögen. Die Hauptstadt Aragoniens war ihr politischer Horizont. Der Name erscheint in Adelsregistern.",
-        "aboutEn": "Noble titles and land rents fed wealth. Aragon’s capital was their political horizon. The name appears in noble registers.",
+        "aboutDe": "Adelstitel und Landrenten trugen das Vermögen. Die Hauptstadt Aragoniens war ihr politischer Horizont. Der Name erscheint in Adelsregistern.",
+        "aboutEn": "Noble titles and land rents built their fortune. Aragon’s capital was their political horizon. The name appears in noble registers.",
         "source": "https://en.wikipedia.org/wiki/Zaragoza",
         "sourceLabel": "https://en.wikipedia.org/wiki/Zaragoza"
       }
@@ -469,8 +469,8 @@
         "name": "Quirós",
         "originDe": "Quirós ist ein asturisches Adelsgeschlecht.",
         "originEn": "Quirós is an Asturian noble house.",
-        "aboutDe": "Bergland-Herrschaften speisten Status. Oviedo war administratives Zentrum. Der Name gehört zum greifbaren Adel Asturiens.",
-        "aboutEn": "Highland lordships fed status. Oviedo was the administrative centre. The name belongs to Asturias’s graspable nobility.",
+        "aboutDe": "Bergland-Herrschaften trugen den Status. Oviedo war administratives Zentrum.",
+        "aboutEn": "Highland lordships sustained their standing. Oviedo was the administrative centre. The name belongs to Asturias’s documented nobility.",
         "source": "https://en.wikipedia.org/wiki/Oviedo",
         "sourceLabel": "https://en.wikipedia.org/wiki/Oviedo"
       },
@@ -487,8 +487,8 @@
         "name": "Campo Sagrado",
         "originDe": "Campo Sagrado war ein asturisches Adelshaus mit Oviedo-Bezügen.",
         "originEn": "Campo Sagrado was an Asturian noble house with Oviedo ties.",
-        "aboutDe": "Das Haus Campo Sagrado gehört zum asturischen Adel mit Bezug zur Hauptstadt Oviedo. Titel und Landbesitz speisten Status in der Region. Oviedo blieb urbaner Bezug des Namens.",
-        "aboutEn": "The house of Campo Sagrado belongs to the Asturian nobility tied to capital Oviedo. Titles and landholding fed status in the region. Oviedo remained the name’s urban reference.",
+        "aboutDe": "Das Haus Campo Sagrado gehört zum asturischen Adel mit Bezug zur Hauptstadt Oviedo. Titel und Landbesitz trugen den Status in der Region. Oviedo blieb urbaner Bezug des Namens.",
+        "aboutEn": "The house of Campo Sagrado belongs to the Asturian nobility tied to capital Oviedo. Titles and landholding sustained their standing in the region. Oviedo remained the name’s urban reference.",
         "source": "https://en.wikipedia.org/wiki/Oviedo",
         "sourceLabel": "https://en.wikipedia.org/wiki/Oviedo"
       },
@@ -642,8 +642,8 @@
         "name": "Sureda",
         "originDe": "Sureda ist ein mallorquinisches Adels-/Patrizierhaus mit Palma-Bezug.",
         "originEn": "Sureda is a Majorcan noble/patrician house with Palma ties.",
-        "aboutDe": "Stadthäuser und Landbesitz zeigten Status. Palma war das Zentrum. Der Name ist in der Inselgeschichte belegt.",
-        "aboutEn": "Townhouses and estates showed status. Palma was the centre. The name is attested in island history.",
+        "aboutDe": "Die Sureda sind ein mallorquinisches Adels-/Patrizierhaus mit Palais und Ämtern in Palma. Land- und Stadtpatronage trugen Status auf der Insel. Palma war klarer Sitz.",
+        "aboutEn": "The Sureda are a Majorcan noble/patrician house with mansions and offices in Palma. Land and civic patronage carried status on the island. Palma was clearly the seat.",
         "source": "https://en.wikipedia.org/wiki/Palma_de_Mallorca",
         "sourceLabel": "https://en.wikipedia.org/wiki/Palma_de_Mallorca"
       },
@@ -651,8 +651,8 @@
         "name": "Despuig",
         "originDe": "Despuig war eine einflussreiche mallorquinische Adelsfamilie.",
         "originEn": "Despuig was an influential Majorcan noble family.",
-        "aboutDe": "Die Despuig waren eine führende mallorquinische Adelsfamilie; Cardinal Antoni Despuig y Dameto machte den Namen international bekannt. Land- und Kirchenmacht banden sie an Palma. Der Name gehört zu den greifbaren Eliten der Inselhauptstadt.",
-        "aboutEn": "The Despuig were a leading Majorcan noble family; Cardinal Antoni Despuig y Dameto made the name internationally known. Land and church power tied them to Palma. The name belongs among the island capital’s graspable elites.",
+        "aboutDe": "Die Despuig waren eine führende mallorquinische Adelsfamilie; Cardinal Antoni Despuig y Dameto machte den Namen international bekannt. Land- und Kirchenmacht banden sie an Palma.",
+        "aboutEn": "The Despuig were a leading Majorcan noble family; Cardinal Antoni Despuig y Dameto made the name internationally known. Land and church power tied them to Palma.",
         "source": "https://en.wikipedia.org/wiki/Antoni_Despuig_i_Dameto",
         "sourceLabel": "https://en.wikipedia.org/wiki/Antoni_Despuig_i_Dameto"
       },
@@ -660,7 +660,7 @@
         "name": "Zaforteza",
         "originDe": "Zaforteza ist ein mallorquinisches Patrizierhaus in Palma.",
         "originEn": "Zaforteza is a Majorcan patrician house in Palma.",
-        "aboutDe": "Die Zaforteza sind eine dokumentierte mallorquinische Adels- und Amtsfamilie mit Sitzbezug Palma. Stadtpalais und Regionalgeschichte nennen den Namen. Land- und Ämtervermögen speisten ihren Status.",
+        "aboutDe": "Die Zaforteza sind eine dokumentierte mallorquinische Adels- und Amtsfamilie mit Sitzbezug Palma. Stadtpalais und Regionalgeschichte nennen den Namen. Land- und Ämtervermögen trugen ihren Status.",
         "aboutEn": "The Zaforteza are a documented Majorcan noble and officeholding family tied to Palma. Town mansions and regional history name them. Land and office wealth fed their status.",
         "source": "https://en.wikipedia.org/wiki/Palma_de_Mallorca",
         "sourceLabel": "https://en.wikipedia.org/wiki/Palma_de_Mallorca"
@@ -669,8 +669,8 @@
         "name": "Verí",
         "originDe": "Verí war eine Palma Patrizierfamilie.",
         "originEn": "Verí was a Palma patrician family.",
-        "aboutDe": "Stadtelite Mallorcas bundelte Handel und Landrenten. Der Name erscheint in Palma. Status war lokal greifbar.",
-        "aboutEn": "Majorca’s city elite pooled trade and land rents. The name appears in Palma. Status was locally graspable.",
+        "aboutDe": "Stadtelite Mallorcas bundelte Handel und Landrenten. Der Name erscheint in Palma. Status war lokal belegt.",
+        "aboutEn": "Majorca’s city elite pooled trade and land rents. The name appears in Palma. Status was locally documented.",
         "source": "https://en.wikipedia.org/wiki/Palma_de_Mallorca",
         "sourceLabel": "https://en.wikipedia.org/wiki/Palma_de_Mallorca"
       }
@@ -815,8 +815,8 @@
         "name": "Cairasco",
         "originDe": "Cairasco de Figueroa steht für eine kanarische Gelehrten-/Einflussfamilie mit Las Palmas-Bezug.",
         "originEn": "Cairasco de Figueroa stands for a Canarian scholarly/influence family with Las Palmas ties.",
-        "aboutDe": "Kulturelles Prestige band den Namen an die Stadt. Las Palmas ehrt ihn institutionell. Einfluss war öffentlich greifbar.",
-        "aboutEn": "Cultural prestige tied the name to the city. Las Palmas honours him institutionally. Influence was publicly graspable.",
+        "aboutDe": "Kulturelles Prestige band den Namen an die Stadt. Las Palmas ehrt ihn institutionell. Einfluss war öffentlich belegt.",
+        "aboutEn": "Cultural prestige tied the name to the city. Las Palmas honours him institutionally. Influence was publicly documented.",
         "source": "https://en.wikipedia.org/wiki/Bartolom%C3%A9_Cairasco_de_Figueroa",
         "sourceLabel": "https://en.wikipedia.org/wiki/Bartolom%C3%A9_Cairasco_de_Figueroa"
       },
@@ -833,8 +833,8 @@
         "name": "Miller",
         "originDe": "Miller-Kaufleute erscheinen in der britisch-kanarischen Handelsgeschichte um Las Palmas.",
         "originEn": "Miller merchants appear in British-Canarian trade history around Las Palmas.",
-        "aboutDe": "Atlantikhandel speiste bürgerliches Vermögen. Der Name ist in der Hafenstadt greifbar. Las Palmas war Wirkungsort.",
-        "aboutEn": "Atlantic trade fed burgher wealth. Las Palmas was the stage.",
+        "aboutDe": "Atlantikhandel baute bürgerliches Vermögen auf. Der Name ist in der Hafenstadt belegt. Las Palmas war Wirkungsort.",
+        "aboutEn": "Atlantic trade built merchant wealth. Las Palmas was the stage.",
         "source": "https://en.wikipedia.org/wiki/Las_Palmas",
         "sourceLabel": "https://en.wikipedia.org/wiki/Las_Palmas"
       },
@@ -997,8 +997,8 @@
         "name": "Pombo",
         "originDe": "Pombo war eine Santander Kaufmanns- und Bürgerfamilie.",
         "originEn": "Pombo was a Santander merchant and burgher family.",
-        "aboutDe": "Die Pombo gehören zu Santanders dokumentierten Handels- und Amtseliten der Hafenstadt. Seehandel speiste Vermögen an der Kantabrischen Küste.",
-        "aboutEn": "The Pombo rank among Santander’s documented trade and office elites of the port city. Sea trade fed wealth on the Cantabrian coast.",
+        "aboutDe": "Die Pombo gehören zu Santanders dokumentierten Handels- und Amtseliten der Hafenstadt. Seehandel trug das Vermögen an der Kantabrischen Küste.",
+        "aboutEn": "The Pombo rank among Santander’s documented trade and office elites of the port city. Sea trade built their fortune on the Cantabrian coast.",
         "source": "https://en.wikipedia.org/wiki/Santander,_Spain",
         "sourceLabel": "https://en.wikipedia.org/wiki/Santander,_Spain"
       },
@@ -1015,8 +1015,8 @@
         "name": "Vial",
         "originDe": "Vial war eine Santander Unternehmer-/Bürgerfamilie.",
         "originEn": "Vial was a Santander entrepreneurial/burgher family.",
-        "aboutDe": "Die Vials gehören zu Santanders dokumentierten Handels- und Finanzeliten der Hafenstadt. Seehandel speiste Vermögen an der Kantabrischen Küste. Der Name erscheint in der Stadt- und Wirtschaftsgeschichte Santanders.",
-        "aboutEn": "The Vials rank among Santander’s documented trade and finance elites of the port city. Sea trade fed wealth on the Cantabrian coast. The name appears in Santander’s civic and business history.",
+        "aboutDe": "Die Vials gehören zu Santanders dokumentierten Handels- und Finanzeliten der Hafenstadt. Seehandel trug das Vermögen an der Kantabrischen Küste. Der Name erscheint in der Stadt- und Wirtschaftsgeschichte Santanders.",
+        "aboutEn": "The Vials rank among Santander’s documented trade and finance elites of the port city. Sea trade built their fortune on the Cantabrian coast. The name appears in Santander’s civic and business history.",
         "source": "https://en.wikipedia.org/wiki/Santander,_Spain",
         "sourceLabel": "https://en.wikipedia.org/wiki/Santander,_Spain"
       }
@@ -1161,8 +1161,8 @@
         "name": "Ayala",
         "originDe": "Ayala ist ein kastilisches Adelsgeschlecht mit Toledo-Raum-Bezug.",
         "originEn": "Ayala is a Castilian noble house with Toledo-area ties.",
-        "aboutDe": "Die Ayala sind ein kastilisches Adelsgeschlecht; Lope García de Ayala und Nachfahren erscheinen in Chroniken und Ämtern Toledos. Land- und Hofkarrieren speisten Status in der Königsstadt. Toledo bleibt genealogischer Bezug des Hauses.",
-        "aboutEn": "The Ayala are a Castilian noble house; Lope García de Ayala and descendants appear in Toledo chronicles and offices. Land and court careers fed status in the royal city. Toledo remains the house’s genealogical reference.",
+        "aboutDe": "Die Ayala sind ein kastilisches Adelsgeschlecht; Lope García de Ayala und Nachfahren erscheinen in Chroniken und Ämtern Toledos. Land- und Hofkarrieren trugen den Status in der Königsstadt. Toledo bleibt genealogischer Bezug des Hauses.",
+        "aboutEn": "The Ayala are a Castilian noble house; Lope García de Ayala and descendants appear in Toledo chronicles and offices. Land and court careers sustained their standing in the royal city. Toledo remains the house’s genealogical reference.",
         "source": "https://en.wikipedia.org/wiki/Lope_Garc%C3%ADa_de_Ayala",
         "sourceLabel": "https://en.wikipedia.org/wiki/Lope_Garc%C3%ADa_de_Ayala"
       },
@@ -1170,8 +1170,8 @@
         "name": "Fuensalida",
         "originDe": "Die Grafen von Fuensalida gehören zum Toledo Adel.",
         "originEn": "The Counts of Fuensalida belong to Toledo nobility.",
-        "aboutDe": "Die Grafen von Fuensalida waren ein Toledaner Adelshaus; der Palacio de Fuensalida in Toledo macht den Namen sichtbar. Land- und Stadtpatronage speisten Status. Der Name ist architektonisch und genealogisch mit Toledo verbunden.",
-        "aboutEn": "The counts of Fuensalida were a Toledo noble house; the Palacio de Fuensalida in Toledo makes the name visible. Land and civic patronage fed status. The name is architecturally and genealogically tied to Toledo.",
+        "aboutDe": "Die Grafen von Fuensalida waren ein Toledaner Adelshaus; der Palacio de Fuensalida in Toledo macht den Namen sichtbar. Land- und Stadtpatronage trugen den Status. Der Name ist architektonisch und genealogisch mit Toledo verbunden.",
+        "aboutEn": "The counts of Fuensalida were a Toledo noble house; the Palacio de Fuensalida in Toledo makes the name visible. Land and civic patronage sustained their standing. The name is architecturally and genealogically tied to Toledo.",
         "source": "https://en.wikipedia.org/wiki/Palace_of_Fuensalida",
         "sourceLabel": "https://en.wikipedia.org/wiki/Palace_of_Fuensalida"
       },
@@ -1188,7 +1188,7 @@
         "name": "Álvarez de Toledo",
         "originDe": "Álvarez de Toledo ist das große kastilische Adelsgeschlecht mit Toledo-Bezug (Herzöge von Alba).",
         "originEn": "Álvarez de Toledo is the great Castilian noble house with Toledo ties (Dukes of Alba).",
-        "aboutDe": "Die Álvarez de Toledo stellten die Herzöge von Alba und gehörten zum mächtigsten kastilischen Hochadel; Toledo ist Namensbezug. Grandeza und Landmacht speisten europäischen Einfluss.",
+        "aboutDe": "Die Álvarez de Toledo stellten die Herzöge von Alba und gehörten zum mächtigsten kastilischen Hochadel; Toledo ist Namensbezug. Grandeza und Landmacht trugen europäischen Einfluss.",
         "aboutEn": "The Álvarez de Toledo produced the Dukes of Alba and ranked among Castile’s most powerful high nobility; Toledo is a name reference. Grandeeship and landed power fed European influence.",
         "source": "https://en.wikipedia.org/wiki/%C3%81lvarez_de_Toledo",
         "sourceLabel": "https://en.wikipedia.org/wiki/%C3%81lvarez_de_Toledo"
@@ -1325,7 +1325,7 @@
         "name": "Lerma (Francisco de Sandoval y Rojas)",
         "originDe": "Der Herzog von Lerma war Favorit Philipps III. mit starkem Valladolid-Bezug der Hofzeit.",
         "originEn": "The Duke of Lerma was favourite of Philip III with a strong Valladolid link in the court period.",
-        "aboutDe": "Die Sandoval (u. a. Lerma/Sandoval) gehörten zur kastilischen Hochadel-Elite mit starkem Valladolid-Bezug der Habsburgerzeit. Herzogstitel und Hofämter speisten enormen Einfluss. Valladolid als zeitweilige Königsresidenz war Bühne dieser Macht.",
+        "aboutDe": "Die Sandoval (u. a. Lerma/Sandoval) gehörten zur kastilischen Hochadel-Elite mit starkem Valladolid-Bezug der Habsburgerzeit. Herzogstitel und Hofämter trugen enormen Einfluss. Valladolid als zeitweilige Königsresidenz war Bühne dieser Macht.",
         "aboutEn": "The Sandoval (including Lerma/Sandoval) belonged to the Castilian high-noble elite with strong Valladolid ties in the Habsburg era. Ducal titles and court offices fed huge influence. Valladolid as occasional royal residence was the stage of that power.",
         "source": "https://en.wikipedia.org/wiki/Francisco_G%C3%B3mez_de_Sandoval,_1st_Duke_of_Lerma",
         "sourceLabel": "https://en.wikipedia.org/wiki/Francisco_G%C3%B3mez_de_Sandoval,_1st_Duke_of_Lerma"
@@ -1334,7 +1334,7 @@
         "name": "Sandoval",
         "originDe": "Sandoval ist das Stammhaus hinter Lerma mit kastilischem Landvermögen.",
         "originEn": "Sandoval is the stem house behind Lerma with Castilian landed wealth.",
-        "aboutDe": "Die Sandoval (u. a. Lerma/Sandoval) gehörten zur kastilischen Hochadel-Elite mit starkem Valladolid-Bezug der Habsburgerzeit. Herzogstitel und Hofämter speisten enormen Einfluss. Valladolid als zeitweilige Königsresidenz war Bühne dieser Macht.",
+        "aboutDe": "Die Sandoval (u. a. Lerma/Sandoval) gehörten zur kastilischen Hochadel-Elite mit starkem Valladolid-Bezug der Habsburgerzeit. Herzogstitel und Hofämter trugen enormen Einfluss. Valladolid als zeitweilige Königsresidenz war Bühne dieser Macht.",
         "aboutEn": "The Sandoval (including Lerma/Sandoval) belonged to the Castilian high-noble elite with strong Valladolid ties in the Habsburg era. Ducal titles and court offices fed huge influence. Valladolid as occasional royal residence was the stage of that power.",
         "source": "https://en.wikipedia.org/wiki/Francisco_G%C3%B3mez_de_Sandoval,_1st_Duke_of_Lerma",
         "sourceLabel": "https://en.wikipedia.org/wiki/Francisco_G%C3%B3mez_de_Sandoval,_1st_Duke_of_Lerma"
@@ -1343,8 +1343,8 @@
         "name": "Enríquez",
         "originDe": "Enríquez war ein großes kastilisches Adelsgeschlecht mit Valladolid-Bezügen.",
         "originEn": "Enríquez was a major Castilian noble house with Valladolid ties.",
-        "aboutDe": "Admiralität von Kastilien und Landmacht speisten Status. Valladolid war Königsstadt.",
-        "aboutEn": "Admiralty of Castile and landed power fed status. Valladolid was a royal city.",
+        "aboutDe": "Admiralität von Kastilien und Landmacht trugen den Status. Valladolid war Königsstadt.",
+        "aboutEn": "Admiralty of Castile and landed power sustained their standing. Valladolid was a royal city.",
         "source": "https://en.wikipedia.org/wiki/Valladolid",
         "sourceLabel": "https://en.wikipedia.org/wiki/Valladolid"
       },
@@ -1352,7 +1352,7 @@
         "name": "Vivero",
         "originDe": "Vivero erscheint in der Valladolid Adels-/Stadtgeschichte.",
         "originEn": "Vivero appears in Valladolid noble/city history.",
-        "aboutDe": "Die Vivero waren ein Adelsgeschlecht Valladolids; Beatriz de Vivero und Verwandte erscheinen in der Stadt- und Hofgeschichte. Land- und Stadtämter speisten Einfluss in der zeitweiligen Königsresidenz. Valladolid war klarer Sitz.",
+        "aboutDe": "Die Vivero waren ein Adelsgeschlecht Valladolids; Beatriz de Vivero und Verwandte erscheinen in der Stadt- und Hofgeschichte. Land- und Stadtämter trugen Einfluss in der zeitweiligen Königsresidenz. Valladolid war klarer Sitz.",
         "aboutEn": "The Vivero were a Valladolid noble house; Beatriz de Vivero and kin appear in city and court history. Land and city offices built standing in the occasional royal residence. Valladolid was clearly the seat.",
         "source": "https://en.wikipedia.org/wiki/Valladolid",
         "sourceLabel": "https://en.wikipedia.org/wiki/Valladolid"
@@ -1361,7 +1361,7 @@
         "name": "Aristizábal",
         "originDe": "Aristizábal erscheint unter Valladolid Bürger-/Elitenamen.",
         "originEn": "Aristizábal appears among Valladolid burgher/elite names.",
-        "aboutDe": "Stadtbürgertum speiste lokalen Status. Der Name ist lokal belegt.",
+        "aboutDe": "Stadtbürgertum trug lokalen Status. Der Name ist lokal belegt.",
         "aboutEn": "City burghers fed local status. The name is locally attested.",
         "source": "https://en.wikipedia.org/wiki/Valladolid",
         "sourceLabel": "https://en.wikipedia.org/wiki/Valladolid"
@@ -1507,8 +1507,8 @@
         "name": "Godó",
         "originDe": "Die Godó sind die Verlegerdynastie von La Vanguardia in Barcelona.",
         "originEn": "The Godó are the publishing dynasty of La Vanguardia in Barcelona.",
-        "aboutDe": "Pressevermögen gab öffentlicher Macht eine familiäre Form. Generationen steuerten katalanische Meinungsbildung. Medienkapital ergänzt Industrievermögen.",
-        "aboutEn": "Press wealth gave public power a family form. Generations steered Catalan opinion. Media capital complements industrial wealth.",
+        "aboutDe": "Pressevermögen gab öffentlicher Macht eine familiäre Form. Generationen steuerten katalanische Meinungsbildung. Medienkapital steht neben Industrievermögen.",
+        "aboutEn": "Press wealth gave public power a family form. Generations steered Catalan opinion. Media capital stands beside industrial wealth.",
         "source": "https://en.wikipedia.org/wiki/God%C3%B3_family",
         "sourceLabel": "https://en.wikipedia.org/wiki/God%C3%B3_family"
       },
@@ -1671,7 +1671,7 @@
         "name": "Osuna",
         "originDe": "Das Haus Osuna gehört zur spanischen Grandeza mit südwestlichen Güterbezügen nahe Extremadura/Mérida-Raum.",
         "originEn": "The House of Osuna belongs to Spanish grandeeship with southwestern estate ties near Extremadura/Mérida.",
-        "aboutDe": "Landmacht im Süden/Südwesten speiste den Adel. Mérida als Hauptstadt Extremaduras rahmt regionale Adelsnetze. Osuna ist ein klarer Dynastiename — der Bezug ist regional, nicht immer ein Stadthaus.",
+        "aboutDe": "Landmacht im Süden/Südwesten trug den Adel. Mérida als Hauptstadt Extremaduras rahmt regionale Adelsnetze. Osuna ist ein klarer Dynastiename — der Bezug ist regional, nicht immer ein Stadthaus.",
         "aboutEn": "Landed power in the south/southwest fed the nobility. Mérida as Extremadura’s capital frames regional noble nets. Osuna is a clear dynasty name — the link is regional, not always a townhouse.",
         "source": "https://en.wikipedia.org/wiki/Duke_of_Osuna",
         "sourceLabel": "https://en.wikipedia.org/wiki/Duke_of_Osuna"
@@ -1680,7 +1680,7 @@
         "name": "Medinaceli",
         "originDe": "Medinaceli ist Grande-Adel mit Extremadura-/Südwest-Bezügen um Mérida.",
         "originEn": "Medinaceli is grandee nobility with Extremadura/southwest ties around Mérida.",
-        "aboutDe": "Das Haus Medinaceli zählt zum spanischen Grandeza-Hochadel mit großen Gütern in Extremadura um Mérida. Herzogstitel und Landrenten speisten europaweiten Einfluss. Mérida liegt in diesem historischen Herrschaftsraum.",
+        "aboutDe": "Das Haus Medinaceli zählt zum spanischen Grandeza-Hochadel mit großen Gütern in Extremadura um Mérida. Herzogstitel und Landrenten trugen europaweiten Einfluss. Mérida liegt in diesem historischen Herrschaftsraum.",
         "aboutEn": "The house of Medinaceli ranks among Spanish grandee high nobility with large estates in Extremadura around Mérida. Ducal titles and land rents fed Europe-wide influence. Mérida sits in that historical lordship space.",
         "source": "https://en.wikipedia.org/wiki/Duke_of_Medinaceli",
         "sourceLabel": "https://en.wikipedia.org/wiki/Duke_of_Medinaceli"
@@ -1707,8 +1707,8 @@
         "name": "Montijo",
         "originDe": "Montijo ist ein Extremadura Adelshaus.",
         "originEn": "Montijo is an Extremadura noble house.",
-        "aboutDe": "Landvermögen speiste Status. Mérida bleibt Regionalbezug.",
-        "aboutEn": "Landed wealth fed status. Mérida remains the regional link.",
+        "aboutDe": "Landvermögen trug den Status. Mérida bleibt Regionalbezug.",
+        "aboutEn": "Landed wealth sustained their standing. Mérida remains the regional link.",
         "source": "https://en.wikipedia.org/wiki/M%C3%A9rida,_Spain",
         "sourceLabel": "https://en.wikipedia.org/wiki/M%C3%A9rida,_Spain"
       }
@@ -1844,7 +1844,7 @@
         "name": "Fonseca",
         "originDe": "Fonseca war eine mächtige galicische Familie; mehrere Fonseca waren Erzbischöfe von Santiago de Compostela.",
         "originEn": "Fonseca was a powerful Galician family; several Fonsecas were archbishops of Santiago de Compostela.",
-        "aboutDe": "Mehrere Fonsecas waren Erzbischöfe von Santiago de Compostela und führten eines der mächtigsten galicischen Häuser. Kirchenpatronage und Landmacht speisten Einfluss in der Pilgerstadt. Santiago bleibt ihr klarer Wirkungsort.",
+        "aboutDe": "Mehrere Fonsecas waren Erzbischöfe von Santiago de Compostela und führten eines der mächtigsten galicischen Häuser. Kirchenpatronage und Landmacht trugen Einfluss in der Pilgerstadt. Santiago bleibt ihr klarer Wirkungsort.",
         "aboutEn": "Several Fonsecas were archbishops of Santiago de Compostela and headed one of Galicia’s most powerful houses. Church patronage and landed power built standing in the pilgrimage city. Santiago remains their clear place of activity.",
         "source": "https://en.wikipedia.org/wiki/Santiago_de_Compostela",
         "sourceLabel": "https://en.wikipedia.org/wiki/Santiago_de_Compostela"
@@ -1853,10 +1853,10 @@
         "name": "Andrade",
         "originDe": "Das Haus Andrade war ein führendes galicisches Adelsgeschlecht mit Bezug zum Raum Santiago.",
         "originEn": "The House of Andrade was a leading Galician noble lineage with ties to the Santiago region.",
-        "aboutDe": "Burgen, Herrschaften und Klosterstiftungen trugen ihren Einfluss. Galicische Adelsmacht lief über Compostela als religiöses Zentrum. Der Name ist in der Enciclopedia Galega belegt.",
-        "aboutEn": "Castles, lordships and monastic foundations carried their influence. Galician noble power ran through Compostela as a religious centre. The name is attested in the Enciclopedia Galega.",
-        "source": "https://es.wikipedia.org/wiki/Casa_de_Andrade",
-        "sourceLabel": "https://es.wikipedia.org/wiki/Casa_de_Andrade"
+        "aboutDe": "Das Haus Andrade war eines der mächtigsten galicischen Adelsgeschlechter mit Burgen und Herrschaften im Raum Santiago. Feudalmacht trug regionalen Einfluss. Santiago de Compostela lag in ihrem galicischen Machtfeld.",
+        "aboutEn": "The House of Andrade was among Galicia’s most powerful noble lineages with castles and lordships in the Santiago region. Feudal power carried regional influence. Santiago de Compostela lay in their Galician power field.",
+        "source": "https://en.wikipedia.org/wiki/House_of_Andrade",
+        "sourceLabel": "https://en.wikipedia.org/wiki/House_of_Andrade"
       },
       {
         "name": "Altamira / Moscoso",
@@ -2199,8 +2199,8 @@
         "name": "Floridablanca",
         "originDe": "Floridablanca (José Moñino) steht für murcianische Amtsmacht mit Stadtbezug.",
         "originEn": "Floridablanca (José Moñino) stands for Murcian office power with city ties.",
-        "aboutDe": "Als Staatsmann bundelte er nationale Ämter. Murcia ehrt den Namen. Einfluss war politisch greifbar.",
-        "aboutEn": "As statesman he pooled national offices. Murcia honours the name. Influence was politically graspable.",
+        "aboutDe": "Als Staatsmann bundelte er nationale Ämter. Murcia ehrt den Namen. Einfluss war politisch belegt.",
+        "aboutEn": "As statesman he pooled national offices. Murcia honours the name. Influence was politically documented.",
         "source": "https://en.wikipedia.org/wiki/Jos%C3%A9_Mo%C3%B1ino,_1st_Count_of_Floridablanca",
         "sourceLabel": "https://en.wikipedia.org/wiki/Jos%C3%A9_Mo%C3%B1ino,_1st_Count_of_Floridablanca"
       },
@@ -2208,8 +2208,8 @@
         "name": "Puxmarín",
         "originDe": "Puxmarín war eine Murcia Adelsfamilie.",
         "originEn": "Puxmarín was a Murcia noble family.",
-        "aboutDe": "Die Puxmarín sind eine dokumentierte Murcianer Adelsfamilie; Stadtgeschichte nennt den Namen. Land- und Stadtämter speisten Status in Murcia.",
-        "aboutEn": "The Puxmarín are a documented Murcian noble family; city history names them. Land and city offices fed status in Murcia.",
+        "aboutDe": "Die Puxmarín sind eine dokumentierte Murcianer Adelsfamilie; Stadtgeschichte nennt den Namen. Land- und Stadtämter trugen den Status in Murcia.",
+        "aboutEn": "The Puxmarín are a documented Murcian noble family; city history names them. Land and city offices sustained their standing in Murcia.",
         "source": "https://en.wikipedia.org/wiki/Murcia",
         "sourceLabel": "https://en.wikipedia.org/wiki/Murcia"
       },
@@ -2226,8 +2226,8 @@
         "name": "Fontes",
         "originDe": "Die Fontes sind eine dokumentierte Murcianer Adels- und Amtsfamilie; Stadtgeschichte und Paläste nennen den Namen.",
         "originEn": "The Fontes are a documented Murcian noble and officeholding family; city history and palaces name them.",
-        "aboutDe": "Land- und Stadtämter speisten Status in Murcia. Lokale Genealogie führt das Haus unter den Eliten der Provinzhauptstadt. Der Name gehört zu Murcias greifbaren Adelsfamilien.",
-        "aboutEn": "Land and city offices fed status in Murcia. Local genealogy lists the house among the provincial capital’s elites. The name belongs among Murcia’s graspable noble families.",
+        "aboutDe": "Land- und Stadtämter trugen den Status in Murcia. Lokale Genealogie führt das Haus unter den Eliten der Provinzhauptstadt.",
+        "aboutEn": "Land and city offices sustained their standing in Murcia. Local genealogy lists the house among the provincial capital’s elites.",
         "source": "https://en.wikipedia.org/wiki/Murcia",
         "sourceLabel": "https://en.wikipedia.org/wiki/Murcia"
       }
@@ -2381,8 +2381,8 @@
         "name": "Gages",
         "originDe": "Gages/verwandte Adelslinien erscheinen in Navarra um Pamplona.",
         "originEn": "Gages/related noble lines appear in Navarre around Pamplona.",
-        "aboutDe": "Das Haus Gages erscheint in der navarresischen/Pamploneser Militär- und Adelsgeschichte. Amts- und Militärkarrieren speisten Status in Pamplona.",
-        "aboutEn": "The house of Gages appears in Navarrese/Pamplona military and noble history. Office and military careers fed status in Pamplona.",
+        "aboutDe": "Das Haus Gages erscheint in der navarresischen/Pamploneser Militär- und Adelsgeschichte. Amts- und Militärkarrieren trugen den Status in Pamplona.",
+        "aboutEn": "The house of Gages appears in Navarrese/Pamplona military and noble history. Office and military careers sustained their standing in Pamplona.",
         "source": "https://en.wikipedia.org/wiki/Pamplona",
         "sourceLabel": "https://en.wikipedia.org/wiki/Pamplona"
       },
@@ -2545,10 +2545,10 @@
         "name": "Urquijo",
         "originDe": "Die Urquijo waren eine einflussreiche baskische Bankiers- und Unternehmerfamilie mit Álava-Bezug.",
         "originEn": "The Urquijo were an influential Basque banking and business family with Álava ties.",
-        "aboutDe": "Finanzkapital aus dem Baskenland prägte Industrie und Politik. Vitoria als Hauptstadt Álavas gehört zu ihrem regionalen Umfeld. Der Name ist in der spanischen Wirtschaftsgeschichte belegt.",
-        "aboutEn": "Basque financial capital shaped industry and politics. Vitoria as Álava’s capital belongs to their regional setting. The name is attested in Spanish economic history.",
-        "source": "https://es.wikipedia.org/wiki/Historia_del_Pa%C3%ADs_Vasco",
-        "sourceLabel": "https://es.wikipedia.org/wiki/Historia_del_Pa%C3%ADs_Vasco"
+        "aboutDe": "Die Urquijo bauten ein führendes baskisches Bank- und Unternehmensvermögen auf und hatten starke Álava-/Vitoria-Bezüge. Finanzkapital trug nationalen Einfluss. Vitoria-Gasteiz war Regionalbezug.",
+        "aboutEn": "The Urquijo built a leading Basque banking and business fortune with strong Álava/Vitoria ties. Financial capital carried national influence. Vitoria-Gasteiz was the regional reference.",
+        "source": "https://en.wikipedia.org/wiki/Vitoria-Gasteiz",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Vitoria-Gasteiz"
       },
       {
         "name": "Álava / Casa de Álava lineages",
@@ -2736,8 +2736,8 @@
         "name": "López de Heredia",
         "originDe": "López de Heredia ist eine Rioja Weinfamilie des Haro-/Logroño-Raums.",
         "originEn": "López de Heredia is a Rioja wine family of the Haro/Logroño area.",
-        "aboutDe": "Bodega-Tradition speiste Status. Logroño ist Provinzbezug.",
-        "aboutEn": "Bodega tradition fed status. Logroño is the provincial link.",
+        "aboutDe": "Bodega-Tradition trug den Status. Logroño ist Provinzbezug.",
+        "aboutEn": "Bodega tradition sustained their standing. Logroño is the provincial link.",
         "source": "https://en.wikipedia.org/wiki/Logro%C3%B1o",
         "sourceLabel": "https://en.wikipedia.org/wiki/Logro%C3%B1o"
       },
@@ -2909,8 +2909,8 @@
         "name": "Lladró",
         "originDe": "Lladró ist eine valencianische Unternehmerfamilie der Porzellanindustrie.",
         "originEn": "Lladró is a Valencian entrepreneurial family of the porcelain industry.",
-        "aboutDe": "Markenexport schuf modernes Vermögen um Valencia. Der Familienname ist weltweit mit der Region verbunden. Er ergänzt Trénor.",
-        "aboutEn": "Brand exports created modern wealth around Valencia. The family name is globally tied to the region. It complements Trénor.",
+        "aboutDe": "Markenexport schuf modernes Vermögen um Valencia. Der Familienname ist weltweit mit der Region verbunden. Er steht neben Trénor.",
+        "aboutEn": "Brand exports created modern wealth around Valencia. The family name is globally tied to the region. It stands beside Trénor.",
         "source": "https://en.wikipedia.org/wiki/Lladr%C3%B3",
         "sourceLabel": "https://en.wikipedia.org/wiki/Lladr%C3%B3"
       },
@@ -3064,8 +3064,8 @@
         "name": "Laredo",
         "originDe": "Laredo erscheint unter Ceuta Bürger-/Elitenamen.",
         "originEn": "Laredo appears among Ceuta burgher/elite names.",
-        "aboutDe": "Laredo erscheint in Ceutas Bürger- und Amtselite der Plaza de soberanía. Garnisonsstadt-Karrieren und Handel speisten Status. Ceuta war dokumentierter Wirkungsort des Namens.",
-        "aboutEn": "Laredo appears in Ceuta’s burgher and officeholding elite of the plaza de soberanía. Garrison-town careers and trade fed status. Ceuta was the documented place of activity of the name.",
+        "aboutDe": "Laredo erscheint in Ceutas Bürger- und Amtselite der Plaza de soberanía. Garnisonsstadt-Karrieren und Handel trugen den Status. Ceuta war dokumentierter Wirkungsort des Namens.",
+        "aboutEn": "Laredo appears in Ceuta’s burgher and officeholding elite of the plaza de soberanía. Garrison-town careers and trade sustained their standing. Ceuta was the documented place of activity of the name.",
         "source": "https://en.wikipedia.org/wiki/Ceuta",
         "sourceLabel": "https://en.wikipedia.org/wiki/Ceuta"
       },
@@ -3082,8 +3082,8 @@
         "name": "O’Donnell",
         "originDe": "Das Haus O’Donnell stellte spanische Generale und Politiker mit starkem Ceuta-/Nordafrika-Bezug; Leopold O’Donnell war Premier.",
         "originEn": "The O’Donnell house produced Spanish generals and politicians with strong Ceuta/North Africa ties; Leopoldo O’Donnell was premier.",
-        "aboutDe": "Militärkarrieren in Nordafrika speisten nationalen Einfluss. Ceuta war strategischer Stützpunkt dieses Raums. Der Name gehört zu den greifbaren militärisch-politischen Eliten der Plaza.",
-        "aboutEn": "Military careers in North Africa fed national influence. Ceuta was a strategic stronghold of that space. The name belongs among the plaza’s graspable military-political elites.",
+        "aboutDe": "Militärkarrieren in Nordafrika trugen nationalen Einfluss. Ceuta war strategischer Stützpunkt dieses Raums.",
+        "aboutEn": "Military careers in North Africa fed national influence. Ceuta was a strategic stronghold of that space.",
         "source": "https://en.wikipedia.org/wiki/Leopoldo_O%27Donnell",
         "sourceLabel": "https://en.wikipedia.org/wiki/Leopoldo_O%27Donnell"
       },
@@ -3237,8 +3237,8 @@
         "name": "Benarroch",
         "originDe": "Benarroch ist ein in Melilla belegter sephardischer Familienname der Handelselite.",
         "originEn": "Benarroch is a Melilla-attested Sephardic family name of the trading elite.",
-        "aboutDe": "Sephardische Kaufmannsfamilien formten die moderne Stadtgesellschaft. Namentliche Häuser sind in lokalgeschichtlichen Arbeiten genannt. Er ergänzt Salama und Wahnon.",
-        "aboutEn": "Sephardic merchant families shaped modern city society. Named houses appear in local-history work. He complements Salama and Wahnon.",
+        "aboutDe": "Sephardische Kaufmannsfamilien formten die moderne Stadtgesellschaft. Namentliche Häuser sind in lokalgeschichtlichen Arbeiten genannt. Er steht neben Salama und Wahnon.",
+        "aboutEn": "Sephardic merchant families shaped modern city society. Named houses appear in local-history work. He stands beside Salama and Wahnon.",
         "source": "https://hdl.handle.net/10230/23672",
         "sourceLabel": "https://hdl.handle.net/10230/23672"
       },

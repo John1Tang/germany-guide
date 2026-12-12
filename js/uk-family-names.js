@@ -122,8 +122,8 @@
         "name": "Familie Parsons",
         "originDe": "Parsons ist die Turbinen-Ingenieursfamilie (Charles Parsons) mit starkem Northeast-Bezug.",
         "originEn": "Parsons is the turbine engineering family (Charles Parsons) with strong Northeast ties.",
-        "aboutDe": "Dampfturbinen aus der Region revolutionierten Schiffs- und Kraftwerkstechnik. Unternehmensvermögen hing an Marine- und Energieaufträgen. Parsons ergänzt Armstrong als Tech-Elite Newcastles.",
-        "aboutEn": "Steam turbines from the region revolutionised ship and power-plant tech. Firm wealth hung on naval and energy contracts. Parsons complements Armstrong as Newcastle’s tech elite.",
+        "aboutDe": "Dampfturbinen aus der Region revolutionierten Schiffs- und Kraftwerkstechnik. Unternehmensvermögen hing an Marine- und Energieaufträgen. Parsons steht neben Armstrong als Tech-Elite Newcastles.",
+        "aboutEn": "Steam turbines from the region revolutionised ship and power-plant tech. Firm wealth hung on naval and energy contracts. Parsons stands beside Armstrong as Newcastle’s tech elite.",
         "source": "https://en.wikipedia.org/wiki/Charles_Algernon_Parsons",
         "sourceLabel": "https://en.wikipedia.org/wiki/Charles_Algernon_Parsons"
       },
@@ -303,7 +303,7 @@
         "name": "Schuster",
         "originDe": "Schuster war eine deutschstämmige Kaufmanns- und Bankiersfamilie in Manchester.",
         "originEn": "Schuster was a German-origin merchant and banking family in Manchester.",
-        "aboutDe": "Handels- und Finanzgeschäfte banden sie an die Industriestadt. Familienmitglieder wirkten in Wirtschaft und öffentlichem Leben. Der Name gehört zur dokumentierten Kaufmannselite Manchesters.",
+        "aboutDe": "Handels- und Finanzgeschäfte banden sie an die Industriestadt. Familienmitglieder wirkten in Wirtschaft und öffentlichem Leben.",
         "aboutEn": "Trade and finance tied them to the industrial city. Family members acted in business and public life. The name belongs to Manchester’s documented merchant elite.",
         "source": "https://en.wikipedia.org/wiki/History_of_Manchester",
         "sourceLabel": "https://en.wikipedia.org/wiki/History_of_Manchester"
@@ -430,7 +430,7 @@
         "name": "Familie Booth",
         "originDe": "Booth war eine bedeutende Liverpooler Reederei- und Handelsfamilie.",
         "originEn": "Booth was a major Liverpool shipping and trading family.",
-        "aboutDe": "Booth Steamship Company verband die Stadt mit Südamerika. Familienkapital hing an Frachtraten und Überseelinien. Der Name gehört zur dokumentierten Reederelite des Mersey.",
+        "aboutDe": "Booth Steamship Company verband die Stadt mit Südamerika. Familienkapital hing an Frachtraten und Überseelinien.",
         "aboutEn": "Booth Steamship Company linked the city to South America. Family capital hung on freight rates and overseas lines. The name belongs to the Mersey’s documented shipowning elite.",
         "source": "https://en.wikipedia.org/wiki/Booth_Steamship_Company",
         "sourceLabel": "https://en.wikipedia.org/wiki/Booth_Steamship_Company"
@@ -620,7 +620,7 @@
         "name": "Familie Oates",
         "originDe": "Oates und verwandte Kaufmannsfamilien gehörten zur Leedser Handelselite.",
         "originEn": "Oates and related merchant families belonged to Leeds’ trading elite.",
-        "aboutDe": "Woll- und Kolonialhandel speisten städtisches Vermögen. Villen in Headingley zeigen den Status. Diese Häuser tragen das bürgerliche Machtgefüge der Stadt.",
+        "aboutDe": "Woll- und Kolonialhandel trugen städtisches Vermögen. Villen in Headingley zeigen den Status. Diese Häuser tragen das bürgerliche Machtgefüge der Stadt.",
         "aboutEn": "Wool and colonial trade fed urban wealth. Villas in Headingley show the status. These houses carry the city’s bourgeois power structure.",
         "source": "https://en.wikipedia.org/wiki/History_of_Leeds",
         "sourceLabel": "https://en.wikipedia.org/wiki/History_of_Leeds"
@@ -774,10 +774,10 @@
         "name": "Birkin",
         "originDe": "Birkin war eine Nottingham Spitzen- und Textilunternehmerfamilie.",
         "originEn": "Birkin was a Nottingham lace and textile entrepreneurial family.",
-        "aboutDe": "Spitzenindustrie machte Nottingham reich; die Birkins gehörten zu den namentlichen Unternehmerhäusern. Fabrikvermögen prägte die Stadt. Der Name ist in der Textilgeschichte Nottinghams belegt.",
-        "aboutEn": "Lace industry made Nottingham rich; the Birkins ranked among named entrepreneurial houses. Factory wealth shaped the city. The name is attested in Nottingham textile history.",
-        "source": "https://en.wikipedia.org/wiki/History_of_Nottingham",
-        "sourceLabel": "https://en.wikipedia.org/wiki/History_of_Nottingham"
+        "aboutDe": "Die Birkins bauten in Nottingham ein führendes Spitzen- und Textilunternehmen auf und prägten die Spitzenstadt. Fabrikvermögen finanzierte Stadtpatronage. Nottingham war klarer Sitz.",
+        "aboutEn": "The Birkins built a leading lace and textile firm in Nottingham and shaped the lace city. Factory wealth funded civic patronage. Nottingham was clearly the seat.",
+        "source": "https://en.wikipedia.org/wiki/Birkin_family",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Birkin_family"
       },
       {
         "name": "Forman",
@@ -937,7 +937,7 @@
         "name": "Familie Lloyds (banking roots)",
         "originDe": "Lloyds hat Wurzeln im Birminghamer Bankwesen.",
         "originEn": "Lloyds has roots in Birmingham banking.",
-        "aboutDe": "Aus lokalen Bankhäusern wuchs eine der großen britischen Banken. Kaufmannskapital der Midlands speiste das Kreditgeschäft. Der Name verbindet Birmingham mit nationaler Finanzgeschichte.",
+        "aboutDe": "Aus lokalen Bankhäusern wuchs eine der großen britischen Banken. Kaufmannskapital der Midlands trug das Kreditgeschäft. Der Name verbindet Birmingham mit nationaler Finanzgeschichte.",
         "aboutEn": "From local banks grew one of Britain’s major banks. Midlands merchant capital fed the lending business. The name links Birmingham to national financial history.",
         "source": "https://en.wikipedia.org/wiki/Lloyds_Bank",
         "sourceLabel": "https://en.wikipedia.org/wiki/Lloyds_Bank"
@@ -1245,8 +1245,8 @@
         "name": "Rothschild (London)",
         "originDe": "Rothschild verweist auf das Frankfurter Stammhaus; die Londoner Linie wurde britische Bankiersdynastie.",
         "originEn": "Rothschild refers to the Frankfurt root house; the London line became a British banking dynasty.",
-        "aboutDe": "N.M. Rothschild & Sons machte die City of London zu einem Knoten globaler Staatsfinanzierung. Die Familie finanzierte Bahnen, Kriege und Großprojekte des Empire. Ihr Name bleibt Inbegriff londoner Finanzmacht.",
-        "aboutEn": "N.M. Rothschild & Sons made the City of London a node of global sovereign finance. The family funded railways, wars and major Empire projects. Their name remains emblematic of London financial power.",
+        "aboutDe": "N. M. Rothschild & Sons machte die City of London zu einem Knoten globaler Staatsfinanzierung. Die Familie finanzierte Bahnen, Kriege und Großprojekte des Empire. Ihr Name bleibt Inbegriff londoner Finanzmacht.",
+        "aboutEn": "N. M. Rothschild & Sons made the City of London a node of global sovereign finance. The family funded railways, wars and major Empire projects. Their name remains emblematic of London financial power.",
         "source": "https://en.wikipedia.org/wiki/N_M_Rothschild_%26_Sons",
         "sourceLabel": "https://en.wikipedia.org/wiki/N_M_Rothschild_%26_Sons"
       },
@@ -1571,8 +1571,8 @@
         "name": "Wills",
         "originDe": "Wills ist die Bristol Tabakdynastie hinter den Wurzeln von Imperial Tobacco.",
         "originEn": "Wills is the Bristol tobacco dynasty behind the roots of Imperial Tobacco.",
-        "aboutDe": "W.D. & H.O. Wills machte Bristol zu einem Zentrum der Tabakindustrie. Familienvermögen floss in die Universität Bristol und in Stadtmäzenatentum. Die Wills gehören zu den mächtigsten Unternehmerhäusern der Stadt.",
-        "aboutEn": "W.D. & H.O. Wills made Bristol a tobacco-industry centre. Family wealth flowed into the University of Bristol and civic patronage. The Wills rank among the city’s most powerful business houses.",
+        "aboutDe": "W. D. & H. O. Wills machte Bristol zu einem Zentrum der Tabakindustrie. Familienvermögen floss in die Universität Bristol und in Stadtmäzenatentum. Die Wills gehören zu den mächtigsten Unternehmerhäusern der Stadt.",
+        "aboutEn": "W. D. & H. O. Wills made Bristol a tobacco-industry centre. Family wealth flowed into the University of Bristol and civic patronage. The Wills rank among the city’s most powerful business houses.",
         "source": "https://en.wikipedia.org/wiki/W._D._%26_H._O._Wills",
         "sourceLabel": "https://en.wikipedia.org/wiki/W._D._%26_H._O._Wills"
       },
@@ -1580,8 +1580,8 @@
         "name": "Fry",
         "originDe": "Fry ist die Quäker-Schokoladendynastie aus Bristol.",
         "originEn": "Fry is the Quaker chocolate dynasty from Bristol.",
-        "aboutDe": "J.S. Fry & Sons zählt zu den frühesten Schokoladenindustrien Britains. Familienkapital und Reformethik prägten die Stadt. Fry steht für westenglisches Markenvermögen der Schokoladenindustrie.",
-        "aboutEn": "J.S. Fry & Sons ranks among Britain’s earliest chocolate industries. Family capital and reform ethics shaped the city. Fry stands for West Country chocolate-industry brand wealth.",
+        "aboutDe": "J. S. Fry & Sons zählt zu den frühesten Schokoladenindustrien Britains. Familienkapital und Reformethik prägten die Stadt. Fry steht für westenglisches Markenvermögen der Schokoladenindustrie.",
+        "aboutEn": "J. S. Fry & Sons ranks among Britain’s earliest chocolate industries. Family capital and reform ethics shaped the city. Fry stands for West Country chocolate-industry brand wealth.",
         "source": "https://en.wikipedia.org/wiki/J._S._Fry_%26_Sons",
         "sourceLabel": "https://en.wikipedia.org/wiki/J._S._Fry_%26_Sons"
       },
@@ -1933,10 +1933,10 @@
         "name": "Glassford",
         "originDe": "Glassford war eine der führenden Tobacco-Lord-Familien Glasgows im 18. Jahrhundert.",
         "originEn": "Glassford was one of Glasgow’s leading Tobacco Lord families in the eighteenth century.",
-        "aboutDe": "John Glassford of Dougalston baute ein großes Tabakhandelsvermögen auf. Stadthäuser und Landgüter zeigten den Reichtum der Clyde-Kaufleute. Der Name ist in der Glasgow Story und in Archiven belegt.",
-        "aboutEn": "John Glassford of Dougalston built a large tobacco-trading fortune. Townhouses and estates showed Clyde merchant wealth. The name is attested in The Glasgow Story and in archives.",
-        "source": "https://www.theglasgowstory.com/story/?id=TGSBH02",
-        "sourceLabel": "https://www.theglasgowstory.com/story/?id=TGSBH02"
+        "aboutDe": "John Glassford gehörte zu Glasgows Tobacco Lords des 18. Jahrhunderts; Tabakhandel mit Virginia schuf enormes Vermögen. Glasgows West India und Tobacco-Elite prägte die Stadt. Der Name steht für diese Kaufmannsmacht.",
+        "aboutEn": "John Glassford ranked among Glasgow’s eighteenth-century Tobacco Lords; tobacco trade with Virginia created huge wealth. Glasgow’s West India and tobacco elite shaped the city. The name stands for that merchant power.",
+        "source": "https://en.wikipedia.org/wiki/John_Glassford",
+        "sourceLabel": "https://en.wikipedia.org/wiki/John_Glassford"
       }
     ],
     "vocab": [
