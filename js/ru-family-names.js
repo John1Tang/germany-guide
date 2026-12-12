@@ -3585,7 +3585,7 @@
         "name": "Красные · Krasny",
         "originDe": "Sergei Chotschekowitsch Krasny (1919–2006); Vorsitzender des Kysyler Gorispolkoms 1959–1974 (14 Jahre); Ehrenbürger von Kysyl (2000).",
         "originEn": "Sergei Khochekovich Krasny (1919–2006); chairman of the Kyzyl city executive committee 1959–1974 (14 years); honorary citizen of Kyzyl (2000).",
-        "aboutDe": "Sergei Chotschekowitsch Krasny, geboren 1919 in Maly Aschyk im Kaa-Chem-Koschuun, leitete den Kysyler Gorispolkom von 1959 bis 1974 – länger als jeder andere Stadtoberhaupt der Stadt. Unter seiner Amtszeit wurde Ende 1963 die Jenissei-Brücke in Betrieb genommen, und das heutige Zentrum mit den Anlagen für das Regierungsgebäude, das Musikdrama-Theater und den Arat-Platz nahm Gestalt an. 1964 ließ er die Jenissei-Uferpromenade und den Obelisken „Zentrum Asiens“ nach dem Entwurf des Künstlers Wassili Djomin neu gestalten; außerdem holte er nach Besuchen in 13 sibirischen Städten Erfahrungen für die Begrünung und das Stadtbild von Kysyl. 2000 wurde er Ehrenbürger von Kysyl.",
+        "aboutDe": "Sergei Chotschekowitsch Krasny, geboren 1919 in Maly Aschyk im Kaa-Chem-Koschuun, leitete den Kysyler Gorispolkom von 1959 bis 1974 – länger als jedes andere Stadtoberhaupt der Stadt. Unter seiner Amtszeit wurde Ende 1963 die Jenissei-Brücke in Betrieb genommen, und das heutige Zentrum mit den Anlagen für das Regierungsgebäude, das Musikdrama-Theater und den Arat-Platz nahm Gestalt an. 1964 ließ er die Jenissei-Uferpromenade und den Obelisken „Zentrum Asiens“ nach dem Entwurf des Künstlers Wassili Djomin neu gestalten; außerdem holte er nach Besuchen in 13 sibirischen Städten Erfahrungen für die Begrünung und das Stadtbild von Kysyl. 2000 wurde er Ehrenbürger von Kysyl.",
         "aboutEn": "Sergei Khochekovich Krasny, born in 1919 at Maly Azhyk in Kaa-Khem kozhuun, headed the Kyzyl city executive committee from 1959 to 1974 — longer than any other head of the city. During his tenure the Yenisei bridge opened at the end of 1963, and today’s city centre took shape with the sites of the government building, the music-drama theatre and Arat Square. In 1964 he had the Yenisei embankment and the “Centre of Asia” obelisk redesigned to a sketch by the artist Vasily Demin; after visiting 13 Siberian cities he also drew on that experience for Kyzyl’s greening and townscape. In 2000 he was named an honorary citizen of Kyzyl.",
         "source": "https://gosarhivrt.ru/?p=14948",
         "sourceLabel": "Национальный архив Республики Тыва — Сергей Хочекович Красный (по материалам книги «Почётные граждане города Кызыла»)"
@@ -7352,6 +7352,15 @@
         "aboutEn": "Alexander Sergeevich Savalsky, born in Ordzhonikidze (North Ossetia), a graduate of the Gorky Civil Engineering Institute, worked about 35 years in the Nenets Autonomous Okrug and from 1981 was general director of Naryan-Marstroy after four years as chief engineer. At that time Naryan-Mar was about 90 percent wooden; Savalsky organised the shift to panel and brick housing, and Naryan-Marstroy built about two-thirds of the city’s existing residential, production and social buildings. In 1995 he was named an honorary citizen of Naryan-Mar for housing construction and cultural and economic facilities.",
         "source": "https://adm-nmar.ru/news/detail/15829/",
         "sourceLabel": "Администрация Нарьян-Мара — Почетный гражданин… Александр Савальский (11.01.2025)"
+      },
+      {
+        "name": "Сенокосовы · Senokosov",
+        "originDe": "Grigori Stepanowitsch Senokossow (1927–2018); Direktor der Narjan-Marer Kraftstation 1962–2009; Verdienter Energetiker der RF; Ehrenbürger von Narjan-Mar (1995).",
+        "originEn": "Grigory Stepanovich Senokosov (1927–2018); director of the Naryan-Mar power station 1962–2009; Honoured Power Engineer of the Russian Federation; honorary citizen of Naryan-Mar (1995).",
+        "aboutDe": "Grigori Stepanowitsch Senokossow, Sibirier mit höherer technischer Ausbildung, kam nach dem Krieg nach Narjan-Mar und gehörte zu den Gründern der städtischen Kraftstation; von 1962 bis 2009, 47 Jahre lang, war er ihr Direktor. Unter seiner Leitung wurde die Station 1965 auf 3220 kW ausgebaut, später kamen weitere Dieselaggregate und ab den 1970er Jahren Gasturbinen hinzu; 1971 trieb er die Kabelverlegung zur Fernsehstation „Orbita“ in Telwiska voran, die das Fernsehen für die Stadt und den Kreis ermöglichte. 1995 wurde er Ehrenbürger von Narjan-Mar; ausgezeichnet wurde er unter anderem mit dem Orden der Ehre, und sein Enkel Jewgeni führt das Unternehmen weiter.",
+        "aboutEn": "Grigory Stepanovich Senokosov, a Siberian with a higher technical education, came to Naryan-Mar after the war and was among those who founded the city power station; from 1962 to 2009, for 47 years, he was its director. Under his leadership the station was expanded to 3,220 kW by 1965, later gaining more diesels and from the 1970s gas turbines; in 1971 he drove the cable laying to the “Orbita” television station at Telviska that brought television to the city and the okrug. In 1995 he was named an honorary citizen of Naryan-Mar; he was awarded, among other honours, the Order of Honour, and his grandson Evgeny still runs the enterprise.",
+        "source": "http://nvinder.ru/article/vypusk-no-87-20718-ot-16-avgusta-2018-g/33196-vernoe-serdce-grigoriya-senokosova",
+        "sourceLabel": "Няръяна вындер — Верное сердце Григория Сенокосова (16.08.2018); история ГУП НАО «Нарьян-Марская электростанция» (https://nm-energy.ru/o-predpriyatii/istoriya-predpriyatiya/)"
       }
     ],
     "vocab": [
@@ -7372,8 +7381,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "yakutsk": {
     "leadDe": "Für Yakutsk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
