@@ -892,6 +892,16 @@
         "source": "https://ru.wikipedia.org/wiki/%D0%A5%D0%BE%D0%B4%D1%8F%D0%BA%D0%BE%D0%B2,_%D0%AF%D0%BA%D0%BE%D0%B2_%D0%9E%D1%81%D0%B8%D0%BF%D0%BE%D0%B2%D0%B8%D1%87",
         "sourceLabel": "Wikipedia — Ya. O. Khodyakov"
       }
+    ,
+      {
+        "name": "Прохаско · Prokhasko",
+        "originDe": "Franz, Karl und Slawa Prochasko; Böhmen/Tschechien; Wladikawkaser Brauerei 1876.",
+        "originEn": "Franz, Karl and Slava Prokhasko; Bohemia/Czechia; Vladikavkaz brewery 1876.",
+        "aboutDe": "Die Brüder Franz, Karl und Slawa Prochasko aus Böhmen errichteten 1876 an der Michailowskaja in Wladikawkas eine Brauerei auf lokalem Gerste und Hopfen und brauten u. a. Bayerisches, Pilsener und ossetisches Bier. Mit Mozdoker Gerste öffnete Karl ein zweites Werk in Mosdok; Franz baute später eine dritte Brauerei in Georgijewsk—die Prochasko-Biere galten als die gefragtesten der Stadt.",
+        "aboutEn": "Brothers Franz, Karl and Slava Prokhasko from Bohemia built in 1876 on Mikhailovskaya in Vladikavkaz a brewery on local barley and hops, brewing Bavarian, Pilsen and Ossetian beers among others. With Mozdok barley Karl opened a second plant in Mozdok; Franz later built a third brewery in Georgievsk—Prokhasko beers were counted the city’s most sought-after.",
+        "source": "https://osetia.kvaisa.ru/1-rubriki/10-istoriya-i-sovremennost/pervye-promyshlennye-predpriyatiya-vladikavkaza/",
+        "sourceLabel": "Osetia Kvaysa — first Vladikavkaz industries (Prokhasko)"
+      }
     ],
     "vocab": [
       {
@@ -911,8 +921,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
-    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
+    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "magas": {
     "leadDe": "Für Magas gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -3164,6 +3174,16 @@
         "source": "https://ru.wikipedia.org/wiki/%D0%93%D0%BE%D0%BB%D0%B4%D0%BE%D0%B1%D0%B8%D0%BD,_%D0%98%D0%B2%D0%B0%D0%BD_%D0%A4%D0%BB%D0%B5%D0%B3%D0%BE%D0%BD%D1%82%D0%BE%D0%B2%D0%B8%D1%87",
         "sourceLabel": "Wikipedia — I. F. Goldobin"
       }
+    ,
+      {
+        "name": "Кобылкины · Kobylkin",
+        "originDe": "Alexander Kusmitsch Kobylkin; Kaufmann 1. Gilde; Glas- und Weinbrennerei auf der Batarejka.",
+        "originEn": "Alexander Kuzmich Kobylkin; 1st-guild merchant; glass and distilling on Batareyka.",
+        "aboutDe": "Alexander Kusmitsch Kobylkin (geb. 1859), aus nerchinschen Kleinbürgern und einst Meister bei Goldobin, wurde Werchneudinsker Kaufmann 1. Gilde und eröffnete um 1900 auf der Batarejka die Glashütte sowie Weinbrennerei und Brauerei—die Stadtgeschichtsschreibung datiert hier den Beginn der städtischen Industrie. 1906 kam eine eigene Druckerei hinzu; er stellte Glasbläser aus Sibirien ein und baute Werkswohnungen.",
+        "aboutEn": "Alexander Kuzmich Kobylkin (b. 1859), from Nerchinsk meshchane and once a master under Goldobin, became a Verkhneudinsk 1st-guild merchant and around 1900 opened on Batareyka the glassworks plus a distillery and brewery—city historians date the birth of urban industry from this. In 1906 he added his own printing house; he recruited glassblowers from across Siberia and built workers’ housing.",
+        "source": "https://www.uumuseum.ru/journey_to_vu/detail.php?ID=861",
+        "sourceLabel": "Ulan-Ude City History Museum — Kobylkin industry"
+      }
     ],
     "vocab": [
       {
@@ -3183,8 +3203,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
-    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
+    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "kyzyl": {
     "leadDe": "Für Kyzyl gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -3581,6 +3601,16 @@
         "source": "https://nasledieamur.ru/objects/64-2---magazin-td--i-ja--churin-i-ko-",
         "sourceLabel": "ЦСН Амурской области — магазин Чурина"
       }
+    ,
+      {
+        "name": "Косицыны · Kositsyn",
+        "originDe": "Brüder Kossizyn; Mukomolnoe Towarischtschestwo; Dampfmühle in Blagoweschtschensk 1908.",
+        "originEn": "Kositsyn brothers; flour-milling partnership; steam mill in Blagoveshchensk 1908.",
+        "aboutDe": "Am 13. Februar (31. Januar a. St.) 1908 wurde in Blagoweschtschensk das „Mukomolnoe Towarischtschestwo der Brüder Kossizyn“ mit einer Mühle gegründet, die 1700 Pud Getreide täglich mahlte. Die städtische Partnerschaft verankerte eine namentliche Industriellenfamilie in der Amur-Hauptstadt neben dem älteren Handelshaus Tschurin.",
+        "aboutEn": "On 13 February (31 January O.S.) 1908 the “Flour-milling Partnership of the Kositsyn Brothers” was founded in Blagoveshchensk with a mill grinding 1,700 pud of grain a day. The city partnership anchored a named industrial family in the Amur capital alongside the older Churin trading house.",
+        "source": "http://www.amurarhiv.ru/events/significant-dates/13-02-31-01-1908-g-v-blagoveshchenske-osnovano-mukomolnoe-tovarishchestvo-bratev-kositsinykh-s-melni/",
+        "sourceLabel": "Amur Oblast State Archive — Kositsyn milling partnership 1908"
+      }
     ],
     "vocab": [
       {
@@ -3600,8 +3630,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
+    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "birobidzhan": {
     "leadDe": "Für Birobidzhan gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -5936,6 +5966,16 @@
         "source": "https://ru.wikipedia.org/wiki/%D0%A2%D0%BE%D0%B2%D0%B0%D1%80%D0%B8%D1%89%D0%B5%D1%81%D1%82%D0%B2%D0%BE_%D0%93._%D0%9D._%D0%A5%D1%80%D0%B8%D1%81%D1%82%D0%BE%D1%84%D0%BE%D1%80%D0%BE%D0%B2%D0%B0_%D0%B8_%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F",
         "sourceLabel": "Wikipedia — Partnership of G. N. Khristoforov"
       }
+    ,
+      {
+        "name": "Абрикосовы · Abrikosov",
+        "originDe": "Towarischtschestwo A. I. Abrikosow; Moskauer Konditorei; Obstfabrik in Simferopol.",
+        "originEn": "Partnership of A. I. Abrikosov; Moscow confectionery; fruit factory in Simferopol.",
+        "aboutDe": "Das Towarischtschestwo A. I. Abrikosow betrieb in Simferopol eine Obst- und Konfitürenfabrik mit etwa 146 000 Rubel Jahresumsatz—glasierte Früchte, Marmeladen, Kompotte, Tomaten und Sirup. Sie zählte zu den größten Industriebetrieben der Stadt in den 1890er Jahren neben Dampfmühlen und Tabakfabriken und verband die Moskauer Konditoreidynastie mit einer konkreten Simferopoler Produktionsstätte.",
+        "aboutEn": "The Partnership of A. I. Abrikosov ran in Simferopol a fruit and preserves factory with about 146,000 rubles yearly turnover—glazed fruit, jams, compotes, tomato and syrup. It ranked among the city’s largest industrial plants in the 1890s beside steam mills and tobacco factories and tied the Moscow confectionery dynasty to a concrete Simferopol works.",
+        "source": "https://journal.tversu.ru/index.php/history/article/view/1312",
+        "sourceLabel": "Martsinovsky — Simferopol factory industry (Abrikosov fruit works)"
+      }
     ],
     "vocab": [
       {
@@ -5955,8 +5995,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
-    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
+    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "magadan": {
     "leadDe": "Für Magadan gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -12477,6 +12517,16 @@
         "source": "https://i-ola-museum.ru/clauses/issledovaniya/publikatsii-i-stati/dinastiya-korepovykh/",
         "sourceLabel": "Yoshkar-Ola city museum — Korepov dynasty"
       }
+    ,
+      {
+        "name": "Булыгины · Bulygin",
+        "originDe": "Wassili Fjodorowitsch Bulygin; Kaufmann 1. Gilde Kasan; Nikolajewski-Brennerei in Zarewokokschajsk.",
+        "originEn": "Vasily Fyodorovich Bulygin; Kazan 1st-guild merchant; Nikolaevsky distillery in Tsarevokokshaysk.",
+        "aboutDe": "Wassili Fjodorowitsch Bulygin (1848–?), Erb-Ehrenbürger und Kasanscher Kaufmann 1. Gilde, führte mit Vater Fjodor ab 1885 das Handelshaus „Bulygin und Sohn“ und fünf steinerne Weinbrennereien. Die Nikolajewski-Brennerei Nr. 13 am rechten Ufer der Malaja Kokschaga in Zarewokokschajsk (heutiges Joschkar-Ola) beschäftigte 1914 63 Arbeiter, zwei Dampfmaschinen (32 PS) und erzeugte etwa 2,5 Mio. Grad Rohspiritus—das einzige große Industrieunternehmen der Stadt.",
+        "aboutEn": "Vasily Fyodorovich Bulygin (1848–?), hereditary honorary citizen and Kazan 1st-guild merchant, ran from 1885 with father Fyodor the trading house “Bulygin and Son” and five stone distilleries. Nikolaevsky distillery No. 13 on the right bank of the Malaya Kokshaga in Tsarevokokshaysk (today’s Yoshkar-Ola) employed 63 workers in 1914, two steam engines (32 hp) and produced about 2.5 million degrees of raw spirit—the town’s only large industrial plant.",
+        "source": "https://i-ola-museum.ru/clauses/vystavki-i-ekspozitsii/virtualnye-vystavki/k-170-letiyu-so-dnya-rozhdeniya-kuptsa-vf-bulygina/",
+        "sourceLabel": "Yoshkar-Ola City History Museum — V. F. Bulygin"
+      }
     ],
     "vocab": [
       {
@@ -12496,8 +12546,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
+    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "kirov": {
     "leadDe": "Für Kirov gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -12621,10 +12671,20 @@
         "name": "Сунцовы · Suntsov",
         "originDe": "Wassili Stepanowitsch Sunzow; Kaufmann 2. Gilde; Seifen-/Leim-/Kerzenwerke in Wjatka.",
         "originEn": "Vasily Stepanovich Suntsov; 2nd-guild merchant; soap/glue/candle works in Vyatka.",
-        "aboutDe": "Wassili Stepanowitsch Sunzow (1831–um 1885), Kaufmann 2. Gilde und 1867 Stadthaupt von Wjatka, gründete 1871 mit Bruder Alexander den Handelshaus „Brüder W. und A. Sunzow in Wjatka“ sowie Seifen-, Leim- und Kerzenfabriken in der Stadt. Seife, Leim, Farben und technische Öle der Sunzows wurden auf gesamtrussischen und Weltausstellungen gezeigt, darunter Chicago 1893; Söhne führten das Haus weiter.",
+        "aboutDe": "Wassili Stepanowitsch Sunzow (1831–um 1885), Kaufmann 2. Gilde und 1867 Stadthaupt von Wjatka, gründete 1871 mit Bruder Alexander das Handelshaus „Brüder W. und A. Sunzow in Wjatka“ sowie Seifen-, Leim- und Kerzenfabriken in der Stadt. Seife, Leim, Farben und technische Öle der Sunzows wurden auf gesamtrussischen und Weltausstellungen gezeigt, darunter Chicago 1893; Söhne führten das Haus weiter.",
         "aboutEn": "Vasily Stepanovich Suntsov (1831–c. 1885), 2nd-guild merchant and in 1867 city head of Vyatka, founded in 1871 with brother Alexander the trading house “Brothers V. and A. Suntsov in Vyatka” and soap, glue and candle factories in the city. Suntsov soap, glue, paints and technical oils were shown at all-Russian and world exhibitions, including Chicago 1893; sons continued the house.",
         "source": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83%D0%BD%D1%86%D0%BE%D0%B2,_%D0%92%D0%B0%D1%81%D0%B8%D0%BB%D0%B8%D0%B9_%D0%A1%D1%82%D0%B5%D0%BF%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%87",
         "sourceLabel": "Wikipedia — V. S. Suntsov"
+      }
+    ,
+      {
+        "name": "Лаптевы · Laptev",
+        "originDe": "Iwan Ignatjewitsch Laptew; Kaufmann 1. Gilde; Kolederfabrik an der Wjatka.",
+        "originEn": "Ivan Ignatievich Laptev; 1st-guild merchant; leather works on the Vyatka.",
+        "aboutDe": "Iwan Ignatjewitsch Laptew, Kaufmann 1. Gilde, führte mit der Familie das Handelshaus „Ignati Laptew mit Söhnen in Wjatka“ (Vollpartnerschaft 1891, Kapital 120 000 Rubel) und die Kolederfabrik am Wjatka-Ufer in der Stadt. Um 1908 erzeugte das Werk Juft für 433 000 Rubel und insgesamt Waren für 501 399 Rubel mit 180-PS-Dampfmaschine und 115 Arbeitern—eines der größten Lederunternehmen der Gouvernementsstadt.",
+        "aboutEn": "Ivan Ignatievich Laptev, a 1st-guild merchant, ran with the family the trading house “Ignaty Laptev with Sons in Vyatka” (general partnership 1891, capital 120,000 rubles) and the leather works on the Vyatka riverbank in the city. Around 1908 the plant made yuft for 433,000 rubles and goods overall for 501,399 rubles with a 180 hp steam engine and 115 workers—one of the largest leather firms in the gubernia capital.",
+        "source": "https://rodnaya-vyatka.ru/blog/3521/121062",
+        "sourceLabel": "Rodnaya Vyatka — Vyatka factories 1908 (Laptev leather)"
       }
     ],
     "vocab": [
@@ -12645,8 +12705,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
-    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
+    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "izhevsk": {
     "leadDe": "Für Izhevsk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -13606,6 +13666,16 @@
         "source": "https://www.yuga.ru/articles/society/8230.html",
         "sourceLabel": "Yuga.ru — Maykop brewery history (Tovaro 1882)"
       }
+    ,
+      {
+        "name": "Чибичевы · Chibichev",
+        "originDe": "Serafim Nikititsch Tschibitschew; Nachitschewaner Kleinbürger; Brauerei „Sewernyj Kawkas“.",
+        "originEn": "Serafim Nikitich Chibichev; Nakhichevan meshchanin; “Severny Kavkaz” brewery.",
+        "aboutDe": "Serafim Nikititsch Tschibitschew gründete 1891/92 mit dem armenischen Adligen Artaschess Chorasanow in Maikop die Brauerei „Sewernyj Kawkas“ (Ecke Klubnaja/Bulwarnaja); 1897 Umsatz 21 600 Rubel, 1903 etwa 19 700 Wedro Bier. Nach Chorasanows Ausscheiden blieb Tschibitschew alleiniger Inhaber, Duma-Mitglied und laut Eugen Schwarz unter den reichsten Bürgern; der Ziegel-Sudhauskomplex ab 1910 steht bis heute.",
+        "aboutEn": "Serafim Nikitich Chibichev co-founded with Armenian noble Artashes Khorasanov in 1891/92 in Maykop the brewery “Severny Kavkaz” (Klubnaya/Bulvarnaya corner); 1897 output worth 21,600 rubles, by 1903 about 19,700 vedro of beer. After Khorasanov left, Chibichev remained sole owner, a city-duma member and, per Yevgeny Schwartz, among the town’s richest; the brick brewhouse complex from 1910 still stands.",
+        "source": "https://nashasreda.ru/armyanskie-mesta-majkopa-pivovarennyj-zavod-xarasanova-i-chibicheva/",
+        "sourceLabel": "Nasha Sreda — Khorasanov & Chibichev brewery"
+      }
     ],
     "vocab": [
       {
@@ -13625,8 +13695,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
-    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
+    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   }
 };
 })();
