@@ -1010,6 +1010,15 @@
         "aboutEn": "Victoriano López-Dóriga Sañudo (1854–1938) served in the Spanish navy, briefly headed the naval command at Santander and in 1902 moved into business. He was president of the Compañía Vasco-Cantábrica de Navegación, of the Santander shipowners’ association and of the Spanish shipowners’ federation. In 1927 he was among the founders of the Real Club Marítimo de Santander.",
         "source": "https://es.wikipedia.org/wiki/Victoriano_L%C3%B3pez-D%C3%B3riga",
         "sourceLabel": "es.wikipedia.org/wiki/Victoriano_López-Dóriga"
+      },
+      {
+        "name": "Roiz de la Parra",
+        "originDe": "Jerónimo Roiz de la Parra war Reeder, Bankier und Mitgründer des Banco Santander.",
+        "originEn": "Jerónimo Roiz de la Parra was a shipowner, banker and co-founder of Banco Santander.",
+        "aboutDe": "Jerónimo Roiz de la Parra (1805–1880) ließ sich nach Aufenthalten in Mexiko und Kuba in Santander nieder und heiratete dort 1839; sein Geschäfts- und Wohnhaus stand in der Calle del Muelle 9, dem heutigen Paseo de Pereda. Er war Reeder und gründete 1849 ein eigenes Bankhaus; am 25. Januar 1856 berief er in seinem Haus die Versammlung ein, aus der der Banco de Santander hervorging, dessen Präsident er 1869 wurde. Er war 1856 erster Bürgermeister von Santander, 1844 Mitgründer und erster Direktor der Sparkasse von Santander und starb 1880 in Santander.",
+        "aboutEn": "Jerónimo Roiz de la Parra (1805–1880) settled in Santander after stays in Mexico and Cuba and married there in 1839; his business and residence stood at Calle del Muelle 9, today’s Paseo de Pereda. He was a shipowner and founded his own banking house in 1849; on 25 January 1856 he convened in his house the meeting that created the Banco de Santander, of which he became president in 1869. He was first mayor of Santander in 1856, co-founder and first director of the Santander savings bank in 1844, and died in Santander in 1880.",
+        "source": "https://es.wikipedia.org/wiki/Jer%C3%B3nimo_Roiz_de_la_Parra",
+        "sourceLabel": "es.wikipedia.org/wiki/Jerónimo_Roiz_de_la_Parra"
       }
     ],
     "vocab": [
@@ -2361,12 +2370,21 @@
       },
       {
         "name": "Huarte",
-        "originDe": "Félix Huarte Goñi gründete in Pamplona die Bauunternehmung Huarte.",
-        "originEn": "Félix Huarte Goñi founded the Huarte construction firm in Pamplona.",
-        "aboutDe": "Félix Huarte Goñi (1896–1971), in Pamplona geboren und gestorben, gründete 1927 mit Emilio Malumbres die Sociedad Huarte y Malumbres, später Huarte y Cía. Die Firma baute unter anderem Teile der Ciudad Universitaria und der Nuevos Ministerios in Madrid sowie große Stadien. Sein Sohn Jesús Huarte Beaumont leitete die Baufirma von 1971 bis 1985.",
-        "aboutEn": "Félix Huarte Goñi (1896–1971), born and died in Pamplona, founded Sociedad Huarte y Malumbres with Emilio Malumbres in 1927, later Huarte y Cía. The firm built parts of Madrid’s Ciudad Universitaria and Nuevos Ministerios as well as major stadiums. His son Jesús Huarte Beaumont ran the construction company from 1971 to 1985.",
+        "originDe": "Félix Huarte Goñi war Bauunternehmer in Pamplona und Stadtrat der Stadt.",
+        "originEn": "Félix Huarte Goñi was a construction entrepreneur in Pamplona and a city councillor there.",
+        "aboutDe": "Félix Huarte Goñi (1896–1971), in Pamplona geboren und gestorben, gründete 1927 mit Emilio Malumbres die Sociedad Huarte y Malumbres, später Huarte y Cía., und war bis zu seinem Tod Präsident der Grupo Huarte mit mehr als dreißig Unternehmen. In Pamplona führte seine Firma Bauten wie die Kirche und das Kloster der Kapuziner und die Kirche San Francisco Javier aus, und er ließ sich dort von Víctor Eusa sein Wohnhaus Villa Adriana entwerfen. Huarte war Stadtrat von Pamplona, von 1964 bis 1971 Vizepräsident der Diputación Foral de Navarra und Präsident der Caja de Ahorros de Navarra; 1964 stieß er das Programm zur Industrieförderung Navarras an.",
+        "aboutEn": "Félix Huarte Goñi (1896–1971), born and died in Pamplona, founded Sociedad Huarte y Malumbres with Emilio Malumbres in 1927, later Huarte y Cía., and until his death was president of the Grupo Huarte of more than thirty companies. In Pamplona his firm carried out works such as the church and convent of the Capuchins and the church of San Francisco Javier, and he had his own house, Villa Adriana, designed there by Víctor Eusa. Huarte was a councillor of Pamplona city council, vice-president of the Diputación Foral de Navarra from 1964 to 1971 and president of the Caja de Ahorros de Navarra; in 1964 he drove Navarre’s industrial promotion programme.",
         "source": "https://es.wikipedia.org/wiki/F%C3%A9lix_Huarte_Go%C3%B1i",
         "sourceLabel": "es.wikipedia.org/wiki/Félix_Huarte_Goñi"
+      },
+      {
+        "name": "Carriquiri",
+        "originDe": "Nazario Carriquiri war Kaufmann, Bankier und Stadtrat in Pamplona.",
+        "originEn": "Nazario Carriquiri was a merchant, banker and city councillor in Pamplona.",
+        "aboutDe": "Nazario Carriquiri Ibarnegaray (1805–1884) wurde in Pamplona geboren; sein Vater Pedro handelte mit Wechseln, und 1830 gründeten Vater und Sohn eine Handelsgesellschaft, die später auch als Heereslieferant tätig war. 1834 begann seine politische Laufbahn im Rathaus von Pamplona, und 1836 wurde er Lieferant der isabellinischen Armee. Zu seinen Finanzgeschäften gehörte der Bau des Palacio de los Baleztena in Pamplona; zwischen 1843 und 1879 wurde er elfmal zum Abgeordneten für Navarra gewählt.",
+        "aboutEn": "Nazario Carriquiri Ibarnegaray (1805–1884) was born in Pamplona; his father Pedro dealt in bills of exchange, and in 1830 father and son formed a trading company that later also acted as a military supplier. In 1834 he began his political career on Pamplona city council, and in 1836 he became a supplier to the Isabeline army. His financial dealings included the construction of the Palacio de los Baleztena in Pamplona, and between 1843 and 1879 he was elected deputy for Navarre eleven times.",
+        "source": "https://es.wikipedia.org/wiki/Nazario_Carriquiri",
+        "sourceLabel": "es.wikipedia.org/wiki/Nazario_Carriquiri"
       }
     ],
     "vocab": [
@@ -2695,6 +2713,15 @@
         "aboutEn": "Luciano Francisco Ramón Murrieta (1822–1911), born in Arequipa, settled in Logroño after exile with Espartero and learned winemaking in the Duke of Victory’s cellars. After Espartero’s death he bought the Ygay estate near Logroño and built Bodegas Marqués de Murrieta there. In 1907 Logroño’s city council named him adoptive and favourite son of the city.",
         "source": "https://es.wikipedia.org/wiki/Luciano_Murrieta",
         "sourceLabel": "es.wikipedia.org/wiki/Luciano_Murrieta"
+      },
+      {
+        "name": "Bretón Martínez",
+        "originDe": "Andrés Isidro Bretón Martínez baute sich in Logroño die Casa del Inglés als Wohnsitz.",
+        "originEn": "Andrés Isidro Bretón Martínez built the Casa del Inglés in Logroño as his residence.",
+        "aboutDe": "Andrés Isidro Bretón Martínez (1822–1868), geboren in Treguajantes in La Rioja, erbte 1856 das Londoner Handelshaus seines Onkels Sebastián González Martínez, das Wein aus Jerez und Porto einführte, und wurde einer der reichsten Spanier in England. In den 1860er Jahren verlagerte er sein Kapital nach Spanien, kaufte Grundstücke am Rand von Logroño und ließ dort von 1864 bis 1867 nach Plänen von Martín Antonio de Jaúregui seinen Wohnsitz errichten, die sogenannte Casa del Inglés. Das Haus wurde im Oktober 1867 eingeweiht; am 18. Oktober 1868 starb er in diesem Palais, das heute Sitz der Regierung von La Rioja ist.",
+        "aboutEn": "Andrés Isidro Bretón Martínez (1822–1868), born in Treguajantes in La Rioja, inherited in 1856 the London trading house of his uncle Sebastián González Martínez, which imported Jerez and port wines, and became one of the richest Spaniards in England. In the 1860s he moved his capital to Spain, bought land on the edge of Logroño and had his residence, the so-called Casa del Inglés, built there between 1864 and 1867 to designs by Martín Antonio de Jaúregui. The house was inaugurated in October 1867, and he died in that mansion on 18 October 1868; it is now the seat of the Government of La Rioja.",
+        "source": "https://es.wikipedia.org/wiki/Andr%C3%A9s_Isidro_Bret%C3%B3n_Mart%C3%ADnez",
+        "sourceLabel": "es.wikipedia.org/wiki/Andrés_Isidro_Bretón_Martínez"
       }
     ],
     "vocab": [
@@ -3145,12 +3172,12 @@
       },
       {
         "name": "Benarroch",
-        "originDe": "Yamín und Isaac Benarroch ließen in Melilla markante Wohnhäuser errichten; eines beherbergt die Synagoge Or Zaruah.",
-        "originEn": "Yamín and Isaac Benarroch had landmark houses built in Melilla; one holds the Or Zaruah synagogue.",
-        "aboutDe": "Die Casa de Isaac Benarroch entstand 1910 nach Plänen von Eusebio Redondo an der Avenida. Zwischen 1925 und 1927 ließ Yamín Benarroch nach Entwurf von Enrique Nieto die Casa de Yamín Benarroch in der Calle López Moreno bauen; im Obergeschoss liegt die Synagoge Or Zaruah, darunter die Familienwohnung.",
-        "aboutEn": "Casa de Isaac Benarroch was built in 1910 to designs by Eusebio Redondo on La Avenida. Between 1925 and 1927 Yamín Benarroch had Casa de Yamín Benarroch built on Calle López Moreno to designs by Enrique Nieto; the upper floor holds the Or Zaruah synagogue, with the family flat below.",
-        "source": "https://es.wikipedia.org/wiki/Casa_de_Yam%C3%ADn_Benarroch",
-        "sourceLabel": "es.wikipedia.org/wiki/Casa_de_Yamín_Benarroch"
+        "originDe": "Die Benarroch waren sephardische Kaufleute in Melilla; Yamín war Präsident der Israelitischen Gemeinde.",
+        "originEn": "The Benarroch were Sephardic merchants in Melilla; Yamín was president of the Israelite Community.",
+        "aboutDe": "Die Familie Benarroch hatte Handelsinteressen in Tetuán, Melilla und Tanger, und der Kaufmann Isaac Benarroch Benchimol war Vizepräsident der offiziellen Handelskammer von Melilla sowie Mitglied der Junta de Arbitrios und der Junta de Fomento. Sein Neffe Yamín Benarroch Benzaquén (geboren 1882 in Tetuán) zog jung nach Melilla und handelte mit Militärausrüstung und Uniformen; mit Vater und Bruder wurde er offizieller Lieferant der Armee. Von 1924 bis 1930 stand Yamín der Israelitischen Gemeinde von Melilla vor, förderte die spanisch-israelitische Schule und die Synagoge Or Zaruah im Obergeschoss seines Hauses in der Calle López Moreno und wurde 1927 ziviles Mitglied der Junta Municipal von Melilla.",
+        "aboutEn": "The Benarroch family had commercial interests in Tetuán, Melilla and Tangier, and Isaac Benarroch Benchimol, a merchant, was vice-president of Melilla’s official Chamber of Commerce and a member of the Junta de Arbitrios and the Junta de Fomento. His nephew Yamín Benarroch Benzaquén (born 1882 in Tetuán) moved to Melilla as a young man and traded in military equipment and uniforms, becoming, with his father and brother, an official supplier to the army. From 1924 to 1930 Yamín headed the Israelite Community of Melilla, promoted the Hispano-Israeli school and the Or Zaruah synagogue on the upper floor of his house on Calle López Moreno, and in 1927 became a civil member of Melilla’s Junta Municipal.",
+        "source": "https://es.melillapedia.org/wiki/Yam%C3%ADn_Benarroch_Benzaqu%C3%A9n",
+        "sourceLabel": "es.melillapedia.org/wiki/Yamín_Benarroch_Benzaquén"
       },
       {
         "name": "Wahnon",

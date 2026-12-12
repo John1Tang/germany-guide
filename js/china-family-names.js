@@ -1294,6 +1294,15 @@
         "aboutEn": "Dmitry Leonidovich Horvat (25 July 1859 – 16 May 1937), son of a hereditary noble family of Kherson Governorate, was offered the post of manager of the Chinese Eastern Railway (CER) in November 1902. In 1903 he became head of construction and then, until 27 April 1918, manager of the CER, whose centre was Harbin. During the Russian Civil War he became one of the leaders of the White movement and kept control of the CER until 1919; on 10 July 1918 he declared himself “Temporary Ruler” until Russian national sovereignty was restored. On 31 August 1919 he returned from Vladivostok to Harbin and remained at the head of the administration of the railway zone.",
         "source": "https://en.wikipedia.org/wiki/Dmitry_Horvat",
         "sourceLabel": "Wikipedia — Dmitry Horvat"
+      },
+      {
+        "name": "开斯普 · Kaspe",
+        "originDe": "Joseph Kaspe war jüdischer Juwelier und Hotelbesitzer in Harbin.",
+        "originEn": "Joseph Kaspe was a Jewish jeweller and hotel owner in Harbin.",
+        "aboutDe": "Joseph Kaspe, ein russischer Jude, nahm am Russisch-Japanischen Krieg teil und blieb danach in Harbin, wo er für sich und seine Familie die französische Staatsbürgerschaft erwarb. Mit einem Uhren- und Juweliergeschäft wurde er reich; 1906 ließ er an der Zentralstraße das damals luxuriöseste Hotel Harbins, das Hotel Moderne (马迭尔), errichten, das 1913 eröffnet wurde, und betrieb zudem mehrere Kinos. Nachdem sein Sohn Simon 1933 entführt und ermordet worden war, verließ Kaspe Harbin, und das Hotel fiel in japanische Hände.",
+        "aboutEn": "Joseph Kaspe, a Russian Jew, took part in the Russo-Japanese War and stayed on in Harbin, where he later obtained French citizenship for himself and his family. He grew rich from a watch and jewellery shop; in 1906 he had the Hotel Moderne (马迭尔), then Harbin’s most luxurious hotel, built on Central Street, and it opened in 1913; he also ran several cinemas. After his son Simon was kidnapped and murdered in 1933, Kaspe left Harbin, and the hotel fell into Japanese hands.",
+        "source": "https://zh.wikipedia.org/wiki/%E9%A9%AC%E8%BF%AD%E5%B0%94%E5%AE%BE%E9%A6%86",
+        "sourceLabel": "zh.wikipedia.org/wiki/马迭尔宾馆"
       }
     ],
     "vocab": [
@@ -1621,6 +1630,15 @@
         "aboutEn": "Zhu Yuanzhang (1328–1398) took Jiqing in 1356, renamed it Yingtian (today’s Nanjing) and made the city his base. On 23 January 1368 he ascended the throne at Yingtian and founded the Ming dynasty; from there he drove the Yuan from the north. He died in 1398 in the Yingtian palace and was buried at Ming Xiaoling near Nanjing.",
         "source": "https://zh.wikipedia.org/wiki/%E6%9C%B1%E5%85%83%E7%92%8B",
         "sourceLabel": "zh.wikipedia.org/wiki/朱元璋"
+      },
+      {
+        "name": "刘纪文 · Liu Jiwen",
+        "originDe": "Liu Jiwen war erster Bürgermeister der Sonderstadt Nanjing.",
+        "originEn": "Liu Jiwen was the first mayor of the Nanjing special municipality.",
+        "aboutDe": "Liu Jiwen (1890–1957) aus Shunde in Guangdong wurde auf Empfehlung Chiang Kai-sheks im Mai 1927 erster Bürgermeister der Sonderstadt Nanjing und übernahm das Amt im Juli 1928 erneut. In seinen beiden Amtszeiten ließ er die Zhongshan-Allee anlegen, eine zwölf Kilometer lange Straße, die von August 1928 bis Mai 1929 für den Trauerzug Sun Yat-sens zum Mausoleum gebaut wurde, und gründete am Xuanwu-See den Wuzhou-Park, den heutigen Xuanwu-See-Park. Er ließ außerdem mehrere tausend Platanen aus der Shanghaier Französischen Konzession entlang der Zhongshan-Ost- und Nordstraße pflanzen.",
+        "aboutEn": "Liu Jiwen (1890–1957) of Shunde, Guangdong, became the first mayor of the Nanjing special municipality in May 1927 on Chiang Kai-shek’s recommendation and took up the post again in July 1928. During his two terms he opened Zhongshan Avenue, a twelve-kilometre road built from August 1928 to May 1929 for Sun Yat-sen’s funeral procession to the mausoleum, and created Wuzhou Park by Xuanwu Lake, today’s Xuanwu Lake Park. He also had several thousand plane trees brought from Shanghai’s French Concession and planted along Zhongshan East and North Roads.",
+        "source": "https://zh.wikipedia.org/wiki/%E5%8A%89%E7%B4%80%E6%96%87",
+        "sourceLabel": "zh.wikipedia.org/wiki/劉紀文"
       }
     ],
     "vocab": [
@@ -2304,6 +2322,15 @@
         "aboutEn": "Zhu Peide (1889–1937) of Lufeng, Yunnan, a graduate of the Kunming military academy, commanded the 3rd Army of the National Revolutionary Army and became chairman of the Jiangxi provincial government in February 1927. In April 1927 he appointed his former classmate Zhu De chief of the Nanchang police. At the end of July 1927 he went to Mount Lu to recuperate and left Zhu De in charge of affairs in Nanchang, which in practice helped make the Nanchang Uprising of 1 August 1927 possible.",
         "source": "https://zh.wikipedia.org/wiki/朱培德",
         "sourceLabel": "zh.wikipedia.org"
+      },
+      {
+        "name": "陈光远 · Chen Guangyuan",
+        "originDe": "Chen Guangyuan war von 1917 bis 1922 Militärgouverneur von Jiangxi mit Sitz in Nanchang.",
+        "originEn": "Chen Guangyuan was military governor of Jiangxi, seated in Nanchang, from 1917 to 1922.",
+        "aboutDe": "Chen Guangyuan (1873–1939) aus Wuqing in Zhili wurde am 6. August 1917 zum Militärgouverneur von Jiangxi ernannt, als Li Chun nach Jiangsu wechselte, und regierte die Provinz von Nanchang aus. Zusammen mit Li Chun und dem Hubei-Gouverneur Wang Zhanyuan widersetzte er sich Duan Qiruis Befehl, Truppen gegen die südlichen Verfassungsschützer zu schicken; die drei wurden „die drei Gouverneure des Jangtse“ genannt. Im Juni 1922 trat er unter dem Druck von Sun Yat-sens Nordfeldzug zurück und verließ Nanchang am 23. Juni 1922 Richtung Peking.",
+        "aboutEn": "Chen Guangyuan (1873–1939) of Wuqing, Zhili, was appointed military governor of Jiangxi on 6 August 1917, when Li Chun moved to Jiangsu, and governed the province from Nanchang. With Li Chun and Hubei governor Wang Zhanyuan he resisted Duan Qirui’s orders to send troops against the southern constitutionalists, and the three were called the “Three Governors of the Yangtze”. In June 1922 he resigned under pressure from Sun Yat-sen’s northern expedition and left Nanchang for Beijing on 23 June 1922.",
+        "source": "https://zh.wikipedia.org/wiki/%E9%99%88%E5%85%89%E8%BF%9C",
+        "sourceLabel": "zh.wikipedia.org/wiki/陈光远"
       }
     ],
     "vocab": [
@@ -2468,6 +2495,15 @@
         "aboutEn": "Meng Jisheng (1851–1939), known by his courtesy name Luochuan, was the fourth son of the merchant Meng Chuanshan of Zhangqiu, Shandong. After his father’s early death he took charge of the family branch Jinshutang while still young, and under him it absorbed the other branches of the family business. In 1896 he moved the headquarters of the Quanxiang trading house from Zhoucun to Guyi Street in Jinan, linked with the Ruifuxiang silk and cloth store, while Zhoucun became a branch. In 1910 he turned Quanxiang into a specialist tea firm, with tea-buying stations and processing factories in Fujian, Anhui and Zhejiang and branches in Beijing, Tianjin, Yantai and Qingdao.",
         "source": "https://zh.wikipedia.org/wiki/%E5%AD%9F%E7%B9%BC%E7%AC%99",
         "sourceLabel": "Wikipedia (zh) — 孟继笙 (Meng Luochuan)"
+      },
+      {
+        "name": "张采丞 · Zhang Caicheng",
+        "originDe": "Zhang Caicheng war Kaufmann im Handelsviertel von Jinan und galt als reichster Mann der Stadt.",
+        "originEn": "Zhang Caicheng was a merchant in Jinan’s commercial district and was regarded as the city’s richest man.",
+        "aboutDe": "Zhang Caicheng (1868–1934) aus Shouguang zog 1900 mit 3000 Tael und seiner Familie nach Jinan und eröffnete Zweigstellen seines Getreidehandels Xingshunfu in Luokou und im Geschäftsviertel. Beim Ausbau des selbst geöffneten Handelshafens gründete er 1904 die Holzhandlung Xingshunfu und 1909 eine maschinelle Ölmühle; 1913 eröffnete er die erste maschinelle Mehlmühle Jinans. 1921 wurde er Vorstandsvorsitzender und Generaldirektor der Mehlfabrik Huaqing, 1925 zum Vorsitzenden der Handelskammer des Handelsviertels von Jinan gewählt; 1934 starb er in Jinan.",
+        "aboutEn": "Zhang Caicheng (1868–1934) of Shouguang moved to Jinan with his family and 3,000 taels in 1900 and opened branches of his Xingshunfu grain business at Luokou and in the commercial district. As the self-opened treaty port was built up, he founded the Xingshunfu timber yard in 1904 and a machine oil mill in 1909, and in 1913 he opened Jinan’s first machine flour mill. In 1921 he became chairman and general manager of the Huaqing flour mill, and in 1925 he was elected president of the chamber of commerce of Jinan’s commercial district; he died in Jinan in 1934.",
+        "source": "https://zh.wikipedia.org/wiki/%E5%BC%A0%E9%87%87%E4%B8%9E",
+        "sourceLabel": "zh.wikipedia.org/wiki/张采丞"
       }
     ],
     "vocab": [
@@ -5877,6 +5913,15 @@
         "aboutEn": "Chui Sai On (born 1957), grandson of the builder Cui Jiugen, comes from one of Macau’s “three great families”; after studying in the United States he founded an X-ray and medical laboratory business in Macau. He was Secretary for Social Affairs and Culture from 1999 to 2009 and the third and fourth Chief Executive of the Macau SAR from 2009 to 2019.",
         "source": "https://en.wikipedia.org/wiki/Fernando_Chui",
         "sourceLabel": "https://en.wikipedia.org/wiki/Fernando_Chui"
+      },
+      {
+        "name": "卢华绍 · Lu Huashao (Lu Jiu)",
+        "originDe": "Lu Huashao (Lu Jiu) war Kaufmann, Geldwechsler und Glücksspielpächter in Macau.",
+        "originEn": "Lu Huashao (Lu Jiu) was a merchant, money changer and gambling concession holder in Macau.",
+        "aboutDe": "Lu Huashao (1848–1907), genannt Lu Jiu, aus Xinhui zog 1857 nach Macau und eröffnete zehn Jahre später das Geldwechselhaus Baohang. Er wurde durch den Opiumhandel und die Firma Hongfeng reich, deren größter Anteilseigner er war, und hielt ab 1882 die Fantan-Konzession auf Taipa; er galt als erster chinesischer Glücksspielmagnat Macaus. Sein Wohnhaus, das Lu-Haus in der Travessa da Sé 7, wurde 1889 fertiggestellt; er starb 1907 in seinem Haus im Garten Yuyuan.",
+        "aboutEn": "Lu Huashao (1848–1907), known as Lu Jiu, of Xinhui moved to Macau in 1857 and ten years later opened the Baohang money-changing house. He grew rich through the opium trade and the Hongfeng company, of which he was the largest shareholder, and from 1882 he held the fantan gambling concession on Taipa; he was regarded as Macau’s first Chinese gambling magnate. His residence, the Lu Mansion at Travessa da Sé 7, was completed in 1889, and he died in 1907 at his home in the Yuyuan garden.",
+        "source": "https://zh.wikipedia.org/wiki/%E7%9B%A7%E8%8F%AF%E7%B4%B9",
+        "sourceLabel": "zh.wikipedia.org/wiki/盧華紹"
       }
     ],
     "vocab": [

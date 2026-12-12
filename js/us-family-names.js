@@ -318,6 +318,15 @@
         "aboutEn": "Ernest Gruening (1887–1974) was governor of the Alaska Territory, seated in Juneau, from 1939 to 1953 and a U.S. senator from Alaska from 1959 to 1969. After leaving office he stayed in Juneau and lived with his wife Dorothy in a cabin at Mile 26 of the Glacier Highway, now listed on the National Register of Historic Places; his grandson Win Gruening long headed The Alaska Committee, organised in Juneau in 1995 to lobby for keeping Juneau as the state capital.",
         "source": "https://en.wikipedia.org/wiki/Ernest_Gruening",
         "sourceLabel": "en.wikipedia.org"
+      },
+      {
+        "name": "Valentine (Emery Valentine)",
+        "originDe": "Emery Valentine war Juwelier, Bauherr und Bürgermeister von Juneau.",
+        "originEn": "Emery Valentine was a jeweller, builder and mayor of Juneau.",
+        "aboutDe": "Emery Valentine (1858–1930) ließ sich im Mai 1886 in Juneau nieder, kaufte ein Grundstück von Joe Juneau und eröffnete das Juweliergeschäft E. Valentine Jeweler. Er gründete die freiwillige Feuerwehr von Juneau und errichtete 1912 das Valentine Building in der Seward Street 119, das heute im National Register of Historic Places steht. Er war von 1908 bis 1912 und von 1917 bis 1919 der sechste Bürgermeister von Juneau.",
+        "aboutEn": "Emery Valentine (1858–1930) settled in Juneau in May 1886, bought a plot of land from Joe Juneau and opened the jewellery store E. Valentine Jeweler. He organised the Juneau Volunteer Fire Department and in 1912 built the Valentine Building at 119 Seward Street, now on the National Register of Historic Places. He served as Juneau’s sixth mayor from 1908 to 1912 and from 1917 to 1919.",
+        "source": "https://en.wikipedia.org/wiki/Emery_Valentine",
+        "sourceLabel": "en.wikipedia.org/wiki/Emery_Valentine"
       }
     ],
     "vocab": [
@@ -3250,6 +3259,15 @@
         "aboutEn": "Samuel Douglas McEnery (1837–1910) of Monroe was governor of Louisiana from 1881 to 1888, serving in the capital, Baton Rouge. He had earlier been the state’s lieutenant governor; from 1897 until his death in 1910 he represented Louisiana in the U.S. Senate.",
         "source": "https://en.wikipedia.org/wiki/Samuel_D._McEnery",
         "sourceLabel": "https://en.wikipedia.org/wiki/Samuel_D._McEnery"
+      },
+      {
+        "name": "Hill (John Hill)",
+        "originDe": "John Hill war Eisengießer, Zuckerpflanzer und Wohltäter in Baton Rouge.",
+        "originEn": "John Hill was an iron founder, sugar planter and benefactor in Baton Rouge.",
+        "aboutDe": "John Hill (1824–1910), geboren in Lanarkshire in Schottland, ließ sich 1846 in Baton Rouge nieder und eröffnete 1848 mit J. William Markham eine Eisengießerei am Fuß der North Street. Er besaß außerdem eine Sägemühle am Mississippi und die Dampffähre Sunny South und baute das Herrenhaus Homestead in der Lafayette Street 638. Nach dem Bürgerkrieg kaufte er Zuckerland im West Baton Rouge Parish; zum Gedenken an seinen Sohn stiftete er 33 000 Dollar für die Hill Memorial Library der Louisiana State University in Baton Rouge, die 1903 fertiggestellt wurde.",
+        "aboutEn": "John Hill (1824–1910), born in Lanarkshire, Scotland, settled in Baton Rouge in 1846 and in 1848 opened an iron foundry with J. William Markham at the foot of North Street. He also owned a sawmill on the Mississippi and the steam ferry Sunny South, and built the mansion Homestead at 638 Lafayette Street. After the Civil War he bought sugar land in West Baton Rouge Parish; in memory of his son he gave $33,000 for the Hill Memorial Library of Louisiana State University in Baton Rouge, completed in 1903.",
+        "source": "https://en.wikipedia.org/wiki/John_Hill_(planter)",
+        "sourceLabel": "en.wikipedia.org/wiki/John_Hill_(planter)"
       }
     ],
     "vocab": [

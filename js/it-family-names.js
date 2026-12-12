@@ -2048,6 +2048,15 @@
         "aboutEn": "The Sartorio family came from Sanremo and in 1775 opened a trading branch in Trieste under Pietro Sartorio, who moved there with his wife and founded the Trieste line. The late-eighteenth-century villa remained in the family. The last heiress, Baroness Anna Segrè Sartorio, left the villa and its furnishings to the city of Trieste for a museum, which opened in part in 1949 and fully in 1954.",
         "source": "https://it.wikipedia.org/wiki/Civico_museo_Sartorio",
         "sourceLabel": "it.wikipedia.org/wiki/Civico_museo_Sartorio"
+      },
+      {
+        "name": "Carciotti",
+        "originDe": "Demetrio Carciotti war griechischer Kaufmann und Reeder in Triest.",
+        "originEn": "Demetrio Carciotti was a Greek merchant and shipowner in Trieste.",
+        "aboutDe": "Demetrio Carciotti (um 1741–1819), ein griechischer Kaufmann von der Peloponnes, kam 1770 aus Smyrna mit ausreichend Kapital nach Triest, um den Handel über den Freihafen aufzubauen, und erhielt 1775 die österreichische Staatsbürgerschaft. Am 10. Dezember 1780 wurde er zum Vorsteher der orthodoxen Gemeinde gewählt und trug großzügig zum Bau der griechisch-orthodoxen Kirche San Nicolò bei. Von 1798 bis 1805 ließ er am Beginn des Canal Grande den Palazzo Carciotti nach Entwurf von Matteo Pertsch errichten.",
+        "aboutEn": "Demetrio Carciotti (c. 1741–1819), a Greek merchant from the Peloponnese, came to Trieste from Smyrna in 1770 with enough capital to build up trade through the free port, and became an Austrian citizen in 1775. On 10 December 1780 he was elected governor of the Orthodox community, and he contributed generously to the building of the Greek Orthodox church of San Nicolò. From 1798 to 1805 he had Palazzo Carciotti built at the head of the Canal Grande to designs by Matteo Pertsch.",
+        "source": "https://it.wikipedia.org/wiki/Demetrio_Carciotti",
+        "sourceLabel": "it.wikipedia.org/wiki/Demetrio_Carciotti"
       }
     ],
     "vocab": [
@@ -2376,6 +2385,15 @@
         "aboutEn": "Baron Emmanuel Bich (1800–1866), from Châtillon, was a physician and nobleman who died in Aosta. He served as mayor of Aosta from 1838 to 1841 and again from 1845 to 1846. The Bich family, originally Bicchi from Siena, settled in the Aosta Valley in the 14th century; his grandfather Pantaléon was mayor of Châtillon.",
         "source": "https://it.wikipedia.org/wiki/Emmanuel_Bich",
         "sourceLabel": "it.wikipedia.org/wiki/Emmanuel_Bich"
+      },
+      {
+        "name": "Roncas",
+        "originDe": "Pierre-Léonard Roncas ließ den Palazzo Roncas im Zentrum von Aosta errichten.",
+        "originEn": "Pierre-Léonard Roncas commissioned the Palazzo Roncas in the centre of Aosta.",
+        "aboutDe": "Die Roncas waren eine Adelsfamilie des Aostatals; Pierre-Léonard de Roncas (1564–1639), Baron von Châtel-Argent, war erster Staatssekretär des Herzogs Karl Emanuel I. von Savoyen. 1606 begann in seinem Auftrag der Bau des Palazzo Roncas im Zentrum von Aosta, den seine Erben 1698 an den Grafen Buschetti, Gouverneur des Herzogtums Aosta, verkauften. Der Palast diente später der savoyischen Verwaltung; ein Platz vor dem Regionalen Archäologischen Museum in Aosta trägt Pierre-Léonards Namen.",
+        "aboutEn": "The Roncas were a noble family of the Aosta Valley; Pierre-Léonard de Roncas (1564–1639), baron of Châtel-Argent, was first secretary of state to Duke Charles Emmanuel I of Savoy. In 1606 construction of the Palazzo Roncas in the centre of Aosta began on his commission, and in 1698 his heirs sold it to Count Buschetti, governor of the Duchy of Aosta. The palace later housed the Savoyard administration, and a square in front of the Regional Archaeological Museum in Aosta is named after Pierre-Léonard.",
+        "source": "https://it.wikipedia.org/wiki/Palazzo_Roncas",
+        "sourceLabel": "it.wikipedia.org/wiki/Palazzo_Roncas"
       }
     ],
     "vocab": [
