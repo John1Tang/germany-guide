@@ -7045,8 +7045,8 @@
         "name": "Тюхтиевы · Tyukhtiy",
         "originDe": "Wiktor Anatoljewitsch Tjuchtij (* 1959); Generaldirektor von AO „Anadyrski morskoi port“ seit 2002; Vorsitzender des Stadtrats von Anadyr; Ehrenbürger des Tschuktschischen AO.",
         "originEn": "Viktor Anatolyevich Tyukhtiy (b. 1959); general director of JSC Anadyr Sea Port since 2002; chair of the Anadyr city council of deputies; honorary citizen of Chukotka Autonomous Okrug.",
-        "aboutDe": "Wiktor Anatoljewitsch Tjuchtij, geboren am 5. Mai 1959 in Ananjew (Odessa), kam 1981 nach dem Studium am Odessaer Institut für Ingenieure der Seeflotte zum Anadyrer Seehafen und durchlief dort verschiedene Positionen, bevor er 2002 Generaldirektor wurde. Unter seiner Leitung gehören zum Unternehmen die Häfen Anadyr, Prowidenija und Egwekinot — laut einem Interview 2025 rund 240 000 Tonnen Umschlag in einer Navigation und etwa 20 eigene Schiffe, darunter die Personenschiffe „Kamtschatka“ und „Kapitan Sotnikow“. Er ist Vorsitzender des Anadyrer Stadtrats und trägt unter anderem den Titel Ehrenarbeiter des Verkehrs Russlands.",
-        "aboutEn": "Viktor Anatolyevich Tyukhtiy, born 5 May 1959 in Ananyev (Odessa), joined the Anadyr sea port in 1981 after graduating from the Odessa Institute of Marine Engineers and held successive posts there before becoming general director in 2002. Under his leadership the enterprise includes the ports of Anadyr, Provideniya and Egvekinot — about 240,000 tonnes handled in a navigation year and roughly 20 own vessels, including the passenger ships Kamchatka and Kapitan Sotnikov, according to a 2025 interview. He chairs the Anadyr city council of deputies and holds, among other honours, the title Honorary Transport Worker of Russia.",
+        "aboutDe": "Wiktor Anatoljewitsch Tjuchtij, geboren am 9. Mai 1959 in Ananjew (Odessa), kam 1981 nach dem Studium am Odessaer Institut für Ingenieure der Seeflotte zum Anadyrer Seehafen und durchlief dort verschiedene Positionen, bevor er 2002 Generaldirektor wurde. Unter seiner Leitung gehören zum Unternehmen die Häfen Anadyr, Prowidenija und Egwekinot — laut einem Interview 2025 rund 240 000 Tonnen Umschlag in einer Navigation und etwa 20 eigene Schiffe, darunter die Personenschiffe „Kamtschatka“ und „Kapitan Sotnikow“. Er ist Vorsitzender des Anadyrer Stadtrats und trägt unter anderem den Titel Ehrenarbeiter des Verkehrs Russlands.",
+        "aboutEn": "Viktor Anatolyevich Tyukhtiy, born 9 May 1959 in Ananyev (Odessa), joined the Anadyr sea port in 1981 after graduating from the Odessa Institute of Marine Engineers and held successive posts there before becoming general director in 2002. Under his leadership the enterprise includes the ports of Anadyr, Provideniya and Egvekinot — about 240,000 tonnes handled in a navigation year and roughly 20 own vessels, including the passenger ships Kamchatka and Kapitan Sotnikov, according to a 2025 interview. He chairs the Anadyr city council of deputies and holds, among other honours, the title Honorary Transport Worker of Russia.",
         "source": "https://morport.com/rus/about/board/tyuhtiy-viktor-anatolevich",
         "sourceLabel": "АСОП — Тюхтий Виктор Анатольевич; Администрация Анадыря — Совет депутатов; Крайний север — Когда загудят теплоходы (06.06.2025)"
       }
@@ -8244,6 +8244,15 @@
         "aboutEn": "Sandzhi Dzhandzhayevich Garyaev, a veteran of the Battle of Stalingrad, returned to Elista after the decree restoring Kalmyk autonomy and took part in rebuilding the city and the republic; earlier he had served, among other posts, as deputy minister of local industry. From 1970 to 1979 he headed Elista’s city administration as chair of the city executive committee. On 7 September 1995 he was named an honorary citizen of Elista; his decorations included the Order of the Patriotic War, First Class, the Order of the Red Banner and the Order of the Badge of Honour.",
         "source": "https://gorod-elista.ru/novosti/oni-svoim-trudom-vnesli-neocenimyj-vklad-v-razvitie-goroda-elisty",
         "sourceLabel": "gorod-elista.ru — Они своим трудом внесли неоценимый вклад… (31.08.2022); Хальмг унн — Жизнь дана на добрые дела (21.01.2016)"
+      },
+      {
+        "name": "Бембеевы · Bembeev",
+        "originDe": "Ubusch Erdni-Gorjajewitsch Bembejew (um 1933–2016); Vorsitzender des Exekutivkomitees des Elister Stadtsowjets ab 1979; Ehrenbürger von Elista (2011).",
+        "originEn": "Ubush Erdni-Goryaevich Bembeev (c. 1933–2016); chair of the Elista city soviet executive committee from 1979; honorary citizen of Elista (2011).",
+        "aboutDe": "Ubusch Erdni-Gorjajewitsch Bembejew, geboren um 1933 im Laganski-Bezirk, war unter anderem Gehilfe des Ersten Sekretärs des Obkom Basan Gorodowikow, Vorsitzender des Exekutivkomitees des Kaspiiski-Bezirks und Erster Sekretär des Justinski-Rajkom; ab 1979 leitete er als Vorsitzender des Stadtexekutivkomitees die Verwaltung von Elista. Längere Zeit arbeitete er auch im Ministerium für Nahrungsmittelindustrie und im Ministerium für haushaltsnahe Dienstleistungen der Kalmückischen ASSR. Am 12. September 2011 wurde er Ehrenbürger von Elista; ausgezeichnet wurde er unter anderem mit zwei Orden „Ehrenzeichen“.",
+        "aboutEn": "Ubush Erdni-Goryaevich Bembeev, born about 1933 in Lagansky District, served among other posts as aide to first secretary Basan Gorodovikov, chair of the Kaspiysky district executive committee and first secretary of the Yustinsky raikom; from 1979 he headed Elista’s city administration as chair of the city executive committee. He later worked for years in the Kalmyk ASSR ministries of food industry and consumer services. On 12 September 2011 he was named an honorary citizen of Elista; his decorations included two Orders of the Badge of Honour.",
+        "source": "https://riakalm.ru/news/society/1384-ushel-iz-zhizni-pochetnyj-elistinets-ubush-bembeev",
+        "sourceLabel": "РИА Калмыкия — некролог Убуша Бембеева (16.03.2016, пресс-служба администрации Элисты); ЭГС — Почётные граждане (постановление 12.09.2011 №16)"
       }
     ],
         "vocab": [
@@ -8264,8 +8273,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "petropavlovsk-kamchatsky": {
     "leadDe": "Für Petropavlovsk Kamchatsky gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
