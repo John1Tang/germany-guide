@@ -145,6 +145,15 @@
         "aboutEn": "Olga Aleksandrovna Safronova, born in the village of Ynyrga in the Altai Republic, graduated from Gorno-Altaysk State University and entered the civil service in 1999, serving in 2014–2016 as deputy chair of the government of the Altai Republic. On 22 August 2016 she became first deputy head of the Gorno-Altaysk city administration, and on 27 December 2017 she became head of the city administration. From September to December 2022 she was a deputy of the Gorno-Altaysk city council of deputies, which on 16 December 2022 elected her mayor of Gorno-Altaysk.",
         "source": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B0%D1%84%D1%80%D0%BE%D0%BD%D0%BE%D0%B2%D0%B0,_%D0%9E%D0%BB%D1%8C%D0%B3%D0%B0_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%BE%D0%B2%D0%BD%D0%B0",
         "sourceLabel": "Wikipedia — Сафронова, Ольга Александровна"
+      },
+      {
+        "name": "Нечаевы · Nechaev",
+        "originDe": "Juri Wiktorowitsch Netschajew (geb. 1961); Vorsitzender des Stadtrats von Gorno-Altaisk ab 2012; Bürgermeister von Gorno-Altaisk 29. September 2017–16. Dezember 2022.",
+        "originEn": "Yury Viktorovich Nechaev (b. 1961); chairman of the Gorno-Altaysk city council from 2012; mayor of Gorno-Altaysk 29 September 2017–16 December 2022.",
+        "aboutDe": "Juri Wiktorowitsch Netschajew, geboren 1961 im Dorf Wladimirowka, schloss 1982 das Pädagogische Institut Gorno-Altaisk ab und unterrichtete von 1987 bis 2000 Physik und Informatik an der Mittelschule Nr. 3 in Gorno-Altaisk; von 2000 bis 2009 war er Direktor der Mittelschule Nr. 9 in Gorno-Altaisk. Von Januar 2009 bis März 2012 war er stellvertretender Leiter der Stadtverwaltung von Gorno-Altaisk für soziale Fragen. Bei der Wahl am 4. März 2012 wurde er Abgeordneter des Stadtrats von Gorno-Altaisk und am 19. März 2012 dessen Vorsitzender; am 29. September 2017 wählte ihn der Stadtrat zum Bürgermeister von Gorno-Altaisk, ein Amt, das er bis zu seinem Rücktritt am 16. Dezember 2022 innehatte.",
+        "aboutEn": "Yury Viktorovich Nechaev, born in 1961 in the village of Vladimirovka, graduated from the Gorno-Altaysk Pedagogical Institute in 1982 and taught physics and computer science at secondary school No. 3 in Gorno-Altaysk from 1987 to 2000; from 2000 to 2009 he was director of secondary school No. 9 in Gorno-Altaysk. From January 2009 to March 2012 he was deputy head of the Gorno-Altaysk city administration for social affairs. In the election of 4 March 2012 he became a deputy of the Gorno-Altaysk city council and on 19 March 2012 its chairman; on 29 September 2017 the city council elected him mayor of Gorno-Altaysk, a post he held until his resignation on 16 December 2022.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B5%D1%87%D0%B0%D0%B5%D0%B2,_%D0%AE%D1%80%D0%B8%D0%B9_%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%BE%D0%B2%D0%B8%D1%87",
+        "sourceLabel": "Wikipedia — Нечаев, Юрий Викторович"
       }
     ],
     "vocab": [
@@ -164,9 +173,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "pskov": {
     "leadDe": "Für Pskov gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -4013,8 +4020,8 @@
         "name": "Винниковы · Vinnikov",
         "originDe": "Alexander Aronowitsch Winnikow (geb. 1955); Bürgermeister von Birobidschan Juli 1999–Januar 2010; danach Gouverneur der Jüdischen Autonomen Oblast 2010–2015.",
         "originEn": "Alexander Aronovich Vinnikov (b. 1955); mayor of Birobidzhan July 1999–January 2010; later governor of the Jewish Autonomous Oblast 2010–2015.",
-        "aboutDe": "Alexander Aronowitsch Winnikow, geboren 1955 in Krasny Jar in der Region Chabarowsk, stammt aus einer jüdischen Familie, die 1947 aus Belarus in die Jüdische Autonome Oblast kam. Von Juli 1999 bis Januar 2010 war er Bürgermeister von Birobidschan; bei der Bürgermeisterwahl am 14. März 2004 wurde er als Amtsinhaber wiedergewählt. Als Bürgermeister nahm er 2004 an der Eröffnung des neuen Chabad-Hauses und der Synagoge von Birobidschan teil; im Februar 2010 bestätigten ihn die Abgeordneten der Oblast als Gouverneur der Jüdischen Autonomen Oblast, ein Amt, das er bis 2015 innehatte.",
-        "aboutEn": "Alexander Aronovich Vinnikov, born in 1955 in Krasny Yar in Khabarovsk Krai, comes from a Jewish family that arrived in the Jewish Autonomous Oblast from Belarus in 1947. From July 1999 to January 2010 he was mayor of Birobidzhan; in the mayoral election of 14 March 2004 he was re-elected as the incumbent. As mayor he took part in the 2004 opening of the new Chabad House and Birobidzhan Synagogue; in February 2010 the oblast’s deputies confirmed him as governor of the Jewish Autonomous Oblast, a post he held until 2015.",
+        "aboutDe": "Alexander Aronowitsch Winnikow, geboren 1955 in Krasny Jar in der Region Chabarowsk. Von Juli 1999 bis Januar 2010 war er Bürgermeister von Birobidschan; bei der Bürgermeisterwahl am 14. März 2004 wurde er als Amtsinhaber wiedergewählt. Als Bürgermeister nahm er 2004 an der Eröffnung des neuen Chabad-Hauses und der Synagoge von Birobidschan teil; im Februar 2010 bestätigten ihn die Abgeordneten der Oblast als Gouverneur der Jüdischen Autonomen Oblast, ein Amt, das er bis 2015 innehatte.",
+        "aboutEn": "Alexander Aronovich Vinnikov, born in 1955 in Krasny Yar in Khabarovsk Krai. From July 1999 to January 2010 he was mayor of Birobidzhan; in the mayoral election of 14 March 2004 he was re-elected as the incumbent. As mayor he took part in the 2004 opening of the new Chabad House and Birobidzhan Synagogue; in February 2010 the oblast’s deputies confirmed him as governor of the Jewish Autonomous Oblast, a post he held until 2015.",
         "source": "https://en.wikipedia.org/wiki/Alexander_Vinnikov",
         "sourceLabel": "Wikipedia — Alexander Vinnikov"
       }
@@ -6435,9 +6442,9 @@
       },
       {
         "name": "Дорофеевы · Dorofeev",
-        "originDe": "Gennadi Jefimowitsch Dorofejew (1948–2009); Vorsitzender des Magadaner Gorispollkoms 1987–1991; erster Leiter der Stadtverwaltung (Bürgermeister) von Magadan 1991–1993.",
+        "originDe": "Gennadi Jefimowitsch Dorofejew (1948–2009); Vorsitzender des Magadaner Gorispolkoms 1987–1991; erster Leiter der Stadtverwaltung (Bürgermeister) von Magadan 1991–1993.",
         "originEn": "Gennady Yefimovich Dorofeev (1948–2009); chairman of the Magadan city executive committee 1987–1991; first head of the city administration (mayor) of Magadan 1991–1993.",
-        "aboutDe": "Gennadi Jefimowitsch Dorofejew lebte von 1976 bis 1993 in Magadan, begann als Konstrukteur im Magadaner Reparatur- und Maschinenwerk und wurde im Juni 1987 Vorsitzender des Magadaner Gorispollkoms; 1991 ernannte ihn ein Präsidialerlass zum Leiter der Stadtverwaltung von Magadan. Unter seiner Leitung begann der massenhafte Abriss von Baracken und baufälligen Häusern samt Umsiedlung der Bewohner; jährlich wurden 9.000 bis 12.000 Quadratmeter Wohnraum übergeben, dazu kamen Kläranlagen, Straßenbau und Stadtbeleuchtung sowie drei allgemeinbildende Schulen, drei Musikschulen und ein Kinder-Puppentheater. In seiner Amtszeit wurden das Mahnmal für die Opfer der politischen Repressionen „Maske der Trauer“ errichtet und das Wohnungsmuseum Wadim Kosins eröffnet, und Magadan schloss Städtepartnerschaften mit Anchorage (USA) und Tonghua (China); im Juli 1993 trat er zurück.",
+        "aboutDe": "Gennadi Jefimowitsch Dorofejew lebte von 1976 bis 1993 in Magadan, begann als Konstrukteur im Magadaner Reparatur- und Maschinenwerk und wurde im Juni 1987 Vorsitzender des Magadaner Gorispolkoms; 1991 ernannte ihn ein Präsidialerlass zum Leiter der Stadtverwaltung von Magadan. Unter seiner Leitung begann der massenhafte Abriss von Baracken und baufälligen Häusern samt Umsiedlung der Bewohner; jährlich wurden 9.000 bis 12.000 Quadratmeter Wohnraum übergeben, dazu kamen Kläranlagen, Straßenbau und Stadtbeleuchtung sowie drei allgemeinbildende Schulen, drei Musikschulen und ein Kinder-Puppentheater. In seiner Amtszeit wurden das Mahnmal für die Opfer der politischen Repressionen „Maske der Trauer“ errichtet und das Wohnungsmuseum Wadim Kosins eröffnet, und Magadan schloss Städtepartnerschaften mit Anchorage (USA) und Tonghua (China); im Juli 1993 trat er zurück.",
         "aboutEn": "Gennady Yefimovich Dorofeev lived in Magadan from 1976 to 1993, started as a design engineer at the Magadan repair and mechanical plant and in June 1987 was elected chairman of the Magadan city executive committee; in 1991 a presidential decree appointed him head of the Magadan city administration. Under him the mass demolition of barracks and dilapidated housing and the resettlement of residents began; 9,000 to 12,000 square metres of housing were handed over each year, and treatment facilities, road building and city lighting were added, along with three general schools, three music schools and a children’s puppet theatre. During his tenure the memorial to the victims of political repression, the “Mask of Sorrow”, was built and the Vadim Kozin apartment museum opened, and Magadan established twin-city ties with Anchorage (USA) and Tonghua (China); he resigned in July 1993.",
         "source": "https://mounb.ru/gennadij-efimovich-dorofeev-2/",
         "sourceLabel": "Magadan Oblast Universal Scientific Library — Геннадий Ефимович Дорофеев; Kolyma.su, «Народный мэр» (https://kolyma.su/news/newsarc-2023/narodnyi-mer)"
@@ -6590,12 +6597,21 @@
       },
       {
         "name": "Фархутдиновы · Farkhutdinov",
-        "originDe": "Igor Pawlowitsch Farchutdinow (1950–2003); Vorsitzender des Juschno-Sachalinsker Gorispollkoms und Bürgermeister von Juschno-Sachalinsk 1991–1995; danach Gouverneur der Oblast Sachalin.",
+        "originDe": "Igor Pawlowitsch Farchutdinow (1950–2003); Vorsitzender des Juschno-Sachalinsker Gorispolkoms und Bürgermeister von Juschno-Sachalinsk 1991–1995; danach Gouverneur der Oblast Sachalin.",
         "originEn": "Igor Pavlovich Farkhutdinov (1950–2003); chairman of the Yuzhno-Sakhalinsk city executive committee and mayor of Yuzhno-Sakhalinsk 1991–1995; later governor of Sakhalin Oblast.",
-        "aboutDe": "Igor Pawlowitsch Farchutdinow, geboren 1950 in Nowosibirsk, arbeitete ab 1972 auf Sachalin, zunächst als Ingenieur im Kraftwerk von Tymowskoje, und war 1985–1991 Bürgermeister von Newelsk. Vom 31. Dezember 1991 bis 24. April 1995 war er Vorsitzender des Juschno-Sachalinsker Gorispollkoms und Bürgermeister von Juschno-Sachalinsk. Am 24. April 1995 wurde er zum Leiter der Verwaltung der Oblast Sachalin ernannt und gewann 1996 und 2000 die Gouverneurswahlen; er starb am 20. August 2003 bei einem Hubschrauberabsturz auf Kamtschatka.",
+        "aboutDe": "Igor Pawlowitsch Farchutdinow, geboren 1950 in Nowosibirsk, arbeitete ab 1972 auf Sachalin, zunächst als Ingenieur im Kraftwerk von Tymowskoje, und war 1985–1991 Bürgermeister von Newelsk. Vom 31. Dezember 1991 bis 24. April 1995 war er Vorsitzender des Juschno-Sachalinsker Gorispolkoms und Bürgermeister von Juschno-Sachalinsk. Am 24. April 1995 wurde er zum Leiter der Verwaltung der Oblast Sachalin ernannt und gewann 1996 und 2000 die Gouverneurswahlen; er starb am 20. August 2003 bei einem Hubschrauberabsturz auf Kamtschatka.",
         "aboutEn": "Igor Pavlovich Farkhutdinov, born in 1950 in Novosibirsk, worked on Sakhalin from 1972, first as an engineer at the Tymovskoye power station, and was mayor of Nevelsk in 1985–1991. From 31 December 1991 to 24 April 1995 he was chairman of the Yuzhno-Sakhalinsk city executive committee and mayor of Yuzhno-Sakhalinsk. On 24 April 1995 he was appointed head of the Sakhalin Oblast administration and won the gubernatorial elections of 1996 and 2000; he died on 20 August 2003 in a helicopter crash on Kamchatka.",
         "source": "https://sovsakh.ru/ifarhutdinov/",
         "sourceLabel": "Советский Сахалин — Игорь Павлович Фархутдинов (2022)"
+      },
+      {
+        "name": "Сидоренко · Sidorenko",
+        "originDe": "Fjodor Iljitsch Sidorenko (geb. 1950); Bürgermeister von Juschno-Sachalinsk März 1997–Oktober 2005, 2001 wiedergewählt.",
+        "originEn": "Fyodor Ilyich Sidorenko (b. 1950); mayor of Yuzhno-Sakhalinsk March 1997–October 2005, re-elected in 2001.",
+        "aboutDe": "Fjodor Iljitsch Sidorenko, geboren 1950 in Bijsk, kam nach dem Studium am Krasnojarsker Polytechnischen Institut 1972 nach Sachalin, arbeitete in den Östlichen Stromnetzen und war 1987–1994 Vorsitzender des Dolinsker Gorispolkoms; 1995 wurde er Vizegouverneur der Oblast Sachalin. Im März 1997 gewann er die Wahl zum Bürgermeister von Juschno-Sachalinsk und wurde im März 2001 für eine zweite Amtszeit wiedergewählt. Bei den Gouverneurswahlen 2000 und 2003 trat er als wichtigster Gegenkandidat der amtierenden Gebietsführung an und kam 2003 in die Stichwahl; im August 2005 verzichtete er auf eine erneute Kandidatur als Bürgermeister und verwies auf den langjährigen Streit zwischen Stadt und Oblast über die Verteilung der Haushaltsmittel.",
+        "aboutEn": "Fyodor Ilyich Sidorenko, born in 1950 in Biysk, came to Sakhalin in 1972 after graduating from Krasnoyarsk Polytechnic Institute, worked in the Eastern power grids and was chairman of the Dolinsk city executive committee in 1987–1994; in 1995 he became vice-governor of Sakhalin Oblast. In March 1997 he won the election for mayor of Yuzhno-Sakhalinsk and in March 2001 was re-elected for a second term. In the 2000 and 2003 gubernatorial elections he ran as the main challenger to the incumbent regional leadership and reached the run-off in 2003; in August 2005 he declined to stand again for mayor, citing the long-running dispute between the city and the oblast over budget allocations.",
+        "source": "https://www.kommersant.ru/doc/600425",
+        "sourceLabel": "Коммерсантъ — Мэр Южно-Сахалинска уходит с концами (11.08.2005)"
       }
     ],
     "vocab": [
@@ -6616,8 +6632,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "sevastopol": {
     "leadDe": "Für Sevastopol gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -6908,6 +6924,15 @@
         "aboutEn": "Andrey Gennadyevich Shchegolkov, born in 1960 in Tuapse, worked at the Anadyr seaport from 1979 and from 2000 was first deputy head of the administration of the city of Anadyr. In 2003 he became head of the Anadyr city administration, and on 1 January 2006 he was elected head of the Anadyr urban okrug, and again in March 2009. His tenure coincided with Anadyr’s transformation into a modern city: in 2005 Anadyr won the special prize for attracting investment in urban development at the national “Best-kept City of Russia” competition, and in 2006 it took third place among the administrative centres of federal subjects; he resigned on 1 April 2014 and was named an honorary citizen of Chukotka Autonomous Okrug.",
         "source": "https://smartnews.ru/politics/authorities/17106.html",
         "sourceLabel": "SmartNews — Ушел добровольно. Мэр столицы Чукотки подал в отставку (2014); bujet.ru whitepages (https://bujet.ru/whitepages/97808.php)"
+      },
+      {
+        "name": "Давиденко · Davidenko",
+        "originDe": "Ilja Walentinowitsch Dawidenko (geb. 1974 in Anadyr); stellvertretender Leiter der Verwaltung des Stadtkreises Anadyr 2004–2008; Oberhaupt des Stadtkreises Anadyr 2014–2018.",
+        "originEn": "Ilya Valentinovich Davidenko (b. 1974 in Anadyr); deputy head of the Anadyr urban okrug administration 2004–2008; head of the Anadyr urban okrug 2014–2018.",
+        "aboutDe": "Ilja Walentinowitsch Dawidenko wurde am 4. August 1974 in Anadyr geboren, besuchte dort die Mittelschule Nr. 3 und arbeitete in den 1990er Jahren in kommerziellen Unternehmen der Stadt; mit 28 Jahren leitete er die Verwaltung des Pensionsfonds für Anadyr und den Rajon Anadyr. Von 2004 bis 2008 war er stellvertretender Leiter der Verwaltung des Stadtkreises Anadyr, danach 2009–2012 Oberhaupt des Rajons Prowidenija und ab 2013 erster stellvertretender Gouverneur von Tschukotka. Ab 1. April 2014 war er kommissarisches Oberhaupt des Stadtkreises Anadyr und wurde am 14. September 2014 mit 83,08 Prozent der Stimmen zum Oberhaupt gewählt; Ende Dezember 2018 trat er wegen eines Umzugs in eine andere Region zurück.",
+        "aboutEn": "Ilya Valentinovich Davidenko was born on 4 August 1974 in Anadyr, attended secondary school No. 3 there and worked in commercial enterprises in the city in the 1990s; at 28 he headed the Pension Fund office for Anadyr and Anadyrsky District. From 2004 to 2008 he was deputy head of the Anadyr urban okrug administration, then head of Providensky District from 2009 and first deputy governor of Chukotka from 2013. From 1 April 2014 he was acting head of the Anadyr urban okrug and on 14 September 2014 was elected head with 83.08 percent of the vote; at the end of December 2018 he resigned because he was moving to another region.",
+        "source": "https://bujet.ru/whitepages/304624/",
+        "sourceLabel": "bujet.ru — Давиденко Илья Валентинович; resignation: Коммерсантъ, 31.12.2018 (https://www.kommersant.ru/doc/3848825)"
       }
     ],
     "vocab": [
@@ -6928,8 +6953,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "salekhard": {
     "leadDe": "Für Salekhard gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -7213,6 +7238,15 @@
         "aboutEn": "Oleg Onufrievich Belak, born in 1970 in Alexandria in Ukraine, worked in the 1990s in the passport and visa service of the internal affairs department and on the international relations committee of the Nenets Autonomous Okrug administration, and in 2009–2014 chaired the okrug’s audit chamber. From 2014 to 2017 he was deputy governor of Nenets Autonomous Okrug and headed the okrug department of natural resources, ecology and agriculture. On 8 February 2017 the city council elected him head of the city of Naryan-Mar, the okrug’s administrative centre; he took office on 14 March 2017.",
         "source": "https://ru.wikipedia.org/wiki/%D0%91%D0%B5%D0%BB%D0%B0%D0%BA,_%D0%9E%D0%BB%D0%B5%D0%B3_%D0%9E%D0%BD%D1%83%D1%84%D1%80%D0%B8%D0%B5%D0%B2%D0%B8%D1%87",
         "sourceLabel": "Wikipedia — Белак, Олег Онуфриевич"
+      },
+      {
+        "name": "Фёдоровы · Fyodorova",
+        "originDe": "Tatjana Wassiljewna Fjodorowa (geb. 1956); stellvertretende Leiterin der Stadtverwaltung von Narjan-Mar ab 2006; Oberhaupt des Stadtkreises Narjan-Mar 2012–2017, erste Frau in diesem Amt.",
+        "originEn": "Tatyana Vasilyevna Fyodorova (b. 1956); deputy head of the Naryan-Mar city administration from 2006; head of the Naryan-Mar urban okrug 2012–2017, the first woman in the post.",
+        "aboutDe": "Tatjana Wassiljewna Fjodorowa, Bauingenieurin, arbeitete ab 1983 in Amderma im Autonomen Kreis der Nenzen, war dort Vorsitzende des Siedlungssowjets und danach 15 Jahre Leiterin der Siedlungsverwaltung. Ab 2006 war sie stellvertretende Leiterin der Verwaltung des Stadtkreises Narjan-Mar für Vermögensfragen und Sicherheit; bei der Wahl 2008 belegte sie mit 18,26 Prozent den dritten Platz. Am 4. März 2012 wurde sie mit 39,61 Prozent zum Oberhaupt des Stadtkreises Narjan-Mar gewählt und trat am 15. März 2012 als erste Frau dieses Amt an, das sie bis 14. März 2017 innehatte; in dieser Zeit vertrat sie Narjan-Mar auch bei internationalen Kommunalgipfeln.",
+        "aboutEn": "Tatyana Vasilyevna Fyodorova, a civil engineer, worked from 1983 in Amderma in Nenets Autonomous Okrug, where she chaired the settlement council and then headed the settlement administration for 15 years. From 2006 she was deputy head of the Naryan-Mar urban okrug administration for property relations and security; in the 2008 election she came third with 18.26 percent. On 4 March 2012 she was elected head of the Naryan-Mar urban okrug with 39.61 percent and took office on 15 March 2012 as the first woman in the post, which she held until 14 March 2017; during this time she also represented Naryan-Mar at international municipal summits.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%A4%D1%91%D0%B4%D0%BE%D1%80%D0%BE%D0%B2%D0%B0,_%D0%A2%D0%B0%D1%82%D1%8C%D1%8F%D0%BD%D0%B0_%D0%92%D0%B0%D1%81%D0%B8%D0%BB%D1%8C%D0%B5%D0%B2%D0%BD%D0%B0",
+        "sourceLabel": "Wikipedia — Фёдорова, Татьяна Васильевна"
       }
     ],
     "vocab": [
@@ -7233,8 +7267,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "yakutsk": {
     "leadDe": "Für Yakutsk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -8210,6 +8244,15 @@
         "aboutEn": "Vladislav Vasilyevich Skvortsov, a graduate of the Leningrad Higher Marine Engineering School (1988), came to Kamchatka in 1988 and worked in the Kamchatka Shipping Company until 1995. From 1995 to 2004 he was a leading specialist for maritime transport and head of the Kamchatka Oblast transport department, and finally vice-governor. In 2004 he was elected head of the city of Petropavlovsk-Kamchatsky and in 2009 was re-elected for a second term; on 25 March 2011 he left office at his own request.",
         "source": "https://www.kamchatsky-krai.ru/biography/skvorcov.htm",
         "sourceLabel": "Камчатский край — Скворцов Владислав Васильевич (биография)"
+      },
+      {
+        "name": "Слыщенко · Slyshchenko",
+        "originDe": "Konstantin Grigorjewitsch Slyschtschenko (geb. 1965); Abgeordneter der Stadtduma von Petropawlowsk-Kamtschatski; Oberhaupt des Stadtkreises Petropawlowsk-Kamtschatski 8. November 2012–September 2016.",
+        "originEn": "Konstantin Grigoryevich Slyshchenko (b. 1965); deputy of the Petropavlovsk-Kamchatsky city duma; head of the Petropavlovsk-Kamchatsky urban okrug 8 November 2012–September 2016.",
+        "aboutDe": "Konstantin Grigorjewitsch Slyschtschenko diente von 1986 bis 1994 in Einheiten der Kamtschatka-Militärflottille, war ab 2000 Generaldirektor der Firma „Awtokontrol“ und ab 2006 Präsident des Koordinationsrats der Partnerschaft „Automobilverband Kamtschatkas“. Er war Abgeordneter der Stadtduma des Stadtkreises Petropawlowsk-Kamtschatski der dritten, vierten und fünften Legislaturperiode. Am 8. November 2012 wurde er zum Oberhaupt des Stadtkreises Petropawlowsk-Kamtschatski gewählt und leitete die Stadt bis zu seiner Wahl in die Staatsduma am 18. September 2016.",
+        "aboutEn": "Konstantin Grigoryevich Slyshchenko served in units of the Kamchatka military flotilla from 1986 to 1994, was general director of the company “Avtokontrol” from 2000 and from 2006 president of the coordinating council of the non-profit partnership “Automobile Union of Kamchatka”. He was a deputy of the city duma of the Petropavlovsk-Kamchatsky urban okrug in its third, fourth and fifth convocations. On 8 November 2012 he was elected head of the Petropavlovsk-Kamchatsky urban okrug and led the city until his election to the State Duma on 18 September 2016.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BB%D1%8B%D1%89%D0%B5%D0%BD%D0%BA%D0%BE,_%D0%9A%D0%BE%D0%BD%D1%81%D1%82%D0%B0%D0%BD%D1%82%D0%B8%D0%BD_%D0%93%D1%80%D0%B8%D0%B3%D0%BE%D1%80%D1%8C%D0%B5%D0%B2%D0%B8%D1%87",
+        "sourceLabel": "Wikipedia — Слыщенко, Константин Григорьевич"
       }
     ],
     "vocab": [
@@ -8229,9 +8272,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "ufa": {
     "leadDe": "Für Ufa gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -8718,10 +8759,19 @@
         "name": "Ряшины · Ryashin",
         "originDe": "Maxim Pawlowitsch Rjaschin (geb. 1968); Leiter der Stadtverwaltung von Chanty-Mansijsk Mai 2011–September 2016; Oberhaupt der Stadt Chanty-Mansijsk ab 28. Oktober 2016.",
         "originEn": "Maksim Pavlovich Ryashin (b. 1968); head of the Khanty-Mansiysk city administration May 2011–September 2016; head of the city of Khanty-Mansiysk from 28 October 2016.",
-        "aboutDe": "Maxim Pawlowitsch Rjaschin, Bergbauingenieur für Erdöl- und Gaslagerstätten, arbeitete in den 1990er Jahren in der Erdölförderung und leitete später die Verwaltung der Siedlung Talinka und war stellvertretender Verwaltungschef von Nagan. Von 2006 bis 2011 war er Abgeordneter der Duma der Stadt Chanty-Mansijsk, von Mai 2011 bis September 2016 leitete er die Stadtverwaltung von Chanty-Mansijsk. Am 28. Oktober 2016 wurde er zum Oberhaupt der Stadt Chanty-Mansijsk gewählt und trat am 12. November 2021 erneut dieses Amt an; seit 2014 ist er Präsident der Eishockeyföderation der Stadt Chanty-Mansijsk.",
+        "aboutDe": "Maxim Pawlowitsch Rjaschin, Bergbauingenieur für Erdöl- und Gaslagerstätten, arbeitete in den 1990er Jahren in der Erdölförderung und leitete später die Verwaltung der Siedlung Talinka und war stellvertretender Verwaltungschef von Njagan. Von 2006 bis 2011 war er Abgeordneter der Duma der Stadt Chanty-Mansijsk, von Mai 2011 bis September 2016 leitete er die Stadtverwaltung von Chanty-Mansijsk. Am 28. Oktober 2016 wurde er zum Oberhaupt der Stadt Chanty-Mansijsk gewählt und trat am 12. November 2021 erneut dieses Amt an; seit 2014 ist er Präsident der Eishockeyföderation der Stadt Chanty-Mansijsk.",
         "aboutEn": "Maksim Pavlovich Ryashin, a mining engineer in oil and gas field development, worked in oil production in the 1990s and later headed the administration of the settlement of Talinka and served as deputy head of the Nyagan administration. From 2006 to 2011 he was a deputy of the Khanty-Mansiysk city duma, and from May 2011 to September 2016 he headed the Khanty-Mansiysk city administration. On 28 October 2016 he was elected head of the city of Khanty-Mansiysk and on 12 November 2021 he took office as city head again; since 2014 he has been president of the Khanty-Mansiysk city ice hockey federation.",
         "source": "https://admhmansy.gosuslugi.ru/persony/persony_1.html",
         "sourceLabel": "Administration of Khanty-Mansiysk — Ряшин Максим Павлович"
+      },
+      {
+        "name": "Яковлевы · Yakovlev",
+        "originDe": "Wladimir Grigorjewitsch Jakowlew (geb. 1954); Vorsitzender des Chanty-Mansijsker Gorispolkoms 1989–1990; erster Leiter der Stadtverwaltung von Chanty-Mansijsk 1991–2001.",
+        "originEn": "Vladimir Grigoryevich Yakovlev (b. 1954); chairman of the Khanty-Mansiysk city executive committee 1989–1990; first head of the Khanty-Mansiysk city administration 1991–2001.",
+        "aboutDe": "Wladimir Grigorjewitsch Jakowlew, Bauingenieur, kam 1983 als Chefingenieur einer Bauverwaltung nach Kirpitschny im Rajon Chanty-Mansijsk und arbeitete ab 1984 im Stadtkomitee der KPdSU von Chanty-Mansijsk. 1988 wurde er stellvertretender Vorsitzender des Chanty-Mansijsker Gorispolkoms und 1989 dessen Vorsitzender. Am 19. Dezember 1991 wurde er zum Leiter der neu gebildeten Stadtverwaltung von Chanty-Mansijsk ernannt und damit zum ersten Stadtoberhaupt nach dem Zerfall der Sowjetunion; ab April 1994 leitete er zudem die Sitzungen der ersten Duma von Chanty-Mansijsk und war 1994–1996 Abgeordneter der Duma des Autonomen Kreises der Chanten und Mansen. Am 27. März 2001 trat er nach fast zehn Jahren an der Spitze der Stadt zurück.",
+        "aboutEn": "Vladimir Grigoryevich Yakovlev, a civil engineer, came in 1983 to Kirpichny in Khanty-Mansiysky District as chief engineer of a construction department and from 1984 worked in the Khanty-Mansiysk city committee of the Communist Party. In 1988 he became deputy chairman of the Khanty-Mansiysk city executive committee and in 1989 its chairman. On 19 December 1991 he was appointed head of the newly formed Khanty-Mansiysk city administration, becoming the first head of the city after the collapse of the Soviet Union; from April 1994 he also chaired the sessions of the first Khanty-Mansiysk duma, and in 1994–1996 he was a deputy of the duma of Khanty-Mansi Autonomous Okrug. On 27 March 2001 he resigned after almost ten years at the head of the city.",
+        "source": "https://ru.ruwiki.ru/wiki/%D0%AF%D0%BA%D0%BE%D0%B2%D0%BB%D0%B5%D0%B2,_%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80_%D0%93%D1%80%D0%B8%D0%B3%D0%BE%D1%80%D1%8C%D0%B5%D0%B2%D0%B8%D1%87",
+        "sourceLabel": "Рувики — Яковлев, Владимир Григорьевич; Главы Ханты-Мансийска (Wikipedia)"
       }
     ],
     "vocab": [
@@ -8741,9 +8791,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "lipetsk": {
     "leadDe": "Für Lipetsk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -10420,6 +10468,15 @@
         "aboutEn": "Aleksey Viktorovich Lemin, a land-surveying engineer and candidate of economic sciences, joined the department of urban planning, architecture and land management of the Abakan city administration after graduating in 1997 and in August 2000 became its deputy, later first deputy, head. From January 2009 he was deputy city head and head of that department. In the early election for head of Abakan on 22 December 2019, held after the death of the previous city head Nikolai Bulakin, he received 87.16 percent of the vote and took office on 25 December 2019.",
         "source": "https://ru.wikipedia.org/wiki/%D0%9B%D1%91%D0%BC%D0%B8%D0%BD,_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B5%D0%B9_%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%BE%D0%B2%D0%B8%D1%87",
         "sourceLabel": "Wikipedia — Лёмин, Алексей Викторович"
+      },
+      {
+        "name": "Тепленичевы · Teplenichev",
+        "originDe": "Dmitri Iwanowitsch Teplenitschew (geb. 1911); Vorsitzender des Abakaner Stadtsowjets November 1944–September 1947 und Februar 1954–Juli 1964.",
+        "originEn": "Dmitry Ivanovich Teplenichev (b. 1911); chairman of the Abakan city soviet November 1944–September 1947 and February 1954–July 1964.",
+        "aboutDe": "Dmitri Iwanowitsch Teplenitschew leitete Abakan zweimal als Vorsitzender des Stadtsowjets: von November 1944 bis September 1947 und erneut von Februar 1954 bis Juli 1964, als er aus gesundheitlichen Gründen ausschied. In den Kriegs- und Nachkriegsjahren organisierte er die Verschönerung und Begrünung Abakans und leitete persönlich die Reparatur der Schulen und Heilanstalten; unter ihm wurde die Wasserleitung fertiggestellt, Wohnraum, Straßen und Gehwege instand gesetzt, und 1947 wurde ein Energiezug mit 1000 kW in Betrieb genommen, der die Stadt vollständig mit Strom versorgte. In seiner zweiten Amtszeit setzte er sich dafür ein, Abakan vor der Überflutung durch den Bau des Krasnojarsker Wasserkraftwerks zu bewahren; in dieser Zeit wurden neue Häuser, Schulen und das Hotel „Abakan“ errichtet, 1959 die Eisenbahn- und später die Straßenbrücke über den Fluss Abakan gebaut, und 1964 erhielt die Stadt über die Hochspannungsleitung Abakan–Nasarowskaja Strom aus dem Verbundnetz Sibiriens.",
+        "aboutEn": "Dmitry Ivanovich Teplenichev headed Abakan twice as chairman of the city soviet: from November 1944 to September 1947 and again from February 1954 to July 1964, when he left for health reasons. In the war and post-war years he organised the improvement and greening of Abakan and personally directed the repair of schools and medical institutions; under him the water supply was completed, housing, roads and pavements were repaired, and in 1947 a 1,000 kW power train was commissioned that fully supplied the city with electricity. In his second term he worked to save Abakan from flooding caused by the construction of the Krasnoyarsk hydroelectric station; in this period new houses, schools and the “Abakan” hotel were built, the railway bridge and later the road bridge over the Abakan River were built in 1959, and in 1964 the city received power from Siberia’s unified grid via the Abakan–Nazarovskaya high-voltage line.",
+        "source": "https://www.khakassk.ru/abakanpages/gradonachalniki/",
+        "sourceLabel": "Хакасия — Абакан: Градоначальники (Дмитрий Тепленичев); Главы Абакана (Wikipedia)"
       }
     ],
     "vocab": [
@@ -10440,8 +10497,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "saransk": {
     "leadDe": "Für Saransk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
