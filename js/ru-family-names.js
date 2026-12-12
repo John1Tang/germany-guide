@@ -828,6 +828,15 @@
         "aboutEn": "Taymuraz Borisovich Akhokhov, born in 1971 in Baksan, graduated from Moscow State University and from 1996 worked mainly in Nalchik in the tax service; in 2005–2006 he headed the tax inspectorate for the city of Nalchik. From November 2016 to July 2017 he was deputy chair of the government of the Kabardino-Balkarian Republic, and from July 2017 to April 2018 its first deputy chair. From April to June 2018 he was acting head of the local administration of the Nalchik urban okrug, and he headed it from June 2018 until his death on 24 May 2026, almost eight years.",
         "source": "https://ru.wikipedia.org/wiki/%D0%90%D1%85%D0%BE%D1%85%D0%BE%D0%B2,_%D0%A2%D0%B0%D0%B9%D0%BC%D1%83%D1%80%D0%B0%D0%B7_%D0%91%D0%BE%D1%80%D0%B8%D1%81%D0%BE%D0%B2%D0%B8%D1%87",
         "sourceLabel": "Wikipedia — Ахохов, Таймураз Борисович"
+      },
+      {
+        "name": "Исмаиловы · Ismailov",
+        "originDe": "Ali Ismailowitsch Ismailow (1926–2018); Vorsitzender des Naltschiker Gorispolkoms 1976–1982; Ehrenbürger des Stadtkreises Naltschik (2013).",
+        "originEn": "Ali Ismailovich Ismailov (1926–2018); chairman of the Nalchik city executive committee 1976–1982; honorary citizen of the Nalchik urban okrug (2013).",
+        "aboutDe": "Ali Ismailowitsch Ismailow, geboren 1926 in Nischnjeje Kazanischtsche in Dagestan, arbeitete in Naltschik als Komsomolfunktionär und Zeitungsredakteur und war später erster Sekretär des Leninski-Rajonkomitees der Partei in Naltschik. Von 1976 bis 1982 war er Vorsitzender des Naltschiker Gorispolkoms; in diesen Jahren wurden jährlich 100.000 bis 110.000 Quadratmeter Wohnraum fertiggestellt, und auf der Stadtkarte erschienen die Mikrobezirke „Dubki“, „Gorny“ und „Molodjoschny“. In dieser Zeit erhielt die Stadt den Mira-Prospekt (heute Prospekt Kaisyma Kulijewa), das 17-stöckige Hotel „Nart“, die Kulturpaläste der Bauarbeiter und der Pioniere, die Kinos „Rodina“ und „Awrora“, das republikanische Herzzentrum und das republikanische Kinderkrankenhaus; außerdem wurde die erste Etappe der Trolleybuslinie „Dubki – Gornaja“ eröffnet und der Flughafen Naltschik für große Passagierflugzeuge ausgebaut. 2013 wurde ihm der Titel „Ehrenbürger des Stadtkreises Naltschik“ verliehen.",
+        "aboutEn": "Ali Ismailovich Ismailov, born in 1926 in Nizhneye Kazanishche in Dagestan, worked in Nalchik as a Komsomol official and newspaper editor and later was first secretary of the Leninsky district party committee in Nalchik. From 1976 to 1982 he was chairman of the Nalchik city executive committee; in those years 100,000 to 110,000 square metres of housing were completed annually, and the “Dubki”, “Gorny” and “Molodyozhny” microdistricts appeared on the city map. In this period the city gained Mira Avenue (today Kaisyn Kuliev Avenue), the 17-storey “Nart” hotel, the builders’ and pioneers’ palaces of culture, the “Rodina” and “Avrora” cinemas, the republican cardiology centre and the republican children’s hospital; the first stage of the “Dubki – Gornaya” trolleybus line was also opened and Nalchik airport was upgraded to receive large passenger aircraft. In 2013 he was named an honorary citizen of the Nalchik urban okrug.",
+        "source": "https://admnalchik.ru/news/pamyat/ali-ismailov-slavnaya-letopis-zhizni/",
+        "sourceLabel": "Administration of Nalchik — Али Исмаилов: славная летопись жизни (2018)"
       }
     ],
     "vocab": [
@@ -848,8 +857,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "vladikavkaz": {
     "leadDe": "Für Vladikavkaz gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -3530,6 +3539,15 @@
         "aboutEn": "Karim Baylak-oolovich Sagaan-ool, born in 1977 in Chaa-Khol in Tuva, studied industrial heat-power engineering at Tomsk Polytechnic University and holds a candidate degree in economics. He headed the tariff service of the Republic of Tuva, was the republic’s minister of energy and industry in 2008–2012, and from December 2016 was managing director and first deputy general director of Tyvaenergo. In September 2018 he was elected a deputy of the Kyzyl city representative khural, and from 1 November 2018 he was mayor of Kyzyl until he left office on 30 December 2025.",
         "source": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B0%D0%B3%D0%B0%D0%B0%D0%BD-%D0%BE%D0%BE%D0%BB,_%D0%9A%D0%B0%D1%80%D0%B8%D0%BC_%D0%91%D0%B0%D0%B9%D0%BB%D0%B0%D0%BA-%D0%BE%D0%BE%D0%BB%D0%BE%D0%B2%D0%B8%D1%87",
         "sourceLabel": "Wikipedia — Сагаан-оол, Карим Байлак-оолович"
+      },
+      {
+        "name": "Ховалыги · Khovalyg",
+        "originDe": "Wladislaw Towarischtajowitsch Chowalyg (geb. 1967); Bürgermeister von Kysyl Juli 2008–November 2018, 2013 wiedergewählt; später Oberhaupt der Republik Tuwa.",
+        "originEn": "Vladislav Tovarishchayovich Khovalyg (b. 1967); mayor of Kyzyl July 2008–November 2018, re-elected in 2013; later head of the Republic of Tuva.",
+        "aboutDe": "Wladislaw Towarischtajowitsch Chowalyg, geboren 1967 im Dorf Teeli in Tuwa, studierte Rechtswissenschaft an der Staatlichen Universität Krasnojarsk und leitete 1994–2004 die Territorialbehörde des Föderalen Dienstes für finanzielle Gesundung und Insolvenz in Tuwa; 2007–2008 war er Minister für Boden- und Vermögensbeziehungen der Republik Tuwa. Am 17. Juli 2008 wählte ihn der Stadtrats-Chural zum Bürgermeister von Kysyl, und am 12. November 2013 bestätigten ihn 19 von 23 Abgeordneten für eine zweite Amtszeit. Er blieb bis November 2018 Bürgermeister von Kysyl, rund zehn Jahre lang, und wechselte dann als Generaldirektor zur „Tywaenergosbyt“; später wurde er Oberhaupt der Republik Tuwa.",
+        "aboutEn": "Vladislav Tovarishchayovich Khovalyg, born in 1967 in the village of Teeli in Tuva, studied law at Krasnoyarsk State University and in 1994–2004 headed the territorial office of the Federal Service for Financial Recovery and Bankruptcy in Tuva; in 2007–2008 he was the republic’s minister of land and property relations. On 17 July 2008 the Kyzyl city khural elected him mayor of Kyzyl, and on 12 November 2013 19 of 23 deputies confirmed him for a second term. He remained mayor of Kyzyl until November 2018, about ten years, then became general director of Tyvaenergosbyt; later he became head of the Republic of Tuva.",
+        "source": "https://pprt.rtyva.ru/?p=1855",
+        "sourceLabel": "Полномочное представительство Республики Тыва в Москве — Ховалыг Владислав Товарищтайович; Newslab, 13.11.2013 (https://newslab.ru/news/552616)"
       }
     ],
     "vocab": [
@@ -3550,8 +3568,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "chita": {
     "leadDe": "Für Chita gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -4024,6 +4042,15 @@
         "aboutEn": "Alexander Aronovich Vinnikov, born in 1955 in Krasny Yar in Khabarovsk Krai. From July 1999 to January 2010 he was mayor of Birobidzhan; in the mayoral election of 14 March 2004 he was re-elected as the incumbent. As mayor he took part in the 2004 opening of the new Chabad House and Birobidzhan Synagogue; in February 2010 the oblast’s deputies confirmed him as governor of the Jewish Autonomous Oblast, a post he held until 2015.",
         "source": "https://en.wikipedia.org/wiki/Alexander_Vinnikov",
         "sourceLabel": "Wikipedia — Alexander Vinnikov"
+      },
+      {
+        "name": "Гончаруки · Goncharuk",
+        "originDe": "Miron Iwanowitsch Gontscharuk (1912–?); Vorsitzender des Birobidschaner Gorispolkoms November 1960–Januar 1973.",
+        "originEn": "Miron Ivanovich Goncharuk (b. 1912); chairman of the Birobidzhan city executive committee November 1960–January 1973.",
+        "aboutDe": "Miron Iwanowitsch Gontscharuk, geboren 1912 im Dorf Nowoseliza in der Ukraine, war 1950–1954 Vorsitzender des Exekutivkomitees des Stalinski-Stadtbezirks von Chabarowsk und ab 1954 in der Jüdischen Autonomen Oblast tätig; im November 1960 wurde er Vorsitzender des Birobidschaner Gorispolkoms und blieb es bis zu seinem Ruhestand im Januar 1973. In den ersten Jahren seiner Amtszeit nahm Birobidschan 1961 die Fernseh-Relaisstation mit einem 58 Meter hohen Fernsehturm in Betrieb, der Gorispolkom beantragte die Einrichtung eines Stadtkontors „Gorgas“ für die Gasversorgung, und im Oktober 1962 wurde die 435 Meter lange Brücke über die Bira abgenommen. 1965 wurde in der Scholom-Aleichem-Straße 67 ein neues Bade- und Wäschereikombinat eröffnet, und der städtische Dienstleistungskombinat bot 110 Arten von Dienstleistungen an; ausgezeichnet wurde Gontscharuk unter anderem mit dem Orden „Ehrenzeichen“.",
+        "aboutEn": "Miron Ivanovich Goncharuk, born in 1912 in the village of Novoselitsa in Ukraine, chaired the executive committee of Khabarovsk’s Stalinsky district in 1950–1954 and worked in the Jewish Autonomous Oblast from 1954; in November 1960 he became chairman of the Birobidzhan city executive committee and held the post until he retired in January 1973. In the first years of his tenure Birobidzhan put its television relay station with a 58-metre TV tower into operation in 1961, the city executive committee petitioned for a city “Gorgaz” office for gas supply, and in October 1962 the 435-metre bridge over the Bira was accepted. In 1965 a new bath and laundry complex opened at 67 Sholom Aleichem Street, and the city consumer-services combine offered 110 kinds of services; Goncharuk was awarded, among other honours, the Order of the Badge of Honour.",
+        "source": "https://nasledie-eao.ru/ru/book/goncharuk-miron-ivanovich",
+        "sourceLabel": "Историческое и культурное наследие ЕАО (Госархив ЕАО) — Гончарук Мирон Иванович"
       }
     ],
     "vocab": [
@@ -4044,8 +4071,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
-    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
+    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "khabarovsk": {
     "leadDe": "Für Khabarovsk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -6612,6 +6639,15 @@
         "aboutEn": "Fyodor Ilyich Sidorenko, born in 1950 in Biysk, came to Sakhalin in 1972 after graduating from Krasnoyarsk Polytechnic Institute, worked in the Eastern power grids and was chairman of the Dolinsk city executive committee in 1987–1994; in 1995 he became vice-governor of Sakhalin Oblast. In March 1997 he won the election for mayor of Yuzhno-Sakhalinsk and in March 2001 was re-elected for a second term. In the 2000 and 2003 gubernatorial elections he ran as the main challenger to the incumbent regional leadership and reached the run-off in 2003; in August 2005 he declined to stand again for mayor, citing the long-running dispute between the city and the oblast over budget allocations.",
         "source": "https://www.kommersant.ru/doc/600425",
         "sourceLabel": "Коммерсантъ — Мэр Южно-Сахалинска уходит с концами (11.08.2005)"
+      },
+      {
+        "name": "Козловы · Kozlov",
+        "originDe": "Nikolai Andrejewitsch Koslow (1920–2003); Vorsitzender des Gorispolkoms von Juschno-Sachalinsk März 1961–Oktober 1962; Ehrenbürger von Juschno-Sachalinsk (1996).",
+        "originEn": "Nikolai Andreevich Kozlov (1920–2003); chairman of the Yuzhno-Sakhalinsk city executive committee March 1961–October 1962; honorary citizen of Yuzhno-Sakhalinsk (1996).",
+        "aboutDe": "Nikolai Andrejewitsch Koslow, geboren 1920 im Gouvernement Smolensk, nahm als Soldat an der Befreiung Südsachalins teil und zog im August 1945 mit seinem Regiment in die Stadt Tojohara ein, das heutige Juschno-Sachalinsk; 1947 wurde er erster Sekretär des Juschno-Sachalinsker Stadtkomitees des Komsomol. Am 17. März 1961 wurde er zum Vorsitzenden des Gorispolkoms von Juschno-Sachalinsk gewählt und blieb es bis Oktober 1962; in dieser Zeit beteiligte er sich aktiv an der Ausarbeitung und Umsetzung des Generalplans für die Bebauung der Stadt. Am 20. September 1996 wurde ihm „für große persönliche Verdienste um die Entstehung und Entwicklung der Stadt Juschno-Sachalinsk“ der Titel Ehrenbürger von Juschno-Sachalinsk verliehen; nach seiner Pensionierung arbeitete er als wissenschaftlicher Mitarbeiter des Staatlichen Archivs der Oblast Sachalin und veröffentlichte als Heimatforscher mehr als 70 Artikel.",
+        "aboutEn": "Nikolai Andreevich Kozlov, born in 1920 in Smolensk Governorate, took part as a soldier in the liberation of southern Sakhalin and in August 1945 entered the city of Toyohara, today’s Yuzhno-Sakhalinsk, with his regiment; in 1947 he was elected first secretary of the Yuzhno-Sakhalinsk city committee of the Komsomol. On 17 March 1961 he was elected chairman of the Yuzhno-Sakhalinsk city executive committee and held the post until October 1962; during this time he took an active part in drawing up and carrying out the city’s general development plan. On 20 September 1996 he was named an honorary citizen of Yuzhno-Sakhalinsk “for great personal services in the formation and development of the city of Yuzhno-Sakhalinsk”; after retiring he worked as a researcher at the State Archive of Sakhalin Oblast and published more than 70 articles as a local historian.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D0%B7%D0%BB%D0%BE%D0%B2,_%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B9_%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B5%D0%B2%D0%B8%D1%87_(%D0%BF%D1%80%D0%B5%D0%B4%D1%81%D0%B5%D0%B4%D0%B0%D1%82%D0%B5%D0%BB%D1%8C_%D0%B3%D0%BE%D1%80%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D0%BA%D0%BE%D0%BC%D0%B0)",
+        "sourceLabel": "Wikipedia — Козлов, Николай Андреевич (председатель горисполкома)"
       }
     ],
     "vocab": [
@@ -6631,9 +6667,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "sevastopol": {
     "leadDe": "Für Sevastopol gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
