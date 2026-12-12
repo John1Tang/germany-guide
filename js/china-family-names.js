@@ -443,53 +443,7 @@
         }
       ]
     },
-    "powerful": [
-      {
-        "name": "张良弼 · Zhang Liangbi",
-        "originDe": "Zhang Liangbi war ein dokumentierter Förderer industrieller Bildung im Zhili-/Shijiazhuang-Raum der frühen Republikzeit.",
-        "originEn": "Zhang Liangbi was a documented promoter of industrial education in the Zhili/Shijiazhuang area in the early Republic.",
-        "aboutDe": "Zhang Liangbi förderte industrielle und technische Bildung im Zhili-Raum, als Shijiazhuang mit der Bahn zur Industriestadt wuchs. Regionale Darstellungen nennen ihn als konkrete Förderfigur.",
-        "aboutEn": "Zhang Liangbi promoted industrial and technical education in the Zhili area as Shijiazhuang grew with the railway into an industrial city. Regional accounts name him as a concrete patron figure. The name ranks among the few documented education-industry elites of the early rail city.",
-        "source": "https://read01.com/GK0JG.html",
-        "sourceLabel": "https://read01.com/GK0JG.html"
-      },
-      {
-        "name": "梁士诒 · Liang Shiyi",
-        "originDe": "Liang Shiyi war Beamter/Financier mit Bezug zu Bahnprojekten Nordchinas um Shijiazhuang.",
-        "originEn": "Liang Shiyi was an official/financier tied to North China rail projects around Shijiazhuang.",
-        "aboutDe": "Liang Shiyi war spätqingzeitlicher und republikanischer Finanz- und Bahnpolitiker und Premierminister; er hing an den Nordchina-Bahnprojekten, die Shijiazhuang als Knoten wachsen ließen. Bahnkapital und Peking-Politik überschnitten sich in seiner Karriere. Der Name steht für Beamten- und Finanzmacht im Bahnnorden.",
-        "aboutEn": "Liang Shiyi was a late-Qing and Republican finance and railway politician and premier; he was tied to the North China rail projects that grew Shijiazhuang as a node. Rail capital and Beijing politics overlapped in his career. The name stands for official and financial power in the rail north.",
-        "source": "https://en.wikipedia.org/wiki/Liang_Shiyi",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Liang_Shiyi"
-      },
-      {
-        "name": "曹锟 · Cao Kun",
-        "originDe": "Cao Kun war Beiyang-Führer; Shijiazhuang lag in seinem nordchinesischen Machtfeld.",
-        "originEn": "Cao Kun was a Beiyang leader; Shijiazhuang lay in his north-China power field.",
-        "aboutDe": "Cao Kun war Beiyang-Kriegsherr und kurz Präsident der Republik; sein Zhili-Clique-Machtfeld umfasste die Bahnknoten Hebeis einschließlich Shijiazhuang. Militärkontrolle über Nordchina-Bahnlinien trug seinen Einfluss. Der Name steht für Clique-Macht der 1920er im Bahnnorden.",
-        "aboutEn": "Cao Kun was a Beiyang warlord and briefly republic president; his Zhili-clique power field covered Hebei rail nodes including Shijiazhuang. Military control of North China rail lines fed his influence. The name stands for 1920s clique power in the rail north.",
-        "source": "https://en.wikipedia.org/wiki/Cao_Kun",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Cao_Kun"
-      },
-      {
-        "name": "冯国璋 · Feng Guozhang",
-        "originDe": "Feng Guozhang war Beiyang-Führer mit Zhili-Bezug um Shijiazhuang.",
-        "originEn": "Feng Guozhang was a Beiyang leader with Zhili ties around Shijiazhuang.",
-        "aboutDe": "Feng Guozhang führte die Zhili-Clique und war amtierender Präsident der Republik; sein Machtfeld lag im nordchinesischen Bahn- und Provinzraum um Hebei. Shijiazhuang lag als Bahnknoten in diesem Feld. Der Name steht für Beiyang-Amtsmacht.",
-        "aboutEn": "Feng Guozhang led the Zhili clique and was acting president of the republic; his power field lay in the North China rail and provincial space around Hebei. Shijiazhuang as a rail node sat in that field. The name stands for Beiyang office power.",
-        "source": "https://en.wikipedia.org/wiki/Feng_Guozhang",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Feng_Guozhang"
-      },
-      {
-        "name": "孙殿英 · Sun Dianying",
-        "originDe": "Sun Dianying operierte als Militärfigur im weiteren Shijiazhuang-/Nordchina-Raum.",
-        "originEn": "Sun Dianying operated as a military figure in the wider Shijiazhuang/North China area.",
-        "aboutDe": "Sun Dianying war ein Kriegsherr der Republikzeit, bekannt für die Plünderung der Qing-Gräber; er operierte im weiteren Hebei-/Nordchina-Raum entlang der Bahnlinien. Shijiazhuang war ein strategischer Bahnknoten dieses Raums. Der Name steht für Militärgewalt der Kriegsherrenära.",
-        "aboutEn": "Sun Dianying was a Republican-era warlord known for looting Qing tombs; he operated in the wider Hebei/North China space along rail lines. Shijiazhuang was a strategic rail node of that space. The name stands for warlord-era military power.",
-        "source": "https://en.wikipedia.org/wiki/Sun_Dianying",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Sun_Dianying"
-      }
-    ],
+    "powerful": [],
     "vocab": [
       {
         "de": "der Familienname",
@@ -994,8 +948,8 @@
         "name": "阎宝航 · Yan Baohang",
         "originDe": "Yan Baohang war ein einflussreicher Nordost-Politiker und Aktivist mit Mukden-Bezug.",
         "originEn": "Yan Baohang was an influential Northeast politician and activist with Mukden ties.",
-        "aboutDe": "Öffentliche und politische Netzwerke banden ihn an Shenyang. Der Name erscheint in der Regionalgeschichte. Einfluss ersetzte hier reines Kaufmannsvermögen.",
-        "aboutEn": "Public and political networks tied him to Shenyang. The name appears in regional history. Influence here stands beside pure merchant wealth.",
+        "aboutDe": "Yan Baohang (1895–1968) aus Haicheng gründete nach seinem Abschluss an der Fengtian-Normalschule mit Mitschülern in Shenyang eine Schule für arme Kinder und spendete die Hälfte seines Gehalts. 1929 gründete er die Volksvereinigung für auswärtige Angelegenheiten der Provinz Liaoning, die von Zhang Xueliang finanziert wurde, und machte auf der Konferenz des Institute of Pacific Relations in Kyoto das „Tanaka-Memorandum“ bekannt; nach dem Zwischenfall vom 18. September 1931 setzte die japanische Armee ein Kopfgeld auf ihn aus.",
+        "aboutEn": "Yan Baohang (1895–1968) of Haicheng founded a school for poor children in Shenyang with fellow graduates of the Fengtian normal school and gave half his salary to it. In 1929 he founded the Liaoning People’s Association for Foreign Affairs, funded by Zhang Xueliang, and publicised the “Tanaka Memorial” at the Institute of Pacific Relations conference in Kyoto; after the 18 September 1931 incident the Japanese army put a price on his head.",
         "source": "https://en.wikipedia.org/wiki/Yan_Baohang",
         "sourceLabel": "https://en.wikipedia.org/wiki/Yan_Baohang"
       },
@@ -1003,8 +957,8 @@
         "name": "杜重远 · Du Zhongyuan",
         "originDe": "Du Zhongyuan war ein Industrieller und Publizist mit starkem Mukden/Shenyang-Bezug.",
         "originEn": "Du Zhongyuan was an industrialist and publicist with strong Mukden/Shenyang ties.",
-        "aboutDe": "Fabrik- und Medienengagement banden ihn an den Nordosten. Shenyang war ein Wirkungsort.",
-        "aboutEn": "Factory and media engagement tied him to the Northeast. Shenyang was a stage.",
+        "aboutDe": "Du Zhongyuan (1898–1943) aus Gongzhuling studierte Keramik in Tokio und gründete 1923 in Fengtian (Shenyang) die Keramikfirma Zhaoxin in Liaoning; 1927 beteiligte sich Zhang Xueliang mit 120 000 Yuan an ihr. 1927 wurde er stellvertretender Vorsitzender der Handelskammer von Fengtian und führte einen Protest der Kaufleute gegen Abgaben an; 1934 gründete er in Shanghai die Zeitschrift „Xinsheng“.",
+        "aboutEn": "Du Zhongyuan (1898–1943) of Gongzhuling studied ceramics in Tokyo and in 1923 founded the Liaoning Zhaoxin ceramics company in Fengtian (Shenyang); in 1927 Zhang Xueliang invested 120,000 yuan in it. In 1927 he became vice-chairman of the Fengtian chamber of commerce and led merchants’ protests against levies; in 1934 he founded the magazine Xinsheng in Shanghai.",
         "source": "https://en.wikipedia.org/wiki/Du_Zhongyuan",
         "sourceLabel": "https://en.wikipedia.org/wiki/Du_Zhongyuan"
       }
@@ -1140,15 +1094,15 @@
         "name": "溥仪 · Puyi (Mandschukuo)",
         "originDe": "Puyi war in Changchun als Kaiser von Mandschukuo ein namentlicher marionettenartiger Kolonialherrscher.",
         "originEn": "Puyi in Changchun as Manchukuo emperor was a named colonial puppet ruler.",
-        "aboutDe": "Die Hauptstadtfunktion Mandschukuos bindet den letzten Aisin-Gioro-Kaiser an Changchun. Das ist tragische, aber namentliche Macht — nicht abstrakte „Autoindustrie-Eliten“. Der Stadtbezug ist klar.",
-        "aboutEn": "Manchukuo capital functions bind the last Aisin-Gioro emperor to Changchun. This is tragic named power, not abstract “auto-industry elites”. The city link is clear."
+        "aboutDe": "Puyi, der letzte Kaiser der Qing, wurde 1932 Oberhaupt und 1934 Kaiser von Mandschukuo in der Hauptstadt Xinjing (Changchun). Die eigentliche Macht lag bei der japanischen Kwantung-Armee; im August 1945 dankte er ab und wurde von sowjetischen Truppen gefangen genommen.",
+        "aboutEn": "Puyi, the last Qing emperor, became head of Manchukuo in 1932 and its emperor in 1934, in the capital Xinjing (Changchun). Real power lay with the Japanese Kwantung Army; in August 1945 he abdicated and was captured by Soviet troops."
       },
       {
         "name": "郑孝胥 · Zheng Xiaoxu",
         "originDe": "Zheng Xiaoxu war Mandschukuo-Beamter mit Changchun-Sitz.",
         "originEn": "Zheng Xiaoxu was a Manchukuo official with Changchun seat.",
-        "aboutDe": "Amtsmacht in der Marionettenhauptstadt band ihn an Changchun. Einfluss war politisch-administrativ.",
-        "aboutEn": "Office power in the puppet capital tied him to Changchun. Influence was political-administrative.",
+        "aboutDe": "Zheng Xiaoxu (1860–1938) aus Min in Fuzhou, 1882 Erster der Provinzprüfung Fujians, wurde 1923 Vorsteher des kaiserlichen Haushalts des abgesetzten Kaisers Puyi. Er drängte Puyi, in die Mandschurei zu gehen, und wurde 1932 erster Premierminister von Mandschukuo in der Hauptstadt Xinjing (Changchun); er unterzeichnete das Japan-Mandschukuo-Protokoll, das Japan Stationierungsrechte einräumte, und wurde 1935 abgelöst.",
+        "aboutEn": "Zheng Xiaoxu (1860–1938) of Min county, Fuzhou, who came first in the 1882 Fujian provincial examination, became head of the imperial household of the deposed emperor Puyi in 1923. He urged Puyi to go to Manchuria and in 1932 became the first prime minister of Manchukuo in the capital Xinjing (Changchun); he signed the Japan–Manchukuo Protocol granting Japan the right to station troops, and was replaced in 1935.",
         "source": "https://en.wikipedia.org/wiki/Zheng_Xiaoxu",
         "sourceLabel": "https://en.wikipedia.org/wiki/Zheng_Xiaoxu"
       },
@@ -1174,8 +1128,8 @@
         "name": "罗振玉 · Luo Zhenyu",
         "originDe": "Luo Zhenyu wirkte als Gelehrter/Beamter im Mandschukuo-Umfeld um Changchun.",
         "originEn": "Luo Zhenyu worked as scholar/official in the Manchukuo milieu around Changchun.",
-        "aboutDe": "Bildungs- und Amtsprestige überschnitten sich. Changchun war politischer Kern.",
-        "aboutEn": "Educational and office prestige overlapped. Changchun was the political core.",
+        "aboutDe": "Luo Zhenyu (1866–1940) aus Huai’an war ein Pionier der Erforschung der Orakelknochen; er veröffentlichte ab 1913 die Sammlung „Yinxu shuqi“ und bestimmte 1910 als Erster den Fundort der Knochen als Yin-Ruinen bei Anyang. Als Anhänger der Qing-Restauration gehörte er zu den Förderern Mandschukuos und wirkte im Umfeld Puyis in der Hauptstadt Xinjing (Changchun).",
+        "aboutEn": "Luo Zhenyu (1866–1940) of Huai’an was a pioneer of oracle-bone studies; from 1913 he published the collection Yinxu shuqi and in 1910 was the first to identify the bones’ find spot as the Yin ruins at Anyang. A supporter of Qing restoration, he was among the backers of Manchukuo and worked in Puyi’s circle in the capital Xinjing (Changchun).",
         "source": "https://en.wikipedia.org/wiki/Luo_Zhenyu",
         "sourceLabel": "https://en.wikipedia.org/wiki/Luo_Zhenyu"
       }
@@ -1311,15 +1265,15 @@
         "name": "张廷阁 · Zhang Tingge",
         "originDe": "Zhang Tingge war ein bekannter nationaler Kapitalist Harbins in der Mehlmüllerei.",
         "originEn": "Zhang Tingge was a famed Harbin national capitalist in flour milling.",
-        "aboutDe": "Industriekapital in der CER-Stadt hinterließ namentliche Unternehmer. Harbin hatte russische und chinesische Kaufleute nebeneinander. Ein Personenname ersetzt generische „Auslandsnetzwerke“.",
-        "aboutEn": "Industrial capital in the CER city left named entrepreneurs. Harbin had Russian and Chinese merchants side by side. A personal name replaces generic “expatriate networks”."
+        "aboutDe": "Zhang Tingge (1875–1954) baute das von ihm in Wladiwostok begonnene Unternehmen Shuanghesheng aus und eröffnete später in Harbin Mehl- und Lederwerke unter diesem Namen. 1923 wurde er zum Vorsitzenden der Handelskammer von Harbin gewählt; nach der Kapitulation Japans 1945 war er Bürgermeister von Harbin, wo er 1954 starb.",
+        "aboutEn": "Zhang Tingge (1875–1954) expanded the Shuanghesheng business he had started in Vladivostok and later opened Shuanghesheng flour and leather works in Harbin. In 1923 he was elected head of the Harbin chamber of commerce; after Japan’s surrender in 1945 he was mayor of Harbin, where he died in 1954."
       },
       {
         "name": "武百祥 · Wu Baixiang",
         "originDe": "Wu Baixiang war Harbin Kaufmann und Warenhaus-Unternehmer.",
         "originEn": "Wu Baixiang was a Harbin merchant and department-store entrepreneur.",
-        "aboutDe": "Einzelhandelsvermögen prägte die Stadt. Harbin war sein Markt.",
-        "aboutEn": "Retail wealth shaped the city. Harbin was his market.",
+        "aboutDe": "Wu Baixiang (1878–1966) gründete in Harbin das Geschäft Tongji und baute das Kaufhaus Daluo Xin auf, aus dem später das Warenhaus Tongji hervorging. Im Dezember 1955 wurde Tongji in ein staatlich-privates Gemeinschaftsunternehmen umgewandelt, und Wu wurde Geschäftsführer der Harbiner Warenhausgesellschaft.",
+        "aboutEn": "Wu Baixiang (1878–1966) founded the Tongji shop in Harbin and built the Daluo Xin department store, from which the Tongji department store later grew. In December 1955 Tongji became a joint state-private enterprise and Wu became manager of the Harbin department-store company.",
         "source": "https://en.wikipedia.org/wiki/Harbin",
         "sourceLabel": "https://en.wikipedia.org/wiki/Harbin"
       },
@@ -1634,44 +1588,39 @@
     "powerful": [
       {
         "name": "曾国藩 · Zeng Guofan",
-        "originDe": "Zeng Guofan war der führende Qing-Staatsmann der Xiang-Armee; Nanjing war einer seiner zentralen politischen Schauplätze.",
-        "originEn": "Zeng Guofan was the leading Qing statesman of the Xiang Army; Nanjing was one of his central political stages.",
-        "aboutDe": "Als Generalgouverneur von Liangjiang saß die Macht um das Yamen in Nanjing. Sein Name steht für eine konkret belegte Beamten- und Militärdynastie der späten Qing-Zeit. Das ist spezifischer als das Label „Jinling-Kaufleute“.",
-        "aboutEn": "As Liangjiang governor-general, power sat around the yamen in Nanjing. His name stands for a concretely attested late-Qing official and military house. That is more specific than the label “Jinling merchants”."
+        "originDe": "Zeng Guofan eroberte als Führer der Xiang-Armee Nanjing und amtierte dort als Generalgouverneur von Liangjiang.",
+        "originEn": "Zeng Guofan took Nanjing as leader of the Xiang Army and served there as Liangjiang governor-general.",
+        "aboutDe": "Zeng Guofan (1811–1872) aus Xiangxiang in Hunan führte die Xiang-Armee gegen die Taiping. Im Juli 1864 eroberten seine Truppen unter seinem Bruder Zeng Guoquan die Taiping-Hauptstadt Tianjing (Nanjing). Zeng wurde Generalgouverneur von Liangjiang und starb 1872 in Nanjing in dem früheren Anwesen Hong Xiuquans.",
+        "aboutEn": "Zeng Guofan (1811–1872) of Xiangxiang, Hunan, led the Xiang Army against the Taiping. In July 1864 his forces under his brother Zeng Guoquan took the Taiping capital Tianjing (Nanjing). Zeng served as governor-general of Liangjiang and died in Nanjing in 1872 in Hong Xiuquan’s former mansion.",
+        "source": "https://en.wikipedia.org/wiki/Zeng_Guofan",
+        "sourceLabel": "en.wikipedia.org/wiki/Zeng_Guofan"
       },
       {
         "name": "蒋氏 · Chiang",
-        "originDe": "Chiang Kai-shek nutzte Nanjing als Machtzentrum in der republikzeitlichen Hauptstadtphase.",
-        "originEn": "Chiang Kai-shek used Nanjing as the power centre in the Republic’s capital period.",
-        "aboutDe": "Die Chiang-Familienpolitik band sich an die Hauptstadtfunktion. Das ist eine namentliche moderne Machtfamilie, keine abstrakte Eliteschicht. Die Hauptstadtjahre Nanjings sind der Schlüsselbezug.",
-        "aboutEn": "Chiang family politics bound to capital functions. This is a named modern power family, not an abstract elite layer. Nanjing’s capital years are the key city link."
+        "originDe": "Chiang Kai-shek machte Nanjing 1927 zum Sitz der Nationalregierung.",
+        "originEn": "Chiang Kai-shek made Nanjing the seat of the Nationalist government in 1927.",
+        "aboutDe": "Chiang Kai-shek (1887–1975) aus Fenghua in Zhejiang führte die Nordfeldexpedition der Nationalrevolutionären Armee. Am 18. April 1927 errichtete er mit Hu Hanmin und anderen in Nanjing eine Nationalregierung, die der Regierung in Wuhan gegenüberstand, und gab den Befehl zur Parteisäuberung in den eroberten Provinzen. Nanjing blieb bis 1937 und erneut 1946–1949 Hauptstadt der Republik China unter seiner Führung.",
+        "aboutEn": "Chiang Kai-shek (1887–1975) of Fenghua, Zhejiang, led the Northern Expedition of the National Revolutionary Army. On 18 April 1927, with Hu Hanmin and others, he set up a Nationalist government in Nanjing opposed to the Wuhan government and ordered a party purge in the recovered provinces. Nanjing remained the capital of the Republic of China under his leadership until 1937 and again in 1946–1949.",
+        "source": "https://zh.wikipedia.org/wiki/%E8%92%8B%E4%B8%AD%E6%AD%A3",
+        "sourceLabel": "zh.wikipedia.org/wiki/蒋介石"
       },
       {
         "name": "李鸿章 · Li Hongzhang (Liangjiang / Nanjing stage)",
         "originDe": "Li Hongzhang wirkte als Generalgouverneur von Liangjiang auch von Nanjing aus.",
         "originEn": "Li Hongzhang also acted as Liangjiang governor-general from Nanjing.",
-        "aboutDe": "Zwei-Jiang-Amtsmacht band hohe Qing-Beamte an Nanjing. Der Name ist national bekannt und lokal bühnentauglich. Er steht neben Zeng Guofan und Chiang.",
-        "aboutEn": "Liangjiang office power tied senior Qing officials to Nanjing. The name is nationally known and locally on stage. He stands beside Zeng Guofan and Chiang.",
+        "aboutDe": "Li Hongzhang (1823–1901) aus Hefei, Führer der Huai-Armee und später Generalgouverneur von Zhili, übernahm 1865 vertretungsweise das Amt des Generalgouverneurs von Liangjiang. Er verlegte das von Halliday Macartney geleitete Suzhou-Arsenal nach Nanjing, wo es am Yuhuatai als Jinling-Arsenal neu errichtet wurde und Ende der 1860er Jahre Kanonen, Lafetten und Munition herstellte.",
+        "aboutEn": "Li Hongzhang (1823–1901) of Hefei, leader of the Huai Army and later viceroy of Zhili, became acting governor-general of Liangjiang in 1865. He moved the Suzhou arsenal run by Halliday Macartney to Nanjing, where it was rebuilt at Yuhuatai as the Jinling Arsenal and by the late 1860s was making cannon, gun carriages and ammunition.",
         "source": "https://en.wikipedia.org/wiki/Li_Hongzhang",
         "sourceLabel": "https://en.wikipedia.org/wiki/Li_Hongzhang"
       },
       {
-        "name": "秦桧 · Qin Hui (Song; Nanjing/Jiankang memory)",
-        "originDe": "Qin Hui ist eine Song-zeitliche Machtfigur mit starker Jiankang/Nanjing-Erinnerungskultur.",
-        "originEn": "Qin Hui is a Song power figure with strong Jiankang/Nanjing memory culture.",
-        "aboutDe": "Historische Bewertung ist negativ, aber der Name ist lokal allgegenwärtig. Statuen und Erzählungen binden ihn an die Stadt. Er steht für dokumentierte historische Amtsmacht.",
-        "aboutEn": "Historical judgment is negative, but the name is locally ubiquitous. Statues and stories bind him to the city. He stands for documented historical office power.",
-        "source": "https://en.wikipedia.org/wiki/Qin_Hui",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Qin_Hui"
-      },
-      {
-        "name": "朱氏 · Ming (Zhu)",
-        "originDe": "Zhu Yuanzhang begründete die Ming mit Nanjing als früher Hauptstadt.",
-        "originEn": "Zhu Yuanzhang founded the Ming with Nanjing as early capital.",
-        "aboutDe": "Ming-Palast und Stadtausbau zeigen dynastische Macht. Der Kaiserclan der Zhu ist untrennbar mit Nanjing verbunden. Das Haus steht für vormoderne Herrschaftsvermögen.",
-        "aboutEn": "The Ming palace and city building show dynastic power. The Zhu imperial clan is inseparable from Nanjing. The house stands for pre-modern ruling wealth.",
-        "source": "https://en.wikipedia.org/wiki/Hongwu_Emperor",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Hongwu_Emperor"
+        "name": "朱氏 · Ming (Zhu Yuanzhang)",
+        "originDe": "Zhu Yuanzhang machte Nanjing (Yingtian) zur Ming-Hauptstadt.",
+        "originEn": "Zhu Yuanzhang made Nanjing (Yingtian) the Ming capital.",
+        "aboutDe": "Zhu Yuanzhang (1328–1398) eroberte 1356 Jiqing, benannte es in Yingtian (das heutige Nanjing) um und machte die Stadt zu seinem Stützpunkt. Am 23. Januar 1368 bestieg er in Yingtian den Thron und gründete die Ming-Dynastie; von dort aus ließ er die Yuan aus dem Norden vertreiben. Er starb 1398 im Kaiserpalast von Yingtian und wurde im Ming-Xiaoling bei Nanjing beigesetzt.",
+        "aboutEn": "Zhu Yuanzhang (1328–1398) took Jiqing in 1356, renamed it Yingtian (today’s Nanjing) and made the city his base. On 23 January 1368 he ascended the throne at Yingtian and founded the Ming dynasty; from there he drove the Yuan from the north. He died in 1398 in the Yingtian palace and was buried at Ming Xiaoling near Nanjing.",
+        "source": "https://zh.wikipedia.org/wiki/%E6%9C%B1%E5%85%83%E7%92%8B",
+        "sourceLabel": "zh.wikipedia.org/wiki/朱元璋"
       }
     ],
     "vocab": [
@@ -1803,44 +1752,37 @@
     "powerful": [
       {
         "name": "胡雪岩 · Hu Xueyan",
-        "originDe": "Hu Xueyan war ein bekannter spätqingzeitlicher Kaufmann aus Hangzhou/Jiangnan mit Beamtenrang.",
-        "originEn": "Hu Xueyan was a famed late-Qing Hangzhou/Jiangnan merchant with official rank.",
-        "aboutDe": "Wechselstuben und die Apotheke Hu Qing Yu Tang binden ihn an Hangzhou. Die Beamten-Kaufmanns-Kombination brachte enormen Reichtum und einen dramatischen Fall. Er ist Hangzhous namentlicher Kaufmanns-Inbegriff.",
-        "aboutEn": "Banks and the Hu Qing Yu Tang pharmacy bind him to Hangzhou. Official-merchant combination brought huge wealth and a dramatic collapse. He is Hangzhou’s named merchant exemplar."
+        "originDe": "Hu Xueyan baute in Hangzhou Geldhäuser und die Apotheke Hu Qing Yu Tang auf.",
+        "originEn": "Hu Xueyan built banks and the Hu Qing Yu Tang pharmacy in Hangzhou.",
+        "aboutDe": "Hu Xueyan (Hu Guangyong, 1823–1885) aus Jixi in Anhui zog mit dreizehn Jahren nach Hangzhou. Er übernahm ein Geldhaus und baute unter anderem die Fukang-Geldhäuser in Hangzhou und Shanghai auf; 1874 gründete er in der Daqingxiang beim Trommelturm die Apotheke Hu Qing Yu Tang. Nach der Rückeroberung Hangzhous durch die Qing unterstützte er Zuo Zongtang bei der Nachkriegsordnung; seine Residenz am Trommelturm steht heute noch.",
+        "aboutEn": "Hu Xueyan (Hu Guangyong, 1823–1885) of Jixi, Anhui, moved to Hangzhou at thirteen. He took over a money shop and built the Fukang banks in Hangzhou and Shanghai among other places; in 1874 he founded the Hu Qing Yu Tang pharmacy in Daqingxiang by the Drum Tower. After Qing forces retook Hangzhou he helped Zuo Zongtang with postwar relief; his residence by the Drum Tower still stands.",
+        "source": "https://zh.wikipedia.org/wiki/%E8%83%A1%E9%9B%AA%E5%B2%A9",
+        "sourceLabel": "zh.wikipedia.org/wiki/胡雪岩"
       },
       {
         "name": "钱氏 · Qian (Wuyue / Qian Liu)",
         "originDe": "Die Qian von Wuyue (钱镠) sind die klassische Herrscherfamilie mit Hangzhou als Zentrum.",
         "originEn": "The Qian of Wuyue (Qian Liu) are the classic ruling family with Hangzhou as centre.",
-        "aboutDe": "Qian Liu machte Hangzhou zum Machtkern von Wuyue. Dynastische Herrschaft und Stadtausbau sind historisch belegt. Der Name prägt Hangzhous vormoderne Machtgeschichte.",
-        "aboutEn": "Qian Liu made Hangzhou the power core of Wuyue. Dynastic rule and city building are historically attested. The name shapes Hangzhou’s pre-modern power history.",
+        "aboutDe": "Qian Liu (852–932) aus Lin’an bei Hangzhou gründete das Königreich Wuyue und wurde 907 von der späteren Liang-Dynastie zum König von Wuyue erhoben. Er ließ Deiche am Qiantang-Fluss bauen, legte im Taihu-Gebiet Schleusen und Wehre an und machte Hangzhou zur Hauptstadt seines Reiches.",
+        "aboutEn": "Qian Liu (852–932) of Lin’an near Hangzhou founded the kingdom of Wuyue and in 907 was made King of Wuyue by the Later Liang dynasty. He had seawalls built along the Qiantang River, set up sluices and weirs in the Taihu basin, and made Hangzhou the capital of his kingdom.",
         "source": "https://en.wikipedia.org/wiki/Qian_Liu",
         "sourceLabel": "https://en.wikipedia.org/wiki/Qian_Liu"
       },
       {
         "name": "张静江 · Zhang Jingjiang",
-        "originDe": "Zhang Jingjiang war ein vermögender Unterstützer der Revolution und Unternehmer mit Zhejiang/Hangzhou-Netz.",
-        "originEn": "Zhang Jingjiang was a wealthy revolutionary backer and entrepreneur with a Zhejiang/Hangzhou network.",
-        "aboutDe": "Zhang Jingjiang war vermögender Seiden- und Bankier-Unternehmer aus Zhejiang und finanzierte Sun Yat-sens Revolution. Hangzhou/Zhejiang war sein Netzwerk-Kern. Handelsvermögen trug nationale politische Macht.",
-        "aboutEn": "Zhang Jingjiang was a wealthy Zhejiang silk and banking entrepreneur who funded Sun Yat-sen’s revolution. Hangzhou/Zhejiang was the core of his network. Trade wealth carried national political power.",
-        "source": "https://en.wikipedia.org/wiki/Zhang_Jingjiang",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Zhang_Jingjiang"
-      },
-      {
-        "name": "胡庆余堂胡氏 · Hu (Hu Qing Yu Tang)",
-        "originDe": "Die Hu hinter Hu Qing Yu Tang sind das Apothekenhaus Hangzhous, eng mit Hu Xueyan verbunden.",
-        "originEn": "The Hu behind Hu Qing Yu Tang are Hangzhou’s pharmacy house, closely tied to Hu Xueyan.",
-        "aboutDe": "Die alte Apotheke ist ein sichtbares Vermögens- und Markenzeichen der Stadt. Kaufmannsphilanthropie und Medizinhandel überschnitten sich. Der Familien-/Markenname ist lokal zentral.",
-        "aboutEn": "The old pharmacy is a visible wealth and brand marker of the city. Merchant philanthropy and medicine trade overlapped. The family/brand name is locally central.",
-        "source": "https://en.wikipedia.org/wiki/Hu_Qing_Yu_Tang",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Hu_Qing_Yu_Tang"
+        "originDe": "Zhang Jingjiang (1877–1950) aus Nanxun, Kaufmann und Förderer Sun Yat-sens, Vorsitzender der Provinzregierung Zhejiang.",
+        "originEn": "Zhang Jingjiang (1877–1950) of Nanxun, merchant and supporter of Sun Yat-sen, chairman of the Zhejiang provincial government.",
+        "aboutDe": "Zhang Jingjiang (1877–1950) stammte aus einer reichen Familie in Nanxun; sein Großvater Zhang Songxian handelte zwischen Nanxun, Shanghai und Hangzhou mit Seide und Salz und galt als einer der „vier Elefanten“, der reichsten Familien Nanxuns. Zhang Jingjiang gründete 1903 in Paris die Handelsfirma Tongyun, die mit chinesischer Seide, Tee und Antiquitäten handelte, und finanzierte Sun Yat-sens Revolution. Als Vorsitzender der Provinzregierung von Zhejiang mit Sitz in Hangzhou ließ er das Kraftwerk Hangzhou, die Hangjiang-Eisenbahn und mehrere Fernstraßen bauen und richtete 1929 in Hangzhou die Westsee-Ausstellung aus; im November 1930 trat er zurück.",
+        "aboutEn": "Zhang Jingjiang (1877–1950) came from a wealthy family in Nanxun; his grandfather Zhang Songxian traded silk and salt between Nanxun, Shanghai and Hangzhou and was counted among the “four elephants”, the richest families of Nanxun. In 1903 Zhang Jingjiang founded the trading company Tongyun in Paris, dealing in Chinese silk, tea and antiques, and he funded Sun Yat-sen’s revolution. As chairman of the Zhejiang provincial government, seated in Hangzhou, he oversaw construction of the Hangzhou power plant, the Hangjiang railway and several highways, and in 1929 he staged the West Lake Expo in Hangzhou; he resigned in November 1930.",
+        "source": "https://zh.wikipedia.org/wiki/张静江",
+        "sourceLabel": "zh.wikipedia.org"
       },
       {
         "name": "王文韶 · Wang Wenshao",
         "originDe": "Wang Wenshao war spätqingzeitlicher Großbeamter mit Hangzhou-/Zhejiang-Bezug.",
         "originEn": "Wang Wenshao was a late-Qing grand official with Hangzhou/Zhejiang ties.",
-        "aboutDe": "Hohe Ämter verkörperten namentliche Macht. Zhejiang-Hauptstadtfunktionen liefen über Hangzhou. Sein Name steht für Beamtenvermögen der Region.",
-        "aboutEn": "High office embodied named power. Zhejiang capital functions ran through Hangzhou. His name stands for regional official wealth.",
+        "aboutDe": "Wang Wenshao (1832–1908) aus Renhe in der Präfektur Hangzhou wurde 1852 Jinshi und stieg zum Generalgouverneur von Yunnan und Guizhou und später von Zhili auf; 1898 trat er in den Großen Rat ein. 1907 zog er sich nach Hangzhou zurück und lebte in seinem Anwesen in der Qingyin-Gasse; die Residenz des Großsekretärs Wang Wenshao steht heute auf der Liste der städtischen Kulturdenkmäler von Hangzhou.",
+        "aboutEn": "Wang Wenshao (1832–1908) of Renhe in Hangzhou prefecture became a jinshi in 1852 and rose to governor-general of Yunnan and Guizhou and later of Zhili; in 1898 he entered the Grand Council. In 1907 he retired to Hangzhou and lived in his residence on Qingyin Lane; the residence of Grand Secretary Wang Wenshao is now on Hangzhou’s list of municipal heritage sites.",
         "source": "https://en.wikipedia.org/wiki/Wang_Wenshao",
         "sourceLabel": "https://en.wikipedia.org/wiki/Wang_Wenshao"
       }
@@ -2176,8 +2118,8 @@
         "name": "陈宝琛 · Chen Baochen",
         "originDe": "Chen Baochen war Qing-/Republik-Beamter aus Fuzhou.",
         "originEn": "Chen Baochen was a Qing/Republican official from Fuzhou.",
-        "aboutDe": "Hof- und Provinzämter trugen Einfluss. Fuzhou ist Herkunft.",
-        "aboutEn": "Court and provincial offices carried influence. Fuzhou is the origin.",
+        "aboutDe": "Chen Baochen (1848–1935) aus Luozhou im Kreis Min bei Fuzhou wurde 1868 Jinshi und gehörte in der späten Qing-Zeit zur Reformgruppe der „Qingliu“. 1905 leitete er die Eisenbahngesellschaft Fujians und beaufsichtigte die Fujian-Hochschule, die heutige Erste Mittelschule von Fuzhou; 1907 gründete er die Lehrerschule von ganz Fujian. Ab 1911 war er Lehrer des jungen Kaisers Puyi; seine Privatbibliothek von 100 000 Bänden galt als die größte Fujians.",
+        "aboutEn": "Chen Baochen (1848–1935) of Luozhou in Min county near Fuzhou became a jinshi in 1868 and belonged to the reformist “Qingliu” group of late-Qing officials. In 1905 he headed the Fujian railway company and supervised the Fujian Higher School, today’s Fuzhou No. 1 Middle School; in 1907 he founded the All-Fujian Normal School. From 1911 he was tutor to the young emperor Puyi; his private library of 100,000 volumes was regarded as the largest in Fujian.",
         "source": "https://en.wikipedia.org/wiki/Chen_Baochen",
         "sourceLabel": "https://en.wikipedia.org/wiki/Chen_Baochen"
       },
@@ -2319,20 +2261,11 @@
     },
     "powerful": [
       {
-        "name": "程矞采 · Cheng Yucai",
-        "originDe": "Cheng Yucai war ein Qing-Provinzialbeamter mit Sitzbezug Nanchang.",
-        "originEn": "Cheng Yucai was a Qing provincial official with seat ties to Nanchang.",
-        "aboutDe": "Cheng Yucai war Qing-Beamter mit Jiangxi-/Nanchang-Bezug und erscheint in der Provinzelite. Amtskarrieren liefen über die Provinzhauptstadt Nanchang. Der Name steht für Beamtenmacht der Region.",
-        "aboutEn": "Cheng Yucai was a Qing official with Jiangxi/Nanchang ties and appears in the provincial elite. Office careers ran through provincial capital Nanchang. The name stands for regional official power.",
-        "source": "https://en.wikipedia.org/wiki/Nanchang",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Nanchang"
-      },
-      {
         "name": "李烈钧 · Li Liejun",
         "originDe": "Li Liejun war ein republikanischer Militärpolitiker mit Jiangxi-/Nanchang-Bezug.",
         "originEn": "Li Liejun was a Republican military-political figure with Jiangxi/Nanchang ties.",
-        "aboutDe": "Li Liejun war Xinhai-Revolutionär und Militärführer Jiangxis; Nanchang war politisches Zentrum seines Wirkens. Er stellte Truppen und verwaltete Provinzmacht in der frühen Republik. Der Name steht für revolutionäre Militärpolitik in der Jiangxi-Hauptstadt.",
-        "aboutEn": "Li Liejun was a Xinhai revolutionary and Jiangxi military leader; Nanchang was the political centre of his work. He raised troops and wielded provincial power in the early republic. The name stands for revolutionary military politics in the Jiangxi capital.",
+        "aboutDe": "Li Liejun (1882–1946) aus Wuning in der Präfektur Nanchang wurde 1912 von der Provinzversammlung Jiangxis zum Militärgouverneur (Dudu) von Jiangxi gewählt und führte von der Provinzhauptstadt aus Finanzreformen durch. Im Juli 1913 erklärte er in Hukou die Unabhängigkeit Jiangxis gegen Yuan Shikai; im August 1913 besetzten die Nordtruppen Nanchang, und Li floh nach Japan.",
+        "aboutEn": "Li Liejun (1882–1946) of Wuning in Nanchang prefecture was elected military governor (dudu) of Jiangxi by the provincial assembly in 1912 and carried out financial reforms from the provincial capital. In July 1913 he declared Jiangxi independent of Yuan Shikai at Hukou; northern troops occupied Nanchang in August 1913 and Li fled to Japan.",
         "source": "https://en.wikipedia.org/wiki/Li_Liejun",
         "sourceLabel": "https://en.wikipedia.org/wiki/Li_Liejun"
       },
@@ -2340,19 +2273,28 @@
         "name": "熊式辉 · Xiong Shihui",
         "originDe": "Xiong Shihui regierte Jiangxi in der Nanjing-Dekade mit Sitz Nanchang.",
         "originEn": "Xiong Shihui governed Jiangxi in the Nanjing decade with seat at Nanchang.",
-        "aboutDe": "Als Provinzvorsitzender kontrollierte er Verwaltung und Sicherheit. Nanchang war sein Amtssitz. Der Name steht für namentliche Hauptstadtmacht.",
-        "aboutEn": "As provincial chairman he controlled administration and security. Nanchang was his seat. The name stands for named capital power.",
+        "aboutDe": "Xiong Shihui wurde am 15. Dezember 1931 Vorsitzender der Provinzregierung von Jiangxi mit Sitz in Nanchang. Während seiner Amtszeit trieb er städtische Bauprojekte in Nanchang voran, darunter den Hubin-Park, Brücken und Straßen, und schaffte mehr als 120 Steuern und Abgaben ab; 1940 gründete er die Zhongzheng-Universität.",
+        "aboutEn": "Xiong Shihui became chairman of the Jiangxi provincial government, seated in Nanchang, on 15 December 1931. During his rule he pushed urban works in Nanchang, including Hubin Park, bridges and roads, and abolished more than 120 taxes and levies; in 1940 he founded Zhongzheng University.",
         "source": "https://en.wikipedia.org/wiki/Xiong_Shihui",
         "sourceLabel": "https://en.wikipedia.org/wiki/Xiong_Shihui"
       },
       {
-        "name": "蔡公时 · Cai Gongshi",
-        "originDe": "Cai Gongshi war ein republikanischer Diplomat und Beamter mit Jiangxi-Wurzeln; Nanchang ist Provinzbezug.",
-        "originEn": "Cai Gongshi was a Republican diplomat and official with Jiangxi roots; Nanchang is the provincial link.",
-        "aboutDe": "Nationale Ämter und Herkunft überschnitten sich. Die Provinzhauptstadt bleibt Erinnerungsort. Der Name ist historisch belegt.",
-        "aboutEn": "National offices and origin overlapped. The provincial capital remains a memory place. The name is historically attested.",
-        "source": "https://en.wikipedia.org/wiki/Cai_Gongshi",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Cai_Gongshi"
+        "name": "朱权 · Zhu Quan",
+        "originDe": "Zhu Quan (1378–1448), 17. Sohn des Ming-Gründers, Prinz von Ning mit Sitz in Nanchang.",
+        "originEn": "Zhu Quan (1378–1448), seventeenth son of the Ming founder, Prince of Ning seated in Nanchang.",
+        "aboutDe": "Zhu Quan (1378–1448), der 17. Sohn des Ming-Gründers Zhu Yuanzhang, war zunächst als Prinz von Ning in Daning an der Nordgrenze belehnt. Nach dem Thronantritt seines Bruders Zhu Di wurde er im Februar 1403 nach Nanchang umgesiedelt und seiner Truppen beraubt; Zhu Di bestimmte das Gebäude der Provinzverwaltung (Buzhengsi) zu seiner Residenz. In Nanchang wandte er sich dem Daoismus, dem Qin-Spiel und der Literatur zu; 1428 bat er den Kaiser, ihm Ackerland im Dorf Guancheng nahe der Stadt Nanchang zu schenken.",
+        "aboutEn": "Zhu Quan (1378–1448), the seventeenth son of the Ming founder Zhu Yuanzhang, was first enfeoffed as Prince of Ning at Daning on the northern frontier. After his brother Zhu Di took the throne, he was moved to Nanchang in February 1403 and stripped of his troops; Zhu Di ordered that the provincial administration (Buzhengsi) building serve as his residence. In Nanchang he turned to Daoism, the qin and literature; in 1428 he asked the emperor to grant him farmland in Guancheng village near the city of Nanchang.",
+        "source": "https://zh.wikipedia.org/wiki/朱权",
+        "sourceLabel": "zh.wikipedia.org"
+      },
+      {
+        "name": "朱培德 · Zhu Peide",
+        "originDe": "Zhu Peide (1889–1937) aus Lufeng in Yunnan, Kommandeur der 3. Armee der Nationalrevolutionären Armee und 1927 Vorsitzender der Provinzregierung von Jiangxi.",
+        "originEn": "Zhu Peide (1889–1937) of Lufeng, Yunnan, commander of the 3rd Army of the National Revolutionary Army and chairman of the Jiangxi provincial government in 1927.",
+        "aboutDe": "Zhu Peide (1889–1937) aus Lufeng in Yunnan, Absolvent der Militärakademie in Kunming, befehligte die 3. Armee der Nationalrevolutionären Armee und wurde im Februar 1927 Vorsitzender der Provinzregierung von Jiangxi. Im April 1927 ernannte er seinen früheren Mitschüler Zhu De zum Leiter der Polizei von Nanchang. Ende Juli 1927 ging er zur Erholung auf den Lushan und übertrug Zhu De die Verantwortung für die Angelegenheiten in Nanchang, was objektiv die Voraussetzungen für den Nanchang-Aufstand vom 1. August 1927 schuf.",
+        "aboutEn": "Zhu Peide (1889–1937) of Lufeng, Yunnan, a graduate of the Kunming military academy, commanded the 3rd Army of the National Revolutionary Army and became chairman of the Jiangxi provincial government in February 1927. In April 1927 he appointed his former classmate Zhu De chief of the Nanchang police. At the end of July 1927 he went to Mount Lu to recuperate and left Zhu De in charge of affairs in Nanchang, which in practice helped make the Nanchang Uprising of 1 August 1927 possible.",
+        "source": "https://zh.wikipedia.org/wiki/朱培德",
+        "sourceLabel": "zh.wikipedia.org"
       }
     ],
     "vocab": [
@@ -2486,8 +2428,8 @@
         "name": "韩复榘 · Han Fuju",
         "originDe": "Han Fuju war Militärherrscher Shandong mit Machtzentrum Jinan in der Republikzeit.",
         "originEn": "Han Fuju was Shandong’s military ruler with Jinan as power centre in the Republican era.",
-        "aboutDe": "Als Provinzvorsitzender kontrollierte er Militär und Finanzen von Jinan aus. Namentliche Kriegsherrenmacht prägte die Stadt. Vermögen und Ämter hingen an seiner Herrschaft.",
-        "aboutEn": "As provincial chairman he controlled military and finance from Jinan. Named warlord power shaped the city. Wealth and offices hung on his rule.",
+        "aboutDe": "Han Fuju (1890–1938) aus Bazhou in Zhili war einer der „Dreizehn Leibwächter“ Feng Yuxiangs und wurde Vorsitzender der Provinzregierung Shandong mit Sitz in Jinan. Während seiner Amtszeit holte er Liang Shuming nach Shandong, um eine groß angelegte Bewegung zum ländlichen Wiederaufbau durchzuführen; 1937 gab er Jinan vor dem japanischen Vormarsch auf und wurde im Januar 1938 auf Befehl Chiang Kai-sheks hingerichtet.",
+        "aboutEn": "Han Fuju (1890–1938) of Bazhou in Zhili was one of Feng Yuxiang’s “Thirteen Bodyguards” and became chairman of the Shandong provincial government, seated in Jinan. During his rule he brought Liang Shuming to Shandong to run a large rural reconstruction movement; in 1937 he abandoned Jinan before the Japanese advance and was executed on Chiang Kai-shek’s orders in January 1938.",
         "source": "https://en.wikipedia.org/wiki/Han_Fuju",
         "sourceLabel": "https://en.wikipedia.org/wiki/Han_Fuju"
       },
@@ -2495,8 +2437,8 @@
         "name": "张宗昌 · Zhang Zongchang",
         "originDe": "Zhang Zongchang war ein Kriegsherr mit starkem Shandong-/Jinan-Bezug in den 1920er Jahren.",
         "originEn": "Zhang Zongchang was a warlord with strong Shandong/Jinan ties in the 1920s.",
-        "aboutDe": "Zhang Zongchang war in den 1920ern Kriegsherr mit starkem Shandong-/Jinan-Bezug und kontrollierte zeitweise die Provinz. Militärmacht trug brutale Provinzkontrolle von Jinan aus. Der Name ist mit der Kriegsherrenzeit Jinan verbunden.",
-        "aboutEn": "Zhang Zongchang was a 1920s warlord with strong Shandong/Jinan ties and at times controlled the province. Military power carried harsh provincial control from Jinan. The name is tied to Jinan’s warlord era.",
+        "aboutDe": "Zhang Zongchang (1881–1932) aus Ye in Shandong wurde im April 1925 Militärgouverneur für Shandong und beherrschte die Provinz und Qingdao von Jinan aus. Er kontrollierte die Waffenfabriken von Dezhou und die Waffenfabrik in der Neustadt von Jinan und ließ sie ausbauen; Ende April 1928 floh er vor der Nordfeldexpedition aus Jinan.",
+        "aboutEn": "Zhang Zongchang (1881–1932) of Ye county, Shandong, became military governor of Shandong in April 1925 and controlled the province and Qingdao from Jinan. He held and expanded the Dezhou arsenal and the arsenal in Jinan’s new town; at the end of April 1928 he fled Jinan ahead of the Northern Expedition.",
         "source": "https://en.wikipedia.org/wiki/Zhang_Zongchang",
         "sourceLabel": "https://en.wikipedia.org/wiki/Zhang_Zongchang"
       },
@@ -2504,8 +2446,8 @@
         "name": "潘复 · Pan Fu",
         "originDe": "Pan Fu war republikanischer Politiker und Premier mit Shandong-Wurzeln und Jinan-Bezug.",
         "originEn": "Pan Fu was a Republican politician and premier with Shandong roots and Jinan ties.",
-        "aboutDe": "Nationale Ämter und regionale Herkunft überschnitten sich. Als Shandong-Figur bleibt Jinan politischer Bezugsort. Der Name steht für politische Macht neben Kaufmannsdynastien.",
-        "aboutEn": "National offices and regional origin overlapped. As a Shandong figure Jinan remains a political place of reference. The name stands for political power beside merchant dynasties.",
+        "aboutDe": "Pan Fu (1883–1936) aus Jining in Shandong wurde 1913 Leiter der Industriebehörde der Provinz Shandong und bereitete für den Militärgouverneur Jin Yunpeng die Gründung der Baumwollspinnerei Lufeng in Jinan vor. 1925 ernannte ihn Zhang Zongchang als Militärgouverneur von Shandong zu seinem leitenden Berater; 1927 wurde Pan letzter Ministerpräsident der Beiyang-Regierung unter Zhang Zuolin.",
+        "aboutEn": "Pan Fu (1883–1936) of Jining, Shandong, became head of Shandong’s industry department in 1913 and helped military governor Jin Yunpeng set up the Lufeng cotton mill in Jinan. In 1925 Zhang Zongchang, then military governor of Shandong, made him his chief adviser; in 1927 Pan became the last premier of the Beiyang government under Zhang Zuolin.",
         "source": "https://en.wikipedia.org/wiki/Pan_Fu",
         "sourceLabel": "https://en.wikipedia.org/wiki/Pan_Fu"
       },
@@ -4887,8 +4829,8 @@
         "name": "左宗棠 · Zuo Zongtang",
         "originDe": "Zuo Zongtang verwaltete den Nordwesten; Lanzhou war eine Schlüsselbasis.",
         "originEn": "Zuo Zongtang managed the Northwest; Lanzhou was a key base.",
-        "aboutDe": "Xiang-Armee-Systeme und Selbststärkungsunternehmen hinterließen namentliche Spuren. Lanzhous Hauptstadtfunktion erbt sein Verwaltungserbe. Leere „Nordwest-Eliten“-Labels werden nicht aufgefüllt.",
-        "aboutEn": "Xiang Army systems and self-strengthening enterprises left named traces. Lanzhou’s capital function inherits his administrative legacy. Empty “Northwest elite” labels are not used as padding."
+        "aboutDe": "Zuo Zongtang (1812–1885) aus Xiangyin in Hunan zog im Juli 1872 mit seinem Heer in Lanzhou ein, um die Rückeroberung Xinjiangs vorzubereiten. In Lanzhou gründete er das Lanzhou-Arsenal (auch Gansu-Arsenal), das Waffen für den Westfeldzug herstellte, sowie die Gansu-Wollweberei, die erste maschinelle Textilfabrik Chinas.",
+        "aboutEn": "Zuo Zongtang (1812–1885) of Xiangyin, Hunan, moved his army into Lanzhou in July 1872 to prepare the reconquest of Xinjiang. In Lanzhou he founded the Lanzhou Arsenal (also called the Gansu Arsenal), which made weapons for the western campaign, and the Gansu Wool Weaving Bureau, China’s first mechanised textile mill."
       },
       {
         "name": "邓宝珊 · Deng Baoshan",
@@ -4903,8 +4845,8 @@
         "name": "马福祥 · Ma Fuxiang",
         "originDe": "Ma Fuxiang war Nordwest-Ma-Clique-Führer mit Gansu-/Lanzhou-Bezug.",
         "originEn": "Ma Fuxiang was a Northwest Ma-clique leader with Gansu/Lanzhou ties.",
-        "aboutDe": "Ma Fuxiang gehörte zur Nordwest-Ma-Clique und war Militär- und Zivilgouverneur in Gansu; Lanzhou war Verwaltungssitz. Militärmacht und Amtskontrolle trugen regionalen Einfluss. Der Name steht für die Ma-Herrschaft im Nordwesten.",
-        "aboutEn": "Ma Fuxiang belonged to the Northwest Ma clique and was military and civil governor in Gansu; Lanzhou was the administrative seat. Military power and office control fed regional influence. The name stands for Ma rule in the Northwest.",
+        "aboutDe": "Ma Fuxiang (1876–1932) aus Hezhou in Gansu wurde 1910 Befehlshaber der westlichen Patrouillentruppen mit Standort Lanzhou. 1920 war die Pekinger Regierung bereit, ihn zum Militärgouverneur von Gansu zu ernennen, doch der Widerstand anderer Generäle verhinderte dies; später war er Vorsitzender der Kommission für mongolische und tibetische Angelegenheiten.",
+        "aboutEn": "Ma Fuxiang (1876–1932) of Hezhou, Gansu, became commander of the western patrol forces, stationed in Lanzhou, in 1910. In 1920 the Beijing government was ready to appoint him military governor of Gansu, but opposition from other generals prevented it; he later chaired the Commission for Mongolian and Tibetan Affairs.",
         "source": "https://en.wikipedia.org/wiki/Ma_Fuxiang",
         "sourceLabel": "https://en.wikipedia.org/wiki/Ma_Fuxiang"
       },
@@ -5222,37 +5164,28 @@
         "name": "马鸿逵 · Ma Hongkui",
         "originDe": "Ma Hongkui regierte Ningxia mit Hauptstadt Yinchuan.",
         "originEn": "Ma Hongkui governed Ningxia with capital Yinchuan.",
-        "aboutDe": "Die Ma-Familie übte namentliche Herrschaft aus. Yinchuan war Verwaltungs- und Machtzentrum. Land- und Militärkontrolle trugen das Vermögen.",
-        "aboutEn": "The Ma family exercised named rule. Yinchuan was administrative and power centre. Land and military control carried the wealth.",
+        "aboutDe": "Ma Hongkui (1892–1970) aus Hezhou, Sohn von Ma Fuxiang, war 17 Jahre lang Vorsitzender der Provinzregierung Ningxia und vereinte Militär, Verwaltung und Parteiapparat in seiner Hand, weshalb er „Ningxia-König“ genannt wurde. Er förderte Baumpflanzungen in Ningxia; im September 1949 verließ er Yinchuan und ging über Chongqing nach Taiwan.",
+        "aboutEn": "Ma Hongkui (1892–1970) of Hezhou, son of Ma Fuxiang, was chairman of the Ningxia provincial government for 17 years, holding military, civil and party power, and was called the “King of Ningxia”. He promoted tree planting in Ningxia; in September 1949 he left Yinchuan and went to Taiwan via Chongqing.",
         "source": "https://en.wikipedia.org/wiki/Ma_Hongkui",
         "sourceLabel": "https://en.wikipedia.org/wiki/Ma_Hongkui"
       },
       {
-        "name": "马福祥 · Ma Fuxiang",
-        "originDe": "Ma Fuxiang war eine frühere Führungsfigur der Ma-Clique mit Ningxia-/Nordwest-Bezug.",
-        "originEn": "Ma Fuxiang was an earlier Ma-clique leader with Ningxia/Northwest ties.",
-        "aboutDe": "Familienmacht der Ma überspannte den Nordwesten. Yinchuan wurde später Hauptsitz der Herrschaft.",
-        "aboutEn": "Ma family power spanned the Northwest. Yinchuan later became the main seat of rule.",
-        "source": "https://en.wikipedia.org/wiki/Ma_Fuxiang",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Ma_Fuxiang"
+        "name": "赵良栋 · Zhao Liangdong",
+        "originDe": "Zhao Liangdong (1621–1697), Qing-General aus Ningxia (heute Yinchuan).",
+        "originEn": "Zhao Liangdong (1621–1697), Qing general from Ningxia (today Yinchuan).",
+        "aboutDe": "Zhao Liangdong (1621–1697) wurde in einer Soldatenfamilie in der Garnison Ningxia geboren, dem heutigen Yinchuan. Als 1674 Offiziere in Ningxia meuterten und den Ningxia-Kommandanten Chen Fu töteten, zog Zhao mit hundert Mann nach Ningxia, ließ die Anführer festnehmen und hinrichten und wurde 1676 selbst Kommandant (Tidu) von Ningxia.",
+        "aboutEn": "Zhao Liangdong (1621–1697) was born into a military family in the Ningxia garrison, today’s Yinchuan. When Ningxia officers mutinied in 1674 and killed the Ningxia commander Chen Fu, Zhao went to Ningxia with a hundred men, had the ringleaders arrested and executed, and in 1676 became commander (tidu) of Ningxia himself.",
+        "source": "https://zh.wikipedia.org/wiki/%E8%B6%99%E8%89%AF%E6%A3%9F",
+        "sourceLabel": "zh.wikipedia.org"
       },
       {
-        "name": "马鸿宾 · Ma Hongbin",
-        "originDe": "Ma Hongbin war ein weiteres führendes Mitglied der Ma-Familie im Ningxia-Raum.",
-        "originEn": "Ma Hongbin was another leading Ma family member in the Ningxia area.",
-        "aboutDe": "Verwandtschaft und Militärämter banden ihn an die Clique. Yinchuan/Ningxia blieb Bezugsraum. Der Familienname steht für nordwestliche Macht.",
-        "aboutEn": "Kinship and military offices tied him to the clique. Yinchuan/Ningxia remained the reference space. The family name stands for Northwest power.",
-        "source": "https://en.wikipedia.org/wiki/Ma_Hongbin",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Ma_Hongbin"
-      },
-      {
-        "name": "董福祥 · Dong Fuxiang",
-        "originDe": "Dong Fuxiang war ein spätqingzeitlicher General mit Nordwest-Bezug; Ningxia liegt in diesem Raum.",
-        "originEn": "Dong Fuxiang was a late-Qing general with Northwest ties; Ningxia sits in that space.",
-        "aboutDe": "Militärmacht der Qing im Nordwesten prägte die Region. Yinchuan als spätere Hauptstadt erbt den Raumbezug. Der Name ist historisch belegt.",
-        "aboutEn": "Qing military power in the Northwest shaped the region. Yinchuan as later capital inherits the spatial link. The name is historically attested.",
-        "source": "https://en.wikipedia.org/wiki/Dong_Fuxiang",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Dong_Fuxiang"
+        "name": "马世龙 · Ma Shilong",
+        "originDe": "Ma Shilong (1594–1634), Ming-General aus der Garnison Ningxia, 1633 amtierender Kommandant von Ningxia.",
+        "originEn": "Ma Shilong (1594–1634), Ming general from the Ningxia garrison, acting commander of Ningxia in 1633.",
+        "aboutDe": "Ma Shilong (1594–1634) aus der Garnison Ningxia, dem heutigen Yinchuan, war ein Militärbeamter der späten Ming-Zeit und befehligte unter anderem die Truppen in Shanhaiguan. Als 1633 mongolische Truppen unter Ligdan Khan Ningxia angriffen und der Kommandant He Huchen fiel, wurde Ma zum amtierenden Kommandanten von Ningxia ernannt; innerhalb eines halben Jahres schlug er die Angreifer in mehreren Gefechten am Helan-Gebirge sowie bei Yuquanying und Zaoyuanbao. Er starb 1634 und wurde postum zum Taizi Taifu erhoben; seine Urenkel Ma Huibo, Ma Jibo, Ma Jianbo und Ma Dibo dienten in der Qing-Zeit als Offiziere.",
+        "aboutEn": "Ma Shilong (1594–1634) of the Ningxia garrison, today’s Yinchuan, was a late-Ming military officer who, among other commands, led the troops at Shanhai Pass. When Mongol forces under Ligdan Khan attacked Ningxia in 1633 and the commander He Huchen was killed, Ma was made acting commander of Ningxia; within half a year he defeated the invaders in several battles around the Helan Mountains and at Yuquanying and Zaoyuanbao. He died in 1634 and was posthumously made Grand Tutor of the Heir Apparent; his great-grandsons Ma Huibo, Ma Jibo, Ma Jianbo and Ma Dibo served as Qing officers.",
+        "source": "https://zh.wikipedia.org/wiki/马世龙",
+        "sourceLabel": "zh.wikipedia.org"
       }
     ],
     "vocab": [
@@ -5897,15 +5830,15 @@
         "name": "何鸿燊 · Stanley Ho",
         "originDe": "Die Familie Stanley Ho war zentral für Macaos Glücksspiel-Konzessionen.",
         "originEn": "The Stanley Ho family was central to Macau’s gaming concessions.",
-        "aboutDe": "Das Glücksspielmonopol brachte enormen Reichtum und politische Bindungen. Macaos Stadtwirtschaft hing an den Ho. Das ist eine namentliche Familie, kein Label „Macanese/Gaming-Gruppe“.",
-        "aboutEn": "Gaming monopoly brought huge wealth and political ties. Macau’s urban economy bound to the Ho. This is a named family, not a “Macanese/gaming group” label."
+        "aboutDe": "Stanley Ho (1921–2020), Enkel von Ho Tung’s Bruder Ho Fook, erhielt 1961 zusammen mit Yip Hon, Henry Fok und weiteren Partnern für ein Gebot von 3 167 000 Patacas das Glücksspielmonopol in Macau und gründete die Sociedade de Turismo e Diversões de Macau (STDM). Die STDM baute das Hotel Lisboa; 1972 gründete Ho in Hongkong die Shun Tak Holdings, die in Schifffahrt, Immobilien und Hotels tätig ist.",
+        "aboutEn": "Stanley Ho (1921–2020), grandson of Ho Tung’s brother Ho Fook, joined Yip Hon, Henry Fok and other partners in 1961 to win Macau’s gambling monopoly with a bid of 3,167,000 patacas and founded the Sociedade de Turismo e Diversões de Macau (STDM). STDM built the Hotel Lisboa; in 1972 Ho founded Shun Tak Holdings in Hong Kong, active in shipping, property and hotels."
       },
       {
         "name": "马万祺 · Ma Man-kei",
         "originDe": "Ma Man-kei war eine führende Macao Kaufmanns- und Politikfigur.",
         "originEn": "Ma Man-kei was a leading Macao merchant and political figure.",
-        "aboutDe": "Handel und öffentliche Ämter überschnitten sich. Der Name ist in Macao fest verankert. Er steht neben Stanley Ho.",
-        "aboutEn": "Trade and public offices overlapped. The name is firmly anchored in Macao. He stands beside Stanley Ho.",
+        "aboutDe": "Ma Man-kei (1919–2014) aus Nanhai in Guangdong zog 1941 nach Macau und war dort an den Firmen Hengfengyu, Hesheng und der Bank Dafeng beteiligt. Von 1948 bis 2010 war er in der Führung der Chinesischen Handelskammer von Macau, ab 1944 im Vorstand des Kiang-Wu-Hospitals; 1993 wurde er als erster Macauer Vizevorsitzender der Politischen Konsultativkonferenz des chinesischen Volkes.",
+        "aboutEn": "Ma Man-kei (1919–2014) of Nanhai, Guangdong, moved to Macau in 1941 and was involved there in the firms Hengfengyu and Hesheng and in the Tai Fung Bank. From 1948 to 2010 he held leading posts in the Macau Chinese Chamber of Commerce and from 1944 on the board of Kiang Wu Hospital; in 1993 he became the first Macau person to serve as a vice-chairman of the Chinese People’s Political Consultative Conference.",
         "source": "https://en.wikipedia.org/wiki/Ma_Man-kei",
         "sourceLabel": "https://en.wikipedia.org/wiki/Ma_Man-kei"
       },
@@ -5913,8 +5846,8 @@
         "name": "何贤 · Ho Yin",
         "originDe": "Ho Yin war ein zentraler Macao-Unternehmer und Vermittler vor 1999.",
         "originEn": "Ho Yin was a central Macao entrepreneur and intermediary before 1999.",
-        "aboutDe": "Wirtschaft und Politik liefen über seinen Einfluss. Der Name ist in der Macao-Geschichte prominent. Er steht neben Stanley Ho und Ma Man-kei.",
-        "aboutEn": "Business and politics ran through his influence. The name is prominent in Macao history. He stands beside Stanley Ho and Ma Man-kei.",
+        "aboutDe": "Ho Yin (1908–1983) aus Panyu floh 1941 aus dem besetzten Hongkong nach Macau und wurde im folgenden Jahr Geschäftsführer der von Ma Man-kei und anderen gegründeten Bank Dafeng; er setzte sich dafür ein, dass Macau eigenes Geld ausgab, weil es an Hongkong-Dollar fehlte. 1943 half er, die japanische Blockade an der Grenze von Gongbei zu beenden, und vermittelte bei einem Zusammenstoß zwischen portugiesischer Polizei und japanischen Agenten, was ihm den Beinamen „Außenminister“ von Macau einbrachte; 1945 kaufte er Hotels auf, um die vom Tourismus lebenden Bewohner zu stützen.",
+        "aboutEn": "Ho Yin (1908–1983) of Panyu fled occupied Hong Kong for Macau in 1941 and the next year became manager of the Tai Fung Bank set up by Ma Man-kei and others; he pressed for Macau to issue its own currency because Hong Kong dollars were scarce. In 1943 he helped end the Japanese blockade at the Gongbei border and mediated a clash between Portuguese police and Japanese agents, earning the nickname Macau’s “foreign minister”; in 1945 he bought hotels to support residents who lived from tourism.",
         "source": "https://en.wikipedia.org/wiki/Ho_Yin",
         "sourceLabel": "https://en.wikipedia.org/wiki/Ho_Yin"
       },
@@ -5922,8 +5855,8 @@
         "name": "崔世安 · Chui Sai On",
         "originDe": "Die Chui sind eine politische Familie Macaos; Chui Sai On war Chief Executive.",
         "originEn": "The Chui are a Macao political family; Chui Sai On was Chief Executive.",
-        "aboutDe": "Amtsmacht konzentrierte sich in der Sonderverwaltungszone. Der Familienname ist öffentlich bekannt. Macao ist der Wirkungsort.",
-        "aboutEn": "Office power concentrated in the SAR. The family name is publicly known.",
+        "aboutDe": "Chui Sai On (geb. 1957), Enkel des Bauunternehmers Cui Jiugen, stammt aus einer der „drei großen Familien“ Macaus; nach dem Studium in den USA gründete er in Macau ein Röntgen- und Laborunternehmen. Von 1999 bis 2009 war er Sekretär für Soziales und Kultur, von 2009 bis 2019 dritter und vierter Regierungschef der Sonderverwaltungsregion Macau.",
+        "aboutEn": "Chui Sai On (born 1957), grandson of the builder Cui Jiugen, comes from one of Macau’s “three great families”; after studying in the United States he founded an X-ray and medical laboratory business in Macau. He was Secretary for Social Affairs and Culture from 1999 to 2009 and the third and fourth Chief Executive of the Macau SAR from 2009 to 2019.",
         "source": "https://en.wikipedia.org/wiki/Fernando_Chui",
         "sourceLabel": "https://en.wikipedia.org/wiki/Fernando_Chui"
       }

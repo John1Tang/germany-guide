@@ -977,12 +977,12 @@
     "powerful": [
       {
         "name": "Botín (Santander)",
-        "originDe": "Die Botín-Familie ist untrennbar mit der Banco Santander und der Stadt Santander verbunden.",
-        "originEn": "The Botín family is inseparable from Banco Santander and the city of Santander.",
-        "aboutDe": "Das Bankhaus trägt den Stadtnamen und wurde von der Familie geführt. Vermögen und Einfluss begannen regional und wurden national. Santander ist der Ursprungssitz.",
-        "aboutEn": "The bank bears the city name and was led by the family. Wealth and influence began regionally and became national. Santander is the founding seat.",
-        "source": "https://en.wikipedia.org/wiki/Bot%C3%ADn_family",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Bot%C3%ADn_family"
+        "originDe": "Emilio Botín López führte die Banco de Santander von Santander aus.",
+        "originEn": "Emilio Botín López headed Banco de Santander from Santander.",
+        "aboutDe": "Emilio Botín López übernahm 1909 die Präsidentschaft der Banco de Santander mit Sitz in Santander. Unter ihm und später unter Emilio Botín-Sanz de Sautuola y López erweiterte die Bank ihr Geschäft in der Region und übernahm 1946 den Banco Mercantil de Santander. Die Bank behält bis heute ihren satzungsmäßigen Sitz in Santander.",
+        "aboutEn": "Emilio Botín López became president of Banco de Santander, based in Santander, in 1909. Under him and later under Emilio Botín-Sanz de Sautuola y López the bank expanded in the region and in 1946 absorbed Banco Mercantil de Santander. The bank still keeps its registered seat in Santander.",
+        "source": "https://es.wikipedia.org/wiki/Banco_Santander",
+        "sourceLabel": "es.wikipedia.org/wiki/Banco_Santander"
       },
       {
         "name": "Pereda",
@@ -997,19 +997,19 @@
         "name": "Pombo",
         "originDe": "Pombo war eine Santander Kaufmanns- und Bürgerfamilie.",
         "originEn": "Pombo was a Santander merchant and burgher family.",
-        "aboutDe": "Die Pombo gehören zu Santanders dokumentierten Handels- und Amtseliten der Hafenstadt. Seehandel trug das Vermögen an der Kantabrischen Küste.",
-        "aboutEn": "The Pombo rank among Santander’s documented trade and office elites of the port city. Sea trade built their fortune on the Cantabrian coast.",
+        "aboutDe": "Juan Pombo Conejo (1815–1889) aus Villada in Palencia, später 1. Marqués de Casa Pombo, war Kaufmann, Reeder und Bankier in Santander. 1857 war er einer der Gründer der Banco de Santander und erster Präsident ihres Verwaltungsrats; er gehörte zu den Gründern der Eisenbahngesellschaft, die die Strecke Alar–Santander baute, und war 1872 der größte Steuerzahler aus Industrie und Handel in Santander.",
+        "aboutEn": "Juan Pombo Conejo (1815–1889) of Villada, Palencia, later 1st Marquess of Casa Pombo, was a merchant, shipowner and banker in Santander. In 1857 he was a founding shareholder of Banco de Santander and first president of its board; he was a founder of the railway company that built the Alar–Santander line, and in 1872 he was Santander’s largest taxpayer in industry and commerce.",
         "source": "https://en.wikipedia.org/wiki/Santander,_Spain",
         "sourceLabel": "https://en.wikipedia.org/wiki/Santander,_Spain"
       },
       {
-        "name": "Vial",
-        "originDe": "Vial war eine Santander Unternehmer-/Bürgerfamilie.",
-        "originEn": "Vial was a Santander entrepreneurial/burgher family.",
-        "aboutDe": "Die Vials gehören zu Santanders dokumentierten Handels- und Finanzeliten der Hafenstadt. Seehandel trug das Vermögen an der Kantabrischen Küste. Der Name erscheint in der Stadt- und Wirtschaftsgeschichte Santanders.",
-        "aboutEn": "The Vials rank among Santander’s documented trade and finance elites of the port city. Sea trade built their fortune on the Cantabrian coast. The name appears in Santander’s civic and business history.",
-        "source": "https://en.wikipedia.org/wiki/Santander,_Spain",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Santander,_Spain"
+        "name": "López-Dóriga",
+        "originDe": "Victoriano López-Dóriga führte Reedereien in Santander und gründete den Real Club Marítimo mit.",
+        "originEn": "Victoriano López-Dóriga headed shipping firms in Santander and co-founded the Real Club Marítimo.",
+        "aboutDe": "Victoriano López-Dóriga Sañudo (1854–1938) diente in der spanischen Marine, führte zeitweise die Comandancia de Marina von Santander und trat 1902 in die Wirtschaft über. Er war Präsident der Compañía Vasco-Cantábrica de Navegación, der Asociación de Armadores Santanderinos und der spanischen Reedervereinigung. 1927 gehörte er zu den Gründern des Real Club Marítimo de Santander.",
+        "aboutEn": "Victoriano López-Dóriga Sañudo (1854–1938) served in the Spanish navy, briefly headed the naval command at Santander and in 1902 moved into business. He was president of the Compañía Vasco-Cantábrica de Navegación, of the Santander shipowners’ association and of the Spanish shipowners’ federation. In 1927 he was among the founders of the Real Club Marítimo de Santander.",
+        "source": "https://es.wikipedia.org/wiki/Victoriano_L%C3%B3pez-D%C3%B3riga",
+        "sourceLabel": "es.wikipedia.org/wiki/Victoriano_López-Dóriga"
       }
     ],
     "vocab": [
@@ -1140,49 +1140,49 @@
     },
     "powerful": [
       {
-        "name": "Cardona / Mendoza-Toledo lines",
-        "originDe": "Mendoza und verwandte kastilische Häuser hatten starke Toledo-Bezüge als Kaiserstadt.",
-        "originEn": "Mendoza and related Castilian houses had strong Toledo ties as imperial city.",
-        "aboutDe": "Toledo war geistliches und politisches Zentrum; Adelsfamilien hielten Ämter und Güter. Der Name Mendoza ist in der kastilischen Elite dokumentiert. Die Stadtbindung läuft über Hof und Erzbistum.",
-        "aboutEn": "Toledo was a spiritual and political centre; noble families held offices and estates. The Mendoza name is documented in the Castilian elite. The city bond runs through court and archbishopric.",
-        "source": "https://en.wikipedia.org/wiki/House_of_Mendoza",
-        "sourceLabel": "https://en.wikipedia.org/wiki/House_of_Mendoza"
+        "name": "Mendoza (Pedro González de Mendoza)",
+        "originDe": "Kardinal Pedro González de Mendoza war Erzbischof von Toledo und gründete das Hospital de Santa Cruz.",
+        "originEn": "Cardinal Pedro González de Mendoza was archbishop of Toledo and founded the Hospital de Santa Cruz.",
+        "aboutDe": "Pedro González de Mendoza (1428–1495), fünfter Sohn des Marquis von Santillana, wurde am 13. November 1482 Erzbischof von Toledo. 1494 erwirkte er eine päpstliche Bulle zur Gründung eines Hospitals für Findelkinder in Toledo und bestimmte testamentarisch sein Vermögen für den Bau und Unterhalt des Hospital de Santa Cruz. Das Gebäude beherbergt heute das Museo de Santa Cruz.",
+        "aboutEn": "Pedro González de Mendoza (1428–1495), fifth son of the Marquess of Santillana, became archbishop of Toledo on 13 November 1482. In 1494 he obtained a papal bull to found a hospital for foundlings in Toledo and by his will devoted his estate to building and maintaining the Hospital de Santa Cruz. The building now houses the Museo de Santa Cruz.",
+        "source": "https://es.wikipedia.org/wiki/Hospital_de_Santa_Cruz_(Toledo)",
+        "sourceLabel": "es.wikipedia.org/wiki/Hospital_de_Santa_Cruz_(Toledo)"
       },
       {
-        "name": "Ayala",
-        "originDe": "Ayala ist ein kastilisches Adelsgeschlecht mit Toledo-Raum-Bezug.",
-        "originEn": "Ayala is a Castilian noble house with Toledo-area ties.",
-        "aboutDe": "Die Ayala sind ein kastilisches Adelsgeschlecht; Lope García de Ayala und Nachfahren erscheinen in Chroniken und Ämtern Toledos. Land- und Hofkarrieren trugen den Status in der Königsstadt. Toledo bleibt genealogischer Bezug des Hauses.",
-        "aboutEn": "The Ayala are a Castilian noble house; Lope García de Ayala and descendants appear in Toledo chronicles and offices. Land and court careers sustained their standing in the royal city. Toledo remains the house’s genealogical reference.",
-        "source": "https://en.wikipedia.org/wiki/Lope_Garc%C3%ADa_de_Ayala",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Lope_Garc%C3%ADa_de_Ayala"
+        "name": "Cisneros",
+        "originDe": "Francisco Jiménez de Cisneros war Erzbischof von Toledo und Regent Kastiliens.",
+        "originEn": "Francisco Jiménez de Cisneros was archbishop of Toledo and regent of Castile.",
+        "aboutDe": "Francisco Jiménez de Cisneros (1436–1517) wurde 1495 Erzbischof von Toledo und damit Primas von Spanien. Er gründete die Universität von Alcalá und gab die Complutensische Polyglotte in Auftrag. Nach dem Tod Ferdinands des Katholischen war er 1516–1517 Regent Kastiliens; er starb auf dem Weg zur Begegnung mit Karl I.",
+        "aboutEn": "Francisco Jiménez de Cisneros (1436–1517) became archbishop of Toledo and primate of Spain in 1495. He founded the University of Alcalá and commissioned the Complutensian Polyglot Bible. After Ferdinand the Catholic’s death he was regent of Castile in 1516–1517; he died on his way to meet Charles I.",
+        "source": "https://es.wikipedia.org/wiki/Francisco_Jim%C3%A9nez_de_Cisneros",
+        "sourceLabel": "es.wikipedia.org/wiki/Francisco_Jiménez_de_Cisneros"
       },
       {
-        "name": "Fuensalida",
-        "originDe": "Die Grafen von Fuensalida gehören zum Toledo Adel.",
-        "originEn": "The Counts of Fuensalida belong to Toledo nobility.",
-        "aboutDe": "Die Grafen von Fuensalida waren ein Toledaner Adelshaus; der Palacio de Fuensalida in Toledo macht den Namen sichtbar. Land- und Stadtpatronage trugen den Status. Der Name ist architektonisch und genealogisch mit Toledo verbunden.",
-        "aboutEn": "The counts of Fuensalida were a Toledo noble house; the Palacio de Fuensalida in Toledo makes the name visible. Land and civic patronage sustained their standing. The name is architecturally and genealogically tied to Toledo.",
-        "source": "https://en.wikipedia.org/wiki/Palace_of_Fuensalida",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Palace_of_Fuensalida"
+        "name": "Fuensalida (Ayala)",
+        "originDe": "Pedro López de Ayala, 1. Graf von Fuensalida, ließ den Palacio de Fuensalida in Toledo errichten.",
+        "originEn": "Pedro López de Ayala, 1st Count of Fuensalida, had the Palacio de Fuensalida built in Toledo.",
+        "aboutDe": "Pedro López de Ayala y Castañeda, 1. Graf von Fuensalida, ließ den Palacio de Fuensalida in Toledo in der ersten Hälfte des 15. Jahrhunderts erbauen. Im 16. Jahrhundert diente der Palast der Kaiserin Isabella von Portugal als Hof, während am Alcázar gebaut wurde; sie starb dort am 30. April 1539. Heute ist der Palast Sitz der Präsidentschaft von Kastilien-La Mancha.",
+        "aboutEn": "Pedro López de Ayala y Castañeda, 1st Count of Fuensalida, had the Palacio de Fuensalida built in Toledo in the first half of the fifteenth century. In the sixteenth century the palace housed the court of Empress Isabella of Portugal while the Alcázar was being rebuilt; she died there on 30 April 1539. Today the palace is the seat of the presidency of Castilla-La Mancha.",
+        "source": "https://es.wikipedia.org/wiki/Palacio_de_Fuensalida",
+        "sourceLabel": "es.wikipedia.org/wiki/Palacio_de_Fuensalida"
       },
       {
         "name": "Silíceo",
-        "originDe": "Silíceo steht für eine einflussreiche Toledo Kirchen-/Gelehrtenmachtfigur des 16. Jahrhunderts.",
-        "originEn": "Silíceo stands for an influential Toledo church/scholarly power figure of the 16th century.",
-        "aboutDe": "Erzbistum Toledo bedeutete enorme Ressourcen. Der Name ist mit der Stadt verbunden. Einfluss war kirchlich-politisch.",
-        "aboutEn": "The Toledo archbishopric meant huge resources. The name is tied to the city. Influence was church-political.",
-        "source": "https://en.wikipedia.org/wiki/Toledo,_Spain",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Toledo,_Spain"
+        "originDe": "Juan Martínez Silíceo war Erzbischof und Kardinal von Toledo.",
+        "originEn": "Juan Martínez Silíceo was archbishop and cardinal of Toledo.",
+        "aboutDe": "Juan Martínez Silíceo (1477–1557) wurde 1545 Erzbischof von Toledo und 1555 von Papst Paul IV. zum Kardinal erhoben; er war der erste Erzbischof, der den Kardinalshut in der Kathedrale von Toledo empfing. Als Primas setzte er das Estatut der limpieza de sangre für die Zugangsberechtigung zu Ämtern durch. Er starb 1557 in Toledo und ist im Real Colegio de Doncellas Nobles begraben.",
+        "aboutEn": "Juan Martínez Silíceo (1477–1557) became archbishop of Toledo in 1545 and in 1555 was made a cardinal by Pope Paul IV; he was the first archbishop to receive the red hat in Toledo Cathedral. As primate he enforced the statute of limpieza de sangre for access to offices. He died in Toledo in 1557 and is buried in the Real Colegio de Doncellas Nobles.",
+        "source": "https://es.wikipedia.org/wiki/Juan_Mart%C3%ADnez_Sil%C3%ADceo",
+        "sourceLabel": "es.wikipedia.org/wiki/Juan_Martínez_Silíceo"
       },
       {
         "name": "Álvarez de Toledo",
-        "originDe": "Álvarez de Toledo ist das große kastilische Adelsgeschlecht mit Toledo-Bezug (Herzöge von Alba).",
-        "originEn": "Álvarez de Toledo is the great Castilian noble house with Toledo ties (Dukes of Alba).",
-        "aboutDe": "Die Álvarez de Toledo stellten die Herzöge von Alba und gehörten zum mächtigsten kastilischen Hochadel; Toledo ist Namensbezug. Grandeza und Landmacht trugen europäischen Einfluss.",
-        "aboutEn": "The Álvarez de Toledo produced the Dukes of Alba and ranked among Castile’s most powerful high nobility; Toledo is a name reference. Grandeeship and landed power fed European influence.",
-        "source": "https://en.wikipedia.org/wiki/%C3%81lvarez_de_Toledo",
-        "sourceLabel": "https://en.wikipedia.org/wiki/%C3%81lvarez_de_Toledo"
+        "originDe": "Die Álvarez de Toledo waren eine der führenden Familien der Stadt Toledo und stellten Alcaldes.",
+        "originEn": "The Álvarez de Toledo were one of Toledo’s leading families and supplied alcaldes.",
+        "aboutDe": "Die Álvarez de Toledo sind seit dem 12. Jahrhundert in Toledo belegt; Petrus Iulianiz (Pedro Illán) erscheint 1125 in der Stadt. Esteban Illán gilt als eigentlicher Begründer des Geschlechts und war Alcalde von Toledo; Nachfahren wie Álvaro Ibáñez und Garci Álvarez de Toledo amtierten ebenfalls als Alcalde mayor. Aus dem Haus gingen später die Herzöge von Alba hervor.",
+        "aboutEn": "The Álvarez de Toledo are attested in Toledo from the twelfth century; Petrus Iulianiz (Pedro Illán) appears in the city in 1125. Esteban Illán is regarded as the true founder of the line and was alcalde of Toledo; descendants such as Álvaro Ibáñez and Garci Álvarez de Toledo also served as alcalde mayor. The Dukes of Alba later came from this house.",
+        "source": "https://es.wikipedia.org/wiki/Casa_de_%C3%81lvarez_de_Toledo",
+        "sourceLabel": "es.wikipedia.org/wiki/Casa_de_Álvarez_de_Toledo"
       }
     ],
     "vocab": [
@@ -1322,15 +1322,6 @@
         "sourceLabel": "Wikipedia — Duke of Lerma"
       },
       {
-        "name": "Sandoval",
-        "originDe": "Haus Sandoval y Rojas; Cristóbal, 1. Herzog von Uceda.",
-        "originEn": "House of Sandoval y Rojas; Cristóbal, 1st Duke of Uceda.",
-        "aboutDe": "Cristóbal Gómez de Sandoval y de la Cerda (1581–1624), Sohn Lermas und 1. Herzog von Uceda, erbte den Günstlingsstatus unter Philipp III. und führte die Linie Sandoval am Hof weiter. Markgrafschaft Denia und verwandte Titel banden das Haus an Kastilien. Valladolid bleibt Bezug der Residenzzeit, getrennt von Lermas eigener Biografie.",
-        "aboutEn": "Cristóbal Gómez de Sandoval y de la Cerda (1581–1624), Lerma’s son and 1st Duke of Uceda, inherited the favourite’s role under Philip III and continued the Sandoval line at court. The marquisate of Denia and related titles tied the house to Castile. Valladolid remains the residence-era reference, distinct from Lerma’s own career.",
-        "source": "https://es.wikipedia.org/wiki/Casa_de_Sandoval_y_Rojas",
-        "sourceLabel": "Wikipedia — Casa de Sandoval y Rojas"
-      },
-      {
         "name": "Enríquez",
         "originDe": "Enríquez, Admirale von Kastilien; Besitz in Valladolid.",
         "originEn": "Enríquez, Admirals of Castile; property in Valladolid.",
@@ -1341,21 +1332,30 @@
       },
       {
         "name": "Vivero",
-        "originDe": "Vivero erscheint in der Valladolid Adels-/Stadtgeschichte.",
-        "originEn": "Vivero appears in Valladolid noble/city history.",
-        "aboutDe": "Die Vivero waren ein Adelsgeschlecht Valladolids; Beatriz de Vivero und Verwandte erscheinen in der Stadt- und Hofgeschichte. Land- und Stadtämter trugen Einfluss in der zeitweiligen Königsresidenz. Valladolid war klarer Sitz.",
-        "aboutEn": "The Vivero were a Valladolid noble house; Beatriz de Vivero and kin appear in city and court history. Land and city offices built standing in the occasional royal residence. Valladolid was clearly the seat.",
-        "source": "https://en.wikipedia.org/wiki/Valladolid",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Valladolid"
+        "originDe": "Alonso Pérez de Vivero (1394–1453), Oberbuchhalter (contador mayor) König Johanns II., und sein Sohn Juan, 1. Vizegraf von Altamira.",
+        "originEn": "Alonso Pérez de Vivero (1394–1453), chief accountant (contador mayor) of King John II, and his son Juan, 1st Viscount of Altamira.",
+        "aboutDe": "Alonso Pérez de Vivero (1394–1453), Oberbuchhalter (contador mayor) König Johanns II. von Kastilien, ließ um 1440 in Valladolid den Palacio de los Vivero als seinen Hauptwohnsitz errichten und gründete im Dezember 1452 ein Majorat, zu dem der Palast gehörte. Sein Sohn Juan Pérez de Vivero (1439–1487) erbte das Majorat und wurde 1465 erster Vizegraf von Altamira; in seiner Zeit fanden im Palast am 18. Oktober 1469 die Verlobung und am Tag darauf die Hochzeit von Ferdinand von Aragón und Isabella von Kastilien statt. Später ging der Palast an die Krone über und diente als Sitz der königlichen Kanzlei (Chancillería) von Valladolid; heute beherbergt er das Provinzarchiv.",
+        "aboutEn": "Alonso Pérez de Vivero (1394–1453), chief accountant (contador mayor) of King John II of Castile, had the Palacio de los Vivero built in Valladolid around 1440 as his main residence, and in December 1452 he founded an entailed estate (mayorazgo) that included the palace. His son Juan Pérez de Vivero (1439–1487) inherited the estate and became first Viscount of Altamira in 1465; during his time the palace hosted the betrothal of Ferdinand of Aragon and Isabella of Castile on 18 October 1469 and their wedding the next day. The palace later passed to the Crown and served as the seat of the royal chancery (Chancillería) of Valladolid; today it houses the provincial archive.",
+        "source": "https://es.wikipedia.org/wiki/Palacio_de_los_Vivero",
+        "sourceLabel": "es.wikipedia.org"
       },
       {
         "name": "Benavente (Pimentel)",
         "originDe": "Grafen von Benavente; Palast in Valladolid.",
         "originEn": "Counts of Benavente; palace in Valladolid.",
-        "aboutDe": "Die Grafen von Benavente (Haus Pimentel) besaßen in Valladolid den Palacio de los Condes de Benavente, einen Renaissancebau, der später Cortes und königliche Räte beherbergte und heute öffentliche Bibliothek ist. Hof- und Landmacht banden den Namen an die Residenzstadt.",
-        "aboutEn": "The Counts of Benavente (House of Pimentel) held in Valladolid the Palacio de los Condes de Benavente, a Renaissance palace that later housed Cortes and royal councils and is now a public library. Court and landed power tied the name to the residence city.",
+        "aboutDe": "Die Grafen von Benavente aus dem Haus Pimentel gehörten zu den großen kastilischen Adelshäusern und ließen ab 1515 in Valladolid den Palacio de los Condes de Benavente an der Plaza de la Trinidad errichten. Der Palast diente als Hofschauplatz und Residenz Philipps II. (1559) und Philipps III. (1601); hier wurden die spätere französische Königin Anna und 1603 die Infantin María geboren. Unter Juan Francisco Alonso Pimentel beherbergte er die beste private Kunstsammlung, die es in Valladolid gab.",
+        "aboutEn": "The Counts of Benavente of the House of Pimentel were one of the great noble houses of Castile and from 1515 built the Palacio de los Condes de Benavente on the Plaza de la Trinidad in Valladolid. The palace was a court setting and residence of Philip II (1559) and Philip III (1601); Anne, later queen of France, and in 1603 the Infanta María were born there. Under Juan Francisco Alonso Pimentel it housed the finest private art collection Valladolid ever had.",
         "source": "https://www.elnortedecastilla.es/valladolid/el-cronista/palacio-siglo-sede-20201103213216-nt.html",
         "sourceLabel": "El Norte de Castilla — Palacio de los Condes de Benavente"
+      },
+      {
+        "name": "Nelli (Fabio Nelli)",
+        "originDe": "Fabio Nelli war Bankier in Valladolid und ließ den Palacio de Fabio Nelli errichten.",
+        "originEn": "Fabio Nelli was a banker in Valladolid and built the Palacio de Fabio Nelli.",
+        "aboutDe": "Fabio Nelli de Espinosa (1533–1611) wurde in Valladolid geboren und stammte väterlicherseits aus einer sienischen Finanzfamilie. Er baute in Valladolid den Palacio de Fabio Nelli, das bedeutendste klassizistische Renaissancepalais der Stadt, mit Pedro de Mazuecos el Mozo als Architekt. 1595 gründete er ein Majorat zugunsten seiner Tochter Damiana; der Palast beherbergt heute das Museo de Valladolid.",
+        "aboutEn": "Fabio Nelli de Espinosa (1533–1611) was born in Valladolid; on his father’s side he came from a Sienese banking family. He had the Palacio de Fabio Nelli built in Valladolid, the city’s leading classicising Renaissance palace, with Pedro de Mazuecos el Mozo as architect. In 1595 he founded an entailed estate for his daughter Damiana; the palace now houses the Museo de Valladolid.",
+        "source": "https://es.wikipedia.org/wiki/Fabio_Nelli",
+        "sourceLabel": "es.wikipedia.org/wiki/Fabio_Nelli"
       }
     ],
     "vocab": [
@@ -1525,8 +1525,8 @@
         "name": "López (José Elías / modern Catalan capital",
         "originDe": "Antonio López y López (Marqués de Comillas) war ein katalanischer Schifffahrts- und Kolonialunternehmer mit Barcelona-Bezug.",
         "originEn": "Antonio López y López (Marquess of Comillas) was a Catalan shipping and colonial entrepreneur with Barcelona ties.",
-        "aboutDe": "Schifffahrt und Kolonialhandel schufen enormes Vermögen. Barcelona war sein Geschäftszentrum. Der Name Comillas/López ist in der Stadtgeschichte dokumentiert — einschließlich kritischer Kolonialbezüge.",
-        "aboutEn": "Shipping and colonial trade created enormous wealth. Barcelona was his business centre. The Comillas/López name is documented in city history — including critical colonial links.",
+        "aboutDe": "Antonio López y López (1817–1883) aus Comillas in Kantabrien war Kaufmann, Bankier und Senator und laut der spanischen Wikipedia auch am Sklavenhandel beteiligt. Als sein Vermögen wuchs, kaufte er den Palacio Moja in Barcelona, der Familienresidenz und Steuerungszentrum vieler seiner Unternehmen wurde. Sein wichtigstes Projekt war die 1876 gegründete Banco Hispano Colonial mit Sitz in Barcelona; 1878 ernannte ihn Alfons XII. zum Marqués de Comillas, und er starb 1883 in Barcelona.",
+        "aboutEn": "Antonio López y López (1817–1883) of Comillas, Cantabria, was a merchant, banker and senator, and according to the Spanish Wikipedia was also involved in the slave trade. As his fortune grew he bought the Palacio Moja in Barcelona, which became the family residence and the centre from which many of his companies were run. His main business project was the Banco Hispano Colonial, founded in 1876 and based in Barcelona; Alfonso XII made him Marquess of Comillas in 1878, and he died in Barcelona in 1883.",
         "source": "https://en.wikipedia.org/wiki/Antonio_L%C3%B3pez_y_L%C3%B3pez",
         "sourceLabel": "https://en.wikipedia.org/wiki/Antonio_L%C3%B3pez_y_L%C3%B3pez"
       }
@@ -1871,8 +1871,8 @@
         "name": "Fraga",
         "originDe": "Die Fraga-Familie prägte galicische Politik; Santiago ist politisches Zentrum.",
         "originEn": "The Fraga family shaped Galician politics; Santiago is the political centre.",
-        "aboutDe": "Manuel Fraga war die bekannteste Figur. Autonomieinstitutionen banden Macht an die Hauptstadt. Santiago ist klarer Bezug.",
-        "aboutEn": "Manuel Fraga was the best-known figure. Autonomy institutions tied power to the capital. Santiago is a clear link.",
+        "aboutDe": "Manuel Fraga (1922–2012) aus Villalba in Lugo war unter Franco Informations- und Tourismusminister und 1975/76 stellvertretender Ministerpräsident. Von 1990 bis 2005 war er Präsident der Xunta de Galicia mit Sitz in Santiago de Compostela und förderte einen kulturellen Galleguismus, der den Jakobsweg hervorhob.",
+        "aboutEn": "Manuel Fraga (1922–2012) of Villalba, Lugo, was Franco’s minister of information and tourism and deputy prime minister in 1975–76. From 1990 to 2005 he was president of the Xunta de Galicia, seated in Santiago de Compostela, and promoted a cultural Galician identity that emphasised the Camino de Santiago.",
         "source": "https://en.wikipedia.org/wiki/Manuel_Fraga",
         "sourceLabel": "https://en.wikipedia.org/wiki/Manuel_Fraga"
       }
@@ -2351,33 +2351,6 @@
     },
     "powerful": [
       {
-        "name": "Góngora / Navarrese nobility",
-        "originDe": "Espoz y Mina war ein navarresischer Militär- und Liberalenführer mit Pamplona-Bezug.",
-        "originEn": "Espoz y Mina was a Navarrese military and liberal leader with Pamplona ties.",
-        "aboutDe": "Francisco Espoz y Mina und verwandte navarresische Linien prägten Krieg und Politik Navarras im 19. Jahrhundert; Góngora erscheint unter den dokumentierten Adels-/Elitefamilien Pamplonas. Die Hauptstadt rahmt diesen Wirkungsraum.",
-        "aboutEn": "Francisco Espoz y Mina and related Navarrese lines shaped Navarre’s 19th-century war and politics; Góngora appears among Pamplona’s documented elite families. The capital frames that sphere of activity.",
-        "source": "https://en.wikipedia.org/wiki/Pamplona",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Pamplona"
-      },
-      {
-        "name": "Ezpeleta",
-        "originDe": "Ezpeleta war ein navarresisches Adelsgeschlecht mit Pamplona-Bezug.",
-        "originEn": "Ezpeleta was a Navarrese noble house with Pamplona ties.",
-        "aboutDe": "Hof- und Provinzämter trugen Einfluss. Pamplona bleibt Wirkungsort.",
-        "aboutEn": "Court and provincial offices carried influence. Pamplona remains the stage.",
-        "source": "https://en.wikipedia.org/wiki/Pamplona",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Pamplona"
-      },
-      {
-        "name": "Gages",
-        "originDe": "Gages/verwandte Adelslinien erscheinen in Navarra um Pamplona.",
-        "originEn": "Gages/related noble lines appear in Navarre around Pamplona.",
-        "aboutDe": "Das Haus Gages erscheint in der navarresischen/Pamploneser Militär- und Adelsgeschichte. Amts- und Militärkarrieren trugen den Status in Pamplona.",
-        "aboutEn": "The house of Gages appears in Navarrese/Pamplona military and noble history. Office and military careers sustained their standing in Pamplona.",
-        "source": "https://en.wikipedia.org/wiki/Pamplona",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Pamplona"
-      },
-      {
         "name": "Beaumont",
         "originDe": "Haus Beaumont (Beaumonteses); Luis de Beaumont (1412–1462), 1. Graf von Lerín und Condestable von Navarra; der Palacio del Condestable in Pamplona.",
         "originEn": "House of Beaumont (Beaumonteses); Luis de Beaumont (1412–1462), 1st Count of Lerín and constable of Navarre; the Palacio del Condestable in Pamplona.",
@@ -2385,15 +2358,6 @@
         "aboutEn": "Luis de Beaumont (1412 – 28 May 1462), born in Lerín, inherited in 1432 his father’s Navarrese lordships and the title of constable (condestable). In 1424 he married Juana of Navarre, an illegitimate daughter of Charles III; the king created the county of Lerín for them on 25 August 1424. Luis led the Beaumontese faction for the Prince of Viana in Navarre’s civil wars; at the Battle of Aibar in 1451 he was taken prisoner and remained a hostage until 1460. The Palacio del Condestable at Calle Mayor 2 in Pamplona, the city’s only surviving example of sixteenth-century civic Renaissance architecture, is named for the constables’ office and is now a civic centre (Civivox).",
         "source": "https://es.wikipedia.org/wiki/Luis_de_Beaumont",
         "sourceLabel": "Wikipedia (es) — Luis de Beaumont; Palacio del Condestable (Pamplona)"
-      },
-      {
-        "name": "Agramont",
-        "originDe": "Agramont war die rivalisierende navarresische Adelspartei zu Beaumont.",
-        "originEn": "Agramont was the rival Navarrese noble party to Beaumont.",
-        "aboutDe": "Adelsmacht um die Krone Navarra lief über Pamplona. Der Name ist historisch belegt. Status war land- und parteigestützt.",
-        "aboutEn": "Noble power around Navarre’s crown ran through Pamplona. The name is historically attested. Status was land- and faction-based.",
-        "source": "https://en.wikipedia.org/wiki/Agramonteses",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Agramonteses"
       }
     ],
     "vocab": [
@@ -2697,49 +2661,31 @@
     },
     "powerful": [
       {
-        "name": "Cvne / Real de Asúa (Rioja wine)",
-        "originDe": "Die Familie Real de Asúa steht hinter CVNE, einer klassischen Rioja-Weindynastie um Logroño/Haro.",
-        "originEn": "The Real de Asúa family stands behind CVNE, a classic Rioja wine dynasty around Logroño/Haro.",
-        "aboutDe": "Weinexport schuf regionales Vermögen. Logroño als Hauptstadt der Rioja rahmt die Branche. Der Name ist in der Weinwirtschaft dokumentiert.",
-        "aboutEn": "Wine exports created regional wealth. Logroño as Rioja capital frames the industry. The name is documented in the wine economy.",
-        "source": "https://en.wikipedia.org/wiki/CVNE",
-        "sourceLabel": "https://en.wikipedia.org/wiki/CVNE"
+        "name": "Espartero / Martínez de Sicilia",
+        "originDe": "Baldomero Espartero lebte in Logroño im Palast der Familie Martínez de Sicilia.",
+        "originEn": "Baldomero Espartero lived in Logroño in the Martínez de Sicilia family palace.",
+        "aboutDe": "Baldomero Espartero (1793–1879) ließ sich in Logroño nieder und heiratete am 13. September 1827 María Jacinta Martínez de Sicilia, eine reiche Erbin der Stadt. Er wurde mehrfach zum Abgeordneten für Logroño gewählt. Nach dem Rückzug aus der Politik lebte er von 1856 bis zu seinem Tod 1879 im Palacio de Espartero, dem heutigen Museo de La Rioja.",
+        "aboutEn": "Baldomero Espartero (1793–1879) settled in Logroño and on 13 September 1827 married María Jacinta Martínez de Sicilia, a wealthy heiress of the city. He was elected deputy for Logroño several times. After leaving politics he lived from 1856 until his death in 1879 in the Palacio de Espartero, today the Museo de La Rioja.",
+        "source": "https://es.wikipedia.org/wiki/Museo_de_La_Rioja",
+        "sourceLabel": "es.wikipedia.org/wiki/Museo_de_La_Rioja"
       },
       {
-        "name": "Muga",
-        "originDe": "Muga ist eine bekannte Rioja Weinfamilie mit Logroño-/Haro-Raum-Bezug.",
-        "originEn": "Muga is a well-known Rioja wine family with Logroño/Haro-area ties.",
-        "aboutDe": "Bodega-Vermögen prägte die Region. Logroño ist administratives Zentrum.",
-        "aboutEn": "Bodega wealth shaped the region. Logroño is the administrative centre.",
-        "source": "https://en.wikipedia.org/wiki/Logro%C3%B1o",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Logro%C3%B1o"
+        "name": "Franco-Españolas (Anglade / Eguizábal)",
+        "originDe": "Die Bodegas Franco-Españolas wurden 1890 in Logroño gegründet.",
+        "originEn": "Bodegas Franco-Españolas were founded in Logroño in 1890.",
+        "aboutDe": "Der französische Unternehmer Frederick Anglade Saurat gründete 1890 in Logroño die Bodegas Franco-Españolas als gemischt französisch-spanisches Weinhaus. 1920 verkauften die französischen Aktionäre ihre Anteile; in den 1970er Jahren gehörte die Bodega zu Rumasa und wurde um 1983/84 an die Familie Eguizábal verkauft. Sitz und Keller liegen in Logroño.",
+        "aboutEn": "The French businessman Frederick Anglade Saurat founded Bodegas Franco-Españolas in Logroño in 1890 as a mixed Franco-Spanish wine house. In 1920 the French shareholders sold their stakes; in the 1970s the bodega belonged to Rumasa and around 1983–84 was sold to the Eguizábal family. Seat and cellars are in Logroño.",
+        "source": "https://es.wikipedia.org/wiki/Bodegas_Franco-Espa%C3%B1olas",
+        "sourceLabel": "es.wikipedia.org/wiki/Bodegas_Franco-Españolas"
       },
       {
-        "name": "Marqués de Riscal",
-        "originDe": "Marqués de Riscal steht für eine Rioja-Weindynastie im Raum Logroño.",
-        "originEn": "Marqués de Riscal stands for a Rioja wine dynasty in the Logroño area.",
-        "aboutDe": "Der Marqués de Riscal gründete 1858 in Elciego eine der ersten modernen Rioja-Bodegas; Exportwein schuf großes Vermögen. Marke und Weingut prägen die Provinz. Logroño als Hauptstadt der Rioja ist administrativer Bezug.",
-        "aboutEn": "The Marqués de Riscal founded one of the first modern Rioja bodegas at Elciego in 1858; export wine created great wealth. Brand and winery shape the province. Logroño as La Rioja’s capital is the administrative reference.",
-        "source": "https://en.wikipedia.org/wiki/Marqu%C3%A9s_de_Riscal",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Marqu%C3%A9s_de_Riscal"
-      },
-      {
-        "name": "López de Heredia",
-        "originDe": "Rioja-Bodega-Dynastie; Stammsitz Haro (Provinz Logroño/La Rioja).",
-        "originEn": "Rioja bodega dynasty; seat at Haro (Logroño/La Rioja province).",
-        "aboutDe": "Don Rafael López de Heredia y Landeta gründete 1877 in Haro die Bodega R. López de Heredia Viña Tondonia – eine der ältesten Kellereien der Rioja. Die Familie führt das Haus in Haro bis heute; Logroño ist die Provinzhauptstadt. Weinbau und jahrzehntelanger Fassausbau tragen den Namen.",
-        "aboutEn": "Don Rafael López de Heredia y Landeta founded Bodega R. López de Heredia Viña Tondonia in Haro in 1877—one of Rioja’s oldest wineries. The family still runs the house in Haro; Logroño is the provincial capital. Viticulture and long barrel ageing carry the name.",
-        "source": "https://www.lopezdeheredia.com/english/filosofia/filosofia.html",
-        "sourceLabel": "R. López de Heredia — philosophy"
-      },
-      {
-        "name": "Martínez Bujanda",
-        "originDe": "Martínez Bujanda ist eine Rioja Weinfamilie mit Logroño-Provinzbezug.",
-        "originEn": "Martínez Bujanda is a Rioja wine family with Logroño provincial ties.",
-        "aboutDe": "Weinvermögen band sie an die Region. Logroño bleibt administrativer Bezug.",
-        "aboutEn": "Wine wealth tied them to the region. Logroño remains the administrative link.",
-        "source": "https://en.wikipedia.org/wiki/Logro%C3%B1o",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Logro%C3%B1o"
+        "name": "García-Baquero",
+        "originDe": "Santiago García-Baquero gründete Elektagesellschaften und war Senator für Logroño.",
+        "originEn": "Santiago García-Baquero founded electric companies and was a senator for Logroño.",
+        "aboutDe": "Santiago García-Baquero y Ocio (1870–1934) stammte aus einer Gutsbesitzerfamilie der Rioja Alta und gründete 1900 die Electra Pilar de Anguiano, die erste Gesellschaft der Provinz, die Strom aus Wasserkraft lieferte. Er wurde als Senator für Logroño beschrieben und starb 1934 in Logroño.",
+        "aboutEn": "Santiago García-Baquero y Ocio (1870–1934) came from a landowning family of the Rioja Alta and in 1900 founded Electra Pilar de Anguiano, the province’s first company to supply hydroelectric power. He was described as a senator for Logroño and died in Logroño in 1934.",
+        "source": "https://es.wikipedia.org/wiki/Santiago_Garc%C3%ADa-Baquero_y_Ocio",
+        "sourceLabel": "es.wikipedia.org/wiki/Santiago_García-Baquero_y_Ocio"
       }
     ],
     "vocab": [
@@ -3043,31 +2989,13 @@
     },
     "powerful": [
       {
-        "name": "Varela",
-        "originDe": "Varela ist ein in Ceuta dokumentierter Familienname politischer und bürgerlicher Führung.",
-        "originEn": "Varela is a family name of political and civic leadership documented in Ceuta.",
-        "aboutDe": "Lokale Amts- und Bürgerfamilien prägen die Exklave. Namentlich belegte Linien sind rarer als in großen Metropolen. Varela erscheint in der lokalen Führungsgeschichte.",
-        "aboutEn": "Local office and civic families shape the exclave. Named lines are rarer than in large metros. Varela appears in local leadership history.",
-        "source": "https://en.wikipedia.org/wiki/Ceuta",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Ceuta"
-      },
-      {
-        "name": "Laredo",
-        "originDe": "Laredo erscheint unter Ceuta Bürger-/Elitenamen.",
-        "originEn": "Laredo appears among Ceuta burgher/elite names.",
-        "aboutDe": "Laredo erscheint in Ceutas Bürger- und Amtselite der Plaza de soberanía. Garnisonsstadt-Karrieren und Handel trugen den Status. Ceuta war dokumentierter Wirkungsort des Namens.",
-        "aboutEn": "Laredo appears in Ceuta’s burgher and officeholding elite of the plaza de soberanía. Garrison-town careers and trade sustained their standing. Ceuta was the documented place of activity of the name.",
-        "source": "https://en.wikipedia.org/wiki/Ceuta",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Ceuta"
-      },
-      {
-        "name": "O’Donnell",
-        "originDe": "Das Haus O’Donnell stellte spanische Generale und Politiker mit starkem Ceuta-/Nordafrika-Bezug; Leopold O’Donnell war Premier.",
-        "originEn": "The O’Donnell house produced Spanish generals and politicians with strong Ceuta/North Africa ties; Leopoldo O’Donnell was premier.",
-        "aboutDe": "Militärkarrieren in Nordafrika trugen nationalen Einfluss. Ceuta war strategischer Stützpunkt dieses Raums.",
-        "aboutEn": "Military careers in North Africa fed national influence. Ceuta was a strategic stronghold of that space.",
-        "source": "https://en.wikipedia.org/wiki/Leopoldo_O%27Donnell",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Leopoldo_O%27Donnell"
+        "name": "López Sánchez-Prado",
+        "originDe": "Antonio López Sánchez-Prado war Arzt und Bürgermeister von Ceuta.",
+        "originEn": "Antonio López Sánchez-Prado was a doctor and mayor of Ceuta.",
+        "aboutDe": "Antonio López Sánchez-Prado (1888–1936) kam im März 1923 nach Ceuta und wurde Arzt der Geburtshilfe- und Gynäkologieklinik des Roten Kreuzes sowie 1924 städtischer Gesundheitsinspektor. 1931 erhielt er die Stelle des städtischen Geburtshilfe-Arztes der Armenfürsorge. Als kommunistischer Politiker wurde er Bürgermeister von Ceuta; kurz nach Beginn des Bürgerkriegs wurde er am 5. September 1936 in Ceuta erschossen.",
+        "aboutEn": "Antonio López Sánchez-Prado (1888–1936) arrived in Ceuta in March 1923 and became doctor of the Red Cross obstetrics and gynaecology clinic and in 1924 municipal health inspector. In 1931 he obtained the post of municipal obstetrician for poor relief. As a communist politician he became mayor of Ceuta; shortly after the Civil War began he was shot in Ceuta on 5 September 1936.",
+        "source": "https://es.wikipedia.org/wiki/Antonio_L%C3%B3pez_S%C3%A1nchez-Prado",
+        "sourceLabel": "es.wikipedia.org/wiki/Antonio_López_Sánchez-Prado"
       }
     ],
     "vocab": [
@@ -3199,48 +3127,39 @@
     "powerful": [
       {
         "name": "Salama",
-        "originDe": "Salama ist eine dokumentierte jüdische Kaufmannsfamilie Melillas; die Casa Salama ist Stadterbe.",
-        "originEn": "Salama is a documented Jewish merchant family of Melilla; Casa Salama is city heritage.",
-        "aboutDe": "Die Salama gehören zu den dokumentierten Handelsfamilien der Grenzstadt Melilla; Lokalpresse und Historiografie nennen das Haus. Handelsvermögen prägte die Enklave. Melilla war klarer Geschäftssitz.",
-        "aboutEn": "The Salama rank among Melilla’s documented trading families of the border city; local press and historiography name the house. Trade wealth shaped the enclave. Melilla was clearly the business seat.",
-        "source": "https://en.wikipedia.org/wiki/Melilla",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Melilla"
+        "originDe": "Die Familie Salama baute in Melilla Wohn- und Geschäftshäuser und stellte Räume für die Stadtverwaltung.",
+        "originEn": "The Salama family built homes and business premises in Melilla and housed the municipal board.",
+        "aboutDe": "Zwischen 1889 und 1900 ließ die Familie Salama nach Plänen von Eusebio Redondo die Casa Salama an der Plaza Yamín Benarroch errichten; sie diente als Wohnung und als Büro ihrer Unternehmen. 1912 bot Samuel Salama Hachuel die Belétage der Junta de Arbitrios an, aus der später das Rathaus von Melilla hervorging. 1916 entstand die Casa de la viuda de Samuel Salama nach Entwurf von Emilio Alzugaray.",
+        "aboutEn": "Between 1889 and 1900 the Salama family had Casa Salama built on Plaza Yamín Benarroch to designs by Eusebio Redondo; it held their home and company offices. In 1912 Samuel Salama Hachuel offered the main floor to the Junta de Arbitrios, which later became Melilla’s town hall. In 1916 the Casa de la viuda de Samuel Salama was built to designs by Emilio Alzugaray.",
+        "source": "https://es.wikipedia.org/wiki/Casa_Salama",
+        "sourceLabel": "es.wikipedia.org/wiki/Casa_Salama"
       },
       {
         "name": "Benarroch",
-        "originDe": "Benarroch ist ein in Melilla belegter sephardischer Familienname der Handelselite.",
-        "originEn": "Benarroch is a Melilla-attested Sephardic family name of the trading elite.",
-        "aboutDe": "Sephardische Kaufmannsfamilien formten die moderne Stadtgesellschaft. Namentliche Häuser sind in lokalgeschichtlichen Arbeiten genannt. Er steht neben Salama und Wahnon.",
-        "aboutEn": "Sephardic merchant families shaped modern city society. Named houses appear in local-history work. He stands beside Salama and Wahnon.",
-        "source": "https://hdl.handle.net/10230/23672",
-        "sourceLabel": "https://hdl.handle.net/10230/23672"
+        "originDe": "Yamín und Isaac Benarroch ließen in Melilla markante Wohnhäuser errichten; eines beherbergt die Synagoge Or Zaruah.",
+        "originEn": "Yamín and Isaac Benarroch had landmark houses built in Melilla; one holds the Or Zaruah synagogue.",
+        "aboutDe": "Die Casa de Isaac Benarroch entstand 1910 nach Plänen von Eusebio Redondo an der Avenida. Zwischen 1925 und 1927 ließ Yamín Benarroch nach Entwurf von Enrique Nieto die Casa de Yamín Benarroch in der Calle López Moreno bauen; im Obergeschoss liegt die Synagoge Or Zaruah, darunter die Familienwohnung.",
+        "aboutEn": "Casa de Isaac Benarroch was built in 1910 to designs by Eusebio Redondo on La Avenida. Between 1925 and 1927 Yamín Benarroch had Casa de Yamín Benarroch built on Calle López Moreno to designs by Enrique Nieto; the upper floor holds the Or Zaruah synagogue, with the family flat below.",
+        "source": "https://es.wikipedia.org/wiki/Casa_de_Yam%C3%ADn_Benarroch",
+        "sourceLabel": "es.wikipedia.org/wiki/Casa_de_Yamín_Benarroch"
       },
       {
         "name": "Wahnon",
-        "originDe": "Wahnon ist eine belegte jüdische Kaufmannsfamilie Melillas.",
-        "originEn": "Wahnon is an attested Jewish merchant family of Melilla.",
-        "aboutDe": "Grenzhandel band die Familie an die Stadt. Melilla-Quellen nennen den Namen. Handelsvermögen stützte den Status.",
-        "aboutEn": "Border trade tied the family to the city. Melilla sources name them. Trade wealth supported status.",
-        "source": "https://hdl.handle.net/10230/23672",
-        "sourceLabel": "https://hdl.handle.net/10230/23672"
-      },
-      {
-        "name": "Amar",
-        "originDe": "Amar ist ein dokumentierter sephardischer Familienname in Melilla.",
-        "originEn": "Amar is a documented Sephardic family name in Melilla.",
-        "aboutDe": "Handels- und Gemeinderollen trugen Status. Studien zur jüdischen Bevölkerung nennen den Namen. Die Familie gehört zur Stadtgeschichte.",
-        "aboutEn": "Trade and community roles carried status. Studies of the Jewish population name them. The family belongs to city history.",
-        "source": "https://hdl.handle.net/10230/23672",
-        "sourceLabel": "https://hdl.handle.net/10230/23672"
+        "originDe": "Amrram J. Wahnon ließ sein Haus an der Avenida in Melilla ausbauen.",
+        "originEn": "Amrram J. Wahnon had his house on La Avenida in Melilla enlarged.",
+        "aboutDe": "Die Casa de Amrram J. Wahnon an der Avenida geht auf einen Bau von 1908 zurück. Im April 1946 ließ der Eigentümer Amrram J. Wahnon von Enrique Nieto ein weiteres Geschoss aufsetzen und die Belétage umbauen; 1947 wurde der Eingang an die Calle López Moreno verlegt. Das Gebäude gehört zum modernistischen Ensanche von Melilla.",
+        "aboutEn": "Casa de Amrram J. Wahnon on La Avenida goes back to a building of 1908. In April 1946 the owner Amrram J. Wahnon had Enrique Nieto add another storey and remodel the main floor; in 1947 the entrance was moved to Calle López Moreno. The building forms part of Melilla’s modernist Ensanche.",
+        "source": "https://es.wikipedia.org/wiki/Casa_de_Amrram_J._Wahnon",
+        "sourceLabel": "es.wikipedia.org/wiki/Casa_de_Amrram_J._Wahnon"
       },
       {
         "name": "Levy",
-        "originDe": "Levy/Lévy-Linien gehören zu den belegten jüdischen Familiennamen Melillas.",
-        "originEn": "Levy/Lévy lines belong to Melilla’s attested Jewish family names.",
-        "aboutDe": "Handelsvermögen und Gemeindeämter überschnitten sich. Der Name erscheint in Melilla-Quellen.",
-        "aboutEn": "Trade wealth and community offices overlapped. The name appears in Melilla sources.",
-        "source": "https://hdl.handle.net/10230/23672",
-        "sourceLabel": "https://hdl.handle.net/10230/23672"
+        "originDe": "Joseph Levy half 1891, das hebräische Viertel von Melilla zu errichten.",
+        "originEn": "Joseph Levy helped build Melilla’s Hebrew quarter in 1891.",
+        "aboutDe": "Ab 1881 kamen jüdische Familien aus Marokko nach Melilla und lebten zunächst in Holzhäusern im Viertel Mantelete. 1891 ließen der sephardische Kaufmann Joseph Levy, Francisco García, Alonso Díaz und José Coret ein steinernes Viertel errichten, das die meisten hebräischen Händler aus den Holzbauten aufnahm. Levy gilt als Mitbegründer des Barrio hebreo, des wirtschaftlichen und sozialen Zentrums der Gemeinde.",
+        "aboutEn": "From 1881 Jewish families from Morocco came to Melilla and first lived in wooden houses in the Mantelete quarter. In 1891 the Sephardic merchant Joseph Levy, with Francisco García, Alonso Díaz and José Coret, built a stone neighbourhood that took in most of the Hebrew traders from the wooden houses. Levy is counted among the founders of the Barrio hebreo, the community’s economic and social centre.",
+        "source": "https://es.wikipedia.org/wiki/Historia_de_Melilla",
+        "sourceLabel": "es.wikipedia.org/wiki/Historia_de_Melilla"
       }
     ],
     "vocab": [

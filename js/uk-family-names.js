@@ -292,21 +292,21 @@
       },
       {
         "name": "Engels",
-        "originDe": "Die Familie Engels war über Ermen & Engels mit der Baumwollindustrie Manchesters verbunden.",
-        "originEn": "The Engels family was linked to Manchester’s cotton industry through Ermen & Engels.",
-        "aboutDe": "Der väterliche Anteil am Geschäft band die Familie an Salford/Manchester. Industriekapital der Textilbranche prägte die Stadt. Der Name ist wirtschaftlich und historisch dokumentiert.",
-        "aboutEn": "The father’s stake in the firm tied the family to Salford/Manchester. Textile industrial capital shaped the city. The name is documented economically and historically.",
-        "source": "https://en.wikipedia.org/wiki/Ermen_%26_Engels",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Ermen_%26_Engels"
+        "originDe": "Friedrich Engels (1820–1895), Teilhaber der Baumwollfirma Ermen & Engels in Manchester, Mitarbeiter von Karl Marx.",
+        "originEn": "Friedrich Engels (1820–1895), partner in the cotton firm Ermen & Engels in Manchester, collaborator of Karl Marx.",
+        "aboutDe": "Friedrich Engels (1820–1895) wurde 1842 von seinem Vater nach Manchester geschickt, um in einer Baumwollspinnerei zu arbeiten, an der die Familie beteiligt war; seine Erfahrungen mit der Industriearbeiterschaft dort führten zu seinem ersten großen Werk „Die Lage der arbeitenden Klasse in England“ (1845). Ab 1850 lebte er wieder in Manchester und arbeitete zwei Jahrzehnte lang für die Familienfirma Ermen & Engels, die sein Vater 1837 mit den niederländischen Partnern Godfrey und Peter Ermen gegründet hatte und zu der eine große Zwirnfabrik in Manchester gehörte. Als angesehener Baumwollkaufmann unterstützte er zugleich finanziell die in London lebende Familie von Karl Marx; nach seinem Ausscheiden 1870 zog er nach London.",
+        "aboutEn": "Friedrich Engels (1820–1895) was sent by his father to Manchester in 1842 to work in a cotton mill in which the family had an investment; his experiences of the industrial working class there led him to write his first major work, The Condition of the Working Class in England (1845). From 1850 he lived in Manchester again and worked for two decades for the family firm Ermen & Engels, which his father had co-founded in 1837 with the Dutch partners Godfrey and Peter Ermen and which grew to include a major thread factory in Manchester. As a respectable cotton merchant he also gave crucial financial support to Karl Marx’s family in London; after retiring in 1870 he moved to London.",
+        "source": "https://en.wikipedia.org/wiki/Friedrich_Engels",
+        "sourceLabel": "en.wikipedia.org"
       },
       {
         "name": "Schuster",
-        "originDe": "Schuster war eine deutschstämmige Kaufmanns- und Bankiersfamilie in Manchester.",
-        "originEn": "Schuster was a German-origin merchant and banking family in Manchester.",
-        "aboutDe": "Handels- und Finanzgeschäfte banden sie an die Industriestadt. Familienmitglieder wirkten in Wirtschaft und öffentlichem Leben.",
-        "aboutEn": "Trade and finance tied them to the industrial city. Family members acted in business and public life. The name belongs to Manchester’s documented merchant elite.",
-        "source": "https://en.wikipedia.org/wiki/History_of_Manchester",
-        "sourceLabel": "https://en.wikipedia.org/wiki/History_of_Manchester"
+        "originDe": "Leopold „Leo“ Schuster (1791–1871), deutschstämmiger Baumwollhändler und Kaufmannsbankier, gründete 1820 die Firma Leo Schuster, Brothers & Co. in Manchester.",
+        "originEn": "Leopold “Leo” Schuster (1791–1871), German-born cotton trader and merchant banker, founded Leo Schuster, Brothers & Co. in Manchester in 1820.",
+        "aboutDe": "Leopold Schuster (1791–1871), Sohn eines Baumwollhändlers, kam 1808 nach England und gründete 1820 die Handelsfirma Leo Schuster, Brothers & Co., Baumwollhändler mit Sitz in Manchester, Bradford und Liverpool. 1855 zog er nach London und gründete das Bankhaus Schuster Sons & Co. in der Cannon Street, über das er Eisenbahnprojekte finanzierte. Er war Vorsitzender der London and Brighton Railway und handelte deren Zusammenschluss zur London, Brighton and South Coast Railway aus, deren Vorsitzender er nach dem Rücktritt von Samuel Laing wurde; zwischen 1857 und 1865 wurden unter seiner Führung weitere 177 Meilen Strecke gebaut oder genehmigt.",
+        "aboutEn": "Leopold Schuster (1791–1871), the son of a cotton merchant, moved to England in 1808 and in 1820 formed the trading company Leo Schuster, Brothers & Co., cotton merchants based in Manchester, Bradford and Liverpool. In 1855 he moved to London and formed the merchant bank Schuster Sons & Co. in Cannon Street, through which he financed railway ventures. He was chairman of the London and Brighton Railway and negotiated its merger into the London, Brighton and South Coast Railway, becoming chairman of the new company after Samuel Laing retired; between 1857 and 1865 a further 177 miles of line were built or authorised under his leadership.",
+        "source": "https://en.wikipedia.org/wiki/Leo_Schuster",
+        "sourceLabel": "en.wikipedia.org"
       }
     ],
     "vocab": [
@@ -1406,48 +1406,48 @@
     "powerful": [
       {
         "name": "Familie Sassoon",
-        "originDe": "Sassoon ist eine jüdische Kaufmanns- und Mäzenatenfamilie mit Brighton-Bezügen.",
-        "originEn": "Sassoon is a Jewish merchant and patron family with Brighton ties.",
-        "aboutDe": "Sir Albert Sassoon und Verwandte förderten Architektur und jüdisches Gemeindeleben. Handelsvermögen aus Asien floss in britische Seebäder. Die Familie gehört zu Brightons dokumentierten wohlhabenden Häusern.",
-        "aboutEn": "Sir Albert Sassoon and relatives backed architecture and Jewish community life. Trading wealth from Asia flowed into British seaside resorts. The family belongs to Brighton’s documented wealthy houses.",
-        "source": "https://en.wikipedia.org/wiki/Sassoon_family",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Sassoon_family"
+        "originDe": "Sir Albert Sassoon leitete David Sassoon & Sons und ließ in Brighton das Familienhaus an der Eastern Terrace errichten.",
+        "originEn": "Sir Albert Sassoon headed David Sassoon & Sons and had the family home built on Eastern Terrace in Brighton.",
+        "aboutDe": "Sir Albert Sassoon (1818–1896) leitete das Handelshaus David Sassoon & Sons; unter seiner Führung gründete die Firma 1874 in Bombay die Sassoon Spinning and Weaving Company und baute 1875 die Sassoon Docks. 1875 ließ er sich dauerhaft in England nieder, um die Firma von London aus zu leiten. Das Sassoon-Mausoleum entstand 1892 als Flügel des Familienhauses an der Eastern Terrace 1 in Brighton; dort empfing die Familie auch den Prinzen von Wales (später Eduard VII.) zweimal.",
+        "aboutEn": "Sir Albert Sassoon (1818–1896) headed David Sassoon & Sons; under his leadership the firm set up the Sassoon Spinning and Weaving Company in Bombay in 1874 and built the Sassoon Docks in 1875. In 1875 he settled permanently in England to direct the firm from London. The Sassoon Mausoleum was built in 1892 as a wing of the family home at 1 Eastern Terrace, Brighton; the Sassoons received distinguished visitors there, including the Prince of Wales (later Edward VII) twice.",
+        "source": "https://en.wikipedia.org/wiki/Sassoon_Mausoleum",
+        "sourceLabel": "en.wikipedia.org/wiki/Sassoon_Mausoleum"
       },
       {
         "name": "Familie Kemp",
-        "originDe": "Kemp war eine Entwicklerfamilie hinter Kemp Town in Brighton.",
-        "originEn": "Kemp was a developer family behind Kemp Town in Brighton.",
-        "aboutDe": "Thomas Read Kemp spekulierte mit Stadterweiterung und elegantem Wohnungsbau. Das Viertel trägt den Familiennamen bis heute. Grundstücksvermögen machte sie lokal mächtig.",
-        "aboutEn": "Thomas Read Kemp speculated in urban extension and elegant housing. The district still bears the family name. Land wealth made them locally powerful.",
+        "originDe": "Thomas Read Kemp (1782–1844), Parlamentsabgeordneter und Bauherr der Kemp Town Estate in Brighton.",
+        "originEn": "Thomas Read Kemp (1782–1844), Member of Parliament and developer of the Kemp Town estate in Brighton.",
+        "aboutDe": "Thomas Read Kemp (1782–1844) lebte in Herstmonceux und plante und erschloss die Kemp Town Estate im Osten von Brighton, eine Wohnanlage im Regency-Stil mit Arundel Terrace, Lewes Crescent, Sussex Square und Chichester Terrace. Er finanzierte das Projekt; entworfen wurde es von Charles Busby und Amon Henry Wilds, gebaut von Thomas Cubitt, die Bauarbeiten begannen 1823 und waren 1855 abgeschlossen. Kemp war Abgeordneter für Lewes und Arundel; 1837 floh er vor seinen Gläubigern aus Großbritannien und starb 1844 in Paris. Nach der Anlage ist der größere Stadtteil Kemptown in Brighton benannt.",
+        "aboutEn": "Thomas Read Kemp (1782–1844) lived at Herstmonceux and conceived and developed the Kemp Town estate in the east of Brighton, a Regency-style residential estate comprising Arundel Terrace, Lewes Crescent, Sussex Square and Chichester Terrace. He financed the project; it was designed by Charles Busby and Amon Henry Wilds and built by Thomas Cubitt, with work beginning in 1823 and completed in 1855. Kemp was MP for Lewes and for Arundel; in 1837 he fled Britain to escape his creditors and died in Paris in 1844. The larger Kemptown area of Brighton is named after the estate.",
         "source": "https://en.wikipedia.org/wiki/Kemp_Town",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Kemp_Town"
+        "sourceLabel": "en.wikipedia.org"
       },
       {
-        "name": "Sassoon",
-        "originDe": "Sassoon-Zweige besaßen in Brighton/Hove markante Villen und Einfluss.",
-        "originEn": "Sassoon branches held prominent villas and influence in Brighton/Hove.",
-        "aboutDe": "Familienvermögen aus globalem Handel zeigte sich an der Südküste. Architektur und Mäzenatentum machten den Namen sichtbar. Brighton ist ein klarer Residenz- und Prestigeort der Sassoons.",
-        "aboutEn": "Family wealth from global trade showed on the south coast. Architecture and patronage made the name visible. Brighton is a clear Sassoon residence and prestige place.",
-        "source": "https://en.wikipedia.org/wiki/Sassoon_family",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Sassoon_family"
+        "name": "Familie Attree",
+        "originDe": "Thomas Attree erschloss in Brighton den Queen’s Park als Villenviertel.",
+        "originEn": "Thomas Attree laid out Queen’s Park in Brighton as a villa district.",
+        "aboutDe": "Thomas Attree, Grundstücksbesitzer und Bauherr in Brighton, erwarb 1825 Land nördlich der Eastern Road – damals Brighton Park –, um einen Wohnpark mit freistehenden Villen nach dem Vorbild von Regent’s Park in London anzulegen. Er beauftragte den Architekten Charles Galloway mit dem Entwurf und benannte die Anlage nach Königin Adelaide um; am Südende des Parks eröffnete 1825 das German Spa von Dr. F. A. A. Struve. Attrees Plan wurde nicht vollständig ausgeführt, prägte aber den Osten Brightons als Villenviertel.",
+        "aboutEn": "Thomas Attree, a Brighton property owner and developer, acquired land north of Eastern Road—already known as Brighton Park—in 1825 to build a residential park of detached villas inspired by Regent’s Park in London. He commissioned architect Charles Galloway to design it and renamed it after Queen Adelaide; at the south end of the park Dr F. A. A. Struve of Dresden opened the German Spa in 1825. Attree’s plan was never fully built, but it shaped eastern Brighton as a villa district.",
+        "source": "https://en.wikipedia.org/wiki/Queen%27s_Park,_Brighton",
+        "sourceLabel": "en.wikipedia.org/wiki/Queen's_Park,_Brighton"
       },
       {
-        "name": "Kemp",
-        "originDe": "Kemp war eine Brighton Unternehmer- und Entwicklerfamilie (u. a. Kemp Town).",
-        "originEn": "Kemp was a Brighton entrepreneurial and development family (including Kemp Town).",
-        "aboutDe": "Thomas Read Kemp prägte den Ausbau von Kemp Town. Immobilienvermögen formte die Seebad-Geometrie. Der Familienname steckt im Stadtplan.",
-        "aboutEn": "Thomas Read Kemp shaped the building of Kemp Town. Property wealth formed the seaside layout. The family name is written into the city plan.",
-        "source": "https://en.wikipedia.org/wiki/Thomas_Read_Kemp",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Thomas_Read_Kemp"
+        "name": "Familie Wilds",
+        "originDe": "Amon Wilds und sein Sohn Amon Henry Wilds (um 1790–1857), Architekten und Bauunternehmer, die das Regency-Brighton prägten.",
+        "originEn": "Amon Wilds and his son Amon Henry Wilds (about 1790–1857), architects and builders who shaped Regency Brighton.",
+        "aboutDe": "Amon Wilds, ursprünglich Zimmermann und Baumeister, gründete um 1806 mit seinem Sohn Amon Henry Wilds eine Architektur- und Baufirma in Lewes; 1815 zogen beide nach Brighton, ab 1820 dauerhaft. Vater und Sohn sowie Charles Busby waren maßgeblich für den Bauboom im Brighton des frühen 19. Jahrhunderts verantwortlich; allein in den 1820er Jahren entstanden dort fast 4 000 neue Häuser. Amon Henry Wilds leitete 1821/22 den Bau der King’s Road, der erhöhten Promenade mit Ufermauer zwischen West Street und East Street, die König Georg IV. am 29. Januar 1822 eröffnete, und entwarf unter anderem Oriental Place, Park Crescent und das Royal Albion Hotel.",
+        "aboutEn": "Amon Wilds, originally a carpenter and builder, set up an architectural and building partnership in Lewes with his son Amon Henry Wilds around 1806; in 1815 they moved to Brighton, permanently from 1820. Father and son, together with Charles Busby, were largely responsible for the surge in building in early 19th-century Brighton; in the 1820s alone nearly 4,000 new houses were built there. In 1821–22 Amon Henry Wilds supervised construction of King’s Road, the raised promenade and sea wall between West Street and East Street, opened by King George IV on 29 January 1822, and he designed buildings including Oriental Place, Park Crescent and the Royal Albion Hotel.",
+        "source": "https://en.wikipedia.org/wiki/Amon_Henry_Wilds",
+        "sourceLabel": "en.wikipedia.org"
       },
       {
-        "name": "Sackville / Earls of Thanet (nearby estates)",
-        "originDe": "Sackville- und verwandte Adelshäuser hatten Landsitze im Umland der Südküste mit Brighton-Bezug.",
-        "originEn": "Sackville and related noble houses held estates on the south-coast hinterland with Brighton links.",
-        "aboutDe": "Adelsvermögen nutzte Brighton als Seebad und Gesellschaftsort. Saisonale Residenz verband Landelite und Stadt. Der Bezug ist regional-aristokratisch dokumentiert.",
-        "aboutEn": "Noble wealth used Brighton as a seaside and society resort. Seasonal residence linked landed elite and town. The link is documented in regional aristocratic history.",
-        "source": "https://en.wikipedia.org/wiki/History_of_Brighton",
-        "sourceLabel": "https://en.wikipedia.org/wiki/History_of_Brighton"
+        "name": "Burrows",
+        "originDe": "Sir John Cordy Burrows (1813–1876), Chirurg und Kommunalpolitiker, Bürgermeister von Brighton 1857–1858.",
+        "originEn": "Sir John Cordy Burrows (1813–1876), surgeon and local politician, mayor of Brighton 1857–1858.",
+        "aboutDe": "Sir John Cordy Burrows (1813–1876) aus Ipswich kam 1837 nach Brighton und eröffnete dort zwei Jahre später eine eigene Arztpraxis. 1846 plante er den Brunnen auf dem Steine, sammelte das Geld für seinen Bau und legte die angrenzenden Anlagen ganz auf eigene Kosten an; 1849 gehörte er dem Stadtkomitee an, das den Royal Pavilion für 53 000 Pfund kaufte. Nachdem Brighton 1854 die Stadtrechte erhalten hatte, wurde er Ratsherr und 1857 Bürgermeister, ein Amt, das er auch im folgenden Jahr innehatte; 1873 wurde er für seine Verdienste um Brighton geadelt, und seine Statue steht am Old Steine.",
+        "aboutEn": "Sir John Cordy Burrows (1813–1876) of Ipswich moved to Brighton in 1837 and started his own medical practice there two years later. In 1846 he planned the fountain on the Steine, raised the money for its erection and laid out the nearby enclosures entirely at his own expense; in 1849 he was one of the town committee that bought the Royal Pavilion for £53,000. After Brighton received its charter in 1854 he became a councillor and in 1857 mayor, an office he held the following year as well; he was knighted in 1873 for his services to Brighton, and his statue stands at the Old Steine.",
+        "source": "https://en.wikipedia.org/wiki/John_Cordy_Burrows",
+        "sourceLabel": "en.wikipedia.org"
       }
     ],
     "vocab": [
@@ -2221,48 +2221,48 @@
     "powerful": [
       {
         "name": "Harland",
-        "originDe": "Harland ist der Gründername hinter Harland & Wolff, der Großwerft von Belfast.",
-        "originEn": "Harland is the founder name behind Harland & Wolff, Belfast’s great shipyard.",
-        "aboutDe": "Edward Harland baute mit Partnern eine der größten Werften der Welt auf. Titanic-Ära-Vermögen und Beschäftigung prägten East Belfast. Die Familie bzw. der Gründername definiert Belfasts Industrieidentität.",
-        "aboutEn": "Edward Harland built with partners one of the world’s largest yards. Titanic-era wealth and jobs shaped East Belfast. The founder name defines Belfast’s industrial identity.",
-        "source": "https://en.wikipedia.org/wiki/Harland_%26_Wolff",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Harland_%26_Wolff"
+        "originDe": "Edward Harland kaufte 1858 die Queen’s-Island-Werft in Belfast und baute Harland & Wolff auf.",
+        "originEn": "Edward Harland bought the Queen’s Island yard in Belfast in 1858 and built Harland & Wolff.",
+        "aboutDe": "Sir Edward James Harland (1831–1895) kam 1854 nach Belfast, um die Werft von Robert Hickson auf Queen’s Island zu leiten, und kaufte sie 1858; 1861 nahm er Gustav Wilhelm Wolff als Partner. Die Werft Harland & Wolff wurde zu einem der größten Schiffbaubetriebe der Welt und erhielt regelmäßig Aufträge der White Star Line. Harland war Hafenkommissar, Bürgermeister von Belfast und später Abgeordneter für Belfast North.",
+        "aboutEn": "Sir Edward James Harland (1831–1895) came to Belfast in 1854 to manage Robert Hickson’s yard on Queen’s Island and bought it in 1858; in 1861 he took Gustav Wilhelm Wolff as partner. Harland & Wolff became one of the world’s largest shipyards and regularly took White Star Line orders. Harland was a harbour commissioner, mayor of Belfast and later MP for Belfast North.",
+        "source": "https://en.wikipedia.org/wiki/Edward_Harland",
+        "sourceLabel": "en.wikipedia.org/wiki/Edward_Harland"
       },
       {
         "name": "Pirrie",
-        "originDe": "Pirrie (Viscount Pirrie) leitete Harland & Wolff und war eine Machtfigur in Belfast.",
-        "originEn": "Pirrie (Viscount Pirrie) ran Harland & Wolff and was a Belfast power figure.",
-        "aboutDe": "William Pirrie steuerte die Werft in ihrer globalen Hochphase. Politischer und unternehmerischer Einfluss überschnitten sich. Er verkörpert die Verschmelzung von Industrie- und Stadtmacht.",
-        "aboutEn": "William Pirrie steered the yard in its global heyday. Political and business influence overlapped. He embodies the fusion of industrial and civic power.",
+        "originDe": "William Pirrie führte Harland & Wolff und war Lord Mayor of Belfast.",
+        "originEn": "William Pirrie chaired Harland & Wolff and was Lord Mayor of Belfast.",
+        "aboutDe": "William James Pirrie (1847–1924) trat 1862 als Lehrling bei Harland and Wolff in Belfast ein, wurde 1874 Partner und nach Harlands Tod 1895 Vorsitzender, ein Amt, das er bis zu seinem Tod behielt. 1896 und 1897 war er Lord Mayor of Belfast und 1898 erster Ehrenbürger der Stadt. Unter seiner Leitung entstanden die Olympic-Klasse-Liner, darunter die Titanic.",
+        "aboutEn": "William James Pirrie (1847–1924) entered Harland and Wolff in Belfast as an apprentice in 1862, became a partner in 1874 and after Harland’s death in 1895 chairman, a post he held until he died. He was Lord Mayor of Belfast in 1896 and 1897 and in 1898 the city’s first honorary freeman. Under his leadership the Olympic-class liners, including Titanic, were built.",
         "source": "https://en.wikipedia.org/wiki/William_Pirrie,_1st_Viscount_Pirrie",
-        "sourceLabel": "https://en.wikipedia.org/wiki/William_Pirrie,_1st_Viscount_Pirrie"
+        "sourceLabel": "en.wikipedia.org/wiki/William_Pirrie,_1st_Viscount_Pirrie"
       },
       {
-        "name": "Guinness",
-        "originDe": "Guinness ist die irische Brauereidynastie mit wirtschaftlichem Einfluss auch in Nordirland-Kreisen um Belfast.",
-        "originEn": "Guinness is the Irish brewing dynasty with business influence also in Northern Ireland circles around Belfast.",
-        "aboutDe": "Brauereivermögen machte die Familie zu einer der reichsten Irlands. Politische und philanthropische Netzwerke reichten in den Norden. Der Name steht für atlantisch-irisches Markenkapital.",
-        "aboutEn": "Brewery wealth made the family one of Ireland’s richest. Political and philanthropic networks reached into the North. The name stands for Atlantic-Irish brand capital.",
-        "source": "https://en.wikipedia.org/wiki/Guinness_family",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Guinness_family"
+        "name": "Dunville",
+        "originDe": "John Dunville baute in Belfast die Whiskyfirma Dunville & Co. und die Royal Irish Distilleries auf.",
+        "originEn": "John Dunville built the whiskey firm Dunville & Co. and the Royal Irish Distilleries in Belfast.",
+        "aboutDe": "John Dunvill trat in die Tee- und Spirituosenfirma Napier & Co. in Belfast ein, kaufte William Napier aus und firmierte ab 1825 als Dunville & Co. 1837 brachte das Haus den Blend Dunville’s VR heraus. 1869 erbaute Dunville & Co. am Stadtrand von Belfast die Royal Irish Distilleries, eine der modernsten Destillerien Irlands in einem vierstöckigen Backsteinbau.",
+        "aboutEn": "John Dunvill joined the Belfast tea and spirits firm Napier & Co., bought out William Napier and from 1825 traded as Dunville & Co. In 1837 the house launched the blend Dunville’s VR. In 1869 Dunville & Co. built the Royal Irish Distilleries on the edge of Belfast, one of Ireland’s most modern distilleries in a four-storey red-brick building.",
+        "source": "https://en.wikipedia.org/wiki/Dunville_family",
+        "sourceLabel": "en.wikipedia.org/wiki/Dunville_family"
       },
       {
-        "name": "Brooke / Brookeborough",
-        "originDe": "Brooke (Viscounts Brookeborough) ist eine nordirische Land- und Politikerfamilie mit Bezug zur Hauptstadt Belfast.",
-        "originEn": "Brooke (Viscounts Brookeborough) is a Northern Ireland land and political family tied to the capital Belfast.",
-        "aboutDe": "Basil Brooke, 1st Viscount Brookeborough, prägte die Politik Nordirlands im 20. Jahrhundert. Landbesitz und Parteiämter sicherten Einfluss. Der Familienname ist klar belegt, nicht als anonymes Elitenlabel.",
-        "aboutEn": "Basil Brooke, 1st Viscount Brookeborough, shaped twentieth-century Northern Ireland politics. Land and party offices secured influence. The family name is clearly attested, not an anonymous elite label.",
-        "source": "https://en.wikipedia.org/wiki/Basil_Brooke,_1st_Viscount_Brookeborough",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Basil_Brooke,_1st_Viscount_Brookeborough"
+        "name": "Gallaher",
+        "originDe": "Tom Gallaher verlegte seine Tabakfabrik nach Belfast und baute dort die damals größte der Welt.",
+        "originEn": "Tom Gallaher moved his tobacco factory to Belfast and built what was then the world’s largest there.",
+        "aboutDe": "Tom Gallaher gründete 1857 in Derry ein Tabakgeschäft und verlegte die Produktion 1881 nach York Street in Nordbelfast. 1896 eröffnete er in Belfast die damals größte Tabakfabrik der Welt und ließ Gallaher Group als Gesellschaft eintragen, die Zigaretten, Zigarren und Schnupftabak herstellte. Das Unternehmen wurde zu einem der großen Arbeitgeber der Stadt.",
+        "aboutEn": "Tom Gallaher founded a tobacco business in Derry in 1857 and moved production to York Street in north Belfast in 1881. In 1896 he opened in Belfast what was then the world’s largest tobacco factory and incorporated Gallaher Group to make cigarettes, cigars and snuff. The firm became one of the city’s major employers.",
+        "source": "https://en.wikipedia.org/wiki/Gallaher_Group",
+        "sourceLabel": "en.wikipedia.org/wiki/Gallaher_Group"
       },
       {
         "name": "Workman",
-        "originDe": "Workman war die Gründerfamilie der Werft Workman, Clark & Co. in Belfast.",
-        "originEn": "Workman was the founding family of the Workman, Clark & Co. shipyard in Belfast.",
-        "aboutDe": "Workman Clark war neben Harland & Wolff die zweite große Werft Belfasts. Familienunternehmertum schuf Schiffbauvermögen und Arbeitsplätze. Der Name ist in der Werftgeschichte Belfasts dokumentiert.",
-        "aboutEn": "Workman Clark was Belfast’s second great yard beside Harland & Wolff. Family enterprise created shipbuilding wealth and jobs. The name is documented in Belfast shipyard history.",
-        "source": "https://www.thebelfastshipyard.org/workman-clark-a-shipyard-is-launched/",
-        "sourceLabel": "https://www.thebelfastshipyard.org/workman-clark-a-shipyard-is-launched/"
+        "originDe": "Frank Workman und George Clark gründeten 1879 die Werft Workman, Clark in Belfast.",
+        "originEn": "Frank Workman and George Clark founded the Workman, Clark shipyard in Belfast in 1879.",
+        "aboutDe": "Frank Workman und George Clark, beide zuvor bei Harland & Wolff, gründeten 1879 in Belfast Harbour die Werft Workman, Clark and Company und ließen sie 1880 als Limited eintragen. Bis 1895 war sie die größte Werft Irlands nach Harland & Wolff. Workman war später Stadtverordneter in Belfast und Mitgründer der Young Citizen Volunteers.",
+        "aboutEn": "Frank Workman and George Clark, both formerly at Harland & Wolff, founded Workman, Clark and Company in Belfast Harbour in 1879 and incorporated it as a limited company in 1880. By 1895 it was Ireland’s largest yard after Harland & Wolff. Workman later sat on Belfast city council and helped found the Young Citizen Volunteers.",
+        "source": "https://en.wikipedia.org/wiki/Workman,_Clark_and_Company",
+        "sourceLabel": "en.wikipedia.org/wiki/Workman,_Clark_and_Company"
       }
     ],
     "vocab": [

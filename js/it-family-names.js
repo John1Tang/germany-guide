@@ -2015,21 +2015,21 @@
     "powerful": [
       {
         "name": "Morpurgo",
-        "originDe": "Morpurgo war eine triestinische Kaufmanns-/Versicherungsfamilie.",
-        "originEn": "Morpurgo was a Triestine merchant/insurance family.",
-        "aboutDe": "Assicurazioni Generali und Handel trugen jüdisch-triestinisches Kapital. Familienmäzenatentum prägte die Stadt. Morpurgo ist namentlich klar belegt.",
-        "aboutEn": "Assicurazioni Generali and trade fed Jewish-Triestine capital. Family patronage shaped the city. Morpurgo is clearly named and documented.",
-        "source": "https://en.wikipedia.org/wiki/Morpurgo",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Morpurgo"
+        "originDe": "Isacco Morpurgo (1764–1830), Triester Kaufmann, gründete 1812 das Handels- und Bankhaus, das ab 1834 Morpurgo & Parente hieß.",
+        "originEn": "Isacco Morpurgo (1764–1830), Trieste merchant, founded in 1812 the trading and banking house known from 1834 as Morpurgo & Parente.",
+        "aboutDe": "Die jüdische Familie Morpurgo ist seit 1509 in Triest nachgewiesen und genoss dort seit 1721 den privilegierten Status von Hofjuden. Die Triester Linie nutzte die Möglichkeiten des Freihafens und betrieb Handel, Schifffahrt und Versicherungsgeschäfte. Isacco Morpurgo (1764–1830) heiratete Regina Parente aus einer der ältesten Familien der jüdischen Gemeinde Triests und gründete 1812 ein bedeutendes Handelshaus und eine Geschäftsbank, die ab 1834 Morpurgo & Parente hieß.",
+        "aboutEn": "The Jewish Morpurgo family has been documented in Trieste since 1509 and from 1721 enjoyed the privileged status of court Jews (Hofjuden). The Trieste branch took advantage of the free port and ran businesses in trade, shipping and insurance. Isacco Morpurgo (1764–1830) married Regina Parente, from one of the oldest families of Trieste’s Jewish community, and in 1812 founded an important trading house and merchant bank, known from 1834 as Morpurgo & Parente.",
+        "source": "https://it.wikipedia.org/wiki/Morpurgo",
+        "sourceLabel": "it.wikipedia.org"
       },
       {
         "name": "Revoltella",
-        "originDe": "Revoltella war ein triestinischer Unternehmer und Mäzen.",
-        "originEn": "Revoltella was a Triestine entrepreneur and patron.",
-        "aboutDe": "Sein Vermögen stiftete Museen und Infrastruktur. Triest als Habsburg-Hafen war sein Feld. Der Name bleibt im Museum Revoltella sichtbar.",
-        "aboutEn": "His wealth endowed museums and infrastructure. Trieste as Habsburg port was his field. The name remains visible in the Revoltella Museum.",
-        "source": "https://en.wikipedia.org/wiki/Pasquale_Revoltella",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Pasquale_Revoltella"
+        "originDe": "Pasquale Revoltella (1795–1869), Triester Unternehmer, einer der ersten Aktionäre der Assicurazioni Generali.",
+        "originEn": "Pasquale Revoltella (1795–1869), Trieste entrepreneur, one of the first shareholders of Assicurazioni Generali.",
+        "aboutDe": "Pasquale Revoltella (1795–1869) kam als Jugendlicher aus Venedig nach Triest und gründete 1835 eine Firma für den Import von Holz und Getreide, die ihm Beteiligungen an vielen Triester Gesellschaften ermöglichte. Er war einer der ersten Aktionäre der Assicurazioni Generali und Verwaltungsrat des Österreichischen Lloyd und setzte sich stark für den Bau des Suezkanals ein, für den er zum Vizepräsidenten der Suezkanal-Gesellschaft ernannt wurde; 1867 erhob ihn Kaiser Franz Joseph in den Freiherrenstand. Sein Vermögen hinterließ er der Stadt Triest, darunter sein Stadthaus an der Piazza Venezia, in dem seit 1872 das Museo Revoltella untergebracht ist, sowie Mittel für eine Handelshochschule, aus der die Universität Triest hervorging.",
+        "aboutEn": "Pasquale Revoltella (1795–1869) came to Trieste from Venice as a youth and in 1835 founded a firm importing timber and grain, which allowed him to acquire stakes in many Trieste companies. He was one of the first shareholders of Assicurazioni Generali and a board member of the Austrian Lloyd, and he strongly supported the opening of the Suez Canal, for which he was named vice-president of the Suez Canal Company; in 1867 Emperor Franz Joseph made him a baron. He left his wealth to the city of Trieste, including his town house on Piazza Venezia, which has housed the Revoltella Museum since 1872, and funds for a higher school of commerce that became the basis of the University of Trieste.",
+        "source": "https://it.wikipedia.org/wiki/Pasquale_Revoltella",
+        "sourceLabel": "it.wikipedia.org"
       },
       {
         "name": "Scaramangà",
@@ -2042,21 +2042,12 @@
       },
       {
         "name": "Sartorio",
-        "originDe": "Sartorio war eine Triestiner Kaufmanns- und Mäzenatenfamilie.",
-        "originEn": "Sartorio was a Trieste merchant and patronage family.",
-        "aboutDe": "Die Sartorio waren eine führende Triester Kaufmanns- und Mäzenatenfamilie; Villen und Stiftungen zeigen Vermögen. Seehandel trug den Status im Habsburger Hafen.",
-        "aboutEn": "The Sartorio were a leading Trieste merchant and patronage family; villas and endowments show wealth. Sea trade sustained their standing in the Habsburg port.",
-        "source": "https://en.wikipedia.org/wiki/Trieste",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Trieste"
-      },
-      {
-        "name": "Basevi",
-        "originDe": "Basevi war eine jüdische Triestiner Familie mit Handels- und Finanzbezug.",
-        "originEn": "Basevi was a Jewish Trieste family with trade and finance ties.",
-        "aboutDe": "Adriatisches Kaufmannskapital trug den Status. Der Name ist in der Stadtgeschichte belegt. Triest bleibt Wirkungsort.",
-        "aboutEn": "Adriatic merchant capital sustained their standing. Trieste remains the stage.",
-        "source": "https://en.wikipedia.org/wiki/Trieste",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Trieste"
+        "originDe": "Pietro Sartorio eröffnete 1775 eine Handelsniederlassung in Triest; die Villa ist heute das Civico museo Sartorio.",
+        "originEn": "Pietro Sartorio opened a trading branch in Trieste in 1775; the villa is now the Civico museo Sartorio.",
+        "aboutDe": "Die Familie Sartorio stammt aus Sanremo und eröffnete 1775 eine Handelsfiliale in Triest, deren Leitung Pietro Sartorio übernahm; er zog mit seiner Frau dorthin und begründete den Triester Zweig. Die Ende des 18. Jahrhunderts erbaute Villa blieb im Familienbesitz. Die letzte Erbin, Baroness Anna Segrè Sartorio, vermachte Villa und Einrichtung der Stadt Triest zur Einrichtung eines Museums, das 1949 teilweise und 1954 vollständig eröffnet wurde.",
+        "aboutEn": "The Sartorio family came from Sanremo and in 1775 opened a trading branch in Trieste under Pietro Sartorio, who moved there with his wife and founded the Trieste line. The late-eighteenth-century villa remained in the family. The last heiress, Baroness Anna Segrè Sartorio, left the villa and its furnishings to the city of Trieste for a museum, which opened in part in 1949 and fully in 1954.",
+        "source": "https://it.wikipedia.org/wiki/Civico_museo_Sartorio",
+        "sourceLabel": "it.wikipedia.org/wiki/Civico_museo_Sartorio"
       }
     ],
     "vocab": [
@@ -2360,49 +2351,22 @@
     },
     "powerful": [
       {
-        "name": "Savoyen (Aosta)",
-        "originDe": "Das Haus Savoyen herrschte über das Aostatal; Aosta war regionales Zentrum.",
-        "originEn": "The House of Savoy ruled the Aosta Valley; Aosta was a regional centre.",
-        "aboutDe": "Dynastische Verwaltung band die Stadt an Turin/Savoyen. Titel und Güter sicherten Einfluss. Savoyen ist der klarste Dynastiename der Region.",
-        "aboutEn": "Dynastic administration tied the city to Turin/Savoy. Titles and estates secured influence. Savoy is the clearest dynasty name of the region.",
-        "source": "https://en.wikipedia.org/wiki/House_of_Savoy",
-        "sourceLabel": "https://en.wikipedia.org/wiki/House_of_Savoy"
-      },
-      {
         "name": "Challant",
-        "originDe": "Challant war das große Adelsgeschlecht des Aostatals.",
-        "originEn": "Challant was the great noble house of the Aosta Valley.",
-        "aboutDe": "Die Challant beherrschten Burgen und Herrschaften im Aostatal; Aosta war Hauptort. Feudalmacht trug regionalen Einfluss über Jahrhunderte.",
-        "aboutEn": "The Challant ruled castles and lordships in the Aosta Valley; Aosta was the chief town. Feudal power fed regional influence for centuries.",
-        "source": "https://en.wikipedia.org/wiki/House_of_Challant",
-        "sourceLabel": "https://en.wikipedia.org/wiki/House_of_Challant"
+        "originDe": "Die Challant waren Vizegrafen von Aosta und verwalteten die Grafschaft für die Savoyer.",
+        "originEn": "The Challant were viscounts of Aosta and governed the county for the Savoy.",
+        "aboutDe": "Die Familie Challant erscheint ab dem 11. Jahrhundert in Aosta; Bosone I. wird 1100 als Vizegraf von Aosta genannt, also als Verwalter der Grafschaft für die Savoyer. Bosone II. erhielt von den Savoyern die Herrschaft Challant in der Val d’Ayas und führte erstmals den Namen Challant. Die Familie regierte über Jahrhunderte große Teile des Aostatals und nutzte unter anderem den Torre Bramafam in Aosta.",
+        "aboutEn": "The Challant family appears in Aosta from the eleventh century; Bosone I is named viscount of Aosta in 1100, that is, administrator of the county for the House of Savoy. Bosone II received from the Savoy the lordship of Challant in the Val d’Ayas and was the first to use the name Challant. For centuries the family governed much of the Aosta Valley and among other seats used the Torre Bramafam in Aosta.",
+        "source": "https://it.wikipedia.org/wiki/Challant_(famiglia)",
+        "sourceLabel": "it.wikipedia.org/wiki/Challant_(famiglia)"
       },
       {
         "name": "Passerin d’Entrèves",
-        "originDe": "Passerin d’Entrèves ist eine Aosta Adels-/Gelehrtenfamilie.",
-        "originEn": "Passerin d’Entrèves is an Aosta noble/scholarly family.",
-        "aboutDe": "Prestige und Besitz banden sie an das Tal. Aosta ist Hauptort.",
-        "aboutEn": "Prestige and property tied them to the valley. Aosta is the chief town.",
-        "source": "https://en.wikipedia.org/wiki/Aosta",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Aosta"
-      },
-      {
-        "name": "Gerbore",
-        "originDe": "Gerbore erscheint unter Aosta Familiennamen der regionalen Elite.",
-        "originEn": "Gerbore appears among Aosta family names of the regional elite.",
-        "aboutDe": "Die Gerbore erscheinen in der Aostatal-Elite mit Bezug zur Hauptstadt Aosta. Land- und Amtsrollen trugen den Status im Tal.",
-        "aboutEn": "The Gerbore appear in the Aosta Valley elite with ties to capital Aosta. Land and office roles sustained their standing in the valley.",
-        "source": "https://en.wikipedia.org/wiki/Aosta",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Aosta"
-      },
-      {
-        "name": "Brunet",
-        "originDe": "Brunet erscheint in der Aosta Stadt-/Regionalgeschichte.",
-        "originEn": "Brunet appears in Aosta city/regional history.",
-        "aboutDe": "Lokale Elite band Namen an die Stadt. Aosta bleibt Wirkungsort. Status war regional.",
-        "aboutEn": "Local elite tied names to the town. Aosta remains the stage. Status was regional.",
-        "source": "https://en.wikipedia.org/wiki/Aosta",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Aosta"
+        "originDe": "Die Passerin d’Entrèves stellten Bürgermeister von Aosta und Räte im Conseil des Commis.",
+        "originEn": "The Passerin d’Entrèves supplied mayors of Aosta and councillors on the Conseil des Commis.",
+        "aboutDe": "Die Passerin kamen im Mittelalter aus der Toskana ins Aostatal; der Zweig Passerin d’Entrèves et Courmayeur brachte viele Amtsträger hervor. Angehörige der Linie waren unter anderem Bürgermeister (sindaci) von Aosta und Mitglieder des Conseil des Commis. Von den 215 Adelsfamilien, die Jean-Baptiste de Tillier im Nobiliaire du Duché d’Aoste nennt, ist die Familie die einzige valdostanische Adelsfamilie, die noch im Tal ansässig und im Corpo della nobiltà italiana eingetragen ist.",
+        "aboutEn": "The Passerin came from Tuscany to the Aosta Valley in the Middle Ages; the Passerin d’Entrèves et Courmayeur branch produced many office-holders. Members of the line included mayors (sindaci) of Aosta and members of the Conseil des Commis. Of the 215 noble families listed by Jean-Baptiste de Tillier in the Nobiliaire du Duché d’Aoste, they are the only Valdostan noble family still living in the valley and enrolled in the Corpo della nobiltà italiana.",
+        "source": "https://it.wikipedia.org/wiki/Passerin",
+        "sourceLabel": "it.wikipedia.org/wiki/Passerin"
       }
     ],
     "vocab": [
@@ -3225,31 +3189,22 @@
     },
     "powerful": [
       {
-        "name": "Gesualdo",
-        "originDe": "Gesualdo war ein süditalienisches Adelsgeschlecht mit Basilicata-Bezug; Potenza ist die Regionalhauptstadt.",
-        "originEn": "Gesualdo was a southern Italian noble house with Basilicata ties; Potenza is the regional capital.",
-        "aboutDe": "Carlo Gesualdo machte den Namen kulturell berühmt. Landgüter banden die Familie an den Süden. Der Regionalbezug zur Hauptstadt Potenza ist indirekt über die Provinz.",
-        "aboutEn": "Carlo Gesualdo made the name culturally famous. Estates tied the family to the south. The regional link to capital Potenza is indirect via the province.",
-        "source": "https://en.wikipedia.org/wiki/Carlo_Gesualdo",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Carlo_Gesualdo"
+        "name": "Guevara",
+        "originDe": "Die Guevara, Grafen von Potenza vom 15. bis zum Beginn des 17. Jahrhunderts.",
+        "originEn": "The Guevara, counts of Potenza from the 15th to the early 17th century.",
+        "aboutDe": "Innico de Guevara wurde 1435 zum Grafen von Potenza ernannt; die Familie herrschte 160 Jahre lang ununterbrochen über die Stadt, stellte sechs Grafen von Potenza und machte sie zu ihrem eigenen Sitz. Die Guevara ließen zahlreiche städtische Bauten errichten, darunter den Grafenpalast, den heutigen Palazzo Loffredo, und 1453 auf Wunsch von Innigos Frau eine neue Wasserleitung. Ihnen folgte Innigos Sohn Antonio, der kurzzeitig auch Vizekönig des Königreichs Neapel war, und danach dessen Sohn Giovanni, der auf aragonesischer Seite gegen Karl VIII. und Ludwig XII. kämpfte.",
+        "aboutEn": "Innico de Guevara was named count of Potenza in 1435; the family ruled the city continuously for 160 years, produced six counts of Potenza and made the city their own seat. The Guevara had numerous urban buildings erected, including the comital palace, now the Palazzo Loffredo, and in 1453 a new aqueduct commissioned by Innico’s wife. Innico was succeeded by his son Antonio, briefly also viceroy of the Kingdom of Naples, and then by Antonio’s son Giovanni, who fought on the Aragonese side against Charles VIII and Louis XII.",
+        "source": "https://it.wikipedia.org/wiki/Storia_di_Potenza",
+        "sourceLabel": "it.wikipedia.org"
       },
       {
-        "name": "Sanseverino",
-        "originDe": "Sanseverino hat Fußabdruck in Basilikata/Potenza-Raum.",
-        "originEn": "Sanseverino has a footprint in the Basilicata/Potenza area.",
-        "aboutDe": "Süditalienischer Hochadel vernetzte die Provinzen. Potenza liegt in diesem Feld.",
-        "aboutEn": "Southern Italian high nobility networked the provinces. Potenza sits in that field.",
-        "source": "https://en.wikipedia.org/wiki/Sanseverino",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Sanseverino"
-      },
-      {
-        "name": "Bonito",
-        "originDe": "Bonito erscheint unter Potenza/Basilikata Adelsnamen.",
-        "originEn": "Bonito appears among Potenza/Basilicata noble names.",
-        "aboutDe": "Die Bonito erscheinen in der Potenzaer Stadt- und Regionalelite. Bürgerliches Vermögen und Ämter trugen den Status in der Basilikata-Hauptstadt.",
-        "aboutEn": "The Bonito appear in Potenza’s civic and regional elite. Burgher wealth and offices sustained their standing in the Basilicata capital.",
-        "source": "https://en.wikipedia.org/wiki/Potenza",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Potenza"
+        "name": "Loffredo",
+        "originDe": "Die Loffredo, Grafen von Potenza von 1604 bis zur Abschaffung des Feudalwesens.",
+        "originEn": "The Loffredo, counts of Potenza from 1604 until feudalism was abolished.",
+        "aboutDe": "1604 verheiratete Alfonso de Guevara, der sechste Graf von Potenza, seine Tochter Beatrice mit Enrico Loffredo, Marchese von Sant’Agata und Trevico; als Mitgift ging die Stadt an die Loffredo, die sie 202 Jahre lang bis zur endgültigen Abschaffung des Feudalwesens besaßen. 1612 schenkten Gräfin Beatrice und ihr Sohn Carlo Loffredo die alte Stadtburg den Kapuzinern zur Krankenpflege, woraus der erste Kern des späteren Krankenhauses San Carlo entstand. Vor allem unter Graf Francesco widersetzten sich die Loffredo hartnäckig der Verlegung des königlichen Provinzgerichts der Basilicata nach Potenza, weil dessen Anwesenheit ihre Macht über die Stadt eingeschränkt hätte.",
+        "aboutEn": "In 1604 Alfonso de Guevara, the sixth count of Potenza, married his daughter Beatrice to Enrico Loffredo, marquess of Sant’Agata and Trevico; as her dowry the city passed to the Loffredo, who held it for 202 years until feudalism was finally abolished. In 1612 Countess Beatrice and her son Carlo Loffredo gave the old town castle to the Capuchin friars for the care of the sick, forming the first nucleus of the later San Carlo hospital. Especially under Count Francesco, the Loffredo firmly opposed moving the royal provincial court of Basilicata to Potenza, because its presence would have limited their power over the city.",
+        "source": "https://it.wikipedia.org/wiki/Storia_di_Potenza",
+        "sourceLabel": "it.wikipedia.org"
       }
     ],
     "vocab": [

@@ -285,48 +285,39 @@
     "powerful": [
       {
         "name": "Treadwell",
-        "originDe": "Treadwell bezeichnet die Betreiberfamilie/Linie der Treadwell-Goldmine bei Juneau.",
-        "originEn": "Treadwell names the operating family/line of the Treadwell gold mine near Juneau.",
-        "aboutDe": "Die Treadwell-Mine war zeitweise eine der produktivsten Goldminen der Welt und band Kapital an Juneau. Minenvermögen prägte die frühe Stadtwirtschaft. Der Name steht für Juneaus Bergbau-Reichtum.",
-        "aboutEn": "The Treadwell mine was for a time one of the world’s most productive gold mines and tied capital to Juneau. Mine wealth shaped the early city economy. The name stands for Juneau’s mining riches.",
-        "source": "https://en.wikipedia.org/wiki/Treadwell_gold_mine",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Treadwell_gold_mine"
-      },
-      {
-        "name": "Wickersham",
-        "originDe": "Wickersham ist der Name von James Wickersham, einflussreicher Richter und Delegierter Alaskas mit Juneau-Bezug.",
-        "originEn": "Wickersham is the name of James Wickersham, influential Alaska judge and delegate with Juneau ties.",
-        "aboutDe": "Wickersham prägte Recht und Politik des Territoriums von der Hauptstadtregion aus. Sein Einfluss war institutionell und persönlich dokumentiert. Er zählt zu den wenigen namentlich klar belegten Machtfiguren Juneaus.",
-        "aboutEn": "Wickersham shaped territorial law and politics from the capital region. His influence is documented institutionally and personally. He ranks among the few clearly named power figures of Juneau.",
-        "source": "https://en.wikipedia.org/wiki/James_Wickersham",
-        "sourceLabel": "https://en.wikipedia.org/wiki/James_Wickersham"
+        "originDe": "John Treadwell, Eigentümer und Betreiber der Treadwell-Goldmine auf Douglas Island bei Juneau.",
+        "originEn": "John Treadwell, owner and operator of the Treadwell gold mine on Douglas Island near Juneau.",
+        "aboutDe": "John Treadwell, von Beruf Zimmermann und Baumeister, kam nach dem Goldfund von Joe Juneau und Richard Harris 1880 nach Alaska und kaufte am 13. September 1881 einen Erzgang-Claim auf Douglas Island von Pierre Joseph Erussard. Am 27. Dezember 1881 gründete er die Alaska Mill & Mining Company und begann den Abbau am Treadwell Dike; die Mine auf der Südseite von Douglas Island, südöstlich der Innenstadt von Juneau, war zeitweise die größte Goldbergbaumine im Festgestein der Welt und beschäftigte über 2 000 Menschen. Zwischen 1881 und 1922 wurden dort über drei Millionen Feinunzen Gold gefördert; Douglas Island wurde 1970 mit allen anderen Orten des Borough in die City and Borough of Juneau eingemeindet.",
+        "aboutEn": "John Treadwell, a carpenter and builder by trade, came to Alaska after Joe Juneau and Richard Harris found gold in 1880, and on 13 September 1881 he bought a lode claim on Douglas Island from Pierre Joseph Erussard. On 27 December 1881 he organised the Alaska Mill & Mining Company and began operations at the Treadwell Dike; the mine on the south side of Douglas Island, southeast of downtown Juneau, was in its time the largest hard-rock gold mine in the world and employed over 2,000 people. Between 1881 and 1922 more than three million troy ounces of gold were extracted there; in 1970 Douglas Island and all other places in the borough were merged into the City and Borough of Juneau.",
+        "source": "https://en.wikipedia.org/wiki/Treadwell_mine",
+        "sourceLabel": "en.wikipedia.org"
       },
       {
         "name": "Juneau",
-        "originDe": "Juneau ist der Familienname des Goldsuchers Joseph Juneau, Mitgründer der Stadt.",
-        "originEn": "Juneau is the family name of prospector Joseph Juneau, co-founder of the city.",
-        "aboutDe": "Joseph Juneau löste mit Harris den Goldrausch aus, der die Siedlung gründete. Der Stadtname trägt den Familiennamen. Frühvermögen hing an Gold und Versorgungshandel.",
-        "aboutEn": "Joseph Juneau with Harris sparked the gold rush that founded the settlement. The city name carries the family name. Early wealth hung on gold and supply trade.",
+        "originDe": "Joseph Juneau fand mit Richard Harris Gold und gab der Siedlung seinen Namen.",
+        "originEn": "Joseph Juneau found gold with Richard Harris and gave the settlement his name.",
+        "aboutDe": "Joseph Juneau (1836–1899), ein frankokanadischer Prospektor, wurde mit Richard Harris von George Pilz aus Sitka ausgesandt und fand mit dem Führer Chief Kowee Gold am Silver Bow Basin. Die beiden brachten etwa 1 000 Pfund Golderz nach Sitka; die Siedlung hieß zunächst Harrisburg oder Rockwell. Auf einer Minenversammlung am 14. Dezember 1881 erhielt der Ort mit 47 von 72 Stimmen den Namen Juneau.",
+        "aboutEn": "Joseph Juneau (1836–1899), a French-Canadian prospector, was sent with Richard Harris from Sitka by George Pilz and with guide Chief Kowee found gold at Silver Bow Basin. The two carried about 1,000 pounds of gold ore back to Sitka; the settlement was first called Harrisburg or Rockwell. At a miners’ meeting on 14 December 1881 the place received the name Juneau by 47 of 72 votes.",
         "source": "https://en.wikipedia.org/wiki/Joseph_Juneau",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Joseph_Juneau"
+        "sourceLabel": "en.wikipedia.org/wiki/Joseph_Juneau"
       },
       {
         "name": "Murkowski",
-        "originDe": "Murkowski ist eine Alaska Politikerfamilie mit Juneau-Amtssitz.",
-        "originEn": "Murkowski is an Alaska political family with Juneau as seat.",
-        "aboutDe": "Frank Murkowski war US-Senator und Gouverneur von Alaska; seine Tochter Lisa ist seit 2002 Senatorin. Die Familie stellt eine der klarsten politischen Dynastien des Staates. Juneau als Hauptstadt war Franks Amtssitz als Gouverneur.",
-        "aboutEn": "Frank Murkowski was U. S. senator and governor of Alaska; his daughter Lisa has been senator since 2002. The family is one of the state’s clearest political dynasties. Juneau as capital was Frank’s official seat as governor.",
+        "originDe": "Frank Murkowski war Gouverneur von Alaska mit Amtssitz in Juneau.",
+        "originEn": "Frank Murkowski was governor of Alaska with his seat in Juneau.",
+        "aboutDe": "Frank Hughes Murkowski (geb. 1933) war von 1981 bis 2002 US-Senator für Alaska und wurde 2002 zum Gouverneur gewählt; er trat das Amt am 2. Dezember 2002 in der Hauptstadt Juneau an. Vor der Amtsübernahme trat er aus dem Senat zurück und ernannte seine Tochter Lisa Murkowski zu seiner Nachfolgerin. 2006 unterlag er in der republikanischen Vorwahl und schied als Gouverneur aus.",
+        "aboutEn": "Frank Hughes Murkowski (born 1933) was U.S. senator for Alaska from 1981 to 2002 and was elected governor in 2002; he took office in the capital, Juneau, on 2 December 2002. Before taking office he resigned from the Senate and appointed his daughter Lisa Murkowski as his successor. In 2006 he lost the Republican primary and left the governorship.",
         "source": "https://en.wikipedia.org/wiki/Frank_Murkowski",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Frank_Murkowski"
+        "sourceLabel": "en.wikipedia.org/wiki/Frank_Murkowski"
       },
       {
-        "name": "Stevens",
-        "originDe": "Stevens (Ted Stevens) übte jahrzehntelang Senatsmacht für Alaska aus; Juneau ist Hauptstadt.",
-        "originEn": "Stevens (Ted Stevens) wielded decades of Senate power for Alaska; Juneau is the capital.",
-        "aboutDe": "Isaac Stevens war erster Gouverneur des Washington-Territoriums und prägte die frühe Nordwest-Politik. Juneau als spätere Alaskahauptstadt steht in der Tradition territorialer Amtssitze. Der Name steht für frühe Territorialverwaltung im Nordwesten.",
-        "aboutEn": "Isaac Stevens was first governor of Washington Territory and shaped early Northwest politics. Juneau as later Alaska capital stands in the tradition of territorial seats of government. The name stands for early territorial administration in the Northwest.",
-        "source": "https://en.wikipedia.org/wiki/Isaac_Stevens",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Isaac_Stevens"
+        "name": "Gruening",
+        "originDe": "Ernest Gruening (1887–1974), Gouverneur des Alaska-Territoriums 1939–1953 und US-Senator für Alaska 1959–1969.",
+        "originEn": "Ernest Gruening (1887–1974), governor of the Alaska Territory 1939–1953 and U.S. senator from Alaska 1959–1969.",
+        "aboutDe": "Ernest Gruening (1887–1974) war von 1939 bis 1953 Gouverneur des Alaska-Territoriums mit Amtssitz in Juneau und von 1959 bis 1969 US-Senator für Alaska. Nach seiner Amtszeit blieb er in Juneau und lebte mit seiner Frau Dorothy in einer Blockhütte am Mile 26 des Glacier Highway, die heute im National Register of Historic Places steht; sein Enkel Win Gruening leitete lange das 1995 in Juneau gegründete Alaska Committee, das sich für den Erhalt Juneaus als Hauptstadt einsetzte.",
+        "aboutEn": "Ernest Gruening (1887–1974) was governor of the Alaska Territory, seated in Juneau, from 1939 to 1953 and a U.S. senator from Alaska from 1959 to 1969. After leaving office he stayed in Juneau and lived with his wife Dorothy in a cabin at Mile 26 of the Glacier Highway, now listed on the National Register of Historic Places; his grandson Win Gruening long headed The Alaska Committee, organised in Juneau in 1995 to lobby for keeping Juneau as the state capital.",
+        "source": "https://en.wikipedia.org/wiki/Ernest_Gruening",
+        "sourceLabel": "en.wikipedia.org"
       }
     ],
     "vocab": [
@@ -630,20 +621,11 @@
     },
     "powerful": [
       {
-        "name": "Walton",
-        "originDe": "Walton ist die Walmart-Gründerfamilie mit Arkansas-Sitz; Little Rock ist die Hauptstadt des Bundesstaats.",
-        "originEn": "Walton is the Walmart founding family based in Arkansas; Little Rock is the state capital.",
-        "aboutDe": "Das Walton-Vermögen ist das größte dokumentierte Privatvermögen Arkansas’. Wirtschaftliche und philanthropische Macht strahlt auf die Hauptstadt aus. Bentonville ist Firmensitz, Little Rock politische Bühne.",
-        "aboutEn": "Walton wealth is Arkansas’s largest documented private fortune. Economic and philanthropic power radiates to the capital. Bentonville is HQ; Little Rock is the political stage.",
-        "source": "https://en.wikipedia.org/wiki/Walton_family",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Walton_family"
-      },
-      {
         "name": "Stephens",
         "originDe": "Stephens ist eine Arkansas Investmentbanking-Familie (Stephens Inc.) mit Little-Rock-Bezug.",
         "originEn": "Stephens is an Arkansas investment-banking family (Stephens Inc.) tied to Little Rock.",
-        "aboutDe": "Das Bankhaus steuerte Kapital für den Bundesstaat von Little Rock aus. Familienkontrolle blieb über Generationen erhalten. Stephens zählt zu den wenigen namentlich klaren Finanzdynastien der Stadt.",
-        "aboutEn": "The bank steered capital for the state from Little Rock. Family control lasted across generations. Stephens ranks among the city’s few clearly named finance dynasties.",
+        "aboutDe": "Witt Stephens gründete 1933 in Arkansas die Firma W.R. Stephens Investments, die mit Anleihen des Straßenbaus von Arkansas handelte, die damals für wenige Cent pro Dollar verkauft wurden; als die Anleihen Anfang der 1940er Jahre zum Nennwert zurückgezahlt wurden, hatte er sich einen Ruf als Experte für Kommunalanleihen erworben. 1946 kam sein Bruder Jack Stephens dazu; das daraus entstandene Bankhaus Stephens Inc. hat seinen Sitz in Little Rock und gehört zu den größten privat geführten Investmentbanken der USA.",
+        "aboutEn": "In 1933 Witt Stephens founded W.R. Stephens Investments in Arkansas to trade Arkansas highway bonds, which were then selling for as little as a few cents on the dollar; by the time the bonds paid off at par in the early 1940s he had gained a reputation for municipal-bond expertise. His brother Jack Stephens joined him in 1946, and the resulting firm, Stephens Inc., is headquartered in Little Rock and is one of the largest privately owned investment banks in the United States.",
         "source": "https://en.wikipedia.org/wiki/Stephens_Inc.",
         "sourceLabel": "https://en.wikipedia.org/wiki/Stephens_Inc."
       },
@@ -651,28 +633,37 @@
         "name": "Rockefeller (Winthrop)",
         "originDe": "Winthrop Rockefeller wirkte als Gouverneur und Mäzen in Arkansas mit Little Rock-Bezug.",
         "originEn": "Winthrop Rockefeller acted as governor and patron in Arkansas with Little Rock ties.",
-        "aboutDe": "Nationales Vermögen traf auf Staatspolitik. Little Rock war Amtssitz. Einfluss und Philanthropie sind dokumentiert.",
-        "aboutEn": "National wealth met state politics. Little Rock was the seat of office. Influence and philanthropy are documented.",
+        "aboutDe": "Winthrop Rockefeller (1912–1973), Enkel des Standard-Oil-Mitgründers John D. Rockefeller, finanzierte in Arkansas lokale Projekte, darunter mehrere Kliniken in ärmeren Gegenden. 1966 wurde er als erster Republikaner seit der Reconstruction-Zeit zum Gouverneur von Arkansas gewählt und amtierte mit Sitz in Little Rock; er wurde 1968 wiedergewählt. Die von seiner Stiftung mitgetragene Entwicklungsorganisation Winrock International hat ihren Sitz in Little Rock.",
+        "aboutEn": "Winthrop Rockefeller (1912–1973), a grandson of Standard Oil co-founder John D. Rockefeller, financed local projects in Arkansas, including several medical clinics in poorer areas. In 1966 he was elected governor of Arkansas, the first Republican since Reconstruction, and served from the capital, Little Rock; he was re-elected in 1968. Winrock International, the development organisation supported by his foundation, is based in Little Rock.",
         "source": "https://en.wikipedia.org/wiki/Winthrop_Rockefeller",
         "sourceLabel": "https://en.wikipedia.org/wiki/Winthrop_Rockefeller"
       },
       {
-        "name": "Fulbright",
-        "originDe": "J. William Fulbright (1905–1995); Familie zog 1906 nach Fayetteville; Präsident der University of Arkansas, US-Senator aus Arkansas 1945–1974; Begründer des Fulbright-Programms.",
-        "originEn": "J. William Fulbright (1905–1995); family moved to Fayetteville in 1906; president of the University of Arkansas, U.S. senator from Arkansas 1945–1974; founder of the Fulbright Program.",
-        "aboutDe": "James William Fulbright (9. April 1905–9. Februar 1995) wurde in Sumner, Missouri, geboren; 1906 zog die Familie nach Fayetteville in Arkansas, wo die Mutter als Verlegerin und Journalistin einflussreich wurde. Er studierte an der University of Arkansas und wurde später deren Präsident, bevor er Arkansas im US-Repräsentantenhaus und von 1945 bis 1974 im Senat vertrat. Als langjähriger Vorsitzender des Senatsausschusses für Außenbeziehungen prägte er die Debatte über Vietnam und gilt als Begründer des internationalen Fulbright-Austauschprogramms. Little Rock als Staatshauptstadt war der politische Bezug seiner Senatskarriere für Arkansas; beigesetzt wurde er auf dem Evergreen Cemetery in Fayetteville.",
-        "aboutEn": "James William Fulbright (9 April 1905 – 9 February 1995) was born in Sumner, Missouri; in 1906 the family moved to Fayetteville, Arkansas, where his mother became an influential publisher and journalist. He studied at the University of Arkansas and later served as its president before representing Arkansas in the U.S. House and, from 1945 to 1974, in the Senate. As long-serving chair of the Senate Foreign Relations Committee he shaped the Vietnam debate and is known for founding the international Fulbright exchange programme. Little Rock as state capital was the political reference of his Senate career for Arkansas; he was buried in Evergreen Cemetery in Fayetteville.",
-        "source": "https://en.wikipedia.org/wiki/J._William_Fulbright",
-        "sourceLabel": "Wikipedia — J. William Fulbright"
+        "name": "Beebe (Roswell Beebe)",
+        "originDe": "Roswell Beebe (1795–1856), Grundstücksspekulant und Bürgermeister von Little Rock 1849–1850.",
+        "originEn": "Roswell Beebe (1795–1856), land speculator and mayor of Little Rock 1849–1850.",
+        "aboutDe": "Roswell Beebe (1795–1856) aus New York zog in den 1830er Jahren nach Arkansas und prägte die Entwicklung von Little Rock. Am 25. September 1839 erhielt er die von Präsident Martin Van Buren unterzeichnete Gründungsurkunde der Stadt und kaufte 1839 vom Bund Land, das große Teile der heutigen Innenstadt von Little Rock umfasste. Er verteilte Teile davon an ansässige Siedler und half so, langjährige Streitigkeiten um Landansprüche zu lösen; von 1849 bis 1850 war er Bürgermeister von Little Rock und engagierte sich außerdem im Eisenbahnbau.",
+        "aboutEn": "Roswell Beebe (1795–1856), originally from New York, moved to Arkansas in the 1830s and became influential in the development of Little Rock. On 25 September 1839 he received the original patent for the town, signed by President Martin Van Buren, and in 1839 he bought land from the federal government that included much of present-day downtown Little Rock. He distributed portions of it to existing settlers, helping settle longstanding disputes over land claims; he was mayor of Little Rock from 1849 to 1850 and was also active in railroad development.",
+        "source": "https://en.wikipedia.org/wiki/Roswell_Beebe",
+        "sourceLabel": "en.wikipedia.org"
       },
       {
-        "name": "Tyson",
-        "originDe": "Tyson ist die Arkansas Geflügel-Dynastie; Little Rock ist politische Hauptstadt.",
-        "originEn": "Tyson is the Arkansas poultry dynasty; Little Rock is the political capital.",
-        "aboutDe": "Agrarindustriekapital trug enormes Vermögen. Staatliche Politik lief über Little Rock. Der Name steht für Food-Industrie-Reichtum.",
-        "aboutEn": "Agribusiness capital fed huge wealth. State politics ran through Little Rock. The name stands for food-industry riches.",
-        "source": "https://en.wikipedia.org/wiki/Tyson_family",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Tyson_family"
+        "name": "Churchill (Thomas James Churchill)",
+        "originDe": "Thomas James Churchill (1824–1905), konföderierter General, Staatsschatzmeister und Gouverneur von Arkansas 1881–1883.",
+        "originEn": "Thomas James Churchill (1824–1905), Confederate general, state treasurer and governor of Arkansas 1881–1883.",
+        "aboutDe": "Thomas James Churchill (1824–1905) zog 1848 nach Little Rock, heiratete die Tochter des US-Senators Ambrose H. Sevier und wurde Pflanzer; von 1857 bis 1861 war er Postmeister. Im Bürgerkrieg war er General der Konföderierten. Er diente ab 1873 als Staatsschatzmeister von Arkansas, wurde 1880 zum Gouverneur gewählt und amtierte von 1881 bis 1883 in Little Rock; während seiner Amtszeit belasteten ihn Vorwürfe wegen eines Fehlbetrags in der Staatskasse aus seiner Zeit als Schatzmeister.",
+        "aboutEn": "Thomas James Churchill (1824–1905) moved to Little Rock in 1848, married the daughter of U.S. Senator Ambrose H. Sevier and became a planter; he was postmaster from 1857 to 1861. In the Civil War he was a Confederate general. He served as Arkansas state treasurer from 1873, was elected governor in 1880 and served from 1881 to 1883 in Little Rock; during his term he was plagued by allegations of a shortage in the treasurer’s accounts from his time as treasurer.",
+        "source": "https://en.wikipedia.org/wiki/Thomas_James_Churchill",
+        "sourceLabel": "en.wikipedia.org"
+      },
+      {
+        "name": "Clinton",
+        "originDe": "Bill Clinton (geb. 1946), Generalstaatsanwalt und Gouverneur von Arkansas, 42. Präsident der USA.",
+        "originEn": "Bill Clinton (born 1946), attorney general and governor of Arkansas, 42nd president of the United States.",
+        "aboutDe": "Bill Clinton (geb. 1946) war von 1977 bis 1979 Generalstaatsanwalt von Arkansas. 1978 wurde er mit 31 Jahren zum Gouverneur von Arkansas gewählt und regierte mit Sitz in Little Rock von 1979 bis 1981 sowie erneut von 1983 bis 1992; er und Hillary Clinton lebten in dieser Zeit in Little Rock. Von 1993 bis 2001 war er der 42. Präsident der Vereinigten Staaten.",
+        "aboutEn": "Bill Clinton (born 1946) was attorney general of Arkansas from 1977 to 1979. In 1978, at the age of 31, he was elected governor of Arkansas and governed from Little Rock from 1979 to 1981 and again from 1983 to 1992; he and Hillary Clinton lived in Little Rock during those years. From 1993 to 2001 he was the 42nd president of the United States.",
+        "source": "https://en.wikipedia.org/wiki/Bill_Clinton",
+        "sourceLabel": "en.wikipedia.org"
       }
     ],
     "vocab": [
@@ -804,48 +795,48 @@
     "powerful": [
       {
         "name": "Stanford",
-        "originDe": "Stanford ist die Eisenbahn-/Universitätsgründerfamilie mit starkem Kalifornien-Bezug; Sacramento war politische Bühne der Central-Pacific-Ära.",
-        "originEn": "Stanford is the railroad/university founding family with strong California ties; Sacramento was a political stage of the Central Pacific era.",
-        "aboutDe": "Leland Stanford gehörte zu den „Big Four“ der Central Pacific. Bahnvermögen und Politik verbanden Sacramento mit landesweiter Macht. Die Familie bleibt Inbegriff kalifornischen Bahnkapitals.",
-        "aboutEn": "Leland Stanford was one of the Central Pacific “Big Four.” Rail wealth and politics linked Sacramento to statewide power. The family remains emblematic of California railroad capital.",
+        "originDe": "Leland Stanford führte in Sacramento Großhandel und war einer der Big Four der Central Pacific.",
+        "originEn": "Leland Stanford ran wholesale trade in Sacramento and was one of the Central Pacific Big Four.",
+        "aboutDe": "Amasa Leland Stanford (1824–1893) zog 1856 mit seiner Frau nach Sacramento und betrieb dort Großhandel in großem Maßstab. Er gehörte zu den vier Kaufleuten, den „Big Four“, die die Central Pacific Railroad finanzierten; die erste Lokomotive der Bahn hieß Gov. Stanford und steht heute im California State Railroad Museum in Sacramento. 1861 wurde er Gouverneur von Kalifornien und musste wegen der großen Flut von 1862 mit dem Ruderboot zur Amtseinführung fahren.",
+        "aboutEn": "Amasa Leland Stanford (1824–1893) moved to Sacramento with his wife in 1856 and engaged in wholesale trade on a large scale. He was one of the four merchants, the “Big Four”, who financed the Central Pacific Railroad; the line’s first locomotive was named Gov. Stanford and is preserved at the California State Railroad Museum in Sacramento. In 1861 he became governor of California and, because of the Great Flood of 1862, had to row to his inauguration.",
         "source": "https://en.wikipedia.org/wiki/Leland_Stanford",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Leland_Stanford"
+        "sourceLabel": "en.wikipedia.org/wiki/Leland_Stanford"
       },
       {
         "name": "Huntington (Collis)",
-        "originDe": "Collis P. Huntington war einer der Big Four mit Kalifornien-Bahnmacht um die Hauptstadtpolitik.",
-        "originEn": "Collis P. Huntington was one of the Big Four with California rail power around capital politics.",
-        "aboutDe": "Die Big Four nutzten Sacramento als politischen Hebel für Bahnprivilegien. Huntington-Vermögen trug sich aus Schienen und Land. Der Stadtbezug läuft über die Hauptstadtfunktion Kaliforniens.",
-        "aboutEn": "The Big Four used Sacramento as a political lever for rail privileges. Huntington wealth came from rails and land. The city link runs through California’s capital function.",
+        "originDe": "Collis P. Huntington handelte in Sacramento mit Bergwerksbedarf und finanzierte die Central Pacific.",
+        "originEn": "Collis P. Huntington sold miners’ supplies in Sacramento and helped finance the Central Pacific.",
+        "aboutDe": "Collis Potter Huntington (1821–1900) ließ sich zu Beginn des kalifornischen Goldrauschs als Kaufmann in Sacramento nieder und betrieb mit Mark Hopkins erfolgreich den Handel mit Bergwerksbedarf und Eisenwaren. 1855 gründeten Huntington und Hopkins die Firma Huntington Hopkins and Company in Sacramento. Gemeinsam mit Leland Stanford und Charles Crocker gehörte er zu den Big Four der Central Pacific Railroad.",
+        "aboutEn": "Collis Potter Huntington (1821–1900) set up as a merchant in Sacramento at the start of the California gold rush and with Mark Hopkins ran a successful trade in miners’ supplies and hardware. In 1855 Huntington and Hopkins formed Huntington Hopkins and Company in Sacramento. With Leland Stanford and Charles Crocker he was one of the Big Four of the Central Pacific Railroad.",
         "source": "https://en.wikipedia.org/wiki/Collis_Potter_Huntington",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Collis_Potter_Huntington"
+        "sourceLabel": "en.wikipedia.org/wiki/Collis_Potter_Huntington"
       },
       {
         "name": "Crocker",
-        "originDe": "Charles Crocker war Big-Four-Bahnunternehmer mit Sacramento-Wurzeln.",
-        "originEn": "Charles Crocker was a Big Four railroad entrepreneur with Sacramento roots.",
-        "aboutDe": "Bau- und Bahnkapital trug das Vermögen. Sacramento war Ausgangspunkt. Der Name ist kalifornische Elitegeschichte.",
-        "aboutEn": "Construction and rail capital built their fortune. Sacramento was the starting point. The name is California elite history.",
-        "source": "https://en.wikipedia.org/wiki/Charles_Crocker",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Charles_Crocker"
+        "originDe": "Edwin B. Crocker (1818–1875) und Margaret Crocker (1822–1901), deren Kunstsammlung in ihrem Haus in Sacramento zum Crocker Art Museum wurde.",
+        "originEn": "Edwin B. Crocker (1818–1875) and Margaret Crocker (1822–1901), whose art collection in their Sacramento home became the Crocker Art Museum.",
+        "aboutDe": "Edwin B. Crocker (1818–1875), ein wohlhabender kalifornischer Anwalt und Richter und Bruder des Eisenbahnunternehmers Charles Crocker, baute mit seiner Frau Margaret Crocker (1822–1901) auf einer Europareise von 1869 bis 1871 eine bedeutende Sammlung von Gemälden und Zeichnungen auf. Nach ihrer Rückkehr nach Sacramento richteten sie in einem Teil ihres großen Hauses an der Ecke Third und O Street eine Kunstgalerie ein, die der Öffentlichkeit zugänglich war und deren Einnahmen der Sacramento Library zugutekamen. Mit 694 Gemälden besaß die Galerie damals die größte private Sammlung des Landes; daraus ging das 1885 gegründete Crocker Art Museum hervor, das älteste Kunstmuseum im Westen der USA.",
+        "aboutEn": "Edwin B. Crocker (1818–1875), a wealthy California lawyer and judge and brother of the railroad builder Charles Crocker, assembled a major collection of paintings and drawings with his wife Margaret Crocker (1822–1901) during a trip to Europe from 1869 to 1871. After returning to Sacramento they created an art gallery in part of their grand home at the corner of Third and O Streets, opened it to the public and gave the proceeds to the Sacramento Library. With 694 paintings the gallery held the largest private collection in the country at the time; it became the Crocker Art Museum, founded in 1885 and the oldest art museum in the western United States.",
+        "source": "https://en.wikipedia.org/wiki/Crocker_Art_Museum",
+        "sourceLabel": "en.wikipedia.org"
       },
       {
         "name": "Hopkins",
-        "originDe": "Mark Hopkins war Big-Four-Partner mit Sacramento-Bezug.",
-        "originEn": "Mark Hopkins was a Big Four partner with Sacramento ties.",
-        "aboutDe": "Mark Hopkins war einer der „Big Four“ der Central Pacific Railroad; sein Eisenbahnvermögen prägte Kalifornien. Sacramento war Ausgangspunkt der Bahn und frühe Hauptstadt. Der Name steht für Gilded-Age-Bahnmacht mit Sacramento-Bezug.",
-        "aboutEn": "Mark Hopkins was one of the Central Pacific Railroad “Big Four”; his railroad fortune shaped California. Sacramento was the railroad’s starting point and early capital. The name stands for Gilded Age railroad power with Sacramento ties.",
+        "originDe": "Mark Hopkins betrieb in Sacramento Großhandel und Eisenwaren und finanzierte die Central Pacific.",
+        "originEn": "Mark Hopkins ran wholesale and hardware trade in Sacramento and helped finance the Central Pacific.",
+        "aboutDe": "Mark Hopkins Jr. (1813–1878) eröffnete 1850 mit Edward H. Miller in Sacramento ein Großhandelsgeschäft für Lebensmittel und gründete 1855 mit Collis P. Huntington die Eisenwarenhandlung Huntington Hopkins and Company. 1861 gehörte er zu den Big Four, die Theodore Judahs Bahn über die Sierra finanzierten. Er ist auf dem Sacramento Historic City Cemetery begraben.",
+        "aboutEn": "Mark Hopkins Jr. (1813–1878) opened a wholesale grocery in Sacramento with Edward H. Miller in 1850 and in 1855 formed the hardware firm Huntington Hopkins and Company with Collis P. Huntington. In 1861 he was one of the Big Four who funded Theodore Judah’s railway over the Sierra. He is buried in Sacramento Historic City Cemetery.",
         "source": "https://en.wikipedia.org/wiki/Mark_Hopkins_Jr.",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Mark_Hopkins_Jr."
+        "sourceLabel": "en.wikipedia.org/wiki/Mark_Hopkins_Jr."
       },
       {
         "name": "Sutter",
-        "originDe": "John Sutter prägte den Sacramento-Raum vor und während des Goldrauschs.",
-        "originEn": "John Sutter shaped the Sacramento area before and during the gold rush.",
-        "aboutDe": "Land- und Handelsposten schufen frühen Einfluss. Die Stadt wuchs in seinem Umfeld. Der Name ist mit Sacramento identisch verbunden.",
-        "aboutEn": "Land and trading posts created early influence. The city grew in his setting. The name is identically tied to Sacramento.",
+        "originDe": "John Sutter gründete Sutter’s Fort und New Helvetia auf dem Gebiet des späteren Sacramento.",
+        "originEn": "John Sutter founded Sutter’s Fort and New Helvetia on the site of later Sacramento.",
+        "aboutDe": "John Augustus Sutter (1803–1880), ein Schweizer Einwanderer, erhielt von Gouverneur Alvarado eine Landkonzession von rund 48 400 Acres und nannte die Siedlung New Helvetia. Er errichtete Sutter’s Fort in dem Gebiet, aus dem Sacramento, die spätere Hauptstadt Kaliforniens, hervorging. Sein Angestellter James W. Marshall fand Gold an Sutters Sägewerk, was den kalifornischen Goldrausch auslöste.",
+        "aboutEn": "John Augustus Sutter (1803–1880), a Swiss immigrant, received a land grant of about 48,400 acres from Governor Alvarado and named the settlement New Helvetia. He built Sutter’s Fort in the area that became Sacramento, later California’s capital. His employee James W. Marshall found gold at Sutter’s Mill, which set off the California gold rush.",
         "source": "https://en.wikipedia.org/wiki/John_Sutter",
-        "sourceLabel": "https://en.wikipedia.org/wiki/John_Sutter"
+        "sourceLabel": "en.wikipedia.org/wiki/John_Sutter"
       }
     ],
     "vocab": [
@@ -979,8 +970,8 @@
         "name": "Hill (Nathaniel P. / smelting)",
         "originDe": "Hill verweist auf Nathaniel P. Hill und die Schmelzindustrie, die Denver reich machte.",
         "originEn": "Hill refers to Nathaniel P. Hill and the smelting industry that enriched Denver.",
-        "aboutDe": "Schmelzwerke banden Bergbaukapital an Denver. Unternehmer wie Hill formten die frühe Elite. Der Name steht für Denvers Minen-Industrieaufstieg.",
-        "aboutEn": "Smelters tied mining capital to Denver. Entrepreneurs such as Hill shaped the early elite. The name stands for Denver’s mining-industrial rise.",
+        "aboutDe": "Nathaniel P. Hill (1832–1900), früher Professor an der Brown University, kam während des Goldrauschs nach Colorado und entwickelte nach einer Studienreise nach Europa Verfahren zur Erzverhüttung. 1873 zog er nach Denver, wo er im Hütten- und Immobiliengeschäft tätig war; von 1879 bis 1885 vertrat er Colorado im US-Senat und kaufte später die Zeitung „The Denver Republican“.",
+        "aboutEn": "Nathaniel P. Hill (1832–1900), formerly a professor at Brown University, came to Colorado during the gold rush and, after a study trip to Europe, developed processes for smelting ore. In 1873 he moved to Denver, where he went into smelting and real estate; he represented Colorado in the U.S. Senate from 1879 to 1885 and later bought the newspaper The Denver Republican.",
         "source": "https://en.wikipedia.org/wiki/Nathaniel_P._Hill",
         "sourceLabel": "https://en.wikipedia.org/wiki/Nathaniel_P._Hill"
       },
@@ -1150,48 +1141,48 @@
     "powerful": [
       {
         "name": "Colt",
-        "originDe": "Colt ist die Waffen-Unternehmerfamilie Samuel Colts in Hartford.",
-        "originEn": "Colt is Samuel Colt’s arms entrepreneurial family in Hartford.",
-        "aboutDe": "Die Colt-Armory industrialisierte Hartford. Waffenexport schuf Firmenvermögen. Der Name ist mit der Stadt identisch.",
-        "aboutEn": "The Colt Armory industrialised Hartford. Arms exports created firm wealth. The name is identical with the city.",
+        "originDe": "Samuel Colt baute in Hartford die Colt Armory und den Wohnsitz Armsmear auf.",
+        "originEn": "Samuel Colt built the Colt Armory and the Armsmear estate in Hartford.",
+        "aboutDe": "Samuel Colt (1814–1862) wurde in Hartford geboren und gründete dort Colt’s Patent Fire Arms Manufacturing Company. 1848 kaufte er Land am Connecticut River und errichtete seine erste Fabrik; 1855 folgte die größere Colt Armory und 1856 der Wohnsitz Armsmear. Während des Bürgerkriegs lieferte das Hartford-Werk Waffen an Nord und Süd; seine Witwe Elizabeth ließ später die Church of the Good Shepherd als Gedächtniskirche in Hartford bauen.",
+        "aboutEn": "Samuel Colt (1814–1862) was born in Hartford and founded Colt’s Patent Fire Arms Manufacturing Company there. In 1848 he bought land beside the Connecticut River and built his first factory; in 1855 came the larger Colt Armory and in 1856 the manor Armsmear. During the Civil War the Hartford plant supplied arms to both North and South; his widow Elizabeth later had the Church of the Good Shepherd built in Hartford as a memorial.",
         "source": "https://en.wikipedia.org/wiki/Samuel_Colt",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Samuel_Colt"
+        "sourceLabel": "en.wikipedia.org/wiki/Samuel_Colt"
       },
       {
         "name": "Goodwin",
-        "originDe": "Goodwin war eine Hartford Versicherungs- und Bürgerfamilie.",
-        "originEn": "Goodwin was a Hartford insurance and civic family.",
-        "aboutDe": "Versicherungskapital machte Hartford zur „Insurance City“. Familien wie Goodwin saßen in Boards und Stiftungen. Sie gehören zur dokumentierten Versicherungselite.",
-        "aboutEn": "Insurance capital made Hartford the “Insurance City.” Families such as Goodwin sat on boards and foundations. They belong to the documented insurance elite.",
-        "source": "https://en.wikipedia.org/wiki/Hartford,_Connecticut",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Hartford,_Connecticut"
+        "originDe": "George Goodwin Jr. (1786–1878), Drucker, Verleger und Buchhändler in Hartford, Mitherausgeber des Connecticut Courant.",
+        "originEn": "George Goodwin Jr. (1786–1878), printer, publisher and bookseller in Hartford, co-publisher of the Connecticut Courant.",
+        "aboutDe": "George Goodwin Jr. (1786–1878) wurde in Hartford geboren und arbeitete nach seinem Studium in Yale im Lebensmittelhandel in Hartford, zunächst mit Spencer Whiting, dann bis 1815 als George & Charles Goodwin. 1818 löste sich die Firma seines Vaters, Hudson & Goodwin, auf, und George Goodwin & Sons übernahm deren Druck-, Verlags- und Buchhandelsgeschäft. Wichtigstes Blatt des Unternehmens war die Wochenzeitung Connecticut Courant, die bis zum Verkauf an John L. Boswell 1836 zum Unternehmen gehörte; das Papier stellte die Familie in einer Mühle in East Hartford her.",
+        "aboutEn": "George Goodwin Jr. (1786–1878) was born in Hartford and after graduating from Yale worked in the grocery business in Hartford, first with Spencer Whiting and then, until 1815, as George & Charles Goodwin. In 1818 his father’s firm, Hudson & Goodwin, dissolved, and George Goodwin & Sons took over its printing, publishing and bookselling business. The firm’s leading publication was the weekly Connecticut Courant, which remained part of the company until it was sold to John L. Boswell in 1836; the family made paper at a mill in East Hartford.",
+        "source": "https://en.wikipedia.org/wiki/George_Goodwin_Jr.",
+        "sourceLabel": "en.wikipedia.org"
       },
       {
         "name": "Morgan",
-        "originDe": "J. P. Morgan stammte aus einer Hartford/New-England-Bankierslinie; Hartford war früher Bezug.",
-        "originEn": "J. P. Morgan came from a Hartford/New England banking line; Hartford was an early link.",
-        "aboutDe": "Versicherungs- und Bankkapital der Region trug spätere Wall-Street-Macht. Hartford blieb Versicherungshauptstadt.",
-        "aboutEn": "Regional insurance and bank capital fed later Wall Street power. Hartford remained an insurance capital. The name belongs to the city’s finance history.",
-        "source": "https://en.wikipedia.org/wiki/J._P._Morgan",
-        "sourceLabel": "https://en.wikipedia.org/wiki/J._P._Morgan"
+        "originDe": "Joseph Morgan III, Bankier und Versicherer in Hartford, und sein Sohn Junius Spencer Morgan (1813–1890), Vater von J. P. Morgan.",
+        "originEn": "Joseph Morgan III, banker and insurer in Hartford, and his son Junius Spencer Morgan (1813–1890), father of J. P. Morgan.",
+        "aboutDe": "Joseph Morgan III zog mit seiner Familie nach Hartford, kaufte im November 1816 das Hartford Exchange Coffee House und führte es als Gastwirt; im Juli 1825 erwarb er die Hartford Bank. Er kaufte die Hartford Fire Insurance Company und wandelte sie in die Aetna Fire Insurance Company um; nachdem ein Brand mehrere Gebäude in New York City getroffen hatte, die bei Aetna versichert waren, zahlte er rasch, worauf neue Geschäfte zu der als zuverlässig geltenden Gesellschaft strömten. Sein Sohn Junius Spencer Morgan wurde 1836 Teilhaber des Großhandelshauses Howe Mather & Co., des größten in Hartford, und gründete später das Bankhaus J. S. Morgan & Co. in London; sein Enkel J. P. Morgan wurde 1837 in Hartford geboren.",
+        "aboutEn": "Joseph Morgan III moved his family to Hartford, bought the Hartford Exchange Coffee House in November 1816 and ran it as an innkeeper; in July 1825 he bought the Hartford Bank. He purchased the Hartford Fire Insurance Company and reorganised it as the Aetna Fire Insurance Company; after a fire struck several insured buildings in New York he paid promptly, and new business flowed to the company, which was seen as reliable. His son Junius Spencer Morgan became a partner in 1836 in Howe Mather & Co., the largest wholesale dry-goods house in Hartford, and later founded the banking house J. S. Morgan & Co. in London; his grandson J. P. Morgan was born in Hartford in 1837.",
+        "source": "https://en.wikipedia.org/wiki/Morgan_family",
+        "sourceLabel": "en.wikipedia.org"
       },
       {
-        "name": "Cheney",
-        "originDe": "Cheney war eine Connecticut Seiden-/Textilunternehmerfamilie mit Hartford-Raum-Bezug.",
-        "originEn": "Cheney was a Connecticut silk/textile entrepreneurial family with Hartford-area ties.",
-        "aboutDe": "Die Cheney Brothers bauten in Manchester bei Hartford eines der größten Seidenunternehmen der USA auf und prägten die Textilindustrie Connecticuts. Fabrikvermögen finanzierte Stadtpatronage. Hartford als Versicherungs- und Industriestadt war regionaler Bezug.",
-        "aboutEn": "The Cheney Brothers built one of America’s largest silk companies in Manchester near Hartford and shaped Connecticut textile industry. Factory wealth funded civic patronage. Hartford as an insurance and industrial city was the regional reference.",
-        "source": "https://connecticuthistory.org/the-cheney-brothers-rise-in-the-silk-industry/",
-        "sourceLabel": "https://connecticuthistory.org/the-cheney-brothers-rise-in-the-silk-industry/"
+        "name": "Bulkeley",
+        "originDe": "Morgan G. Bulkeley führte Aetna in Hartford und war Bürgermeister und Gouverneur.",
+        "originEn": "Morgan G. Bulkeley led Aetna in Hartford and was mayor and governor.",
+        "aboutDe": "Morgan Gardner Bulkeley (1837–1922) zog mit seiner Familie 1847 nach Hartford; sein Vater Eliphalet Adams Bulkeley war erster Präsident der Aetna Life Insurance Company. Nach dem Tod des Vaters 1872 kehrte Morgan nach Hartford zurück, wurde Bankpräsident und 1879 Präsident von Aetna, ein Amt, das er lebenslang behielt. 1880 wurde er zum ersten von vier zweijährigen Amtszeiten als Bürgermeister von Hartford gewählt und später Gouverneur von Connecticut; die Hartford Bridge über den Connecticut River trägt seinen Namen.",
+        "aboutEn": "Morgan Gardner Bulkeley (1837–1922) moved with his family to Hartford in 1847; his father Eliphalet Adams Bulkeley was the first president of the Aetna Life Insurance Company. After his father’s death in 1872 Morgan returned to Hartford, became a bank president and in 1879 president of Aetna, a post he held for life. In 1880 he won the first of four two-year terms as mayor of Hartford and later was governor of Connecticut; the Hartford Bridge over the Connecticut River is named for him.",
+        "source": "https://en.wikipedia.org/wiki/Morgan_Bulkeley",
+        "sourceLabel": "en.wikipedia.org/wiki/Morgan_Bulkeley"
       },
       {
         "name": "Pope",
-        "originDe": "Pope war eine Hartford Fahrrad- und Automobilunternehmerfamilie.",
-        "originEn": "Pope was a Hartford bicycle and automobile entrepreneurial family.",
-        "aboutDe": "Albert Augustus Pope baute in Hartford und Umgebung ein führendes Fahrrad- und Automobilunternehmen der USA. Industrievermögen trug Stadtprestige in der Versicherungsstadt Hartford.",
-        "aboutEn": "Albert Augustus Pope built a leading U. S. bicycle and automobile company in and around Hartford. Industrial wealth fed civic prestige in insurance-city Hartford.",
-        "source": "https://en.wikipedia.org/wiki/Albert_Augustus_Pope",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Albert_Augustus_Pope"
+        "originDe": "Albert Augustus Pope ließ in Hartford Fahrräder und später Automobile produzieren.",
+        "originEn": "Albert Augustus Pope had bicycles and later automobiles made in Hartford.",
+        "aboutDe": "Albert Augustus Pope (1843–1909) ließ die Pope Manufacturing Company 1877 in Connecticut eintragen und begann 1878 in der Weed Sewing Machine Company in Hartford mit dem Bau von Columbia-Fahrrädern. 1897 nahm Pope Manufacturing in Hartford die Produktion elektrischer Automobile auf; bis 1899 entstanden über 500 Fahrzeuge. Die Hauptverwaltung blieb in Hartford, auch als die Fertigung später nach Westfield, Massachusetts, verlagert wurde.",
+        "aboutEn": "Albert Augustus Pope (1843–1909) incorporated the Pope Manufacturing Company in Connecticut in 1877 and in 1878 began building Columbia bicycles at the Weed Sewing Machine Company in Hartford. In 1897 Pope Manufacturing started making electric automobiles in Hartford; by 1899 it had produced more than 500 vehicles. Headquarters stayed in Hartford even after manufacturing later moved to Westfield, Massachusetts.",
+        "source": "https://en.wikipedia.org/wiki/Pope_Manufacturing_Company",
+        "sourceLabel": "en.wikipedia.org/wiki/Pope_Manufacturing_Company"
       }
     ],
     "vocab": [
@@ -1671,8 +1662,8 @@
         "name": "Askew",
         "originDe": "Askew ist eine politische Familie Floridas mit Tallahassee-Amtsbezug.",
         "originEn": "Askew is a Florida political family with Tallahassee office ties.",
-        "aboutDe": "Reubin Askew regierte als Gouverneur von der Hauptstadt aus. Politische Dynastien in Tallahassee hängen an Staatsämtern. Der Name ist dokumentiert mit der Regierungssitz-Funktion verbunden.",
-        "aboutEn": "Reubin Askew governed as governor from the capital. Political dynasties in Tallahassee hang on state offices. The name is documented with the seat-of-government function.",
+        "aboutDe": "Reubin Askew (1928–2014) aus Pensacola besiegte 1970 den republikanischen Amtsinhaber Claude Kirk und war von 1971 bis 1979 Gouverneur von Florida mit Amtssitz in Tallahassee. 1971 setzte er die erste Körperschaftsteuer des Staates durch, erhöhte den Freibetrag für selbst genutztes Wohneigentum und unterstützte die Aufhebung der Rassentrennung an Schulen; er starb 2014 in Tallahassee.",
+        "aboutEn": "Reubin Askew (1928–2014) of Pensacola defeated the Republican incumbent Claude Kirk in 1970 and was governor of Florida, seated in Tallahassee, from 1971 to 1979. In 1971 he secured the state’s first corporate income tax, won an increase in the homestead exemption and supported school desegregation; he died in Tallahassee in 2014.",
         "source": "https://en.wikipedia.org/wiki/Reubin_Askew",
         "sourceLabel": "https://en.wikipedia.org/wiki/Reubin_Askew"
       },
@@ -2188,12 +2179,12 @@
     "powerful": [
       {
         "name": "Simplot",
-        "originDe": "Simplot ist die Idaho Agribusiness-/Kartoffel-Dynastie mit Boise-Bezug.",
-        "originEn": "Simplot is the Idaho agribusiness/potato dynasty with Boise ties.",
-        "aboutDe": "J. R. Simplot baute ein Lebensmittelimperium auf, das Idaho wirtschaftlich prägte. Firmensitz und Philanthropie berühren Boise. Simplot ist die klarste namentliche Vermögensdynastie der Region.",
-        "aboutEn": "J. R. Simplot built a food empire that shaped Idaho’s economy. HQ and philanthropy touch Boise. Simplot is the clearest named wealth dynasty of the region.",
+        "originDe": "J. R. Simplot (1909–2008), Gründer der J. R. Simplot Company mit Sitz in Boise.",
+        "originEn": "J. R. Simplot (1909–2008), founder of the Boise-based J. R. Simplot Company.",
+        "aboutDe": "J. R. Simplot (1909–2008), in Iowa geboren und in Idaho aufgewachsen, baute ein Unternehmen für Kartoffeln und Gemüseverarbeitung auf; bis zum Zweiten Weltkrieg war die J. R. Simplot Company mit Sitz in Boise der größte Versender frischer Kartoffeln in den USA. 1967 vereinbarte er per Handschlag mit Ray Kroc, dass Simplot McDonald’s mit tiefgekühlten Pommes frites beliefern würde, und Anfang der 1980er Jahre stellte sein Unternehmen Startkapital für den Boise-Chiphersteller Micron Technology bereit. In seinen letzten Jahren wohnte Simplot mit seiner Frau Esther im Gebäude des Grove Hotel in der Innenstadt von Boise; 2004 schenkte das Paar sein Wohnhaus im Norden von Boise dem Staat Idaho als Gouverneursresidenz.",
+        "aboutEn": "J. R. Simplot (1909–2008), born in Iowa and raised in Idaho, built a potato and vegetable-processing business; by World War II the Boise-based J. R. Simplot Company was the largest shipper of fresh potatoes in the United States. In 1967 he agreed by handshake with Ray Kroc that Simplot would supply frozen french fries to McDonald’s, and in the early 1980s his company provided start-up capital for the Boise memory-chip maker Micron Technology. In his final years Simplot and his wife Esther lived in the Grove Hotel building in downtown Boise, and in 2004 the couple donated their home in Boise’s north end to the state of Idaho for use as a governor’s mansion.",
         "source": "https://en.wikipedia.org/wiki/J._R._Simplot",
-        "sourceLabel": "https://en.wikipedia.org/wiki/J._R._Simplot"
+        "sourceLabel": "en.wikipedia.org"
       },
       {
         "name": "Albertson",
@@ -2208,28 +2199,28 @@
         "name": "Morrison",
         "originDe": "Morrison war eine Boise Unternehmer-/Einflussfamilie.",
         "originEn": "Morrison was a Boise entrepreneurial/influence family.",
-        "aboutDe": "Die Morrisons gehören zu Boises dokumentierten Geschäfts- und Stiftungseliten; Unternehmensgeschichte der Hauptstadt nennt den Namen. Handels- und Immobilienvermögen trugen den Status in Boise.",
-        "aboutEn": "The Morrisons rank among Boise’s documented business and endowment elites; the capital’s company history names them. Trade and real-estate wealth sustained their standing in Boise.",
+        "aboutDe": "Harry Morrison lernte 1905 beim Bau des New York Canal im Boise-Projekt Morris Knudsen kennen; 1912 übernahmen sie gemeinsam einen ersten Auftrag für eine Pumpstation in Grand View. 1923 wurde die Firma Morrison–Knudsen mit Hauptsitz in Boise gegründet; sie gehörte zu den Baufirmen des Hoover-Staudamms, der Bay Bridge und der Trans-Alaska-Pipeline.",
+        "aboutEn": "Harry Morrison met Morris Knudsen in 1905 while working on the New York Canal in the Boise Project; in 1912 they took on their first joint job, a pump plant at Grand View. In 1923 the firm Morrison–Knudsen was incorporated with headquarters in Boise; it was among the builders of Hoover Dam, the Bay Bridge and the Trans-Alaska Pipeline.",
         "source": "https://en.wikipedia.org/wiki/Boise,_Idaho",
         "sourceLabel": "https://en.wikipedia.org/wiki/Boise,_Idaho"
       },
       {
         "name": "Andrus",
-        "originDe": "Andrus war eine Idaho Politikerfamilie mit Boise-Amtssitz.",
-        "originEn": "Andrus was an Idaho political family with Boise as seat.",
-        "aboutDe": "Cecil Andrus war Gouverneur von Idaho und US-Innenminister. Von Boise aus führte er die Landesregierung und prägte Umweltpolitik. Der Name ist die klarste moderne politische Dynastie-Figur der Hauptstadt.",
-        "aboutEn": "Cecil Andrus was governor of Idaho and U. S. interior secretary. From Boise he led the state government and shaped environmental policy. The name is the capital’s clearest modern political figure.",
+        "originDe": "Cecil D. Andrus (1931–2017), viermal gewählter Gouverneur von Idaho und US-Innenminister 1977–1981.",
+        "originEn": "Cecil D. Andrus (1931–2017), four-time governor of Idaho and U.S. Secretary of the Interior 1977–1981.",
+        "aboutDe": "Cecil D. Andrus (1931–2017) arbeitete nach seinem Dienst bei der Marine in der Holz- und später in der Versicherungsbranche im Norden Idahos. Als Demokrat wurde er 1970 zum Gouverneur von Idaho gewählt, nachdem er sich öffentlich gegen Pläne für den Abbau von Molybdän ausgesprochen hatte, und regierte von 1971 bis 1977 in der Hauptstadt Boise; insgesamt war er vierzehn Jahre Gouverneur, erneut nach den Wahlen von 1986 und 1990. 1977 wurde er als erster Idahoer in ein Präsidentschaftskabinett berufen und war bis 1981 Innenminister unter Jimmy Carter; 1995 gründete er das Andrus Center for Public Policy an der Boise State University.",
+        "aboutEn": "Cecil D. Andrus (1931–2017) worked in the timber industry and later in insurance in northern Idaho after serving in the Navy. A Democrat, he was elected governor of Idaho in 1970 after publicly opposing plans for molybdenum mining, and governed from the capital, Boise, from 1971 to 1977; he served fourteen years as governor in all, winning again in 1986 and 1990. In 1977 he became the first Idahoan to serve in a presidential cabinet, as Secretary of the Interior under Jimmy Carter until 1981, and in 1995 he founded the Andrus Center for Public Policy at Boise State University.",
         "source": "https://en.wikipedia.org/wiki/Cecil_Andrus",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Cecil_Andrus"
+        "sourceLabel": "en.wikipedia.org"
       },
       {
-        "name": "Faulkner",
-        "originDe": "Faulkner erscheint unter Boise Vermögens-/Bürgernamen.",
-        "originEn": "Faulkner appears among Boise wealth/burgher names.",
-        "aboutDe": "Die Faulkners gehören zu Boises dokumentierten frühen Geschäfts- und Stadtpatronage-Familien; Faulkner’s Theatre und lokale Annalen nennen den Namen. Handels- und Immobilienvermögen banden sie an die Stadt. Boise als Hauptstadt wuchs mit solchen Häusern.",
-        "aboutEn": "The Faulkners rank among Boise’s documented early business and civic-patronage families; Faulkner’s Theatre and local annals name them. Trade and real-estate wealth tied them to the city. Boise as capital grew with such houses.",
-        "source": "https://en.wikipedia.org/wiki/Boise,_Idaho",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Boise,_Idaho"
+        "name": "Haines (John M. Haines)",
+        "originDe": "John M. Haines (1863–1917), Immobilienunternehmer, Bürgermeister von Boise und Gouverneur von Idaho 1913–1915.",
+        "originEn": "John M. Haines (1863–1917), real-estate businessman, mayor of Boise and governor of Idaho 1913–1915.",
+        "aboutDe": "John M. Haines (1863–1917) aus Iowa gründete 1890 mit Walter E. Pierce und L. H. Cox das Immobiliengeschäft W. E. Pierce & Company in Boise. Von 1907 bis 1909 war er Bürgermeister von Boise, von 1913 bis 1915 Gouverneur von Idaho; in seiner Amtszeit wurde ein Gesetz zur Arbeitsunfallversicherung mit Veto gestoppt und ein staatlicher Bildungsrat eingerichtet. Nach seiner Wahlniederlage kehrte er in sein Immobiliengeschäft zurück.",
+        "aboutEn": "John M. Haines (1863–1917) of Iowa established the real-estate business W. E. Pierce & Company in Boise in 1890 with Walter E. Pierce and L. H. Cox. He was mayor of Boise from 1907 to 1909 and governor of Idaho from 1913 to 1915; during his administration a workmen’s compensation bill was vetoed and a state board of education was established. After losing his bid for re-election he returned to his real-estate business.",
+        "source": "https://en.wikipedia.org/wiki/John_M._Haines",
+        "sourceLabel": "en.wikipedia.org"
       }
     ],
     "vocab": [
@@ -2709,8 +2700,8 @@
         "name": "Meredith",
         "originDe": "Meredith ist die Verlegerfamilie hinter Meredith Corporation in Des Moines.",
         "originEn": "Meredith is the publishing family behind Meredith Corporation in Des Moines.",
-        "aboutDe": "Zeitschriftenvermögen machte die Merediths zu einer Medienmacht der Stadt. Firmensitz in Des Moines hält den Bezug klar. Sie gehören zu den namentlich belegten Unternehmerdynastien.",
-        "aboutEn": "Magazine wealth made the Merediths a media power in the city. The Des Moines HQ keeps the link clear. They belong to the named entrepreneurial dynasties.",
+        "aboutDe": "Edwin T. Meredith (1876–1928) aus Avoca in Iowa studierte am Highland Park College in Des Moines und lebte mit seiner Frau Edna in Des Moines. 1902 begann er dort seine Zeitschrift „Successful Farming“, die 1908 100 000 Abonnenten hatte; später war er Landwirtschaftsminister unter Präsident Wilson. Aus seinem Unternehmen ging die Meredith Corporation hervor, die „Better Homes and Gardens“ herausgab.",
+        "aboutEn": "Edwin T. Meredith (1876–1928) of Avoca, Iowa, attended Highland Park College in Des Moines and lived in Des Moines with his wife Edna. In 1902 he began publishing his magazine Successful Farming there, which had 100,000 subscribers by 1908; he later served as secretary of agriculture under President Wilson. His company grew into the Meredith Corporation, publisher of Better Homes and Gardens.",
         "source": "https://en.wikipedia.org/wiki/Meredith_Corporation",
         "sourceLabel": "https://en.wikipedia.org/wiki/Meredith_Corporation"
       },
@@ -2718,8 +2709,8 @@
         "name": "Hubbell",
         "originDe": "Hubbell ist eine Des-Moines Versicherungs- und Bürgerfamilie.",
         "originEn": "Hubbell is a Des Moines insurance and civic family.",
-        "aboutDe": "Versicherungskapital und Stadtentwicklung verbanden Hubbell mit Des Moines. Parks und Institutionen tragen Spuren der Familie. Sie zählt zur dokumentierten lokalen Elite.",
-        "aboutEn": "Insurance capital and urban development linked Hubbell to Des Moines. Parks and institutions carry family traces. They rank in the documented local elite.",
+        "aboutDe": "Frederick M. Hubbell gründete in den 1860er Jahren die Lebensversicherung Equitable of Iowa in Des Moines. 1884 kaufte er für 60 000 Dollar das 1869 fertiggestellte Herrenhaus Terrace Hill in Des Moines, das heute Residenz des Gouverneurs von Iowa ist; sein Urenkel Fred Hubbell kandidierte 2018 für das Amt des Gouverneurs.",
+        "aboutEn": "Frederick M. Hubbell founded the life insurer Equitable of Iowa in Des Moines in the 1860s. In 1884 he bought Terrace Hill, the mansion completed in Des Moines in 1869, for $60,000; it is now the official residence of the governor of Iowa. His descendant Fred Hubbell was the Democratic nominee for governor in 2018.",
         "source": "https://en.wikipedia.org/wiki/Frederick_M._Hubbell",
         "sourceLabel": "https://en.wikipedia.org/wiki/Frederick_M._Hubbell"
       },
@@ -2745,8 +2736,8 @@
         "name": "Blank",
         "originDe": "Blank erscheint in Des Moines Unternehmergeschichte.",
         "originEn": "Blank appears in Des Moines entrepreneurial history.",
-        "aboutDe": "Die Blanks (u. a. mit Bezug zu Principal/Insurance-Vermögen in Des Moines) gehören zu den belegten Finanz- und Philanthropie-Eliten der Stadt. Stiftungen und Unternehmenssitze machen den Namen sichtbar. Des Moines als Versicherungszentrum war ihr Feld.",
-        "aboutEn": "The Blanks (including ties to Principal/insurance wealth in Des Moines) rank among the city’s documented finance and philanthropy elites. Endowments and corporate seats make the name visible. Des Moines as an insurance centre was their field.",
+        "aboutDe": "Abraham Harry Blank (1879–1971), geboren in Galați in Rumänien, gründete die Central States Theater Corporation und betrieb unter anderem das Star Theater in Des Moines. 1944 gründeten er und seine Frau Anna das Raymond Blank Memorial Hospital for Children in Des Moines zum Andenken an ihren Sohn; der Blank Park Zoo in Des Moines trägt den Namen der Familie.",
+        "aboutEn": "Abraham Harry Blank (1879–1971), born in Galați, Romania, founded the Central States Theater Corporation and operated theatres including the Star Theater in Des Moines. In 1944 he and his wife Anna established the Raymond Blank Memorial Hospital for Children in Des Moines in memory of their son; the Blank Park Zoo in Des Moines is named for the family.",
         "source": "https://en.wikipedia.org/wiki/Des_Moines,_Iowa",
         "sourceLabel": "https://en.wikipedia.org/wiki/Des_Moines,_Iowa"
       }
@@ -2882,13 +2873,13 @@
         "name": "Capper",
         "originDe": "Capper war ein Kansas Verleger und Politiker mit Topeka-Bezug.",
         "originEn": "Capper was a Kansas publisher and politician with Topeka ties.",
-        "aboutDe": "Arthur Capper amtierte als Gouverneur und Senator und führte Zeitungen. Topeka als Hauptstadt war Amts- und Medienbühne. Der Name ist klar belegt.",
-        "aboutEn": "Arthur Capper served as governor and senator and ran newspapers. Topeka as capital was an office and media stage. The name is clearly documented.",
+        "aboutDe": "Arthur Capper (1865–1951) war Verleger der „Topeka Daily Capital“ und besaß den Radiosender WIBW in Topeka. Von 1915 bis 1919 war er Gouverneur von Kansas, als erster im Staat geborener Gouverneur, und von 1919 bis 1949 US-Senator; nach seinem Ausscheiden aus dem Senat kehrte er nach Topeka zurück und blieb bis zu seinem Tod im Zeitungsgeschäft.",
+        "aboutEn": "Arthur Capper (1865–1951) was publisher of the Topeka Daily Capital and owned the radio station WIBW in Topeka. He was governor of Kansas from 1915 to 1919, the first governor born in the state, and a U.S. senator from 1919 to 1949; after leaving the Senate he returned to Topeka and remained in the newspaper business until his death.",
         "source": "https://en.wikipedia.org/wiki/Arthur_Capper",
         "sourceLabel": "https://en.wikipedia.org/wiki/Arthur_Capper"
       },
       {
-        "name": "Landón",
+        "name": "Landon",
         "originDe": "Alf Landon (1887–1987); Ölunternehmer, Gouverneur von Kansas 1933–1937 mit Amtssitz Topeka; republikanischer Präsidentschaftskandidat 1936; lebte in Topeka.",
         "originEn": "Alf Landon (1887–1987); oilman and governor of Kansas 1933–1937, seated in Topeka; Republican presidential nominee in 1936; lived in Topeka.",
         "aboutDe": "Alfred Mossman Landon (9. September 1887–12. Oktober 1987), geboren in West Middlesex, Pennsylvania, zog mit 17 Jahren mit seiner Familie nach Kansas und wurde nach dem Studium an der University of Kansas unabhängiger Ölproduzent in Lawrence; dieses Geschäft machte ihn zum Millionär. 1932 wurde er zum Gouverneur von Kansas gewählt und amtierte von 1933 bis 1937; in der Weltwirtschaftskrise versuchte er, Steuern zu senken und den Haushalt auszugleichen. 1936 nominierte ihn die Republikanische Partei als Präsidentschaftskandidaten; er gewann nur Maine und Vermont. Später hielt er an der Kansas State University die erste der heute nach ihm benannten Landon Lectures; er starb 1987 im Alter von 100 Jahren in Topeka, wo auch Präsident Reagan 1987 zu seinem 100. Geburtstag in seinem Haus erschien. Seine Tochter Nancy Kassebaum vertrat Kansas von 1978 bis 1997 im US-Senat.",
@@ -2897,20 +2888,11 @@
         "sourceLabel": "Wikipedia — Alf Landon"
       },
       {
-        "name": "White",
-        "originDe": "White (William Allen White) übte Pressemacht in Kansas aus; Topeka ist Hauptstadt.",
-        "originEn": "White (William Allen White) wielded press power in Kansas; Topeka is the capital.",
-        "aboutDe": "Zeitungskapital schuf öffentlichen Einfluss. Staatspolitik lief über Topeka.",
-        "aboutEn": "Newspaper capital created public influence. State politics ran through Topeka.",
-        "source": "https://en.wikipedia.org/wiki/William_Allen_White",
-        "sourceLabel": "https://en.wikipedia.org/wiki/William_Allen_White"
-      },
-      {
         "name": "Curtis",
         "originDe": "Curtis war Vizepräsident aus Kansas mit Topeka-Staatsbezug.",
         "originEn": "Curtis was vice president from Kansas with Topeka state ties.",
-        "aboutDe": "Charles Curtis stammte aus Kansas, war US-Senator und Vizepräsident unter Hoover – der erste mit nachweislich indianischer Herkunft in diesem Amt. Topeka als Hauptstadt war Landesbezug seiner Karriere. Der Name steht für bundesweite Exekutivmacht aus Kansas.",
-        "aboutEn": "Charles Curtis came from Kansas, was a U. S. senator and vice president under Hoover—the first person of documented Native ancestry in that office. Topeka as capital was the state reference of his career. The name stands for national executive power from Kansas.",
+        "aboutDe": "Charles Curtis (1860–1936), Mitglied der Kaw-Nation, wurde 1860 in North Topeka im Kansas-Territorium geboren. Ab 1892 vertrat er seinen Wahlbezirk in Topeka im US-Repräsentantenhaus und brachte den Curtis Act von 1898 ein; später war er Mehrheitsführer im Senat und von 1929 bis 1933 Vizepräsident unter Herbert Hoover, der erste und einzige indigene Vizepräsident der USA.",
+        "aboutEn": "Charles Curtis (1860–1936), an enrolled member of the Kaw Nation, was born in North Topeka, Kansas Territory, in 1860. From 1892 he represented his Topeka district in the U.S. House and sponsored the Curtis Act of 1898; he later served as Senate majority leader and as vice president under Herbert Hoover from 1929 to 1933, the first and only Native American vice president.",
         "source": "https://en.wikipedia.org/wiki/Charles_Curtis",
         "sourceLabel": "https://en.wikipedia.org/wiki/Charles_Curtis"
       },
@@ -2922,6 +2904,15 @@
         "aboutEn": "The Menninger Foundation was founded in Topeka in 1919 by Charles F. Menninger and his sons Karl and William Menninger, and was the first group psychiatry practice. It consisted of a clinic, a sanatorium and a school of psychiatry, all bearing the Menninger name; the sanatorium was founded in 1925 and the Southard School for children in 1926. Its campus was at 5800 S.W. 6th Avenue in Topeka. Karl Menninger’s first book, The Human Mind (1930), became a bestseller; in 2003 the Menninger Clinic moved to Houston.",
         "source": "https://en.wikipedia.org/wiki/Menninger_Foundation",
         "sourceLabel": "Wikipedia — Menninger Foundation"
+      },
+      {
+        "name": "Holliday (Cyrus K. Holliday)",
+        "originDe": "Cyrus K. Holliday (1826–1900), Mitgründer von Topeka und erster Präsident der Atchison, Topeka and Santa Fe Railway.",
+        "originEn": "Cyrus K. Holliday (1826–1900), co-founder of Topeka and first president of the Atchison, Topeka and Santa Fe Railway.",
+        "aboutDe": "Cyrus K. Holliday (1826–1900) aus Pennsylvania kam 1854 nach Kansas und gehörte zu den Gründern von Topeka; im Dezember 1854 schrieb er seiner Frau, er helfe, dreißig Meilen oberhalb von Lawrence am Kansas River eine neue Stadt zu gründen. Er verfasste 1859 die Gründungsurkunde der späteren Atchison, Topeka and Santa Fe Railway, war deren erster Präsident und fast 40 Jahre lang, bis 1900, einer ihrer Direktoren. 1861 saß er im Senat von Kansas und setzte sich als Mitglied der Topeka Lodge Nr. 17 der Freimaurer stark dafür ein, dass die Hauptstadt nach Topeka verlegt wurde.",
+        "aboutEn": "Cyrus K. Holliday (1826–1900) of Pennsylvania moved to Kansas in 1854 and was one of the founders of Topeka; in December 1854 he wrote to his wife that he was helping to start a new town on the Kansas River thirty miles above Lawrence. In 1859 he wrote the charter of what became the Atchison, Topeka and Santa Fe Railway, was its first president and one of its directors for nearly 40 years, up to 1900. He served in the Kansas State Senate in 1861 and, as a member of Topeka Lodge No. 17 of the Freemasons, was highly influential in the decision to move the state capital to Topeka.",
+        "source": "https://en.wikipedia.org/wiki/Cyrus_K._Holliday",
+        "sourceLabel": "en.wikipedia.org"
       }
     ],
     "vocab": [
@@ -3055,28 +3046,19 @@
         "name": "Todd",
         "originDe": "Todd ist eine Kentucky Familie (Mary Todd Lincoln) mit Frankfort/Lexington-Hauptstadtregion-Bezug.",
         "originEn": "Todd is a Kentucky family (Mary Todd Lincoln) with Frankfort/Lexington capital-region ties.",
-        "aboutDe": "Die Todds gehörten zur politischen Elite Kentuckys. Frankfort als Hauptstadt war Amtsbühne. Der Name ist landesweit bekannt.",
-        "aboutEn": "The Todds belonged to Kentucky’s political elite. Frankfort as capital was an office stage. The name is known statewide.",
+        "aboutDe": "Robert Smith Todd (1791–1849) aus Lexington, Vater von Mary Todd Lincoln, war Rechtsanwalt, Bankier und Politiker. Über zwanzig Jahre lang war er Protokollführer des Repräsentantenhauses von Kentucky in Frankfort; später wurde er als Whig dreimal in das Repräsentantenhaus und 1848 in den Senat von Kentucky gewählt.",
+        "aboutEn": "Robert Smith Todd (1791–1849) of Lexington, father of Mary Todd Lincoln, was a lawyer, banker and politician. For more than twenty years he was clerk of the Kentucky House of Representatives in Frankfort; he was later elected as a Whig to the state House for three terms and to the Kentucky Senate in 1848.",
         "source": "https://en.wikipedia.org/wiki/Mary_Todd_Lincoln",
         "sourceLabel": "https://en.wikipedia.org/wiki/Mary_Todd_Lincoln"
       },
       {
-        "name": "Critenden",
+        "name": "Crittenden",
         "originDe": "Crittenden war eine Kentucky Politikerfamilie mit Frankfort-Bühne.",
         "originEn": "Crittenden was a Kentucky political family with Frankfort as stage.",
-        "aboutDe": "John J. Crittenden war US-Senator und Justizminister aus Kentucky; die Crittenden-Familie stellte mehrere Amtsträger. Frankfort als Hauptstadt war institutioneller Bezug. Der Name steht für antebellum-Bundesmacht aus Kentucky.",
-        "aboutEn": "John J. Crittenden was a U. S. senator and attorney general from Kentucky; the Crittenden family produced several officeholders. Frankfort as capital was the institutional reference. The name stands for antebellum federal power from Kentucky.",
+        "aboutDe": "John J. Crittenden (1787–1863) zog nach seinem Ausscheiden aus dem Kongress 1819 nach Frankfort, um mehr Mandanten zu gewinnen und näher am politischen Zentrum des Staates zu sein; zu seinen Mandanten zählten die früheren Präsidenten Madison und Monroe. Er war der 17. Gouverneur von Kentucky, zweimal US-Justizminister und mehrfach US-Senator; 1860 schlug er den Crittenden-Kompromiss vor, um die Sezession zu verhindern.",
+        "aboutEn": "John J. Crittenden (1787–1863) moved to Frankfort after leaving Congress in 1819 to attract more legal clients and be nearer the centre of the state’s politics; his clients included former presidents Madison and Monroe. He was the 17th governor of Kentucky, twice U.S. attorney general and several times a U.S. senator; in 1860 he proposed the Crittenden Compromise to prevent secession.",
         "source": "https://en.wikipedia.org/wiki/John_J._Crittenden",
         "sourceLabel": "https://en.wikipedia.org/wiki/John_J._Crittenden"
-      },
-      {
-        "name": "Breckinridge",
-        "originDe": "Breckinridge war eine Kentucky Politikerfamilie mit Frankfort-Bezug.",
-        "originEn": "Breckinridge was a Kentucky political family with Frankfort ties.",
-        "aboutDe": "Die Breckinridges stellten mit John C. Breckinridge einen US-Vizepräsidenten und Konföderierten-General aus Kentucky. Landes- und Bundesämter hingen an der Hauptstadt Frankfort. Der Name ist eine der bekanntesten Politikerfamilien des Staates.",
-        "aboutEn": "The Breckinridges produced U. S. vice president and Confederate general John C. Breckinridge from Kentucky. State and federal offices hung on capital Frankfort. The name is one of the state’s best-known political families.",
-        "source": "https://en.wikipedia.org/wiki/Breckinridge_family",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Breckinridge_family"
       },
       {
         "name": "Chandler",
@@ -3095,6 +3077,15 @@
         "aboutEn": "Bertram Thomas Combs (13 August 1911 – 4 December 1991) rose from poverty in Clay County, earned a law degree from the University of Kentucky and opened a law practice in Prestonsburg; after World War II he helped prosecute Japanese war criminals. In 1951 Governor Wetherby appointed him to the Kentucky Court of Appeals. In 1959 he was elected the 50th governor of Kentucky; early in his term he secured a three-percent sales tax to pay a bonus to veterans and used the surplus to expand the state highway and park systems and to fund education. After his term President Johnson appointed him in 1967 to the U.S. Court of Appeals for the Sixth Circuit; in 1984 he represented 66 poor school districts in Rose v. Council for Better Education, which led to the 1991 education reform.",
         "source": "https://en.wikipedia.org/wiki/Bert_Combs",
         "sourceLabel": "Wikipedia — Bert Combs"
+      },
+      {
+        "name": "Taylor (Edmund H. Taylor Jr.)",
+        "originDe": "Edmund Haynes Taylor Jr. (1830–1923), Whiskey-Destillateur und Bürgermeister von Frankfort 1871–1891.",
+        "originEn": "Edmund Haynes Taylor Jr. (1830–1923), whiskey distiller and mayor of Frankfort 1871–1891.",
+        "aboutDe": "Edmund Haynes Taylor Jr. (1830–1923) war Bankier, Destillateur und Politiker aus Kentucky. 1868 gründete er die Firma W. A. Gaines & Co. und baute die Brennereien Old Crow und Hermitage in Frankfort, 1869 die O. F. C. Distillery bei Frankfort; bekannt wurde er für die Marke Old Taylor. Von 1871 bis 1891 war er Bürgermeister von Frankfort, danach Abgeordneter und Senator von Kentucky; er lebte in Frankfort und auf seinem Landsitz Thistleton dort und wurde auf dem Frankfort Cemetery beigesetzt.",
+        "aboutEn": "Edmund Haynes Taylor Jr. (1830–1923) was a Kentucky banker, distiller and politician. In 1868 he organised the firm W. A. Gaines & Co. and built the Old Crow and Hermitage distilleries in Frankfort, followed in 1869 by the O. F. C. Distillery near Frankfort; he became known for the Old Taylor brand. He was mayor of Frankfort from 1871 to 1891 and later served in the Kentucky House and Senate; he lived in Frankfort and at his country home Thistleton there, and was buried in Frankfort Cemetery.",
+        "source": "https://en.wikipedia.org/wiki/Edmund_Haynes_Taylor_Jr.",
+        "sourceLabel": "en.wikipedia.org"
       }
     ],
     "vocab": [
@@ -3228,8 +3219,8 @@
         "name": "Long",
         "originDe": "Long ist die Louisiana Populisten-Dynastie (Huey und Earl Long) mit Baton-Rouge-Regierungssitz.",
         "originEn": "Long is the Louisiana populist dynasty (Huey and Earl Long) with Baton Rouge seat of government.",
-        "aboutDe": "Huey Long und Verwandte steuerten Staatspolitik von Baton Rouge aus. Amts- und Infrastrukturmacht prägten die Hauptstadt. Long ist die bekannteste namentliche Dynastie Louisianas.",
-        "aboutEn": "Huey Long and relatives steered state politics from Baton Rouge. Office and infrastructure power shaped the capital. Long is Louisiana’s best-known named dynasty.",
+        "aboutDe": "Huey P. Long Jr. (1893–1935) war von 1928 bis 1932 Gouverneur von Louisiana und danach US-Senator. Unter ihm ließ Louisiana mehr Straßenarbeiter beschäftigen als jeder andere Staat, und er ließ das neue State Capitol in Baton Rouge errichten, das mit 140 Metern bis heute das höchste Kapitol der USA ist. 1935 wurde er im State Capitol in Baton Rouge von Carl Weiss erschossen.",
+        "aboutEn": "Huey P. Long Jr. (1893–1935) was governor of Louisiana from 1928 to 1932 and then a U.S. senator. Under him Louisiana employed more highway workers than any other state, and he had the new State Capitol built in Baton Rouge, which at 450 feet remains the tallest capitol in the United States. In 1935 he was shot by Carl Weiss inside the State Capitol in Baton Rouge.",
         "source": "https://en.wikipedia.org/wiki/Long_family",
         "sourceLabel": "https://en.wikipedia.org/wiki/Long_family"
       },
@@ -3237,8 +3228,8 @@
         "name": "Edwards",
         "originDe": "Edwards war Louisiana-Gouverneursfamilie mit Baton Rouge-Sitz.",
         "originEn": "Edwards was a Louisiana gubernatorial family with Baton Rouge seat.",
-        "aboutDe": "Edwin Edwards war viermal Gouverneur von Louisiana und prägte von Baton Rouge aus die Landespolitik. Seine langen Amtszeiten machten ihn zur beherrschenden Figur der Hauptstadt. Der Name steht für exekutive Macht und Kontroversen der späten 20. Jahrhunderts.",
-        "aboutEn": "Edwin Edwards was four-time governor of Louisiana and shaped state politics from Baton Rouge. His long terms made him the capital’s dominant figure. The name stands for late-20th-century executive power and controversy.",
+        "aboutDe": "Edwin Edwards (1927–2021) war viermal Gouverneur von Louisiana (1972–1980, 1984–1988 und 1992–1996). In seiner ersten Amtszeit leitete er die Ausarbeitung einer neuen Verfassung ein; der Verfassungskonvent tagte 1973, und die Verfassung trat 1975 in Kraft. In seiner letzten Amtszeit setzte er sich für ein großes Spielkasino an Land ein; nach dem Ausscheiden aus dem Amt zog er in ein neu gekauftes Haus in Baton Rouge.",
+        "aboutEn": "Edwin Edwards (1927–2021) was governor of Louisiana four times (1972–1980, 1984–1988 and 1992–1996). In his first term he initiated the drafting of a new state constitution; the constitutional convention met in 1973 and the constitution took effect in 1975. In his last term he pushed for a single large land-based casino; after leaving office he retired to a newly purchased home in Baton Rouge.",
         "source": "https://en.wikipedia.org/wiki/Edwin_Edwards",
         "sourceLabel": "https://en.wikipedia.org/wiki/Edwin_Edwards"
       },
@@ -3246,8 +3237,8 @@
         "name": "Roemer",
         "originDe": "Roemer war Louisiana-Gouverneur mit Baton Rouge-Amtssitz.",
         "originEn": "Roemer was Louisiana governor with Baton Rouge as seat.",
-        "aboutDe": "Buddy Roemer war Gouverneur von Louisiana und führte Reformpolitik von Baton Rouge aus. Zuvor war er Kongressabgeordneter. Der Name steht für exekutive Macht in der Hauptstadt der 1980er/90er.",
-        "aboutEn": "Buddy Roemer was governor of Louisiana and ran reform politics from Baton Rouge. He had previously been a congressman. The name stands for executive power in the capital in the 1980s–90s.",
+        "aboutDe": "Buddy Roemer (1943–2021) war von 1988 bis 1992 Gouverneur von Louisiana und trat sein Amt am 14. März 1988 in Baton Rouge an. Im Wahlkampf hatte er eine „Roemer-Revolution“ mit Haushaltskürzungen, Bildungsreform und neuen Regeln zur Wahlkampffinanzierung versprochen; im April 1988 ernannte er den ersten Generalinspekteur des Staates. Nach seiner Amtszeit gründete er die Business First Bank mit Sitz in Baton Rouge, deren Präsident er war.",
+        "aboutEn": "Buddy Roemer (1943–2021) was governor of Louisiana from 1988 to 1992 and took office in Baton Rouge on 14 March 1988. In the campaign he had promised a “Roemer Revolution” of budget cuts, education reform and new campaign-finance rules; in April 1988 he appointed the state’s first inspector general. After his term he founded Business First Bank, based in Baton Rouge, of which he was president.",
         "source": "https://en.wikipedia.org/wiki/Buddy_Roemer",
         "sourceLabel": "https://en.wikipedia.org/wiki/Buddy_Roemer"
       },
@@ -3255,8 +3246,8 @@
         "name": "McEnery",
         "originDe": "McEnery war Louisiana-Gouverneursfamilie mit Baton Rouge-Bezug.",
         "originEn": "McEnery was a Louisiana gubernatorial family with Baton Rouge ties.",
-        "aboutDe": "Samuel D. McEnery war Gouverneur und später US-Senator aus Louisiana. Als Gouverneur amtierte er in Baton Rouge.",
-        "aboutEn": "Samuel D. McEnery was governor and later U. S. senator from Louisiana. As governor he served in Baton Rouge. The name belongs to the Democratic elite of the post-Reconstruction era.",
+        "aboutDe": "Samuel Douglas McEnery (1837–1910) aus Monroe war von 1881 bis 1888 Gouverneur von Louisiana und amtierte damit in der Hauptstadt Baton Rouge. Zuvor war er Vizegouverneur des Staates; von 1897 bis zu seinem Tod 1910 vertrat er Louisiana im US-Senat.",
+        "aboutEn": "Samuel Douglas McEnery (1837–1910) of Monroe was governor of Louisiana from 1881 to 1888, serving in the capital, Baton Rouge. He had earlier been the state’s lieutenant governor; from 1897 until his death in 1910 he represented Louisiana in the U.S. Senate.",
         "source": "https://en.wikipedia.org/wiki/Samuel_D._McEnery",
         "sourceLabel": "https://en.wikipedia.org/wiki/Samuel_D._McEnery"
       }
@@ -4430,37 +4421,37 @@
         "name": "Phelps",
         "originDe": "Phelps war eine Missouri Politikerfamilie mit Jefferson-City-Amtsbezug.",
         "originEn": "Phelps was a Missouri political family with Jefferson City office ties.",
-        "aboutDe": "John S. Phelps amtierte als Gouverneur. Die Hauptstadt war sein Amtssitz.",
-        "aboutEn": "John S. Phelps served as governor. The capital was his office seat. The name belongs to documented Missouri office lines.",
+        "aboutDe": "John S. Phelps (1814–1886) aus Connecticut ließ sich in Springfield in Missouri nieder und vertrat Missouri ab 1845 im US-Repräsentantenhaus. 1876 wurde er zum Gouverneur von Missouri gewählt und amtierte bis 1881 in Jefferson City; in seiner Amtszeit setzte er sich für eine Währungsreform und mehr Mittel für die öffentliche Bildung ein.",
+        "aboutEn": "John S. Phelps (1814–1886), born in Connecticut, settled in Springfield, Missouri, and represented Missouri in the U.S. House from 1845. In 1876 he was elected governor of Missouri and served until 1881 in Jefferson City; during his term he supported currency reform and increased funding for public education.",
         "source": "https://en.wikipedia.org/wiki/John_S._Phelps",
         "sourceLabel": "https://en.wikipedia.org/wiki/John_S._Phelps"
-      },
-      {
-        "name": "Benton",
-        "originDe": "Benton war einflussreicher Missouri-Senator mit Jefferson City-Staatsbezug.",
-        "originEn": "Benton was an influential Missouri senator with Jefferson City state ties.",
-        "aboutDe": "Thomas Hart Benton war jahrzehntelang US-Senator aus Missouri und eine Führungsfigur der Jacksonian Democracy. Jefferson City als Hauptstadt war institutioneller Bezug. Der Name steht für frühe Bundesmacht aus Missouri.",
-        "aboutEn": "Thomas Hart Benton was a decades-long U. S. senator from Missouri and a Jacksonian Democracy leader. Jefferson City as capital was the institutional reference. The name stands for early federal power from Missouri.",
-        "source": "https://en.wikipedia.org/wiki/Thomas_Hart_Benton_(politician)",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Thomas_Hart_Benton_(politician)"
-      },
-      {
-        "name": "Blair",
-        "originDe": "Blair war eine Missouri Politikerfamilie mit Jefferson City-Bezug.",
-        "originEn": "Blair was a Missouri political family with Jefferson City ties.",
-        "aboutDe": "Francis Preston Blair Jr. war Union-General und Senator aus Missouri; die Blairs gehörten zur nationalen Politikelite. Jefferson City blieb Landeshauptstadt-Bezug. Der Name verbindet Kriegs- und Senatsmacht mit dem Staat.",
-        "aboutEn": "Francis Preston Blair Jr. was a Union general and senator from Missouri; the Blairs belonged to the national political elite. Jefferson City remained the state-capital reference. The name links wartime and Senate power to the state.",
-        "source": "https://en.wikipedia.org/wiki/Francis_Preston_Blair_Jr.",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Francis_Preston_Blair_Jr."
       },
       {
         "name": "Donnell",
         "originDe": "Donnell war Missouri-Gouverneur mit Jefferson City-Sitz.",
         "originEn": "Donnell was Missouri governor with Jefferson City seat.",
-        "aboutDe": "Forrest Donnell war Gouverneur und US-Senator aus Missouri. Als Gouverneur amtierte er in Jefferson City. Der Name steht für mittlere-20.-Jahrhundert-Exekutivmacht in der Hauptstadt.",
-        "aboutEn": "Forrest Donnell was governor and U. S. senator from Missouri. As governor he served in Jefferson City. The name stands for mid-20th-century executive power in the capital.",
+        "aboutDe": "Forrest C. Donnell (1884–1980) aus Quitman in Missouri war Rechtsanwalt in St. Louis und Mitgründer der Kanzlei Spencer & Donnell. 1940 wurde er zum Gouverneur gewählt und amtierte von 1941 bis 1945 in Jefferson City; er war der erste republikanische Gouverneur nach dem Zusammenbruch der Pendergast-Maschine, und die Demokraten verzögerten seine Amtseinführung um sechs Wochen, bis der Oberste Gerichtshof Missouris sie erzwang.",
+        "aboutEn": "Forrest C. Donnell (1884–1980) of Quitman, Missouri, was a St. Louis lawyer and co-founder of the law firm Spencer & Donnell. Elected governor in 1940, he served from 1941 to 1945 in Jefferson City; he was the first Republican governor after the collapse of the Pendergast machine, and Democrats delayed seating him for six weeks until the Missouri Supreme Court forced them to.",
         "source": "https://en.wikipedia.org/wiki/Forrest_C._Donnell",
         "sourceLabel": "https://en.wikipedia.org/wiki/Forrest_C._Donnell"
+      },
+      {
+        "name": "Blair (James T. Blair Jr.)",
+        "originDe": "James T. Blair Jr. (1902–1962), Stadtsyndikus und Bürgermeister von Jefferson City, Gouverneur von Missouri 1957–1961.",
+        "originEn": "James T. Blair Jr. (1902–1962), city attorney and mayor of Jefferson City, governor of Missouri 1957–1961.",
+        "aboutDe": "James T. Blair Jr. (1902–1962) besuchte die öffentlichen Schulen in Jefferson City und wurde 1925, kurz nach seinem Jurastudium, zum Stadtsyndikus (City Attorney) von Jefferson City gewählt; 1928 folgten zwei Amtszeiten im Repräsentantenhaus von Missouri. 1947 wurde er Bürgermeister von Jefferson City, 1948 Vizegouverneur und von 1957 bis 1961 Gouverneur von Missouri; in seiner Amtszeit entstand 1957 die Missouri Commission on Human Rights.",
+        "aboutEn": "James T. Blair Jr. (1902–1962) attended the Jefferson City public schools and in 1925, shortly after finishing law school, was elected city attorney of Jefferson City; in 1928 he began two terms in the Missouri House of Representatives. He was elected mayor of Jefferson City in 1947 and lieutenant governor in 1948, and served as governor of Missouri from 1957 to 1961; the Missouri Commission on Human Rights was created in 1957 during his governorship.",
+        "source": "https://en.wikipedia.org/wiki/James_T._Blair_Jr.",
+        "sourceLabel": "en.wikipedia.org"
+      },
+      {
+        "name": "Stephens (Lawrence Vest Stephens)",
+        "originDe": "Lawrence „Lon“ Vest Stephens (1858–1923), Bankier, Staatsschatzmeister und Gouverneur von Missouri 1897–1901.",
+        "originEn": "Lawrence “Lon” Vest Stephens (1858–1923), banker, state treasurer and governor of Missouri 1897–1901.",
+        "aboutDe": "Lawrence Vest Stephens (1858–1923) aus Boonville, Sohn eines Bankiers, stieg in der Central National Bank of Boonville bis zum Vizepräsidenten auf und war maßgeblich an der Gründung der Central Missouri Trust Company in Jefferson City beteiligt. Von 1890 bis 1897 war er Staatsschatzmeister von Missouri, von 1897 bis 1901 Gouverneur mit Sitz in Jefferson City. Nach seiner Amtszeit kehrte er zu seinen Bankgeschäften in Boonville, Jefferson City und St. Louis zurück.",
+        "aboutEn": "Lawrence Vest Stephens (1858–1923) of Boonville, the son of a banker, rose to vice-president of the Central National Bank of Boonville and was key in creating the Central Missouri Trust Company in Jefferson City. He was state treasurer of Missouri from 1890 to 1897 and governor, seated in Jefferson City, from 1897 to 1901. After his governorship he returned to his banking interests in Boonville, Jefferson City and St. Louis.",
+        "source": "https://en.wikipedia.org/wiki/Lawrence_Vest_Stephens",
+        "sourceLabel": "en.wikipedia.org"
       }
     ],
     "vocab": [
@@ -4767,8 +4758,8 @@
         "name": "Bryan",
         "originDe": "Bryan (William Jennings Bryan) war Nebraska-Politiker mit Lincoln-Hauptstadtbezug.",
         "originEn": "Bryan (William Jennings Bryan) was a Nebraska politician with Lincoln capital ties.",
-        "aboutDe": "Bryan prägte nationale Politik aus Nebraska. Lincoln als Hauptstadt ist administratives Zentrum. Der Name ist mit dem Bundesstaat dokumentiert verbunden.",
-        "aboutEn": "Bryan shaped national politics from Nebraska. Lincoln as capital is the administrative centre. The name is documented with the state.",
+        "aboutDe": "William Jennings Bryan (1860–1925) zog 1887 nach Lincoln, der Hauptstadt Nebraskas, und baute dort mit seinem Partner Adolphus Talbot eine erfolgreiche Anwaltskanzlei auf. Er vertrat Nebraska von 1891 bis 1895 im US-Repräsentantenhaus und war dreimal Präsidentschaftskandidat der Demokraten; 1902 zog die Familie in das Herrenhaus Fairview in Lincoln, das Bryan „Monticello des Westens“ nannte.",
+        "aboutEn": "William Jennings Bryan (1860–1925) moved to Lincoln, the capital of Nebraska, in 1887 and built a successful law practice there with his partner Adolphus Talbot. He represented Nebraska in the U.S. House from 1891 to 1895 and was the Democratic presidential nominee three times; in 1902 the family moved into Fairview, a mansion in Lincoln that Bryan called the “Monticello of the West”.",
         "source": "https://en.wikipedia.org/wiki/William_Jennings_Bryan",
         "sourceLabel": "https://en.wikipedia.org/wiki/William_Jennings_Bryan"
       },

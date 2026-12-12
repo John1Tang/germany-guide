@@ -1150,48 +1150,48 @@
     "powerful": [
       {
         "name": "Familie Brockhaus",
-        "originDe": "Brockhaus ist die Verlegerfamilie der berühmten Enzyklopädie mit Leipziger Wurzeln.",
-        "originEn": "Brockhaus is the publishing family of the famous encyclopaedia with Leipzig roots.",
-        "aboutDe": "Friedrich Arnold Brockhaus machte Leipzig zu einem Zentrum des deutschen Verlagswesens. Messe und Buchstadt profitierten von seinem Unternehmen. Die Familie steht für Leipziger Wissens- und Medienkapital.",
-        "aboutEn": "Friedrich Arnold Brockhaus made Leipzig a centre of German publishing. The fair and book city benefited from his firm. The family stands for Leipzig knowledge and media capital.",
+        "originDe": "Friedrich Arnold Brockhaus verlegte das Conversations-Lexikon-Haus nach Leipzig.",
+        "originEn": "Friedrich Arnold Brockhaus moved the Conversations-Lexikon publishing house to Leipzig.",
+        "aboutDe": "Friedrich Arnold Brockhaus (1772–1823) kaufte 1808 das unfertige Conversations-Lexikon und baute daraus das Verlagshaus F. A. Brockhaus. Seit der Ostermesse 1817 hielt er sich dauerhaft in Leipzig auf; am 21. Januar 1818 erhielt er das Bürgerrecht und im April bezog er mit seiner Familie eine Wohnung am Leipziger Markt. Ab 1819 erschienen alle Bücher seines Hauses unter dem Verlagsort Leipzig.",
+        "aboutEn": "Friedrich Arnold Brockhaus (1772–1823) bought the unfinished Conversations-Lexikon in 1808 and built from it the publishing house F. A. Brockhaus. From the Easter fair of 1817 he lived permanently in Leipzig; on 21 January 1818 he received citizenship, and in April he and his family moved into a flat on Leipzig’s Markt. From 1819 all his books appeared with Leipzig as the place of publication.",
         "source": "https://de.wikipedia.org/wiki/Friedrich_Arnold_Brockhaus",
-        "sourceLabel": "https://de.wikipedia.org/wiki/Friedrich_Arnold_Brockhaus"
+        "sourceLabel": "de.wikipedia.org/wiki/Friedrich_Arnold_Brockhaus"
       },
       {
         "name": "Familie Reclam",
-        "originDe": "Reclam bezeichnet die Leipziger Verlegerdynastie der Universal-Bibliothek.",
-        "originEn": "Reclam names the Leipzig publishing dynasty of the Universal Library.",
-        "aboutDe": "Anton Philipp Reclam prägte mit preiswerten Klassikern die Lesekultur von Leipzig aus. Das Haus wurde zum Symbol demokratischer Bildung. Die Familie verband Buchhandel mit Massenreichweite.",
-        "aboutEn": "Anton Philipp Reclam shaped reading culture from Leipzig with affordable classics. The house became a symbol of democratic education. The family linked bookselling to mass reach.",
-        "source": "https://de.wikipedia.org/wiki/Philipp_Reclam_jun.",
-        "sourceLabel": "https://de.wikipedia.org/wiki/Philipp_Reclam_jun."
+        "originDe": "Anton Philipp Reclam gründete in Leipzig den Reclam-Verlag und die Universal-Bibliothek.",
+        "originEn": "Anton Philipp Reclam founded the Reclam publishing house and Universal Library in Leipzig.",
+        "aboutDe": "Anton Philipp Reclam (1807–1896) wurde in Leipzig geboren; sein Vater Carl Heinrich Reclam betrieb dort seit 1802 eine Buchhandlung und einen Verlag. 1828 erwarb Reclam in Leipzig das Literarische Museum, eine Leihbibliothek und Lesehalle, denen er einen Verlag anschloss, und firmierte ab 1837 als Philipp Reclam jun. 1867 gründete er mit seinem Sohn Hans Heinrich die Universal-Bibliothek als Niedrigpreisreihe deutscher Klassiker.",
+        "aboutEn": "Anton Philipp Reclam (1807–1896) was born in Leipzig; his father Carl Heinrich Reclam had run a bookshop and publishing house there since 1802. In 1828 Reclam bought Leipzig’s Literarisches Museum, a lending library and reading room, added a publishing house, and from 1837 traded as Philipp Reclam jun. In 1867, with his son Hans Heinrich, he founded the Universal-Bibliothek as a low-price series of German classics.",
+        "source": "https://de.wikipedia.org/wiki/Anton_Philipp_Reclam",
+        "sourceLabel": "de.wikipedia.org/wiki/Anton_Philipp_Reclam"
       },
       {
         "name": "Familie Meyer (Bibliographisches Institut)",
-        "originDe": "Meyer steht für das Bibliographische Institut und Meyers Konversations-Lexikon in Leipzig.",
-        "originEn": "Meyer stands for the Bibliographical Institute and Meyer’s encyclopaedia in Leipzig.",
-        "aboutDe": "Joseph Meyer baute in Leipzig einen der größten Nachschlagewerk-Verlage deutscher Sprache auf. Das Unternehmen verstärkte Leipzigs Ruf als Buchmetropole. Die Familie verkörpert enzyklopädisches Verlagsvermögen.",
-        "aboutEn": "Joseph Meyer built one of the largest German-language reference publishers in Leipzig. The firm strengthened Leipzig’s reputation as a book metropolis. The family embodies encyclopaedic publishing wealth.",
-        "source": "https://de.wikipedia.org/wiki/Joseph_Meyer_(Verleger)",
-        "sourceLabel": "https://de.wikipedia.org/wiki/Joseph_Meyer_(Verleger)"
+        "originDe": "Joseph Meyer gründete das Bibliographische Institut; der Verlag zog 1874 nach Leipzig.",
+        "originEn": "Joseph Meyer founded the Bibliographisches Institut; the firm moved to Leipzig in 1874.",
+        "aboutDe": "Carl Joseph Meyer (1796–1856) gründete am 1. August 1826 in Gotha das Bibliographische Institut und verlegte es 1828 nach Hildburghausen; dort erschien unter anderem Meyers Konversationslexikon. Meyer starb 1856 in Hildburghausen. 1874 verlegte das Familienunternehmen den Verlag nach Leipzig, das damit zu einem der großen Nachschlagewerk-Standorte der Stadt wurde.",
+        "aboutEn": "Carl Joseph Meyer (1796–1856) founded the Bibliographisches Institut in Gotha on 1 August 1826 and moved it to Hildburghausen in 1828; Meyers Konversationslexikon was among its titles there. Meyer died in Hildburghausen in 1856. In 1874 the family firm moved the publishing house to Leipzig, making it one of the city’s major reference publishers.",
+        "source": "https://de.wikipedia.org/wiki/Bibliographisches_Institut",
+        "sourceLabel": "de.wikipedia.org/wiki/Bibliographisches_Institut"
       },
       {
         "name": "Familie Speck von Sternburg",
         "originDe": "Speck von Sternburg ist eine Leipziger Kaufmanns- und Adelsfamilie mit Brauerei- und Handelsvermögen.",
         "originEn": "Speck von Sternburg is a Leipzig merchant and noble family with brewery and trading wealth.",
-        "aboutDe": "Die Familie verband Handel, Brauerei und adeligen Status in der Messestadt. Stiftungen und Sammlungen zeigen ihren kulturellen Anspruch. Sie gehören zu den dokumentierten wohlhabenden Häusern Leipzigs.",
-        "aboutEn": "The family combined trade, brewing and noble status in the fair city. Foundations and collections show their cultural ambition. They rank among Leipzig’s documented wealthy houses.",
+        "aboutDe": "Maximilian Speck (1776–1856), seit 1829 Freiherr Speck von Sternburg, begann als Handlungsgehilfe in Leipzig und trat 1796 in die Leipziger Wollhandelsfirma Beyer & Comp. ein. Mit seinem eigenen Handelshaus handelte er neben Wolle auch mit Hasenfellen, Kupfer und Schweineborsten und eröffnete Niederlassungen in Wien, Aachen, Antwerpen und London; 1822 kaufte er das Rittergut Lützschena bei Leipzig mit Brauhaus, das er zu einem landwirtschaftlichen Mustergut ausbaute.",
+        "aboutEn": "Maximilian Speck (1776–1856), from 1829 Baron Speck von Sternburg, started as a clerk in Leipzig and in 1796 joined the Leipzig wool-trading firm Beyer & Comp. His own trading house dealt in wool as well as hare skins, copper and pig bristles and opened branches in Vienna, Aachen, Antwerp and London; in 1822 he bought the Lützschena estate near Leipzig with its brewery and turned it into a model farm.",
         "source": "https://de.wikipedia.org/wiki/Speck_von_Sternburg",
         "sourceLabel": "https://de.wikipedia.org/wiki/Speck_von_Sternburg"
       },
       {
         "name": "Baedeker",
-        "originDe": "Baedeker ist die Verlegerfamilie der berühmten Reiseführer; Leipzig war Buchstadt.",
-        "originEn": "Baedeker is the publishing family of the famous travel guides; Leipzig was a book city.",
-        "aboutDe": "Verlagsvermögen und Markenexport prägten Leipzigs Ruf als Buchstadt. Die Familie machte den Namen weltweit bekannt. Leipzig bleibt der historische Verlagsort.",
-        "aboutEn": "Publishing wealth and brand exports shaped Leipzig’s reputation as a book city. The family made the name known worldwide. Leipzig remains the historical publishing place.",
-        "source": "https://en.wikipedia.org/wiki/Baedeker",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Baedeker"
+        "originDe": "Die Verlegerfamilie Baedeker; Fritz Baedeker (1844–1925) führte den Verlag der Reiseführer, der 1872 nach Leipzig verlegt wurde.",
+        "originEn": "The Baedeker publishing family; Fritz Baedeker (1844–1925) ran the guidebook publishing house, which moved to Leipzig in 1872.",
+        "aboutDe": "Karl Baedeker (1801–1859) begründete die bekannten Baedeker-Reiseführer und führte den Verlag in Koblenz. Sein jüngster Sohn Fritz Baedeker (1844–1925) wurde 1869 neben seinem Bruder Karl Teilhaber; 1872 verlegten die beiden Brüder den Sitz des Verlags nach Leipzig und erweiterten das Angebot an Reiseführern. Nachdem Karl 1878 aus gesundheitlichen Gründen ausgeschieden war, leitete Fritz den Verlag allein bis zu seinem Tod; der Firmensitz lag in der Nürnberger Straße in Leipzig, und die Villa Baedeker im Bachviertel gehörte der Familie rund siebzig Jahre.",
+        "aboutEn": "Karl Baedeker (1801–1859) created the well-known Baedeker guidebooks and ran the publishing house in Koblenz. His youngest son Fritz Baedeker (1844–1925) became a partner alongside his brother Karl in 1869, and in 1872 the two brothers moved the firm’s headquarters to Leipzig and expanded the range of guidebooks. After Karl left for health reasons in 1878, Fritz ran the firm alone until his death; the publishing house was located on Nürnberger Straße in Leipzig, and the Villa Baedeker in the Bachviertel belonged to the family for about seventy years.",
+        "source": "https://de.wikipedia.org/wiki/Fritz_Baedeker",
+        "sourceLabel": "de.wikipedia.org"
       }
     ],
     "vocab": [
@@ -1496,46 +1496,46 @@
     "powerful": [
       {
         "name": "Haus Schütte",
-        "originDe": "Schütte ist eine Bremer Kaufmanns- und Reederfamilie.",
-        "originEn": "Schütte is a Bremen merchant and shipowning family.",
-        "aboutDe": "Bremer Handelshäuser wie Schütte finanzierten Überseehandel und Stadtpatriziat. Ihr Kapital hing am Hafen und an der Hansetradition. Sie stehen für bremischen Kaufmannsreichtum.",
-        "aboutEn": "Bremen trading houses such as Schütte financed overseas trade and the urban patriciate. Their capital hung on the port and Hanseatic tradition. They stand for Bremen merchant wealth.",
-        "source": "https://de.wikipedia.org/wiki/Geschichte_Bremens",
-        "sourceLabel": "https://de.wikipedia.org/wiki/Geschichte_Bremens"
+        "originDe": "Franz Ernst Schütte (1836–1911), Bremer Kaufmann und Ölimporteur, genannt „Petroleumkönig“.",
+        "originEn": "Franz Ernst Schütte (1836–1911), Bremen merchant and oil importer, known as the “petroleum king”.",
+        "aboutDe": "Franz Ernst Schütte (1836–1911), Sohn des Kaufmanns und Ratsherrn Albrecht Nicolaus Schütte, übernahm 1862 mit seinem Bruder Carl das väterliche Handelshaus Albt. Nic. Schütte & Sohn in Bremen. Das Haus hatte schon 1859 erstmals Erdöl aus Pennsylvanien vermarktet und stieg zum bedeutendsten Ölhandelshaus Deutschlands auf; 1890 gründeten die Brüder Schütte zusammen mit dem Spediteur Wilhelm Anton Riedemann und der Standard Oil die Deutsch-Amerikanische Petroleum Gesellschaft in Bremen, die spätere Esso AG. Schütte war von 1876 bis 1878 Präses der Handelskammer Bremen und ab 1881 Bauherr des Bremer St.-Petri-Doms.",
+        "aboutEn": "Franz Ernst Schütte (1836–1911), son of the merchant and councillor Albrecht Nicolaus Schütte, took over his father’s trading house Albt. Nic. Schütte & Sohn in Bremen in 1862 together with his brother Carl. The house had first marketed crude oil from Pennsylvania in 1859 and became the leading oil-trading house in Germany; in 1890 the Schütte brothers, with the shipping agent Wilhelm Anton Riedemann and Standard Oil, founded the Deutsch-Amerikanische Petroleum Gesellschaft in Bremen, later Esso AG. Schütte was president of the Bremen Chamber of Commerce from 1876 to 1878 and from 1881 was responsible for the building works of Bremen’s St Petri Cathedral.",
+        "source": "https://de.wikipedia.org/wiki/Franz_Schütte",
+        "sourceLabel": "de.wikipedia.org"
       },
       {
         "name": "Familie Kulenkampff",
-        "originDe": "Kulenkampff ist eine bekannte Bremer Kaufmannsfamilie.",
-        "originEn": "Kulenkampff is a well-known Bremen merchant family.",
-        "aboutDe": "Die Kulenkampffs gehörten zur hanseatischen Oberschicht mit Handel und öffentlicher Präsenz. Sie verkörpern das Bremer Patriziat der Neuzeit. Villen und Firmennamen erinnern an ihren Status.",
-        "aboutEn": "The Kulenkampffs belonged to the Hanseatic upper class with trade and public presence. They embody Bremen’s modern patriciate. Villas and firm names recall their status.",
-        "source": "https://de.wikipedia.org/wiki/Kulenkampff",
-        "sourceLabel": "https://de.wikipedia.org/wiki/Kulenkampff"
+        "originDe": "Bremer Kaufmannsfamilie seit dem 16. Jahrhundert; Arnold Kulenkampff (1707–1760), Eltermann, und sein Sohn Arnold Hermann Kulenkampff (1744–1834), Senator.",
+        "originEn": "Bremen merchant family since the 16th century; Arnold Kulenkampff (1707–1760), Eltermann, and his son Arnold Hermann Kulenkampff (1744–1834), senator.",
+        "aboutDe": "Die Kulenkampffs sind seit dem 16. Jahrhundert in Bremen ansässig; Johann Kulenkamp (etwa 1566–etwa 1620) wurde in Bremen geboren und arbeitete als Töpfer, sein Enkel Hermann Kulenkamp (1664–1720) war Tuchhändler. Dessen Sohn Arnold Kulenkampff (1707–1760) war Kaufmann und wurde von den Kaufleuten zum Eltermann gewählt, also zum Vorsteher der Kaufmannschaft. Sein Sohn, der Kaufmann Arnold Hermann Kulenkampff (1744–1834), war von 1783 bis 1830 Bremer Ratsherr bzw. Senator und wohnte in der Langestraße 115.",
+        "aboutEn": "The Kulenkampffs have lived in Bremen since the 16th century; Johann Kulenkamp (about 1566–about 1620) was born in Bremen and worked as a potter, and his grandson Hermann Kulenkamp (1664–1720) was a cloth merchant. His son Arnold Kulenkampff (1707–1760) was a merchant and was elected Eltermann by the merchants, that is, spokesman of the merchant community. His son, the merchant Arnold Hermann Kulenkampff (1744–1834), was a Bremen councillor or senator from 1783 to 1830 and lived at Langestraße 115.",
+        "source": "https://de.wikipedia.org/wiki/Kulenkampff_(Familie)",
+        "sourceLabel": "de.wikipedia.org"
       },
       {
         "name": "Familie Melchers",
-        "originDe": "Melchers ist eine Bremer Überseehandelsfamilie mit Asienverbindungen.",
-        "originEn": "Melchers is a Bremen overseas trading family with Asian links.",
-        "aboutDe": "C. Melchers & Co. betrieb von Bremen aus Fernosthandel. Die Familie trug zum Welthafen-Profil der Stadt bei. Ihr Name dokumentiert bremisches Kaufmannskapital im 19. Jahrhundert.",
-        "aboutEn": "C. Melchers & Co. ran Far East trade from Bremen. The family contributed to the city’s world-port profile. Their name documents Bremen merchant capital in the 19th century.",
-        "source": "https://de.wikipedia.org/wiki/Melchers_(Unternehmen)",
-        "sourceLabel": "https://de.wikipedia.org/wiki/Melchers_(Unternehmen)"
+        "originDe": "Carl Melchers gründete 1806 in Bremen das Handelshaus C. Melchers & Co.",
+        "originEn": "Carl Melchers founded the trading house C. Melchers & Co. in Bremen in 1806.",
+        "aboutDe": "Carl Melchers (1781–1854) gründete 1806 mit Carl Focke in Bremen die Firma Focke & Melchers als Segelschiff-Reederei und Handelshaus; Schwerpunkte waren Auswanderung in die USA und Waren aus Kuba, Mexiko und den USA. Nach seinem Tod übernahm 1854 der Sohn Laurenz Heinrich Carl Melchers die Leitung von C. Melchers & Co.; ab den 1860er Jahren baute das Haus den Chinahandel aus und gründete 1866 eine Niederlassung in Hongkong. Die Familie besaß die Villa Lesmona in Lesum und stiftete 1881 eine Brücke im Bremer Bürgerpark.",
+        "aboutEn": "Carl Melchers (1781–1854) founded Focke & Melchers in Bremen in 1806 with Carl Focke as a sailing-ship line and trading house, focused on emigration to the United States and goods from Cuba, Mexico and the United States. After his death his son Laurenz Heinrich Carl Melchers took over C. Melchers & Co. in 1854; from the 1860s the house built up China trade and opened a Hong Kong branch in 1866. The family owned Villa Lesmona in Lesum and in 1881 gave a bridge to Bremen’s Bürgerpark.",
+        "source": "https://de.wikipedia.org/wiki/C._Melchers_%26_Co.",
+        "sourceLabel": "de.wikipedia.org/wiki/C._Melchers_&_Co."
       },
       {
         "name": "Familie Rickmers",
-        "originDe": "Rickmers ist eine Bremer/Bremerhavener Reederdynastie.",
-        "originEn": "Rickmers is a Bremen/Bremerhaven shipowning dynasty.",
-        "aboutDe": "Die Rickmers-Werft und Reederei verbanden Bremen mit globaler Schifffahrt. Familienkapital steckte in Schiffbau und Linienfahrten. Der Name bleibt mit der Unterweser-Wirtschaft verknüpft.",
-        "aboutEn": "Rickmers shipyard and shipping line linked Bremen to global seafaring. Family capital sat in shipbuilding and liner trades. The name remains tied to Lower Weser business.",
-        "source": "https://de.wikipedia.org/wiki/Rickmers",
-        "sourceLabel": "https://de.wikipedia.org/wiki/Rickmers"
+        "originDe": "Rickmer Clasen Rickmers verband Bremerhavener Schiffbau mit einer Reismühle in Bremen.",
+        "originEn": "Rickmer Clasen Rickmers linked Bremerhaven shipbuilding with a rice mill in Bremen.",
+        "aboutDe": "Rickmer Clasen Rickmers (1807–1886) gründete 1834 die Rickmers-Werft in Geestemünde (heute Bremerhaven) und baute später eine Reederei auf, deren Schiffe vor allem Reis aus Asien nach Europa brachten. 1872 beteiligte er sich an der Bremer Reismühle Ichon & Co., die daraufhin als Ichon & Rickmers firmierte; 1878 übernahm er die Mühle vollständig und nannte sie Rickmers Reismühlen. Sitz der späteren Rickmers Reismühle GmbH blieb Bremen.",
+        "aboutEn": "Rickmer Clasen Rickmers (1807–1886) founded the Rickmers shipyard in Geestemünde (today Bremerhaven) in 1834 and later built a shipping line whose ships mainly carried rice from Asia to Europe. In 1872 he took a stake in the Bremen rice mill Ichon & Co., which then traded as Ichon & Rickmers; in 1878 he took the mill over entirely and renamed it Rickmers Reismühlen. The later Rickmers Reismühle GmbH kept its seat in Bremen.",
+        "source": "https://de.wikipedia.org/wiki/Rickmers_Reism%C3%BChle",
+        "sourceLabel": "de.wikipedia.org/wiki/Rickmers_Reismühle"
       },
       {
         "name": "Familie Jacobs",
         "originDe": "Jacobs ist die Kaffee-Unternehmerfamilie mit starken Bremen-Bezügen (Jacobs Kaffee).",
         "originEn": "Jacobs is the coffee entrepreneurial family with strong Bremen ties (Jacobs coffee).",
-        "aboutDe": "Johann Jacobs gründete in Bremen ein Kaffeeunternehmen, das zur Marke wurde. Die Familie und spätere Stiftungen (auch Jacobs University-Kontext in der Region) zeigen Bildungs- und Markenvermögen. Bremen blieb Ausgangspunkt der Markengeschichte.",
-        "aboutEn": "Johann Jacobs founded a coffee firm in Bremen that became a brand. The family and later foundations (including regional Jacobs University links) show brand and education wealth. Bremen remained the starting point of the brand story.",
+        "aboutDe": "Johann Jacobs (1869–1958) aus Borgfeld eröffnete 1895 einen Kolonialwarenladen und gründete 1907 seine erste Kaffeerösterei in Bremen. Zusammen mit seinem Neffen Walther J. Jacobs baute er das Unternehmen zu einem der bekanntesten Kaffeehersteller aus; sein Großneffe Klaus J. Jacobs gründete 1984 in Zürich das nach ihm benannte Johann Jacobs Museum zur Kulturgeschichte des Kaffees.",
+        "aboutEn": "Johann Jacobs (1869–1958) of Borgfeld opened a colonial-goods shop in 1895 and founded his first coffee roastery in Bremen in 1907. With his nephew Walther J. Jacobs he built the firm into one of the best-known coffee makers; his great-nephew Klaus J. Jacobs founded the Johann Jacobs Museum on the cultural history of coffee, named after him, in Zurich in 1984.",
         "source": "https://de.wikipedia.org/wiki/Johann_Jacobs",
         "sourceLabel": "https://de.wikipedia.org/wiki/Johann_Jacobs"
       }
@@ -1669,48 +1669,48 @@
     "powerful": [
       {
         "name": "Familie Tucher",
-        "originDe": "Tucher ist ein berühmtes Nürnberger Patriziergeschlecht.",
-        "originEn": "Tucher is a famous Nuremberg patrician family.",
-        "aboutDe": "Die Tucher prägten Handel, Politik und Stiftungen der Reichsstadt Nürnberg. Ihr Name erscheint in Straßen, Stiftungen und der Tucher-Brauerei-Tradition. Sie gehören zum Kern des Nürnberger Patriziats.",
-        "aboutEn": "The Tuchers shaped trade, politics and foundations of imperial Nuremberg. Their name appears in streets, endowments and the Tucher brewing tradition. They belong to the core of Nuremberg’s patriciate.",
+        "originDe": "Die Tucher gehörten zum Nürnberger Patriziat und führten die Tuchersche Compagnia.",
+        "originEn": "The Tuchers belonged to Nuremberg’s patriciate and ran the Tucher trading company.",
+        "aboutDe": "Berthold I. Tucher (1310–1379) ist ab 1340 im Inneren Rat der Reichsstadt Nürnberg belegt und war 1352 Kirchenpfleger von St. Sebald. Im frühen 15. Jahrhundert gründete die Familie die Tuchersche Compagnia mit Niederlassungen unter anderem in Antwerpen, Lyon, Saragossa und Venedig; die Handelsgesellschaft bestand bis 1646. Lorenz II. Tucher ließ zwischen 1533 und 1544 das Tucherschloss in der Hirschelgasse erbauen.",
+        "aboutEn": "Berthold I Tucher (1310–1379) is attested on Nuremberg’s Inner Council from 1340 and in 1352 was churchwarden of St Sebald. In the early fifteenth century the family founded the Tucher Compagnia with branches in Antwerp, Lyon, Zaragoza and Venice among other places; the company lasted until 1646. Between 1533 and 1544 Lorenz II Tucher had the Tucherschloss built on Hirschelgasse.",
         "source": "https://de.wikipedia.org/wiki/Tucher_von_Simmelsdorf",
-        "sourceLabel": "https://de.wikipedia.org/wiki/Tucher_von_Simmelsdorf"
+        "sourceLabel": "de.wikipedia.org/wiki/Tucher_von_Simmelsdorf"
       },
       {
-        "name": "Faber-Castell",
-        "originDe": "Faber-Castell ist die Bleistift-Dynastie mit Sitz in Stein bei Nürnberg.",
-        "originEn": "Faber-Castell is the pencil dynasty based in Stein near Nuremberg.",
-        "aboutDe": "Seit dem 18./19. Jahrhundert macht die Familie Schreibgeräte von Weltrang. Schloss und Werk in Stein sind eng mit der Metropolregion Nürnberg verbunden. Das Haus zählt zu den bekanntesten fränkischen Unternehmerdynastien.",
-        "aboutEn": "Since the 18th/19th centuries the family has made world-class writing instruments. The castle and works in Stein are closely tied to metro Nuremberg. The house ranks among Franconia’s best-known business dynasties.",
-        "source": "https://de.wikipedia.org/wiki/Faber-Castell",
-        "sourceLabel": "https://de.wikipedia.org/wiki/Faber-Castell"
+        "name": "Familie Welser",
+        "originDe": "Jakob I. Welser begründete die Nürnberger Linie der Welser-Handelsgesellschaft.",
+        "originEn": "Jakob I Welser founded the Nuremberg line of the Welser trading company.",
+        "aboutDe": "Jakob I. Welser übernahm 1493 die Nürnberger Faktorei der Augsburger Welser und wurde Begründer der Nürnberger Linie, später Welser von Neunhof. Nach der Auflösung der Welser-Vöhlin-Gesellschaft 1517 gründete er mit seinen Söhnen die Nürnberger Welsersche Handelsgesellschaft; sie handelte unter anderem mit Safran, Gewürzen, Zinn und Kupfer und unterhielt Stützpunkte in Lissabon, Sevilla, Lyon, Antwerpen und Venedig. Zusammen mit den Imhoff und den Tucher zählten die Nürnberger Welser zu den bedeutendsten Safranhändlern der Stadt.",
+        "aboutEn": "Jakob I Welser took over the Nuremberg factor of the Augsburg Welsers in 1493 and founded the Nuremberg line, later Welser von Neunhof. After the Welser-Vöhlin company was dissolved in 1517 he and his sons founded the Nuremberg Welser trading company; it dealt in saffron, spices, tin and copper among other goods and kept posts in Lisbon, Seville, Lyon, Antwerp and Venice. With the Imhoff and Tucher families, the Nuremberg Welsers ranked among the city’s leading saffron merchants.",
+        "source": "https://de.wikipedia.org/wiki/Welser",
+        "sourceLabel": "de.wikipedia.org/wiki/Welser"
       },
       {
         "name": "Familie Diehl",
-        "originDe": "Diehl ist eine Nürnberger Unternehmerfamilie in Metall- und Rüstungstechnik.",
-        "originEn": "Diehl is a Nuremberg entrepreneurial family in metal and defence technology.",
-        "aboutDe": "Die Diehl-Gruppe wuchs in Nürnberg zu einem großen Familienkonzern. Metallverarbeitung und Technologie halten Arbeitsplätze in der Region. Die Familie gehört zu den einflussreichen Industriehäusern der Stadt.",
-        "aboutEn": "The Diehl Group grew in Nuremberg into a large family conglomerate. Metalworking and technology keep jobs in the region. The family ranks among the city’s influential industrial houses.",
+        "originDe": "Heinrich und Margarete Diehl gründeten 1902 in Nürnberg eine Kunstschmiede, aus der die Diehl-Gruppe wurde.",
+        "originEn": "Heinrich and Margarete Diehl founded an art-metalworks in Nuremberg in 1902 that became the Diehl Group.",
+        "aboutDe": "Heinrich Diehl (1878–1938) und Margarete Diehl geb. Schmidt (1880–1953) gründeten am 5. September 1902 in Nürnberg eine Kunstschmiede. 1906 erwarben sie die Kunstgießerei Brand und erweiterten das Programm um Beschläge, Türklinken und Kunstguss. Der Hauptsitz der späteren Diehl Stiftung & Co. KG blieb Nürnberg; die Gruppe ist bis heute im Besitz von Mitgliedern der Familie Diehl.",
+        "aboutEn": "Heinrich Diehl (1878–1938) and Margarete Diehl née Schmidt (1880–1953) founded an art-metalworks in Nuremberg on 5 September 1902. In 1906 they bought the Brand art foundry and expanded into fittings, door handles and art casting. The later Diehl Stiftung & Co. KG kept its headquarters in Nuremberg; the group is still owned by members of the Diehl family.",
         "source": "https://de.wikipedia.org/wiki/Diehl_Stiftung",
-        "sourceLabel": "https://de.wikipedia.org/wiki/Diehl_Stiftung"
+        "sourceLabel": "de.wikipedia.org/wiki/Diehl_Stiftung"
       },
       {
         "name": "Familie Staedtler",
         "originDe": "Staedtler ist die Nürnberger Schreibwaren-Dynastie.",
         "originEn": "Staedtler is the Nuremberg stationery dynasty.",
-        "aboutDe": "Bleistiftindustrie prägte die Stadt. Der Familienname ist weltweit mit Nürnberg verbunden. Er steht neben Faber-Castell und Tucher.",
-        "aboutEn": "Pencil industry shaped the city. The family name is globally tied to Nuremberg. It stands beside Faber-Castell and Tucher.",
+        "aboutDe": "Johann Sebastian Staedtler gründete am 8. Oktober 1835 in Nürnberg die Bleistiftfabrik, die bis 1919 als „J.S. Staedtler Bleistift-Fabrik“ firmierte; er gilt als Erfinder des holzgefassten Farbstifts auf Ölkreidebasis. Das Unternehmen hat seinen Hauptsitz bis heute in Nürnberg und ist einer der größten Hersteller holzgefasster Stifte in Europa.",
+        "aboutEn": "Johann Sebastian Staedtler founded his pencil factory in Nuremberg on 8 October 1835; it traded as “J.S. Staedtler Bleistift-Fabrik” until 1919, and he is regarded as the inventor of the wood-cased coloured pencil based on oil chalk. The company is still headquartered in Nuremberg and is one of Europe’s largest makers of wood-cased pencils.",
         "source": "https://en.wikipedia.org/wiki/Staedtler",
         "sourceLabel": "https://en.wikipedia.org/wiki/Staedtler"
       },
       {
-        "name": "Familie Playmobil / Brandstätter",
-        "originDe": "Brandstätter (Playmobil) ist eine Fränkische Spielwaren-Familie mit Nürnberg/Zirndorf-Raum.",
-        "originEn": "Brandstätter (Playmobil) is a Franconian toy family in the Nuremberg/Zirndorf area.",
-        "aboutDe": "Die Brandstätters bauten Playmobil in Zirndorf bei Nürnberg zu einem der bekanntesten Spielzeugunternehmen Deutschlands aus. Horst Brandstätter prägte die Firma über Jahrzehnte; Produktion und Hauptsitz liegen in der Nürnberger Region. Der Name steht für mittelständisches Industrievermögen mit klarem Nürnberg-Bezug.",
-        "aboutEn": "The Brandstätters built Playmobil in Zirndorf near Nuremberg into one of Germany’s best-known toy companies. Horst Brandstätter shaped the firm for decades; production and headquarters sit in the Nuremberg region. The name stands for Mittelstand industrial wealth with a clear Nuremberg link.",
-        "source": "https://en.wikipedia.org/wiki/Brandst%C3%A4tter_Group",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Brandst%C3%A4tter_Group"
+        "name": "Familie Stromer von Reichenbach",
+        "originDe": "Die Stromer gehörten zum Nürnberger Patriziat und führten eine der großen Handelsgesellschaften der Stadt.",
+        "originEn": "The Stromers belonged to Nuremberg’s patriciate and ran one of the city’s great trading companies.",
+        "aboutDe": "Die Stromer von Reichenbach sind seit 1254 in Nürnberg belegt und seit Beginn der Überlieferung 1318, mit Unterbrechungen bis 1806, im Inneren Rat vertreten. Ulman I. Stromer (1329–1407) unterstützte finanziell die Wahl Ruprechts III. zum römisch-deutschen König; König Ruprecht war auf der Nürnberger Kaiserburg Gast bei ihm. Die Gruber-Podmer-Stromersche Handelsgesellschaft handelte mit Gewürzen, Textilien und Metallen quer durch Europa und betrieb Erz- und Kupferbergbau.",
+        "aboutEn": "The Stromer von Reichenbach are attested in Nuremberg from 1254 and, from the start of the record in 1318 and with interruptions until 1806, sat on the Inner Council. Ulman I Stromer (1329–1407) helped fund the election of Rupert III as King of the Romans; King Rupert was his guest on the Nuremberg imperial castle. The Gruber-Podmer-Stromer trading company dealt in spices, textiles and metals across Europe and ran ore and copper mining.",
+        "source": "https://de.wikipedia.org/wiki/Stromer_von_Reichenbach",
+        "sourceLabel": "de.wikipedia.org/wiki/Stromer_von_Reichenbach"
       }
     ],
     "vocab": [
@@ -1842,48 +1842,48 @@
     "powerful": [
       {
         "name": "Familie Henkel",
-        "originDe": "Henkel ist die Düsseldorfer Industrie-Dynastie hinter dem Waschmittel- und Chemiekonzern.",
-        "originEn": "Henkel is the Düsseldorf industrial dynasty behind the detergent and chemicals group.",
-        "aboutDe": "Fritz Henkel gründete in Düsseldorf ein Unternehmen, das zu einem DAX-Konzern wurde. Die Eigentümerfamilie bleibt über Vorzugsaktien einflussreich. Düsseldorf verdankt der Familie einen großen Teil seines Chemie-Rufs.",
-        "aboutEn": "Fritz Henkel founded a Düsseldorf firm that became a DAX group. The owning family remains influential via preferred shares. Düsseldorf owes much of its chemicals reputation to the family.",
-        "source": "https://de.wikipedia.org/wiki/Henkel_(Familie)",
-        "sourceLabel": "https://de.wikipedia.org/wiki/Henkel_(Familie)"
+        "originDe": "Fritz Henkel verlegte 1878 seine Waschmittelfabrik von Aachen nach Düsseldorf.",
+        "originEn": "Fritz Henkel moved his detergent works from Aachen to Düsseldorf in 1878.",
+        "aboutDe": "Friedrich „Fritz“ Karl Henkel gründete 1876 in Aachen die Waschmittelfabrik Henkel & Cie und stellte zunächst Universalwaschmittel auf Wasserglas-Basis her. 1878 verlegte er die Firma wegen besserer Verkehrsanbindungen und Absatzchancen nach Düsseldorf; noch im selben Jahr brachte Henkel’s Bleich-Soda den ersten Markenerfolg. 1907 kam Persil als „erstes selbsttätiges Waschmittel der Welt“ auf den Markt; Söhne Fritz und Hugo wurden persönlich haftende Gesellschafter.",
+        "aboutEn": "Friedrich “Fritz” Karl Henkel founded the detergent firm Henkel & Cie in Aachen in 1876, first making a silicate-based Universalwaschmittel. In 1878 he moved the firm to Düsseldorf for better transport and sales; that same year Henkel’s Bleich-Soda became its first brand success. In 1907 Persil was launched as “the world’s first self-acting detergent”; sons Fritz and Hugo became personally liable partners.",
+        "source": "https://de.wikipedia.org/wiki/Henkel_(Unternehmerfamilie)",
+        "sourceLabel": "de.wikipedia.org/wiki/Henkel_(Unternehmerfamilie)"
       },
       {
         "name": "Familie Haniel",
-        "originDe": "Haniel ist eine Duisburg-Düsseldorfer Unternehmerdynastie mit starkem Rheinland-Bezug.",
-        "originEn": "Haniel is a Duisburg–Düsseldorf entrepreneurial dynasty with strong Rhineland ties.",
-        "aboutDe": "Franz Haniel & Cie. kontrollierte über Generationen Beteiligungen an Handel und Industrie am Rhein. Die Familie zählt zu den ältesten deutschen Business-Dynastien. Düsseldorf als Rheinmetropole liegt in ihrem Beziehungsraum.",
-        "aboutEn": "Franz Haniel & Cie. controlled stakes in Rhine trade and industry for generations. The family ranks among Germany’s oldest business dynasties. Düsseldorf as a Rhine metropolis sits in their network space.",
-        "source": "https://de.wikipedia.org/wiki/Haniel",
-        "sourceLabel": "https://de.wikipedia.org/wiki/Haniel"
+        "originDe": "Ludwig und Franz Haniel gründeten 1873 mit Heinrich Lueg die Maschinenfabrik Haniel & Lueg in Düsseldorf.",
+        "originEn": "Ludwig and Franz Haniel founded the Haniel & Lueg machine works in Düsseldorf with Heinrich Lueg in 1873.",
+        "aboutDe": "Ludwig Haniel, sein Neffe Franz Haniel junior und Heinrich Lueg gründeten am 1. Januar 1873 in Düsseldorf die Offene Handelsgesellschaft Haniel & Lueg. Am 12. Februar 1874 nahm die Firma mit 225 Beschäftigten auf dem Gelände der früheren Zisterzienserabtei Düsseltal den Betrieb auf; sie baute Maschinen für Bergbau, Hütten und später den Schiffbau und brachte Senk- und Bohrschächte nieder. Ende des 19. Jahrhunderts beschäftigte das Werk rund 1 400 Menschen.",
+        "aboutEn": "Ludwig Haniel, his nephew Franz Haniel junior and Heinrich Lueg founded the partnership Haniel & Lueg in Düsseldorf on 1 January 1873. On 12 February 1874 the firm began work with 225 employees on the site of the former Cistercian abbey of Düsseltal; it built machines for mining, ironworks and later shipbuilding and sank shafts for civil engineering. By the end of the nineteenth century the works employed about 1,400 people.",
+        "source": "https://de.wikipedia.org/wiki/Haniel_%26_Lueg",
+        "sourceLabel": "de.wikipedia.org/wiki/Haniel_&_Lueg"
       },
       {
         "name": "Familie Schoeller",
-        "originDe": "Schoeller ist eine rheinische Unternehmerfamilie in Papier und Industrie.",
-        "originEn": "Schoeller is a Rhenish entrepreneurial family in paper and industry.",
-        "aboutDe": "Schoeller-Werke und verwandte Linien prägten die industrielle Modernisierung rund um Düsseldorf. Familienkapital floss in Fabriken und Infrastruktur. Sie gehören zur dokumentierten Wirtschaftselite des Bergischen/Rheinischen Raums.",
-        "aboutEn": "Schoeller works and related lines shaped industrial modernisation around Düsseldorf. Family capital flowed into factories and infrastructure. They belong to the documented business elite of the Bergisch/Rhenish area.",
-        "source": "https://de.wikipedia.org/wiki/Schoeller_(Unternehmerfamilie)",
-        "sourceLabel": "https://de.wikipedia.org/wiki/Schoeller_(Unternehmerfamilie)"
+        "originDe": "Düsseldorfer Linie der Unternehmerfamilie Schoeller; Philipp Schöller (1771–1842), Oberbürgermeister von Düsseldorf 1828–1833.",
+        "originEn": "Düsseldorf branch of the Schoeller entrepreneurial family; Philipp Schöller (1771–1842), mayor of Düsseldorf 1828–1833.",
+        "aboutDe": "Mitte des 18. Jahrhunderts zog der Apotheker Heinrich Wilhelm Schoeller (1724–1771) von Düren nach Düsseldorf und begründete dort die Düsseldorfer Linie der Familie; ihm und seiner Frau gehörte das Haus Königsallee 15. Sein Sohn Philipp Schöller (1771–1842), ein ehemaliger Kaufmann, war seit 1826 Erster Beigeordneter und von Mai 1828 bis August 1833 Oberbürgermeister von Düsseldorf. In seine Amtszeit fiel die Gründung der Düsseldorfer Handelskammer, deren Vorsitz er führte; außerdem war er Präsident der Central-Armen-Verwaltung und Direktor der städtischen Spar-Kasse und Leih-Anstalt.",
+        "aboutEn": "In the mid-18th century the apothecary Heinrich Wilhelm Schoeller (1724–1771) moved from Düren to Düsseldorf and founded the Düsseldorf branch of the family; he and his wife owned the house at Königsallee 15. His son Philipp Schöller (1771–1842), a former merchant, was first deputy mayor from 1826 and mayor of Düsseldorf from May 1828 to August 1833. The Düsseldorf Chamber of Commerce was founded during his term and he chaired it; he was also president of the central poor-relief administration and director of the municipal savings and loan institution.",
+        "source": "https://de.wikipedia.org/wiki/Philipp_Schöller_(Politiker)",
+        "sourceLabel": "de.wikipedia.org"
       },
       {
         "name": "Familie Trinkaus",
-        "originDe": "Trinkaus ist eine Düsseldorfer Bankiersfamilie.",
-        "originEn": "Trinkaus is a Düsseldorf banking family.",
-        "aboutDe": "Das Bankhaus C. G. Trinkaus machte Düsseldorf zu einem Privatbankenplatz. Die Familie finanzierte rheinische Industrieprojekte. Ihr Name steht für Düsseldorfs Finanzbürgertum.",
-        "aboutEn": "C. G. Trinkaus bank made Düsseldorf a private-banking place. The family financed Rhenish industrial projects. Their name stands for Düsseldorf’s financial bourgeoisie.",
-        "source": "https://de.wikipedia.org/wiki/HSBC_Trinkaus",
-        "sourceLabel": "https://de.wikipedia.org/wiki/HSBC_Trinkaus"
+        "originDe": "Christian Gottfried Trinkaus baute das Düsseldorfer Handelshaus Jaeger zum Bankhaus C. G. Trinkaus aus.",
+        "originEn": "Christian Gottfried Trinkaus turned Düsseldorf’s Jaeger trading house into the bank C. G. Trinkaus.",
+        "aboutDe": "Christian Gottfried Trinkaus (1800–1870) arbeitete ab seinem 17. Lebensjahr im Düsseldorfer Handelshaus seines Onkels Christian Gottfried Jaeger, das 1785 für Farbhölzer, Chemikalien und Kolonialwaren gegründet worden war. Nach Jaegers Tod 1852 erbte Trinkaus das Unternehmen, führte es unter seinem Namen fort und konzentrierte sich ganz auf das Bankgeschäft; die Bank lag zunächst in der Bilker Straße, später am Carlsplatz. 1852 erwarb er das Haus Hofgartenstraße 12 als Geschäfts- und Wohnhaus; sein Sohn gleichen Namens stieg 1864 ein.",
+        "aboutEn": "Christian Gottfried Trinkaus (1800–1870) worked from the age of 17 in the Düsseldorf trading house of his uncle Christian Gottfried Jaeger, founded in 1785 for dyewoods, chemicals and colonial goods. After Jaeger’s death in 1852 Trinkaus inherited the firm, continued it under his own name and concentrated on banking; the bank was first on Bilker Straße and later on Carlsplatz. In 1852 he bought Hofgartenstraße 12 as business and residence; his son of the same name joined in 1864.",
+        "source": "https://de.wikipedia.org/wiki/Christian_Gottfried_Trinkaus_(Bankier,_1800)",
+        "sourceLabel": "de.wikipedia.org/wiki/Christian_Gottfried_Trinkaus_(Bankier,_1800)"
       },
       {
-        "name": "Familie Albrecht (Aldi Nord Bezüge / Rheinland)",
-        "originDe": "Die Albrecht-Brüder begründeten Aldi; rheinische Unternehmensgeschichte berührt Düsseldorf als Oberzentrum.",
-        "originEn": "The Albrecht brothers founded Aldi; Rhineland corporate history touches Düsseldorf as a major centre.",
-        "aboutDe": "Discount-Vermögen gehört zu Deutschlands größten Familienvermögen. Der Bezug zu Düsseldorf ist regional-rheinisch. Der Name ist klar belegt.",
-        "aboutEn": "Discount wealth ranks among Germany’s largest family fortunes. The Düsseldorf link is regional Rhineland. The name is clearly attested.",
-        "source": "https://en.wikipedia.org/wiki/Aldi",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Aldi"
+        "name": "Familie Poensgen",
+        "originDe": "Unternehmerfamilie aus der Eifel, die zwischen 1860 und 1864 mit ihren Eisen-, Stahl- und Röhrenwerken nach Düsseldorf zog.",
+        "originEn": "Entrepreneurial family from the Eifel that moved to Düsseldorf with its iron, steel and tube works between 1860 and 1864.",
+        "aboutDe": "Die Familie Poensgen betrieb seit Mitte des 15. Jahrhunderts im Raum Schleiden in der Eifel als Reidemeister Eisenhütten. Ein Teil der Familie siedelte zwischen 1860 und 1864 mit ihren Eisen-, Stahl- und Röhrenwerken nach Düsseldorf um. Dort trug sie maßgeblich dazu bei, dass sich Düsseldorf zu einem bedeutenden Standort der Montanindustrie entwickelte.",
+        "aboutEn": "From the mid-15th century the Poensgen family ran ironworks as forge masters (Reidemeister) around Schleiden in the Eifel. Part of the family moved to Düsseldorf with its iron, steel and tube works between 1860 and 1864. There it played a major part in Düsseldorf’s rise as an important centre of the iron and steel industry.",
+        "source": "https://de.wikipedia.org/wiki/Poensgen",
+        "sourceLabel": "de.wikipedia.org"
       }
     ],
     "vocab": [
@@ -2035,10 +2035,28 @@
         "name": "Familie Sprengel",
         "originDe": "Sprengel ist eine hannoversche Schokoladen- und Unternehmerfamilie.",
         "originEn": "Sprengel is a Hanover chocolate and entrepreneurial family.",
-        "aboutDe": "Die Sprengel-Werke machten Schokolade zu einem hannoverschen Markenprodukt. Familienvermögen floss in Fabrik und Stadtgesellschaft. Der Name bleibt Teil der lokalen Industriegeschichte.",
-        "aboutEn": "Sprengel works made chocolate a Hanover brand product. Family wealth flowed into the factory and civic life. The name remains part of local industrial history.",
+        "aboutDe": "Carl August Bernhard Sprengel gründete 1851 die Firma B. Sprengel & Co. in Harburg und zog zwei Jahre später nach Hannover, wo das Unternehmen zum Königlichen Hoflieferanten aufstieg. Sprengel stellte in Hannover vor allem Schokolade her, wurde nach dem Zweiten Weltkrieg zum größten Unternehmen der Branche und ging 1979 an Stollwerck über.",
+        "aboutEn": "Carl August Bernhard Sprengel founded B. Sprengel & Co. in Harburg in 1851 and moved to Hanover two years later, where the firm rose to become a royal purveyor. Sprengel produced mainly chocolate in Hanover, became the largest company in its branch after the Second World War, and passed to Stollwerck in 1979.",
         "source": "https://de.wikipedia.org/wiki/Sprengel_(Unternehmen)",
         "sourceLabel": "https://de.wikipedia.org/wiki/Sprengel_(Unternehmen)"
+      },
+      {
+        "name": "Familie Körting",
+        "originDe": "Gebrüder Körting, 1871 von Berthold und Ernst Körting in Hannover gegründeter Apparatebau.",
+        "originEn": "Gebrüder Körting, engineering firm founded in Hanover in 1871 by Berthold and Ernst Körting.",
+        "aboutDe": "Die Brüder Berthold und Ernst Körting gründeten am 1. November 1871 in Hannover die Firma Gebrüder Körting und starteten mit einem patentierten Injektor. Das Familienunternehmen wurde führend bei Dampfstrahlpumpen und stellt bis heute Strahlpumpen, Vakuumanlagen und Brenner in Hannover her.",
+        "aboutEn": "The brothers Berthold and Ernst Körting founded Gebrüder Körting in Hanover on 1 November 1871, starting with a patented injector. The family firm became a leader in steam jet pumps and still makes jet pumps, vacuum systems and burners in Hanover.",
+        "source": "https://de.wikipedia.org/wiki/K%C3%B6rting_Hannover",
+        "sourceLabel": "de.wikipedia.org"
+      },
+      {
+        "name": "Familie Wagner (Pelikan)",
+        "originDe": "Günther Wagner (1842–1930), Chemiker und Unternehmer; kaufte 1871 eine Farbenfabrik in Hannover, aus der Pelikan hervorging.",
+        "originEn": "Günther Wagner (1842–1930), chemist and entrepreneur; in 1871 he bought a paint factory in Hanover that became Pelikan.",
+        "aboutDe": "Günther Wagner (1842–1930) studierte Chemie in Hannover und Göttingen und kaufte 1871 die kleine Farbenfabrik von Carl Hornemann in Hannover, die er unter seinem Namen weiterführte. 1878 ließ er den Pelikan, zugleich sein Familienwappen, als Schutzmarke für seine Farben, Tuschen und Tinten eintragen; 1895 übernahm sein Schwiegersohn Fritz Beindorff die Firma. Wagner gehörte 1878 zu den Gründern der Geographischen Gesellschaft Hannover, und die Güntherstraße im Stadtteil Waldhausen ist nach ihm benannt.",
+        "aboutEn": "Günther Wagner (1842–1930) studied chemistry in Hanover and Göttingen and in 1871 bought Carl Hornemann’s small paint factory in Hanover, which he continued under his own name. In 1878 he registered the pelican, also his family crest, as the trademark for his paints, inks and drawing inks; in 1895 his son-in-law Fritz Beindorff took over the firm. Wagner was among the founders of the Geographical Society of Hanover in 1878, and Güntherstraße in the Waldhausen district is named after him.",
+        "source": "https://de.wikipedia.org/wiki/G%C3%BCnther_Wagner_(Unternehmer)",
+        "sourceLabel": "de.wikipedia.org"
       }
     ],
     "vocab": [
@@ -2689,48 +2707,48 @@
     "powerful": [
       {
         "name": "Gruson",
-        "originDe": "Gruson ist die Magdeburger Industriellenfamilie hinter den Grusonwerken.",
-        "originEn": "Gruson is the Magdeburg industrial family behind the Gruson works.",
-        "aboutDe": "Hermann Gruson baute Maschinen- und Rüstungswerke, die Magdeburg industrialisierten. Das Vermögen machte die Familie zur lokalen Wirtschaftsmacht. Gruson bleibt ein Schlüsselname der Magdeburger Industrie.",
-        "aboutEn": "Hermann Gruson built machine and armaments works that industrialised Magdeburg. The wealth made the family a local economic power. Gruson remains a key name in Magdeburg industry.",
+        "originDe": "Hermann Gruson gründete das Grusonwerk in Buckau bei Magdeburg.",
+        "originEn": "Hermann Gruson founded the Gruson works in Buckau near Magdeburg.",
+        "aboutDe": "Hermann Gruson (1821–1895) wurde in der Magdeburger Zitadelle geboren und arbeitete fünf Jahre in der Maschinenfabrik von August Borsig in Berlin. 1854 wurde er technischer Direktor der Vereinigten Hamburg-Magdeburger Dampfschiffahrtsgesellschaft und gründete am 1. Juni 1855 in Buckau bei Magdeburg die Maschinen-Fabrik und Schiffsbauwerkstatt H. Gruson mit einer Eisengießerei; Buckau war damals eine eigene Stadt (Stadtrechte 1859) und wurde am 1. April 1887 nach Magdeburg eingemeindet. Er verbesserte die Festigkeit von Gusseisen so, dass Hartguss-Produkte des Grusonwerks zu einem Markenprodukt wurden.",
+        "aboutEn": "Hermann Gruson (1821–1895) was born in the Magdeburg citadel and worked for five years at August Borsig’s machine works in Berlin. In 1854 he became technical director of the Vereinigte Hamburg-Magdeburger Dampfschiffahrtsgesellschaft, and on 1 June 1855 he founded the Maschinen-Fabrik und Schiffsbauwerkstatt H. Gruson, with an iron foundry, in Buckau near Magdeburg; Buckau was then a separate town (town rights 1859) and was incorporated into Magdeburg on 1 April 1887. He improved the strength of cast iron so that the Gruson works’ chilled-cast products became a branded product.",
         "source": "https://de.wikipedia.org/wiki/Hermann_Gruson",
-        "sourceLabel": "https://de.wikipedia.org/wiki/Hermann_Gruson"
+        "sourceLabel": "de.wikipedia.org/wiki/Hermann_Gruson"
       },
       {
         "name": "Guericke",
-        "originDe": "Guericke ist der Familienname Otto von Guerickes, Bürgermeister und Wissenschaftler Magdeburgs.",
-        "originEn": "Guericke is the family name of Otto von Guericke, mayor and scientist of Magdeburg.",
-        "aboutDe": "Als Bürgermeister verkörperte er die Autonomie der Hansestadt. Experimente und Amt sicherten Nachruhm. Der Name ist klar persönlich, nicht „Ratselite“ als Gruppe.",
-        "aboutEn": "As mayor he embodied the Hanseatic city’s autonomy. Experiments and office secured lasting fame. The name is clearly personal, not a “council elite” group.",
+        "originDe": "Otto von Guericke (1602–1686), Ratsherr und Bürgermeister von Magdeburg, Begründer der Vakuumtechnik.",
+        "originEn": "Otto von Guericke (1602–1686), councillor and mayor of Magdeburg, founder of vacuum technology.",
+        "aboutDe": "Otto von Guericke (1602–1686) war der Sohn des Ratskämmerers und späteren Schultheißen Hans Gericke und wurde 1626 selbst in den Rat seiner Heimatstadt Magdeburg gewählt, wo er als Bauherr und im Verteidigungsfall als Schutzherr wirkte. 1646 wurde er nach diplomatischen Erfolgen, darunter die Teilnahme an den Verhandlungen zum Westfälischen Frieden, zu einem der vier Bürgermeister der Stadt gewählt. Berühmt wurde er durch seine Versuche zum Luftdruck; 1654 führte er auf dem Reichstag in Regensburg vor Kaiser Ferdinand III. Experimente vor, und 1657 ließ er zwei große Halbkugeln aus Kupfer fertigen, die als Magdeburger Halbkugeln bekannt wurden.",
+        "aboutEn": "Otto von Guericke (1602–1686) was the son of Hans Gericke, chamberlain and later Schultheiß of the Magdeburg council, and in 1626 was himself elected to the council of his home city, where he acted as building master and, in case of attack, as defence master. In 1646, after diplomatic successes including taking part in the negotiations for the Peace of Westphalia, he was elected one of the city’s four mayors. He became famous for his experiments on air pressure; in 1654 he demonstrated them before Emperor Ferdinand III at the Imperial Diet in Regensburg, and in 1657 he had two large copper hemispheres made, known as the Magdeburg hemispheres.",
         "source": "https://de.wikipedia.org/wiki/Otto_von_Guericke",
-        "sourceLabel": "https://de.wikipedia.org/wiki/Otto_von_Guericke"
+        "sourceLabel": "de.wikipedia.org"
       },
       {
-        "name": "Schwartz",
-        "originDe": "Schwartz war eine Magdeburger Kaufmannsfamilie.",
-        "originEn": "Schwartz was a Magdeburg merchant family.",
-        "aboutDe": "Die Schwartz gehören zu Magdeburgs dokumentierten Kaufmanns-/Unternehmerfamilien. Handels- und Stadtpatronage trugen den Status in der Elbestadt.",
-        "aboutEn": "The Schwartz rank among Magdeburg’s documented merchant/entrepreneurial families. Trade and civic patronage sustained their standing in the Elbe city.",
-        "source": "https://en.wikipedia.org/wiki/Magdeburg",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Magdeburg"
-      },
-      {
-        "name": "Denecke",
-        "originDe": "Denecke war eine Magdeburger Unternehmerfamilie.",
-        "originEn": "Denecke was a Magdeburg entrepreneurial family.",
-        "aboutDe": "Industrie der Börde-Stadt band Familienunternehmen an Magdeburg. Fabrik- und Handelsvermögen prägten Stadtteile. Der Name erscheint in der lokalen Wirtschaftsgeschichte.",
-        "aboutEn": "Industry of the Börde city tied family firms to Magdeburg. Factory and trade wealth shaped districts. The name appears in local economic history.",
-        "source": "https://en.wikipedia.org/wiki/Magdeburg",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Magdeburg"
-      },
-      {
-        "name": "Wolff",
-        "originDe": "Wolff ist mit dem Maschinenbau in Magdeburg-Buckau verbunden.",
-        "originEn": "Wolff is tied to machine building in Magdeburg-Buckau.",
-        "aboutDe": "Die Maschinenfabrik R. Wolf in Magdeburg-Buckau wurde zu einem führenden Dampfmaschinen- und Industrieunternehmen. Industrievermögen prägte Buckau und Magdeburg. Der Name Wolff steht für die Maschinenbau-Tradition der Stadt.",
-        "aboutEn": "The R. Wolf machine works in Magdeburg-Buckau became a leading steam-engine and industrial firm. Industrial wealth shaped Buckau and Magdeburg. The Wolff name stands for the city’s machine-building tradition.",
+        "name": "Wolf",
+        "originDe": "Rudolf Ernst Wolf baute in Magdeburg-Buckau Dampfmaschinen und Lokomobilen.",
+        "originEn": "Rudolf Ernst Wolf built steam engines and portable engines in Magdeburg-Buckau.",
+        "aboutDe": "Rudolf Ernst Wolf eröffnete 1862 in Buckau eine Maschinenfabrik, die vor allem Dampfmaschinen und Lokomobilen baute; 1928 fusionierte sie zur Maschinenfabrik Buckau R. Wolf. Buckau war damals eine eigene Stadt und wurde am 1. April 1887 nach Magdeburg eingemeindet. Neben der Armaturenfabrik Polte gehörte das Werk zu den führenden Munitionsfabriken der Stadt.",
+        "aboutEn": "Rudolf Ernst Wolf opened a machine works in Buckau in 1862, building mainly steam engines and portable engines; in 1928 it merged to form Maschinenfabrik Buckau R. Wolf. Buckau was then a separate town and was incorporated into Magdeburg on 1 April 1887. Alongside the Polte fittings factory, the works was one of the city’s leading munitions plants.",
         "source": "https://de.wikipedia.org/wiki/Maschinenfabrik_R._Wolf",
-        "sourceLabel": "https://de.wikipedia.org/wiki/Maschinenfabrik_R._Wolf"
+        "sourceLabel": "de.wikipedia.org/wiki/Maschinenfabrik_R._Wolf"
+      },
+      {
+        "name": "Hennige",
+        "originDe": "Zuckerfabrikantenfamilie Hennige in Magdeburg; Jacob Hennige gründete 1826 ein Landesprodukten-Geschäft.",
+        "originEn": "Hennige sugar-manufacturer family of Magdeburg; Jacob Hennige founded a produce business in 1826.",
+        "aboutDe": "Jacob Hennige gründete 1826 in Magdeburg ein Landesprodukten-Geschäft, errichtete 1829 in der Neustadt eine Zuckerraffinerie und 1838 eine Rübenzuckerfabrik und war Vorsitzender des Vereins der Deutschen Zuckerindustrie. Sein Sohn Moritz Paul Hennige (1839–1903) leitete das Unternehmen, übernahm 1889 die Raffinerie Baumann & Maquet in Buckau und schenkte der Stadt Magdeburg 1898 Luther-Handschriften und Gemälde von Cranach.",
+        "aboutEn": "Jacob Hennige founded a produce business in Magdeburg in 1826, set up a sugar refinery in the Neustadt in 1829 and a beet-sugar factory in 1838, and chaired the Association of the German Sugar Industry. His son Moritz Paul Hennige (1839–1903) ran the firm, took over the Baumann & Maquet refinery in Buckau in 1889, and in 1898 gave the city of Magdeburg Luther manuscripts and paintings by Cranach.",
+        "source": "https://de.wikipedia.org/wiki/Zuckerfabrik_Jacob_Hennige_%26_Comp.",
+        "sourceLabel": "de.wikipedia.org"
+      },
+      {
+        "name": "Schäffer",
+        "originDe": "Bernhard Schäffer gründete mit Budenberg die Manometerfirma in Magdeburg.",
+        "originEn": "Bernhard Schäffer founded the pressure-gauge firm with Budenberg in Magdeburg.",
+        "aboutDe": "Bernhard Schäffer (1823–1877) kam 1843 nach Magdeburg und entwickelte das Plattenfeder-Manometer, auf das er 1849 ein preußisches Patent erhielt. 1850 gründete er mit seinem Schwager Christian Friedrich Budenberg die Firma Schäffer & Co., aus der Schäffer & Budenberg hervorging; 1859 zog das Unternehmen mit damals 120 Beschäftigten in eine neue Fabrik in Buckau. Buckau war damals eine eigene Stadt und wurde am 1. April 1887 nach Magdeburg eingemeindet.",
+        "aboutEn": "Bernhard Schäffer (1823–1877) came to Magdeburg in 1843 and developed the diaphragm pressure gauge, for which he received a Prussian patent in 1849. In 1850 he founded Schäffer & Co. with his brother-in-law Christian Friedrich Budenberg, which became Schäffer & Budenberg; in 1859 the firm, then employing 120 people, moved into a new factory in Buckau. Buckau was then a separate town and was incorporated into Magdeburg on 1 April 1887.",
+        "source": "https://de.wikipedia.org/wiki/Bernhard_Sch%C3%A4ffer",
+        "sourceLabel": "de.wikipedia.org/wiki/Bernhard_Schäffer"
       }
     ],
     "vocab": [
@@ -2888,13 +2906,22 @@
         "sourceLabel": "Wikipedia (de) — August Sartori (Reeder)"
       },
       {
-        "name": "Familie Seebeck",
-        "originDe": "Seebeck war eine Werftfamilie im Raum Kiel/Bremerhaven mit Ostsee-Schiffbau.",
-        "originEn": "Seebeck was a shipyard family in the Kiel/Bremerhaven area with Baltic shipbuilding.",
-        "aboutDe": "Die Seebecks prägten Kiels Werft- und Schiffbauindustrie (Seebeck-Werft-Tradition im norddeutschen Raum). Industrievermögen trug den Status in der Hafenstadt.",
-        "aboutEn": "The Seebecks shaped Kiel’s shipyard and shipbuilding industry (Seebeck yard tradition in northern Germany). Industrial wealth sustained their standing in the port city.",
-        "source": "https://en.wikipedia.org/wiki/Kiel",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Kiel"
+        "name": "Familie Ahlmann",
+        "originDe": "Kieler Bankiersfamilie; Wilhelm Ahlmann gründete 1852 eine Privatbank in Kiel.",
+        "originEn": "Kiel banking family; Wilhelm Ahlmann founded a private bank in Kiel in 1852.",
+        "aboutDe": "Wilhelm Ahlmann gründete 1852 in Kiel eine Privatbank, das Bankhaus Wilh. Ahlmann. Sein Sohn Ludwig Ahlmann (1859–1942) trat 1889 als Teilhaber ein, war Mitglied der Handelskammer Kiel und Vorsitzender der Kieler Börse und stand von 1900 bis 1919 als Vorsteher dem Kieler Stadtverordnetenkollegium vor.",
+        "aboutEn": "Wilhelm Ahlmann founded a private bank, the banking house Wilh. Ahlmann, in Kiel in 1852. His son Ludwig Ahlmann (1859–1942) joined as a partner in 1889, was a member of the Kiel chamber of commerce and chairman of the Kiel stock exchange, and chaired the Kiel city council from 1900 to 1919.",
+        "source": "https://de.wikipedia.org/wiki/Ludwig_Ahlmann",
+        "sourceLabel": "de.wikipedia.org"
+      },
+      {
+        "name": "Anschütz",
+        "originDe": "Hermann Anschütz-Kaempfe gründete 1905 Anschütz & Co. in Kiel.",
+        "originEn": "Hermann Anschütz-Kaempfe founded Anschütz & Co. in Kiel in 1905.",
+        "aboutDe": "Hermann Anschütz-Kaempfe entwickelte 1904 den ersten bordbrauchbaren Kreiselkompass und gründete am 23. September 1905 in Kiel das Unternehmen Anschütz & Co., um ihn in Serie zu fertigen. 1909 errichtete er ein Entwicklungsgebäude und ein Werk an der Schwentinemündung in Neumühlen-Dietrichsdorf; der erste Kartenplotter und der erste Autopilot für Schiffe entstanden ebenfalls bei Anschütz in Kiel.",
+        "aboutEn": "Hermann Anschütz-Kaempfe developed the first gyrocompass usable on board ship in 1904 and founded Anschütz & Co. in Kiel on 23 September 1905 to produce it in series. In 1909 he built a development building and works at the mouth of the Schwentine in Neumühlen-Dietrichsdorf; the first chart plotter and the first autopilot for ships also originated at Anschütz in Kiel.",
+        "source": "https://de.wikipedia.org/wiki/Ansch%C3%BCtz_GmbH",
+        "sourceLabel": "de.wikipedia.org"
       }
     ],
     "vocab": [
