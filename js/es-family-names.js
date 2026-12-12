@@ -145,6 +145,15 @@
         "aboutEn": "Noble power and Atlantic interests overlapped in Andalusia. Seville was a trade and office stage. The name complements Medinaceli, Alba and Ybarra.",
         "source": "https://en.wikipedia.org/wiki/Duke_of_Medina_Sidonia",
         "sourceLabel": "https://en.wikipedia.org/wiki/Duke_of_Medina_Sidonia"
+      },
+      {
+        "name": "Luca de Tena",
+        "originDe": "Luca de Tena ist eine sevillanische Verlegerfamilie.",
+        "originEn": "Luca de Tena is a Sevillian publishing family.",
+        "aboutDe": "Pressevermögen schuf öffentliche Macht. Der Name ist mit ABC und Sevilla verbunden. Sevilla ist Heimat und Wirkungsort.",
+        "aboutEn": "Press wealth created public power. The name is tied to ABC and Seville. Seville is home and stage.",
+        "source": "https://en.wikipedia.org/wiki/Torcuato_Luca_de_Tena_y_%C3%81lvarez-Ossorio",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Torcuato_Luca_de_Tena_y_%C3%81lvarez-Ossorio"
       }
     ],
     "vocab": [
@@ -164,9 +173,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "zaragoza": {
     "leadDe": "Für Zaragoza zeigt dieser Abschnitt die INE-landesweite Häufigkeit der ersten Nachnamen (Einwohner 2025) — keinen Stadtzensus — sowie einflussreiche Häuser mit dokumentiertem Stadt- oder Regionalbezug.",
@@ -1176,6 +1183,15 @@
         "aboutEn": "The Toledo archbishopric meant huge resources. The name is tied to the city. Influence was church-political.",
         "source": "https://en.wikipedia.org/wiki/Toledo,_Spain",
         "sourceLabel": "https://en.wikipedia.org/wiki/Toledo,_Spain"
+      },
+      {
+        "name": "Álvarez de Toledo",
+        "originDe": "Álvarez de Toledo ist das große kastilische Adelsgeschlecht mit Toledo-Bezug (Herzöge von Alba).",
+        "originEn": "Álvarez de Toledo is the great Castilian noble house with Toledo ties (Dukes of Alba).",
+        "aboutDe": "Grandeza und Landmacht speisten enormen Einfluss. Toledo war Namens- und Herrschaftsbezug. Der Name ist zentral für die Stadt.",
+        "aboutEn": "Grandeeship and landed power fed huge influence. Toledo was a name and lordship link. The name is central to the city.",
+        "source": "https://en.wikipedia.org/wiki/%C3%81lvarez_de_Toledo",
+        "sourceLabel": "https://en.wikipedia.org/wiki/%C3%81lvarez_de_Toledo"
       }
     ],
     "vocab": [
@@ -1195,9 +1211,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "valladolid": {
     "leadDe": "Für Valladolid zeigt dieser Abschnitt die INE-landesweite Häufigkeit der ersten Nachnamen (Einwohner 2025) — keinen Stadtzensus — sowie einflussreiche Häuser mit dokumentiertem Stadt- oder Regionalbezug.",
@@ -1852,6 +1866,24 @@
         "aboutEn": "Noble wealth and church patronage overlapped in the pilgrimage city. Named houses are documented in regional history. They complement Fonseca and Andrade.",
         "source": "https://en.wikipedia.org/wiki/Santiago_de_Compostela",
         "sourceLabel": "https://en.wikipedia.org/wiki/Santiago_de_Compostela"
+      },
+      {
+        "name": "Gelmírez",
+        "originDe": "Diego Gelmírez baute Compostelas Macht als Erzbischof aus.",
+        "originEn": "Diego Gelmírez built Compostela’s power as archbishop.",
+        "aboutDe": "Pilgerökonomie und Kirchenbau hingen an seinem Wirken. Er formte die frühe Stadtelite. Der Name ist in Compostela zentral.",
+        "aboutEn": "Pilgrim economy and church building hung on his work. He shaped the early city elite. The name is central in Compostela.",
+        "source": "https://en.wikipedia.org/wiki/Diego_Gelm%C3%ADrez",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Diego_Gelm%C3%ADrez"
+      },
+      {
+        "name": "Fraga",
+        "originDe": "Die Fraga-Familie prägte galicische Politik; Santiago ist politisches Zentrum.",
+        "originEn": "The Fraga family shaped Galician politics; Santiago is the political centre.",
+        "aboutDe": "Manuel Fraga war die bekannteste Figur. Autonomieinstitutionen banden Macht an die Hauptstadt. Santiago ist klarer Bezug.",
+        "aboutEn": "Manuel Fraga was the best-known figure. Autonomy institutions tied power to the capital. Santiago is a clear link.",
+        "source": "https://en.wikipedia.org/wiki/Manuel_Fraga",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Manuel_Fraga"
       }
     ],
     "vocab": [
@@ -1871,9 +1903,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "madrid": {
     "leadDe": "Für Madrid zeigt dieser Abschnitt die INE-landesweite Häufigkeit der ersten Nachnamen (Einwohner 2025) — keinen Stadtzensus — sowie einflussreiche Häuser mit dokumentiertem Stadt- oder Regionalbezug.",
@@ -2537,6 +2567,15 @@
         "aboutEn": "The palace shows bourgeois-entrepreneurial wealth that became a political stage. The Ajuria name is fixed to the building. Vitoria remains the place.",
         "source": "https://en.wikipedia.org/wiki/Ajuria_Enea",
         "sourceLabel": "https://en.wikipedia.org/wiki/Ajuria_Enea"
+      },
+      {
+        "name": "Ortiz de Zárate",
+        "originDe": "Ortiz de Zárate ist dokumentierte Familie aus Álava/Vitoria.",
+        "originEn": "Ortiz de Zárate is a documented family from Álava/Vitoria.",
+        "aboutDe": "Lokale Biographien nennen den Namen in Adel und Beamtenwesen. Einfluss band sich an die Provinzhauptstadt. Land und Ämter trugen Status.",
+        "aboutEn": "Local biographies name the family in nobility and office. Influence tied to the provincial capital. Land and offices carried status.",
+        "source": "https://es.wikipedia.org/wiki/Ram%C3%B3n_Ortiz_de_Z%C3%A1rate",
+        "sourceLabel": "https://es.wikipedia.org/wiki/Ram%C3%B3n_Ortiz_de_Z%C3%A1rate"
       }
     ],
     "vocab": [
@@ -2556,9 +2595,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "logrono": {
     "leadDe": "Für Logrono zeigt dieser Abschnitt die INE-landesweite Häufigkeit der ersten Nachnamen (Einwohner 2025) — keinen Stadtzensus — sowie einflussreiche Häuser mit dokumentiertem Stadt- oder Regionalbezug.",
@@ -2688,10 +2725,10 @@
       },
       {
         "name": "Marqués de Riscal",
-        "originDe": "Marqués de Riscal steht für eine Rioja Weindynastie mit Provinzbezug zu Logroño.",
-        "originEn": "Marqués de Riscal stands for a Rioja wine dynasty with provincial ties to Logroño.",
-        "aboutDe": "Exportwein schuf großes Vermögen. Die Provinzhauptstadt bleibt Bezugspunkt. Der Name ist international bekannt.",
-        "aboutEn": "Export wine created great wealth. The provincial capital remains the reference point. The name is internationally known.",
+        "originDe": "Marqués de Riscal steht für eine Rioja-Weindynastie im Raum Logroño.",
+        "originEn": "Marqués de Riscal stands for a Rioja wine dynasty in the Logroño area.",
+        "aboutDe": "Exportwein schuf großes Vermögen. Bodegas und Marken prägen die Provinz. Logroño als Hauptstadt von La Rioja ist der urbane Bezug.",
+        "aboutEn": "Export wine created great wealth. Bodegas and brands shape the province. Logroño as capital of La Rioja is the urban link.",
         "source": "https://en.wikipedia.org/wiki/Logro%C3%B1o",
         "sourceLabel": "https://en.wikipedia.org/wiki/Logro%C3%B1o"
       },

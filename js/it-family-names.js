@@ -2370,8 +2370,8 @@
         "name": "Challant",
         "originDe": "Challant war das große Adelsgeschlecht des Aostatals.",
         "originEn": "Challant was the great noble house of the Aosta Valley.",
-        "aboutDe": "Burgen und Herrschaften speisten Macht. Aosta war Bezugspunkt. Der Name ist zentral für die Region.",
-        "aboutEn": "Castles and lordships fed power. Aosta was the reference point. The name is central to the region.",
+        "aboutDe": "Burgen und Herrschaften speisten Macht. Aosta war Hauptort des Tals. Der Name ist zentral für die Region.",
+        "aboutEn": "Castles and lordships fed power. Aosta was the chief town of the valley. The name is central to the region.",
         "source": "https://en.wikipedia.org/wiki/House_of_Challant",
         "sourceLabel": "https://en.wikipedia.org/wiki/House_of_Challant"
       },
@@ -3257,6 +3257,15 @@
         "aboutEn": "City elite of the regional capital named such houses. Potenza remains the link. Status was local.",
         "source": "https://en.wikipedia.org/wiki/Potenza",
         "sourceLabel": "https://en.wikipedia.org/wiki/Potenza"
+      },
+      {
+        "name": "Persiano",
+        "originDe": "Persiano erscheint in der Potenza Stadtgeschichte.",
+        "originEn": "Persiano appears in Potenza city history.",
+        "aboutDe": "Bürgerliches Vermögen band den Namen an die Regionalhauptstadt. Potenza war Wirkungsort. Der Name ist lokal belegt.",
+        "aboutEn": "Burgher wealth tied the name to the regional capital. Potenza was the stage. The name is attested locally.",
+        "source": "https://en.wikipedia.org/wiki/Potenza",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Potenza"
       }
     ],
     "vocab": [
@@ -3276,9 +3285,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "catanzaro": {
     "leadDe": "Für Catanzaro liegt die landesweite Cognomix-Häufigkeitsliste vor (klar als Nicht-Stadtzensus gekennzeichnet), ergänzt um dokumentierte einflussreiche Familien der Stadt/Region.",

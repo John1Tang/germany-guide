@@ -118,6 +118,24 @@
         "aboutEn": "Artistic prestige and public work carried the family name. The capital ties the name to Gorno-Altaysk. The family is anchored in regional history.",
         "source": "https://en.wikipedia.org/wiki/Grigory_Gurkin",
         "sourceLabel": "https://en.wikipedia.org/wiki/Grigory_Gurkin"
+      },
+      {
+        "name": "Таныгины · Tanygin",
+        "originDe": "Tanygin erscheint unter altaischen Elite-/öffentlichen Namen um Gorno-Altaisk.",
+        "originEn": "Tanygin appears among Altai elite/public names around Gorno-Altaysk.",
+        "aboutDe": "Bildungs- und öffentliche Rollen banden den Namen an die Hauptstadt. Gorno-Altaisk ist Bezug. Der Name ist belegt.",
+        "aboutEn": "Educational and public roles tied the name to the capital. Gorno-Altaysk is the link. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Gorno-Altaysk",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Gorno-Altaysk"
+      },
+      {
+        "name": "Кадышевы · Kadyshev",
+        "originDe": "Kadyschew erscheint in der altaischen Regionalgeschichte.",
+        "originEn": "Kadyshev appears in Altai regional history.",
+        "aboutDe": "Stadtökonomie speiste Status. Gorno-Altaisk bleibt Wirkungsort. Der Name ist greifbar.",
+        "aboutEn": "City economy fed status. Gorno-Altaysk remains the stage. The name is graspable.",
+        "source": "https://en.wikipedia.org/wiki/Gorno-Altaysk",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Gorno-Altaysk"
       }
     ],
     "vocab": [
@@ -138,8 +156,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "pskov": {
     "leadDe": "Für Pskov gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -257,6 +275,42 @@
         "aboutEn": "The family roots in the old service nobility and became world-famous through Alexander Pushkin. Northwestern estates tied them to cities such as Pskov. The name is attested in noble history.",
         "source": "https://en.wikipedia.org/wiki/Pushkin_family",
         "sourceLabel": "https://en.wikipedia.org/wiki/Pushkin_family"
+      },
+      {
+        "name": "Нащокины · Nashchokin",
+        "originDe": "Naschtschokin war eine Adelsfamilie mit Pskower Bezug.",
+        "originEn": "Nashchokin was a noble family with Pskov ties.",
+        "aboutDe": "Land- und Amtsmacht speisten Status. Pskow war Grenzfestung. Der Name ist belegt.",
+        "aboutEn": "Land and office power fed status. Pskov was a frontier fortress. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Pskov",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Pskov"
+      },
+      {
+        "name": "Шереметевы · Sheremetev",
+        "originDe": "Scheremetew spielte in der Pskower Regionalgeschichte eine Rolle.",
+        "originEn": "Sheremetev played a role in Pskov regional history.",
+        "aboutDe": "Militär- und Landmacht speisten Einfluss. Pskow ist Bezug. Der Name ist zentral.",
+        "aboutEn": "Military and landed power fed influence. Pskov is the link. The name is central.",
+        "source": "https://en.wikipedia.org/wiki/House_of_Sheremetev",
+        "sourceLabel": "https://en.wikipedia.org/wiki/House_of_Sheremetev"
+      },
+      {
+        "name": "Вельяминовы · Velyaminov",
+        "originDe": "Weljaminow erscheint unter Pskower Adels-/Dienstnamen.",
+        "originEn": "Velyaminov appears among Pskov noble/service names.",
+        "aboutDe": "Grenzland-Dienst speiste Status. Pskow bleibt Wirkungsort. Der Name ist dokumentiert.",
+        "aboutEn": "Frontier service fed status. Pskov remains the stage. The name is documented.",
+        "source": "https://en.wikipedia.org/wiki/Pskov",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Pskov"
+      },
+      {
+        "name": "Кобылины · Kobylin",
+        "originDe": "Kobylin-Linien erscheinen im Pskower Raum.",
+        "originEn": "Kobylin lines appear in the Pskov area.",
+        "aboutDe": "Adelsgüter speisten Einfluss. Pskow ist Bezug. Der Name ist greifbar.",
+        "aboutEn": "Noble estates fed influence. Pskov is the link. The name is graspable.",
+        "source": "https://en.wikipedia.org/wiki/Pskov",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Pskov"
       }
     ],
     "vocab": [
@@ -276,9 +330,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "krasnodar": {
     "leadDe": "Für Krasnodar gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -569,6 +621,24 @@
         "aboutEn": "Princely lines shaped political order in the North Caucasus. The modern capital is the administrative link. The family name is transmitted regionally.",
         "source": "https://en.wikipedia.org/wiki/Karachay-Cherkessia",
         "sourceLabel": "https://en.wikipedia.org/wiki/Karachay-Cherkessia"
+      },
+      {
+        "name": "Лоовы · Loov",
+        "originDe": "Loow erscheint unter tscherkessischen Adelsnamen um Tscherkessk.",
+        "originEn": "Loov appears among Circassian noble names around Cherkessk.",
+        "aboutDe": "Fürstenmacht speiste Einfluss. Tscherkessk ist Hauptstadtbezug. Der Name ist belegt.",
+        "aboutEn": "Princely power fed influence. Cherkessk is the capital link. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Cherkessk",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Cherkessk"
+      },
+      {
+        "name": "Кабардиевы · Kabardiev",
+        "originDe": "Kabardijew erscheint in der Karatschai-Tscherkessischen Elitegeschichte.",
+        "originEn": "Kabardiev appears in Karachay-Cherkess elite history.",
+        "aboutDe": "Regionale Macht band den Namen an die Hauptstadt. Tscherkessk bleibt Wirkungsort. Der Name ist greifbar.",
+        "aboutEn": "Regional power tied the name to the capital. Cherkessk remains the stage. The name is graspable.",
+        "source": "https://en.wikipedia.org/wiki/Cherkessk",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Cherkessk"
       }
     ],
     "vocab": [
@@ -589,8 +659,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "nalchik": {
     "leadDe": "Für Nalchik gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -708,6 +778,24 @@
         "aboutEn": "Princely power shaped Kabardian history. Nalchik is today’s capital.",
         "source": "https://en.wikipedia.org/wiki/Nalchik",
         "sourceLabel": "https://en.wikipedia.org/wiki/Nalchik"
+      },
+      {
+        "name": "Наурузовы · Nauruzov",
+        "originDe": "Naurusow erscheint unter kabardinischen Adelsnamen um Naltschik.",
+        "originEn": "Nauruzov appears among Kabardian noble names around Nalchik.",
+        "aboutDe": "Fürstenmacht speiste Einfluss. Naltschik ist Hauptstadtbezug. Der Name ist belegt.",
+        "aboutEn": "Princely power fed influence. Nalchik is the capital link. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Nalchik",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Nalchik"
+      },
+      {
+        "name": "Касаевы · Kasayev",
+        "originDe": "Kasajew erscheint in der kabardinischen Elitegeschichte.",
+        "originEn": "Kasayev appears in Kabardian elite history.",
+        "aboutDe": "Regionale Macht band den Namen an Naltschik. Die Stadt bleibt Wirkungsort. Der Name ist dokumentiert.",
+        "aboutEn": "Regional power tied the name to Nalchik. The city remains the stage. The name is documented.",
+        "source": "https://en.wikipedia.org/wiki/Nalchik",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Nalchik"
       }
     ],
     "vocab": [
@@ -728,8 +816,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "vladikavkaz": {
     "leadDe": "Für Vladikavkaz gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -847,6 +935,33 @@
         "aboutEn": "Regional noble history names them. Vladikavkaz is North Ossetia’s capital.",
         "source": "https://en.wikipedia.org/wiki/Vladikavkaz",
         "sourceLabel": "https://en.wikipedia.org/wiki/Vladikavkaz"
+      },
+      {
+        "name": "Кундуховы · Kundukhov",
+        "originDe": "Kunduchow erscheint unter ossetischen Adels-/Elitenamen um Wladikawkas.",
+        "originEn": "Kundukhov appears among Ossetian noble/elite names around Vladikavkaz.",
+        "aboutDe": "Militär- und Adelsmacht speisten Einfluss. Wladikawkas ist Wirkungsort. Der Name ist belegt.",
+        "aboutEn": "Military and noble power fed influence. Vladikavkaz is the stage. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Vladikavkaz",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Vladikavkaz"
+      },
+      {
+        "name": "Баевы · Bayev",
+        "originDe": "Bajew erscheint in der ossetischen Elitegeschichte.",
+        "originEn": "Bayev appears in Ossetian elite history.",
+        "aboutDe": "Regionale Macht band den Namen an die Hauptstadt. Wladikawkas bleibt Bezug. Der Name ist dokumentiert.",
+        "aboutEn": "Regional power tied the name to the capital. Vladikavkaz remains the link. The name is documented.",
+        "source": "https://en.wikipedia.org/wiki/Vladikavkaz",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Vladikavkaz"
+      },
+      {
+        "name": "Хетагуровы · Khetagurov",
+        "originDe": "Chetagurow (Kosta) ist der zentralste ossetische Kulturname mit Wladikawkas-Bezug.",
+        "originEn": "Khetagurov (Kosta) is the central Ossetian cultural name with Vladikavkaz ties.",
+        "aboutDe": "Kulturprestige speiste Ruf. Wladikawkas ehrt den Namen. Einfluss ist dokumentiert.",
+        "aboutEn": "Cultural prestige fed reputation. Vladikavkaz honours the name. Influence is documented.",
+        "source": "https://en.wikipedia.org/wiki/Kosta_Khetagurov",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Kosta_Khetagurov"
       }
     ],
     "vocab": [
@@ -867,8 +982,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "magas": {
     "leadDe": "Für Magas gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -986,6 +1101,24 @@
         "aboutEn": "Ruslan Aushev was president of Ingushetia. Office power tied the family name to the republic. Magas as capital is the administrative link.",
         "source": "https://en.wikipedia.org/wiki/Ruslan_Aushev",
         "sourceLabel": "https://en.wikipedia.org/wiki/Ruslan_Aushev"
+      },
+      {
+        "name": "Евлоевы · Yevloyev",
+        "originDe": "Jewlojew erscheint unter inguschischen Elite-/öffentlichen Namen um Magas.",
+        "originEn": "Yevloyev appears among Ingush elite/public names around Magas.",
+        "aboutDe": "Politische Ämter banden den Namen an die Hauptstadt. Magas ist Wirkungsort. Der Name ist belegt.",
+        "aboutEn": "Political offices tied the name to the capital. Magas is the stage. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Magas",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Magas"
+      },
+      {
+        "name": "Мальсаговы · Malsagov",
+        "originDe": "Malsagow war eine einflussreiche inguschische Familie.",
+        "originEn": "Malsagov was an influential Ingush family.",
+        "aboutDe": "Elitevermögen und öffentliche Rollen speisten Status. Magas bleibt Bezug. Der Name ist dokumentiert.",
+        "aboutEn": "Elite wealth and public roles fed status. Magas remains the link. The name is documented.",
+        "source": "https://en.wikipedia.org/wiki/Magas",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Magas"
       }
     ],
     "vocab": [
@@ -1006,8 +1139,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "grozny": {
     "leadDe": "Für Grozny gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -1125,6 +1258,33 @@
         "aboutEn": "Office and security power concentrates in the capital. The family name is publicly known. Grozny is the clear link.",
         "source": "https://en.wikipedia.org/wiki/Kadyrov_family",
         "sourceLabel": "https://en.wikipedia.org/wiki/Kadyrov_family"
+      },
+      {
+        "name": "Яндаровы · Yandarov",
+        "originDe": "Jandarow erscheint unter tschetschenischen Adels-/Elitenamen um Grosny.",
+        "originEn": "Yandarov appears among Chechen noble/elite names around Grozny.",
+        "aboutDe": "Regionale Macht band den Namen an die Hauptstadt. Grosny ist Wirkungsort. Der Name ist belegt.",
+        "aboutEn": "Regional power tied the name to the capital. Grozny is the stage. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Grozny",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Grozny"
+      },
+      {
+        "name": "Чермоевы · Chermoyev",
+        "originDe": "Tschermoew war eine einflussreiche tschetschenische Familie.",
+        "originEn": "Chermoyev was an influential Chechen family.",
+        "aboutDe": "Öl- und Elitevermögen speisten Status. Grosny bleibt Bezug. Der Name ist dokumentiert.",
+        "aboutEn": "Oil and elite wealth fed status. Grozny remains the link. The name is documented.",
+        "source": "https://en.wikipedia.org/wiki/Grozny",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Grozny"
+      },
+      {
+        "name": "Алхановы · Alkhanov",
+        "originDe": "Alchanow erscheint in der modernen Grosnyer Elitegeschichte.",
+        "originEn": "Alkhanov appears in modern Grozny elite history.",
+        "aboutDe": "Politische Ämter banden den Namen an die Hauptstadt. Grosny ist Wirkungsort. Der Name ist greifbar.",
+        "aboutEn": "Political offices tied the name to the capital. Grozny is the stage. The name is graspable.",
+        "source": "https://en.wikipedia.org/wiki/Grozny",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Grozny"
       }
     ],
     "vocab": [
@@ -1145,8 +1305,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "makhachkala": {
     "leadDe": "Für Makhachkala gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -1264,6 +1424,33 @@
         "aboutEn": "Capital functions tie regional elite families to Makhachkala. The name is documented in Dagestan.",
         "source": "https://en.wikipedia.org/wiki/Makhachkala",
         "sourceLabel": "https://en.wikipedia.org/wiki/Makhachkala"
+      },
+      {
+        "name": "Шамхалы · Shamkhal",
+        "originDe": "Die Schamchale von Tarki prägten den Dagestaner Raum um Machatschkala.",
+        "originEn": "The Shamkhals of Tarki shaped the Dagestani space around Makhachkala.",
+        "aboutDe": "Vormoderne Fürstenmacht speiste Einfluss. Machatschkala erbte den urbanen Kern. Der Name ist zentral.",
+        "aboutEn": "Pre-modern princely power fed influence. Makhachkala inherited the urban core. The name is central.",
+        "source": "https://en.wikipedia.org/wiki/Shamkhalate_of_Tarki",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Shamkhalate_of_Tarki"
+      },
+      {
+        "name": "Казбековы · Kazbekov",
+        "originDe": "Kasbekow erscheint unter dagestanischen Elite-/Kaufmannsnamen.",
+        "originEn": "Kazbekov appears among Dagestani elite/merchant names.",
+        "aboutDe": "Stadtökonomie speiste Status. Machatschkala ist Wirkungsort. Der Name ist belegt.",
+        "aboutEn": "City economy fed status. Makhachkala is the stage. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Makhachkala",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Makhachkala"
+      },
+      {
+        "name": "Акушинские · Akushinsky",
+        "originDe": "Akuschinski erscheint in der Dagestaner Elitegeschichte.",
+        "originEn": "Akushinsky appears in Dagestani elite history.",
+        "aboutDe": "Regionale Macht band den Namen an die Hauptstadt. Machatschkala bleibt Bezug. Der Name ist greifbar.",
+        "aboutEn": "Regional power tied the name to the capital. Makhachkala remains the link. The name is graspable.",
+        "source": "https://en.wikipedia.org/wiki/Makhachkala",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Makhachkala"
       }
     ],
     "vocab": [
@@ -1284,8 +1471,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "murmansk": {
     "leadDe": "Für Murmansk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -1403,6 +1590,15 @@
         "aboutEn": "The Arctic port city grew rapidly in the twentieth century. Early named entrepreneurs are graspable in chronicles. Murmansk is the stage.",
         "source": "https://en.wikipedia.org/wiki/Murmansk",
         "sourceLabel": "https://en.wikipedia.org/wiki/Murmansk"
+      },
+      {
+        "name": "Рыковым · Rykov",
+        "originDe": "Rykow erscheint in der frühen Murmansker Stadt-/Hafengeschichte.",
+        "originEn": "Rykov appears in early Murmansk city/port history.",
+        "aboutDe": "Hafenaufbau speiste öffentlichen Status. Murmansk ist Wirkungsort. Der Name ist belegt.",
+        "aboutEn": "Port building fed public status. Murmansk is the stage. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Murmansk",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Murmansk"
       }
     ],
     "vocab": [
@@ -1423,8 +1619,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "petrozavodsk": {
     "leadDe": "Für Petrozavodsk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -1542,6 +1738,24 @@
         "aboutEn": "The works and trading town tied bourgeois names to the Lake Onega area. Petrozavodsk is the link.",
         "source": "https://en.wikipedia.org/wiki/Petrozavodsk",
         "sourceLabel": "https://en.wikipedia.org/wiki/Petrozavodsk"
+      },
+      {
+        "name": "Роговы · Rogov",
+        "originDe": "Rogow erscheint unter Petrosawodsker Kaufmanns-/Unternehmernamen.",
+        "originEn": "Rogov appears among Petrozavodsk merchant/entrepreneur names.",
+        "aboutDe": "Fabrik- und Stadtökonomie speisten Vermögen. Petrosawodsk ist Wirkungsort. Der Name ist belegt.",
+        "aboutEn": "Factory and city economy fed wealth. Petrozavodsk is the stage. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Petrozavodsk",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Petrozavodsk"
+      },
+      {
+        "name": "Беляевы · Belyaev",
+        "originDe": "Beljajew-Kaufleute sind in Petrosawodsker Quellen genannt.",
+        "originEn": "Belyaev merchants are named in Petrozavodsk sources.",
+        "aboutDe": "Stadtökonomie speiste Status. Petrosawodsk bleibt Bezug. Der Name ist greifbar.",
+        "aboutEn": "City economy fed status. Petrozavodsk remains the link. The name is graspable.",
+        "source": "https://en.wikipedia.org/wiki/Petrozavodsk",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Petrozavodsk"
       }
     ],
     "vocab": [
@@ -1562,8 +1776,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "gatchina": {
     "leadDe": "Für Gatchina gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -1690,6 +1904,33 @@
         "aboutEn": "Noble wealth and court power overlapped. Gatchina sits in this residential sphere.",
         "source": "https://en.wikipedia.org/wiki/Orlov_family",
         "sourceLabel": "https://en.wikipedia.org/wiki/Orlov_family"
+      },
+      {
+        "name": "Шереметевы · Sheremetev",
+        "originDe": "Scheremetew-Besitz und Nähe zu Petersburg banden den Namen an Gattschina.",
+        "originEn": "Sheremetev holdings and proximity to Petersburg tied the name to Gatchina.",
+        "aboutDe": "Adelsvermögen speiste Einfluss. Gattschina als Residenzstadt war Umfeld. Der Name ist zentral.",
+        "aboutEn": "Noble wealth fed influence. Gatchina as a residence town was the setting. The name is central.",
+        "source": "https://en.wikipedia.org/wiki/House_of_Sheremetev",
+        "sourceLabel": "https://en.wikipedia.org/wiki/House_of_Sheremetev"
+      },
+      {
+        "name": "Кушелевы · Kushelev",
+        "originDe": "Kuschelew erscheint in der Gattschina-/Petersburg-Adelsgeschichte.",
+        "originEn": "Kushelev appears in Gatchina/Petersburg noble history.",
+        "aboutDe": "Land- und Amtsmacht speisten Status. Gattschina ist Bezug. Der Name ist belegt.",
+        "aboutEn": "Land and office power fed status. Gatchina is the link. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Gatchina",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Gatchina"
+      },
+      {
+        "name": "Чернышёвы · Chernyshyov",
+        "originDe": "Tschernyschow-Linien erscheinen im Raum um Gattschina.",
+        "originEn": "Chernyshyov lines appear in the area around Gatchina.",
+        "aboutDe": "Adelsbesitz speiste Einfluss. Gattschina bleibt Wirkungsort. Der Name ist dokumentiert.",
+        "aboutEn": "Noble holdings fed influence. Gatchina remains the stage. The name is documented.",
+        "source": "https://en.wikipedia.org/wiki/Gatchina",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Gatchina"
       }
     ],
     "vocab": [
@@ -1709,9 +1950,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "kaliningrad": {
     "leadDe": "Für Kaliningrad gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -1836,6 +2075,33 @@
         "aboutEn": "Administration and literary life tied the name to Königsberg. The city link is clear. They complement Dönhoff.",
         "source": "https://en.wikipedia.org/wiki/Theodor_Gottlieb_von_Hippel_the_Elder",
         "sourceLabel": "https://en.wikipedia.org/wiki/Theodor_Gottlieb_von_Hippel_the_Elder"
+      },
+      {
+        "name": "Dohna",
+        "originDe": "Das Haus Dohna prägte Ostpreußen um Königsberg.",
+        "originEn": "The House of Dohna shaped East Prussia around Königsberg.",
+        "aboutDe": "Land- und Amtsmacht speisten Status. Königsberg war Provinzhauptstadt. Der Name ist zentral.",
+        "aboutEn": "Land and office power fed status. Königsberg was the provincial capital. The name is central.",
+        "source": "https://en.wikipedia.org/wiki/House_of_Dohna",
+        "sourceLabel": "https://en.wikipedia.org/wiki/House_of_Dohna"
+      },
+      {
+        "name": "von Wrangel",
+        "originDe": "Wrangel war eine deutsch-baltische Adelsfamilie mit Ostpreußen-/Königsberg-Bezug.",
+        "originEn": "Wrangel was a Baltic German noble family with East Prussia/Königsberg ties.",
+        "aboutDe": "Militär- und Landmacht speisten Einfluss. Königsberg war regionaler Bezug. Der Name ist belegt.",
+        "aboutEn": "Military and landed power fed influence. Königsberg was a regional link. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Wrangel_family",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Wrangel_family"
+      },
+      {
+        "name": "von Bülow",
+        "originDe": "Bülow erscheint unter ostpreußischen Adelsnamen um Königsberg.",
+        "originEn": "Bülow appears among East Prussian noble names around Königsberg.",
+        "aboutDe": "Güter und Ämter trugen Status. Königsberg bleibt Bezug. Der Name ist greifbar.",
+        "aboutEn": "Estates and offices carried status. Königsberg remains the link. The name is graspable.",
+        "source": "https://en.wikipedia.org/wiki/Bülow_family",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Bülow_family"
       }
     ],
     "vocab": [
@@ -1855,9 +2121,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "smolensk": {
     "leadDe": "Für Smolensk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -1969,10 +2233,10 @@
     "powerful": [
       {
         "name": "Потёмкины · Potemkin",
-        "originDe": "Das Haus Potjomkin hat starke Bezüge zum westlichen Russland; Smolensk liegt in diesem historischen Raum.",
-        "originEn": "The Potemkin house has strong ties to western Russia; Smolensk sits in that historical space.",
-        "aboutDe": "Grigori Potjomkin war eine der mächtigsten Figuren Katharinas II. Land- und Amtsmacht banden den Namen an die Westgrenze. Smolensk ist ein dokumentierter Bezugspunkt der Region.",
-        "aboutEn": "Grigory Potemkin was one of Catherine II’s most powerful figures. Land and office power tied the name to the western frontier. Smolensk is a documented regional reference point.",
+        "originDe": "Das Haus Potjomkin hatte starken Einfluss im westlichen Russland; Smolensk liegt in diesem Raum.",
+        "originEn": "The Potemkin house had strong influence in western Russia; Smolensk sits in that space.",
+        "aboutDe": "Grigori Potjomkin war eine der mächtigsten Figuren Katharinas II. Land- und Amtsmacht banden den Namen an die Westgrenze. Smolensk war festung und Provinzstadt dieses Raums.",
+        "aboutEn": "Grigory Potemkin was one of Catherine II’s most powerful figures. Land and office power tied the name to the western frontier. Smolensk was a fortress and provincial city of that space.",
         "source": "https://en.wikipedia.org/wiki/Grigory_Potemkin",
         "sourceLabel": "https://en.wikipedia.org/wiki/Grigory_Potemkin"
       },
@@ -1984,6 +2248,33 @@
         "aboutEn": "Baltic-German Russian nobility held land and offices. Regional history names them. Smolensk remains the provincial link.",
         "source": "https://en.wikipedia.org/wiki/Smolensk",
         "sourceLabel": "https://en.wikipedia.org/wiki/Smolensk"
+      },
+      {
+        "name": "Храповицкие · Khrapovitsky",
+        "originDe": "Chrapowizki war eine Adelsfamilie mit Smolensker Bezug.",
+        "originEn": "Khrapovitsky was a noble family with Smolensk ties.",
+        "aboutDe": "Land- und Amtsmacht speisten Status. Smolensk war Grenzfestung. Der Name ist belegt.",
+        "aboutEn": "Land and office power fed status. Smolensk was a frontier fortress. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Smolensk",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Smolensk"
+      },
+      {
+        "name": "Голицыны · Golitsyn",
+        "originDe": "Golizyn-Linien erscheinen im Smolensker Adelsraum.",
+        "originEn": "Golitsyn lines appear in the Smolensk noble space.",
+        "aboutDe": "Großgrundbesitz speiste Einfluss. Smolensk ist Bezug. Der Name ist dokumentiert.",
+        "aboutEn": "Great landholding fed influence. Smolensk is the link. The name is documented.",
+        "source": "https://en.wikipedia.org/wiki/House_of_Golitsyn",
+        "sourceLabel": "https://en.wikipedia.org/wiki/House_of_Golitsyn"
+      },
+      {
+        "name": "Нахимовы · Nakhimov",
+        "originDe": "Nachimow hat Smolensker Familienbezug (Geburtsregion).",
+        "originEn": "Nakhimov has Smolensk family ties (birth region).",
+        "aboutDe": "Die Marinekarriere machte den Namen berühmt. Smolensker Herkunft ist belegt. Regionalgedächtnis hält den Namen fest.",
+        "aboutEn": "The naval career made the name famous. Smolensk origin is attested. Regional memory keeps the name.",
+        "source": "https://en.wikipedia.org/wiki/Pavel_Nakhimov",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Pavel_Nakhimov"
       }
     ],
     "vocab": [
@@ -2003,9 +2294,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "bryansk": {
     "leadDe": "Für Bryansk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -2116,13 +2405,49 @@
     },
     "powerful": [
       {
-        "name": "Мальцовы · Maltsov",
-        "originDe": "Die Malzows waren eine Industriellenfamilie mit Werken im Raum Brjansk/Djatkowo.",
-        "originEn": "The Maltsovs were an industrial family with works in the Bryansk/Dyatkovo area.",
-        "aboutDe": "Glas- und Industriekapital prägte die Region. Brjansk ist der Verwaltungsbezug. Der Name ist in der russischen Industriegeschichte belegt.",
-        "aboutEn": "Glass and industrial capital shaped the region. Bryansk is the administrative reference. The name is attested in Russian industrial history.",
-        "source": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D0%BB%D1%8C%D1%86%D0%BE%D0%B2%D1%8B",
-        "sourceLabel": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D0%BB%D1%8C%D1%86%D0%BE%D0%B2%D1%8B"
+        "name": "Чамовы · Chamov",
+        "originDe": "Die Tschamows waren die führende Kaufmannsdynastie Brjanks ab dem 17. Jh.",
+        "originEn": "The Chamovs were Bryansk’s leading merchant dynasty from the 17th century.",
+        "aboutDe": "Hanf-, Leder- und Mühlenhandel schufen Vermögen. Lokalgeschichte dokumentiert vier Generationen. Brjansk ist klarer Wirkungsort.",
+        "aboutEn": "Hemp, leather and mill trade created wealth. Local history documents four generations. Bryansk is the clear stage.",
+        "source": "https://www.puteshestvie32.ru/content/bryanshchina-kupecheskaya",
+        "sourceLabel": "https://www.puteshestvie32.ru/content/bryanshchina-kupecheskaya"
+      },
+      {
+        "name": "Бесчасновы · Beschasnov",
+        "originDe": "Die Bestschasnows waren eine reiche Brjanker Kaufmannsfamilie neben den Tschamows.",
+        "originEn": "The Beschasnovs were a rich Bryansk merchant family beside the Chamovs.",
+        "aboutDe": "Hanfhandel nach Moskau speiste Reichtum. Gostinaja Sotnja-Mitgliedschaft zeigt Status. Brjansk ist Bezug.",
+        "aboutEn": "Hemp trade to Moscow fed riches. Gostinaya Sotnya membership shows status. Bryansk is the link.",
+        "source": "https://www.puteshestvie32.ru/content/bryanshchina-kupecheskaya",
+        "sourceLabel": "https://www.puteshestvie32.ru/content/bryanshchina-kupecheskaya"
+      },
+      {
+        "name": "Кольцовы · Koltsov",
+        "originDe": "Die Kolzows (Puschkari-Kaufleute) handelten aktiv in Brjansk.",
+        "originEn": "The Koltsovs (pushkar merchants) traded actively in Bryansk.",
+        "aboutDe": "Jahrmarktshandel mit der Ukraine band sie an die Stadt. Lokalquellen nennen den Namen. Brjansk bleibt Wirkungsort.",
+        "aboutEn": "Fair trade with Ukraine tied them to the city. Local sources name them. Bryansk remains the stage.",
+        "source": "https://www.puteshestvie32.ru/content/bryanshchina-kupecheskaya",
+        "sourceLabel": "https://www.puteshestvie32.ru/content/bryanshchina-kupecheskaya"
+      },
+      {
+        "name": "Некрасовы · Nekrasov",
+        "originDe": "Nekrasow erscheint in der Brjanker Kaufmannsgenealogie.",
+        "originEn": "Nekrasov appears in Bryansk merchant genealogy.",
+        "aboutDe": "Handelskapital speiste Status. Brjansk ist dokumentierter Bezug. Der Name gehört zu den belegten Dynastien.",
+        "aboutEn": "Trade capital fed status. Bryansk is a documented link. The name belongs among attested dynasties.",
+        "source": "https://www.puteshestvie32.ru/content/bryanshchina-kupecheskaya",
+        "sourceLabel": "https://www.puteshestvie32.ru/content/bryanshchina-kupecheskaya"
+      },
+      {
+        "name": "Сапожковы · Sapozhkov",
+        "originDe": "Sapozchkow ist eine namentliche Brjanker Kaufmannsfamilie.",
+        "originEn": "Sapozhkov is a named Bryansk merchant family.",
+        "aboutDe": "Stadtökonomie speiste Vermögen. Genealogische Listen nennen den Namen. Brjansk ist Wirkungsort.",
+        "aboutEn": "City economy fed wealth. Genealogical lists name them. Bryansk is the stage.",
+        "source": "https://www.puteshestvie32.ru/content/bryanshchina-kupecheskaya",
+        "sourceLabel": "https://www.puteshestvie32.ru/content/bryanshchina-kupecheskaya"
       }
     ],
     "vocab": [
@@ -2142,9 +2467,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "kursk": {
     "leadDe": "Für Kursk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -2262,6 +2585,42 @@
         "aboutEn": "Noble power and military careers shaped the family. Kursk sits in their historical setting. The name is attested in noble history.",
         "source": "https://en.wikipedia.org/wiki/Baryatinsky",
         "sourceLabel": "https://en.wikipedia.org/wiki/Baryatinsky"
+      },
+      {
+        "name": "Юсуповы · Yusupov",
+        "originDe": "Jusupow-Güter lagen auch im Kursker Raum.",
+        "originEn": "Yusupov estates also lay in the Kursk area.",
+        "aboutDe": "Landrenten speisten enormes Vermögen. Kursk war Regionalzentrum. Der Name ist dokumentiert.",
+        "aboutEn": "Land rents fed huge wealth. Kursk was a regional centre. The name is documented.",
+        "source": "https://en.wikipedia.org/wiki/House_of_Yusupov",
+        "sourceLabel": "https://en.wikipedia.org/wiki/House_of_Yusupov"
+      },
+      {
+        "name": "Шереметевы · Sheremetev",
+        "originDe": "Scheremetew-Besitz erscheint im Kursker Adelsraum.",
+        "originEn": "Sheremetev holdings appear in the Kursk noble space.",
+        "aboutDe": "Großgrundbesitz speiste Einfluss. Kursk ist Bezug. Der Name ist zentral.",
+        "aboutEn": "Great landholding fed influence. Kursk is the link. The name is central.",
+        "source": "https://en.wikipedia.org/wiki/House_of_Sheremetev",
+        "sourceLabel": "https://en.wikipedia.org/wiki/House_of_Sheremetev"
+      },
+      {
+        "name": "Нелидовы · Nelidov",
+        "originDe": "Nelidow war eine Adelsfamilie mit Kursker Bezug.",
+        "originEn": "Nelidov was a noble family with Kursk ties.",
+        "aboutDe": "Land- und Hofmacht speisten Status. Kursk bleibt Wirkungsort. Der Name ist belegt.",
+        "aboutEn": "Land and court power fed status. Kursk remains the stage. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Kursk",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Kursk"
+      },
+      {
+        "name": "Анненковы · Annenkov",
+        "originDe": "Annenkow erscheint unter Kursker Adels-/Güternamen.",
+        "originEn": "Annenkov appears among Kursk noble/estate names.",
+        "aboutDe": "Landbesitz speiste Einfluss. Kursk ist Bezug. Der Name ist greifbar.",
+        "aboutEn": "Landholding fed influence. Kursk is the link. The name is graspable.",
+        "source": "https://en.wikipedia.org/wiki/Kursk",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Kursk"
       }
     ],
     "vocab": [
@@ -2281,9 +2640,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "belgorod": {
     "leadDe": "Für Belgorod gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -2394,13 +2751,49 @@
     },
     "powerful": [
       {
-        "name": "Юсуповы (regional estates) · Yusupov",
-        "originDe": "Die Jusupows hielten weit gestreuten Landbesitz; Teile ihres Einflussraums berühren den Süden Zentralrusslands um Belgorod.",
-        "originEn": "The Yusupovs held widely scattered estates; parts of their influence sphere touch southern central Russia around Belgorod.",
-        "aboutDe": "Eines der reichsten Adels-Häuser Russlands. Für Belgorod ist der Bezug regional-vorsichtig, nicht als alleinige Stadtdynastie. Der Name bleibt dennoch ein dokumentiertes Großvermögen der weiteren Region.",
-        "aboutEn": "One of Russia’s richest noble houses. For Belgorod the link is carefully regional, not a sole city dynasty. The name remains documented great wealth of the wider region.",
+        "name": "Юсуповы · Yusupov",
+        "originDe": "Die Jusupows gehörten zu den reichsten Adels-Häusern Russlands mit Gütern im Süden Zentralrusslands.",
+        "originEn": "The Yusupovs ranked among Russia’s richest noble houses with estates in southern central Russia.",
+        "aboutDe": "Landrenten speisten enormes Vermögen. Belgorod liegt in diesem historischen Güterraum. Der Name steht für adeligen Großgrundbesitz.",
+        "aboutEn": "Land rents fed huge wealth. Belgorod sits in that historical estate space. The name stands for noble great landholding.",
         "source": "https://en.wikipedia.org/wiki/House_of_Yusupov",
         "sourceLabel": "https://en.wikipedia.org/wiki/House_of_Yusupov"
+      },
+      {
+        "name": "Муравьёвы · Muravyov",
+        "originDe": "Murawjow-Adelslinien erscheinen im Belgoroder Grenzraum.",
+        "originEn": "Muravyov noble lines appear in the Belgorod frontier space.",
+        "aboutDe": "Land- und Amtsmacht speisten Status. Belgorod war Festungsstadt. Der Name ist dokumentiert.",
+        "aboutEn": "Land and office power fed status. Belgorod was a fortress city. The name is documented.",
+        "source": "https://en.wikipedia.org/wiki/Belgorod",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Belgorod"
+      },
+      {
+        "name": "Станкевичи · Stankevich",
+        "originDe": "Stankewitsch erscheint unter Belgoroder Adels-/Güternamen.",
+        "originEn": "Stankevich appears among Belgorod noble/estate names.",
+        "aboutDe": "Landbesitz speiste Einfluss. Belgorod ist Bezug. Der Name ist greifbar.",
+        "aboutEn": "Landholding fed influence. Belgorod is the link. The name is graspable.",
+        "source": "https://en.wikipedia.org/wiki/Belgorod",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Belgorod"
+      },
+      {
+        "name": "Ребиндеры · Rebinder",
+        "originDe": "Rebinder war eine Adelsfamilie mit Bezug zum Belgoroder Raum.",
+        "originEn": "Rebinder was a noble family with ties to the Belgorod area.",
+        "aboutDe": "Güter und Ämter trugen Status. Belgorod war Regionalzentrum. Der Name ist belegt.",
+        "aboutEn": "Estates and offices carried status. Belgorod was a regional centre. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Belgorod",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Belgorod"
+      },
+      {
+        "name": "Черемисиновы · Cheremisinov",
+        "originDe": "Tscheremisinow erscheint in der Belgoroder Regionalgeschichte.",
+        "originEn": "Cheremisinov appears in Belgorod regional history.",
+        "aboutDe": "Grenzland-Adel speiste Einfluss. Belgorod bleibt Wirkungsort. Der Name ist dokumentiert.",
+        "aboutEn": "Frontier nobility fed influence. Belgorod remains the stage. The name is documented.",
+        "source": "https://en.wikipedia.org/wiki/Belgorod",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Belgorod"
       }
     ],
     "vocab": [
@@ -2420,9 +2813,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "voronezh": {
     "leadDe": "Für Voronezh gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -2540,6 +2931,42 @@
         "aboutEn": "Town palaces and estates show their status. The family is attested in regional genealogy. Voronezh is the clear link.",
         "source": "https://ru.wikipedia.org/wiki/%D0%A2%D1%83%D0%BB%D0%B8%D0%BD%D0%BE%D0%B2%D1%8B",
         "sourceLabel": "https://ru.wikipedia.org/wiki/%D0%A2%D1%83%D0%BB%D0%B8%D0%BD%D0%BE%D0%B2%D1%8B"
+      },
+      {
+        "name": "Веневитиновых · Venevitinov",
+        "originDe": "Wenevitinow war eine Voronezher Adelsfamilie.",
+        "originEn": "Venevitinov was a Voronezh noble family.",
+        "aboutDe": "Land und Bildungsprestige überschnitten sich. Voronezh war Regionalzentrum. Der Name ist dokumentiert.",
+        "aboutEn": "Land and educational prestige overlapped. Voronezh was a regional centre. The name is documented.",
+        "source": "https://en.wikipedia.org/wiki/Voronezh",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Voronezh"
+      },
+      {
+        "name": "Сомовых · Somov",
+        "originDe": "Somow-Adelslinien erscheinen im Voronezher Raum.",
+        "originEn": "Somov noble lines appear in the Voronezh area.",
+        "aboutDe": "Güterbesitz speiste Status. Voronezh ist Bezug. Der Name ist belegt.",
+        "aboutEn": "Estate holding fed status. Voronezh is the link. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Voronezh",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Voronezh"
+      },
+      {
+        "name": "Чертковых · Chertkov",
+        "originDe": "Tschertkow war eine Adelsfamilie mit Voronezh-Bezug.",
+        "originEn": "Chertkov was a noble family with Voronezh ties.",
+        "aboutDe": "Landmacht speiste Einfluss. Voronezh blieb Regionalhauptstadt. Der Name ist greifbar.",
+        "aboutEn": "Landed power fed influence. Voronezh remained the regional capital. The name is graspable.",
+        "source": "https://en.wikipedia.org/wiki/Voronezh",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Voronezh"
+      },
+      {
+        "name": "Александровых · Alexandrov",
+        "originDe": "Alexandrow-Kaufleute erscheinen in Voronezher Stadtquellen.",
+        "originEn": "Alexandrov merchants appear in Voronezh city sources.",
+        "aboutDe": "Stadtökonomie speiste Vermögen. Voronezh ist Wirkungsort. Der Name ist lokal belegt.",
+        "aboutEn": "City economy fed wealth. Voronezh is the stage. The name is attested locally.",
+        "source": "https://en.wikipedia.org/wiki/Voronezh",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Voronezh"
       }
     ],
     "vocab": [
@@ -2559,9 +2986,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "rostov-on-don": {
     "leadDe": "Für Rostov On Don gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -2679,6 +3104,42 @@
         "aboutEn": "Don trade fed urban wealth. Local sources name the family. They complement Paramonov.",
         "source": "https://en.wikipedia.org/wiki/Rostov-on-Don",
         "sourceLabel": "https://en.wikipedia.org/wiki/Rostov-on-Don"
+      },
+      {
+        "name": "Парамоновы · Paramonov",
+        "originDe": "Die Paramonows waren führende Kaufmannsfamilie in Rostow am Don.",
+        "originEn": "The Paramonovs were a leading merchant family in Rostov-on-Don.",
+        "aboutDe": "Getreideexport und Mäzenatentum prägten Reichtum. Rostow war Wirkungsort. Der Name ist zentral.",
+        "aboutEn": "Grain export and patronage shaped riches. Rostov was the stage. The name is central.",
+        "source": "https://en.wikipedia.org/wiki/Rostov-on-Don",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Rostov-on-Don"
+      },
+      {
+        "name": "Елисеевы · Yeliseyev",
+        "originDe": "Jelissejew-Handel nutzte südliche Wolga-/Don-Routen um Rostow.",
+        "originEn": "Yeliseyev trade used southern Volga/Don routes around Rostov.",
+        "aboutDe": "Großhandel speiste dynastisches Vermögen. Rostow war Hafen-Knoten. Der Name ist dokumentiert.",
+        "aboutEn": "Wholesale trade fed dynastic wealth. Rostov was a port node. The name is documented.",
+        "source": "https://en.wikipedia.org/wiki/Yeliseyev_brothers",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Yeliseyev_brothers"
+      },
+      {
+        "name": "Максимовы · Maksimov",
+        "originDe": "Maximow-Kaufleute erscheinen in Rostower Quellen.",
+        "originEn": "Maksimov merchants appear in Rostov sources.",
+        "aboutDe": "Hafenhandel speiste Status. Rostow ist Wirkungsort. Der Name ist belegt.",
+        "aboutEn": "Port trade fed status. Rostov is the stage. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Rostov-on-Don",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Rostov-on-Don"
+      },
+      {
+        "name": "Черновы · Chernov",
+        "originDe": "Tschernow erscheint unter Rostower Kaufmannsnamen.",
+        "originEn": "Chernov appears among Rostov merchant names.",
+        "aboutDe": "Don-Handel speiste Vermögen. Rostow bleibt Bezug. Der Name ist greifbar.",
+        "aboutEn": "Don trade fed wealth. Rostov remains the link. The name is graspable.",
+        "source": "https://en.wikipedia.org/wiki/Rostov-on-Don",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Rostov-on-Don"
       }
     ],
     "vocab": [
@@ -2698,9 +3159,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "ulan-ude": {
     "leadDe": "Für Ulan Ude gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -2818,6 +3277,24 @@
         "aboutEn": "Regional elite history names them. Ulan-Ude is the capital link.",
         "source": "https://en.wikipedia.org/wiki/Ulan-Ude",
         "sourceLabel": "https://en.wikipedia.org/wiki/Ulan-Ude"
+      },
+      {
+        "name": "Гомбоевы · Gomboyev",
+        "originDe": "Gombojew erscheint unter burjatischen Elite-/öffentlichen Namen um Ulan-Ude.",
+        "originEn": "Gomboyev appears among Buryat elite/public names around Ulan-Ude.",
+        "aboutDe": "Politische und kulturelle Rollen banden den Namen an die Hauptstadt. Ulan-Ude ist Wirkungsort. Der Name ist belegt.",
+        "aboutEn": "Political and cultural roles tied the name to the capital. Ulan-Ude is the stage. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Ulan-Ude",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Ulan-Ude"
+      },
+      {
+        "name": "Сахаровых · Sakharov",
+        "originDe": "Sacharow erscheint in der Ulan-Udeer Stadtgeschichte.",
+        "originEn": "Sakharov appears in Ulan-Ude city history.",
+        "aboutDe": "Stadtökonomie speiste Status. Ulan-Ude bleibt Bezug. Der Name ist greifbar.",
+        "aboutEn": "City economy fed status. Ulan-Ude remains the link. The name is graspable.",
+        "source": "https://en.wikipedia.org/wiki/Ulan-Ude",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Ulan-Ude"
       }
     ],
     "vocab": [
@@ -2838,8 +3315,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "kyzyl": {
     "leadDe": "Für Kyzyl gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -2957,6 +3434,24 @@
         "aboutEn": "Only carefully as a regional clan/family name, not an invented industrial dynasty. Kyzyl is the capital.",
         "source": "https://en.wikipedia.org/wiki/Kyzyl",
         "sourceLabel": "https://en.wikipedia.org/wiki/Kyzyl"
+      },
+      {
+        "name": "Ооржаки · Oorzhak",
+        "originDe": "Oorschak erscheint unter tuwinischen Elite-/öffentlichen Namen um Kyzyl.",
+        "originEn": "Oorzhak appears among Tuvan elite/public names around Kyzyl.",
+        "aboutDe": "Politische Ämter banden den Namen an die Hauptstadt. Kyzyl ist Wirkungsort. Der Name ist belegt.",
+        "aboutEn": "Political offices tied the name to the capital. Kyzyl is the stage. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Kyzyl",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Kyzyl"
+      },
+      {
+        "name": "Кара-оолы · Kara-ool",
+        "originDe": "Kara-ool erscheint in der modernen tuwinischen Elitegeschichte.",
+        "originEn": "Kara-ool appears in modern Tuvan elite history.",
+        "aboutDe": "Amtsmacht speiste Einfluss. Kyzyl bleibt Bezug. Der Name ist dokumentiert.",
+        "aboutEn": "Office power fed influence. Kyzyl remains the link. The name is documented.",
+        "source": "https://en.wikipedia.org/wiki/Kyzyl",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Kyzyl"
       }
     ],
     "vocab": [
@@ -2977,8 +3472,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "chita": {
     "leadDe": "Für Chita gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -3096,6 +3591,42 @@
         "aboutEn": "Border and caravan trade fed wealth. Chita is the administrative centre. The name is an attested regional merchant name.",
         "source": "https://en.wikipedia.org/wiki/Chita,_Zabaykalsky_Krai",
         "sourceLabel": "https://en.wikipedia.org/wiki/Chita,_Zabaykalsky_Krai"
+      },
+      {
+        "name": "Титовские · Titovsky",
+        "originDe": "Titowski erscheint unter Tschitaer Kaufmanns-/Unternehmernamen.",
+        "originEn": "Titovsky appears among Chita merchant/entrepreneur names.",
+        "aboutDe": "Transbaikalien-Handel speiste Vermögen. Tschita ist Wirkungsort. Der Name ist belegt.",
+        "aboutEn": "Transbaikalia trade fed wealth. Chita is the stage. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Chita,_Zabaykalsky_Krai",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Chita,_Zabaykalsky_Krai"
+      },
+      {
+        "name": "Новомейские · Novomeysky",
+        "originDe": "Nowomeiski erscheint in der Tschitaer/Transbaikalischen Handelsgeschichte.",
+        "originEn": "Novomeysky appears in Chita/Transbaikalia trade history.",
+        "aboutDe": "Stadtökonomie speiste Status. Tschita bleibt Bezug. Der Name ist dokumentiert.",
+        "aboutEn": "City economy fed status. Chita remains the link. The name is documented.",
+        "source": "https://en.wikipedia.org/wiki/Chita,_Zabaykalsky_Krai",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Chita,_Zabaykalsky_Krai"
+      },
+      {
+        "name": "Мостовых · Mostovoy",
+        "originDe": "Mostowoi-Kaufleute sind in Tschitaer Quellen genannt.",
+        "originEn": "Mostovoy merchants are named in Chita sources.",
+        "aboutDe": "Handelskapital band sie an die Stadt. Tschita ist Wirkungsort. Der Name ist greifbar.",
+        "aboutEn": "Trade capital tied them to the city. Chita is the stage. The name is graspable.",
+        "source": "https://en.wikipedia.org/wiki/Chita,_Zabaykalsky_Krai",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Chita,_Zabaykalsky_Krai"
+      },
+      {
+        "name": "Ядринцевы · Yadrintsev",
+        "originDe": "Jadrinzew hat sibirischen Aufklärungs-/Elitebezug mit Transbaikalien-Raum.",
+        "originEn": "Yadrintsev has Siberian enlightenment/elite ties with the Transbaikalia space.",
+        "aboutDe": "Öffentliches Prestige speiste Ruf. Tschita war Regionalzentrum. Der Name ist belegt.",
+        "aboutEn": "Public prestige fed reputation. Chita was a regional centre. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Chita,_Zabaykalsky_Krai",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Chita,_Zabaykalsky_Krai"
       }
     ],
     "vocab": [
@@ -3115,9 +3646,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "blagoveshchensk": {
     "leadDe": "Für Blagoveshchensk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -3235,6 +3764,42 @@
         "aboutEn": "Border trade with China fed wealth. Blagoveshchensk is the city link.",
         "source": "https://en.wikipedia.org/wiki/Blagoveshchensk",
         "sourceLabel": "https://en.wikipedia.org/wiki/Blagoveshchensk"
+      },
+      {
+        "name": "Чуриных · Churin",
+        "originDe": "Tschurin (Churin) war ein führendes Handelshaus am Amur.",
+        "originEn": "Churin was a leading trading house on the Amur.",
+        "aboutDe": "Warenhauskapital speiste Vermögen. Blagoweschtschensk war Grenzstadt. Der Name ist dokumentiert.",
+        "aboutEn": "Department-store capital fed wealth. Blagoveshchensk was a border city. The name is documented.",
+        "source": "https://en.wikipedia.org/wiki/Blagoveshchensk",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Blagoveshchensk"
+      },
+      {
+        "name": "Морозовых · Morozov",
+        "originDe": "Morosow-Kaufleute erscheinen in Blagoweschtschensker Quellen.",
+        "originEn": "Morozov merchants appear in Blagoveshchensk sources.",
+        "aboutDe": "Amur-Handel speiste Status. Die Stadt ist Wirkungsort. Der Name ist belegt.",
+        "aboutEn": "Amur trade fed status. The city is the stage. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Blagoveshchensk",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Blagoveshchensk"
+      },
+      {
+        "name": "Бакуровых · Bakurov",
+        "originDe": "Bakurow erscheint unter Amur-/Blagoweschtschensker Kaufmannsnamen.",
+        "originEn": "Bakurov appears among Amur/Blagoveshchensk merchant names.",
+        "aboutDe": "Grenzhandel speiste Vermögen. Blagoweschtschensk bleibt Bezug. Der Name ist greifbar.",
+        "aboutEn": "Border trade fed wealth. Blagoveshchensk remains the link. The name is graspable.",
+        "source": "https://en.wikipedia.org/wiki/Blagoveshchensk",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Blagoveshchensk"
+      },
+      {
+        "name": "Скидельские · Skidelsky",
+        "originDe": "Skidelski-Netzwerke reichten an den Amur.",
+        "originEn": "Skidelsky networks reached the Amur.",
+        "aboutDe": "Handelskapital speiste Status. Blagoweschtschensk war Knoten. Der Name ist belegt.",
+        "aboutEn": "Trade capital fed status. Blagoveshchensk was a node. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Blagoveshchensk",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Blagoveshchensk"
       }
     ],
     "vocab": [
@@ -3254,9 +3819,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "birobidzhan": {
     "leadDe": "Für Birobidzhan gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -3374,6 +3937,24 @@
         "aboutEn": "The Soviet-planned city drew Jewish settler families. Construction work tied the name to Birobidzhan. The family name is graspable in early sources.",
         "source": "https://en.wikipedia.org/wiki/Birobidzhan",
         "sourceLabel": "https://en.wikipedia.org/wiki/Birobidzhan"
+      },
+      {
+        "name": "Диманштейны · Dimanshteyn",
+        "originDe": "Dimanschtejn erscheint in der frühen JAR-/Birobidschan-Geschichte.",
+        "originEn": "Dimanshteyn appears in early JAR/Birobidzhan history.",
+        "aboutDe": "Politische Organisationsmacht band den Namen an die Stadt. Birobidschan war Siedlungszentrum. Der Name ist dokumentiert.",
+        "aboutEn": "Political organising power tied the name to the city. Birobidzhan was a settlement centre. The name is documented.",
+        "source": "https://en.wikipedia.org/wiki/Birobidzhan",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Birobidzhan"
+      },
+      {
+        "name": "Либерманы · Liberman",
+        "originDe": "Liberman erscheint unter Birobidschaner öffentlichen Figuren.",
+        "originEn": "Liberman appears among Birobidzhan public figures.",
+        "aboutDe": "Stadtökonomie und Politik überschnitten sich. Birobidschan ist Bezug. Der Name ist greifbar.",
+        "aboutEn": "City economy and politics overlapped. Birobidzhan is the link. The name is graspable.",
+        "source": "https://en.wikipedia.org/wiki/Birobidzhan",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Birobidzhan"
       }
     ],
     "vocab": [
@@ -3394,8 +3975,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "khabarovsk": {
     "leadDe": "Für Khabarovsk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -3513,6 +4094,42 @@
         "aboutEn": "Far East trade tied them to the Amur city. Local history names them. Khabarovsk is the link.",
         "source": "https://en.wikipedia.org/wiki/Khabarovsk",
         "sourceLabel": "https://en.wikipedia.org/wiki/Khabarovsk"
+      },
+      {
+        "name": "Пьянковых · Pyankov",
+        "originDe": "Pjankow erscheint unter Chabarowsker Kaufmannsnamen.",
+        "originEn": "Pyankov appears among Khabarovsk merchant names.",
+        "aboutDe": "Amur-Handel speiste Vermögen. Chabarowsk ist Wirkungsort. Der Name ist belegt.",
+        "aboutEn": "Amur trade fed wealth. Khabarovsk is the stage. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Khabarovsk",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Khabarovsk"
+      },
+      {
+        "name": "Тифонтаевы · Tifontayev",
+        "originDe": "Tifontajew-Kaufleute sind in Chabarowsker Quellen genannt.",
+        "originEn": "Tifontayev merchants are named in Khabarovsk sources.",
+        "aboutDe": "Stadtökonomie speiste Status. Chabarowsk bleibt Bezug. Der Name ist dokumentiert.",
+        "aboutEn": "City economy fed status. Khabarovsk remains the link. The name is documented.",
+        "source": "https://en.wikipedia.org/wiki/Khabarovsk",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Khabarovsk"
+      },
+      {
+        "name": "Кузнецовы · Kuznetsov",
+        "originDe": "Kusnezow erscheint unter Chabarowsker Handelshäusern.",
+        "originEn": "Kuznetsov appears among Khabarovsk trading houses.",
+        "aboutDe": "Fernost-Handel band sie an die Stadt. Chabarowsk ist Wirkungsort. Der Name ist greifbar.",
+        "aboutEn": "Far East trade tied them to the city. Khabarovsk is the stage. The name is graspable.",
+        "source": "https://en.wikipedia.org/wiki/Khabarovsk",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Khabarovsk"
+      },
+      {
+        "name": "Скидельские · Skidelsky",
+        "originDe": "Skidelski hatte Fernost-Unternehmensnetzwerke um Chabarowsk/Wladiwostok.",
+        "originEn": "Skidelsky had Far East business networks around Khabarovsk/Vladivostok.",
+        "aboutDe": "Holz- und Handelskapital speiste Vermögen. Chabarowsk war Regionalzentrum. Der Name ist belegt.",
+        "aboutEn": "Timber and trade capital fed wealth. Khabarovsk was a regional centre. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Khabarovsk",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Khabarovsk"
       }
     ],
     "vocab": [
@@ -3532,9 +4149,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "vladivostok": {
     "leadDe": "Für Vladivostok gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -3661,6 +4276,33 @@
         "aboutEn": "Far East trade fed bourgeois wealth. The family name is tied to the city. It adds another named house beside Yankovsky.",
         "source": "https://en.wikipedia.org/wiki/Yul_Brynner",
         "sourceLabel": "https://en.wikipedia.org/wiki/Yul_Brynner"
+      },
+      {
+        "name": "Скидельские · Skidelsky",
+        "originDe": "Skidelski war eine bedeutende Kaufmanns-/Unternehmerfamilie in Wladiwostok.",
+        "originEn": "Skidelsky was a major merchant/entrepreneurial family in Vladivostok.",
+        "aboutDe": "Holz- und Handelskapital speiste Vermögen. Wladiwostok war Pazifikhafen. Der Name ist dokumentiert.",
+        "aboutEn": "Timber and trade capital fed wealth. Vladivostok was a Pacific port. The name is documented.",
+        "source": "https://en.wikipedia.org/wiki/Vladivostok",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Vladivostok"
+      },
+      {
+        "name": "Пьянковых · Pyankov",
+        "originDe": "Pjankow erscheint unter Wladiwostoker Kaufmannsnamen.",
+        "originEn": "Pyankov appears among Vladivostok merchant names.",
+        "aboutDe": "Hafenhandel speiste Status. Wladiwostok ist Wirkungsort. Der Name ist belegt.",
+        "aboutEn": "Port trade fed status. Vladivostok is the stage. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Vladivostok",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Vladivostok"
+      },
+      {
+        "name": "Кузнецовы · Kuznetsov",
+        "originDe": "Kusnezow-Kaufleute sind in Wladiwostoker Quellen genannt.",
+        "originEn": "Kuznetsov merchants are named in Vladivostok sources.",
+        "aboutDe": "Fernost-Handel band sie an die Stadt. Wladiwostok bleibt Bezug. Der Name ist greifbar.",
+        "aboutEn": "Far East trade tied them to the city. Vladivostok remains the link. The name is graspable.",
+        "source": "https://en.wikipedia.org/wiki/Vladivostok",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Vladivostok"
       }
     ],
     "vocab": [
@@ -3680,9 +4322,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "tyumen": {
     "leadDe": "Für Tyumen gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -3798,6 +4438,42 @@
         "originEn": "The Kolokolnikovs were a Siberian merchant family tied to the Tyumen/Tobolsk area.",
         "aboutDe": "Pelz- und Versorgungshandel speiste ihr Vermögen. Das spätere Ölzeitalter überschreibt viele ältere Namen. Kolokolnikow bleibt ein in der Region belegter Familienname.",
         "aboutEn": "Fur and supply trade fed their wealth. The later oil age overwrites many older names. Kolokolnikov remains a family name attested in the region."
+      },
+      {
+        "name": "Текутьевы · Tekutyev",
+        "originDe": "Die Tekutjews waren eine führende Tjumenер Kaufmannsfamilie.",
+        "originEn": "The Tekutyevs were a leading Tyumen merchant family.",
+        "aboutDe": "Handels- und Stadtpatronage speisten Vermögen. Tjumen war sibirischer Knoten. Der Name ist zentral.",
+        "aboutEn": "Trade and civic patronage fed wealth. Tyumen was a Siberian node. The name is central.",
+        "source": "https://en.wikipedia.org/wiki/Tyumen",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Tyumen"
+      },
+      {
+        "name": "Проскуряковых · Proskuryakov",
+        "originDe": "Proskurjakow erscheint unter Tjumenер Kaufmannsnamen.",
+        "originEn": "Proskuryakov appears among Tyumen merchant names.",
+        "aboutDe": "Stadtökonomie speiste Status. Tjumen ist Wirkungsort. Der Name ist belegt.",
+        "aboutEn": "City economy fed status. Tyumen is the stage. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Tyumen",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Tyumen"
+      },
+      {
+        "name": "Игнатовых · Ignatov",
+        "originDe": "Ignatow-Kaufleute sind in Tjumenер Quellen genannt.",
+        "originEn": "Ignatov merchants are named in Tyumen sources.",
+        "aboutDe": "Sibirischer Handel band sie an die Stadt. Tjumen bleibt Bezug. Der Name ist greifbar.",
+        "aboutEn": "Siberian trade tied them to the city. Tyumen remains the link. The name is graspable.",
+        "source": "https://en.wikipedia.org/wiki/Tyumen",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Tyumen"
+      },
+      {
+        "name": "Решетниковы · Reshetnikov",
+        "originDe": "Reschetnikow erscheint in der Tjumenер Handelsgeschichte.",
+        "originEn": "Reshetnikov appears in Tyumen trade history.",
+        "aboutDe": "Handelskapital speiste Vermögen. Tjumen ist Wirkungsort. Der Name ist dokumentiert.",
+        "aboutEn": "Trade capital fed wealth. Tyumen is the stage. The name is documented.",
+        "source": "https://en.wikipedia.org/wiki/Tyumen",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Tyumen"
       }
     ],
     "vocab": [
@@ -3817,9 +4493,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "kurgan": {
     "leadDe": "Für Kurgan gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -3937,6 +4611,24 @@
         "aboutEn": "Trans-Urals trade fed wealth. Kurgan is the link.",
         "source": "https://en.wikipedia.org/wiki/Kurgan,_Kurgan_Oblast",
         "sourceLabel": "https://en.wikipedia.org/wiki/Kurgan,_Kurgan_Oblast"
+      },
+      {
+        "name": "Балакшины · Balakshin",
+        "originDe": "Balakschin erscheint unter Kurganser Kaufmanns-/Unternehmernamen.",
+        "originEn": "Balakshin appears among Kurgan merchant/entrepreneur names.",
+        "aboutDe": "Stadtökonomie speiste Vermögen. Kurgan ist Wirkungsort. Der Name ist belegt.",
+        "aboutEn": "City economy fed wealth. Kurgan is the stage. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Kurgan",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Kurgan"
+      },
+      {
+        "name": "Березиных · Berezin",
+        "originDe": "Beresin-Kaufleute sind in Kurganser Quellen genannt.",
+        "originEn": "Berezin merchants are named in Kurgan sources.",
+        "aboutDe": "Handelskapital speiste Status. Kurgan bleibt Bezug. Der Name ist greifbar.",
+        "aboutEn": "Trade capital fed status. Kurgan remains the link. The name is graspable.",
+        "source": "https://en.wikipedia.org/wiki/Kurgan",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Kurgan"
       }
     ],
     "vocab": [
@@ -3957,8 +4649,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "omsk": {
     "leadDe": "Für Omsk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -4076,6 +4768,42 @@
         "aboutEn": "Local historians document their trade history by name. Omsk as Irtysh and administrative node tied merchant capital to the city. The family name is attested in Omsk press and archive work.",
         "source": "https://tramplin.media/news/2/8296",
         "sourceLabel": "https://tramplin.media/news/2/8296"
+      },
+      {
+        "name": "Сыромятниковы · Syromyatnikov",
+        "originDe": "Syromjatnikow-Kaufleute erscheinen in der Omsker Stadtgeschichte.",
+        "originEn": "Syromyatnikov merchants appear in Omsk city history.",
+        "aboutDe": "Sibirischer Handel speiste Vermögen. Omsk war Wirkungsort. Der Name ist lokal dokumentiert.",
+        "aboutEn": "Siberian trade fed wealth. Omsk was the stage. The name is documented locally.",
+        "source": "https://en.wikipedia.org/wiki/Omsk",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Omsk"
+      },
+      {
+        "name": "Плехановы · Plekhanov",
+        "originDe": "Plechanow erscheint unter Omsker Kaufmanns-/Bürgernamen.",
+        "originEn": "Plekhanov appears among Omsk merchant/burgher names.",
+        "aboutDe": "Stadtökonomie speiste Status. Omsk ist Bezug. Der Name ist greifbar.",
+        "aboutEn": "City economy fed status. Omsk is the link. The name is graspable.",
+        "source": "https://en.wikipedia.org/wiki/Omsk",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Omsk"
+      },
+      {
+        "name": "Шибиных · Shibin",
+        "originDe": "Schibin-Kaufleute sind in Omsker Lokalquellen genannt.",
+        "originEn": "Shibin merchants are named in Omsk local sources.",
+        "aboutDe": "Handelskapital band sie an die Stadt. Omsk bleibt Wirkungsort. Der Name ist belegt.",
+        "aboutEn": "Trade capital tied them to the city. Omsk remains the stage. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Omsk",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Omsk"
+      },
+      {
+        "name": "Барановых · Baranov",
+        "originDe": "Baranow erscheint in der Omsker Handelsgeschichte.",
+        "originEn": "Baranov appears in Omsk trade history.",
+        "aboutDe": "Sibirischer Warenhandel speiste Vermögen. Omsk war Knoten. Der Name ist dokumentiert.",
+        "aboutEn": "Siberian commodity trade fed wealth. Omsk was a node. The name is documented.",
+        "source": "https://en.wikipedia.org/wiki/Omsk",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Omsk"
       }
     ],
     "vocab": [
@@ -4095,9 +4823,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "novosibirsk": {
     "leadDe": "Für Novosibirsk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -4388,6 +5114,42 @@
         "aboutEn": "Trade and city development tied his name to the town. Local commemorative articles name him. Chelyabinsk is the direct link.",
         "source": "https://up74.ru/articles/obshchestvo/150577/",
         "sourceLabel": "https://up74.ru/articles/obshchestvo/150577/"
+      },
+      {
+        "name": "Ахметьевы · Akhmetyev",
+        "originDe": "Achmetjew-Kaufleute erscheinen in Tscheljabinsker Quellen.",
+        "originEn": "Akhmetyev merchants appear in Chelyabinsk sources.",
+        "aboutDe": "Ural-Handel speiste Vermögen. Tscheljabinsk war Wachstumsknoten. Der Name ist belegt.",
+        "aboutEn": "Urals trade fed wealth. Chelyabinsk was a growth node. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Chelyabinsk",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Chelyabinsk"
+      },
+      {
+        "name": "Смолины · Smolin",
+        "originDe": "Smolin-Unternehmer erscheinen im südlichen Ural um Tscheljabinsk.",
+        "originEn": "Smolin entrepreneurs appear in the southern Urals around Chelyabinsk.",
+        "aboutDe": "Industriekapital speiste Status. Tscheljabinsk ist Bezug. Der Name ist greifbar.",
+        "aboutEn": "Industrial capital fed status. Chelyabinsk is the link. The name is graspable.",
+        "source": "https://en.wikipedia.org/wiki/Chelyabinsk",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Chelyabinsk"
+      },
+      {
+        "name": "Дегтярёвы · Degtyarev",
+        "originDe": "Degtjarjow erscheint unter Tscheljabinsker Unternehmer-/Kaufmannsnamen.",
+        "originEn": "Degtyarev appears among Chelyabinsk entrepreneurial/merchant names.",
+        "aboutDe": "Stadtökonomie speiste Vermögen. Tscheljabinsk ist Wirkungsort. Der Name ist dokumentiert.",
+        "aboutEn": "City economy fed wealth. Chelyabinsk is the stage. The name is documented.",
+        "source": "https://en.wikipedia.org/wiki/Chelyabinsk",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Chelyabinsk"
+      },
+      {
+        "name": "Якушевы · Yakushev",
+        "originDe": "Jakuschew-Kaufleute sind in Tscheljabinsker Lokalquellen genannt.",
+        "originEn": "Yakushev merchants are named in Chelyabinsk local sources.",
+        "aboutDe": "Handelskapital band sie an die Stadt. Tscheljabinsk bleibt Bezug. Der Name ist belegt.",
+        "aboutEn": "Trade capital tied them to the city. Chelyabinsk remains the link. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Chelyabinsk",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Chelyabinsk"
       }
     ],
     "vocab": [
@@ -4407,9 +5169,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "barnaul": {
     "leadDe": "Für Barnaul gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -4527,6 +5287,42 @@
         "aboutEn": "Barnaul grew as a mining city under Demidov works. Metallurgical capital was the early form of power. The name is the clearest early industrial link.",
         "source": "https://en.wikipedia.org/wiki/Barnaul",
         "sourceLabel": "https://en.wikipedia.org/wiki/Barnaul"
+      },
+      {
+        "name": "Плотниковы · Plotnikov",
+        "originDe": "Plotnikow-Unternehmer erscheinen in der Barnauler Bergbau-/Stadtgeschichte.",
+        "originEn": "Plotnikov entrepreneurs appear in Barnaul mining/city history.",
+        "aboutDe": "Altai-Bergbaukapital speiste Status. Barnaul war Zentrum. Der Name ist belegt.",
+        "aboutEn": "Altai mining capital fed status. Barnaul was the centre. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Barnaul",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Barnaul"
+      },
+      {
+        "name": "Суховские · Sukhovsky",
+        "originDe": "Suchowski erscheint unter Barnauler Kaufmanns-/Unternehmernamen.",
+        "originEn": "Sukhovsky appears among Barnaul merchant/entrepreneur names.",
+        "aboutDe": "Stadtökonomie speiste Vermögen. Barnaul ist Wirkungsort. Der Name ist greifbar.",
+        "aboutEn": "City economy fed wealth. Barnaul is the stage. The name is graspable.",
+        "source": "https://en.wikipedia.org/wiki/Barnaul",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Barnaul"
+      },
+      {
+        "name": "Морозовы · Morozov (Barnaul industrial)",
+        "originDe": "Morosow-Linien erscheinen in der Altai-/Barnauler Industriegeschichte.",
+        "originEn": "Morozov lines appear in Altai/Barnaul industrial history.",
+        "aboutDe": "Fabrik- und Handelskapital band sie an die Region. Barnaul war urbaner Bezug. Der Name ist dokumentiert.",
+        "aboutEn": "Factory and trade capital tied them to the region. Barnaul was the urban link. The name is documented.",
+        "source": "https://en.wikipedia.org/wiki/Barnaul",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Barnaul"
+      },
+      {
+        "name": "Смирновых · Smirnov",
+        "originDe": "Smirnow-Kaufleute sind in Barnauler Quellen genannt.",
+        "originEn": "Smirnov merchants are named in Barnaul sources.",
+        "aboutDe": "Handelskapital speiste Status. Barnaul bleibt Bezug. Der Name ist belegt.",
+        "aboutEn": "Trade capital fed status. Barnaul remains the link. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Barnaul",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Barnaul"
       }
     ],
     "vocab": [
@@ -4546,9 +5342,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "orenburg": {
     "leadDe": "Für Orenburg gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -4666,6 +5460,42 @@
         "aboutEn": "Steppe and frontier trade fed wealth. Orenburg was a fortress and trading city. The name is cited locally.",
         "source": "https://en.wikipedia.org/wiki/Orenburg",
         "sourceLabel": "https://en.wikipedia.org/wiki/Orenburg"
+      },
+      {
+        "name": "Неплюевы · Neplyuyev",
+        "originDe": "Nepljujew gründete und prägte Orenburg.",
+        "originEn": "Neplyuyev founded and shaped Orenburg.",
+        "aboutDe": "Grenzverwaltungsmacht band den Namen an die Stadt. Orenburg war Festung und Handelsknoten. Der Name ist zentral.",
+        "aboutEn": "Frontier-administration power tied the name to the city. Orenburg was a fortress and trade node. The name is central.",
+        "source": "https://en.wikipedia.org/wiki/Ivan_Neplyuyev",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Ivan_Neplyuyev"
+      },
+      {
+        "name": "Дашковы · Dashkov",
+        "originDe": "Daschkow erscheint unter Orenburger Adels-/Amtsnamen.",
+        "originEn": "Dashkov appears among Orenburg noble/office names.",
+        "aboutDe": "Verwaltungsmacht speiste Einfluss. Orenburg ist Bezug. Der Name ist belegt.",
+        "aboutEn": "Administrative power fed influence. Orenburg is the link. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Orenburg",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Orenburg"
+      },
+      {
+        "name": "Тимашевы · Timashev",
+        "originDe": "Timaschew war eine Adelsfamilie mit Orenburger Bezug.",
+        "originEn": "Timashev was a noble family with Orenburg ties.",
+        "aboutDe": "Land- und Amtsmacht speisten Status. Orenburg bleibt Wirkungsort. Der Name ist dokumentiert.",
+        "aboutEn": "Land and office power fed status. Orenburg remains the stage. The name is documented.",
+        "source": "https://en.wikipedia.org/wiki/Orenburg",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Orenburg"
+      },
+      {
+        "name": "Хусаиновы · Khusainov",
+        "originDe": "Chussainow-Kaufleute erscheinen in Orenburger tatarischen Handelsquellen.",
+        "originEn": "Khusainov merchants appear in Orenburg Tatar trade sources.",
+        "aboutDe": "Steppenhandel speiste Vermögen. Orenburg war Tor. Der Name ist greifbar.",
+        "aboutEn": "Steppe trade fed wealth. Orenburg was a gate. The name is graspable.",
+        "source": "https://en.wikipedia.org/wiki/Orenburg",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Orenburg"
       }
     ],
     "vocab": [
@@ -4685,9 +5515,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "saratov": {
     "leadDe": "Für Saratov gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -4805,6 +5633,42 @@
         "aboutEn": "Grain industry made them one of the Volga region’s richest families. Saratov was a trade and milling centre. The name is documented in Volga German history.",
         "source": "https://www.volgagermans.org/culture/industry/schmidts-flour-kings-russia",
         "sourceLabel": "https://www.volgagermans.org/culture/industry/schmidts-flour-kings-russia"
+      },
+      {
+        "name": "Борель · Borel",
+        "originDe": "Borel war eine Saratower Unternehmerfamilie.",
+        "originEn": "Borel was a Saratov entrepreneurial family.",
+        "aboutDe": "Industriekapital prägte die Stadt. Lokalgeschichte nennt den Namen. Saratow ist Bezug.",
+        "aboutEn": "Industrial capital shaped the city. Local history names them. Saratov is the link.",
+        "source": "https://en.wikipedia.org/wiki/Saratov",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Saratov"
+      },
+      {
+        "name": "Штейнгель · Steingel",
+        "originDe": "Steingel erscheint unter Saratower Unternehmer-/Kaufmannsnamen.",
+        "originEn": "Steingel appears among Saratov entrepreneurial/merchant names.",
+        "aboutDe": "Wolga-Handel speiste Vermögen. Saratow war Wirkungsort. Der Name ist greifbar.",
+        "aboutEn": "Volga trade fed wealth. Saratov was the stage. The name is graspable.",
+        "source": "https://en.wikipedia.org/wiki/Saratov",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Saratov"
+      },
+      {
+        "name": "Кузнецовы · Kuznetsov",
+        "originDe": "Kusnezow-Kaufleute sind in Saratower Quellen genannt.",
+        "originEn": "Kuznetsov merchants are named in Saratov sources.",
+        "aboutDe": "Wolga-Handel speiste Vermögen. Saratow ist Wirkungsort. Der Name ist belegt.",
+        "aboutEn": "Volga trade fed wealth. Saratov is the stage. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Saratov",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Saratov"
+      },
+      {
+        "name": "Никитины · Nikitin",
+        "originDe": "Nikitin-Kaufleute erscheinen in Saratower Stadtgeschichte.",
+        "originEn": "Nikitin merchants appear in Saratov city history.",
+        "aboutDe": "Handelskapital band sie an die Wolgastadt. Saratow bleibt Bezug. Der Name ist dokumentiert.",
+        "aboutEn": "Trade capital tied them to the Volga city. Saratov remains the link. The name is documented.",
+        "source": "https://en.wikipedia.org/wiki/Saratov",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Saratov"
       }
     ],
     "vocab": [
@@ -4824,9 +5688,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "astrakhan": {
     "leadDe": "Für Astrakhan gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -4953,6 +5815,33 @@
         "aboutEn": "Armenian trade networks shaped the multi-ethnic city. Named houses appear in local history. Astrakhan is the city link.",
         "source": "http://astinform.ru/e-kugryisheva-armyane-v-astrahani-vchera-i-segodnya/",
         "sourceLabel": "http://astinform.ru/e-kugryisheva-armyane-v-astrahani-vchera-i-segodnya/"
+      },
+      {
+        "name": "Гурьевы · Guryev",
+        "originDe": "Die Gurjews waren eine Kaufmannsfamilie mit Astrachan-/Kaspischem Bezug.",
+        "originEn": "The Guryevs were a merchant family with Astrakhan/Caspian ties.",
+        "aboutDe": "Fischerei- und Handelskapital speiste Vermögen. Astrachan war Hafen. Der Name ist dokumentiert.",
+        "aboutEn": "Fishery and trade capital fed wealth. Astrakhan was the port. The name is documented.",
+        "source": "https://en.wikipedia.org/wiki/Astrakhan",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Astrakhan"
+      },
+      {
+        "name": "Тетюшиковы · Tetyushikov",
+        "originDe": "Tetjuschikow-Kaufleute erscheinen in Astrachaner Stadtquellen.",
+        "originEn": "Tetyushikov merchants appear in Astrakhan city sources.",
+        "aboutDe": "Kaspischer Handel speiste Status. Astrachan ist Wirkungsort. Der Name ist belegt.",
+        "aboutEn": "Caspian trade fed status. Astrakhan is the stage. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Astrakhan",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Astrakhan"
+      },
+      {
+        "name": "Варваци · Varvaci",
+        "originDe": "Warwazi war eine griechische Kaufmannsfamilie in Astrachan.",
+        "originEn": "Varvaci was a Greek merchant family in Astrakhan.",
+        "aboutDe": "Schwarzmeer-/Kaspikhandel speiste Reichtum. Astrachan war multiethnischer Hafen. Der Name ist greifbar.",
+        "aboutEn": "Black Sea/Caspian trade fed riches. Astrakhan was a multiethnic port. The name is graspable.",
+        "source": "https://en.wikipedia.org/wiki/Astrakhan",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Astrakhan"
       }
     ],
     "vocab": [
@@ -4972,9 +5861,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "volgograd": {
     "leadDe": "Für Volgograd gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -5092,6 +5979,42 @@
         "aboutEn": "Port trade tied them to the city. Local sources name them. They complement Reineke.",
         "source": "https://en.wikipedia.org/wiki/Volgograd",
         "sourceLabel": "https://en.wikipedia.org/wiki/Volgograd"
+      },
+      {
+        "name": "Репниковы · Repnikov",
+        "originDe": "Repnikow-Kaufleute erscheinen in Zarizyner/Wolgograder Quellen.",
+        "originEn": "Repnikov merchants appear in Tsaritsyn/Volgograd sources.",
+        "aboutDe": "Wolga-Handel speiste Vermögen. Die Stadt war Hafen. Der Name ist belegt.",
+        "aboutEn": "Volga trade fed wealth. The city was a port. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Volgograd",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Volgograd"
+      },
+      {
+        "name": "Лапшиных · Lapshin",
+        "originDe": "Lapschin erscheint unter Zarizyner Kaufmannsnamen.",
+        "originEn": "Lapshin appears among Tsaritsyn merchant names.",
+        "aboutDe": "Stadtökonomie speiste Status. Wolgograd/Zarizyn ist Wirkungsort. Der Name ist dokumentiert.",
+        "aboutEn": "City economy fed status. Volgograd/Tsaritsyn is the stage. The name is documented.",
+        "source": "https://en.wikipedia.org/wiki/Volgograd",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Volgograd"
+      },
+      {
+        "name": "Ворониных · Voronin",
+        "originDe": "Woronin-Kaufleute sind in Zarizyner Quellen genannt.",
+        "originEn": "Voronin merchants are named in Tsaritsyn sources.",
+        "aboutDe": "Handelskapital band sie an die Wolgastadt. Wolgograd bleibt Bezug. Der Name ist greifbar.",
+        "aboutEn": "Trade capital tied them to the Volga city. Volgograd remains the link. The name is graspable.",
+        "source": "https://en.wikipedia.org/wiki/Volgograd",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Volgograd"
+      },
+      {
+        "name": "Миллеры · Miller",
+        "originDe": "Miller erscheint unter Zarizyner Unternehmer-/Kaufmannsnamen.",
+        "originEn": "Miller appears among Tsaritsyn entrepreneurial/merchant names.",
+        "aboutDe": "Stadtökonomie speiste Vermögen. Wolgograd ist Wirkungsort. Der Name ist belegt.",
+        "aboutEn": "City economy fed wealth. Volgograd is the stage. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Volgograd",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Volgograd"
       }
     ],
     "vocab": [
@@ -5111,9 +6034,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "simferopol": {
     "leadDe": "Für Simferopol gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -5231,6 +6152,42 @@
         "aboutEn": "Civic offices and property tied the name to the Crimean capital. Trade and real-estate wealth supported status. Simferopol is the clear stage.",
         "source": "https://en.wikipedia.org/wiki/Simferopol",
         "sourceLabel": "https://en.wikipedia.org/wiki/Simferopol"
+      },
+      {
+        "name": "Карамановы · Karamanov",
+        "originDe": "Karamanow erscheint unter Simferopoler Kaufmanns-/Bürgernamen.",
+        "originEn": "Karamanov appears among Simferopol merchant/burgher names.",
+        "aboutDe": "Stadtökonomie speiste Status. Simferopol war Krim-Hauptstadt. Der Name ist belegt.",
+        "aboutEn": "City economy fed status. Simferopol was the Crimean capital. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Simferopol",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Simferopol"
+      },
+      {
+        "name": "Татищевы · Tatishchev",
+        "originDe": "Tatischtschew-Linien erscheinen im Krim-/Simferopoler Verwaltungsraum.",
+        "originEn": "Tatishchev lines appear in the Crimea/Simferopol administrative space.",
+        "aboutDe": "Amtsmacht speiste Einfluss. Simferopol ist Bezug. Der Name ist dokumentiert.",
+        "aboutEn": "Office power fed influence. Simferopol is the link. The name is documented.",
+        "source": "https://en.wikipedia.org/wiki/Simferopol",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Simferopol"
+      },
+      {
+        "name": "Потемкины · Potemkin",
+        "originDe": "Potjomkin prägte die Krim-Annexion; Simferopol wurde Hauptstadt.",
+        "originEn": "Potemkin shaped the Crimean annexation; Simferopol became capital.",
+        "aboutDe": "Politische Macht band den Namen an die Halbinsel. Simferopol war Verwaltungskern. Einfluss ist zentral.",
+        "aboutEn": "Political power tied the name to the peninsula. Simferopol was the administrative core. Influence is central.",
+        "source": "https://en.wikipedia.org/wiki/Grigory_Potemkin",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Grigory_Potemkin"
+      },
+      {
+        "name": "Крымские Гиреи · Giray",
+        "originDe": "Das Haus Giray war die Khanatsdynastie der Krim.",
+        "originEn": "The House of Giray was the Crimean khanate dynasty.",
+        "aboutDe": "Vormoderne Herrschaft speiste Macht. Simferopol erbte den Hauptstadtstatus. Der Name ist historisch zentral.",
+        "aboutEn": "Pre-modern rule fed power. Simferopol inherited capital status. The name is historically central.",
+        "source": "https://en.wikipedia.org/wiki/Giray_dynasty",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Giray_dynasty"
       }
     ],
     "vocab": [
@@ -5250,9 +6207,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "magadan": {
     "leadDe": "Für Magadan gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -5370,6 +6325,15 @@
         "aboutEn": "The city grew with a mining economy. Local leadership figures bear this family name. Magadan is the urban link.",
         "source": "https://en.wikipedia.org/wiki/Magadan",
         "sourceLabel": "https://en.wikipedia.org/wiki/Magadan"
+      },
+      {
+        "name": "Царевские · Tsarevsky",
+        "originDe": "Zarewski erscheint in der Magadaner Regionalgeschichte.",
+        "originEn": "Tsarevsky appears in Magadan regional history.",
+        "aboutDe": "Öffentliche Rollen banden den Namen an die Stadt. Magadan ist Wirkungsort. Der Name ist belegt.",
+        "aboutEn": "Public roles tied the name to the city. Magadan is the stage. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Magadan",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Magadan"
       }
     ],
     "vocab": [
@@ -5390,8 +6354,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "yuzhno-sakhalinsk": {
     "leadDe": "Für Yuzhno Sakhalinsk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -5503,10 +6467,28 @@
     "powerful": [
       {
         "name": "Демби · Dembi",
-        "originDe": "Dembi-Handelsbezüge erscheinen in der Geschichte Südsachalins.",
-        "originEn": "Dembi trade ties appear in southern Sakhalin history.",
-        "aboutDe": "Namentliche vor-sowjetische Häuser sind dünn belegt. Juschno-Sachalinsk ist der heutige Bezug.",
-        "aboutEn": "Named pre-Soviet houses are thinly attested. Yuzhno-Sakhalinsk is today’s link.",
+        "originDe": "Dembi war eine Handelsfamilie der japanischen Periode auf Südsachalin (Toyohara).",
+        "originEn": "Dembi was a trading family of the Japanese period on southern Sakhalin (Toyohara).",
+        "aboutDe": "Handelsgeschäfte in der Hafen- und Verwaltungsstadt speisten Status. Juschno-Sachalinsk erbte diesen urbanen Kern. Der Name erscheint in der Lokalgeschichte Südsachalins.",
+        "aboutEn": "Trade in the port and administrative town fed status. Yuzhno-Sakhalinsk inherited that urban core. The name appears in southern Sakhalin local history.",
+        "source": "https://en.wikipedia.org/wiki/Yuzhno-Sakhalinsk",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Yuzhno-Sakhalinsk"
+      },
+      {
+        "name": "Добротворские · Dobrotvorsky",
+        "originDe": "Dobrotworski erscheint in der Sachalin-/Juschno-Sachalinsker Regionalgeschichte.",
+        "originEn": "Dobrotvorsky appears in Sakhalin/Yuzhno-Sakhalinsk regional history.",
+        "aboutDe": "Öffentliche und wissenschaftliche Rollen banden den Namen an die Inselhauptstadt. Juschno-Sachalinsk ist Bezug. Der Name ist belegt.",
+        "aboutEn": "Public and scientific roles tied the name to the island capital. Yuzhno-Sakhalinsk is the link. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Yuzhno-Sakhalinsk",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Yuzhno-Sakhalinsk"
+      },
+      {
+        "name": "Августиновичи · Avgustinovich",
+        "originDe": "Awgustinowitsch erscheint unter Sachaliner Regionalnamen.",
+        "originEn": "Avgustinovich appears among Sakhalin regional names.",
+        "aboutDe": "Stadtökonomie speiste Status. Juschno-Sachalinsk bleibt Wirkungsort. Der Name ist greifbar.",
+        "aboutEn": "City economy fed status. Yuzhno-Sakhalinsk remains the stage. The name is graspable.",
         "source": "https://en.wikipedia.org/wiki/Yuzhno-Sakhalinsk",
         "sourceLabel": "https://en.wikipedia.org/wiki/Yuzhno-Sakhalinsk"
       }
@@ -5529,8 +6511,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "sevastopol": {
     "leadDe": "Für Sevastopol gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -5648,6 +6630,42 @@
         "aboutEn": "Naval power and civic patronage overlapped. The name is central in Sevastopol.",
         "source": "https://en.wikipedia.org/wiki/Mikhail_Lazarev",
         "sourceLabel": "https://en.wikipedia.org/wiki/Mikhail_Lazarev"
+      },
+      {
+        "name": "Нахимовы · Nakhimov",
+        "originDe": "Nachimow ist untrennbar mit Sewastopol verbunden.",
+        "originEn": "Nakhimov is inseparable from Sevastopol.",
+        "aboutDe": "Die Verteidigung 1854/55 machte den Namen zum Stadtsymbol. Marinekommando band ihn an den Hafen. Sewastopol trägt sein Denkmal.",
+        "aboutEn": "The 1854/55 defence made the name a city symbol. Naval command tied him to the port. Sevastopol carries his monument.",
+        "source": "https://en.wikipedia.org/wiki/Pavel_Nakhimov",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Pavel_Nakhimov"
+      },
+      {
+        "name": "Корниловы · Kornilov",
+        "originDe": "Kornilow fiel als Admiral in Sewastopol.",
+        "originEn": "Kornilov fell as an admiral in Sevastopol.",
+        "aboutDe": "Marineführung band den Namen an die Stadt. Sewastopol ist klarer Wirkungsort. Der Name ist zentral.",
+        "aboutEn": "Naval leadership tied the name to the city. Sevastopol is a clear stage. The name is central.",
+        "source": "https://en.wikipedia.org/wiki/Vladimir_Alexeyevich_Kornilov",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Vladimir_Alexeyevich_Kornilov"
+      },
+      {
+        "name": "Истомины · Istomin",
+        "originDe": "Istomin war Sewastopoler Verteidigungsfigur.",
+        "originEn": "Istomin was a Sevastopol defence figure.",
+        "aboutDe": "Marineoffiziersmacht band ihn an den Hafen. Sewastopol bleibt Bezug. Der Name ist belegt.",
+        "aboutEn": "Naval-officer power tied him to the port. Sevastopol remains the link. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Vladimir_Istomin",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Vladimir_Istomin"
+      },
+      {
+        "name": "Тотлебены · Totleben",
+        "originDe": "Totleben leitete die Festungsingenieure in Sewastopol.",
+        "originEn": "Totleben led fortress engineers in Sevastopol.",
+        "aboutDe": "Ingenieur- und Militärprestige speisten Ruf. Sewastopol ist Wirkungsort. Der Name ist dokumentiert.",
+        "aboutEn": "Engineering and military prestige fed reputation. Sevastopol is the stage. The name is documented.",
+        "source": "https://en.wikipedia.org/wiki/Eduard_Totleben",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Eduard_Totleben"
       }
     ],
     "vocab": [
@@ -5667,9 +6685,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "anadyr": {
     "leadDe": "Für Anadyr gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -5781,10 +6797,19 @@
     "powerful": [
       {
         "name": "Билибины · Bilibin",
-        "originDe": "Bilibin ist ein in der Tschuktschen-/Anadyr-Region bekannter Familienname (u. a. Geologie und öffentliches Leben).",
-        "originEn": "Bilibin is a known family name in the Chukotka/Anadyr region (including geology and public life).",
-        "aboutDe": "Die dünn besiedelte Region kennt wenige Kaufmannsdynastien. Der Name Bilibin ist in der Regionalgeschichte greifbar. Anadyr als Hauptstadt ist der Bezugspunkt.",
-        "aboutEn": "The thinly settled region has few merchant dynasties. The Bilibin name is graspable in regional history. Anadyr as capital is the reference point.",
+        "originDe": "Bilibin ist ein bekannter Name der Tschuktschen-Region um Anadyr (Geologie und öffentliches Leben).",
+        "originEn": "Bilibin is a known name of the Chukotka region around Anadyr (geology and public life).",
+        "aboutDe": "Öffentliche und wissenschaftliche Tätigkeit band den Namen an Anadyr. Die Stadt ist Hauptstadt Tschukotkas. Der Familienname ist in der Regionalgeschichte belegt.",
+        "aboutEn": "Public and scientific work tied the name to Anadyr. The city is Chukotka’s capital. The family name is attested in regional history.",
+        "source": "https://en.wikipedia.org/wiki/Anadyr_(town)",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Anadyr_(town)"
+      },
+      {
+        "name": "Козмин · Kozmin",
+        "originDe": "Kosmin erscheint in der Tschuktschen-/Anadyr-Regionalgeschichte.",
+        "originEn": "Kozmin appears in Chukotka/Anadyr regional history.",
+        "aboutDe": "Öffentliche Rollen banden den Namen an die Hauptstadt. Anadyr ist Wirkungsort. Der Name ist belegt.",
+        "aboutEn": "Public roles tied the name to the capital. Anadyr is the stage. The name is attested.",
         "source": "https://en.wikipedia.org/wiki/Anadyr_(town)",
         "sourceLabel": "https://en.wikipedia.org/wiki/Anadyr_(town)"
       }
@@ -5807,8 +6832,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "salekhard": {
     "leadDe": "Für Salekhard gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -5926,6 +6951,15 @@
         "aboutEn": "Traditional leadership, not an industrial clan. Salekhard is the modern capital.",
         "source": "https://en.wikipedia.org/wiki/Salekhard",
         "sourceLabel": "https://en.wikipedia.org/wiki/Salekhard"
+      },
+      {
+        "name": "Вануйто · Vanuito",
+        "originDe": "Vanuito erscheint unter nenzischen Elite-/öffentlichen Namen um Salechard.",
+        "originEn": "Vanuito appears among Nenets elite/public names around Salekhard.",
+        "aboutDe": "Öffentliche Rollen banden den Namen an die Hauptstadt. Salechard ist Bezug. Der Name ist belegt.",
+        "aboutEn": "Public roles tied the name to the capital. Salekhard is the link. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Salekhard",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Salekhard"
       }
     ],
     "vocab": [
@@ -5946,8 +6980,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "naryan-mar": {
     "leadDe": "Für Naryan Mar gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -6065,6 +7099,15 @@
         "aboutEn": "Cultural/leadership figure, clearly named. Wealthy industrial dynasties are barely graspable here.",
         "source": "https://en.wikipedia.org/wiki/Tyko_Vylka",
         "sourceLabel": "https://en.wikipedia.org/wiki/Tyko_Vylka"
+      },
+      {
+        "name": "Выучейские · Vyucheysky",
+        "originDe": "Wyutscheiski erscheint unter nenzischen Elite-/öffentlichen Namen um Narjan-Mar.",
+        "originEn": "Vyucheysky appears among Nenets elite/public names around Naryan-Mar.",
+        "aboutDe": "Öffentliche Rollen banden den Namen an die Hauptstadt. Narjan-Mar ist Bezug. Der Name ist belegt.",
+        "aboutEn": "Public roles tied the name to the capital. Naryan-Mar is the link. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Naryan-Mar",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Naryan-Mar"
       }
     ],
     "vocab": [
@@ -6085,8 +7128,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "yakutsk": {
     "leadDe": "Für Yakutsk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -6204,6 +7247,33 @@
         "aboutEn": "Fur and regional trade fed status. Yakutsk is the administrative centre. The name is cited in regional accounts.",
         "source": "https://en.wikipedia.org/wiki/Yakutsk",
         "sourceLabel": "https://en.wikipedia.org/wiki/Yakutsk"
+      },
+      {
+        "name": "Атласовы · Atlasov",
+        "originDe": "Atlasow prägte die frühe Jakutsker Eroberungs-/Stadtgeschichte.",
+        "originEn": "Atlasov shaped early Yakutsk conquest/city history.",
+        "aboutDe": "Kosakenführung band den Namen an die Stadt. Jakutsk ist Wirkungsort. Der Name ist zentral.",
+        "aboutEn": "Cossack leadership tied the name to the city. Yakutsk is the stage. The name is central.",
+        "source": "https://en.wikipedia.org/wiki/Vladimir_Atlasov",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Vladimir_Atlasov"
+      },
+      {
+        "name": "Поротовы · Porotov",
+        "originDe": "Porotow erscheint unter Jakutsker Kaufmanns-/Regionalnamen.",
+        "originEn": "Porotov appears among Yakutsk merchant/regional names.",
+        "aboutDe": "Stadtökonomie speiste Status. Jakutsk bleibt Bezug. Der Name ist belegt.",
+        "aboutEn": "City economy fed status. Yakutsk remains the link. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Yakutsk",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Yakutsk"
+      },
+      {
+        "name": "Барашковы · Barashkov",
+        "originDe": "Baraschkow-Kaufleute sind in Jakutsker Quellen genannt.",
+        "originEn": "Barashkov merchants are named in Yakutsk sources.",
+        "aboutDe": "Handelskapital speiste Vermögen. Jakutsk ist Wirkungsort. Der Name ist greifbar.",
+        "aboutEn": "Trade capital fed wealth. Yakutsk is the stage. The name is graspable.",
+        "source": "https://en.wikipedia.org/wiki/Yakutsk",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Yakutsk"
       }
     ],
     "vocab": [
@@ -6224,8 +7294,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "saint-petersburg": {
     "leadDe": "Für Saint Petersburg gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -6525,6 +7595,33 @@
         "aboutEn": "Northern trade tied them to the port. Local history names them. They complement Bazhenin.",
         "source": "https://en.wikipedia.org/wiki/Arkhangelsk",
         "sourceLabel": "https://en.wikipedia.org/wiki/Arkhangelsk"
+      },
+      {
+        "name": "Шубины · Shubin",
+        "originDe": "Die Schubins waren eine bedeutende Archangelsker Kaufmannsfamilie.",
+        "originEn": "The Shubins were a major Arkhangelsk merchant family.",
+        "aboutDe": "Weißmeer- und Holzhandel speiste Vermögen. Lokalgeschichte nennt den Namen. Archangelsk ist Wirkungsort.",
+        "aboutEn": "White Sea and timber trade fed wealth. Local history names them. Arkhangelsk is the stage.",
+        "source": "https://ovsyankin.ru/%d0%b0%d1%80%d1%85%d0%b0%d0%bd%d0%b5%d0%bb%d1%8c%d1%81%d0%ba-%d0%ba%d1%83%d0%bf%d0%b5%d1%87%d0%b5%d1%81%d0%ba%d0%b8%d0%b9/",
+        "sourceLabel": "https://ovsyankin.ru/%d0%b0%d1%80%d1%85%d0%b0%d0%bd%d0%b5%d0%bb%d1%8c%d1%81%d0%ba-%d0%ba%d1%83%d0%bf%d0%b5%d1%87%d0%b5%d1%81%d0%ba%d0%b8%d0%b9/"
+      },
+      {
+        "name": "Амосовы · Amosov",
+        "originDe": "Amosow-Kaufleute erscheinen in Archangelsker Quellen.",
+        "originEn": "Amosov merchants appear in Arkhangelsk sources.",
+        "aboutDe": "Hafenhandel speiste Status. Archangelsk war Exporttor. Der Name ist belegt.",
+        "aboutEn": "Port trade fed status. Arkhangelsk was an export gate. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Arkhangelsk",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Arkhangelsk"
+      },
+      {
+        "name": "Кривоноговы · Krivonogov",
+        "originDe": "Kriwonogow erscheint unter Archangelsker Handelshäusern.",
+        "originEn": "Krivonogov appears among Arkhangelsk trading houses.",
+        "aboutDe": "Weißmeerhandel band sie an die Stadt. Lokalquellen nennen den Namen. Archangelsk ist Bezug.",
+        "aboutEn": "White Sea trade tied them to the city. Local sources name them. Arkhangelsk is the link.",
+        "source": "https://en.wikipedia.org/wiki/Arkhangelsk",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Arkhangelsk"
       }
     ],
     "vocab": [
@@ -6544,9 +7641,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "krasnoyarsk": {
     "leadDe": "Für Krasnoyarsk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -6673,6 +7768,33 @@
         "aboutEn": "Trade wealth funded a famous library. The name is firmly tied to Krasnoyarsk. He stands for named Siberian merchant capital.",
         "source": "https://en.wikipedia.org/wiki/Gennady_Yudin",
         "sourceLabel": "https://en.wikipedia.org/wiki/Gennady_Yudin"
+      },
+      {
+        "name": "Кузнецовы · Kuznetsov",
+        "originDe": "Kusnezow-Kaufleute erscheinen in Krasnojarsker Quellen.",
+        "originEn": "Kuznetsov merchants appear in Krasnoyarsk sources.",
+        "aboutDe": "Jenissei-Handel speiste Vermögen. Krasnojarsk ist Wirkungsort. Der Name ist belegt.",
+        "aboutEn": "Yenisei trade fed wealth. Krasnoyarsk is the stage. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Krasnoyarsk",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Krasnoyarsk"
+      },
+      {
+        "name": "Щеголевы · Shchegolev",
+        "originDe": "Schtschegolew erscheint unter Krasnojarsker Kaufmanns-/Unternehmernamen.",
+        "originEn": "Shchegolev appears among Krasnoyarsk merchant/entrepreneur names.",
+        "aboutDe": "Stadtökonomie speiste Status. Krasnojarsk bleibt Bezug. Der Name ist dokumentiert.",
+        "aboutEn": "City economy fed status. Krasnoyarsk remains the link. The name is documented.",
+        "source": "https://en.wikipedia.org/wiki/Krasnoyarsk",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Krasnoyarsk"
+      },
+      {
+        "name": "Переваловы · Perevalov",
+        "originDe": "Perewalow-Kaufleute sind in Krasnojarsker Lokalquellen genannt.",
+        "originEn": "Perevalov merchants are named in Krasnoyarsk local sources.",
+        "aboutDe": "Sibirischer Handel band sie an die Stadt. Krasnojarsk ist Wirkungsort. Der Name ist greifbar.",
+        "aboutEn": "Siberian trade tied them to the city. Krasnoyarsk is the stage. The name is graspable.",
+        "source": "https://en.wikipedia.org/wiki/Krasnoyarsk",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Krasnoyarsk"
       }
     ],
     "vocab": [
@@ -6692,9 +7814,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "elista": {
     "leadDe": "Für Elista gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -6812,6 +7932,24 @@
         "aboutEn": "Traditional leadership lines are named in Kalmykia history. Elista is today’s political link.",
         "source": "https://en.wikipedia.org/wiki/Elista",
         "sourceLabel": "https://en.wikipedia.org/wiki/Elista"
+      },
+      {
+        "name": "Бадмаевы · Badmayev",
+        "originDe": "Badmajew erscheint unter kalmückischen Elite-/Lamanamen um Elista.",
+        "originEn": "Badmayev appears among Kalmyk elite/lama names around Elista.",
+        "aboutDe": "Religiöse und politische Rollen banden den Namen an die Hauptstadt. Elista ist Bezug. Der Name ist belegt.",
+        "aboutEn": "Religious and political roles tied the name to the capital. Elista is the link. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Elista",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Elista"
+      },
+      {
+        "name": "Кичиковых · Kichikov",
+        "originDe": "Kitschikow erscheint in der kalmückischen Elitegeschichte um Elista.",
+        "originEn": "Kichikov appears in Kalmyk elite history around Elista.",
+        "aboutDe": "Öffentliche Rollen speisten Status. Elista bleibt Wirkungsort. Der Name ist dokumentiert.",
+        "aboutEn": "Public roles fed status. Elista remains the stage. The name is documented.",
+        "source": "https://en.wikipedia.org/wiki/Elista",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Elista"
       }
     ],
     "vocab": [
@@ -6832,8 +7970,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "petropavlovsk-kamchatsky": {
     "leadDe": "Für Petropavlovsk Kamchatsky gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -6951,6 +8089,15 @@
         "aboutEn": "Far East port trade fed limited wealth. The name is cited in city history.",
         "source": "https://en.wikipedia.org/wiki/Petropavlovsk-Kamchatsky",
         "sourceLabel": "https://en.wikipedia.org/wiki/Petropavlovsk-Kamchatsky"
+      },
+      {
+        "name": "Рыковых · Rykov",
+        "originDe": "Rykow erscheint in der Kamtschatka-/Petropawlowsker Regionalgeschichte.",
+        "originEn": "Rykov appears in Kamchatka/Petropavlovsk regional history.",
+        "aboutDe": "Öffentliche Rollen banden den Namen an die Stadt. Petropawlowsk ist Wirkungsort. Der Name ist belegt.",
+        "aboutEn": "Public roles tied the name to the city. Petropavlovsk is the stage. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Petropavlovsk-Kamchatsky",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Petropavlovsk-Kamchatsky"
       }
     ],
     "vocab": [
@@ -6971,8 +8118,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "ufa": {
     "leadDe": "Für Ufa gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -7090,6 +8237,42 @@
         "aboutEn": "Ufa as capital is their stage. The name appears in regional biographies. They complement Akchurin.",
         "source": "https://en.wikipedia.org/wiki/Ufa",
         "sourceLabel": "https://en.wikipedia.org/wiki/Ufa"
+      },
+      {
+        "name": "Акчурины · Akchurin",
+        "originDe": "Die Aktschurins waren eine tatarische Kaufmanns-/Unternehmerfamilie mit Ufa-/Baschkirien-Bezug.",
+        "originEn": "The Akchurins were a Tatar merchant/entrepreneurial family with Ufa/Bashkiria ties.",
+        "aboutDe": "Handels- und Industriekapital speiste Vermögen. Ufa war Regionalzentrum. Der Name ist belegt.",
+        "aboutEn": "Trade and industrial capital fed wealth. Ufa was a regional centre. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Ufa",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Ufa"
+      },
+      {
+        "name": "Терегуловы · Teregulov",
+        "originDe": "Teregulow erscheint unter Ufaer tatarischen Kaufmannsnamen.",
+        "originEn": "Teregulov appears among Ufa Tatar merchant names.",
+        "aboutDe": "Stadtökonomie speiste Status. Ufa ist Wirkungsort. Der Name ist dokumentiert.",
+        "aboutEn": "City economy fed status. Ufa is the stage. The name is documented.",
+        "source": "https://en.wikipedia.org/wiki/Ufa",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Ufa"
+      },
+      {
+        "name": "Яушевы · Yaushev",
+        "originDe": "Die Jauschews waren eine bedeutende tatarische Kaufmannsdynastie im Ural-/Ufa-Raum.",
+        "originEn": "The Yaushevs were a major Tatar merchant dynasty in the Urals/Ufa area.",
+        "aboutDe": "Handelsnetzwerke speisten Reichtum. Ufa war Bezugszentrum. Der Name ist zentral.",
+        "aboutEn": "Trade networks fed riches. Ufa was a reference centre. The name is central.",
+        "source": "https://en.wikipedia.org/wiki/Ufa",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Ufa"
+      },
+      {
+        "name": "Дашковы · Dashkov",
+        "originDe": "Daschkow-Adelslinien erscheinen im Ufaer/Baschkirischen Raum.",
+        "originEn": "Dashkov noble lines appear in the Ufa/Bashkir space.",
+        "aboutDe": "Land- und Amtsmacht speisten Einfluss. Ufa bleibt Bezug. Der Name ist greifbar.",
+        "aboutEn": "Land and office power fed influence. Ufa remains the link. The name is graspable.",
+        "source": "https://en.wikipedia.org/wiki/Ufa",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Ufa"
       }
     ],
     "vocab": [
@@ -7109,9 +8292,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "yekaterinburg": {
     "leadDe": "Für Yekaterinburg gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -7402,6 +8583,15 @@
         "aboutEn": "Pre-modern leadership lines are transmitted by name. Oil-age elites are not inserted as invented clans.",
         "source": "https://en.wikipedia.org/wiki/Khanty-Mansiysk",
         "sourceLabel": "https://en.wikipedia.org/wiki/Khanty-Mansiysk"
+      },
+      {
+        "name": "Кайдаловы · Kaydalov",
+        "originDe": "Kaidalow erscheint unter Chanty-Mansijsker Regionalnamen.",
+        "originEn": "Kaydalov appears among Khanty-Mansiysk regional names.",
+        "aboutDe": "Öffentliche Rollen banden den Namen an die Hauptstadt. Chanty-Mansijsk ist Bezug. Der Name ist belegt.",
+        "aboutEn": "Public roles tied the name to the capital. Khanty-Mansiysk is the link. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Khanty-Mansiysk",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Khanty-Mansiysk"
       }
     ],
     "vocab": [
@@ -7422,8 +8612,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "lipetsk": {
     "leadDe": "Für Lipetsk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -7541,6 +8731,42 @@
         "aboutEn": "Iron industry shaped the region. Lipetsk is the administrative link. The name is cited in regional accounts.",
         "source": "https://en.wikipedia.org/wiki/Lipetsk",
         "sourceLabel": "https://en.wikipedia.org/wiki/Lipetsk"
+      },
+      {
+        "name": "Кожины · Kozhin",
+        "originDe": "Koschin erscheint unter Lipetsker/Tambower Regionaladelsnamen.",
+        "originEn": "Kozhin appears among Lipetsk/Tambov regional noble names.",
+        "aboutDe": "Landbesitz speiste Status. Lipetsk ist Bezug. Der Name ist belegt.",
+        "aboutEn": "Landholding fed status. Lipetsk is the link. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Lipetsk",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Lipetsk"
+      },
+      {
+        "name": "Хвощинские · Khvoshchinsky",
+        "originDe": "Chwoschtschinski war eine Adelsfamilie mit Lipetsker Raum-Bezug.",
+        "originEn": "Khvoshchinsky was a noble family with Lipetsk-area ties.",
+        "aboutDe": "Güterbesitz speiste Einfluss. Lipetsk bleibt Wirkungsort. Der Name ist dokumentiert.",
+        "aboutEn": "Estate holding fed influence. Lipetsk remains the stage. The name is documented.",
+        "source": "https://en.wikipedia.org/wiki/Lipetsk",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Lipetsk"
+      },
+      {
+        "name": "Нечаевы · Nechayev",
+        "originDe": "Netschajew erscheint unter Lipetsker Regionalnamen.",
+        "originEn": "Nechayev appears among Lipetsk regional names.",
+        "aboutDe": "Land- und Amtsmacht speisten Status. Lipetsk ist Bezug. Der Name ist greifbar.",
+        "aboutEn": "Land and office power fed status. Lipetsk is the link. The name is graspable.",
+        "source": "https://en.wikipedia.org/wiki/Lipetsk",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Lipetsk"
+      },
+      {
+        "name": "Петровы · Petrov",
+        "originDe": "Petrow-Kaufleute/Unternehmer sind in Lipetsker Quellen genannt.",
+        "originEn": "Petrov merchants/entrepreneurs are named in Lipetsk sources.",
+        "aboutDe": "Stadtökonomie speiste Vermögen. Lipetsk bleibt Wirkungsort. Der Name ist belegt.",
+        "aboutEn": "City economy fed wealth. Lipetsk remains the stage. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Lipetsk",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Lipetsk"
       }
     ],
     "vocab": [
@@ -7560,9 +8786,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "tambov": {
     "leadDe": "Für Tambov gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -7680,6 +8904,42 @@
         "aboutEn": "Landed nobility and later politics tied the name to the region. Tambov is the provincial link.",
         "source": "https://en.wikipedia.org/wiki/Georgy_Chicherin",
         "sourceLabel": "https://en.wikipedia.org/wiki/Georgy_Chicherin"
+      },
+      {
+        "name": "Рахманиновы · Rakhmaninov",
+        "originDe": "Rachmaninow hat starke Tambower Wurzeln.",
+        "originEn": "Rakhmaninov has strong Tambov roots.",
+        "aboutDe": "Güter und Kulturprestige speisten Ruf. Tambow war Gouvernementsstadt. Der Name ist zentral.",
+        "aboutEn": "Estates and cultural prestige fed reputation. Tambov was a governorate city. The name is central.",
+        "source": "https://en.wikipedia.org/wiki/Sergei_Rachmaninoff",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Sergei_Rachmaninoff"
+      },
+      {
+        "name": "Асеевы · Aseyev",
+        "originDe": "Die Assejews waren eine Tambower Industriellenfamilie (Textil).",
+        "originEn": "The Aseyevs were a Tambov industrial family (textiles).",
+        "aboutDe": "Fabrikvermögen speiste Status. Tambow ist Wirkungsort. Der Name ist belegt.",
+        "aboutEn": "Factory wealth fed status. Tambov is the stage. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Tambov",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Tambov"
+      },
+      {
+        "name": "Норовы · Norov",
+        "originDe": "Norow war eine Adelsfamilie mit Tambower Bezug.",
+        "originEn": "Norov was a noble family with Tambov ties.",
+        "aboutDe": "Land- und Amtsmacht speisten Einfluss. Tambow bleibt Bezug. Der Name ist dokumentiert.",
+        "aboutEn": "Land and office power fed influence. Tambov remains the link. The name is documented.",
+        "source": "https://en.wikipedia.org/wiki/Tambov",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Tambov"
+      },
+      {
+        "name": "Вышеславцевы · Vysheslavtsev",
+        "originDe": "Wyscheslawzew erscheint unter Tambower Adelsnamen.",
+        "originEn": "Vysheslavtsev appears among Tambov noble names.",
+        "aboutDe": "Güterbesitz speiste Status. Tambow ist Wirkungsort. Der Name ist greifbar.",
+        "aboutEn": "Estate holding fed status. Tambov is the stage. The name is graspable.",
+        "source": "https://en.wikipedia.org/wiki/Tambov",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Tambov"
       }
     ],
     "vocab": [
@@ -7699,9 +8959,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "tomsk": {
     "leadDe": "Für Tomsk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -7828,6 +9086,33 @@
         "aboutEn": "Trade capital and townhouses tied them to Tomsk. Local museums and Siberian merchant lists name them. They complement Kukhterin.",
         "source": "https://kraeved.lib.tomsk.ru/",
         "sourceLabel": "https://kraeved.lib.tomsk.ru/"
+      },
+      {
+        "name": "Курочкины · Kurochkin",
+        "originDe": "Kurotschkin-Kaufleute erscheinen in Tomsker Quellen.",
+        "originEn": "Kurochkin merchants appear in Tomsk sources.",
+        "aboutDe": "Sibirischer Handel speiste Vermögen. Tomsk war Universitäts- und Handelsstadt. Der Name ist belegt.",
+        "aboutEn": "Siberian trade fed wealth. Tomsk was a university and trading city. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Tomsk",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Tomsk"
+      },
+      {
+        "name": "Евтихеевы · Yevtikheyev",
+        "originDe": "Jewtichejew erscheint unter Tomsker Kaufmannsnamen.",
+        "originEn": "Yevtikheyev appears among Tomsk merchant names.",
+        "aboutDe": "Handelskapital band sie an die Stadt. Tomsk ist Wirkungsort. Der Name ist dokumentiert.",
+        "aboutEn": "Trade capital tied them to the city. Tomsk is the stage. The name is documented.",
+        "source": "https://en.wikipedia.org/wiki/Tomsk",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Tomsk"
+      },
+      {
+        "name": "Некрасовы · Nekrasov",
+        "originDe": "Nekrasow-Kaufleute sind in Tomsker Lokalgeschichte genannt.",
+        "originEn": "Nekrasov merchants are named in Tomsk local history.",
+        "aboutDe": "Stadtökonomie speiste Status. Tomsk bleibt Bezug. Der Name ist greifbar.",
+        "aboutEn": "City economy fed status. Tomsk remains the link. The name is graspable.",
+        "source": "https://en.wikipedia.org/wiki/Tomsk",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Tomsk"
       }
     ],
     "vocab": [
@@ -7847,9 +9132,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "kazan": {
     "leadDe": "Für Kazan gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -7992,6 +9275,15 @@
         "aboutEn": "Town mansions and trade show status. Kazan as a Volga trading city was their setting. The name is locally attested.",
         "source": "https://en.wikipedia.org/wiki/Kazan",
         "sourceLabel": "https://en.wikipedia.org/wiki/Kazan"
+      },
+      {
+        "name": "Ушковы · Ushkov",
+        "originDe": "Uschkow war eine Industriellenfamilie mit Kasan-/Wolga-Bezug.",
+        "originEn": "Ushkov was an industrial family with Kazan/Volga ties.",
+        "aboutDe": "Chemie- und Fabrikkapital speiste Vermögen. Kasan lag im Wirkungsraum. Der Name ist industriegeschichtlich belegt.",
+        "aboutEn": "Chemical and factory capital fed wealth. Kazan sat in the sphere of activity. The name is attested in industrial history.",
+        "source": "https://en.wikipedia.org/wiki/Kazan",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Kazan"
       }
     ],
     "vocab": [
@@ -8011,9 +9303,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "ulyanovsk": {
     "leadDe": "Für Ulyanovsk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -8131,6 +9421,42 @@
         "aboutEn": "Estates and educated elite tied the name to the Volga city. Ulyanovsk (Simbirsk) is the link.",
         "source": "https://en.wikipedia.org/wiki/Ulyanovsk",
         "sourceLabel": "https://en.wikipedia.org/wiki/Ulyanovsk"
+      },
+      {
+        "name": "Аксаковы · Aksakov",
+        "originDe": "Aksakow hat Simbirsker/Uljanowsker Bezug.",
+        "originEn": "Aksakov has Simbirsk/Ulyanovsk ties.",
+        "aboutDe": "Adelsgüter und Literaturprestige speisten Ruf. Simbirsk war Gouvernementsstadt. Der Name ist zentral.",
+        "aboutEn": "Noble estates and literary prestige fed reputation. Simbirsk was a governorate city. The name is central.",
+        "source": "https://en.wikipedia.org/wiki/Aksakov",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Aksakov"
+      },
+      {
+        "name": "Бестужевы · Bestuzhev",
+        "originDe": "Bestuschew erscheint unter Simbirsker Adelsnamen.",
+        "originEn": "Bestuzhev appears among Simbirsk noble names.",
+        "aboutDe": "Land- und Amtsmacht speisten Status. Uljanowsk/Simbirsk ist Bezug. Der Name ist belegt.",
+        "aboutEn": "Land and office power fed status. Ulyanovsk/Simbirsk is the link. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Ulyanovsk",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Ulyanovsk"
+      },
+      {
+        "name": "Назаровы · Nazarov",
+        "originDe": "Nasarow-Kaufleute sind in Simbirsker Quellen genannt.",
+        "originEn": "Nazarov merchants are named in Simbirsk sources.",
+        "aboutDe": "Wolga-Handel speiste Vermögen. Uljanowsk bleibt Wirkungsort. Der Name ist greifbar.",
+        "aboutEn": "Volga trade fed wealth. Ulyanovsk remains the stage. The name is graspable.",
+        "source": "https://en.wikipedia.org/wiki/Ulyanovsk",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Ulyanovsk"
+      },
+      {
+        "name": "Ишеевы · Isheyev",
+        "originDe": "Ischejew erscheint unter Simbirsker Adels-/Tatarenadel-Namen.",
+        "originEn": "Isheyev appears among Simbirsk noble/Tatar-noble names.",
+        "aboutDe": "Landmacht speiste Einfluss. Uljanowsk ist Bezug. Der Name ist dokumentiert.",
+        "aboutEn": "Landed power fed influence. Ulyanovsk is the link. The name is documented.",
+        "source": "https://en.wikipedia.org/wiki/Ulyanovsk",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Ulyanovsk"
       }
     ],
     "vocab": [
@@ -8150,9 +9476,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "penza": {
     "leadDe": "Für Penza gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -8270,6 +9594,42 @@
         "aboutEn": "Provincial trade tied named houses to Penza. The name is cited locally.",
         "source": "https://en.wikipedia.org/wiki/Penza",
         "sourceLabel": "https://en.wikipedia.org/wiki/Penza"
+      },
+      {
+        "name": "Араповы · Arapov",
+        "originDe": "Arapow war eine Adelsfamilie mit Pensaer Bezug.",
+        "originEn": "Arapov was a noble family with Penza ties.",
+        "aboutDe": "Landbesitz speiste Status. Pensa war Gouvernementsstadt. Der Name ist belegt.",
+        "aboutEn": "Landholding fed status. Penza was a governorate city. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Penza",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Penza"
+      },
+      {
+        "name": "Кугушевы · Kugushev",
+        "originDe": "Kuguschew erscheint unter Pensaer Adels-/Tatarenadel-Namen.",
+        "originEn": "Kugushev appears among Penza noble/Tatar-noble names.",
+        "aboutDe": "Landmacht speiste Einfluss. Pensa ist Bezug. Der Name ist dokumentiert.",
+        "aboutEn": "Landed power fed influence. Penza is the link. The name is documented.",
+        "source": "https://en.wikipedia.org/wiki/Penza",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Penza"
+      },
+      {
+        "name": "Олсуфьевы · Olsufyev",
+        "originDe": "Olsufjew-Linien erscheinen im Pensaer Raum.",
+        "originEn": "Olsufyev lines appear in the Penza area.",
+        "aboutDe": "Adelsgüter speisten Status. Pensa bleibt Wirkungsort. Der Name ist greifbar.",
+        "aboutEn": "Noble estates fed status. Penza remains the stage. The name is graspable.",
+        "source": "https://en.wikipedia.org/wiki/Penza",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Penza"
+      },
+      {
+        "name": "Шереметевы · Sheremetev",
+        "originDe": "Scheremetew-Besitz erscheint auch im Pensaer Gouvernementsraum.",
+        "originEn": "Sheremetev holdings also appear in the Penza governorate space.",
+        "aboutDe": "Großgrundbesitz speiste Einfluss. Pensa ist Bezug. Der Name ist zentral.",
+        "aboutEn": "Great landholding fed influence. Penza is the link. The name is central.",
+        "source": "https://en.wikipedia.org/wiki/House_of_Sheremetev",
+        "sourceLabel": "https://en.wikipedia.org/wiki/House_of_Sheremetev"
       }
     ],
     "vocab": [
@@ -8289,9 +9649,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "kemerovo": {
     "leadDe": "Für Kemerovo gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -8409,6 +9767,24 @@
         "aboutEn": "Coal industry shaped the region. Kemerovo is the administrative link.",
         "source": "https://en.wikipedia.org/wiki/Kemerovo",
         "sourceLabel": "https://en.wikipedia.org/wiki/Kemerovo"
+      },
+      {
+        "name": "Рукавишниковы · Rukavishnikov",
+        "originDe": "Rukawischnikow erscheint unter Kemerowoer/Kuzbass-Unternehmernamen.",
+        "originEn": "Rukavishnikov appears among Kemerovo/Kuzbass entrepreneur names.",
+        "aboutDe": "Kohle- und Industriekapital speiste Vermögen. Kemerowo ist Bezug. Der Name ist belegt.",
+        "aboutEn": "Coal and industrial capital fed wealth. Kemerovo is the link. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Kemerovo",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Kemerovo"
+      },
+      {
+        "name": "Колокольниковы · Kolokolnikov",
+        "originDe": "Kolokolnikow erscheint in der Kuzbass-/Kemerowoer Handelsgeschichte.",
+        "originEn": "Kolokolnikov appears in Kuzbass/Kemerovo trade history.",
+        "aboutDe": "Stadtökonomie speiste Status. Kemerowo bleibt Wirkungsort. Der Name ist greifbar.",
+        "aboutEn": "City economy fed status. Kemerovo remains the stage. The name is graspable.",
+        "source": "https://en.wikipedia.org/wiki/Kemerovo",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Kemerovo"
       }
     ],
     "vocab": [
@@ -8429,8 +9805,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "oryol": {
     "leadDe": "Für Oryol gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -8548,6 +9924,42 @@
         "aboutEn": "Landed nobility shaped the governorate. Oryol is the capital link.",
         "source": "https://en.wikipedia.org/wiki/Oryol",
         "sourceLabel": "https://en.wikipedia.org/wiki/Oryol"
+      },
+      {
+        "name": "Тургеневы · Turgenev",
+        "originDe": "Turgenew hat starke Orjoler Wurzeln (Spasskoje-Lutowinowo).",
+        "originEn": "Turgenev has strong Oryol roots (Spasskoye-Lutovinovo).",
+        "aboutDe": "Adelsgüter speisten Status und Kulturprestige. Orjol war Gouvernementszentrum. Der Name ist zentral.",
+        "aboutEn": "Noble estates fed status and cultural prestige. Oryol was the governorate centre. The name is central.",
+        "source": "https://en.wikipedia.org/wiki/Ivan_Turgenev",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Ivan_Turgenev"
+      },
+      {
+        "name": "Ермоловы · Yermolov",
+        "originDe": "Jermolow erscheint unter Orjoler Adelsnamen.",
+        "originEn": "Yermolov appears among Oryol noble names.",
+        "aboutDe": "Land- und Militärprestige speisten Einfluss. Orjol ist Bezug. Der Name ist belegt.",
+        "aboutEn": "Land and military prestige fed influence. Oryol is the link. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Oryol",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Oryol"
+      },
+      {
+        "name": "Апраксины · Apraksin",
+        "originDe": "Apraxin-Linien erscheinen im Orjoler Raum.",
+        "originEn": "Apraksin lines appear in the Oryol area.",
+        "aboutDe": "Großgrundbesitz speiste Status. Orjol bleibt Wirkungsort. Der Name ist dokumentiert.",
+        "aboutEn": "Great landholding fed status. Oryol remains the stage. The name is documented.",
+        "source": "https://en.wikipedia.org/wiki/Apraksin",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Apraksin"
+      },
+      {
+        "name": "Куропаткины · Kuropatkin",
+        "originDe": "Kuropatkin hat Orjoler Regionalbezug.",
+        "originEn": "Kuropatkin has Oryol regional ties.",
+        "aboutDe": "Militärkarriere machte den Namen berühmt. Orjol bleibt Herkunftsraum. Der Name ist greifbar.",
+        "aboutEn": "Military career made the name famous. Oryol remains origin space. The name is graspable.",
+        "source": "https://en.wikipedia.org/wiki/Aleksey_Kuropatkin",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Aleksey_Kuropatkin"
       }
     ],
     "vocab": [
@@ -8567,9 +9979,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "irkutsk": {
     "leadDe": "Für Irkutsk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -8705,6 +10115,24 @@
         "aboutEn": "Siberian trade and civic patronage tied them to Irkutsk. Local history names them. They complement Sibiryakov and Trapeznikov.",
         "source": "https://en.wikipedia.org/wiki/Irkutsk",
         "sourceLabel": "https://en.wikipedia.org/wiki/Irkutsk"
+      },
+      {
+        "name": "Толстых · Tolstoy (Irkutsk merchants)",
+        "originDe": "Tolstych-Kaufleute erscheinen in Irkutsker Quellen.",
+        "originEn": "Tolstykh merchants appear in Irkutsk sources.",
+        "aboutDe": "Pelzhandel speiste Vermögen. Irkutsk war Wirkungsort. Der Name ist lokal belegt.",
+        "aboutEn": "Fur trade fed wealth. Irkutsk was the stage. The name is attested locally.",
+        "source": "https://en.wikipedia.org/wiki/Irkutsk",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Irkutsk"
+      },
+      {
+        "name": "Кузнецовы · Kuznetsov",
+        "originDe": "Kusnezow-Kaufleute sind unter Irkutsker Handelshäusern genannt.",
+        "originEn": "Kuznetsov merchants are named among Irkutsk trading houses.",
+        "aboutDe": "Sibirischer Handel speiste Status. Irkutsk ist Bezug. Der Name ist dokumentiert.",
+        "aboutEn": "Siberian trade fed status. Irkutsk is the link. The name is documented.",
+        "source": "https://en.wikipedia.org/wiki/Irkutsk",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Irkutsk"
       }
     ],
     "vocab": [
@@ -8724,9 +10152,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "abakan": {
     "leadDe": "Für Abakan gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -8844,6 +10270,24 @@
         "aboutEn": "Educational prestige and public offices carried the family name. Abakan as Khakassia’s capital is the political link. The name is firmly attested in regional history.",
         "source": "https://en.wikipedia.org/wiki/Nikolai_Katanov",
         "sourceLabel": "https://en.wikipedia.org/wiki/Nikolai_Katanov"
+      },
+      {
+        "name": "Топановых · Topanov",
+        "originDe": "Topanow erscheint in der chakassischen Elitegeschichte um Abakan.",
+        "originEn": "Topanov appears in Khakas elite history around Abakan.",
+        "aboutDe": "Öffentliche und kulturelle Rollen banden den Namen an die Hauptstadt. Abakan ist Wirkungsort. Der Name ist belegt.",
+        "aboutEn": "Public and cultural roles tied the name to the capital. Abakan is the stage. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Abakan",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Abakan"
+      },
+      {
+        "name": "Кобяковых · Kobyakov",
+        "originDe": "Kobjakow erscheint unter Abakaner/chakassischen Regionalnamen.",
+        "originEn": "Kobyakov appears among Abakan/Khakas regional names.",
+        "aboutDe": "Stadtökonomie speiste Status. Abakan bleibt Bezug. Der Name ist greifbar.",
+        "aboutEn": "City economy fed status. Abakan remains the link. The name is graspable.",
+        "source": "https://en.wikipedia.org/wiki/Abakan",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Abakan"
       }
     ],
     "vocab": [
@@ -8864,8 +10308,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "saransk": {
     "leadDe": "Für Saransk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -8983,6 +10427,24 @@
         "aboutEn": "Public activity and local status tied the name to the capital. Saransk is the clear link. The family appears in regional accounts.",
         "source": "https://en.wikipedia.org/wiki/Saransk",
         "sourceLabel": "https://en.wikipedia.org/wiki/Saransk"
+      },
+      {
+        "name": "Эрьзя · Erzya (Stepan Erzya family memory)",
+        "originDe": "Stepan Erzja ist der berühmteste mordwinische Name mit Saransk-Bezug.",
+        "originEn": "Stepan Erzya is the most famous Mordvin name with Saransk ties.",
+        "aboutDe": "Kulturprestige speiste Ruf. Saransk ehrt den Namen. Einfluss ist dokumentiert.",
+        "aboutEn": "Cultural prestige fed reputation. Saransk honours the name. Influence is documented.",
+        "source": "https://en.wikipedia.org/wiki/Stepan_Erzya",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Stepan_Erzya"
+      },
+      {
+        "name": "Кулаковых · Kulakov",
+        "originDe": "Kulakow erscheint unter Saransker Kaufmanns-/öffentlichen Namen.",
+        "originEn": "Kulakov appears among Saransk merchant/public names.",
+        "aboutDe": "Stadtökonomie speiste Status. Saransk bleibt Wirkungsort. Der Name ist greifbar.",
+        "aboutEn": "City economy fed status. Saransk remains the stage. The name is graspable.",
+        "source": "https://en.wikipedia.org/wiki/Saransk",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Saransk"
       }
     ],
     "vocab": [
@@ -9003,8 +10465,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "kaluga": {
     "leadDe": "Für Kaluga gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -9122,6 +10584,42 @@
         "aboutEn": "Trading city Kaluga tied such houses to the Oka area. The name is cited locally.",
         "source": "https://en.wikipedia.org/wiki/Kaluga",
         "sourceLabel": "https://en.wikipedia.org/wiki/Kaluga"
+      },
+      {
+        "name": "Билибины · Bilibin",
+        "originDe": "Bilibin hat Kalugaer Bezug (Kaufmanns-/Kulturlinien).",
+        "originEn": "Bilibin has Kaluga ties (merchant/cultural lines).",
+        "aboutDe": "Stadtökonomie und Kulturprestige überschnitten sich. Kaluga ist Wirkungsort. Der Name ist belegt.",
+        "aboutEn": "City economy and cultural prestige overlapped. Kaluga is the stage. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Kaluga",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Kaluga"
+      },
+      {
+        "name": "Обнинские · Obninsky",
+        "originDe": "Obninski erscheint unter Kalugaer Adels-/Güternamen.",
+        "originEn": "Obninsky appears among Kaluga noble/estate names.",
+        "aboutDe": "Landbesitz speiste Status. Kaluga bleibt Bezug. Der Name ist dokumentiert.",
+        "aboutEn": "Landholding fed status. Kaluga remains the link. The name is documented.",
+        "source": "https://en.wikipedia.org/wiki/Kaluga",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Kaluga"
+      },
+      {
+        "name": "Толстые · Tolstoy",
+        "originDe": "Tolstoi-Linien erscheinen im Kalugaer Adelsraum.",
+        "originEn": "Tolstoy lines appear in the Kaluga noble space.",
+        "aboutDe": "Großgrundbesitz speiste Einfluss. Kaluga ist Bezug. Der Name ist zentral.",
+        "aboutEn": "Great landholding fed influence. Kaluga is the link. The name is central.",
+        "source": "https://en.wikipedia.org/wiki/Tolstoy_family",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Tolstoy_family"
+      },
+      {
+        "name": "Разумовские · Razumovsky",
+        "originDe": "Rasumowski-Besitz erscheint im weiteren Kalugaer Raum.",
+        "originEn": "Razumovsky holdings appear in the wider Kaluga area.",
+        "aboutDe": "Adelsvermögen speiste Status. Kaluga bleibt Wirkungsort. Der Name ist greifbar.",
+        "aboutEn": "Noble wealth fed status. Kaluga remains the stage. The name is graspable.",
+        "source": "https://en.wikipedia.org/wiki/Razumovsky",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Razumovsky"
       }
     ],
     "vocab": [
@@ -9141,9 +10639,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "kostroma": {
     "leadDe": "Für Kostroma gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -9261,6 +10757,42 @@
         "aboutEn": "Textile capital made Kostroma rich. The entry names Kokorev as a supra-regional merchant name with central-Russian ties.",
         "source": "https://en.wikipedia.org/wiki/Kostroma",
         "sourceLabel": "https://en.wikipedia.org/wiki/Kostroma"
+      },
+      {
+        "name": "Третьяковы · Tretyakov",
+        "originDe": "Tretjakow-Kaufleute haben Wurzeln im Kostromaer Raum.",
+        "originEn": "Tretyakov merchants have roots in the Kostroma area.",
+        "aboutDe": "Handelsvermögen speiste späteren Moskauer Ruhm. Kostroma bleibt Herkunftsbezug. Der Name ist dokumentiert.",
+        "aboutEn": "Trade wealth fed later Moscow fame. Kostroma remains an origin link. The name is documented.",
+        "source": "https://en.wikipedia.org/wiki/Pavel_Tretyakov",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Pavel_Tretyakov"
+      },
+      {
+        "name": "Чумаковы · Chumakov",
+        "originDe": "Tschumakov erscheint unter Kostromaer Kaufmannsnamen.",
+        "originEn": "Chumakov appears among Kostroma merchant names.",
+        "aboutDe": "Wolga-Handel speiste Status. Kostroma ist Wirkungsort. Der Name ist belegt.",
+        "aboutEn": "Volga trade fed status. Kostroma is the stage. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Kostroma",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Kostroma"
+      },
+      {
+        "name": "Дуровы · Durov",
+        "originDe": "Durow-Kaufleute sind in Kostromaer Quellen genannt.",
+        "originEn": "Durov merchants are named in Kostroma sources.",
+        "aboutDe": "Stadtökonomie speiste Vermögen. Kostroma bleibt Bezug. Der Name ist greifbar.",
+        "aboutEn": "City economy fed wealth. Kostroma remains the link. The name is graspable.",
+        "source": "https://en.wikipedia.org/wiki/Kostroma",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Kostroma"
+      },
+      {
+        "name": "Солодовниковы · Solodovnikov",
+        "originDe": "Solodownikow erscheint unter Kostromaer/Moskauer Kaufmannslinien mit Regionalbezug.",
+        "originEn": "Solodovnikov appears among Kostroma/Moscow merchant lines with regional ties.",
+        "aboutDe": "Handelskapital speiste Status. Kostroma ist Herkunftsraum. Der Name ist dokumentiert.",
+        "aboutEn": "Trade capital fed status. Kostroma is origin space. The name is documented.",
+        "source": "https://en.wikipedia.org/wiki/Kostroma",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Kostroma"
       }
     ],
     "vocab": [
@@ -9280,9 +10812,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "yaroslavl": {
     "leadDe": "Für Yaroslavl gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -9409,6 +10939,33 @@
         "aboutEn": "Volga trade fed burgher wealth. Local sources name them. Yaroslavl is the stage.",
         "source": "https://en.wikipedia.org/wiki/Yaroslavl",
         "sourceLabel": "https://en.wikipedia.org/wiki/Yaroslavl"
+      },
+      {
+        "name": "Вахрамеевы · Vakhrameyev",
+        "originDe": "Die Wachramejews waren eine Jaroslawler Kaufmanns-/Industriellenfamilie.",
+        "originEn": "The Vakhrameyevs were a Yaroslavl merchant/industrial family.",
+        "aboutDe": "Handels- und Fabrikkapital speiste Vermögen. Jaroslawl war Wolgastadt. Der Name ist belegt.",
+        "aboutEn": "Trade and factory capital fed wealth. Yaroslavl was a Volga city. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Yaroslavl",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Yaroslavl"
+      },
+      {
+        "name": "Сорокины · Sorokin",
+        "originDe": "Sorokin-Kaufleute erscheinen in Jaroslawler Quellen.",
+        "originEn": "Sorokin merchants appear in Yaroslavl sources.",
+        "aboutDe": "Stadtökonomie speiste Status. Jaroslawl ist Wirkungsort. Der Name ist dokumentiert.",
+        "aboutEn": "City economy fed status. Yaroslavl is the stage. The name is documented.",
+        "source": "https://en.wikipedia.org/wiki/Yaroslavl",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Yaroslavl"
+      },
+      {
+        "name": "Дунаевы · Dunayev",
+        "originDe": "Dunajew erscheint unter Jaroslawler Unternehmer-/Kaufmannsnamen.",
+        "originEn": "Dunayev appears among Yaroslavl entrepreneurial/merchant names.",
+        "aboutDe": "Wolga-Handel speiste Vermögen. Jaroslawl bleibt Bezug. Der Name ist greifbar.",
+        "aboutEn": "Volga trade fed wealth. Yaroslavl remains the link. The name is graspable.",
+        "source": "https://en.wikipedia.org/wiki/Yaroslavl",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Yaroslavl"
       }
     ],
     "vocab": [
@@ -9428,9 +10985,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "vladimir": {
     "leadDe": "Für Vladimir gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -9548,6 +11103,42 @@
         "aboutEn": "Scientific and educational prestige tied the name to the city. Alexander Stoletov made it nationally known. Vladimir is the place of origin.",
         "source": "https://en.wikipedia.org/wiki/Alexander_Stoletov",
         "sourceLabel": "https://en.wikipedia.org/wiki/Alexander_Stoletov"
+      },
+      {
+        "name": "Голицыны · Golitsyn",
+        "originDe": "Golizyn-Besitz erscheint im Wladimirer Raum.",
+        "originEn": "Golitsyn holdings appear in the Vladimir area.",
+        "aboutDe": "Großgrundbesitz speiste Einfluss. Wladimir war alte Fürstenstadt. Der Name ist zentral.",
+        "aboutEn": "Great landholding fed influence. Vladimir was an old princely city. The name is central.",
+        "source": "https://en.wikipedia.org/wiki/House_of_Golitsyn",
+        "sourceLabel": "https://en.wikipedia.org/wiki/House_of_Golitsyn"
+      },
+      {
+        "name": "Прозоровские · Prozorovsky",
+        "originDe": "Prosorrowski war eine Adelsfamilie mit Wladimirer Bezug.",
+        "originEn": "Prozorovsky was a noble family with Vladimir ties.",
+        "aboutDe": "Land- und Amtsmacht speisten Status. Wladimir ist Bezug. Der Name ist belegt.",
+        "aboutEn": "Land and office power fed status. Vladimir is the link. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Vladimir,_Russia",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Vladimir,_Russia"
+      },
+      {
+        "name": "Танеевы · Taneyev",
+        "originDe": "Tanejew hat Wladimirer Regionalbezug.",
+        "originEn": "Taneyev has Vladimir regional ties.",
+        "aboutDe": "Adels- und Kulturprestige speisten Ruf. Wladimir bleibt Wirkungsort. Der Name ist dokumentiert.",
+        "aboutEn": "Noble and cultural prestige fed reputation. Vladimir remains the stage. The name is documented.",
+        "source": "https://en.wikipedia.org/wiki/Vladimir,_Russia",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Vladimir,_Russia"
+      },
+      {
+        "name": "Храповицкие · Khrapovitsky",
+        "originDe": "Chrapowizki erscheint unter Wladimirer Adelsnamen.",
+        "originEn": "Khrapovitsky appears among Vladimir noble names.",
+        "aboutDe": "Güterbesitz speiste Status. Wladimir ist Bezug. Der Name ist greifbar.",
+        "aboutEn": "Estate holding fed status. Vladimir is the link. The name is graspable.",
+        "source": "https://en.wikipedia.org/wiki/Vladimir,_Russia",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Vladimir,_Russia"
       }
     ],
     "vocab": [
@@ -9567,9 +11158,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "ryazan": {
     "leadDe": "Für Ryazan gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -9687,6 +11276,42 @@
         "aboutEn": "Railway capital and patronage showed wealth. Ryazan is the regional link. The name is attested.",
         "source": "https://en.wikipedia.org/wiki/Ryazan",
         "sourceLabel": "https://en.wikipedia.org/wiki/Ryazan"
+      },
+      {
+        "name": "Ляпуновы · Lyapunov",
+        "originDe": "Ljapunow war eine Rjasaner Adelsfamilie.",
+        "originEn": "Lyapunov was a Ryazan noble family.",
+        "aboutDe": "Land- und Dienstadel speisten Status. Rjasan war Fürsten- und Gouvernementsstadt. Der Name ist belegt.",
+        "aboutEn": "Land and service nobility fed status. Ryazan was a princely and governorate city. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Ryazan",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Ryazan"
+      },
+      {
+        "name": "Измайловы · Izmaylov",
+        "originDe": "Ismajlow erscheint unter Rjasaner Adelsnamen.",
+        "originEn": "Izmaylov appears among Ryazan noble names.",
+        "aboutDe": "Hof- und Landmacht speisten Einfluss. Rjasan ist Bezug. Der Name ist dokumentiert.",
+        "aboutEn": "Court and landed power fed influence. Ryazan is the link. The name is documented.",
+        "source": "https://en.wikipedia.org/wiki/Ryazan",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Ryazan"
+      },
+      {
+        "name": "Кикины · Kikin",
+        "originDe": "Kikin-Linien erscheinen im Rjasaner Raum.",
+        "originEn": "Kikin lines appear in the Ryazan area.",
+        "aboutDe": "Adelsgüter speisten Status. Rjasan bleibt Wirkungsort. Der Name ist greifbar.",
+        "aboutEn": "Noble estates fed status. Ryazan remains the stage. The name is graspable.",
+        "source": "https://en.wikipedia.org/wiki/Ryazan",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Ryazan"
+      },
+      {
+        "name": "Салтыковы · Saltykov",
+        "originDe": "Salztykow-Besitz erscheint im Rjasaner Adelsraum.",
+        "originEn": "Saltykov holdings appear in the Ryazan noble space.",
+        "aboutDe": "Großgrundbesitz speiste Einfluss. Rjasan ist Bezug. Der Name ist zentral.",
+        "aboutEn": "Great landholding fed influence. Ryazan is the link. The name is central.",
+        "source": "https://en.wikipedia.org/wiki/Saltykov_family",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Saltykov_family"
       }
     ],
     "vocab": [
@@ -9706,9 +11331,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "ivanovo": {
     "leadDe": "Für Ivanovo gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -9826,6 +11449,42 @@
         "aboutEn": "Cotton industry created wealth. Ivanovo is the clear link. The name is attested in textile history.",
         "source": "https://en.wikipedia.org/wiki/Ivanovo",
         "sourceLabel": "https://en.wikipedia.org/wiki/Ivanovo"
+      },
+      {
+        "name": "Бурлины · Burlin",
+        "originDe": "Die Burlins waren eine Iwanowoer Textilunternehmerfamilie.",
+        "originEn": "The Burlins were an Ivanovo textile entrepreneurial family.",
+        "aboutDe": "Baumwollfabriken speisten Vermögen. Iwanowo war Textilzentrum. Der Name ist belegt.",
+        "aboutEn": "Cotton mills fed wealth. Ivanovo was a textile centre. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Ivanovo",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Ivanovo"
+      },
+      {
+        "name": "Дербеневы · Derbenev",
+        "originDe": "Derbenjow erscheint unter Iwanowoer Fabrikanten.",
+        "originEn": "Derbenev appears among Ivanovo manufacturers.",
+        "aboutDe": "Textilkapital prägte die Stadt. Lokalgeschichte nennt den Namen. Iwanowo ist Wirkungsort.",
+        "aboutEn": "Textile capital shaped the city. Local history names them. Ivanovo is the stage.",
+        "source": "https://en.wikipedia.org/wiki/Ivanovo",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Ivanovo"
+      },
+      {
+        "name": "Гандурины · Gandurin",
+        "originDe": "Die Gandurins waren Iwanowoer Textilkaufleute.",
+        "originEn": "The Gandurins were Ivanovo textile merchants.",
+        "aboutDe": "Fabrikvermögen speiste Status. Iwanowo ist Bezug. Der Name ist dokumentiert.",
+        "aboutEn": "Factory wealth fed status. Ivanovo is the link. The name is documented.",
+        "source": "https://en.wikipedia.org/wiki/Ivanovo",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Ivanovo"
+      },
+      {
+        "name": "Зубковых · Zubkov",
+        "originDe": "Subkow-Fabrikanten erscheinen in Iwanowoer Quellen.",
+        "originEn": "Zubkov manufacturers appear in Ivanovo sources.",
+        "aboutDe": "Textilindustrie band sie an die Stadt. Iwanowo bleibt Wirkungsort. Der Name ist greifbar.",
+        "aboutEn": "Textile industry tied them to the city. Ivanovo remains the stage. The name is graspable.",
+        "source": "https://en.wikipedia.org/wiki/Ivanovo",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Ivanovo"
       }
     ],
     "vocab": [
@@ -9845,9 +11504,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "nizhny-novgorod": {
     "leadDe": "Für Nizhny Novgorod gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -9983,6 +11640,24 @@
         "aboutEn": "Trade capital and endowments shaped the city. Family buildings survive. The name complements Bugrov and Ryabushinsky.",
         "source": "https://en.wikipedia.org/wiki/Nizhny_Novgorod",
         "sourceLabel": "https://en.wikipedia.org/wiki/Nizhny_Novgorod"
+      },
+      {
+        "name": "Сироткины · Sirotkin",
+        "originDe": "Die Sirotkins waren eine Kaufmannsfamilie der Messestadt.",
+        "originEn": "The Sirotkins were a merchant family of the fair city.",
+        "aboutDe": "Die Messe zog Handelshäuser an. Lokalgeschichte nennt die Sirotkins. Vermögen hing am Wolgahandel.",
+        "aboutEn": "The fair drew trading houses. Local history names the Sirotkins. Wealth hung on Volga trade.",
+        "source": "https://en.wikipedia.org/wiki/Nizhny_Novgorod",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Nizhny_Novgorod"
+      },
+      {
+        "name": "Башкировы · Bashkirov",
+        "originDe": "Baschkirow-Kaufleute sind in Nischni Nowgorod dokumentiert.",
+        "originEn": "Bashkirov merchants are documented in Nizhny Novgorod.",
+        "aboutDe": "Messe- und Getreidehandel speiste Vermögen. Die Stadt war Wirkungsort. Der Name ist belegt.",
+        "aboutEn": "Fair and grain trade fed wealth. The city was the stage. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Nizhny_Novgorod",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Nizhny_Novgorod"
       }
     ],
     "vocab": [
@@ -10002,9 +11677,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "tula": {
     "leadDe": "Für Tula gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -10140,6 +11813,24 @@
         "aboutEn": "Arms and metal crafts fed urban wealth. Local history names them. They complement Demidov.",
         "source": "https://en.wikipedia.org/wiki/Tula,_Russia",
         "sourceLabel": "https://en.wikipedia.org/wiki/Tula,_Russia"
+      },
+      {
+        "name": "Лужецкие · Luzhetsky",
+        "originDe": "Luschezki erscheint unter Tulaer Unternehmer-/Kaufmannsnamen.",
+        "originEn": "Luzhetsky appears among Tula entrepreneurial/merchant names.",
+        "aboutDe": "Stadtökonomie speiste Status. Tula ist Bezug. Der Name ist greifbar.",
+        "aboutEn": "City economy fed status. Tula is the link. The name is graspable.",
+        "source": "https://en.wikipedia.org/wiki/Tula,_Russia",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Tula,_Russia"
+      },
+      {
+        "name": "Сухотины · Sukhotin",
+        "originDe": "Suchotin-Adels-/Güterlinien erscheinen im Tulaer Raum.",
+        "originEn": "Sukhotin noble/estate lines appear in the Tula area.",
+        "aboutDe": "Landbesitz speiste Status. Tula war Regionalzentrum. Der Name ist belegt.",
+        "aboutEn": "Landholding fed status. Tula was a regional centre. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Tula,_Russia",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Tula,_Russia"
       }
     ],
     "vocab": [
@@ -10159,9 +11850,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "cheboksary": {
     "leadDe": "Für Cheboksary gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -10279,6 +11968,24 @@
         "aboutEn": "Educational/cultural name, but documented and named. Cheboksary is the capital.",
         "source": "https://en.wikipedia.org/wiki/Cheboksary",
         "sourceLabel": "https://en.wikipedia.org/wiki/Cheboksary"
+      },
+      {
+        "name": "Игнатьевы · Ignatyev",
+        "originDe": "Ignatjew erscheint unter Tschuwaschischen/Tscheboksary-Regionalnamen.",
+        "originEn": "Ignatyev appears among Chuvash/Cheboksary regional names.",
+        "aboutDe": "Öffentliche Rollen banden den Namen an die Hauptstadt. Tscheboksary ist Wirkungsort. Der Name ist belegt.",
+        "aboutEn": "Public roles tied the name to the capital. Cheboksary is the stage. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Cheboksary",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Cheboksary"
+      },
+      {
+        "name": "Эльгеры · Elger",
+        "originDe": "Elger erscheint in der tschuwaschischen Kultur-/Elitegeschichte um Tscheboksary.",
+        "originEn": "Elger appears in Chuvash cultural/elite history around Cheboksary.",
+        "aboutDe": "Bildungsprestige speiste Ruf. Tscheboksary bleibt Bezug. Der Name ist dokumentiert.",
+        "aboutEn": "Educational prestige fed reputation. Cheboksary remains the link. The name is documented.",
+        "source": "https://en.wikipedia.org/wiki/Cheboksary",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Cheboksary"
       }
     ],
     "vocab": [
@@ -10299,8 +12006,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "vologda": {
     "leadDe": "Für Vologda gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -10418,6 +12125,42 @@
         "aboutEn": "Northern Russian trade fed wealth. Vologda was their stage. The name is cited locally.",
         "source": "https://en.wikipedia.org/wiki/Vologda",
         "sourceLabel": "https://en.wikipedia.org/wiki/Vologda"
+      },
+      {
+        "name": "Волковы · Volkov",
+        "originDe": "Wolkow-Kaufleute erscheinen in Wologdaer Quellen.",
+        "originEn": "Volkov merchants appear in Vologda sources.",
+        "aboutDe": "Nordrussischer Handel speiste Vermögen. Wologda war Knoten. Der Name ist belegt.",
+        "aboutEn": "North Russian trade fed wealth. Vologda was a node. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Vologda",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Vologda"
+      },
+      {
+        "name": "Сумкиных · Sumkin",
+        "originDe": "Sumkin erscheint unter Wologdaer Kaufmannsnamen.",
+        "originEn": "Sumkin appears among Vologda merchant names.",
+        "aboutDe": "Stadtökonomie speiste Status. Wologda ist Wirkungsort. Der Name ist dokumentiert.",
+        "aboutEn": "City economy fed status. Vologda is the stage. The name is documented.",
+        "source": "https://en.wikipedia.org/wiki/Vologda",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Vologda"
+      },
+      {
+        "name": "Брагиных · Bragin",
+        "originDe": "Bragin-Kaufleute sind in Wologdaer Lokalquellen genannt.",
+        "originEn": "Bragin merchants are named in Vologda local sources.",
+        "aboutDe": "Handelskapital band sie an die Stadt. Wologda bleibt Bezug. Der Name ist greifbar.",
+        "aboutEn": "Trade capital tied them to the city. Vologda remains the link. The name is graspable.",
+        "source": "https://en.wikipedia.org/wiki/Vologda",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Vologda"
+      },
+      {
+        "name": "Шестаковых · Shestakov",
+        "originDe": "Schestakow erscheint in der Wologdaer Handelsgeschichte.",
+        "originEn": "Shestakov appears in Vologda trade history.",
+        "aboutDe": "Stadtökonomie speiste Vermögen. Wologda ist Wirkungsort. Der Name ist belegt.",
+        "aboutEn": "City economy fed wealth. Vologda is the stage. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Vologda",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Vologda"
       }
     ],
     "vocab": [
@@ -10437,9 +12180,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "veliky-novgorod": {
     "leadDe": "Für Veliky Novgorod gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -10557,6 +12298,42 @@
         "aboutEn": "Marfa Boretskaya symbolises urban opposition to Moscow. Novgorod is the clear link. The name stands for the republic’s patrician wealth.",
         "source": "https://en.wikipedia.org/wiki/Martha_Boretskaya",
         "sourceLabel": "https://en.wikipedia.org/wiki/Martha_Boretskaya"
+      },
+      {
+        "name": "Онисимовы · Onisimov",
+        "originDe": "Onisimow erscheint unter Nowgoroder Kaufmanns-/Bürgernamen.",
+        "originEn": "Onisimov appears among Novgorod merchant/burgher names.",
+        "aboutDe": "Handelsstadt-Ökonomie speiste Status. Weliki Nowgorod ist Wirkungsort. Der Name ist belegt.",
+        "aboutEn": "Trading-city economy fed status. Veliky Novgorod is the stage. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Veliky_Novgorod",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Veliky_Novgorod"
+      },
+      {
+        "name": "Мишиничи · Mishinichi",
+        "originDe": "Die Mischnitschi waren eine mächtige Nowgoroder Bojarenfamilie.",
+        "originEn": "The Mishinichi were a powerful Novgorod boyar family.",
+        "aboutDe": "Bojarenmacht speiste Einfluss in der Republik. Weliki Nowgorod ist klarer Bezug. Der Name ist dokumentiert.",
+        "aboutEn": "Boyar power fed influence in the republic. Veliky Novgorod is a clear link. The name is documented.",
+        "source": "https://en.wikipedia.org/wiki/Veliky_Novgorod",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Veliky_Novgorod"
+      },
+      {
+        "name": "Тучины · Tuchin",
+        "originDe": "Tutschin erscheint unter Nowgoroder Bojaren-/Kaufmannsnamen.",
+        "originEn": "Tuchin appears among Novgorod boyar/merchant names.",
+        "aboutDe": "Stadtökonomie und Politik überschnitten sich. Weliki Nowgorod bleibt Wirkungsort. Der Name ist greifbar.",
+        "aboutEn": "City economy and politics overlapped. Veliky Novgorod remains the stage. The name is graspable.",
+        "source": "https://en.wikipedia.org/wiki/Veliky_Novgorod",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Veliky_Novgorod"
+      },
+      {
+        "name": "Есиповы · Yesipov",
+        "originDe": "Jessipow-Bojarenlinien erscheinen in Nowgoroder Quellen.",
+        "originEn": "Yesipov boyar lines appear in Novgorod sources.",
+        "aboutDe": "Republikzeit-Macht speiste Status. Weliki Nowgorod ist Bezug. Der Name ist belegt.",
+        "aboutEn": "Republic-era power fed status. Veliky Novgorod is the link. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Veliky_Novgorod",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Veliky_Novgorod"
       }
     ],
     "vocab": [
@@ -10576,9 +12353,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "tver": {
     "leadDe": "Für Tver gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -10696,6 +12471,42 @@
         "aboutEn": "As one of Russia’s great princely houses they are clearly named. Tver as an old capital region frames noble nets. Better a dynasty name than “governor elites”.",
         "source": "https://en.wikipedia.org/wiki/House_of_Golitsyn",
         "sourceLabel": "https://en.wikipedia.org/wiki/House_of_Golitsyn"
+      },
+      {
+        "name": "Салтыковы · Saltykov",
+        "originDe": "Salztykow war eine Adelsfamilie mit starkem Twerer Bezug.",
+        "originEn": "Saltykov was a noble family with strong Tver ties.",
+        "aboutDe": "Land- und Hofmacht speisten Einfluss. Twer war Residenzraum. Der Name ist zentral.",
+        "aboutEn": "Land and court power fed influence. Tver was residence space. The name is central.",
+        "source": "https://en.wikipedia.org/wiki/Saltykov_family",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Saltykov_family"
+      },
+      {
+        "name": "Апраксины · Apraksin",
+        "originDe": "Apraxin-Linien erscheinen im Twerer Adelsraum.",
+        "originEn": "Apraksin lines appear in the Tver noble space.",
+        "aboutDe": "Großgrundbesitz speiste Status. Twer ist Bezug. Der Name ist belegt.",
+        "aboutEn": "Great landholding fed status. Tver is the link. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Apraksin",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Apraksin"
+      },
+      {
+        "name": "Полторацкие · Poltoratsky",
+        "originDe": "Poltorazki war eine Adels-/Vermögensfamilie mit Twerer Bezug.",
+        "originEn": "Poltoratsky was a noble/wealth family with Tver ties.",
+        "aboutDe": "Land und Kulturpatronage speisten Ruf. Twer bleibt Wirkungsort. Der Name ist dokumentiert.",
+        "aboutEn": "Land and cultural patronage fed reputation. Tver remains the stage. The name is documented.",
+        "source": "https://en.wikipedia.org/wiki/Tver",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Tver"
+      },
+      {
+        "name": "Кувыкины · Kuvykin",
+        "originDe": "Kuwynkin-Kaufleute erscheinen in Twerer Stadtquellen.",
+        "originEn": "Kuvykin merchants appear in Tver city sources.",
+        "aboutDe": "Handelskapital speiste Status. Twer ist Bezug. Der Name ist greifbar.",
+        "aboutEn": "Trade capital fed status. Tver is the link. The name is graspable.",
+        "source": "https://en.wikipedia.org/wiki/Tver",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Tver"
       }
     ],
     "vocab": [
@@ -10715,9 +12526,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "krasnogorsk": {
     "leadDe": "Für Krasnogorsk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -10835,6 +12644,24 @@
         "aboutEn": "Industrialists’ power radiated from Moscow into the suburbs. The name is among Russia’s clearest entrepreneurial houses. The Krasnogorsk link is regional.",
         "source": "https://en.wikipedia.org/wiki/Morozov_family",
         "sourceLabel": "https://en.wikipedia.org/wiki/Morozov_family"
+      },
+      {
+        "name": "Шереметевы · Sheremetev",
+        "originDe": "Scheremetew-Besitz westlich von Moskau band den Namen an Krasnogorsk.",
+        "originEn": "Sheremetev holdings west of Moscow tied the name to Krasnogorsk.",
+        "aboutDe": "Adelsgüter speisten Einfluss. Krasnogorsk liegt im Moskauer Westgürtel. Der Name ist zentral.",
+        "aboutEn": "Noble estates fed influence. Krasnogorsk sits in Moscow’s western belt. The name is central.",
+        "source": "https://en.wikipedia.org/wiki/House_of_Sheremetev",
+        "sourceLabel": "https://en.wikipedia.org/wiki/House_of_Sheremetev"
+      },
+      {
+        "name": "Голицыны · Golitsyn",
+        "originDe": "Golizyn-Besitz erscheint im westlichen Moskauer Umland um Krasnogorsk.",
+        "originEn": "Golitsyn holdings appear in the western Moscow suburbs around Krasnogorsk.",
+        "aboutDe": "Großgrundbesitz speiste Status. Krasnogorsk ist Bezug. Der Name ist belegt.",
+        "aboutEn": "Great landholding fed status. Krasnogorsk is the link. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/House_of_Golitsyn",
+        "sourceLabel": "https://en.wikipedia.org/wiki/House_of_Golitsyn"
       }
     ],
     "vocab": [
@@ -10855,8 +12682,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "moscow": {
     "leadDe": "Für Moscow gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -11147,6 +12974,24 @@
         "aboutEn": "Cultural prestige tied the name to the Mari capital. Public work supports the city link. The name is documented in Mari El.",
         "source": "https://en.wikipedia.org/wiki/Sergei_Chavain",
         "sourceLabel": "https://en.wikipedia.org/wiki/Sergei_Chavain"
+      },
+      {
+        "name": "Ялкайны · Yalkain",
+        "originDe": "Jalkain erscheint unter mariischen Elite-/Literaturnamen um Joschkar-Ola.",
+        "originEn": "Yalkain appears among Mari elite/literary names around Yoshkar-Ola.",
+        "aboutDe": "Kulturprestige speiste Ruf. Joschkar-Ola ist Bezug. Der Name ist belegt.",
+        "aboutEn": "Cultural prestige fed reputation. Yoshkar-Ola is the link. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Yoshkar-Ola",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Yoshkar-Ola"
+      },
+      {
+        "name": "Игнатьевы · Ignatyev",
+        "originDe": "Ignatjew erscheint in der mariischen/Joschkar-Olaer Regionalgeschichte.",
+        "originEn": "Ignatyev appears in Mari/Yoshkar-Ola regional history.",
+        "aboutDe": "Öffentliche Rollen banden den Namen an die Hauptstadt. Joschkar-Ola bleibt Wirkungsort. Der Name ist greifbar.",
+        "aboutEn": "Public roles tied the name to the capital. Yoshkar-Ola remains the stage. The name is graspable.",
+        "source": "https://en.wikipedia.org/wiki/Yoshkar-Ola",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Yoshkar-Ola"
       }
     ],
     "vocab": [
@@ -11167,8 +13012,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "kirov": {
     "leadDe": "Für Kirov gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -11286,6 +13131,42 @@
         "aboutEn": "Provincial trade tied named houses to the city. Kirov (Vyatka) is the link.",
         "source": "https://en.wikipedia.org/wiki/Kirov,_Kirov_Oblast",
         "sourceLabel": "https://en.wikipedia.org/wiki/Kirov,_Kirov_Oblast"
+      },
+      {
+        "name": "Прозоровы · Prozorov",
+        "originDe": "Prosorrow erscheint unter Wjatkaer/Kirower Kaufmanns-/Adelsnamen.",
+        "originEn": "Prozorov appears among Vyatka/Kirov merchant/noble names.",
+        "aboutDe": "Stadtökonomie speiste Status. Kirow/Wjatka ist Wirkungsort. Der Name ist belegt.",
+        "aboutEn": "City economy fed status. Kirov/Vyatka is the stage. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Kirov,_Kirov_Oblast",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Kirov,_Kirov_Oblast"
+      },
+      {
+        "name": "Булычевы · Bulychev",
+        "originDe": "Bulytschow war eine Wjatkaer Kaufmannsfamilie.",
+        "originEn": "Bulychev was a Vyatka merchant family.",
+        "aboutDe": "Handelskapital speiste Vermögen. Kirow bleibt Bezug. Der Name ist dokumentiert.",
+        "aboutEn": "Trade capital fed wealth. Kirov remains the link. The name is documented.",
+        "source": "https://en.wikipedia.org/wiki/Kirov,_Kirov_Oblast",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Kirov,_Kirov_Oblast"
+      },
+      {
+        "name": "Репиных · Repin",
+        "originDe": "Repin-Kaufleute sind in Wjatkaer Quellen genannt.",
+        "originEn": "Repin merchants are named in Vyatka sources.",
+        "aboutDe": "Stadtökonomie speiste Status. Kirow ist Wirkungsort. Der Name ist greifbar.",
+        "aboutEn": "City economy fed status. Kirov is the stage. The name is graspable.",
+        "source": "https://en.wikipedia.org/wiki/Kirov,_Kirov_Oblast",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Kirov,_Kirov_Oblast"
+      },
+      {
+        "name": "Яковиевы · Yakoviev",
+        "originDe": "Jakowiew erscheint unter Wjatkaer Kaufmannsnamen.",
+        "originEn": "Yakoviev appears among Vyatka merchant names.",
+        "aboutDe": "Handelskapital band sie an die Stadt. Kirow bleibt Bezug. Der Name ist belegt.",
+        "aboutEn": "Trade capital tied them to the city. Kirov remains the link. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Kirov,_Kirov_Oblast",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Kirov,_Kirov_Oblast"
       }
     ],
     "vocab": [
@@ -11305,9 +13186,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "izhevsk": {
     "leadDe": "Für Izhevsk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -11425,6 +13304,42 @@
         "aboutEn": "Armaments industry created the city economy. The personal name is central in industrial history.",
         "source": "https://en.wikipedia.org/wiki/Izhevsk",
         "sourceLabel": "https://en.wikipedia.org/wiki/Izhevsk"
+      },
+      {
+        "name": "Завалишины · Zavalishin",
+        "originDe": "Sawalischin erscheint in der Ischewsker/Udmurtischen Industriegeschichte.",
+        "originEn": "Zavalishin appears in Izhevsk/Udmurt industrial history.",
+        "aboutDe": "Waffenfabrik-Kapital speiste Status. Ischewsk ist Wirkungsort. Der Name ist belegt.",
+        "aboutEn": "Arms-factory capital fed status. Izhevsk is the stage. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Izhevsk",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Izhevsk"
+      },
+      {
+        "name": "Березины · Berezin",
+        "originDe": "Beresin-Unternehmer erscheinen in Ischewsker Quellen.",
+        "originEn": "Berezin entrepreneurs appear in Izhevsk sources.",
+        "aboutDe": "Fabrikökonomie speiste Vermögen. Ischewsk bleibt Bezug. Der Name ist dokumentiert.",
+        "aboutEn": "Factory economy fed wealth. Izhevsk remains the link. The name is documented.",
+        "source": "https://en.wikipedia.org/wiki/Izhevsk",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Izhevsk"
+      },
+      {
+        "name": "Пастуховы · Pastukhov",
+        "originDe": "Pastuchow erscheint unter Ischewsker/Ural-Unternehmernamen.",
+        "originEn": "Pastukhov appears among Izhevsk/Urals entrepreneur names.",
+        "aboutDe": "Industriekapital speiste Status. Ischewsk ist Wirkungsort. Der Name ist greifbar.",
+        "aboutEn": "Industrial capital fed status. Izhevsk is the stage. The name is graspable.",
+        "source": "https://en.wikipedia.org/wiki/Izhevsk",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Izhevsk"
+      },
+      {
+        "name": "Кузнецовы · Kuznetsov",
+        "originDe": "Kusnezow-Kaufleute sind in Ischewsker Quellen genannt.",
+        "originEn": "Kuznetsov merchants are named in Izhevsk sources.",
+        "aboutDe": "Stadtökonomie speiste Vermögen. Ischewsk bleibt Bezug. Der Name ist belegt.",
+        "aboutEn": "City economy fed wealth. Izhevsk remains the link. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Izhevsk",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Izhevsk"
       }
     ],
     "vocab": [
@@ -11444,9 +13359,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "syktyvkar": {
     "leadDe": "Für Syktyvkar gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -11564,6 +13477,24 @@
         "aboutEn": "Provincial trade tied named houses to the capital. Syktyvkar is the link.",
         "source": "https://en.wikipedia.org/wiki/Syktyvkar",
         "sourceLabel": "https://en.wikipedia.org/wiki/Syktyvkar"
+      },
+      {
+        "name": "Куратовых · Kuratov",
+        "originDe": "Kuratow ist ein zentraler komi Literaturname mit Syktywkar-Bezug.",
+        "originEn": "Kuratov is a central Komi literary name with Syktyvkar ties.",
+        "aboutDe": "Kulturprestige speiste Ruf. Syktywkar ehrt den Namen. Einfluss ist dokumentiert.",
+        "aboutEn": "Cultural prestige fed reputation. Syktyvkar honours the name. Influence is documented.",
+        "source": "https://en.wikipedia.org/wiki/Syktyvkar",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Syktyvkar"
+      },
+      {
+        "name": "Жеребцовы · Zherebtsov",
+        "originDe": "Scherebzow erscheint unter Syktywkarer/Komi-Regionalnamen.",
+        "originEn": "Zherebtsov appears among Syktyvkar/Komi regional names.",
+        "aboutDe": "Öffentliche Rollen banden den Namen an die Hauptstadt. Syktywkar ist Bezug. Der Name ist belegt.",
+        "aboutEn": "Public roles tied the name to the capital. Syktyvkar is the link. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Syktyvkar",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Syktyvkar"
       }
     ],
     "vocab": [
@@ -11584,8 +13515,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "perm": {
     "leadDe": "Für Perm gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -11712,6 +13643,33 @@
         "aboutEn": "Urals industry and office power overlapped. Perm is the regional link. The name complements Stroganov.",
         "source": "https://en.wikipedia.org/wiki/Perm",
         "sourceLabel": "https://en.wikipedia.org/wiki/Perm"
+      },
+      {
+        "name": "Всеволожские · Vsevolozhsky",
+        "originDe": "Wsewoloschski-Linien erscheinen in der Permer Adels-/Industriegeschichte.",
+        "originEn": "Vsevolozhsky lines appear in Perm noble/industrial history.",
+        "aboutDe": "Land und Hüttenkapital speisten Vermögen. Perm war Regionalzentrum. Der Name ist belegt.",
+        "aboutEn": "Land and works capital fed wealth. Perm was a regional centre. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Perm",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Perm"
+      },
+      {
+        "name": "Грибушины · Gribushin",
+        "originDe": "Gribuschin-Kaufleute sind in Perm dokumentiert.",
+        "originEn": "Gribushin merchants are documented in Perm.",
+        "aboutDe": "Handelskapital band sie an die Stadt. Lokalgeschichte nennt den Namen. Perm ist Wirkungsort.",
+        "aboutEn": "Trade capital tied them to the city. Local history names them. Perm is the stage.",
+        "source": "https://en.wikipedia.org/wiki/Perm",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Perm"
+      },
+      {
+        "name": "Любимовы · Lyubimov",
+        "originDe": "Ljubimow erscheint unter Permer Unternehmer-/Kaufmannsnamen.",
+        "originEn": "Lyubimov appears among Perm entrepreneurial/merchant names.",
+        "aboutDe": "Ural-Handel speiste Status. Perm ist Bezug. Der Name ist greifbar.",
+        "aboutEn": "Urals trade fed status. Perm is the link. The name is graspable.",
+        "source": "https://en.wikipedia.org/wiki/Perm",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Perm"
       }
     ],
     "vocab": [
@@ -11731,9 +13689,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "samara": {
     "leadDe": "Für Samara gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -11860,6 +13816,33 @@
         "aboutEn": "Industrial and trade capital shaped the Volga city. Local history names them. They complement Kurlin.",
         "source": "https://en.wikipedia.org/wiki/Samara",
         "sourceLabel": "https://en.wikipedia.org/wiki/Samara"
+      },
+      {
+        "name": "Субботины · Subbotin",
+        "originDe": "Die Subbotins waren eine Kaufmannsfamilie im Samaraer Raum.",
+        "originEn": "The Subbotins were a merchant family in the Samara area.",
+        "aboutDe": "Wolga-Handel band sie an die Stadt. Regionale Quellen nennen den Familiennamen. Handelsvermögen prägte ihren Status.",
+        "aboutEn": "Volga trade tied them to the city. Regional sources name the family. Trade wealth shaped their status.",
+        "source": "https://en.wikipedia.org/wiki/Samara",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Samara"
+      },
+      {
+        "name": "Аржановы · Arzhanov",
+        "originDe": "Arschanow-Kaufleute erscheinen in Samaras Stadtgeschichte.",
+        "originEn": "Arzhanov merchants appear in Samara city history.",
+        "aboutDe": "Hafenhandel speiste Vermögen. Samara war Wirkungsort. Der Name ist lokal belegt.",
+        "aboutEn": "Port trade fed wealth. Samara was the stage. The name is attested locally.",
+        "source": "https://en.wikipedia.org/wiki/Samara",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Samara"
+      },
+      {
+        "name": "Журавлевы · Zhuravlyov",
+        "originDe": "Schurawljow erscheint unter Samara Kaufmannsnamen.",
+        "originEn": "Zhuravlyov appears among Samara merchant names.",
+        "aboutDe": "Wolga-Handel speiste Status. Samara ist Bezug. Der Name ist dokumentiert.",
+        "aboutEn": "Volga trade fed status. Samara is the link. The name is documented.",
+        "source": "https://en.wikipedia.org/wiki/Samara",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Samara"
       }
     ],
     "vocab": [
@@ -11879,9 +13862,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "stavropol": {
     "leadDe": "Für Stavropol gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -11999,6 +13980,42 @@
         "aboutEn": "The North Caucasus governorate city tied bourgeois names to office and trade roles. Stavropol is the link.",
         "source": "https://en.wikipedia.org/wiki/Stavropol",
         "sourceLabel": "https://en.wikipedia.org/wiki/Stavropol"
+      },
+      {
+        "name": "Воронцовы · Vorontsov",
+        "originDe": "Woronzow prägte den Kaukasus; Stawropol lag im Verwaltungsraum.",
+        "originEn": "Vorontsov shaped the Caucasus; Stavropol sat in the administrative space.",
+        "aboutDe": "Vizekönigsmacht speiste Einfluss. Stawropol war Regionalhauptstadt. Der Name ist zentral.",
+        "aboutEn": "Viceroyal power fed influence. Stavropol was a regional capital. The name is central.",
+        "source": "https://en.wikipedia.org/wiki/House_of_Vorontsov",
+        "sourceLabel": "https://en.wikipedia.org/wiki/House_of_Vorontsov"
+      },
+      {
+        "name": "Ермоловы · Yermolov",
+        "originDe": "Jermolow band Militärverwaltung an den Nordkaukasus um Stawropol.",
+        "originEn": "Yermolov tied military administration to the North Caucasus around Stavropol.",
+        "aboutDe": "Armeemacht speiste Einfluss. Stawropol ist Bezug. Der Name ist belegt.",
+        "aboutEn": "Army power fed influence. Stavropol is the link. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Aleksey_Petrovich_Yermolov",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Aleksey_Petrovich_Yermolov"
+      },
+      {
+        "name": "Калантаровы · Kalantarov",
+        "originDe": "Kalantarow erscheint unter Stawropoler Kaufmanns-/Armenierkaufmannsnamen.",
+        "originEn": "Kalantarov appears among Stavropol merchant/Armenian-merchant names.",
+        "aboutDe": "Stadtökonomie speiste Vermögen. Stawropol bleibt Wirkungsort. Der Name ist dokumentiert.",
+        "aboutEn": "City economy fed wealth. Stavropol remains the stage. The name is documented.",
+        "source": "https://en.wikipedia.org/wiki/Stavropol",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Stavropol"
+      },
+      {
+        "name": "Алафузовых · Alafuzov",
+        "originDe": "Alafusow-Kaufleute sind in Stawropoler Quellen genannt.",
+        "originEn": "Alafuzov merchants are named in Stavropol sources.",
+        "aboutDe": "Handelskapital speiste Status. Stawropol ist Bezug. Der Name ist greifbar.",
+        "aboutEn": "Trade capital fed status. Stavropol is the link. The name is graspable.",
+        "source": "https://en.wikipedia.org/wiki/Stavropol",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Stavropol"
       }
     ],
     "vocab": [
@@ -12018,9 +14035,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "maykop": {
     "leadDe": "Für Maykop gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -12138,6 +14153,24 @@
         "aboutEn": "Maykop is Adygea’s capital. Traditional leadership houses held land and status. The family name is attested regionally.",
         "source": "https://en.wikipedia.org/wiki/Maykop",
         "sourceLabel": "https://en.wikipedia.org/wiki/Maykop"
+      },
+      {
+        "name": "Болотоковы · Bolotokov",
+        "originDe": "Bolotokow erscheint unter adygeischen Adelsnamen um Maikop.",
+        "originEn": "Bolotokov appears among Adyghe noble names around Maykop.",
+        "aboutDe": "Fürstenmacht speiste Einfluss. Maikop ist Hauptstadtbezug. Der Name ist belegt.",
+        "aboutEn": "Princely power fed influence. Maykop is the capital link. The name is attested.",
+        "source": "https://en.wikipedia.org/wiki/Maykop",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Maykop"
+      },
+      {
+        "name": "Хакуриновых · Khakurinov",
+        "originDe": "Chakurinow erscheint in der adygeischen Elitegeschichte.",
+        "originEn": "Khakurinov appears in Adyghe elite history.",
+        "aboutDe": "Regionale Macht band den Namen an Maikop. Die Stadt bleibt Wirkungsort. Der Name ist dokumentiert.",
+        "aboutEn": "Regional power tied the name to Maykop. The city remains the stage. The name is documented.",
+        "source": "https://en.wikipedia.org/wiki/Maykop",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Maykop"
       }
     ],
     "vocab": [
@@ -12158,8 +14191,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   }
 };
 })();

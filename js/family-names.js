@@ -493,13 +493,13 @@
         "sourceLabel": "https://de.wikipedia.org/wiki/Sch%C3%B6rghuber_Stiftung"
       },
       {
-        "name": "Hipp",
-        "originDe": "Hipp ist eine bekannte Babynahrungs-Unternehmerfamilie mit starkem Bayern-Bezug und Münchner Wirtschaftsraum.",
-        "originEn": "Hipp is a well-known baby-food entrepreneurial family with strong Bavarian ties and Munich economic space.",
-        "aboutDe": "Familienunternehmen prägen Bayerns Marken. München als Wirtschaftsmetropole ist Bezugspunkt.",
-        "aboutEn": "Family businesses shape Bavaria’s brands. Munich as economic metropolis is the reference.",
-        "source": "https://en.wikipedia.org/wiki/Hipp_(company)",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Hipp_(company)"
+        "name": "Sedlmayr",
+        "originDe": "Die Sedlmayr prägten Münchens Braugeschichte (Spaten).",
+        "originEn": "The Sedlmayrs shaped Munich’s brewing history (Spaten).",
+        "aboutDe": "Brauvermögen und Stadtpatronage speisten Einfluss. Spaten wurde ein Münchner Leitname. Die Familie gehört zu den greifbaren Wirtschafts-Dynastien der Stadt.",
+        "aboutEn": "Brewing wealth and civic patronage fed influence. Spaten became a Munich signature name. The family ranks among the city’s graspable business dynasties.",
+        "source": "https://de.wikipedia.org/wiki/Gabriel_Sedlmayr_der_%C3%84ltere",
+        "sourceLabel": "https://de.wikipedia.org/wiki/Gabriel_Sedlmayr_der_%C3%84ltere"
       }
     ],
     "vocab": [
