@@ -1165,6 +1165,15 @@
         "aboutEn": "Beslan Bekkhanovich Tsechoev worked before taking office as an adviser to the head of Ingushetia, Yunus-Bek Yevkurov, overseeing information work. On 13 January 2015 he was appointed acting head of Magas, and on 26 October 2015 the city council deputies unanimously elected him mayor of Magas. In 2016 he initiated the construction of the triumphal arch “Alan Gates” at the entrance to Magas and was awarded a certificate by the Russian Association for the Development of Local Self-Government for naming and building this cultural landmark; on 20 September 2019 he left office at the end of his term.",
         "source": "https://ru.wikipedia.org/wiki/%D0%A6%D0%B5%D1%87%D0%BE%D0%B5%D0%B2,_%D0%91%D0%B5%D1%81%D0%BB%D0%B0%D0%BD_%D0%91%D0%B5%D0%BA%D1%85%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%87",
         "sourceLabel": "Wikipedia — Цечоев, Беслан Бекханович"
+      },
+      {
+        "name": "Мизиевы · Miziev",
+        "originDe": "Iles Makscharipowitsch Misijew (* 1941); Leiter der Direktion für den Bau der neuen Hauptstadt Magas 1996–2001; erster Bürgermeister von Magas; Ehrenbürger von Magas; Verdienter Bauingenieur der Republik Inguschetien.",
+        "originEn": "Ilez Maksharipovich Miziev (b. 1941); head of the directorate for construction of the new capital Magas 1996–2001; first mayor of Magas; honorary citizen of Magas; Honoured Builder of the Republic of Ingushetia.",
+        "aboutDe": "Iles Makscharipowitsch Misijew wurde 1996 Leiter der Direktion für den Bau der neuen inguschischen Hauptstadt Magas und war zugleich erster Bürgermeister der Stadt. Unter seiner Leitung entstanden die Zubringerstraße, die Brücke über die Sunscha, Brunnen und Wasseraufbereitung, Kanalisation sowie Strom- und Gasnetze; parallel wurden Residenz des Präsidenten, Parlaments- und Regierungsgebäude errichtet — die Residenz ging am 4. Januar 1999 in Betrieb. Für den Aufbau von Magas erhielt er den Titel Verdienter Bauingenieur der Republik Inguschetien und wurde Ehrenbürger der Stadt; 2001 trat er in den Ruhestand.",
+        "aboutEn": "Ilez Maksharipovich Miziev was appointed in 1996 to head the directorate for construction of Ingushetia’s new capital Magas and was the city’s first mayor. Under his leadership the approach road, the bridge over the Sunzha, water wells and treatment works, sewerage, and electric and gas networks were built; at the same time the presidential residence and the parliament and government buildings rose — the residence opened on 4 January 1999. For building Magas he was named Honoured Builder of the Republic of Ingushetia and an honorary citizen of the city; he retired in 2001.",
+        "source": "https://gazetaingush.ru/obshchestvo/ilez-miziev-zasluzhennyy-stroitel-ingushetii-pervyy-mer-i-pochyotnyy-grazhdanin-g-magasa",
+        "sourceLabel": "Газета «Ингушетия» — Илез Мизиев, первый мэр и почётный гражданин г. Магаса (11.01.2022); ru.wikipedia Главы Магаса"
       }
     ],
     "vocab": [
@@ -1185,8 +1194,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "grozny": {
     "leadDe": "Für Grozny gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -7354,13 +7363,13 @@
         "sourceLabel": "Администрация Нарьян-Мара — Почетный гражданин… Александр Савальский (11.01.2025)"
       },
       {
-        "name": "Сенокосовы · Senokosov",
-        "originDe": "Grigori Stepanowitsch Senokossow (1927–2018); Direktor der Narjan-Marer Kraftstation 1962–2009; Verdienter Energetiker der RF; Ehrenbürger von Narjan-Mar (1995).",
-        "originEn": "Grigory Stepanovich Senokosov (1927–2018); director of the Naryan-Mar power station 1962–2009; Honoured Power Engineer of the Russian Federation; honorary citizen of Naryan-Mar (1995).",
-        "aboutDe": "Grigori Stepanowitsch Senokossow, Sibirier mit höherer technischer Ausbildung, kam nach dem Krieg nach Narjan-Mar und gehörte zu den Gründern der städtischen Kraftstation; von 1962 bis 2009, 47 Jahre lang, war er ihr Direktor. Unter seiner Leitung wurde die Station 1965 auf 3220 kW ausgebaut, später kamen weitere Dieselaggregate und ab den 1970er Jahren Gasturbinen hinzu; 1971 trieb er die Kabelverlegung zur Fernsehstation „Orbita“ in Telwiska voran, die das Fernsehen für die Stadt und den Kreis ermöglichte. 1995 wurde er Ehrenbürger von Narjan-Mar; ausgezeichnet wurde er unter anderem mit dem Orden der Ehre, und sein Enkel Jewgeni führt das Unternehmen weiter.",
-        "aboutEn": "Grigory Stepanovich Senokosov, a Siberian with a higher technical education, came to Naryan-Mar after the war and was among those who founded the city power station; from 1962 to 2009, for 47 years, he was its director. Under his leadership the station was expanded to 3,220 kW by 1965, later gaining more diesels and from the 1970s gas turbines; in 1971 he drove the cable laying to the “Orbita” television station at Telviska that brought television to the city and the okrug. In 1995 he was named an honorary citizen of Naryan-Mar; he was awarded, among other honours, the Order of Honour, and his grandson Evgeny still runs the enterprise.",
+                "name": "Сенокосовы · Senokosov",
+        "originDe": "Grigori Stepanowitsch Senokossow (1928–2018); Direktor der Narjan-Marer Kraftstation 1962–2009; Verdienter Energetiker der RF; Ehrenbürger von Narjan-Mar (1995).",
+        "originEn": "Grigory Stepanovich Senokosov (1928–2018); director of the Naryan-Mar power station 1962–2009; Honoured Power Engineer of the Russian Federation; honorary citizen of Naryan-Mar (1995).",
+        "aboutDe": "Grigori Stepanowitsch Senokossow, geboren am 2. Januar 1928, kam 1953 nach Narjan-Mar und arbeitete von 1953 bis 1962 als Elektroingenieur im Narjan-Marer Seehafen; 1962 wurde er Direktor der städtischen Kraftstation und blieb es bis 2009, 47 Jahre lang. Unter seiner Leitung wurde die Station 1965 auf 3220 kW ausgebaut, später kamen weitere Dieselaggregate und ab den 1970er Jahren Gasturbinen hinzu; 1971 trieb er die Kabelverlegung zur Fernsehstation „Orbita“ in Telwiska voran, die das Fernsehen für die Stadt und den Kreis ermöglichte. 1995 wurde er Ehrenbürger von Narjan-Mar; ausgezeichnet wurde er unter anderem mit dem Orden „Ehrenzeichen“, und sein Enkel Jewgeni führt das Unternehmen weiter.",
+        "aboutEn": "Grigory Stepanovich Senokosov, born 2 January 1928, came to Naryan-Mar in 1953 and worked from 1953 to 1962 as an electrical engineer at the Naryan-Mar sea port; in 1962 he became director of the city power station and held the post until 2009, for 47 years. Under his leadership the station was expanded to 3,220 kW by 1965, later gaining more diesels and from the 1970s gas turbines; in 1971 he drove the cable laying to the “Orbita” television station at Telviska that brought television to the city and the okrug. In 1995 he was named an honorary citizen of Naryan-Mar; he was awarded, among other honours, the Order of the Badge of Honour, and his grandson Evgeny still runs the enterprise.",
         "source": "http://nvinder.ru/article/vypusk-no-87-20718-ot-16-avgusta-2018-g/33196-vernoe-serdce-grigoriya-senokosova",
-        "sourceLabel": "Няръяна вындер — Верное сердце Григория Сенокосова (16.08.2018); история ГУП НАО «Нарьян-Марская электростанция» (https://nm-energy.ru/o-predpriyatii/istoriya-predpriyatiya/)"
+        "sourceLabel": "Няръяна вындер — Верное сердце Григория Сенокосова (16.08.2018); история ГУП НАО «Нарьян-Марская электростанция» (https://nm-energy.ru/o-predpriyatii/istoriya-predpriyatiya/); NAO24 / памятные даты НАО (рождение 2.01.1928)"
       }
     ],
     "vocab": [
@@ -8192,6 +8201,15 @@
         "aboutEn": "Kirsan Nikolayevich Ilyumzhinov was born on 5 April 1962 in Elista, attended School No. 3 there and worked at the local “Zvezda” plant. In 1990 he founded the international corporation “SAN” and until 1993 headed more than 50 companies, banks and exchanges; the same year he was elected the first president of the Republic of Kalmykia and remained at the head of the republic until 2010. In Elista he had the “City-Chess” complex built for the 1998 Chess Olympiad and from 2000 was president of the football club “Uralan” Elista; from 1995 to 2018 he was president of the world chess federation FIDE.",
         "source": "https://ru.wikipedia.org/wiki/%D0%98%D0%BB%D1%8E%D0%BC%D0%B6%D0%B8%D0%BD%D0%BE%D0%B2,_%D0%9A%D0%B8%D1%80%D1%81%D0%B0%D0%BD_%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B5%D0%B2%D0%B8%D1%87",
         "sourceLabel": "Wikipedia — Кирсан Николаевич Илюмжинов; City-Chess and business from kirsan.today"
+      },
+      {
+        "name": "Шалаевы · Shalaev",
+        "originDe": "Sergei Issajewitsch Schalajew (um 1954–2026); langjähriger Hauptarchitekt von Elista; Ehrenarchitekt Russlands; Verdienter Mitarbeiter der Volkswirtschaft Kalmükiens.",
+        "originEn": "Sergey Isaevich Shalaev (c. 1954–2026); long-serving chief architect of Elista; Honorary Architect of Russia; Honoured Worker of the National Economy of Kalmykia.",
+        "aboutDe": "Sergei Issajewitsch Schalajew arbeitete ab 1983 in den Organen der örtlichen Selbstverwaltung von Elista und war lange Hauptarchitekt der Stadt. Unter seiner Leitung entstand die erste Stufe des Generalplans von Elista; er entwarf unter anderem die Gebäude der Staatskasse Kalmükiens, des Obersten Gerichts der Republik, des Sozialversicherungsfonds und des Unterhaltungszentrums „Uralan“. Er leitete den regionalen Verband der Architekten Russlands und wurde von der Stadt als prägende Gestalt ihres Stadtbilds gewürdigt.",
+        "aboutEn": "Sergey Isaevich Shalaev worked in Elista’s local self-government from 1983 and for many years was the city’s chief architect. Under his leadership the first stage of Elista’s general plan was drawn up; he designed, among other works, the buildings of the Kalmykia Treasury, the republic’s Supreme Court, the Social Insurance Fund and the “Uralan” entertainment centre. He chaired the regional Union of Architects of Russia and was remembered by the city as a defining figure of its built form.",
+        "source": "https://www.elista-gs.ru/novosti/shalaev-sergey-isaevich/",
+        "sourceLabel": "Элистинское городское собрание — некролог Шалаев Сергей Исаевич (10.06.2026); «Строитель – созидатель мира» (elista-gs.ru, 10.08.2023)"
       }
     ],
         "vocab": [
@@ -8212,8 +8230,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
+    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "petropavlovsk-kamchatsky": {
     "leadDe": "Für Petropavlovsk Kamchatsky gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -13020,6 +13038,15 @@
         "aboutEn": "Master K. I. Mittelstedt ran the Polyakovs’ dye works at Banki (today’s Krasnogorsk) from the 1850s and leased it from 1861; in 1872 he bought the plant for 20,000 rubles, expanded it and at times employed up to 450 workers. He later joined the Moscow Dye Works partnership and stayed director of the Banki factory—beside the Polyakov weaving mills the factory settlement’s second major industrial plant.",
         "source": "https://www.krasnogorsk.info/hyst_banki.html",
         "sourceLabel": "Krasnogorsk.info — Banki history (Mittelstedt)"
+      },
+      {
+        "name": "Гоевы · Goev",
+        "originDe": "Alexander Iwanowitsch Gojew (1947–2014); Generaldirektor des Krasnogorsker Mechanischen Werks (KMZ) 1986–2006; Ehrenbürger des Krasnogorsker Bezirks (2004).",
+        "originEn": "Alexander Ivanovich Goev (1947–2014); general director of the Krasnogorsk Mechanical Plant (KMZ) 1986–2006; honorary citizen of Krasnogorsk District (2004).",
+        "aboutDe": "Alexander Iwanowitsch Gojew leitete von 1986 bis 2006 das Krasnogorsker Mechanische Werk, den größten Industriebetrieb der Stadt, und war ab 1993 dessen Generaldirektor. Unter seiner Leitung wurden neue Nachtsichtgeräte, Laser-Mikroanalysatoren und 1990 die Überblick-Zielkomplexe „Schkwal“ für Hubschrauber und Flugzeuge in die Fertigung genommen; 1988 wurde der optoelektronische Weltraumüberwachungskomplex „Okno“ montiert und 1999 in den Kampfeinsatz genommen. 2004 erhielt das Werk den Status eines föderalen Wissenschafts- und Produktionszentrums; Gojew war Doktor der technischen Wissenschaften und wurde 2004 Ehrenbürger des Krasnogorsker Bezirks.",
+        "aboutEn": "Alexander Ivanovich Goev led the Krasnogorsk Mechanical Plant, the city’s largest industrial enterprise, from 1986 to 2006 and was its general director from 1993. Under his leadership the plant put new night-vision devices, laser microanalysers and, in 1990, the “Shkval” survey-and-sighting systems for helicopters and aircraft into production; in 1988 the “Okno” optoelectronic space-surveillance complex was assembled and in 1999 placed on combat duty. In 2004 the plant received Federal Research and Production Centre status; Goev held a doctorate in technical sciences and in 2004 was named an honorary citizen of Krasnogorsk District.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%93%D0%BE%D0%B5%D0%B2,_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80_%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%87",
+        "sourceLabel": "Wikipedia — Гоев, Александр Иванович; ruspanteon.ru / KMZ (Zenit) press notes"
       }
     ],
     "vocab": [
@@ -13040,8 +13067,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "moscow": {
     "leadDe": "Für Moscow gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
