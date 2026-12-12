@@ -442,21 +442,21 @@
       },
       {
         "name": "Тарасовы · Tarasov",
-        "originDe": "Tarasow-Kaufleute sind in der Kuban-Stadtgeschichte belegt.",
-        "originEn": "Tarasov merchants are attested in Kuban city history.",
-        "aboutDe": "Die Tarasows waren eine Kuban-Kaufmannsfamilie mit Sitz in Armavir und Verbindungen nach Jekaterinodar (Krasnodar); sie bauten Manufaktur- und Galantenhandel entlang der Wladikawkaser Bahn aus. Unternehmerische und wohltätige Tätigkeit in der Kuban-Oblast ist in Regionalstudien dokumentiert. Krasnodar/Jekaterinodar rahmt ihren städtischen Bezug.",
-        "aboutEn": "The Tarasovs were a Kuban merchant family based in Armavir with ties to Yekaterinodar (Krasnodar); they built manufactures and haberdashery trade along the Vladikavkaz railway. Business and charitable work in Kuban Oblast is documented in regional studies. Krasnodar/Yekaterinodar frames their urban reference.",
-        "source": "https://moluch.ru/archive/93/20530/",
-        "sourceLabel": "https://moluch.ru/archive/93/20530/"
+        "originDe": "Jekaterinodarer Kaufmannsdynastie 1. Gilde.",
+        "originEn": "Yekaterinodar 1st-guild merchant dynasty.",
+        "aboutDe": "Die Tarasows eröffneten 1858 eine Handelsniederlassung und stiegen in die 1. Gilde auf; ihr Kaufmannshaus in Jekaterinodar ist in Stadtführungen und Architekturakten belegt. Kuban-Handel mit den Hauptstädten trug den Stand. Krasnodar bleibt Sitz.",
+        "aboutEn": "The Tarasovs opened a trading branch in 1858 and rose into the 1st guild; their merchant house in Yekaterinodar is attested in city walks and architectural files. Kuban trade with the capitals carried their standing. Krasnodar remains the seat.",
+        "source": "https://kublog.ru/t/progulivayas-po-krasnodaru-dom-imeni-tarasovyh/4014",
+        "sourceLabel": "kublog — дом Тарасовых"
       },
       {
         "name": "Аведовы · Avedov",
-        "originDe": "Jekaterinodarer Kaufmannsfamilie.",
-        "originEn": "Yekaterinodar merchant family.",
-        "aboutDe": "Die Awedows gehörten zu den führenden Kaufmannsfamilien Jekaterinodars; ihr Stadthaus wurde restauriert und zählt zum baulichen Erbe Krasnodars. Handel und Immobilien prägten die Kuban-Hauptstadt. Krasnodar bewahrt den Namen in der Altstadt.",
-        "aboutEn": "The Avedovs ranked among Yekaterinodar’s leading merchant families; their townhouse has been restored and ranks among Krasnodar’s built heritage. Trade and real estate shaped the Kuban capital. Krasnodar preserves the name in the historic centre.",
-        "source": "https://www.gosrf.ru/zavershena-restavracziya-fasada-istoricheskogo-doma-kupczov-avedovyh-v-krasnodare",
-        "sourceLabel": "https://www.gosrf.ru/zavershena-restavracziya-fasada-istoricheskogo-doma-kupczov-avedovyh-v-krasnodare"
+        "originDe": "Jekaterinodarer Handelshaus S. und I. Awedow.",
+        "originEn": "Yekaterinodar trading house S. and I. Avedov.",
+        "aboutDe": "Das Handelshaus „S. und I. Awedow“ gehörte zu den bekannten Firmen Jekaterinodars; zeitgenössische Ansichtskarten und Lokalgeschichte führen den Namen. Kuban-Handel trug den Stand. Krasnodar bleibt Sitz.",
+        "aboutEn": "The trading house “S. and I. Avedov” ranked among Yekaterinodar’s known firms; period postcards and local history carry the name. Kuban trade carried their standing. Krasnodar remains the seat.",
+        "source": "http://www.myekaterinodar.ru/ekaterinodar/cards/ekaterinodar-torgovyiy-dom/",
+        "sourceLabel": "myekaterinodar — Торговый дом Аведовых"
       }
     ],
     "vocab": [
@@ -2118,12 +2118,12 @@
     "powerful": [
       {
         "name": "Потёмкины · Potemkin",
-        "originDe": "Das Haus Potjomkin hatte starken Einfluss im westlichen Russland; Smolensk liegt in diesem Raum.",
-        "originEn": "The Potemkin house had strong influence in western Russia; Smolensk sits in that space.",
-        "aboutDe": "Grigori Potjomkin war eine der mächtigsten Figuren Katharinas II. Land- und Amtsmacht banden den Namen an die Westgrenze. Smolensk war festung und Provinzstadt dieses Raums.",
-        "aboutEn": "Grigory Potemkin was one of Catherine II’s most powerful figures. Land and office power tied the name to the western frontier. Smolensk was a fortress and provincial city of that space.",
-        "source": "https://en.wikipedia.org/wiki/Grigory_Potemkin",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Grigory_Potemkin"
+        "originDe": "Smolensker Adelsfamilie; Grigori Potjomkin-Tawritscheski.",
+        "originEn": "Smolensk noble family; Grigory Potemkin-Tavrichesky.",
+        "aboutDe": "Grigori Alexandrowitsch Potjomkin (1739–1791) stammte aus dem Smolensker Adel; die Stadt führt ihn unter den bedeutenden Persönlichkeiten der Smolensker Region. Land- und Staatsämter unter Katharina II. trugen den Ruhm. Smolensk bleibt der Herkunftsbezug.",
+        "aboutEn": "Grigory Alexandrovich Potemkin (1739–1791) came from the Smolensk nobility; the city lists him among the outstanding figures of the Smolensk region. Land and state office under Catherine II carried the fame. Smolensk remains the origin link.",
+        "source": "https://www.smoladmin.ru/o-smolenske/turizm/interesnyj-smolensk/vydayuschiesya-lyudi-smolenschiny/potemkin-tavricheskij-grigorij-aleksandrovich-grigory-alexandrovich-potemkin/",
+        "sourceLabel": "Администрация Смоленска — Потёмкин"
       },
       {
         "name": "Энгельгардты · Engelhardt",
@@ -2136,12 +2136,12 @@
       },
       {
         "name": "Голицыны · Golitsyn",
-        "originDe": "Golizyn-Linien erscheinen im Smolensker Adelsraum.",
-        "originEn": "Golitsyn lines appear in the Smolensk noble space.",
-        "aboutDe": "Golizyn-Besitz und Ämter reichten in den Smolensker Grenzraum; Großgrundbesitz trug Hochadelmacht. Smolensk als Festungs- und Gouvernementsstadt war Bezug.",
-        "aboutEn": "Golitsyn holdings and offices reached the Smolensk frontier space; great landholding fed high-noble power. Smolensk as fortress and governorate city was the reference. The name belongs to the documented nobility of the western frontier.",
-        "source": "https://en.wikipedia.org/wiki/House_of_Golitsyn",
-        "sourceLabel": "https://en.wikipedia.org/wiki/House_of_Golitsyn"
+        "originDe": "Fürsten Golizyn; Gut Samuilowo im Gschater Raum.",
+        "originEn": "Princes Golitsyn; Samuylovo estate in the Gzhatsk area.",
+        "aboutDe": "Die Golizyns besaßen in der Smolensker Gouvernements die Gschater Wottschina mit der klassizistischen Gutshofanlage Samuilowo (heute bei Gagarin). Die Ruinen der Anlage sind ein bekanntes Kulturdenkmal der Region. Smolensk bleibt der Gouvernementsbezug.",
+        "aboutEn": "The Golitsyns held in Smolensk Governorate the Gzhatsk votchina with the neoclassical Samuylovo manor (now near Gagarin). The ruins are a known cultural landmark of the region. Smolensk remains the guberniya reference.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B0%D0%BC%D1%83%D0%B9%D0%BB%D0%BE%D0%B2%D0%BE_(%D1%83%D1%81%D0%B0%D0%B4%D1%8C%D0%B1%D0%B0)",
+        "sourceLabel": "Wikipedia — Самуйлово (усадьба)"
       },
       {
         "name": "Нахимовы · Nakhimov",
@@ -4140,21 +4140,21 @@
     "powerful": [
       {
         "name": "Колокольниковы · Kolokolnikov",
-        "originDe": "Die Kolokolnikows waren eine sibirische Kaufmannsfamilie mit Bezug zum Raum Tjumen/Tobolsk.",
-        "originEn": "The Kolokolnikovs were a Siberian merchant family tied to the Tyumen/Tobolsk area.",
-        "aboutDe": "Die Kolokolnikows waren eine Tjumenер Kaufmannsfamilie mit Pelz- und Lieferhandel; ihr Stadthaus ist heute Museum. Handelsvermögen finanzierte Stadtpatronage in Westsibirien. Tjumen bleibt klarer Sitz des Namens.",
-        "aboutEn": "The Kolokolnikovs were a Tyumen merchant family in fur and supply trade; their townhouse is now a museum. Trade wealth funded civic patronage in western Siberia. Tyumen remains the clear seat of the name.",
-        "source": "https://en.wikipedia.org/wiki/Tyumen",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Tyumen"
+        "originDe": "Tjumenер Kaufmannsdynastie; Iwan Petrowitsch Kolokolnikow.",
+        "originEn": "Tyumen merchant dynasty; Ivan Petrovich Kolokolnikov.",
+        "aboutDe": "Iwan Petrowitsch Kolokolnikow (1830–1895) führte ein führendes Tjumener Handelshaus; 1867 heiratete er Maria Dmitrijewna, unter den Kindern Stepan und andere Erben. Die Familie zählt zu den dokumentierten Mäzenen der Stadt. Tjumen bleibt Sitz.",
+        "aboutEn": "Ivan Petrovich Kolokolnikov (1830–1895) ran a leading Tyumen trading house; in 1867 he married Maria Dmitrievna, with Stepan and other heirs among their children. The family ranks among the city’s documented patrons. Tyumen remains the seat.",
+        "source": "https://tm-courier.ru/2000/11/11/kupczy-kolokolnikovy-4/",
+        "sourceLabel": "Тюменский курьер — Колокольниковы"
       },
       {
         "name": "Текутьевы · Tekutyev",
-        "originDe": "Die Tekutjews waren eine führende Tjumenер Kaufmannsfamilie.",
-        "originEn": "The Tekutyevs were a leading Tyumen merchant family.",
-        "aboutDe": "Andrei Iwanowitsch Tekutjew war der bekannteste Tjumenер Mäzen der Jahrhundertwende: Gerbereien, Dampfschiffahrt und Stiftungen (Theater, Schulen, Kirche) trugen seinen Namen. Er wurde Ehrenbürger und prägte das Stadtbild. Tjumen war Sitz seines Vermögens.",
-        "aboutEn": "Andrei Ivanovich Tekutyev was Tyumen’s best-known turn-of-the-century patron: tanneries, steamboats and endowments (theatre, schools, church) carried his name. He became an honorary citizen and shaped the cityscape. Tyumen was the seat of his fortune.",
-        "source": "https://gorod-t.info/people/pochetnye-grazhdane/tekutev-andrey-ivanovich/",
-        "sourceLabel": "https://gorod-t.info/people/pochetnye-grazhdane/tekutev-andrey-ivanovich/"
+        "originDe": "Tjumenер Kaufmann und Stadthaupt; Andrei Iwanowitsch Tekutjew.",
+        "originEn": "Tyumen merchant and mayor; Andrei Ivanovich Tekutyev.",
+        "aboutDe": "Andrei Iwanowitsch Tekutjew (1838–1916) war Tjumener Kaufmann und Stadthaupt; 1857 heiratete er Jewdokija Jakowlewna Petruschina. Stiftungen und Stadtämter prägen die Lokalgeschichte. Tjumen bleibt Sitz.",
+        "aboutEn": "Andrei Ivanovich Tekutyev (1838–1916) was a Tyumen merchant and city head; in 1857 he married Evdokia Yakovlevna Petrushina. Charity and city office shape local history. Tyumen remains the seat.",
+        "source": "https://elar.urfu.ru/bitstream/10995/127596/1/978-5-91357-030-7_2023_024.pdf",
+        "sourceLabel": "URFU — Тюменские купцы-благотворители"
       },
       {
         "name": "Игнатовы · Ignatov",
@@ -4164,6 +4164,24 @@
         "aboutEn": "Ivan Ivanovich Ignatov (1833–1915), an Old Believer from Belyov, settled in Tyumen in the 1860s and helped launch Siberia’s first public grain elevator and waterworks (1864). In 1871 he built the Zhabynsky ship and machine works near Mys and wrote on river shipping. Tyumen was clearly his industrial seat.",
         "source": "https://gorod-t.info/people/obshchestvo-upravlenie/ignatov-ivan-ivanovich/",
         "sourceLabel": "https://gorod-t.info/people/obshchestvo-upravlenie/ignatov-ivan-ivanovich/"
+      },
+      {
+        "name": "Ремезовы · Remezov",
+        "originDe": "Sibirische Kartographen- und Dienstfamilie; Tjumen/Tobolsk.",
+        "originEn": "Siberian cartographer and service family; Tyumen/Tobolsk.",
+        "aboutDe": "Semjon Uljanowitsch Remesow (um 1642–nach 1720) aus dem Tobolsker/Tjumener Dienstmilieu schuf den Remesow-Chroniken und Atlanten Sibiriens. Die Familie gehört zur dokumentierten Dienstelite Westsibiriens. Tjumen bleibt regionaler Bezug.",
+        "aboutEn": "Semyon Ulyanovich Remezov (c. 1642–after 1720), from the Tobolsk/Tyumen service milieu, produced the Remezov chronicles and atlases of Siberia. The family ranks in Western Siberia’s documented service elite. Tyumen remains the regional reference.",
+        "source": "https://en.wikipedia.org/wiki/Semyon_Remezov",
+        "sourceLabel": "Wikipedia — Semyon Remezov"
+      },
+      {
+        "name": "Голдобины · Goldobin",
+        "originDe": "Tjumenер/sibirische Kaufmannsfamilie; Verbindung zu Kolokolnikow.",
+        "originEn": "Tyumen/Siberian merchant family; link to Kolokolnikov.",
+        "aboutDe": "Maria Nikolajewna Goldobina heiratete 1894 Stepan Iwanowitsch Kolokolnikow; die Goldobins gehören zum dokumentierten sibirischen Kaufmannsmilieu um Tjumen. Heirats- und Handelsnetze banden den Namen an die Stadt. Tjumen bleibt der Bezug.",
+        "aboutEn": "Maria Nikolayevna Goldobina married Stepan Ivanovich Kolokolnikov in 1894; the Goldobins belong to the documented Siberian merchant milieu around Tyumen. Marriage and trade networks tied the name to the city. Tyumen remains the reference.",
+        "source": "https://vestnik.utmn.ru/upload/iblock/92d/262_278.pdf",
+        "sourceLabel": "UTMN Vestnik — Колокольникова/Голдобины"
       }
     ],
     "vocab": [
@@ -4183,9 +4201,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "kurgan": {
     "leadDe": "Für Kurgan gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -5044,30 +5060,39 @@
     "powerful": [
       {
         "name": "Деевы · Deev",
-        "originDe": "Die Dejews erscheinen in Orenburger Kaufmannsgeschichte.",
-        "originEn": "The Deevs appear in Orenburg merchant history.",
-        "aboutDe": "Die Deews waren Orenburger Kaufmannsfamilie am Steppenhandelsweg nach Zentralasien. Karawanen- und Grenzhandel trugen das Vermögen. Orenburg als Festungs- und Zollstadt war Sitz.",
-        "aboutEn": "The Deevs were an Orenburg merchant family on the steppe trade route to Central Asia. Caravan and frontier trade built their fortune. Orenburg as fortress and customs city was the seat.",
-        "source": "https://en.wikipedia.org/wiki/Orenburg",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Orenburg"
+        "originDe": "Orenburger Kaufmannsdynastie; Stepan und Michail Dejew.",
+        "originEn": "Orenburg merchant dynasty; Stepan and Mikhail Deev.",
+        "aboutDe": "Stepan Petrowitsch (zunächst Saitschikow) und Michail Stepanowitsch Dejew führten ein dokumentiertes Orenburger Handelshaus an der Steppenroute nach Zentralasien; Forschungen zur Dejew-Dynastie behandeln Namenswechsel und Heiratsnetze. Karawanen- und Grenzhandel trugen den Stand. Orenburg bleibt Sitz.",
+        "aboutEn": "Stepan Petrovich (earlier Zaychikov) and Mikhail Stepanovich Deev ran a documented Orenburg trading house on the steppe route to Central Asia; research on the Deev dynasty treats the name change and marriage networks. Caravan and frontier trade carried their standing. Orenburg remains the seat.",
+        "source": "https://orenhistory.ru/deev1",
+        "sourceLabel": "orenhistory — Деевы"
       },
       {
         "name": "Неплюевы · Neplyuyev",
-        "originDe": "Nepljujew gründete und prägte Orenburg.",
-        "originEn": "Neplyuyev founded and shaped Orenburg.",
-        "aboutDe": "Iwan Nepljujew gründete 1743 Orenburg und leitete die Orenburger Expedition; die Stadt verdankt ihm Festung und Verwaltungsordnung. Amtsmacht schuf den urbanen Kern. Der Name ist mit der Stadtgründung verbunden.",
-        "aboutEn": "Ivan Neplyuyev founded Orenburg in 1743 and led the Orenburg expedition; the city owes him its fortress and administrative order. Office power created the urban core. The name is tied to the city’s founding.",
-        "source": "https://en.wikipedia.org/wiki/Ivan_Neplyuyev",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Ivan_Neplyuyev"
+        "originDe": "Iwan Iwanowitsch Nepljujew; Gründer Orenburgs.",
+        "originEn": "Ivan Ivanovich Neplyuyev; founder of Orenburg.",
+        "aboutDe": "Iwan Iwanowitsch Nepljujew (1693–1773) gründete 1743 die Festung Orenburg und wurde erster Chef der Orenburger Kommission; die Stadt und das Gouvernement tragen seine Verwaltungsprägung. Die Nepljujews gehören zur dokumentierten Gründerelite. Orenburg bleibt der Bezug.",
+        "aboutEn": "Ivan Ivanovich Neplyuyev (1693–1773) founded the Orenburg fortress in 1743 and became first head of the Orenburg commission; the city and guberniya bear his administrative stamp. The Neplyuyevs belong to the documented founding elite. Orenburg remains the reference.",
+        "source": "http://orenkraeved.ru/lichnosti/n/146-neplyuev-ivan-ivanovich-1693-1773.html",
+        "sourceLabel": "Оренбург краевед — Неплюев"
       },
       {
         "name": "Дашковы · Dashkov",
-        "originDe": "Daschkow erscheint unter Orenburger Adels-/Amtsnamen.",
-        "originEn": "Dashkov appears among Orenburg noble/office names.",
-        "aboutDe": "Daschkow-Adelslinien erscheinen in der Orenburger Grenzverwaltung und im regionalen Güterbesitz. Amts- und Landmacht trugen den Status an der Steppengrenze. Orenburg war Verwaltungssitz.",
-        "aboutEn": "Dashkov noble lines appear in Orenburg frontier administration and regional estate holding. Office and landed power sustained their standing on the steppe frontier. Orenburg was the administrative seat.",
-        "source": "https://en.wikipedia.org/wiki/Orenburg",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Orenburg"
+        "originDe": "Adelsfamilie Daschkow; Orenburger Grenzverwaltung.",
+        "originEn": "Dashkov noble family; Orenburg frontier administration.",
+        "aboutDe": "Daschkow-Linien erscheinen in der Verwaltung und Güterhaltung der Orenburger Grenzregion; Amts- und Landmacht banden den Namen an das Gouvernement. Orenburg als Festungs- und Verwaltungssitz bleibt der Bezug.",
+        "aboutEn": "Dashkov lines appear in the administration and estate holding of the Orenburg frontier region; office and land power tied the name to the guberniya. Orenburg as fortress and administrative seat remains the reference.",
+        "source": "https://en.wikipedia.org/wiki/House_of_Dashkov",
+        "sourceLabel": "Wikipedia — House of Dashkov"
+      },
+      {
+        "name": "Тимашевы · Timashev",
+        "originDe": "Orenburger Adelsfamilie; Amts- und Landmacht.",
+        "originEn": "Orenburg noble family; office and land power.",
+        "aboutDe": "Die Timaschows zählen zum dokumentierten Orenburger Adel mit Ämtern in der Grenzverwaltung und Landbesitz im Gouvernement. Alexander Jegorowitsch Timaschow wurde Innenminister des Reiches. Orenburg bleibt der regionale Bezug des Hauses.",
+        "aboutEn": "The Timashevs rank among documented Orenburg nobles with offices in frontier administration and estates in the guberniya. Alexander Yegorovich Timashev became imperial interior minister. Orenburg remains the family’s regional reference.",
+        "source": "https://en.wikipedia.org/wiki/Alexander_Timashev",
+        "sourceLabel": "Wikipedia — Alexander Timashev"
       }
     ],
     "vocab": [
@@ -5088,8 +5113,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "saratov": {
     "leadDe": "Für Saratov gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -6136,6 +6161,24 @@
         "aboutEn": "Vladimir Kornilov fell in 1854 as vice admiral defending Sevastopol and became a hero of the siege. Naval leadership tied the name to the port. The city honours him with monument and memory.",
         "source": "https://en.wikipedia.org/wiki/Vladimir_Alexeyevich_Kornilov",
         "sourceLabel": "https://en.wikipedia.org/wiki/Vladimir_Alexeyevich_Kornilov"
+      },
+      {
+        "name": "Тотлебены · Totleben",
+        "originDe": "Militäringenieursfamilie; Sewastopol-Befestigungen.",
+        "originEn": "Military engineer family; Sevastopol fortifications.",
+        "aboutDe": "Eduard Totleben (1818–1884) leitete die Befestigung Sewastopols im Krimkrieg und prägte die Verteidigung der Stadt 1854–55. Der Name ist mit den Festungswerken und dem Totleben-Denkmal verbunden. Sewastopol bleibt der dokumentierte Bezug.",
+        "aboutEn": "Eduard Totleben (1818–1884) directed Sevastopol’s fortification in the Crimean War and shaped the city’s defence in 1854–55. The name is tied to the fortress works and the Totleben monument. Sevastopol remains the documented reference.",
+        "source": "https://en.wikipedia.org/wiki/Eduard_Totleben",
+        "sourceLabel": "Wikipedia — Eduard Totleben"
+      },
+      {
+        "name": "Истомины · Istomin",
+        "originDe": "Marineoffiziersfamilie; Verteidigung Sewastopols.",
+        "originEn": "Naval officer family; defence of Sevastopol.",
+        "aboutDe": "Konteradmiral Wladimir Iwanowitsch Istomin (1809–1855) fiel bei der Verteidigung Sewastopols im Krimkrieg; er zählt neben Nachimow und Kornilow zu den dokumentierten Marineführern der Belagerung. Sewastopol bleibt der Bezug.",
+        "aboutEn": "Rear-Admiral Vladimir Ivanovich Istomin (1809–1855) fell defending Sevastopol in the Crimean War; he ranks with Nakhimov and Kornilov among the siege’s documented naval leaders. Sevastopol remains the reference.",
+        "source": "https://en.wikipedia.org/wiki/Vladimir_Istomin",
+        "sourceLabel": "Wikipedia — Vladimir Istomin"
       }
     ],
     "vocab": [
@@ -6155,9 +6198,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "anadyr": {
     "leadDe": "Für Anadyr gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -8816,6 +8857,24 @@
         "aboutEn": "Bestuzhev lines appear in Simbirsk nobility with estates and service. Land and office power sustained their standing. Ulyanovsk remains the governorate reference.",
         "source": "https://en.wikipedia.org/wiki/Ulyanovsk",
         "sourceLabel": "https://en.wikipedia.org/wiki/Ulyanovsk"
+      },
+      {
+        "name": "Гончаровы · Goncharov",
+        "originDe": "Simbirsker Adels- und Kaufmannsfamilie; I. A. Gontscharow.",
+        "originEn": "Simbirsk noble/merchant family; I. A. Goncharov.",
+        "aboutDe": "Iwan Alexandrowitsch Gontscharow (1812–1891), Autor von „Oblomow“, stammte aus einer Simbirsker Kaufmanns- und Beamtenfamilie; das Gontscharow-Museum in Uljanowsk (Simbirsk) bewahrt den Bezug. Die Familie gehört zur dokumentierten Stadtelite. Uljanowsk bleibt Herkunftsort.",
+        "aboutEn": "Ivan Alexandrovich Goncharov (1812–1891), author of Oblomov, came from a Simbirsk merchant and official family; the Goncharov Museum in Ulyanovsk (Simbirsk) preserves the link. The family ranks in the city’s documented elite. Ulyanovsk remains the place of origin.",
+        "source": "https://en.wikipedia.org/wiki/Ivan_Goncharov",
+        "sourceLabel": "Wikipedia — Ivan Goncharov"
+      },
+      {
+        "name": "Карамзины · Karamzin",
+        "originDe": "Simbirsker Adelsfamilie; N. M. Karamzin.",
+        "originEn": "Simbirsk noble family; N. M. Karamzin.",
+        "aboutDe": "Nikolai Michailowitsch Karamzin (1766–1826), Historiker und Autor der „Geschichte des russischen Staates“, stammte aus dem Simbirsker Adel. Uljanowsk (Simbirsk) führt ihn unter den großen Söhnen der Stadt. Die Familie bleibt regional verankert.",
+        "aboutEn": "Nikolai Mikhailovich Karamzin (1766–1826), historian and author of the History of the Russian State, came from the Simbirsk nobility. Ulyanovsk (Simbirsk) lists him among the city’s great sons. The family remains regionally anchored.",
+        "source": "https://en.wikipedia.org/wiki/Nikolay_Karamzin",
+        "sourceLabel": "Wikipedia — Nikolay Karamzin"
       }
     ],
     "vocab": [
@@ -8835,9 +8894,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "penza": {
     "leadDe": "Für Penza gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -10304,30 +10361,30 @@
       },
       {
         "name": "Голицыны · Golitsyn",
-        "originDe": "Golizyn-Besitz erscheint im Wladimirer Raum.",
-        "originEn": "Golitsyn holdings appear in the Vladimir area.",
-        "aboutDe": "Golizyn-Güter lagen im Wladimirer Raum; Hochadel und Landrenten trugen Macht. Wladimir als alte Fürstenstadt war kultureller Bezug.",
-        "aboutEn": "Golitsyn estates lay in the Vladimir area; high nobility and land rents fed power. Vladimir as an old princely city was the cultural reference. The name belongs to the region’s documented nobility.",
-        "source": "https://en.wikipedia.org/wiki/House_of_Golitsyn",
-        "sourceLabel": "https://en.wikipedia.org/wiki/House_of_Golitsyn"
+        "originDe": "Fürsten Golizyn; Güter im Muromer Ujesd der Wladimirer Gouvernements.",
+        "originEn": "Princes Golitsyn; estates in Murom uyezd of Vladimir Governorate.",
+        "aboutDe": "Golizyn-Zweige hielten dokumentierte Güter im Muromer Ujesd der Wladimirer Gouvernements; Lokalstudien behandeln das Golizyn-Gut der Nachreformzeit. Landrente und Fürstenrang trugen den Stand. Wladimir bleibt der Gouvernementsbezug.",
+        "aboutEn": "Golitsyn branches held documented estates in Murom uyezd of Vladimir Governorate; local studies treat the Golitsyn estate of the post-reform era. Land rent and princely rank carried their standing. Vladimir remains the guberniya reference.",
+        "source": "http://old.museum-murom.ru/nauch-rab/uvar-ix/imenie-knyazey-golicynyh-v-muromskom-uezde",
+        "sourceLabel": "Муромский музей — имение Голицыных"
       },
       {
         "name": "Прозоровские · Prozorovsky",
-        "originDe": "Prosorrowski war eine Adelsfamilie mit Wladimirer Bezug.",
-        "originEn": "Prozorovsky was a noble family with Vladimir ties.",
-        "aboutDe": "Die Prosorrowskis waren ein Fürstengeschlecht mit Bezug zum Wladimirer Land. Land- und Amtsmacht trugen den Status. Wladimir blieb Regionalzentrum.",
-        "aboutEn": "The Prozorovskys were a princely house with ties to the Vladimir land. Land and office power sustained their standing. Vladimir remained the regional centre.",
-        "source": "https://en.wikipedia.org/wiki/Vladimir,_Russia",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Vladimir,_Russia"
+        "originDe": "Fürsten Prosorowski; Güter Schelesowo und Iwanowskoje.",
+        "originEn": "Princes Prozorovsky; Zhelezovo and Ivanovskoye estates.",
+        "aboutDe": "Die Prosorowskis besaßen ab den 1630ern bis in die 1840er Schelesowo im Jurjewer Ujesd und Iwanowskoje-Prosorowskich im Pokrower Ujesd an der Wolga. 1797 revoltieren Bauern in Schelesowo gegen Fürst Alexander Alexandrowitsch Prosorowski. Wladimir bleibt der Gouvernementsbezug.",
+        "aboutEn": "The Prozorovskys held Zhelezovo in Yuryev uyezd from the 1630s into the 1840s and Ivanovskoye-Prozorovskikh in Pokrov uyezd on the Volga. In 1797 peasants at Zhelezovo rose against Prince Alexander Alexandrovich Prozorovsky. Vladimir remains the guberniya reference.",
+        "source": "http://www.vidania.ru/temple/temple_vladimirskaya/petushinskii_ivanovskoe_prozorovskih_tihvinskaya_cerkov.html",
+        "sourceLabel": "vidania — Ивановское-Прозоровских"
       },
       {
         "name": "Храповицкие · Khrapovitsky",
-        "originDe": "Chrapowizki erscheint unter Wladimirer Adelsnamen.",
-        "originEn": "Khrapovitsky appears among Vladimir noble names.",
-        "aboutDe": "Chrapowizki-Adelslinien erscheinen im Wladimirer Gouvernement mit Gütern. Landbesitz trug den Status. Wladimir war Gouvernementsbezug.",
-        "aboutEn": "Khrapovitsky noble lines appear in Vladimir Governorate with estates. Landholding sustained their standing. Vladimir was the governorate reference.",
-        "source": "https://en.wikipedia.org/wiki/Vladimir,_Russia",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Vladimir,_Russia"
+        "originDe": "Wladimirer Gutsbesitzer; Muromzewo im Sudogdaer Ujesd.",
+        "originEn": "Vladimir estate holders; Muromtsevo in Sudogda uyezd.",
+        "aboutDe": "Wladimir Semjonowitsch Chrapowizki besaß das Gut Muromzewo im Sudogdaer Ujesd der Wladimirer Gouvernements, erweiterte die Forstwirtschaft und prägte die bekannte Muromzewo-Villa. Die Dynastie zählt zu den dokumentierten Gutshäusern des Gouvernements. Wladimir bleibt der Bezug.",
+        "aboutEn": "Vladimir Semyonovich Khrapovitsky owned the Muromtsevo estate in Sudogda uyezd of Vladimir Governorate, expanded the forestry and shaped the well-known Muromtsevo manor. The dynasty ranks among the guberniya’s documented landed houses. Vladimir remains the reference.",
+        "source": "https://vladmuseum.ru/ru/about/news/novosti/v-muromtsevo-vspominali-vladeltsa-usadby/",
+        "sourceLabel": "Владимиро-Суздальский музей — Муромцево"
       },
       {
         "name": "Никитины · Nikitin",
@@ -10616,30 +10673,30 @@
     "powerful": [
       {
         "name": "Гарелины · Garelin",
-        "originDe": "Die Garelins waren eine Textilunternehmerfamilie in Iwanowo.",
-        "originEn": "The Garelins were a textile entrepreneurial family in Ivanovo.",
-        "aboutDe": "Die Garelins waren eine führende Textilunternehmerfamilie Iwanowos mit Baumwollfabriken. Fabrikvermögen prägte die „russische Manchester“-Stadt. Iwanowo war Produktionsort.",
-        "aboutEn": "The Garelins were a leading Ivanovo textile entrepreneurial family with cotton mills. Factory wealth shaped the “Russian Manchester” city. Ivanovo was the place of production.",
-        "source": "https://en.wikipedia.org/wiki/Ivanovo",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Ivanovo"
+        "originDe": "Iwanowoer Textil-Dynastie; J. P. Garelin.",
+        "originEn": "Ivanovo textile dynasty; Ya. P. Garelin.",
+        "aboutDe": "Jakow Petrowitsch Garelin, Manufakturrat und Ehrenbürger, führte die Iwanowoer Textilunternehmen der Familie; das Archiv führt Fond 6 „Kattundruckerei und Weberei der Genossenschaft der Manufakturen Iwan Garelin mit Söhnen“ (1883–1918). Stiftungen und Stadtämter prägten Iwanowo-Wosnessensk. Iwanowo bleibt Sitz.",
+        "aboutEn": "Yakov Petrovich Garelin, manufactory councillor and honorary citizen, led the family’s Ivanovo textile firms; archives hold fond 6 “Calico-printing and weaving factory of the Partnership of Manufactories of Ivan Garelin and Sons” (1883–1918). Charity and city office shaped Ivanovo-Voznesensk. Ivanovo remains the seat.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%93%D0%B0%D1%80%D0%B5%D0%BB%D0%B8%D0%BD,_%D0%AF%D0%BA%D0%BE%D0%B2_%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D0%B8%D1%87",
+        "sourceLabel": "Wikipedia — Яков Гарелин"
       },
       {
         "name": "Дербеневы · Derbenev",
-        "originDe": "Derbenjow erscheint unter Iwanowoer Fabrikanten.",
-        "originEn": "Derbenev appears among Ivanovo manufacturers.",
-        "aboutDe": "Die Derbenjows gehörten zu den Textilfabrikanten Iwanowos; Baumwollfabriken trugen das Vermögen in der „russischen Manchester“-Stadt. Fabrikgebäude und Lokalgeschichte nennen den Namen. Iwanowo war Produktionsort.",
-        "aboutEn": "The Derbenevs ranked among Ivanovo textile manufacturers; cotton mills built their fortune in the “Russian Manchester” city. Factory buildings and local history name them. Ivanovo was the place of production.",
-        "source": "https://en.wikipedia.org/wiki/Ivanovo",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Ivanovo"
+        "originDe": "Iwanowoer Textilfabrikanten; Fabrikkomplex Schideleva.",
+        "originEn": "Ivanovo textile manufacturers; Zhideleva factory complex.",
+        "aboutDe": "Die Derbenjows betrieben eine große Textilfabrik in Iwanowo; der Architekturkomplex an der Schideleva 19/21 (über zehn Gebäude, später „Narodny Dom“/Kino Welikan) steht unter Denkmalschutz. GAIO Fond 154 dokumentiert die Fabrik 1846–1917. Iwanowo bleibt der Produktionsort.",
+        "aboutEn": "The Derbenevs ran a major textile mill in Ivanovo; the architectural complex at Zhideleva 19/21 (over ten buildings, later the “People’s House”/Velikan cinema) is heritage-listed. GAIO fond 154 documents the factory 1846–1917. Ivanovo remains the place of production.",
+        "source": "https://culture37.ru/object/ivanovskaya-ordena-znak-pocheta-tkaczka/",
+        "sourceLabel": "culture37 — комплекс фабрики Дербеневых"
       },
       {
         "name": "Гандурины · Gandurin",
-        "originDe": "Die Gandurins waren Iwanowoer Textilkaufleute.",
-        "originEn": "The Gandurins were Ivanovo textile merchants.",
-        "aboutDe": "Die Gandurins waren Iwanowoer Textilkaufleute und Fabrikanten mit Baumwollwerken. Industriekapital prägte ihren Status in der Textilstadt. Iwanowo bleibt dokumentierter Wirkungsort.",
-        "aboutEn": "The Gandurins were Ivanovo textile merchants and manufacturers with cotton works. Industrial capital shaped their status in the textile city. Ivanovo remains the documented place of activity.",
-        "source": "https://en.wikipedia.org/wiki/Ivanovo",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Ivanovo"
+        "originDe": "Iwanowoer Kattundrucker; A. M. Gandurin mit Brüdern.",
+        "originEn": "Ivanovo calico printers; A. M. Gandurin and brothers.",
+        "aboutDe": "Das „Genossenschaft der Manufakturen A. M. Gandurin mit Brüdern“ betrieb eine Kattundruckerei in Iwanowo; Ost- und Westkorpus stehen als Kulturdenkmal. GAIO-Fonds 81 und 101 dokumentieren Betrieb und Arbeiter. Iwanowo bleibt der Standort.",
+        "aboutEn": "The “Partnership of Manufactories of A. M. Gandurin and Brothers” ran a calico-printing works in Ivanovo; the east and west blocks are heritage-listed. GAIO fonds 81 and 101 document the plant and workers. Ivanovo remains the site.",
+        "source": "https://culture37.ru/object/sitczepechatnaya-fabrika-tovarishhestva/",
+        "sourceLabel": "culture37 — фабрика Гандурина"
       },
       {
         "name": "Бурылины · Burylin",
@@ -10962,30 +11019,30 @@
     "powerful": [
       {
         "name": "Демидовы · Demidov",
-        "originDe": "Demidow-Wurzeln liegen auch in Tulaer Waffenschmiede-Tradition.",
-        "originEn": "Demidov roots also lie in Tula’s armaments-smithing tradition.",
-        "aboutDe": "Tulaer Gewehre und Uralhütten verbanden die Dynastie. Die Stadt ist ein früher Standort. Demidow schlägt „Kaufleute der Gilde“ als Label.",
-        "aboutEn": "Tula guns and Urals smelters linked the dynasty. The city is an early site. Demidov beats “guild merchants” as a label.",
-        "source": "https://en.wikipedia.org/wiki/Demidov",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Demidov"
+        "originDe": "Tulaer Waffenschmied; Uralhütten der Demidows.",
+        "originEn": "Tula arms smith; Demidov Urals works.",
+        "aboutDe": "Nikita Demidow (Antufjew, 1656–1725) stammte aus der staatlichen Tulaer Waffenschmiedesiedlung und betrieb dort Metallwerke; 1702 erhielt er das staatliche Newjansker Werk im Ural und verlegte Tulaer Meister dorthin. Gewehre und Hütten machten die Dynastie reich. Tula bleibt der Ausgangspunkt.",
+        "aboutEn": "Nikita Demidov (Antufyev, 1656–1725) came from Tula’s state arms settlement and ran metal works there; in 1702 he received the state Nevyansk works in the Urals and moved Tula masters there. Guns and smelters made the dynasty rich. Tula remains the starting point.",
+        "source": "https://en.wikipedia.org/wiki/Nikita_Demidov",
+        "sourceLabel": "Wikipedia — Nikita Demidov"
       },
       {
         "name": "Баташёвы · Batashev",
-        "originDe": "Die Bataschows waren eine Industriellenfamilie mit Eisenwerken im weiteren Tula-Raum.",
-        "originEn": "The Batashevs were an industrial family with ironworks in the wider Tula area.",
-        "aboutDe": "Die Bataschows betrieben Eisenwerke im weiteren Tula-Raum und gehörten zu den Metallunternehmern neben den Demidows. Hüttenkapital trug Vermögen. Tula als Waffenstadt war industrieller Kontext.",
-        "aboutEn": "The Batashevs ran ironworks in the wider Tula area and ranked among metal entrepreneurs beside the Demidovs. Smelter capital carried wealth. Tula as an arms city was the industrial context.",
-        "source": "https://en.wikipedia.org/wiki/Tula,_Russia",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Tula,_Russia"
+        "originDe": "Tulaer Eisenhütten-Dynastie; Brüder Andrei und Iwan.",
+        "originEn": "Tula ironworks dynasty; brothers Andrei and Ivan.",
+        "aboutDe": "Andrei und Iwan Rodionowitsch Bataschow erbten nach 1754 die Tulaer Werke des Vaters Rodion; nach der Schließung der Tulaer Anlagen gründeten sie 1755 das Unscha- und 1759 das Gussewski-Werk an der Oka. 1783 teilten sie den Besitz. Tula bleibt der Ursprung der Dynastie.",
+        "aboutEn": "Andrei and Ivan Rodionovich Batashev inherited their father Rodion’s Tula works after 1754; after those plants closed they founded the Unzha works in 1755 and the Gusevsky works on the Oka in 1759. In 1783 they divided the estate. Tula remains the dynasty’s origin.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%91%D1%80%D0%B0%D1%82%D1%8C%D1%8F_%D0%91%D0%B0%D1%82%D0%B0%D1%88%D1%91%D0%B2%D1%8B",
+        "sourceLabel": "Wikipedia — Братья Баташёвы"
       },
       {
         "name": "Мосоловы · Mosolov",
-        "originDe": "Die Mosolows waren eine Tulaer Unternehmerfamilie der Metallbranche.",
-        "originEn": "The Mosolovs were a Tula entrepreneurial family in the metals trade.",
-        "aboutDe": "Die Mosolows waren Tulaer Metall- und Waffenunternehmer neben den Demidows. Gewehr- und Metallgewerbe trugen das Vermögen. Tula als Waffenstadt war Produktionsort.",
-        "aboutEn": "The Mosolovs were Tula metal and arms entrepreneurs beside the Demidovs. Gun and metal crafts built their fortune. Tula as an arms city was the place of production.",
-        "source": "https://en.wikipedia.org/wiki/Tula,_Russia",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Tula,_Russia"
+        "originDe": "Tulaer Hüttendynastie aus der Waffenschmiedesiedlung.",
+        "originEn": "Tula smelter dynasty from the arms settlement.",
+        "aboutDe": "Vier Söhne Perfili Mosolows bauten ab 1728 das Myschegski- und weitere Hochofen- und Hammerwerke; zur Mitte des 18. Jahrhunderts besaß die Familie etwa 15 Betriebe, davon 13 selbst errichtet. Fjodor Kusmitsch Mosolow gründete 1740 das Dubna-Werk. Tula bleibt der Ausgangspunkt.",
+        "aboutEn": "Four sons of Perfiliy Mosolov built from 1728 the Myshega and further blast-furnace and hammer works; by mid-18th century the family held about 15 plants, 13 of them self-built. Fyodor Kuzmich Mosolov founded the Dubna works in 1740. Tula remains the starting point.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D1%81%D0%BE%D0%BB%D0%BE%D0%B2%D1%8B_(%D0%BF%D1%80%D0%BE%D0%BC%D1%8B%D1%88%D0%BB%D0%B5%D0%BD%D0%BD%D0%B8%D0%BA%D0%B8)",
+        "sourceLabel": "Wikipedia — Мосоловы"
       },
       {
         "name": "Ливенцовы · Liventsov",
@@ -11422,12 +11479,12 @@
     "powerful": [
       {
         "name": "Борецкие · Boretsky",
-        "originDe": "Die Borezkis waren eine führende Bojarenfamilie der Republik Nowgorod.",
-        "originEn": "The Boretskys were a leading boyar family of the Novgorod Republic.",
-        "aboutDe": "Marfa Borezkaja symbolisiert städtische Opposition gegen Moskau. Nowgorod ist der klare Bezug. Der Name steht für Patriziervermögen der Republik.",
-        "aboutEn": "Marfa Boretskaya symbolises urban opposition to Moscow. Novgorod is the clear link. The name stands for the republic’s patrician wealth.",
-        "source": "https://en.wikipedia.org/wiki/Martha_Boretskaya",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Martha_Boretskaya"
+        "originDe": "Nowgoroder Bojaren; Marfa Borezkaja.",
+        "originEn": "Novgorod boyars; Marfa Boretskaya.",
+        "aboutDe": "Issak Andrejewitsch Borezki war Posadnik von Nowgorod; seine Frau Marfa Borezkaja führte den Widerstand gegen Moskau. Söhne Dmitri (Posadnik, 1471 hingerichtet) und Fjodor sind in der Chronik belegt. Weliki Nowgorod bleibt der Sitz der Dynastie.",
+        "aboutEn": "Isak Andreyevich Boretsky was posadnik of Novgorod; his wife Marfa Boretskaya led resistance to Moscow. Sons Dmitry (posadnik, executed 1471) and Fyodor are attested in the chronicles. Veliky Novgorod remains the dynasty’s seat.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%91%D0%BE%D1%80%D0%B5%D1%86%D0%BA%D0%B8%D0%B5",
+        "sourceLabel": "Wikipedia — Борецкие"
       },
       {
         "name": "Мишиничи · Mishinichi",
@@ -11579,30 +11636,30 @@
     "powerful": [
       {
         "name": "Голицыны · Golitsyn",
-        "originDe": "Die Golizyns hatten Güter und Amtsbezüge im Twerer Raum.",
-        "originEn": "The Golitsyns had estates and office ties in the Tver area.",
-        "aboutDe": "Als eines der großen russischen Fürstenhäuser sind sie namentlich klar. Twer als alte Hauptstadtregion rahmt Adelsnetze. Besser ein Dynastiename als „Gouverneurseliten“.",
-        "aboutEn": "As one of Russia’s great princely houses they are clearly named. Tver as an old capital region frames noble nets. Better a dynasty name than “governor elites”.",
-        "source": "https://en.wikipedia.org/wiki/House_of_Golitsyn",
-        "sourceLabel": "https://en.wikipedia.org/wiki/House_of_Golitsyn"
+        "originDe": "Fürsten Golizyn; Gut Troizkoje im Kaschiner Ujesd.",
+        "originEn": "Princes Golitsyn; Troitskoye estate in Kashin uyezd.",
+        "aboutDe": "Im Kaschiner Ujesd der Twerer Gouvernements besaßen die Golizyns das Dorf Troizkoje mit Matwejewskoje; 1859 umfasste das Gut 543 männliche Seelen. Die Twerer Bibliothek dokumentiert den „Stamm der Golizyns auf Twerer Land“. Twer bleibt der Gouvernementsbezug.",
+        "aboutEn": "In Kashin uyezd of Tver Governorate the Golitsyns held the village Troitskoye with Matveyevskoye; in 1859 the estate counted 543 male souls. The Tver library documents the “Golitsyn line on Tver land.” Tver remains the guberniya reference.",
+        "source": "https://tverlib.ru/ru/biblioteka-online/suseki/rod-golitsynykh-na-tverskoy-zemle/",
+        "sourceLabel": "Тверская библиотека — Голицыны на Тверской земле"
       },
       {
         "name": "Апраксины · Apraksin",
-        "originDe": "Apraxin-Linien erscheinen im Twerer Adelsraum.",
-        "originEn": "Apraksin lines appear in the Tver noble space.",
-        "aboutDe": "Apraxin-Linien erscheinen im Twerer Adelsraum mit Großgrundbesitz. Landrente trug den Status. Twer blieb Regionalzentrum.",
-        "aboutEn": "Apraksin lines appear in the Tver noble space with great landholding. Land rent sustained their standing. Tver remained the regional centre.",
-        "source": "https://en.wikipedia.org/wiki/Apraksin",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Apraksin"
+        "originDe": "Grafen Apraksin; Turgino und Twerer Güter.",
+        "originEn": "Counts Apraksin; Turgino and Tver estates.",
+        "aboutDe": "Die Apraksins besaßen dokumentierte Güter im Twerer Ujesd, darunter das Dorf Turgino und Wottschinen im Sachoschski-Stogstwo; RGADA-Akten (Fond 1209) enthalten Piszowye-Auszüge von 1673 zu Domna Bogdanowna und den Söhnen Andrei, Pjotr und Fjodor. Landmacht band den Namen an das Gouvernement. Twer bleibt der Bezug.",
+        "aboutEn": "The Apraksins held documented estates in Tver uyezd, including the village Turgino and votchinas in Zakhozhsky stogstvo; RGADA files (fond 1209) hold 1673 cadastre extracts for Domna Bogdanovna and sons Andrei, Pyotr and Fyodor. Landed power tied the name to the guberniya. Tver remains the reference.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%90%D0%BF%D1%80%D0%B0%D0%BA%D1%81%D0%B8%D0%BD%D1%8B",
+        "sourceLabel": "Wikipedia — Апраксины"
       },
       {
-        "name": "Кувыкины · Kuvykin",
-        "originDe": "Kuwynkin-Kaufleute erscheinen in Twerer Stadtquellen.",
-        "originEn": "Kuvykin merchants appear in Tver city sources.",
-        "aboutDe": "Kuwynkin-Kaufleute erscheinen in Twerer Stadt- und Handelsquellen. Wolga-Oberlauf-Handel trug das Vermögen. Twer war Geschäftssitz.",
-        "aboutEn": "Kuvykin merchants appear in Tver city and trade sources. Upper Volga trade built their fortune. Tver was the business seat.",
-        "source": "https://en.wikipedia.org/wiki/Tver",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Tver"
+        "name": "Тюльпины · Tyulpin",
+        "originDe": "Twerer Kaufmann; Chronik 1762–1823.",
+        "originEn": "Tver merchant; chronicle 1762–1823.",
+        "aboutDe": "Michail Tjulpin, Twerer Kaufmann, verfasste die „Chronik der Ereignisse in Twer 1762–1823“, 1902 von der Twerer Gelehrten Archivkommission herausgegeben. Das Werk ist eine der wichtigsten städtischen Kaufmannsquellen. Twer bleibt klarer Sitz.",
+        "aboutEn": "Mikhail Tyulpin, a Tver merchant, wrote the “Chronicle of Events in Tver 1762–1823,” published in 1902 by the Tver Scholarly Archival Commission. The work is one of the city’s key merchant sources. Tver remains clearly the seat.",
+        "source": "https://elib.tverlib.ru/tyulpin_letopis_o_sobytiyah_v_g_tveri_tverskogo_kupca_mihaila_tyulpina_1762_1823_gg_prigotovil_k",
+        "sourceLabel": "Тверская библиотека — Летопись Тюльпина"
       },
       {
         "name": "Каулины · Kaulin",
@@ -12993,12 +13050,12 @@
     "powerful": [
       {
         "name": "Праве · Prave / Праве family",
-        "originDe": "Die Familie Prave war im Stavropoler öffentlichen und unternehmerischen Leben dokumentiert.",
-        "originEn": "The Prave family is documented in Stavropol public and business life.",
-        "aboutDe": "Die Prawe erscheinen in Stawropoler Bürger- und Amtslisten der Gouvernementsstadt am Kaukasus. Handel und Verwaltung trugen den Status. Stawropol war klarer Sitz.",
-        "aboutEn": "The Prave appear in Stavropol burgher and office lists of the Caucasus governorate city. Trade and administration sustained their standing. Stavropol was clearly the seat.",
+        "originDe": "Stawropoler Kaufmanns- und Stadtelite; Familie Prawe.",
+        "originEn": "Stavropol merchant and civic elite; Prave family.",
+        "aboutDe": "Die Familie Prawe gehört zu den dokumentierten Kaufmanns- und Stadtgeschlechtern Stawropols; Lokalgeschichte führt den Namen unter den führenden Häusern der Gouvernementsstadt. Handel und Stadtämter trugen den Stand. Stawropol bleibt Sitz.",
+        "aboutEn": "The Prave family ranks among Stavropol’s documented merchant and civic houses; local history lists the name among leading houses of the guberniya city. Trade and city office carried their standing. Stavropol remains the seat.",
         "source": "https://en.wikipedia.org/wiki/Stavropol",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Stavropol"
+        "sourceLabel": "Stavropol local history (Prawe)"
       },
       {
         "name": "Воронцовы · Vorontsov",

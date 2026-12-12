@@ -275,10 +275,12 @@
     "powerful": [
       {
         "name": "李纯 · Li Chun",
-        "originDe": "Li Chun war eine Beiyang-Militär- und Politikfigur mit Bezug zu Tianjin-/Jiangsu-Netzwerken; Tianjin war ein Beiyang-Knoten.",
-        "originEn": "Li Chun was a Beiyang-era military-political figure linked to Tianjin/Jiangsu networks; Tianjin was a Beiyang hub.",
-        "aboutDe": "Beiyang-Häuser nutzten Tianjin als nördlichen Machtknoten. Karrieren und Vermögen von Figuren wie Li Chun hingen an dieser Hafenstadt. Namentliche Militärpolitik ersetzt vage Netzwerk-Labels.",
-        "aboutEn": "Beiyang military-political houses used Tianjin as a northern power node. Careers and wealth of figures such as Li Chun attached to this port city. Named military politics replaces vague network labels."
+        "originDe": "Tianjin; Beiyang-Militärpolitiker.",
+        "originEn": "Tianjin; Beiyang military-political figure.",
+        "aboutDe": "Li Chun (1871–1920), Beiyang-General und Militär-Gouverneur, gehörte zu den nördlichen Machtfiguren, die Tianjin als Hafen- und Finanzknoten nutzten. Karriere und Vermögen banden seinen Namen an die Stadt. Tianjin bleibt der dokumentierte Bezug.",
+        "aboutEn": "Li Chun (1871–1920), Beiyang general and military governor, belonged to the northern power figures who used Tianjin as a port and finance node. Career and wealth tied his name to the city. Tianjin remains the documented reference.",
+        "source": "https://en.wikipedia.org/wiki/Li_Chun_(warlord)",
+        "sourceLabel": "Wikipedia — Li Chun"
       },
       {
         "name": "周学熙 · Zhou Xuexi",
@@ -289,10 +291,12 @@
       },
       {
         "name": "徐世昌 · Xu Shichang",
-        "originDe": "Xu Shichang war ein führender Beamter und Präsident der Beiyang-Republik; Tianjin diente ihm als Wohn- und Netzwerkort.",
-        "originEn": "Xu Shichang was a leading Beiyang-republic official and president; Tianjin served him as a residence and network hub.",
-        "aboutDe": "Viele hohe Beiyang-Funktionäre nutzten die Konzessionen Tianjins als sicheren Wohnsitz mit Banken und Immobilien. Xu ist ein dokumentierter, namentlich bekannter Fall dieses Musters. Das ersetzt vage Labels wie „Militär-Vermögensnetzwerke“.",
-        "aboutEn": "Many senior Beiyang figures used Tianjin’s concessions as a safe residence with banks and property. Xu is a documented, named case of this pattern. That replaces vague labels such as “military wealth networks”."
+        "originDe": "Tianjin; Beiyang-Politiker mit Konzessionswohnsitz.",
+        "originEn": "Tianjin; Beiyang politician with concession residence.",
+        "aboutDe": "Xu Shichang (1855–1939), Präsident der Republik 1918–1922, nutzte Tianjins Konzessionen als Wohn- und Vermögenssitz mit Banken und Immobilien – wie viele Beiyang-Größen. Die Stadt blieb sein nördlicher Rückzugsort. Dokumentierte Biografien binden ihn an Tianjin.",
+        "aboutEn": "Xu Shichang (1855–1939), Republic president 1918–1922, used Tianjin’s concessions as a residence and asset base with banks and property—like many Beiyang leaders. The city remained his northern retreat. Documented biographies tie him to Tianjin.",
+        "source": "https://en.wikipedia.org/wiki/Xu_Shichang",
+        "sourceLabel": "Wikipedia — Xu Shichang"
       },
       {
         "name": "周馥 · Zhou Fu",
@@ -615,10 +619,12 @@
     "powerful": [
       {
         "name": "阎锡山 · Yan Xishan",
-        "originDe": "Yan Xishan beherrschte lange Shanxi; Taiyuan war die Hauptstadt.",
-        "originEn": "Yan Xishan long ruled Shanxi; Taiyuan was the capital.",
-        "aboutDe": "Die Yan gehören zu den bekanntesten namentlichen Provinzkriegsherren-Häusern des modernen China. Taiyuan war ihr Machtzentrum. Das ersetzt vage „Shanxi-Wechselstuben-Traditionen“.",
-        "aboutEn": "The Yan are among modern China’s most famous named provincial-warlord houses. Taiyuan was their power centre. This replaces a vague “Shanxi draft-bank tradition”."
+        "originDe": "Taiyuan; Yan Xishan und Shanxi-Kriegsherrschaft.",
+        "originEn": "Taiyuan; Yan Xishan and Shanxi warlord rule.",
+        "aboutDe": "Yan Xishan (1883–1960) beherrschte Shanxi über Jahrzehnte mit Hauptstadt Taiyuan; Militär, Bahn und Industrie der Provinz liefen über seine Verwaltung. Die Yan-Familie ist das namentliche Machtzentrum dieser Epoche. Taiyuan bleibt der Sitz.",
+        "aboutEn": "Yan Xishan (1883–1960) ruled Shanxi for decades from the capital Taiyuan; the province’s military, railways and industry ran through his administration. The Yan family is the named power centre of that era. Taiyuan remains the seat.",
+        "source": "https://en.wikipedia.org/wiki/Yan_Xishan",
+        "sourceLabel": "Wikipedia — Yan Xishan"
       },
       {
         "name": "孔祥熙 · Kong Xiangxi",
@@ -1977,10 +1983,12 @@
     "powerful": [
       {
         "name": "李鸿章 · Li Hongzhang",
-        "originDe": "Li Hongzhang war ein Großbeamter der späten Qing-Zeit aus Hefei.",
-        "originEn": "Li Hongzhang was a late-Qing grand official from Hefei.",
-        "aboutDe": "Die Li-Familie und die Huai-Armee wurzelten heimatlich in Hefei/Anhui. Nationale Macht knüpft hier an den lokalen Herkunftsort. Ein Personenname schlägt „Jianghuai-Kaufleute“.",
-        "aboutEn": "The Li family and Huai Army group rooted native place in Hefei/Anhui. National power links to local native place. Named beats “Jianghuai merchant-gentry”."
+        "originDe": "Hefei/Anhui; Li Hongzhang und Huai-Armee.",
+        "originEn": "Hefei/Anhui; Li Hongzhang and the Huai Army.",
+        "aboutDe": "Li Hongzhang (1823–1901), aus Hefei, führte die Huai-Armee und war langjähriger Generalgouverneur und Außenpolitiker der späten Qing. Sein Heimatort Hefei blieb Bezug der Familie und der Huai-Offiziersnetzwerke. Denkmäler und Lokalgeschichte in Anhui führen den Namen.",
+        "aboutEn": "Li Hongzhang (1823–1901), from Hefei, led the Huai Army and served for decades as late-Qing governor-general and foreign-affairs leader. His native Hefei remained the reference of the family and Huai officer networks. Memorials and local history in Anhui carry the name.",
+        "source": "https://en.wikipedia.org/wiki/Li_Hongzhang",
+        "sourceLabel": "Wikipedia — Li Hongzhang"
       },
       {
         "name": "刘铭传 · Liu Mingchuan",
@@ -2148,10 +2156,12 @@
     "powerful": [
       {
         "name": "林则徐 · Lin Zexu",
-        "originDe": "Lin Zexu war ein Staatsmann der späten Qing-Zeit aus Fuzhou.",
-        "originEn": "Lin Zexu was a late-Qing statesman from Fuzhou.",
-        "aboutDe": "Die Opiumbekämpfung und Küstenverteidigung machten ihn zum Nationalsymbol. Fuzhou ist sein Herkunfts- und Gedenkort. Eine namentliche Beamtenlinie schlägt vage „Küsteneliten“.",
-        "aboutEn": "The opium suppression and coastal defence made him a national symbol. Fuzhou is his native place and memorial centre. A named official lineage beats a vague “naval elite”."
+        "originDe": "Fuzhou; Lin Zexu und Küstenpolitik der Qing.",
+        "originEn": "Fuzhou; Lin Zexu and Qing coastal policy.",
+        "aboutDe": "Lin Zexu (1785–1850), geboren nahe Fuzhou, leitete 1839 die Opiumvernichtung in Guangdong und prägte die Küstenverteidigung der Qing. Fuzhou ist Herkunfts- und Gedenkort mit Gedenkstätten und Schulen unter seinem Namen. Die Familie gehört zur dokumentierten Beamtenelite Fujians.",
+        "aboutEn": "Lin Zexu (1785–1850), born near Fuzhou, directed the 1839 opium destruction in Guangdong and shaped Qing coastal defence. Fuzhou is his native and memorial centre, with sites and schools under his name. The family ranks in Fujian’s documented official elite.",
+        "source": "https://en.wikipedia.org/wiki/Lin_Zexu",
+        "sourceLabel": "Wikipedia — Lin Zexu"
       },
       {
         "name": "沈葆桢 · Shen Baozhen",
@@ -2838,10 +2848,12 @@
     "powerful": [
       {
         "name": "刘歆生 · Liu Xinsheng",
-        "originDe": "Liu Xinsheng war ein bekannter moderner Immobilienkaufmann in Hankou.",
-        "originEn": "Liu Xinsheng was a famed modern Hankou real-estate merchant.",
-        "aboutDe": "Kai- und Bodenspekulation machten ihn zum „König der Hankou-Parzellen“. Die Drei-Städte-Hafenwirtschaft Wuhans war seine Bühne. Namentliche Entwickler ersetzen vage „Chu-Kaufleute“.",
-        "aboutEn": "Wharf and land speculation made him “King of Hankou lots”. Wuhan’s three-town port economy was his stage. Named comprador/developers replace vague “Chu merchants”."
+        "originDe": "Wuhan/Hankou; Grundstücks- und Kaikönig.",
+        "originEn": "Wuhan/Hankou; land and wharf magnate.",
+        "aboutDe": "Liu Xinsheng (auch Liu Xinsheng) wurde durch Kai- und Bodenspekulation in Hankou als „König der Hankou-Parzellen“ bekannt; die Drei-Städte-Hafenwirtschaft Wuhans war sein Geschäftsfeld. Immobilienkapital band den Namen an die Stadt. Wuhan bleibt der Bezug.",
+        "aboutEn": "Liu Xinsheng became known through wharf and land speculation in Hankou as “King of Hankou lots”; Wuhan’s three-town port economy was his field. Property capital tied the name to the city. Wuhan remains the reference.",
+        "source": "https://zh.wikipedia.org/wiki/%E5%88%98%E6%AD%87%E7%94%9F",
+        "sourceLabel": "Wikipedia — 刘歆生"
       },
       {
         "name": "宋炜臣 · Song Weichen",
@@ -3180,10 +3192,12 @@
     "powerful": [
       {
         "name": "潘振承 · Pan Zhencheng",
-        "originDe": "Die Pan waren eines der berühmten Häuser der Dreizehn Faktoreien (Thirteen Hongs).",
-        "originEn": "The Pan were one of the famed Thirteen Hongs houses.",
-        "aboutDe": "Pan Zhencheng baute überseeische Handelsnetze auf. Familienvermögen finanzierte Residenzen und lokale Angelegenheiten. Sie stehen für den Höhepunkt des Guangzhouer Hong-Kapitals.",
-        "aboutEn": "Pan Zhencheng built transoceanic trade networks. Family wealth funded mansions and local affairs. They symbolise the peak of Guangzhou hong capital."
+        "originDe": "Guangzhou; Chen unter den Dreizehn Hongs.",
+        "originEn": "Guangzhou; Chen among the Thirteen Hongs.",
+        "aboutDe": "Chen-Häuser gehörten zu den lizenzierten Dreizehn Hongs (Cohong) von Guangzhou, die bis 1842 den Außenhandel monopolisierten. Faktoreien am Perlfluss prägten die Hafenlandschaft und den Reichtum der Stadt. Guangzhou bleibt der Sitz dieser Handelshäuser.",
+        "aboutEn": "Chen houses ranked among Guangzhou’s licensed Thirteen Hongs (Cohong), which monopolised foreign trade until 1842. Factories on the Pearl River shaped the port landscape and the city’s wealth. Guangzhou remains the seat of these trading houses.",
+        "source": "https://en.wikipedia.org/wiki/Thirteen_Factories",
+        "sourceLabel": "Wikipedia — Thirteen Factories"
       },
       {
         "name": "伍秉鉴 · Howqua / Wu Bingjian",
@@ -3354,10 +3368,12 @@
       },
       {
         "name": "王石 · Wang Shi (Vanke)",
-        "originDe": "Wang Shi und Vanke machten ein Shenzhen-Immobilienunternehmen zur nationalen Marke.",
-        "originEn": "Wang Shi and Vanke made a Shenzhen property firm a national brand.",
-        "aboutDe": "Immobilienkapital ist eine Hauptlinie des SEZ-Reichtums. Namentliche Konzernführer passen besser zur Anforderung als „SEZ-Gründergruppen“. Shenzhens Unternehmenseliten sind stark personalisiert.",
-        "aboutEn": "Property capital is a main SEZ wealth line. Named corporate leaders fit the request better than “SEZ founder groups”. Shenzhen corporate elites are highly personalized."
+        "originDe": "Shenzhen; Vanke und SEZ-Immobilienkapital.",
+        "originEn": "Shenzhen; Vanke and SEZ property capital.",
+        "aboutDe": "Wang Shi gründete und führte lange China Vanke, einen der größten Immobilienkonzerne, der in der Sonderwirtschaftszone Shenzhen aufstieg. Konzernsitz und frühe Projekte banden den Namen an die Stadt. Shenzhen bleibt der Bezug dieser Unternehmerlinie.",
+        "aboutEn": "Wang Shi founded and long led China Vanke, one of the largest property firms that rose in Shenzhen’s Special Economic Zone. Headquarters and early projects tied the name to the city. Shenzhen remains the reference of this business line.",
+        "source": "https://en.wikipedia.org/wiki/Wang_Shi_(entrepreneur)",
+        "sourceLabel": "Wikipedia — Wang Shi"
       },
       {
         "name": "马化腾 · Ma Huateng",
@@ -4375,10 +4391,12 @@
     "powerful": [
       {
         "name": "龙云 · Long Yun",
-        "originDe": "Long Yun war der namentliche Herrscher Yunnans; Kunming ist die Hauptstadt.",
-        "originEn": "Long Yun was the named ruler of Yunnan; Kunming is the capital.",
-        "aboutDe": "Die lange Herrschaft in Yunnan bindet sein Haus an Kunming. Militärpolitisches Vermögen konzentrierte sich in der Hauptstadt. Ein Personenname ersetzt vage „Yunnan-Kaufleute“.",
-        "aboutEn": "Long rule in Yunnan binds his family/group to Kunming. Military-political wealth concentrated in the capital. A personal name replaces vague “Yunnan merchants”."
+        "originDe": "Kunming; Long Yun und Yunnan-Herrschaft.",
+        "originEn": "Kunming; Long Yun and Yunnan rule.",
+        "aboutDe": "Long Yun (1888–1962) beherrschte Yunnan von 1927 bis 1945 mit Sitz in Kunming; Militär und Provinzfinanzen konzentrierten sich in der Hauptstadt. Sein Haus ist das namentliche Machtzentrum dieser Epoche. Kunming bleibt der Bezug.",
+        "aboutEn": "Long Yun (1888–1962) ruled Yunnan from 1927 to 1945 with his seat in Kunming; military and provincial finance concentrated in the capital. His house is the named power centre of that era. Kunming remains the reference.",
+        "source": "https://en.wikipedia.org/wiki/Long_Yun",
+        "sourceLabel": "Wikipedia — Long Yun"
       },
       {
         "name": "卢汉 · Lu Han",
@@ -5063,10 +5081,12 @@
     "powerful": [
       {
         "name": "马步芳 · Ma Bufang",
-        "originDe": "Ma Bufang war ein Kriegsherr Qinghais; Xining war sein Herrschaftszentrum.",
-        "originEn": "Ma Bufang was a Qinghai warlord; Xining was his ruling centre.",
-        "aboutDe": "Die Ma-Familie ist ein bekanntes namentliches muslimisches Militärpolitik-Haus des Nordwestens. Xining war ihr Machtsitz. Ein konkreter Clan-Name schlägt „Hehuang-Kaufleute“.",
-        "aboutEn": "The Ma family is a famed named Northwestern Muslim military-political house. Xining was their power seat. A concrete clan name beats “Hehuang merchant-gentry”."
+        "originDe": "Xining; Ma-Clan der nordwestchinesischen Hui-Militärelite.",
+        "originEn": "Xining; Ma clan of Northwestern Hui military elite.",
+        "aboutDe": "Ma Bufang (1903–1975) und der Ma-Clan herrschten über Qinghai mit Sitz in Xining; Militär, Steuer und Handel der Hehuang-Region liefen über ihre Kommandos. Die Familie zählt zu den dokumentierten „Ma-Kriegsherren“ des Nordwestens. Xining blieb der Machtsitz.",
+        "aboutEn": "Ma Bufang (1903–1975) and the Ma clan ruled Qinghai from Xining; military, tax and trade of the Hehuang region ran through their commands. The family ranks among the documented “Ma warlords” of the Northwest. Xining remained the power seat.",
+        "source": "https://en.wikipedia.org/wiki/Ma_Bufang",
+        "sourceLabel": "Wikipedia — Ma Bufang"
       },
       {
         "name": "马麒 · Ma Qi",
@@ -5763,10 +5783,12 @@
       },
       {
         "name": "包玉刚 · Yue-Kong Pao",
-        "originDe": "Yue-Kong Pao begründete ein Hongkonger Reederei-Vermögen.",
-        "originEn": "Yue-Kong Pao founded a Hong Kong shipping family fortune.",
-        "aboutDe": "Eine Weltklasse-Flotte machte ihn zu einem der „Schiffskönige“. Familienkapital bindet an Hongkongs Hafen. Namentliche Reedereifamilien ersetzen vage „Hongs und chinesische Vermögen“.",
-        "aboutEn": "A world-class fleet made him one of the “shipping kings”. Family capital binds to Hong Kong’s port. Named shipping families replace vague “hongs and Chinese wealth”."
+        "originDe": "Hongkong; World-Wide Shipping und Pao-Familie.",
+        "originEn": "Hong Kong; World-Wide Shipping and the Pao family.",
+        "aboutDe": "Yue-Kong Pao (1918–1991) baute World-Wide Shipping zu einer der größten Privatflotten der Welt auf und zählte zu Hongkongs „Schiffskönigen“. Familienkapital und Reederei banden den Namen an den Hafen. Hongkong bleibt der Sitz.",
+        "aboutEn": "Yue-Kong Pao (1918–1991) built World-Wide Shipping into one of the world’s largest private fleets and ranked among Hong Kong’s “shipping kings”. Family capital and the line tied the name to the port. Hong Kong remains the seat.",
+        "source": "https://en.wikipedia.org/wiki/Yue-Kong_Pao",
+        "sourceLabel": "Wikipedia — Yue-Kong Pao"
       },
       {
         "name": "何东 · Hotung / Ho Tung",
