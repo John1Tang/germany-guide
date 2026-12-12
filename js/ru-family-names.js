@@ -284,6 +284,15 @@
         "aboutEn": "Sergey Ivanovich Pogankin, a Gostinaya Sotnya merchant, commissioned the Pogankin Chambers (c. 1671–1679) in historic Pskov—the city’s largest seventeenth-century civil stone complex. Sons Yakim, Ivan and Georgy and later grandsons continued the house. Pskov was clearly the seat.",
         "source": "https://museumpskov.ru/locations?slug=pogankiny_palaty",
         "sourceLabel": "Pskov Museum — Поганкины палаты"
+      },
+      {
+        "name": "Меньшиковы · Menshikov (Pskov chambers)",
+        "originDe": "Foma Semjonowitsch Menschikow; Erste und Zweite Menschikow-Paläste, 1670er.",
+        "originEn": "Foma Semyonovich Menshikov; First and Second Menshikov Chambers, 1670s.",
+        "aboutDe": "Foma Semjonowitsch Menschikow erbaute ab den 1670er Jahren die Ersten Menschikow-Paläste auf der Romanowa Gorka in Pskow und fügte die Zweiten Paläste für Sohn Samuil an; bis 1695 gehörte der Hof Samuil. Die steinernen Kaufmannspaläste gehören zum bedeutendsten zivilen Baubestand des 17. Jahrhunderts in Pskow.",
+        "aboutEn": "Foma Semyonovich Menshikov built the First Menshikov Chambers on Romanova Gorka in Pskov from the 1670s and added the Second Chambers for son Samuil; by 1695 the yard belonged to Samuil. The stone merchant chambers rank among Pskov’s most important seventeenth-century civil buildings.",
+        "source": "https://www.museumpskov.ru/locations?slug=vtorye_palaty_menshikovyh_dom_yakovleva",
+        "sourceLabel": "Pskov Museum — Вторые палаты Меншиковых"
       }
     ],
     "vocab": [
@@ -303,9 +312,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "krasnodar": {
     "leadDe": "Für Krasnodar gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -2777,6 +2784,15 @@
         "aboutEn": "The Chertkovs were a noble house with land in southern central Russia including the Voronezh area; Vladimir Chertkov became known as Tolstoy’s associate. Landed power sustained their standing. Voronezh was the regional capital of that estate space.",
         "source": "https://en.wikipedia.org/wiki/Vladimir_Chertkov",
         "sourceLabel": "https://en.wikipedia.org/wiki/Voronezh"
+      },
+      {
+        "name": "Самофаловы · Samofalov",
+        "originDe": "D. G. Samofalow; Hotel «Zentralnaja» 1878–1880, Nachbarvillen.",
+        "originEn": "D. G. Samofalov; Hotel Tsentralnaya 1878–1880, adjoining estates.",
+        "aboutDe": "Kaufmann D. G. Samofalow ließ 1878–1880 in Woronesch das Hotel «Zentralnaja» errichten – damals das beste Haus der Stadt – und besaß mehrere benachbarte Villen. Hier übernachteten später u. a. Tschechow (1892) und Majakowski (1926). Immobilien- und Gastgewerbevermögen banden den Namen an Woronesch.",
+        "aboutEn": "Merchant D. G. Samofalov built Voronezh’s Hotel Tsentralnaya in 1878–1880—then the city’s best hotel—and owned several adjoining estates. Chekhov (1892) and Mayakovsky (1926) later stayed there. Real-estate and hospitality wealth tied the name to Voronezh.",
+        "source": "https://visit-voronezh.ru/guide/chto-posetit/monuments/gostinicza-samofalova-czentralnaya.html",
+        "sourceLabel": "ТИЦ Воронежа — Гостиница Самофалова «Центральная»"
       }
     ],
     "vocab": [
@@ -2797,8 +2813,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "rostov-on-don": {
     "leadDe": "Für Rostov On Don gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -5812,15 +5828,6 @@
     },
     "powerful": [
       {
-        "name": "Дуван · Duvan",
-        "originDe": "Die Familie Duvan (Isaak Duvan) war in Simferopol als Stadtoberhaupt- und Vermögensfigur bekannt.",
-        "originEn": "The Duvan family (Isaac Duvan) was known in Simferopol as a civic leader and wealth figure.",
-        "aboutDe": "Semyon Duvan war Stadtoberhaupt und Mäzen in Jewpatorija und der Krim; Ämter und Immobilien banden den Namen an die Halbinselhauptstadt Simferopol. Handels- und Immobilienvermögen trugen den Stand.",
-        "aboutEn": "Semyon Duvan was a city head and patron in Yevpatoria and Crimea; offices and property tied the name to the peninsula capital Simferopol. Trade and real-estate wealth carried standing.",
-        "source": "https://en.wikipedia.org/wiki/Simferopol",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Simferopol"
-      },
-      {
         "name": "Татищевы · Tatishchev",
         "originDe": "Adelsfamilie; Nikita Alexejewitsch als Taurischer Gouverneur.",
         "originEn": "Noble family; Nikita Alekseyevich as Taurida governor.",
@@ -5874,7 +5881,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "magadan": {
     "leadDe": "Für Magadan gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -5983,17 +5992,7 @@
         }
       ]
     },
-    "powerful": [
-      {
-        "name": "Бацаевы · Batsayev",
-        "originDe": "Batsajew-Namen erscheinen in der Regionalgeschichte Magadans und der Kolyma.",
-        "originEn": "Batsayev names appear in Magadan and Kolyma regional history.",
-        "aboutDe": "Batsayev erscheint unter den dokumentierten Führungs- und Unternehmerfamilien der Bergbaustadt Magadan. Die Stadt wuchs mit der Kolyma-Minenökonomie. Magadan bleibt urbaner Bezug des Namens.",
-        "aboutEn": "Batsayev appears among Magadan’s documented leadership and entrepreneurial families of the mining city. The city grew with the Kolyma mining economy. Magadan remains the urban reference of the name.",
-        "source": "https://en.wikipedia.org/wiki/Magadan",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Magadan"
-      }
-    ],
+    "powerful": [],
     "vocab": [
       {
         "de": "der Familienname",
@@ -6012,8 +6011,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Für diese Stadt sind hier keine besonders gut belegten, namentlich genannten mächtigen oder vermögenden Familien hinterlegt; die Plätze bleiben leer, statt sie mit ungeprüften Namen aufzufüllen.",
+    "powerfulNoteEn": "No especially well-documented, named powerful or wealthy families are stored here for this city; slots stay empty rather than padding with unverified names."
   },
   "yuzhno-sakhalinsk": {
     "leadDe": "Für Yuzhno Sakhalinsk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -6585,12 +6584,12 @@
       },
       {
         "name": "Вануйто · Vanuito",
-        "originDe": "Vanuito erscheint unter nenzischen Elite-/öffentlichen Namen um Salechard.",
-        "originEn": "Vanuito appears among Nenets elite/public names around Salekhard.",
-        "aboutDe": "Vanuito erscheint unter nenzischen öffentlichen Namen um Salechard. Amts- und Vertretungsrollen banden den Namen an die Hauptstadt des Autonomen Kreises. Salechard ist politischer Bezug.",
-        "aboutEn": "Vanuito appears among Nenets public names around Salekhard. Office and representative roles tied the name to the autonomous okrug capital. Salekhard is the political reference.",
-        "source": "https://en.wikipedia.org/wiki/Salekhard",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Salekhard"
+        "originDe": "Konstantin Aljewitsch Wanuito (1920–1979); Held der sozialistischen Arbeit, Salechard.",
+        "originEn": "Konstantin Alyevich Vanuito (1920–1979); Hero of Socialist Labour, Salekhard.",
+        "aboutDe": "Konstantin Aljewitsch Wanuito (1920–1979), Nenze aus der Jamal-Tundra, leitete Rentier- und Fischereikolchosen (u. a. «Kommunar», «Nowaja Sila», Lenin-Kolchos in Jar-Sale) und wurde 1958 Held der sozialistischen Arbeit; er war Abgeordneter des Obersten Sowjets der UdSSR. Er starb 1979 in Salechard. Die okrugische Hauptstadt ist klarer Lebensendpunkt und politischer Bezug.",
+        "aboutEn": "Konstantin Alyevich Vanuito (1920–1979), a Nenets from the Yamal tundra, chaired reindeer and fishing kolkhozes (incl. Kommunar, Novaya Sila, the Lenin kolkhoz at Yar-Sale) and in 1958 became a Hero of Socialist Labour; he sat in the USSR Supreme Soviet. He died in Salekhard in 1979. The okrug capital is clearly his place of death and political reference.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%92%D0%B0%D0%BD%D1%83%D0%B9%D1%82%D0%BE,_%D0%9A%D0%BE%D0%BD%D1%81%D1%82%D0%B0%D0%BD%D1%82%D0%B8%D0%BD_%D0%90%D0%BB%D1%8C%D0%B5%D0%B2%D0%B8%D1%87",
+        "sourceLabel": "Wikipedia — Вануйто, Константин Альевич"
       }
     ],
     "vocab": [
@@ -8005,6 +8004,24 @@
         "aboutEn": "The Ryazanovs, Old Believer merchants from Shartash, ranked among Yekaterinburg’s richest houses; capital came from tallow rendering and later gold. Terenty M. Ryazanov began the Great Ryazanov estate in 1815 (today Kuibyshev/Sibirsky Prospect) with architect M. P. Malakhov; Yakim Merkuryevich (1777–1849), 1st-guild merchant, was city head three times. Yekaterinburg was clearly the seat.",
         "source": "https://xn-----8kca8cc4agt0f.xn--p1ai/places/detail/usadby-roda-ryazanovykh/",
         "sourceLabel": "Мы — с Урала — Усадьбы рода Рязановых"
+      },
+      {
+        "name": "Турчаниновы · Turchaninov",
+        "originDe": "Alexei Fjodorowitsch Turtschaninow; Ural-Salz- und Hüttenwerke, Syssert.",
+        "originEn": "Alexey Fyodorovich Turchaninov; Urals salt and smelters, Sysert.",
+        "aboutDe": "Alexei Fjodorowitsch Turtschaninow (1704–1787), adoptierter Erbe der Solikamsker Salzsieder, baute eines der größten Ural-Industrievermögen aus Salz- und Metallhütten um Syssert und weitere Werke auf. Jekaterinburg als Sitz des Bergamts war Verwaltungszentrum dieses Hüttenraums. Das Vermögen machte ihn zu einem der reichsten Industriellen des 18. Jahrhunderts.",
+        "aboutEn": "Alexey Fyodorovich Turchaninov (1704–1787), adopted heir of the Solikamsk salt boiler house, built one of the greatest Urals industrial fortunes from salt and metal works around Sysert and related plants. Yekaterinburg, seat of the mining board, was the administrative centre of that smelting zone. The fortune made him one of the richest industrialists of the eighteenth century.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%A2%D1%83%D1%80%D1%87%D0%B0%D0%BD%D0%B8%D0%BD%D0%BE%D0%B2,_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B5%D0%B9_%D0%A4%D1%91%D0%B4%D0%BE%D1%80%D0%BE%D0%B2%D0%B8%D1%87",
+        "sourceLabel": "Wikipedia — Турчанинов, Алексей Фёдорович"
+      },
+      {
+        "name": "Злоказовы · Zlokazov",
+        "originDe": "Brüder Petrow/Nikolai/Fjodor Slokasow; Handelshaus 1882, Arazil-Tuchfabrik, Villa Proletarskaja 3.",
+        "originEn": "Brothers Pyotr/Nikolai/Fyodor Zlokazov; trading house 1882, Aramil cloth mill, Proletarskaya 3 estate.",
+        "aboutDe": "Die Brüder Pjotr, Nikolai und Fjodor Alexejewitsch Slokasow aus Kasli gründeten 1882 das Handelshaus «Bratja Slokasowy», kauften 1895 die Arazil-Tuchfabrik bei Jekaterinburg und führten Weinbrennereien. Ihre Fabrikanten-Villa (Proletarskaja 3) steht in Jekaterinburg. Handel und Textilindustrie banden den Namen an die Stadt.",
+        "aboutEn": "Brothers Pyotr, Nikolai and Fyodor Alexeyevich Zlokazov from Kasli founded the trading house “Brothers Zlokazov” in 1882, bought the Aramil cloth factory near Yekaterinburg in 1895 and ran distilleries. Their manufacturers’ town estate at Proletarskaya 3 stands in Yekaterinburg. Trade and textile industry tied the name to the city.",
+        "source": "https://kr-gazeta.ru/obshchestvo/KakrazvivalospredprinimatelstvonaYUzhnomUraleBratyaZlokazovy/",
+        "sourceLabel": "Копейский рабочий — Братья Злоказовы"
       }
     ],
     "vocab": [
@@ -8024,9 +8041,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "khanty-mansiysk": {
     "leadDe": "Für Khanty Mansiysk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -8804,6 +8819,15 @@
         "aboutEn": "Ivan Petrovich Okonishnikov (1824–1904) founded in 1891 with sons Mikhail and Konstantin the trading house “Ivan Okonishnikov and Sons” (300,000 rubles) for flour goods; the office was in his house on Bolshaya Prolomnaya (today Bauman). In 1895 they built at Pechishchi the largest roller mill in Kazan Governorate (gold medal, Paris 1900). Kazan was the seat.",
         "source": "https://xn--80abkcbbjhf1atbh1aqfc.xn--p1ai/okonishnikovy",
         "sourceLabel": "Наследие предпринимателей — Оконишниковы"
+      },
+      {
+        "name": "Ушковы · Ushkov",
+        "originDe": "Pjotr Kapitonowitsch Uschkow; Chemiewerke Bondjuga/Kokschan, 2,4 Mio. Rubel.",
+        "originEn": "Pyotr Kapitonovich Ushkov; Bondyuga/Kokshan chemical works, 2.4M rubles.",
+        "aboutDe": "Pjotr Kapitonowitsch Uschkow (1840–1898) gründete das Chemiewerk bei Bondjuga und 1883 das «To­warischtschestwo chemitscheskich sawodow P. K. Uschkowa i Ko» mit 2,4 Mio. Rubel Stammkapital; die Werke in Bondjuga/Kokschan (Jelabugaer Kreis) produzierten Schwefelsäure und Chromate, zeitweise mit D. I. Mendelejew als Berater. Die Dynastie zählt in der Kasaner/tatarischen Wirtschaftsgeschichtsschreibung zu den führenden Wolga-Chemieindustriellen.",
+        "aboutEn": "Pyotr Kapitonovich Ushkov (1840–1898) founded the Bondyuga chemical works and in 1883 the Partnership of P. K. Ushkov Chemical Works with 2.4 million rubles charter capital; the Bondyuga/Kokshan plants (Elabuga uyezd) produced sulphuric acid and chromates, with D. I. Mendeleev as consultant at times. Kazan Tatar economic historiography ranks the dynasty among the leading Volga chemical industrialists.",
+        "source": "https://tatarica.org/ru/razdely/istoriya/novoe-vremya/personalii/ushkov-pyotr-kapitonovich",
+        "sourceLabel": "Tatarica — Ушков Пётр Капитонович"
       }
     ],
     "vocab": [
@@ -8824,8 +8848,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "ulyanovsk": {
     "leadDe": "Für Ulyanovsk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -9579,48 +9603,39 @@
     "powerful": [
       {
         "name": "Сибиряковы · Sibiryakov",
-        "originDe": "Die Sibirjakows waren eine berühmte irkutsker Kaufmanns-/Mäzenatenfamilie.",
-        "originEn": "The Sibiryakovs were a famous Irkutsk merchant/patron family.",
-        "aboutDe": "Gold-, Pelz- und Handelskapital trug Stiftungen und Forschung. Irkutsk war ihr Zentrum. Sibirjakow ersetzt anonyme Sibirien-Elitelabels.",
-        "aboutEn": "Gold, fur and trade capital fed endowments and research. Irkutsk was their centre. Sibiryakov replaces anonymous Siberia elite labels.",
-        "source": "https://en.wikipedia.org/wiki/Sibiryakov",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Sibiryakov"
+        "originDe": "Alexander Michailowitsch Sibirjakow; Gold, Lena-Dampfschiffahrt, Stiftungen.",
+        "originEn": "Alexander Mikhailovich Sibiryakov; gold, Lena shipping, endowments.",
+        "aboutDe": "Alexander Michailowitsch Sibirjakow (1849–1933), in Irkutsk geboren, erbte Anteile an der Pribrechno-Witim-Goldgesellschaft und der Lena-Witim-Dampfschiffahrt; sein Vater Michail, Kaufmann 1. Gilde, hinterließ etwa 4 Mio. Rubel. 1878 stiftete Alexander 100.000 Rubel für die Tomsker Universität und finanzierte Nordostpassage-Fahrten Nordenskiölds. Irkutsk war Stammsitz der Dynastie.",
+        "aboutEn": "Alexander Mikhailovich Sibiryakov (1849–1933), born in Irkutsk, inherited shares in the Pribrezhno-Vitim gold company and the Lena–Vitim steamship line; his father Mikhail, a 1st-guild merchant, left about 4 million rubles. In 1878 Alexander gave 100,000 rubles toward Tomsk University and funded Nordenskiöld’s Kara Sea voyages. Irkutsk was the dynasty’s home seat.",
+        "source": "https://elib.tomsk.ru/page/22511/",
+        "sourceLabel": "Томская эл. библиотека — А. М. Сибиряков"
       },
       {
         "name": "Трапезниковы · Trapeznikov",
-        "originDe": "Die Trapeznikows waren eine Irkutsker Kaufmannsdynastie.",
-        "originEn": "The Trapeznikovs were an Irkutsk merchant dynasty.",
-        "aboutDe": "Handelsnetzwerke über Sibirien und China trugen Reichtum. Stadthäuser und Stiftungen zeigen Status. Irkutsk ist der klare Bezug.",
-        "aboutEn": "Trade networks across Siberia and China fed riches. Townhouses and endowments show status. Irkutsk is the clear link.",
-        "source": "https://en.wikipedia.org/wiki/Irkutsk",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Irkutsk"
+        "originDe": "Pjotr Dmitrijewitsch Trapesnikow; Stadtvilla ab 1810, Proletarskaja 10.",
+        "originEn": "Pyotr Dmitriyevich Trapeznikov; town estate from 1810, Proletarskaya 10.",
+        "aboutDe": "Pjotr Dmitrijewitsch Trapesnikow erwarb 1810 die Parzelle und errichtete 1810–1820 ein neues Haus mit Ladenzeilen und Kellern (heute Proletarskaja 10); im Obergeschoss lebte eine Großfamilie von 32 Personen. Nach dem Stadtbrand 1879 wurde die Anlage umgebaut; 1885 ging sie an Wladimir Sukatschow. Irkutsk war klarer Sitz.",
+        "aboutEn": "Pyotr Dmitriyevich Trapeznikov acquired the plot in 1810 and in 1810–1820 built a new house with shop rows and cellars (today Proletarskaya 10); the upper floor housed an extended family of 32. After the 1879 city fire the complex was rebuilt; in 1885 it passed to Vladimir Sukachyov. Irkutsk was clearly the seat.",
+        "source": "https://onedaytours.ru/irkutsk/poi/usadba-trapeznikovyh/",
+        "sourceLabel": "onedaytours — Усадьба Трапезниковых"
       },
       {
         "name": "Баснины · Basnin",
-        "originDe": "Die Basnins waren eine weitere dokumentierte Kaufmannsfamilie Irkutsks.",
-        "originEn": "The Basnins were another documented Irkutsk merchant family.",
-        "aboutDe": "Die Basnins waren eine Irkutsker Kaufmannsfamilie mit Pelzhandel und Stadtpatronage; Stadthäuser und Stiftungen zeigen Vermögen. Sie ergänzen Sibirjakow und Trapeznikow in der Kaufmannselite. Irkutsk war klarer Sitz.",
-        "aboutEn": "The Basnins were an Irkutsk merchant family with fur trade and civic patronage; townhouses and endowments show wealth. They stand beside Sibiryakov and Trapeznikov in the merchant elite. Irkutsk was clearly the seat.",
-        "source": "https://en.wikipedia.org/wiki/Irkutsk",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Irkutsk"
-      },
-      {
-        "name": "Толсты · Tolstoy (Irkutsk merchants)",
-        "originDe": "Tolstych-Kaufleute erscheinen in Irkutsker Quellen.",
-        "originEn": "Tolstykh merchants appear in Irkutsk sources.",
-        "aboutDe": "Tolstych-Kaufleute erscheinen in Irkutsker Pelzhandelsquellen des 19. Jahrhunderts als namentliche Handelshäuser. Pelzvermögen trug Status in der Jenissei-/Baikalsstadt. Irkutsk war Geschäftszentrum.",
-        "aboutEn": "Tolstykh merchants appear in nineteenth-century Irkutsk fur-trade sources as named trading houses. Fur wealth carried status in the Yenisei/Baikal city. Irkutsk was the business centre.",
-        "source": "https://en.wikipedia.org/wiki/Irkutsk",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Irkutsk"
+        "originDe": "Wassili Nikolajewitsch Basnin (1799–1876); Kaufmann 1. Gilde, Bibliothek, Sibirische Abteilung RGO.",
+        "originEn": "Vasily Nikolayevich Basnin (1799–1876); 1st-guild merchant, library, Siberian branch of RGS.",
+        "aboutDe": "Wassili Nikolajewitsch Basnin (1799–1876), Kaufmann 1. Gilde einer alten Irkutsker Dynastie, baute eine der besten Privatbibliotheken Sibiriens (geschätzt 12–15.000 Bände) auf und war Mitgründer der Sibirischen Abteilung der Russischen Geographischen Gesellschaft. 1858 verließ er Irkutsk; Reste der Sammlung liegen heute in der Universitätsbibliothek. Irkutsk war Sitz von Handel und Mäzenatentum.",
+        "aboutEn": "Vasily Nikolayevich Basnin (1799–1876), 1st-guild merchant of an old Irkutsk dynasty, built one of Siberia’s finest private libraries (estimated 12–15,000 volumes) and co-founded the Siberian branch of the Russian Geographical Society. He left Irkutsk in 1858; part of the collection is now in the university library. Irkutsk was the seat of his trade and patronage.",
+        "source": "http://www.library.isu.ru/ru/collections/rarity/Basnin.html",
+        "sourceLabel": "НБ ИГУ — коллекция В. Н. Баснина"
       },
       {
         "name": "Кузнецовы · Kuznetsov",
-        "originDe": "Kusnezow-Kaufleute sind unter Irkutsker Handelshäusern genannt.",
-        "originEn": "Kuznetsov merchants are named among Irkutsk trading houses.",
-        "aboutDe": "Kusnezow-Kaufleute erscheinen in Irkutsker Handelslisten des 19. Jahrhunderts neben den großen Pelzhäusern. Sibirischer Warenhandel baute bürgerliches Vermögen auf. Irkutsk war Geschäftszentrum.",
-        "aboutEn": "Kuznetsov merchants appear in nineteenth-century Irkutsk trade lists beside the great fur houses. Siberian commodity trade built merchant wealth. Irkutsk was the business centre.",
-        "source": "https://en.wikipedia.org/wiki/Irkutsk",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Irkutsk"
+        "originDe": "Jefim Andrejewitsch Kusnezow; Stadthaupt, Wodkabrennerei, Domstiftung.",
+        "originEn": "Yefim Andreyevich Kuznetsov; city head, vodka works, cathedral endowment.",
+        "aboutDe": "Jefim Andrejewitsch Kusnezow, Kaufmann 1. Gilde aus Tobolsk, kaufte 1817 in Irkutsk eine Wodkabrennerei und war 1826–1829 sowie 1832–1835 Stadthaupt. Er stiftete u. a. 100.000 Rubel für das Institut edler Mädchen und 250.000 Rubel für den künftigen Dom. Irkutsk war klarer Wirkungsort.",
+        "aboutEn": "Yefim Andreyevich Kuznetsov, a 1st-guild merchant from Tobolsk, bought a vodka works in Irkutsk in 1817 and was city head in 1826–1829 and 1832–1835. He gave 100,000 rubles toward the Institute for Noble Maidens and 250,000 rubles toward the future cathedral. Irkutsk was clearly his field of action.",
+        "source": "http://historybiz.ru/kuznecov-efim-andreevich.html",
+        "sourceLabel": "historybiz — Кузнецов Ефим Андреевич"
       }
     ],
     "vocab": [
@@ -9640,7 +9655,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "abakan": {
     "leadDe": "Für Abakan gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -12204,12 +12221,12 @@
     "powerful": [
       {
         "name": "Романовы · Romanov",
-        "originDe": "Die Romanows waren die russische Zarendynastie; Moskau war frühe Hauptstadt und Krönungsort.",
-        "originEn": "The Romanovs were Russia’s tsarist dynasty; Moscow was an early capital and coronation place.",
-        "aboutDe": "Kreml und Hofzeremoniell machten Moskau zum dynastischen Zentrum. Auch nach dem Umzug nach Petersburg blieb die Stadt symbolisch zentral. Romanow ist das Macht-Ursymbol Moskaus.",
-        "aboutEn": "The Kremlin and court ritual made Moscow the dynastic centre. Even after the move to Petersburg the city stayed symbolically central. Romanov is Moscow’s primordial power symbol.",
+        "originDe": "1613 Zemsky Sobor; Kreml-Krönungen, Hauptstadt bis Peter I.",
+        "originEn": "1613 Zemsky Sobor; Kremlin coronations, capital until Peter I.",
+        "aboutDe": "1613 wählte der Zemsky Sobor in Moskau Michail Romanow zum Zaren; Krönungen und Hof zeremoniell blieben am Kreml, bis Peter I. die Residenz nach Petersburg verlegte. Die Dynastie machte Moskau zum politischen Zentrum des Zarentums. Auch nach 1712 blieb die Stadt dynastisches Symbol und Krönungsort.",
+        "aboutEn": "In 1613 the Zemsky Sobor in Moscow elected Mikhail Romanov tsar; coronations and court ritual stayed at the Kremlin until Peter I moved the residence to Petersburg. The dynasty made Moscow the political centre of the Tsardom. Even after 1712 the city remained a dynastic symbol and coronation place.",
         "source": "https://en.wikipedia.org/wiki/House_of_Romanov",
-        "sourceLabel": "https://en.wikipedia.org/wiki/House_of_Romanov"
+        "sourceLabel": "Wikipedia — House of Romanov"
       },
       {
         "name": "Морозовы · Morozov",
