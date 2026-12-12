@@ -275,6 +275,15 @@
         "aboutDe": "Die Rusinows zählten seit dem frühen 17. Jahrhundert zu den reichsten Pskower Kaufleuten: Michail Rusinow war 1631 Kabak-Haupt, 1648 Pächter der Narva-Fischereiabgaben und Pskower Abgeordneter, der das Sobornoe Uloschenie 1649 unterzeichnete. Die Söhne Afanassi und Timofei besaßen Dutzende Läden in den Handelsreihen und führten 1670–1671 Flachs, Hanf, Häute und Pelze für 4755 Rubel aus; Afanassi wurde 1700 erster Bürgermeister Pskows.",
         "source": "https://cyberleninka.ru/article/n/kuptsy-rusinovy-i-trubinskie",
         "sourceLabel": "CyberLeninka — Makeenko, Rusinov and Trubinsky merchants"
+      },
+      {
+        "name": "Трубинские · Trubinsky",
+        "originDe": "Iwan (oder Semjon) Trubinski; Pskower Kaufmannspaläste an der Leon-Posemski-Straße.",
+        "originEn": "Ivan (or Semyon) Trubinsky; Pskov merchant chambers on Leon Pozemsky Street.",
+        "aboutDe": "Die Trubinskis zählten im späten siebzehnten und im gesamten achtzehnten Jahrhundert zu den reichsten Pskower Kaufmannsfamilien. Iwan oder Semjon Trubinski ließ die steinernen Paläste (heute Leon Posemski 20/22) errichten, die der Familie bis Mitte des neunzehnten Jahrhunderts gehörten; 1783 vermietete Nikolai Trubinski Räume an ein Bankkontor, und 1829 dienten die Häuser Iwans und Wassilis als städtisches Krankenhaus.",
+        "aboutEn": "The Trubinskys ranked among Pskov’s richest merchant families in the late seventeenth and eighteenth centuries; Ivan or Semyon Trubinsky had the stone chambers built (today Leon Pozemsky 20/22), which the family held until the mid-nineteenth century. In 1783 Nikolai Trubinsky rented rooms to a bank office; in 1829 Ivan’s and Vasily’s houses served as the city hospital.",
+        "source": "https://www.pleskov60.ru/leona-pozemskogo-20.html",
+        "sourceLabel": "Pleskov60 — Trubinsky chambers"
       }
     ],
     "vocab": [
@@ -295,8 +304,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "krasnodar": {
     "leadDe": "Für Krasnodar gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -3883,6 +3892,24 @@
         "aboutEn": "Gustav Kunst and Gustav Albers founded Kunst and Albers in Vladivostok in 1864/65; in 1884 a stone department store with 18 departments opened, later the largest trading firm in the Russian Far East. Adolph Dattan became a partner.",
         "source": "https://en.wikipedia.org/wiki/Kunst_and_Albers",
         "sourceLabel": "https://en.wikipedia.org/wiki/Kunst_and_Albers"
+      },
+      {
+        "name": "Пьянковы · Pyankov",
+        "originDe": "Brüder Pjankow; Wodka- und Handelshaus; Dom Knigi an der Swetlanskaja 43.",
+        "originEn": "Pyankov brothers; vodka and trading house; Dom Knigi at Svetlanskaya 43.",
+        "aboutDe": "Michail, Wladimir und Innokenti Pjankow aus Tomsk gründeten 1894 das Handelshaus «Michail Pjankow mit Brüdern» und wurden als «Wodka-Könige» des Fernen Ostens bekannt; ihr Pawlinowski-Weinbrennereiwerk speiste Lager in der Primorje. In Wladiwostok führten sie die Geschäfte und errichteten das repräsentative Haus an der Swetlanskaja 43 — später Dom Knigi.",
+        "aboutEn": "Mikhail, Vladimir and Innokenty Pyankov from Tomsk founded in 1894 the trading house “Mikhail Pyankov with Brothers” and became known as the Far East’s “vodka kings”; their Pavlinovsky distillery fed warehouses across Primorye. In Vladivostok they ran the firm’s city affairs and built the landmark at Svetlanskaya 43—later Dom Knigi.",
+        "source": "https://www.newsvl.ru/history/2024/04/20/223360/",
+        "sourceLabel": "NewsVL — Pyankov brothers"
+      },
+      {
+        "name": "Лангелитье · Langelitie",
+        "originDe": "Johann Langelitie; deutschstämmiges Handelshaus; Haus Swetlanskaja 29.",
+        "originEn": "Johann Langelitie; German-origin trading house; house at Svetlanskaya 29.",
+        "aboutDe": "Der deutsche Unternehmer Johann Langelitie gründete in den frühen 1880ern in Wladiwostok das «Handelshaus Johann Langelitie», das nach Kapital zur drittgrößten Firma der Primorje nach Kunst und Albers und Tschurin wurde. 1898–1900 erbaute er das dreistöckige Eckhaus an der Swetlanskaja 29 / Kitaiskaja mit Laden, Wohnungen und Lagern.",
+        "aboutEn": "German entrepreneur Johann Langelitie founded in the early 1880s in Vladivostok the “Trading House of Johann Langelitie,” which by capital ranked third in Primorye after Kunst and Albers and Churin. In 1898–1900 he built the three-storey corner house at Svetlanskaya 29 / Kitayskaya with shop, flats and warehouses.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%94%D0%BE%D0%BC_%D0%98%D0%BE%D0%B3%D0%B0%D0%BD%D0%BD%D0%B0_%D0%9B%D0%B0%D0%BD%D0%B3%D0%B5%D0%BB%D0%B8%D1%82%D1%8C%D0%B5",
+        "sourceLabel": "Wikipedia — Дом Иоганна Лангелитье"
       }
     ],
     "vocab": [
@@ -3902,9 +3929,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "tyumen": {
     "leadDe": "Für Tyumen gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -4055,7 +4080,7 @@
         "originDe": "Michail Danilowitsch Plotnikow; Handelshaus, Werft und Pier in Tjumen.",
         "originEn": "Mikhail Danilovich Plotnikov; trading house, shipyard and piers in Tyumen.",
         "aboutEn": "Mikhail Danilovich Plotnikov founded the trading house “Mikhail Plotnikov & Sons” (board in Tobolsk) with shipyards in Tyumen that built fourteen steamers and, by 1917, a river fleet of about one hundred vessels on the Ob–Irtysh. The firm ran fish canneries and a tin-can plant in Tyumen, dominated West Siberian salt, and kept a family house on Gosparovskaya 29; products won medals in London, St Petersburg, Paris and Moscow.",
-        "aboutDe": "Michail Danilowitsch Plotnikow gründete das Handelshaus «Michail Plotnikow und Söhne» (Leitung in Tobolsk) mit Werften in Tjumen, die vierzehn Dampfer bauten und bis 1917 eine Flussflotte von etwa hundert Schiffen auf Ob und Irtysch führten. Die Firma betrieb Fischkonservenfabriken und ein Blechdosenwerk in Tjumen, dominierte das westsiibirische Salz und besaß das Familienhaus an der Gosparowskaja 29; die Ware gewann Medaillen in London, Sankt Petersburg, Paris und Moskau.",
+        "aboutDe": "Michail Danilowitsch Plotnikow gründete das Handelshaus «Michail Plotnikow und Söhne» (Leitung in Tobolsk) mit Werften in Tjumen, die vierzehn Dampfer bauten und bis 1917 eine Flussflotte von etwa hundert Schiffen auf Ob und Irtysch führten. Die Firma betrieb Fischkonservenfabriken und ein Blechdosenwerk in Tjumen, dominierte das westsibirische Salz und besaß das Familienhaus an der Gosparowskaja 29; die Ware gewann Medaillen in London, Sankt Petersburg, Paris und Moskau.",
         "source": "https://xn--80abkcbbjhf1atbh1aqfc.xn--p1ai/plotnikovy",
         "sourceLabel": "Heritage of Outstanding Entrepreneurs — Plotnikovs"
       }
@@ -5053,6 +5078,24 @@
         "aboutEn": "Brothers Akhmet, Makhmut and Gabdulgani Khusainov, from Seitov Posad near Orenburg, built a steppe livestock-to-slaughter trade whose turnover reached about four million rubles. In Orenburg they funded the Husainiya madrasah, the Sixth Cathedral Mosque and a whole block of teacher houses between Malotorgovy Lane and Kirova / Kobozeva / Burzyantseva streets.",
         "source": "https://livingheritage.ru/brand/orenburgskaya-oblast/kupcy-husainovy",
         "sourceLabel": "Living Heritage — Khusainov merchants"
+      },
+      {
+        "name": "Путоловы · Putolov",
+        "originDe": "Iwan Fjodorowitsch Putolow; Orenburger Kaufmann 1. Gilde, Stadthaupt, Fabriken und Marktladen.",
+        "originEn": "Ivan Fyodorovich Putolov; Orenburg 1st-guild merchant, city head, factories and market shops.",
+        "aboutDe": "Iwan Fjodorowitsch Putolow (um 1806–1857), aus niedergorodischen Staatsbauern, stieg zur 1. Gilde auf, kaufte 1841 ein Stadthaus mit Läden für 95.000 Rubel Silber und betrieb Salzsiedereien, Kerzen- und Leimwerke; 1841–1844 und 1854–1857 war er Orenburger Stadthaupt. Der steinerne Putolow-Komplex an der heutigen Kobosewa 30 (Putolowsche Reihen) prägte den zentralen Markt.",
+        "aboutEn": "Ivan Fyodorovich Putolov (c. 1806–1857), from Nizhny Novgorod state peasants, rose to the 1st guild, bought in 1841 a town house with shops for 95,000 silver rubles, and ran tallow, candle and glue works; he was Orenburg city head in 1841–1844 and 1854–1857. The stone Putolov complex at today’s Kobozeva 30 (Putolov Rows) anchored the central market.",
+        "source": "https://orenhistory.ru/putolov1",
+        "sourceLabel": "OrenHistory — Putolov brothers"
+      },
+      {
+        "name": "Зарывновы · Zaryvnov",
+        "originDe": "Alexei Iwanowitsch Sarywnow; Orenburger Kaufmann 1. Gilde; Handelshaus, Mühlen und Gerberei.",
+        "originEn": "Alexei Ivanovich Zaryvnov; Orenburg 1st-guild merchant; trading house, mills and tannery.",
+        "aboutDe": "Alexei Iwanowitsch Sarywnow (1828–1899), aus dem Gorbatowschen Kreis, stieg in Orenburg zur 1. Gilde auf und gründete die Firma «A. Sarywnow mit Söhnen», später das gleichnamige Handelshaus; am Ende des Jahrhunderts besaß er zwei Dampfmühlen, eine Gerberei in Orenburg und zehn Kontore, mit Umsätzen über zwei Millionen Rubel. Er wohnte in den Häusern Troizkaja 29 und 31 (heute Kobosewa 25/25a).",
+        "aboutEn": "Alexei Ivanovich Zaryvnov (1828–1899), from Gorbatov district, rose to the 1st guild in Orenburg and founded the firm “A. Zaryvnov and Sons,” later the same-named trading house; by century’s end he owned two steam mills, a tannery in Orenburg and ten offices, with turnover above two million rubles. He lived in the houses at Troitskaya 29 and 31 (today Kobozeva 25/25a).",
+        "source": "https://orenhistory.ru/azaryvnov",
+        "sourceLabel": "OrenHistory — A. I. Zaryvnov"
       }
     ],
     "vocab": [
@@ -5072,9 +5115,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "saratov": {
     "leadDe": "Für Saratov gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -5392,6 +5433,15 @@
         "aboutDe": "Die Astrachaner Plotnikows, seit dem späten 18. Jahrhundert belegt, besaßen Hotels, Mietshäuser, Fischereien und Ziegelwerke und stifteten die Wladimir-Kathedrale und die Geburtskirche. Nikolai Iwanowitsch baute 1883 das Wintertheater – heutiges Drama-Theater – und das Familienpalais beherbergt die Dogadin-Gemäldegalerie; Sohn Iwan Nikolajewitsch war Stadthaupt und beaufsichtigte den Wladimir-Kirchenbau.",
         "source": "https://astrakult.ru/plotnikovy-istoriya-kupecheskoj-dinastii/",
         "sourceLabel": "AstraCult — Plotnikov merchant dynasty"
+      },
+      {
+        "name": "Шелеховы · Shelekhov",
+        "originDe": "Michail Akimowitsch Schelechow; Astrachaner Fischindustrielle und Kaviarfirma.",
+        "originEn": "Mikhail Akimovich Shelekhov; Astrakhan fish industrialist and caviar firm.",
+        "aboutDe": "Die Brüder Nikolai und Michail Schelechow führten das Handelshaus «Brüder Nikolai und Michail Schelechow» mit Kontor im Haus Kern an der früheren Kasanskaja 3 und exportierten Kaviar; 1898 erhielt die Firma in Wien die Goldmedaille für ihren Kaviar. Michail Akimowitsch erwarb 1904 die Stadtresidenz an der Krasnaja Nabereschnaja 45 am Kutum — heute Kulturdenkmal.",
+        "aboutEn": "Brothers Nikolai and Mikhail Shelekhov ran the trading house “Brothers Nikolai and Mikhail Shelekhov” with an office in the Kern house on former Kazanskaya 3 and exported caviar; in 1898 the firm won the gold medal in Vienna for its caviar. Mikhail Akimovich bought in 1904 the town residence at Krasnaya Naberezhnaya 45 on the Kutum—now a heritage landmark.",
+        "source": "https://tourism30.ru/map/75/",
+        "sourceLabel": "Astrakhan tourism — Shelekhov house"
       }
     ],
     "vocab": [
@@ -5411,9 +5461,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "volgograd": {
     "leadDe": "Für Volgograd gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -8085,6 +8133,15 @@
         "aboutEn": "Vasily Vasilyevich Bykhanov (1829–1896), son of a hereditary honorary citizen of Lipetsk, built from the 1860s a nursery of ornamental and fruit stock; the firm \"Bykhanova A. A. and Sons\" won silver medals in Paris and Vienna. The grounds on the Lebedyan road are today's Bykhanov Garden park; Michurin called Bykhanov his teacher.",
         "source": "https://calendar.lib48.ru/all-dates/bykhanov-vasilij-vasilevich-1829-1896",
         "sourceLabel": "Lipetsk calendar — V. V. Bykhanov"
+      },
+      {
+        "name": "Клюевы · Klyuev",
+        "originDe": "Mitrofan Alexejewitsch Kljuew; Lipetzker Kaufmann 2. Gilde, Gerberei, Stadthaupt 1903–1917.",
+        "originEn": "Mitrofan Alexeyevich Klyuev; Lipetsk 2nd-guild merchant, tannery, city head 1903–1917.",
+        "aboutDe": "Mitrofan Alexejewitsch Kljuew (1848–nach 1917), Sohn des Gerbereibesitzers Alexei Gerassimowitsch, führte das familiäre Lederwerk in Lipetsk und war von 1903 bis 1917 Stadthaupt. Unter ihm entstanden Druckwasserleitung, Kraftwerk an der Lipowka, Telefon und große Handelshallen; 1912 wurde er Ehrenbürger der Stadt.",
+        "aboutEn": "Mitrofan Alexeyevich Klyuev (1848–after 1917), son of tannery owner Alexei Gerasimovich, ran the family leather works in Lipetsk and served as city head from 1903 until 1917. Under him the city gained a pressure water main, a power plant on the Lipovka, telephones and large trading halls; in 1912 he was named honorary citizen.",
+        "source": "https://gorodlipetsk.ru/pervyj-mer-lipeczka-mitrofan-klyuev/",
+        "sourceLabel": "gorodlipetsk — M. A. Klyuev"
       }
     ],
     "vocab": [
@@ -8105,8 +8162,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "tambov": {
     "leadDe": "Für Tambov gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -8884,6 +8941,15 @@
         "aboutEn": "Penza merchant D. V. Kazitsyn founded in 1785 a soap works with three boiling kettles, a tallow pot and eight vats; 15 workers produced up to 4,000 puds of soap a year. In 1798 he also opened a tannery with 12 vats. The works ranked among Penza’s early urban manufactories.",
         "source": "https://penzanews.ru/region/encyclopedia/9768-2009",
         "sourceLabel": "ПензаNews — Пенза промышленная / Казицын"
+      },
+      {
+        "name": "Тюрины · Tyurin",
+        "originDe": "Stepan Lawrentjewitsch Tjurin; Pensenser Holzhändler und Sägewerksbesitzer.",
+        "originEn": "Stepan Lavrentyevich Tyurin; Penza timber merchant and sawmill owner.",
+        "aboutDe": "Stepan Lawrentjewitsch Tjurin (1846–1911), aus dem alten Pensenser Handelsgeschlecht des Andron Kirejewitsch, gründete 1887 in Pensa ein Sägewerk und 1902 das Handelshaus «Stepan Tjurin mit Sohn» für Holzwaren; er war jahrzehntelang Duma-Mitglied und Direktor des städtischen Banken-Ausschusses. Im Familiengebäude an der Kuibyschewa 45a sitzt seit 1974 das Museum für Volkskunst.",
+        "aboutEn": "Stepan Lavrentyevich Tyurin (1846–1911), from the old Penza trading line of Andron Kireyevich, founded a sawmill in Penza in 1887 and in 1902 the trading house “Stepan Tyurin with Son” in timber; he sat for decades on the city duma and directed the municipal bank discount committee. The family building at Kuibysheva 45a has housed the Folk Art Museum since 1974.",
+        "source": "https://penza-enc.ru/wiki/%D0%A2%D1%8E%D1%80%D0%B8%D0%BD%D1%8B",
+        "sourceLabel": "Penza Encyclopedia — Тюрины"
       }
     ],
     "vocab": [
@@ -8904,8 +8970,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "kemerovo": {
     "leadDe": "Für Kemerovo gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -9957,6 +10023,24 @@
         "aboutEn": "Dmitry Ivanovich Solodovnikov, 2nd-guild merchant and town head of Kostroma in 1785–87, founded the Solodovnikov linen manufactory in 1787; the family had earlier worked in malting. Stone weaving and malting buildings stood in the merchant-estate yards; after the 1847 city fire (owner G. D. Solodovnikov) the works ended.",
         "source": "https://budclub.ru/l/lewichew_r_n/solodovnikov6.shtml",
         "sourceLabel": "Левичев — Солодовниковы (Кострома)"
+      },
+      {
+        "name": "Маянские · Mayansky",
+        "originDe": "Iwan Wassiljewitsch Majanski; Kostromaer Kaufmann, Gasthof und Läden.",
+        "originEn": "Ivan Vasilyevich Mayansky; Kostroma merchant, inn and shops.",
+        "aboutDe": "Iwan Wassiljewitsch Majanski (um 1797–nach 1872), Sohn eines Dorfdiakons aus Priskokowo, stieg vom Kostromaer Kleinbürger zum Kaufmann 2. Gilde und erblichen Ehrenbürger auf; er führte einen steinernen Gasthof im Zentrum und Läden im Gostiny Dwor und in der Muskatreihe. 1872 stiftete er die Majanski-Armenhauskapelle auf dem Kreuzerhöhung-Friedhof.",
+        "aboutEn": "Ivan Vasilyevich Mayansky (c. 1797–after 1872), son of a village clerk from Priskokovo, rose from Kostroma townsman to 2nd-guild merchant and hereditary honorary citizen; he ran a stone inn downtown and shops in the Gostiny Dvor and the nutmeg row. In 1872 he endowed the Mayansky almshouse on the Exaltation of the Cross cemetery.",
+        "source": "https://kostromka.ru/kostroma/land/05/tlif/166.php",
+        "sourceLabel": "Kostromka — I. V. Mayansky"
+      },
+      {
+        "name": "Ботниковы · Botnikov",
+        "originDe": "Gennadi Nikolajewitsch Botnikow; Kostromaer Kaufmann 1. Gilde, Stadthaupt, Getreidehandel.",
+        "originEn": "Gennady Nikolayevich Botnikov; Kostroma 1st-guild merchant, city head, grain trade.",
+        "aboutDe": "Gennadi Nikolajewitsch Botnikow (1860–1922), Sohn eines Kaufmanns 3. Gilde, führte den väterlichen Getreidehandel, hielt Läden im Gostiny Dwor und war Mitbesitzer einer Dampfmühle in Ryschkowo; als Kaufmann 1. Gilde und Stadthaupt 1898–1912 prägte er Telefon, Schlachthof und Kraftwerk. Sein Empfangshaus an der heutigen Swerdłowa 10 ist das Museum «Haus des Stadthaupts Botnikow».",
+        "aboutEn": "Gennady Nikolayevich Botnikov (1860–1922), son of a 3rd-guild merchant, ran the family grain trade, kept shops in the Gostiny Dvor and co-owned a steam mill at Ryzhkovo; as a 1st-guild merchant and city head in 1898–1912 he pushed telephones, a slaughterhouse and a power plant. His reception house at today’s Sverdlova 10 is the Museum “House of City Head Botnikov.”",
+        "source": "https://ru.wikipedia.org/wiki/%D0%91%D0%BE%D1%82%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2,_%D0%93%D0%B5%D0%BD%D0%BD%D0%B0%D0%B4%D0%B8%D0%B9_%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B5%D0%B2%D0%B8%D1%87",
+        "sourceLabel": "Wikipedia — Г. Н. Ботников"
       }
     ],
     "vocab": [
@@ -9976,9 +10060,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "yaroslavl": {
     "leadDe": "Für Yaroslavl gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -10435,6 +10517,24 @@
         "aboutEn": "Pyotr Alexeyevich Malshin (1752–1821), 1st-guild merchant, owned the largest tallow works in Ryazan Governorate and a flax scutching plant; he was city head in 1791–1794. He gave 5,000 rubles for the main public school, funded Uspensky Cathedral repairs and in 1809 built the Malshin almshouse church. His town mansion stood at today’s Svobody/Lenin corner.",
         "source": "https://muzeydela.ru/map/malshin-petr-alekseevich/",
         "sourceLabel": "Muzeydela — Мальшин Пётр Алексеевич"
+      },
+      {
+        "name": "Рюмины · Ryumin",
+        "originDe": "Gawrila Wassiljewitsch Rjumin; Rjasaner Weinhändler, Fabrikant und Stadtpalais.",
+        "originEn": "Gavrila Vasilyevich Ryumin; Ryazan wine merchant, manufacturer and town palace.",
+        "aboutDe": "Gawrila Wassiljewitsch Rjumin (1752–1827) baute aus der Weinhandlung Kapital der 1. Gilde auf — eine Weinbrennerei, etwa zwanzig Weinläden und eine Leinwandfabrik in Rjasan — und erwarb große Güter. An der heutigen Swobody/Polonskogo ließ er das Säulenpalais und den «Rjumin-Park» anlegen, aus dem der städtische Garten wurde; das Palais beherbergt heute das Kunstmuseum.",
+        "aboutEn": "Gavrila Vasilyevich Ryumin (1752–1827) built 1st-guild capital from the wine trade—a distillery, about twenty wine shops and a linen works in Ryazan—and bought large estates. On today’s Svobody/Polonskogo he raised the columned palace and “Ryumin Park,” which became the city garden; the palace now houses the art museum.",
+        "source": "https://www.62info.ru/history/node/10536",
+        "sourceLabel": "62info — Ryazan patrons (Ryumin)"
+      },
+      {
+        "name": "Салтыковы · Saltykov",
+        "originDe": "Iwan Andrejewitsch Saltykow; Rjasaner Kaufmann 1. Gilde und Dampfschiffunternehmer.",
+        "originEn": "Ivan Andreyevich Saltykov; Ryazan 1st-guild merchant and steamboat operator.",
+        "aboutDe": "Iwan Andrejewitsch Saltykow, Kaufmann 1. Gilde, betrieb ab 1881 Güterschiffahrt auf der Oka; die Reederei-Kontor lag an der Boldarewskaja (heute Nekrassowa). 1908–1912 ließ er auf eigene Kosten die «Saltykow-Krankenhaus»-Gebäude errichten und schenkte sie der Stadt — heute noch als Semaschko-Klinik bekannt.",
+        "aboutEn": "Ivan Andreyevich Saltykov, a 1st-guild merchant, ran freight shipping on the Oka from 1881; the steamship office stood on Boldarevskaya (today Nekrasova). In 1908–1912 he built the “Saltykov Hospital” blocks at his own expense and gave them to the city—still known as the Semashko clinic.",
+        "source": "https://www.62info.ru/history/node/6129",
+        "sourceLabel": "62info — Saltykov Hospital"
       }
     ],
     "vocab": [
@@ -10454,9 +10554,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "ivanovo": {
     "leadDe": "Für Ivanovo gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -11250,6 +11348,15 @@
         "aboutEn": "Nikolai Alexandrovich Volkov (1854–1927), 1st-guild merchant and hereditary honorary citizen, owned oil presses and grocery and gingerbread shops; his father Alexander Yevstratyevich was city head 1871–1875. Nikolai himself served nearly 17 years as city head from 1893 and pushed waterworks, sewerage, electricity and telephone. The wooden house at today’s Leningradskaya 28 bears the family name.",
         "source": "https://ru.wikipedia.org/wiki/%D0%92%D0%BE%D0%BB%D0%BA%D0%BE%D0%B2,_%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B9_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%BE%D0%B2%D0%B8%D1%87_(%D0%BA%D1%83%D0%BF%D0%B5%D1%86)",
         "sourceLabel": "Wikipedia — N. A. Volkov (merchant)"
+      },
+      {
+        "name": "Леденцовы · Ledentsov",
+        "originDe": "Christofor Semjonowitsch Ledenzow; Wologdaer Kaufmann 1. Gilde und Stadthaupt.",
+        "originEn": "Khristofor Semyonovich Ledentsov; Vologda 1st-guild merchant and city head.",
+        "aboutDe": "Christofor Semjonowitsch Ledenzow (1842–1907) setzte das Haus seines Vaters Semjon fort — Flachs- und Pelzhandel, Weinbrennereien und Mietshäuser in Wologda — und war 1883–1887 Stadthaupt; er stiftete 1888 Russlands erstes städtisches Pfandhaus. Sein Vermögen aus Eisenbahnaktien finanzierte später den Ledenzow-Wissenschaftsfonds.",
+        "aboutEn": "Khristofor Semyonovich Ledentsov (1842–1907) continued his father Semyon’s house—flax and fur trade, distilleries and income houses in Vologda—and was city head in 1883–1887; in 1888 he endowed Russia’s first municipal pawnshop. His fortune from railway shares later funded the Ledentsov science foundation.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B5%D0%B4%D0%B5%D0%BD%D1%86%D0%BE%D0%B2,_%D0%A5%D1%80%D0%B8%D1%81%D1%82%D0%BE%D1%84%D0%BE%D1%80_%D0%A1%D0%B5%D0%BC%D1%91%D0%BD%D0%BE%D0%B2%D0%B8%D1%87",
+        "sourceLabel": "Wikipedia — Х. С. Леденцов"
       }
     ],
     "vocab": [
@@ -11270,8 +11377,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "veliky-novgorod": {
     "leadDe": "Für Veliky Novgorod gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
