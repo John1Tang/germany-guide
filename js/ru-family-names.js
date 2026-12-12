@@ -2760,12 +2760,12 @@
     "powerful": [
       {
         "name": "Тулиновы · Tulinov",
-        "originDe": "Die Tulinows waren ein Adels- und Vermögenshaus der Gouvernements Voronezh.",
-        "originEn": "The Tulinovs were a noble and wealth house of Voronezh Governorate.",
-        "aboutDe": "Die Tulinows besaßen Stadtpalais und Güter im Gouvernement Voronezh und gehören zu den genealogisch belegten Adels-Vermögenshäusern der Stadt. Land- und Stadtprestige überschnitten sich. Voronezh ist klarer Bezug.",
-        "aboutEn": "The Tulinovs owned town mansions and estates in Voronezh Governorate and rank among the city’s genealogically attested noble wealth houses. Land and urban prestige overlapped. Voronezh is a clear reference.",
+        "originDe": "Wassili Wassiljewitsch Tulinow; Stadthaupt 1787–1792, Tuchfabriken, Tulinow-Haus.",
+        "originEn": "Vasily Vasilyevich Tulinov; city head 1787–1792, cloth mills, Tulinov House.",
+        "aboutDe": "Maxim Sergejewitsch Tulinow war im frühen 18. Jahrhundert bekannter Woronescher Tuchfabrikant; Wassili Wassiljewitsch Tulinow, für den das Tulinow-Haus gebaut wurde, war 1787–1792 Stadthaupt. Söhne Jakow und Wassili führten Fabriken und Güter und wurden in den erblichen Adel aufgenommen. Woronesch war klarer Sitz.",
+        "aboutEn": "Maxim Sergeyevich Tulinov was a noted Voronezh cloth manufacturer in the early eighteenth century; Vasily Vasilyevich Tulinov, for whom the Tulinov House was built, was city head in 1787–1792. Sons Yakov and Vasily ran the mills and estates and entered the hereditary nobility. Voronezh was clearly the seat.",
         "source": "https://ru.wikipedia.org/wiki/%D0%A2%D1%83%D0%BB%D0%B8%D0%BD%D0%BE%D0%B2%D1%8B",
-        "sourceLabel": "https://ru.wikipedia.org/wiki/%D0%A2%D1%83%D0%BB%D0%B8%D0%BD%D0%BE%D0%B2%D1%8B"
+        "sourceLabel": "Wikipedia — Тулиновы"
       },
       {
         "name": "Веневитиновы · Venevitinov",
@@ -5862,6 +5862,15 @@
         "aboutEn": "Efraim Simonovich Kefeli opened a canning factory in Simferopol in 1898; Iosif-Shelomo Moiseyevich Kefeli rose from meshchanin to merchant and lived in his own house at Fontannaya 18. The Kefelis rank among the documented Karaite business houses of the guberniya capital.",
         "source": "https://journal.tversu.ru/index.php/history/article/download/1312/941/1894",
         "sourceLabel": "Тверской университет — промышленность Симферополя"
+      },
+      {
+        "name": "Дуваны · Duvan (Shabbetay)",
+        "originDe": "Schabetaj Weniaminowitsch Duwan; Anwalt, Stadtduma, Haus Lenin-Str. 11.",
+        "originEn": "Shabbetay Veniaminovich Duvan; lawyer, city duma, Lenin St 11 house.",
+        "aboutDe": "Schabetaj Weniaminowitsch Duwan, karaimischer Anwalt und Mitglied der Simferopoler Stadtduma, besaß das eklektische Stadthaus Lenin-Straße 11 (1890er; gegenüber dem Katharinengarten), später Teil des «Duwan-Hauses». Immobilien und Anwaltspraxis banden den Namen an Simferopol – nicht zu verwechseln mit Semjon Duwan, Stadtoberhaupt von Jewpatorija.",
+        "aboutEn": "Shabbetay Veniaminovich Duvan, Karaite lawyer and Simferopol city-duma member, owned the eclectic townhouse at Lenin Street 11 (1890s; opposite the Catherine Garden), later part of the “Duvan House” complex. Real estate and legal practice tied the name to Simferopol—distinct from Semyon Duvan, city head of Yevpatoria.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%94%D0%BE%D0%BC_%D0%A8%D0%B0%D0%B1%D0%B5%D1%82%D0%B0%D1%8F_%D0%94%D1%83%D0%B2%D0%B0%D0%BD%D0%B0",
+        "sourceLabel": "Wikipedia — Дом Шабетая Дувана"
       }
     ],
     "vocab": [
@@ -5881,9 +5890,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "magadan": {
     "leadDe": "Für Magadan gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -6581,15 +6588,6 @@
         "aboutEn": "The Taishins were the baptised Khanty princely dynasty of Obdorsk (today Salekhard); Catherine II recognised their princely title in 1768. Prince Matvey received an 1831 gold medal “For useful service”; the last holder, Ivan Matveyevich Taishin, died in 1886 and the title lapsed. Their residence was at Gornoknyazevsk near Obdorsk/Salekhard.",
         "source": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B0%D0%B9%D1%88%D0%B8%D0%BD%D1%8B",
         "sourceLabel": "Wikipedia — Тайшины"
-      },
-      {
-        "name": "Вануйто · Vanuito",
-        "originDe": "Konstantin Aljewitsch Wanuito (1920–1979); Held der sozialistischen Arbeit, Salechard.",
-        "originEn": "Konstantin Alyevich Vanuito (1920–1979); Hero of Socialist Labour, Salekhard.",
-        "aboutDe": "Konstantin Aljewitsch Wanuito (1920–1979), Nenze aus der Jamal-Tundra, leitete Rentier- und Fischereikolchosen (u. a. «Kommunar», «Nowaja Sila», Lenin-Kolchos in Jar-Sale) und wurde 1958 Held der sozialistischen Arbeit; er war Abgeordneter des Obersten Sowjets der UdSSR. Er starb 1979 in Salechard. Die okrugische Hauptstadt ist klarer Lebensendpunkt und politischer Bezug.",
-        "aboutEn": "Konstantin Alyevich Vanuito (1920–1979), a Nenets from the Yamal tundra, chaired reindeer and fishing kolkhozes (incl. Kommunar, Novaya Sila, the Lenin kolkhoz at Yar-Sale) and in 1958 became a Hero of Socialist Labour; he sat in the USSR Supreme Soviet. He died in Salekhard in 1979. The okrug capital is clearly his place of death and political reference.",
-        "source": "https://ru.wikipedia.org/wiki/%D0%92%D0%B0%D0%BD%D1%83%D0%B9%D1%82%D0%BE,_%D0%9A%D0%BE%D0%BD%D1%81%D1%82%D0%B0%D0%BD%D1%82%D0%B8%D0%BD_%D0%90%D0%BB%D1%8C%D0%B5%D0%B2%D0%B8%D1%87",
-        "sourceLabel": "Wikipedia — Вануйто, Константин Альевич"
       }
     ],
     "vocab": [
@@ -6610,8 +6608,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "naryan-mar": {
     "leadDe": "Für Naryan Mar gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -8006,15 +8004,6 @@
         "sourceLabel": "Мы — с Урала — Усадьбы рода Рязановых"
       },
       {
-        "name": "Турчаниновы · Turchaninov",
-        "originDe": "Alexei Fjodorowitsch Turtschaninow; Ural-Salz- und Hüttenwerke, Syssert.",
-        "originEn": "Alexey Fyodorovich Turchaninov; Urals salt and smelters, Sysert.",
-        "aboutDe": "Alexei Fjodorowitsch Turtschaninow (1704–1787), adoptierter Erbe der Solikamsker Salzsieder, baute eines der größten Ural-Industrievermögen aus Salz- und Metallhütten um Syssert und weitere Werke auf. Jekaterinburg als Sitz des Bergamts war Verwaltungszentrum dieses Hüttenraums. Das Vermögen machte ihn zu einem der reichsten Industriellen des 18. Jahrhunderts.",
-        "aboutEn": "Alexey Fyodorovich Turchaninov (1704–1787), adopted heir of the Solikamsk salt boiler house, built one of the greatest Urals industrial fortunes from salt and metal works around Sysert and related plants. Yekaterinburg, seat of the mining board, was the administrative centre of that smelting zone. The fortune made him one of the richest industrialists of the eighteenth century.",
-        "source": "https://ru.wikipedia.org/wiki/%D0%A2%D1%83%D1%80%D1%87%D0%B0%D0%BD%D0%B8%D0%BD%D0%BE%D0%B2,_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B5%D0%B9_%D0%A4%D1%91%D0%B4%D0%BE%D1%80%D0%BE%D0%B2%D0%B8%D1%87",
-        "sourceLabel": "Wikipedia — Турчанинов, Алексей Фёдорович"
-      },
-      {
         "name": "Злоказовы · Zlokazov",
         "originDe": "Brüder Petrow/Nikolai/Fjodor Slokasow; Handelshaus 1882, Arazil-Tuchfabrik, Villa Proletarskaja 3.",
         "originEn": "Brothers Pyotr/Nikolai/Fyodor Zlokazov; trading house 1882, Aramil cloth mill, Proletarskaya 3 estate.",
@@ -8041,7 +8030,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "khanty-mansiysk": {
     "leadDe": "Für Khanty Mansiysk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -8822,12 +8813,12 @@
       },
       {
         "name": "Ушковы · Ushkov",
-        "originDe": "Pjotr Kapitonowitsch Uschkow; Chemiewerke Bondjuga/Kokschan, 2,4 Mio. Rubel.",
-        "originEn": "Pyotr Kapitonovich Ushkov; Bondyuga/Kokshan chemical works, 2.4M rubles.",
-        "aboutDe": "Pjotr Kapitonowitsch Uschkow (1840–1898) gründete das Chemiewerk bei Bondjuga und 1883 das «To­warischtschestwo chemitscheskich sawodow P. K. Uschkowa i Ko» mit 2,4 Mio. Rubel Stammkapital; die Werke in Bondjuga/Kokschan (Jelabugaer Kreis) produzierten Schwefelsäure und Chromate, zeitweise mit D. I. Mendelejew als Berater. Die Dynastie zählt in der Kasaner/tatarischen Wirtschaftsgeschichtsschreibung zu den führenden Wolga-Chemieindustriellen.",
-        "aboutEn": "Pyotr Kapitonovich Ushkov (1840–1898) founded the Bondyuga chemical works and in 1883 the Partnership of P. K. Ushkov Chemical Works with 2.4 million rubles charter capital; the Bondyuga/Kokshan plants (Elabuga uyezd) produced sulphuric acid and chromates, with D. I. Mendeleev as consultant at times. Kazan Tatar economic historiography ranks the dynasty among the leading Volga chemical industrialists.",
-        "source": "https://tatarica.org/ru/razdely/istoriya/novoe-vremya/personalii/ushkov-pyotr-kapitonovich",
-        "sourceLabel": "Tatarica — Ушков Пётр Капитонович"
+        "originDe": "P. K. Uschkow; Chemiewerk in Kasan (Admiralteiskaja Sloboda); Haus Uschkowa, Kremljowskaja.",
+        "originEn": "P. K. Ushkov; Kazan chemical plant (Admiralteyskaya Sloboda); Ushkova house, Kremlevskaya.",
+        "aboutDe": "Das «To­warischtschestwo chemitscheskich sawodow P. K. Uschkowa» betrieb neben Bondjuga/Kokschan ein Chemiewerk in Kasan (Bolschaja Admiralteiskaja Sloboda) und eine Verkaufskontor in der Stadt. 1904–1907 ließ S. N. Uschkowa, Ehefrau des Unternehmers A. K. Uschkow, nach Plan von K. L. Müfke den Palast an der Kremljowskaja errichten (heute Nationalbibliothek Tatarstans). Kasan war klarer Stadt- und Werkssitz der Dynastie.",
+        "aboutEn": "The Partnership of P. K. Ushkov Chemical Works ran, besides Bondyuga/Kokshan, a chemical plant in Kazan (Bolshaya Admiralteyskaya Sloboda) and a sales office in the city. In 1904–1907 Z. N. Ushkova, wife of industrialist A. K. Ushkov, had K. L. Myufke build the mansion on Kremlevskaya Street (now the National Library of Tatarstan). Kazan was clearly a city and plant seat of the dynasty.",
+        "source": "https://tatarica.org/ru/razdely/kultura/iskusstvo/arhitektura/zdaniya-i-sooruzheniya/ushkovoj-dom",
+        "sourceLabel": "Tatarica — Ушковой дом; also Ushkov partnership sketch"
       }
     ],
     "vocab": [
@@ -9636,6 +9627,15 @@
         "aboutEn": "Yefim Andreyevich Kuznetsov, a 1st-guild merchant from Tobolsk, bought a vodka works in Irkutsk in 1817 and was city head in 1826–1829 and 1832–1835. He gave 100,000 rubles toward the Institute for Noble Maidens and 250,000 rubles toward the future cathedral. Irkutsk was clearly his field of action.",
         "source": "http://historybiz.ru/kuznecov-efim-andreevich.html",
         "sourceLabel": "historybiz — Кузнецов Ефим Андреевич"
+      },
+      {
+        "name": "Медведниковы · Medvednikov",
+        "originDe": "Iwan Logginowitsch Medwednikow; Kaufmann 1. Gilde, Stadthaupt, China-/Pelzhandel.",
+        "originEn": "Ivan Logginovich Medvednikov; 1st-guild merchant, city head, China/fur trade.",
+        "aboutDe": "Die Medwednikows, ab Osip (ab 1725 in Irkutsk), führten Pelz- und Teehandel mit China sowie Goldgeschäfte. Iwan Logginowitsch, Kaufmann 1. Gilde und Kommerzienrat, war Stadthaupt Irkutsks; Stiftungen der Familie eröffneten u. a. ein Waisenhaus mit der ersten privaten Bank der Stadt. Irkutsk war klarer Sitz.",
+        "aboutEn": "The Medvednikovs, from Osip (in Irkutsk from 1725), ran fur and tea trade with China and gold ventures. Ivan Logginovich, 1st-guild merchant and commerce councillor, was Irkutsk city head; family endowments opened an orphanage with the city’s first private bank. Irkutsk was clearly the seat.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D0%B4%D0%B2%D0%B5%D0%B4%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%D1%8B",
+        "sourceLabel": "Wikipedia — Медведниковы"
       }
     ],
     "vocab": [
@@ -9655,9 +9655,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "abakan": {
     "leadDe": "Für Abakan gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
