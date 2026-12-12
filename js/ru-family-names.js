@@ -11763,6 +11763,15 @@
         "aboutEn": "Mikhail Mikhailovich Talantsev (died 1844) was a 2nd-guild merchant of Cheboksary and Tsarevokokshaysk and traded in grain. His son Zinovy Mikhailovich (c. 1833–1868), a Cheboksary 1st-guild merchant and large grain trader, managed the liquor tax farm in Cheboksary in 1860; from 1863 he was city head and from 1865 also chairman of the Cheboksary zemstvo board. He laid out a public garden in Cheboksary and secured the opening of a municipal public bank and a fair; he owned a bakery, barns, two stone two-storey houses, a wholesale wine warehouse and a vodka works. After his death his brother Mikhail Mikhailovich (c. 1834–1875) took over the business and from 1873 kept a wharf in Cheboksary; his widow Sofya Ivanovna, a Cheboksary 2nd-guild merchant woman with yearly turnover of up to 40,000 rubles (1885), had a hotel with a tavern and a vodka works in Cheboksary. In 1890 her sons founded the trading house “Talantsev Brothers”.",
         "source": "http://chuvenc.ru/show_Publication/537",
         "sourceLabel": "Чувашская энциклопедия — Таланцевы"
+      },
+      {
+        "name": "Кологривовы · Kologrivov",
+        "originDe": "Grigori Grigorjewitsch Kologriwow (um 1707); Tscheboksaryer Kaufmann erster Klasse; Getreidehandel, Wachs- und Lederwerke, Ausfuhr nach Sankt Petersburg.",
+        "originEn": "Grigory Grigoryevich Kologrivov (c. 1707); Cheboksary first-rank merchant; grain trade, wax and leather works, exports to St Petersburg.",
+        "aboutDe": "Die Kologriwows sind als Tscheboksaryer Kaufleute und Industrielle seit der Mitte des 17. Jahrhunderts bekannt. Grigori Jakowlewitsch Kologriwow (um 1676), Kaufmann erster Klasse und 1729 Bürgermeister des Tscheboksaryer Rathauses, besaß einen Lederbetrieb mit freien Lohnarbeitern, der in den 1720er Jahren 300 Rubel einbrachte. Grigori Grigorjewitsch Kologriwow (um 1707), Kaufmann erster Klasse und einer der reichsten Männer Tscheboksarys, handelte mit Getreide und war bis zur Aufhebung der kaufmännischen Brennereien 1754 Branntweinunternehmer mittlerer Größe; in den 1750er und 1760er Jahren besaß er ein Wachswerk und ein großes Lederwerk, deren Rohstoffe er bei tschuwaschischen Bauern kaufte, führte große Partien Leder, Talg und Wachs zur Ausfuhr nach Sankt Petersburg aus und hielt zinsbringende Läden in Tscheboksary. Fjodor Grigorjewitsch Kologriwow (um 1759), Kaufmann 2. Gilde mit 5050 Rubel Kapital (1786) und angesehener Bürger, war 1787–1790 und 1795 Bürgermeister des Tscheboksaryer Magistrats und 1797–1800 Stadthaupt; er besaß eine Seifensiederei und eine Talgsiederei, hielt Mühlen und lieferte große Partien Getreide, Seife und Talg nach Sankt Petersburg, Rybinsk und andere Städte.",
+        "aboutEn": "The Kologrivovs are known as Cheboksary merchants and industrialists from the mid-17th century. Grigory Yakovlevich Kologrivov (c. 1676), a first-rank merchant and in 1729 burmister of the Cheboksary ratusha, owned a leather works with hired free workers that brought in 300 rubles in the 1720s. Grigory Grigoryevich Kologrivov (c. 1707), a first-rank merchant and one of the richest men in Cheboksary, traded in grain and, until merchant distilleries were abolished in 1754, was a medium-sized distilling entrepreneur; in the 1750s and 1760s he owned a wax works and a large leather works, whose raw materials he bought from Chuvash peasants, shipped large lots of leather, tallow and wax to St Petersburg for export, and kept rent-paying shops in Cheboksary. Fyodor Grigoryevich Kologrivov (c. 1759), a 2nd-guild merchant with 5,050 rubles of capital (1786) and a distinguished citizen, was burmister of the Cheboksary magistrate in 1787–1790 and 1795 and city head in 1797–1800; he owned soap and tallow works, kept mills, and supplied large lots of grain, soap and tallow to St Petersburg, Rybinsk and other towns.",
+        "source": "http://chuvenc.ru/show_Publication/2342",
+        "sourceLabel": "Чувашская энциклопедия — Кологривовы"
       }
     ],
     "vocab": [
@@ -11782,9 +11791,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "vologda": {
     "leadDe": "Für Vologda gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -13297,6 +13304,15 @@
         "aboutEn": "Ivan Platonovich Komlin, born on 27 October 1860 in Ust-Sysolsk, was a 2nd-guild merchant of that town. The brothers Ivan and Vasily Komlin carried on wholesale trade in food, including grain and fish, and had their own shops. Ivan was director of the Ust-Sysolsk municipal public bank in 1892–1898 and city head from 19 January 1899 to 13 March 1904; the family was regarded as the richest in the town and as one of the most influential merchant families of Ust-Sysolsk at the end of the 19th and the beginning of the 20th century.",
         "source": "https://xn--80adxb5abi4ec.xn--p1ai/attachments/category/3322/1898%20%E2%80%93%201904%20%D0%9A%D0%BE%D0%BC%D0%BB%D0%B8%D0%BD%20%D0%98.%D0%9F.pdf",
         "sourceLabel": "Komi city heads — Ivan Platonovich Komlin"
+      },
+      {
+        "name": "Суворовы · Suvorov",
+        "originDe": "Matwei Akinfowitsch Suworow; Ust-Sysolsker Kaufmann 2. Gilde; Handel mit Manufaktur-, Kolonial- und Lebensmittelwaren.",
+        "originEn": "Matvey Akinfovich Suvorov; Ust-Sysolsk 2nd-guild merchant; trade in manufactures, groceries and colonial goods.",
+        "aboutDe": "Matwei Akinfowitsch Suworow ließ sich in den 1860er Jahren mit seiner Familie in Ust-Sysolsk nieder und gehörte schon Anfang der 1870er Jahre zu den Kaufleuten 2. Gilde. Er handelte mit Manufaktur-, Kolonial- und Lebensmittelwaren; 1885 erreichte sein Einkommen 55 000 Rubel, zehn Jahre später waren die Einkünfte der Familie auf die Hälfte gesunken. Er war Direktor der Ust-Sysolsker städtischen öffentlichen Bank und Abgeordneter der Stadtduma; sein zweistöckiges Steinhaus mit Mezzanin und steinernem Flügel an der Nabereschnaja galt als das teuerste Anwesen der Stadt. Nach seinem Tod führte seine Witwe Ljudmila Nikolajewna das Geschäft weiter, danach die Söhne Nikolai und Iwan, die Ende des 19. Jahrhunderts Kaufleute 2. Gilde wurden; der jüngste Sohn Panteleimon besaß Anfang des 20. Jahrhunderts eine Dampfmahlmühle, und nach dem Forscher Waleri Mitjuschew unterhielten die Ust-Sysolsker Kaufleute Suworow eine Dampfschifffahrt auf der Wytschegda.",
+        "aboutEn": "Matvey Akinfovich Suvorov settled with his family in Ust-Sysolsk in the 1860s and by the early 1870s had joined the 2nd-guild merchants. He traded in manufactures, groceries and colonial goods; in 1885 his income reached 55,000 rubles, and ten years later the family’s income had fallen by half. He was director of the Ust-Sysolsk municipal public bank and a member of the city duma; his two-storey stone house with a mezzanine and a stone wing on Naberezhnaya Street was regarded as the most expensive property in the town. After his death his widow Lyudmila Nikolaevna carried on the business, followed by the sons Nikolai and Ivan, who became 2nd-guild merchants at the end of the 19th century; the youngest son Panteleimon owned a steam flour mill at the beginning of the 20th century, and according to the researcher Valery Mityushev the Ust-Sysolsk merchants Suvorov ran a steamship business on the Vychegda.",
+        "source": "http://gazeta-respublika.ru/article.php/57187",
+        "sourceLabel": "Газета «Республика» — Сова, дом купца Суворова; bank and duma posts from booksite.ru «Суворов Матвей Акинфорович»"
       }
     ],
     "vocab": [
@@ -13316,9 +13332,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "perm": {
     "leadDe": "Für Perm gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
