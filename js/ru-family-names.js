@@ -882,6 +882,16 @@
         "source": "https://www.culture.ru/institutes/11745/osobnyak-kupca-b-g-oganova",
         "sourceLabel": "https://www.culture.ru/institutes/11745/osobnyak-kupca-b-g-oganova"
       }
+    ,
+      {
+        "name": "Ходяковы · Khodyakov",
+        "originDe": "Jakow Ossipowitsch Chodjakow; Kaufmann 1. Gilde; Dampfmühlen in Wladikawkas.",
+        "originEn": "Yakov Osipovich Khodyakov; 1st-guild merchant; steam mills in Vladikavkaz.",
+        "aboutDe": "Jakow Ossipowitsch Chodjakow (1848–?), Kaufmann 1. Gilde aus Alexejewka bei Taganrog, baute ab 1880 ein Netz von Dampfwalzenmühlen in Rostow, Wladikawkas und Armavir auf; 1913 mahlten sie etwa 192 Tonnen Getreide täglich. In Wladikawkas lebte dauerhaft der Sohn Ilja Jakowlewitsch Chodjakow, dreimaliger Duma-Abgeordneter und Schatzmeister des Rennvereins; er führte die dortige Mühle.",
+        "aboutEn": "Yakov Osipovich Khodyakov (1848–?), a 1st-guild merchant from Alekseevka near Taganrog, built from 1880 a network of steam roller mills in Rostov, Vladikavkaz and Armavir; by 1913 they milled about 192 tonnes of grain a day. In Vladikavkaz his son Ilya Yakovlevich Khodyakov lived permanently, sat three terms on the city duma and was treasurer of the racing society; he ran the local mill.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%A5%D0%BE%D0%B4%D1%8F%D0%BA%D0%BE%D0%B2,_%D0%AF%D0%BA%D0%BE%D0%B2_%D0%9E%D1%81%D0%B8%D0%BF%D0%BE%D0%B2%D0%B8%D1%87",
+        "sourceLabel": "Wikipedia — Ya. O. Khodyakov"
+      }
     ],
     "vocab": [
       {
@@ -901,8 +911,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
+    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "magas": {
     "leadDe": "Für Magas gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -1191,7 +1201,7 @@
         "name": "Русановские · Rusanovsky",
         "originDe": "Alexander Rafailowitsch Russanowski; Erstes Groznyjer Öl-Towarischtschestwo 1894.",
         "originEn": "Alexander Rafailovich Rusanovsky; First Grozny Oil Partnership 1894.",
-        "aboutDe": "Der ausscheidende Oberst Alexander Rafailowitsch Russanowski pachtete Ölflächen der Staniza Alchan-Jurt bei Groznyj und gründete 1894 das Erste Groznyjer Öl-Towarischtschestwo mit 800 000 Rubel Kapital; der Vorstand saß in Groznyj. Um 1896 lieferte die Gesellschaft rund 18 % der lokalen Förderung neben Achwerdow und erschloss die Alchan-Jurt-Felder bis zur Nationalisierung 1918.",
+        "aboutDe": "Der Oberst a. D. Alexander Rafailowitsch Russanowski pachtete Ölflächen der Staniza Alchan-Jurt bei Groznyj und gründete 1894 das Erste Groznyjer Öl-Towarischtschestwo mit 800 000 Rubel Kapital; der Vorstand saß in Groznyj. Um 1896 lieferte die Gesellschaft rund 18 % der lokalen Förderung neben Achwerdow und erschloss die Alchan-Jurt-Felder bis zur Nationalisierung 1918.",
         "aboutEn": "Retired colonel Alexander Rafailovich Rusanovsky leased oil lands of Alkhan-Yurt stanitsa near Grozny and in 1894 founded the First Grozny Oil Partnership with 800,000 rubles capital; the board sat in Grozny. Around 1896 the company supplied about 18% of local output beside Akhverdov and developed the Alkhan-Yurt fields until nationalisation in 1918.",
         "source": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B5%D1%80%D0%B2%D0%BE%D0%B5_%D0%93%D1%80%D0%BE%D0%B7%D0%BD%D0%B5%D0%BD%D1%81%D0%BA%D0%BE%D0%B5_%D0%BD%D0%B5%D1%84%D1%82%D0%B5%D0%BF%D1%80%D0%BE%D0%BC%D1%8B%D1%88%D0%BB%D0%B5%D0%BD%D0%BD%D0%BE%D0%B5_%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D0%B8%D1%89%D0%B5%D1%81%D1%82%D0%B2%D0%BE",
         "sourceLabel": "Wikipedia — Первое Грозненское нефтепромышленное товарищество"
@@ -1333,6 +1343,16 @@
         "source": "http://historybiz.ru/vorobev-konstantin-petrovich.html",
         "sourceLabel": "History of Russian Entrepreneurship — K. P. Vorobyov"
       }
+    ,
+      {
+        "name": "Вейнеры · Weiner",
+        "originDe": "Erben Pjotr Petrowitsch Weiners; Astrachan; Dagestaner Brauerei Port-Petrowsk.",
+        "originEn": "Heirs of Pyotr Petrovich Weiner; Astrakhan; Dagestan brewery at Port-Petrovsk.",
+        "aboutDe": "Die Brüder Arkadi und Nikolai Weiner, Erben der Astrachaner „Weinerschen Brauereien“, pachteten 1909 in Port-Petrowsk (heutiges Machatschkala) Stadtland hinter der Reschetnikow-Seilerei und errichteten die Dagestaner Brauerei. Die Kontor-Akten der Fabrik A. P. Weiner (1909/10–1914) liegen im Staatsarchiv Dagestans; 1918 wurde das Werk nationalisiert—der Weiner-Garten erinnert noch an die Anlage.",
+        "aboutEn": "Brothers Arkady and Nikolai Weiner, heirs of the Astrakhan “Weiner Breweries,” leased city land behind Reshetnikov’s ropeworks in Port-Petrovsk (today’s Makhachkala) in 1909 and built the Dagestan brewery. Office records of A. P. Weiner’s plant (1909/10–1914) are in the Dagestan state archive; the works were nationalized in 1918—Weiner Garden still marks the site.",
+        "source": "https://midag.ru/veynerskiy_sad-3/",
+        "sourceLabel": "Makhachkalinskie izvestiya — Weiner Garden / brewery"
+      }
     ],
     "vocab": [
       {
@@ -1352,8 +1372,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
+    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "murmansk": {
     "leadDe": "Für Murmansk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -2120,6 +2140,16 @@
         "source": "https://www.smoladmin.ru/o-smolenske/turizm/dostoprimechatelnosti/arhitektura/dom-knigi-byvshij-dom-kupca-pavlova/",
         "sourceLabel": "Smolensk city admin — Dom Knigi (Pavlov house)"
       }
+    ,
+      {
+        "name": "Будниковы · Budnikov",
+        "originDe": "Pjotr Andrejewitsch Budnikow; Kaufmann 2. Gilde; Smolensker Kachelwerk 1877.",
+        "originEn": "Pyotr Andreevich Budnikov; 2nd-guild merchant; Smolensk tile works 1877.",
+        "aboutDe": "Pjotr Andrejewitsch Budnikow, Kaufmann 2. Gilde, gründete 1877 in Smolensk (Tjuremnyj-Gasse, heute 12 Let Oktjabrja) ein Kachel- und Keramikwerk für Verblender, feuerfesten Ziegel, Öfen, Kamine, Kacheln und Majolika. 1896 ließ er an der Kadetskaja ein dreistöckiges Jugendstilhaus mit mehrfarbigen Kacheln und dem Smolensker Wappen aus Majolika errichten und stellte es dem Offiziersklub zur Verfügung.",
+        "aboutEn": "Pyotr Andreevich Budnikov, a 2nd-guild merchant, founded in 1877 in Smolensk (Tyuremny Lane, today 12 Let Oktyabrya) a tile and ceramics works for facing and firebrick, stoves, fireplaces, tiles and majolica. In 1896 he had a three-storey Art Nouveau house built on Kadetskaya with polychrome tiles and the Smolensk coat of arms in majolica and gave it over to the officers' club.",
+        "source": "https://journal.smolensk-i.ru/103/09/",
+        "sourceLabel": "O chyom govorit Smolensk — Budnikov tile works / officers' house"
+      }
     ],
     "vocab": [
       {
@@ -2139,8 +2169,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
+    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "bryansk": {
     "leadDe": "Für Bryansk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -3124,6 +3154,16 @@
         "source": "https://arigus.tv/news/city/76828-gorod-i-lyudi-istoriya-kupechestva-v-verkhneudinske/",
         "sourceLabel": "https://arigus.tv/news/city/76828-gorod-i-lyudi-istoriya-kupechestva-v-verkhneudinske/"
       }
+    ,
+      {
+        "name": "Голдобины · Goldobin",
+        "originDe": "Iwan Flegontowitsch Goldobin; Kaufmann 1. Gilde; Wodka, Glas und Mehl in Werchneudinsk.",
+        "originEn": "Ivan Flegontovich Goldobin; 1st-guild merchant; vodka, glass and flour in Verkhneudinsk.",
+        "aboutDe": "Iwan Flegontowitsch Goldobin (um 1830–1892), Kaufmann 1. Gilde und Erb-Ehrenbürger, baute im Werchneudinsker Kreis Weinbrennerei, Glas- und Mühlenproduktion im Umfang von etwa 1,3 Mio. Rubel auf; 1868 die Wodkafabrik Nikolajewski, 1888 die Glashütte Gansurino. 1879 kaufte er die Stadtvilla an der Bolschaja (heute Lenin 26, Stadtmuseum Ulan-Ude) und errichtete dort eine Wodkafabrik; 1891 beherbergte das Haus den Thronfolger Nikolaus.",
+        "aboutEn": "Ivan Flegontovich Goldobin (c. 1830–1892), 1st-guild merchant and hereditary honorary citizen, built distilling, glass and milling in Verkhneudinsk district to about 1.3 million rubles; the Nikolaevsky vodka works in 1868 and the Ganzurino glassworks in 1888. In 1879 he bought the town house on Bolshaya (today Lenin 26, Ulan-Ude city history museum) and put a vodka plant on the estate; in 1891 the house hosted the heir Nicholas.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%93%D0%BE%D0%BB%D0%B4%D0%BE%D0%B1%D0%B8%D0%BD,_%D0%98%D0%B2%D0%B0%D0%BD_%D0%A4%D0%BB%D0%B5%D0%B3%D0%BE%D0%BD%D1%82%D0%BE%D0%B2%D0%B8%D1%87",
+        "sourceLabel": "Wikipedia — I. F. Goldobin"
+      }
     ],
     "vocab": [
       {
@@ -3143,8 +3183,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
+    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "kyzyl": {
     "leadDe": "Für Kyzyl gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -4355,6 +4395,16 @@
         "source": "https://kurgan.pro/okn/n061/",
         "sourceLabel": "Kurgan.pro — Kropanin house, Sovetskaya 142"
       }
+    ,
+      {
+        "name": "Балакшины · Balakshin",
+        "originDe": "Alexander Nikolajewitsch Balakschin; Jalutorowsk; Kurganer Stärkefabrik und Butter-Genossenschaft.",
+        "originEn": "Alexander Nikolaevich Balakshin; Yalutorovsk; Kurgan starch works and butter cooperative.",
+        "aboutDe": "Alexander Nikolajewitsch Balakschin (1844–1921) aus Jalutorowsk gründete 1876 mit A. P. Wanjukow die Stärke- und Stärkesirupfabrik bei Kurgan (Logouschka) und wurde Kurganer Duma-Mitglied. 1907 baute er den Verband der sibirischen Butter-Artels mit Sitz in Kurgan auf; bis 1913 umfasste er 560 Butter- und 500 Verbraucher-Artels (rund 150 000 Höfe, Umsatz etwa 14 Mio. Rubel) mit Kontoren in Moskau, Berlin und London.",
+        "aboutEn": "Alexander Nikolaevich Balakshin (1844–1921) from Yalutorovsk co-founded with A. P. Vanyukov in 1876 the starch and molasses works near Kurgan (Logoushka) and sat on Kurgan's city duma. In 1907 he built the Union of Siberian Butter Artels headquartered in Kurgan; by 1913 it joined 560 butter and 500 consumer artels (about 150,000 households, turnover about 14 million rubles) with offices in Moscow, Berlin and London.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%91%D0%B0%D0%BB%D0%B0%D0%BA%D1%88%D0%B8%D0%BD,_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80_%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B5%D0%B2%D0%B8%D1%87",
+        "sourceLabel": "Wikipedia — A. N. Balakshin"
+      }
     ],
     "vocab": [
       {
@@ -4373,9 +4423,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ],,
   },
   "omsk": {
     "leadDe": "Für Omsk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -5878,6 +5926,16 @@
         "source": "https://journal.tversu.ru/index.php/history/article/download/1312/941/1894",
         "sourceLabel": "Тверской университет — промышленность Симферополя"
       }
+    ,
+      {
+        "name": "Христофоровы · Khristoforov",
+        "originDe": "Georgi Nikolajewitsch Christoforow; Kaufmann 1. Gilde; Tunnel-Weinkellerei Simferopol 1853.",
+        "originEn": "Georgy Nikolaevich Khristoforov; 1st-guild merchant; tunnel winery Simferopol 1853.",
+        "aboutDe": "Georgi Nikolajewitsch Christoforow (1833–1902), Kaufmann 1. Gilde, kaufte 1853 die militärischen Pulverkeller an der Salgirnaja in Simferopol und baute daraus eine der ersten Tunnel-Weinkellereien der Krim. Das Towarischtschestwo G. N. Christoforow wurde zur führenden Krim-Weinhandelsfirma; 1898 vom Kaiser bestätigt, um 1904 mit 500 000 Goldrubel Kapital und Läden in Moskau, Kiew, Charkow und Odessa.",
+        "aboutEn": "Georgy Nikolaevich Khristoforov (1833–1902), a 1st-guild merchant, bought the military powder cellars on Salgirnaya in Simferopol in 1853 and turned them into one of Crimea's first tunnel wineries. The Partnership of G. N. Khristoforov became the leading Crimean wine trading firm; charter confirmed by the emperor in 1898, by about 1904 with 500,000 gold rubles capital and shops in Moscow, Kiev, Kharkov and Odessa.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%A2%D0%BE%D0%B2%D0%B0%D1%80%D0%B8%D1%89%D0%B5%D1%81%D1%82%D0%B2%D0%BE_%D0%93._%D0%9D._%D0%A5%D1%80%D0%B8%D1%81%D1%82%D0%BE%D1%84%D0%BE%D1%80%D0%BE%D0%B2%D0%B0_%D0%B8_%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F",
+        "sourceLabel": "Wikipedia — Partnership of G. N. Khristoforov"
+      }
     ],
     "vocab": [
       {
@@ -5897,8 +5955,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
+    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "magadan": {
     "leadDe": "Für Magadan gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -12558,6 +12616,16 @@
         "source": "https://ru.wikipedia.org/wiki/%D0%91%D1%83%D0%BB%D1%8B%D1%87%D1%91%D0%B2,_%D0%A2%D0%B8%D1%85%D0%BE%D0%BD_%D0%A4%D0%B8%D0%BB%D0%B8%D0%BF%D0%BF%D0%BE%D0%B2%D0%B8%D1%87",
         "sourceLabel": "Wikipedia — Tikhon Bulychyov"
       }
+    ,
+      {
+        "name": "Сунцовы · Suntsov",
+        "originDe": "Wassili Stepanowitsch Sunzow; Kaufmann 2. Gilde; Seifen-/Leim-/Kerzenwerke in Wjatka.",
+        "originEn": "Vasily Stepanovich Suntsov; 2nd-guild merchant; soap/glue/candle works in Vyatka.",
+        "aboutDe": "Wassili Stepanowitsch Sunzow (1831–um 1885), Kaufmann 2. Gilde und 1867 Stadthaupt von Wjatka, gründete 1871 mit Bruder Alexander den Handelshaus „Brüder W. und A. Sunzow in Wjatka“ sowie Seifen-, Leim- und Kerzenfabriken in der Stadt. Seife, Leim, Farben und technische Öle der Sunzows wurden auf gesamtrussischen und Weltausstellungen gezeigt, darunter Chicago 1893; Söhne führten das Haus weiter.",
+        "aboutEn": "Vasily Stepanovich Suntsov (1831–c. 1885), 2nd-guild merchant and in 1867 city head of Vyatka, founded in 1871 with brother Alexander the trading house “Brothers V. and A. Suntsov in Vyatka” and soap, glue and candle factories in the city. Suntsov soap, glue, paints and technical oils were shown at all-Russian and world exhibitions, including Chicago 1893; sons continued the house.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83%D0%BD%D1%86%D0%BE%D0%B2,_%D0%92%D0%B0%D1%81%D0%B8%D0%BB%D0%B8%D0%B9_%D0%A1%D1%82%D0%B5%D0%BF%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%87",
+        "sourceLabel": "Wikipedia — V. S. Suntsov"
+      }
     ],
     "vocab": [
       {
@@ -12577,8 +12645,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
+    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "izhevsk": {
     "leadDe": "Für Izhevsk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -13528,6 +13596,16 @@
         "source": "https://ru.hayazg.info/Терзиев_Макар_Борисович",
         "sourceLabel": "Hayazg — Makar Terziev"
       }
+    ,
+      {
+        "name": "Товаро · Tovaro",
+        "originDe": "Wjatscheslaw (Wazlaw) Iwanowitsch Towaro; Böhmen; Maikoper Brauerei 1882.",
+        "originEn": "Vyacheslav (Vaclav) Ivanovich Tovaro; Bohemia; Maykop brewery 1882.",
+        "aboutDe": "Der böhmische Kaufmann Wjatscheslaw (Wazlaw) Iwanowitsch Towaro gründete 1882 in Maikop eine Brauerei (Flaschenstempel „Slawjanski W. I. Towara … Maikop 1882“); Braumeister war der Tscheche Anton Rubesch mit Pilsener Stil. Bis 1910 stand eine Viergeschirr-Sudpfanne; die Jahresleistung erreichte etwa 400 000 Dekaliter; das 1910 erbaute Werk ist heute Kulturerbe der Republik.",
+        "aboutEn": "Bohemian merchant Vyacheslav (Vaclav) Ivanovich Tovaro founded a brewery in Maykop in 1882 (bottle stamp “Slavyansky V. I. Tovara … Maykop 1882”); Czech brewmaster Anton Rubesh ran a Pilsen-style brew. By 1910 a four-vessel brewhouse was in place; annual output reached about 400,000 decalitres; the 1910 plant is now a republican cultural heritage site.",
+        "source": "https://www.yuga.ru/articles/society/8230.html",
+        "sourceLabel": "Yuga.ru — Maykop brewery history (Tovaro 1882)"
+      }
     ],
     "vocab": [
       {
@@ -13547,8 +13625,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
+    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   }
 };
 })();
