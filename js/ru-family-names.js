@@ -1646,6 +1646,15 @@
         "aboutEn": "Pyotr Abramovich Belyaev founded the “Partnership of Pyotr Belyaev”; heirs ran sawmills, including documented plants in Karelia (e.g. Porya Guba). The Karelia encyclopedia lists the Belyaevs as a timber dynasty. Petrozavodsk remains the regional reference.",
         "source": "https://ptzgovorit.ru/encyclopedia/bb/belyaevy",
         "sourceLabel": "Энциклопедия Карелия — Беляевы"
+      },
+      {
+        "name": "Пименовы · Pimenov",
+        "originDe": "Mark Pimenowitsch Pimenow; Stadthaupt; Pimenow-Waisenhaus; Brücke über die Lossosinka.",
+        "originEn": "Mark Pimenovich Pimenov; city head; Pimenov orphanage; bridge over the Lososinka.",
+        "aboutDe": "Mark Pimenowitsch Pimenow (1799–1865), Kaufmann 1. Gilde aus Schokscha, kehrte 1843 nach Petrosawodsk zurück und war 1853–1854 Stadthaupt. Er stiftete über 250 000 Rubel Silber: 1849 das Pimenowsche (später Nikolaus-)Waisenhaus auf seinem Grundstück, eine Armenanstalt, einen Kirchenflügel im Stadtkrankenhaus und 1854 die Brücke über die Lossosinka—heute Mark-Pimenow-Brücke.",
+        "aboutEn": "Mark Pimenovich Pimenov (1799–1865), a 1st-guild merchant from Shoksha, returned to Petrozavodsk in 1843 and was city head in 1853–1854. He gave over 250,000 silver rubles: in 1849 the Pimenov (later Nicholas) orphanage on his own lot, an almshouse, a hospital church wing, and in 1854 the bridge over the Lososinka—today the Mark Pimenov Bridge.",
+        "source": "http://imena.karelia.ru/persony/pimenov/",
+        "sourceLabel": "Imena Karelia — M. P. Pimenov"
       }
     ],
     "vocab": [
@@ -1666,8 +1675,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "gatchina": {
     "leadDe": "Für Gatchina gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -2479,6 +2488,15 @@
         "aboutEn": "Grigory Ivanovich Lavrov (b. 1837), 1st-guild merchant, owned the leather works on 2nd Kozhevennaya in Kursk, mills at Ukolovo and Dubovets, and traded wholesale in grain and hides. He was city head 1891–1901; before his death he held five town houses (including 2nd Kozhevennaya 34 and Avraamovskaya 1). Industry, wholesale trade and the mayoralty tied the name to Kursk.",
         "source": "https://old-kursk.ru/events/ozu130831.html",
         "sourceLabel": "Old Kursk — Yu. V. Ozerov on G. I. Lavrov"
+      },
+      {
+        "name": "Филипцовы · Filiptsov",
+        "originDe": "Alexander Iwanowitsch Filipzow; 90 000 Rubel für den Stadtsbank 1865.",
+        "originEn": "Alexander Ivanovich Filiptsov; 90,000 rubles for the city bank 1865.",
+        "aboutDe": "Alexander Iwanowitsch Filipzow, Kaufmann 2. Gilde und Ehrenbürger von Kursk, stiftete 1865 dem neu gegründeten Städtischen öffentlichen Bank 90 000 Rubel Silber «auf ewige Zeiten» mit wohltätigem Zweck—danach hieß das Institut Filipzow-Bank. Es arbeitete über fünfzig Jahre im Haus des Kaufmanns Syromjatnikow an der Chersonskaja (heute Dserschinskogo) und war das erste Bankhaus der Stadt.",
+        "aboutEn": "Alexander Ivanovich Filiptsov, 2nd-guild merchant and honorary citizen of Kursk, gave the new City Public Bank 90,000 silver rubles in 1865 “in perpetuity” for charitable ends—the institution was then named the Filiptsov Bank. It operated for over fifty years in merchant Syromyatnikov’s house on Khersonskaya (today Dzerzhinskogo) and was the city’s first bank.",
+        "source": "https://www.mke.su/doc/BANKI.html",
+        "sourceLabel": "Kursk encyclopedia — Banks (Filiptsov Bank)"
       }
     ],
     "vocab": [
@@ -2498,9 +2516,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "belgorod": {
     "leadDe": "Für Belgorod gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -2665,8 +2681,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "voronezh": {
     "leadDe": "Für Voronezh gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -2839,9 +2855,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "rostov-on-don": {
     "leadDe": "Für Rostov On Don gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -5550,6 +5564,15 @@
         "aboutEn": "Grigory Vasilyevich Tetyushinov, a 1st-guild merchant, built in the later 19th century the carved wooden mansion in “Russian style” at today’s Kommunisticheskaya 26—now the Museum House of Merchant G. V. Tetyushinov. Fishing and trade capital carried his standing. Astrakhan remains the seat.",
         "source": "https://domtetushinova.ru/",
         "sourceLabel": "Дом купца Г.В. Тетюшинова"
+      },
+      {
+        "name": "Беззубиковы · Bezzubikov",
+        "originDe": "Iwan Wassiljewitsch Bessubikow; Fischindustrielle; Stadthaupt 1905–1907.",
+        "originEn": "Ivan Vasilyevich Bezzubikov; fish industrialist; city head 1905–1907.",
+        "aboutDe": "Iwan Wassiljewitsch Bessubikow, Astrachaner Fischindustrielle, war 1905–1907 Stadthaupt. Ab 1904 mietete er das Empire-Haus an der Krasnaja Nabereschnaja 24 für den Handel mit Hanfwaren; um 1905–1908 erwarben die Söhne Alexander und Pawel das Haus. Fischerei und Stadtamt banden den Namen an Astrachan.",
+        "aboutEn": "Ivan Vasilyevich Bezzubikov, an Astrakhan fish industrialist, was city head in 1905–1907. From 1904 he leased the Empire house at Krasnaya Naberezhnaya 24 for hemp-goods trade; around 1905–1908 sons Alexander and Pavel bought the house. Fisheries and the mayoralty tied the name to Astrakhan.",
+        "source": "https://love-astrakhan.ru/sgt/dom-bezzubikova",
+        "sourceLabel": "Love Astrakhan — Bezzubikov House"
       }
     ],
     "vocab": [
@@ -5570,8 +5593,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "volgograd": {
     "leadDe": "Für Volgograd gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -6774,7 +6797,7 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
     "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "yakutsk": {
@@ -8378,9 +8401,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "tambov": {
     "leadDe": "Für Tambov gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -9557,9 +9578,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "irkutsk": {
     "leadDe": "Für Irkutsk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -11660,6 +11679,15 @@
         "aboutEn": "Maxim Ivanovich Rybnikov, a Vologda 1st-guild merchant, appears with brother Fyodor in bill-of-exchange suits and salt-trade records under Catherine II. The Rybnikovs rank among the city’s documented first-guild houses. Vologda remains the seat.",
         "source": "https://vologdahistory.ru/wiki/%D0%A0%D1%8B%D0%B1%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2,_%D0%9C%D0%B0%D0%BA%D1%81%D0%B8%D0%BC_%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%87",
         "sourceLabel": "История Вологды — Рыбников"
+      },
+      {
+        "name": "Волковы · Volkov",
+        "originDe": "Nikolai Alexandrowitsch Wolkow; Stadthaupt; Ölpressen; Haus Leningradskaja 28.",
+        "originEn": "Nikolai Alexandrovich Volkov; city head; oil presses; house at Leningradskaya 28.",
+        "aboutDe": "Nikolai Alexandrowitsch Wolkow (1854–1927), Kaufmann 1. Gilde und erblicher Ehrenbürger, besaß Ölpressen sowie Lebensmittel- und Lebkuchenläden; der Vater Alexander Jewstratjewitsch war 1871–1875 Stadthaupt. Nikolai selbst war ab 1893 fast 17 Jahre Stadthaupt und ließ Wasserleitung, Kanalisation, Elektrizität und Telefon ausbauen. Das Holzhaus an der heutigen Leningradskaja 28 trägt den Namen der Familie.",
+        "aboutEn": "Nikolai Alexandrovich Volkov (1854–1927), 1st-guild merchant and hereditary honorary citizen, owned oil presses and grocery and gingerbread shops; his father Alexander Yevstratyevich was city head 1871–1875. Nikolai himself served nearly 17 years as city head from 1893 and pushed waterworks, sewerage, electricity and telephone. The wooden house at today’s Leningradskaya 28 bears the family name.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%92%D0%BE%D0%BB%D0%BA%D0%BE%D0%B2,_%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B9_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%BE%D0%B2%D0%B8%D1%87_(%D0%BA%D1%83%D0%BF%D0%B5%D1%86)",
+        "sourceLabel": "Wikipedia — N. A. Volkov (merchant)"
       }
     ],
     "vocab": [
@@ -11680,8 +11708,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "veliky-novgorod": {
     "leadDe": "Für Veliky Novgorod gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -12200,9 +12228,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "moscow": {
     "leadDe": "Für Moscow gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -13468,9 +13494,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "maykop": {
     "leadDe": "Für Maykop gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
