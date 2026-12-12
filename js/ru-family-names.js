@@ -2504,6 +2504,15 @@
         "aboutEn": "The Annenkovs belonged to Kursk nobility with estates and service posts. Landholding sustained their standing in the black-earth region. Kursk was the governorate centre.",
         "source": "https://en.wikipedia.org/wiki/Kursk",
         "sourceLabel": "https://en.wikipedia.org/wiki/Kursk"
+      },
+      {
+        "name": "Новосильцевы · Novosiltsev",
+        "originDe": "Georgi Alexandrowitsch Nowosilzew (1845–?); Kaufmann 1. Gilde, Stadthaupt.",
+        "originEn": "Georgy Alexandrovich Novosiltsev (1845–?); 1st-guild merchant, town head.",
+        "aboutDe": "Georgi Alexandrowitsch Nowosilzew (geb. 1845 in Sudscha) stieg vom Weinhandelsgehilfen Tahchtamirows zum Pächter der Turgenevka-Brennerei auf, trat 1873 in die 2. und 1880 in die 1. Gilde von Kursk ein und wurde kurzer Stadthaupt und Mäzen. Die Familie prägte Weinbrennerei und Stadtverwaltung. Kursk war klarer Sitz seines Geschäfts.",
+        "aboutEn": "Georgy Alexandrovich Novosiltsev (b. 1845 in Sudzha) rose from Takhtamirov’s wine-trade clerk to lessee of the Turgenevka distillery, entered Kursk’s 2nd guild in 1873 and 1st guild in 1880, and became town head and patron. The family shaped distilling and city government. Kursk was clearly his business seat.",
+        "source": "http://www.old-kursk.ru/events/ist1209.html",
+        "sourceLabel": "old-kursk — Г. А. Новосильцев"
       }
     ],
     "vocab": [
@@ -2524,8 +2533,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "belgorod": {
     "leadDe": "Für Belgorod gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -3895,6 +3904,15 @@
         "aboutEn": "Sergey Yakovlevich Bogdanov (1838–1907) arrived in Khabarovka in 1863 as a 2nd-guild merchant, rose on wheat and Amur chum salmon to the 1st guild, and in 1906 built the Sergievsky distillery on the Amur (German equipment). Honorary citizen from 1894; sons Dmitry, Ilya, Alexei and Vasily continued trade and patronage. Khabarovsk was the dynasty’s seat.",
         "source": "https://www.fessl.ru/resources/elektronnye-resursy/local-lore/517-bogdanov-sergej",
         "sourceLabel": "ДВГНБ — Богданов Сергей Яковлевич"
+      },
+      {
+        "name": "Чардымовы · Chardymov",
+        "originDe": "Michail Ignatjewitsch Tschardymow (?–1878); Kaufmann 1. Gilde, Alexejewskaja-Schule.",
+        "originEn": "Mikhail Ignatyevich Chardymov (?–1878); 1st-guild merchant, Alexeyevskaya school.",
+        "aboutDe": "Michail Ignatjewitsch Tschardymow (?–1878) kam über Nikolajewsk am Amur nach Chabarowka, wurde 1868 Kaufmann 1. Gilde und gehörte zu den ersten Ladenbesitzern (Mehl, Salz, Tabak, Militärbedarf). 1873 finanzierte er die Alexejewskaja-Volksschule mit jährlich 700 Rubel; das Schulhaus stiftete A. F. Pljusnin. Ehrenbürger ab 1878. Chabarowsk war klarer Wirkungsort.",
+        "aboutEn": "Mikhail Ignatyevich Chardymov (?–1878) came via Nikolayevsk-on-Amur to Khabarovka, became a 1st-guild merchant by 1868 and one of the first shopkeepers (flour, salt, tobacco, military kit). In 1873 he funded the Alexeyevskaya public school with 700 rubles a year; A. F. Plyusnin donated the schoolhouse. Honorary citizen from 1878. Khabarovsk was clearly his field of action.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%A7%D0%B0%D1%80%D0%B4%D1%8B%D0%BC%D0%BE%D0%B2,_%D0%9C%D0%B8%D1%85%D0%B0%D0%B8%D0%BB_%D0%98%D0%B3%D0%BD%D0%B0%D1%82%D1%8C%D0%B5%D0%B2%D0%B8%D1%87",
+        "sourceLabel": "Wikipedia — Чардымов, Михаил Игнатьевич"
       }
     ],
     "vocab": [
@@ -3915,8 +3933,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "vladivostok": {
     "leadDe": "Für Vladivostok gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -4513,21 +4531,21 @@
     "powerful": [
       {
         "name": "Козьмины · Kozmin",
-        "originDe": "Die Kosmins waren eine Kaufmannsfamilie in Omsk.",
-        "originEn": "The Kozmins were a merchant family in Omsk.",
-        "aboutDe": "Die Kosmins waren eine führende Omsker Kaufmannsfamilie des 19. Jahrhunderts; Lokalhistorikerin Walerija Schibarskaja hat ihre Handels- und Stadtpatronage aus Archiven rekonstruiert. Getreide-, Pelz- und Liefergeschäfte am Irtysch trugen das Vermögen. Omsk als Gouvernementsstadt war Sitz des Hauses.",
-        "aboutEn": "The Kozmins were a leading Omsk merchant family of the 19th century; local historian Valeriya Shibarskaya reconstructed their trade and civic patronage from archives. Grain, fur and supply business on the Irtysh carried the fortune. Omsk as governorate city was the seat of the house.",
+        "originDe": "Dmitri Kosmitsch Kosmin; Steinhäuser und Textilhandel in Omsk.",
+        "originEn": "Dmitry Kozmich Kozmin; stone houses and fabric trade in Omsk.",
+        "aboutDe": "Die Omsker Kaufmannsdynastie Kosmin, rekonstruiert von Walerija Schibarskaja aus Konkursakten, zog Ende 1850 aus Tjukalinsk nach Omsk; Dmitri Kosmitsch hatte die Söhne Nikolai, Alexei, Gerasim und Semjon. Sie handelten mit Stoffen, Kleidung und Geschirr von der Irbit- und Nishni-Nowgorod-Messe und hinterließen das erste steinerne Haus im Iljinski-Vorstadtteil (Lermontowa 6, 1852) sowie Häuser an Lenin 9 und 21 und Teatralnaja 7. Omsk war klarer Sitz.",
+        "aboutEn": "The Omsk merchant dynasty Kozmin, reconstructed by Valeriya Shibarskaya from bankruptcy files, moved from Tyukalinsk to Omsk at the end of 1850; Dmitry Kozmich had sons Nikolai, Alexei, Gerasim and Semyon. They traded fabrics, clothing and crockery from the Irbit and Nizhny Novgorod fairs and left the first stone house in the Ilyinsky suburb (Lermontova 6, 1852) plus houses at Lenin 9 and 21 and Teatralnaya 7. Omsk was clearly the seat.",
         "source": "https://tramplin.media/news/2/8296",
-        "sourceLabel": "https://tramplin.media/news/2/8296"
+        "sourceLabel": "Трамплин — Омск купеческий / Козьмины"
       },
       {
         "name": "Сыромятниковы · Syromyatnikov",
-        "originDe": "Omsker Handelshaus.",
-        "originEn": "Omsk trading house.",
-        "aboutDe": "Die Syromjatnikows erscheinen in Omsker Kaufmannsverzeichnissen und Lokalarchiven als namentliches Handelshaus am Irtysch. Liefer- und Getreidegeschäfte trugen das Haus. Omsk als Gouvernementsstadt war Sitz.",
-        "aboutEn": "The Syromyatnikovs appear in Omsk merchant directories and local archives as a named trading house on the Irtysh. Supply and grain business carried the house. Omsk as governorate city was the seat.",
-        "source": "https://tramplin.media/news/2/8296",
-        "sourceLabel": "https://tramplin.media/news/2/8296"
+        "originDe": "Iwan Fjodorowitsch Syromjatnikow; Tobolsker Kaufmann 2. Gilde, Irtysch-Handel.",
+        "originEn": "Ivan Fyodorovich Syromyatnikov; Tobolsk 2nd-guild merchant, Irtysh trade.",
+        "aboutDe": "Iwan Fjodorowitsch Syromjatnikow (geb. 1742), Kaufmann 2. Gilde in Tobolsk, und die Brüder Iwan und Jakow führten Steuerpachten, Lieferungen an Behörden und Tauschhandel an der Petropawlowsker Zollstelle (Manufakturwaren gegen Vieh). Die Syromjatnikows zählen zu den belegten westsibirischen Kaufmannshäusern des Irtysch-Korridors, dessen späteres Verwaltungszentrum Omsk wurde. Omsk bleibt der regionale Bezug.",
+        "aboutEn": "Ivan Fyodorovich Syromyatnikov (b. 1742), 2nd-guild merchant in Tobolsk, and brothers Ivan and Yakov ran tax farms, government supply contracts and exchange trade at the Petropavlovsk customs (manufactures for livestock). The Syromyatnikovs rank among documented West Siberian merchant houses of the Irtysh corridor, whose later administrative centre was Omsk. Omsk remains the regional link.",
+        "source": "https://forum.vgd.ru/1256/125009/",
+        "sourceLabel": "ВГД — Сыромятниковы (Тобольск / Западная Сибирь)"
       },
       {
         "name": "Шанины · Shanina",
@@ -4537,6 +4555,15 @@
         "aboutEn": "Maria Alexandrovna Shanina (née Nakladova, 1864–1920), daughter of an Omsk merchant, finished the Lyubinsky Prospect department store herself after husband Mikhail’s death in 1897; it opened 12 September 1900 to I. G. Khvorinov’s design (today Lenin 11/13). She owned shops in Omsk, Pavlodar, Semipalatinsk and Voronezh and in 1902 Omsk’s first private power plant. Omsk was clearly the seat.",
         "source": "https://ru.wikipedia.org/wiki/%D0%A8%D0%B0%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%9C%D0%B0%D1%80%D0%B8%D1%8F_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%BE%D0%B2%D0%BD%D0%B0",
         "sourceLabel": "Wikipedia — Шанина, Мария Александровна"
+      },
+      {
+        "name": "Батюшкины · Batyushkin",
+        "originDe": "Alexei Andrejewitsch Batjuschkin; Kaufmann 2. Gilde, Haus an der Irtysch-Uferstraße.",
+        "originEn": "Alexei Andreevich Batyushkin; 2nd-guild merchant, Irtysh Embankment house.",
+        "aboutDe": "Alexei Andrejewitsch Batjuschkin, Kaufmann 2. Gilde und Schwager der Kosmins (Ehe mit Uljana Timofejewna), begründete den Omsker Zweig; Sohn Kapiton Alexejewitsch (Lehrerseminar 1877) ließ das steinerne Haus an der Irtysch-Uferstraße 9 errichten – später Residenz Koltschaks, heute Zentrum für Bürgerkriegsgeschichte. Die Familie prägte Bildung und Immobilien in Omsk. Omsk war klarer Sitz.",
+        "aboutEn": "Alexei Andreevich Batyushkin, 2nd-guild merchant and Kozmin in-law (marriage to Ulyana Timofeyevna), founded the Omsk branch; son Kapiton Alexeyevich (teachers’ seminary 1877) built the stone house at Irtysh Embankment 9—later Kolchak’s residence, today the Civil War History Centre. The family shaped education and real estate in Omsk. Omsk was clearly the seat.",
+        "source": "https://omsk.aif.ru/society/kollizii_vremeni_kak_slozhilas_sudba_izvestnogo_omskogo_roda_batyushkinyh",
+        "sourceLabel": "АиФ Омск — род Батюшкиных"
       }
     ],
     "vocab": [
@@ -4557,8 +4584,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "novosibirsk": {
     "leadDe": "Für Novosibirsk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -5371,12 +5398,12 @@
       },
       {
         "name": "Борель · Borel",
-        "originDe": "Borel war eine Saratower Unternehmerfamilie.",
-        "originEn": "Borel was a Saratov entrepreneurial family.",
-        "aboutDe": "Borel war eine Saratower Unternehmerfamilie mit Mühlen- und Industriekapital an der Wolga. Fabrikvermögen prägte die Stadt. Saratow war Wirkungsort.",
-        "aboutEn": "Borel was a Saratov entrepreneurial family with milling and industrial capital on the Volga. Factory wealth shaped the city. Saratov was the place of activity.",
-        "source": "https://en.wikipedia.org/wiki/Saratov",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Saratov"
+        "originDe": "Emmanuil Iwanowitsch Borel (1837–1905); Handelshaus „E. I. Borel“.",
+        "originEn": "Emmanuil Ivanovich Borel (1837–1905); trading house “E. I. Borel”.",
+        "aboutDe": "Emmanuil Iwanowitsch Borel (1837–1905) aus der Wolgadeutschen Kolonie Golyj Karamysch (Balzer) erbte 1858 die Sarpinka-Firma seines Vaters Iwan Georgijewitsch und kaufte 1874 die erste Wassermühle in Alexandrowka. 1876 entstand die Dampfmühle an der Tschernyschewski-Straße in Saratow (1888 Umbau durch Architekt A. M. Salko); 1892 gründete er mit Söhnen das Handelshaus „E. I. Borel“. Saratow war klarer Sitz.",
+        "aboutEn": "Emmanuil Ivanovich Borel (1837–1905) from the Volga German colony of Goly Karamysh (Balzer) inherited his father Ivan Georgievich’s sarpinka firm in 1858 and in 1874 bought his first water mill at Aleksandrovka. In 1876 the steam mill rose on Chernyshevsky Street in Saratov (rebuilt 1888 by architect A. M. Salko); in 1892 he and his sons founded the trading house “E. I. Borel”. Saratov was clearly the seat.",
+        "source": "https://lexikon.wolgadeutsche.net/article/1123",
+        "sourceLabel": "Lexikon der Wolgadeutschen — Борель Эммануил Иванович"
       },
       {
         "name": "Зейферты · Seyfert",
@@ -5395,6 +5422,15 @@
         "aboutEn": "Kondraty Yegorovich Reineke shared rented water mills with Schmidt and passed the business to sons Ivan and Kondraty; in 1878 they founded the trading house “Brothers Ivan and Kondraty Reineke” and in 1879/80 built a steam roller mill in Saratov. After the 1889 fire a larger mill complex rose. Saratov was the “milling capital” and the family’s seat.",
         "source": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B0%D1%80%D0%B0%D1%82%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B5_%D0%BC%D1%83%D0%BA%D0%BE%D0%BC%D0%BE%D0%BB%D1%8B_%D0%A0%D0%B5%D0%B9%D0%BD%D0%B5%D0%BA%D0%B5",
         "sourceLabel": "Wikipedia — Саратовские мукомолы Рейнеке"
+      },
+      {
+        "name": "Борисовы-Морозовы · Borisov-Morozov",
+        "originDe": "Pawel Prokofjewitsch Borissow-Morosow; Kaufmann 1. Gilde, Fabrikant.",
+        "originEn": "Pavel Prokofyevich Borisov-Morozov; 1st-guild merchant and manufacturer.",
+        "aboutDe": "Pawel Prokofjewitsch Borissow-Morosow, Kaufmann 1. Gilde, besaß in Saratow Ziegel-, Ölmühlen-, Seifen- und Glyzerinwerke und übernahm in den 1890ern das Eckhaus an Alexandrowskaja/Moskowskaja (heute Gorki 51) von der Kaufmannsfrau Matrjona Sykowa; die Initialen „PB“ am Attika bleiben sichtbar. 1906 musste er an I. S. Lewkowitsch verkaufen. Saratow war Produktions- und Wohnsitz.",
+        "aboutEn": "Pavel Prokofyevich Borisov-Morozov, 1st-guild merchant, owned brick, oil-press, soap and glycerine works in Saratov and in the 1890s took over the corner house on Aleksandrovskaya/Moskovskaya (today Gorky 51) from merchant Matryona Zykova; the attic initials “PB” remain. In 1906 he had to sell to I. Z. Levkovich. Saratov was his production and residence seat.",
+        "source": "https://prosar.ru/page-joy.php?story=3631",
+        "sourceLabel": "Про Саратов — Дом П. П. Борисова-Морозова"
       }
     ],
     "vocab": [
@@ -5414,9 +5450,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "astrakhan": {
     "leadDe": "Für Astrakhan gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -8356,12 +8390,12 @@
       },
       {
         "name": "Кожины · Kozhin",
-        "originDe": "Koschin erscheint unter Lipetsker/Tambower Regionaladelsnamen.",
-        "originEn": "Kozhin appears among Lipetsk/Tambov regional noble names.",
-        "aboutDe": "Die Koschins gehörten zum Landadel im Lipetsker/Tambower Raum. Güter trugen den Status. Lipetsk wurde später Industrie- und Verwaltungszentrum dieses Raums.",
-        "aboutEn": "The Kozhins belonged to landed nobility in the Lipetsk/Tambov area. Estates sustained their standing. Lipetsk later became the industrial and administrative centre of that space.",
-        "source": "https://en.wikipedia.org/wiki/Lipetsk",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Lipetsk"
+        "originDe": "Iossif Iwanowitsch Koschin; Gut Repez ab 1761, Fabriken und Brennereien.",
+        "originEn": "Iosif Ivanovich Kozhin; Repec estate from 1761, factories and distilleries.",
+        "aboutDe": "Iossif Iwanowitsch Koschin, Kapitänleutnant a. D. der Semjonowski-Garde, kaufte 1761 Pokrowskoje (Repez); die Koschin-Linie machte das Gut Ende des 18. Jahrhunderts zum reichsten der Woronescher Gouvernements – mit zwei Branntweinbrennereien, drei Manufakturen, Ziegelei, Mühlen an Repez und Don sowie Stadthäusern in Moskau und Petersburg. Die heutige Lipetsker Oblast bewahrt die Anlage. Lipetsk ist der Verwaltungsbezug.",
+        "aboutEn": "Iosif Ivanovich Kozhin, retired lieutenant of the Semyonovsky Guards, bought Pokrovskoye (Repec) in 1761; the Kozhin line made the estate by the late 18th century the richest in Voronezh Governorate—with two distilleries, three manufactories, a brickworks, mills on the Repec and Don, and townhouses in Moscow and Petersburg. Today’s Lipetsk Oblast preserves the complex. Lipetsk is the administrative link.",
+        "source": "https://liptravel.ru/usadba-kozhinykh/",
+        "sourceLabel": "Liptravel — Усадьба Кожиных (Репец)"
       },
       {
         "name": "Нечаевы · Nechayev",
@@ -9218,6 +9252,15 @@
         "aboutEn": "Stepan Antonovich Kazeev (1818–1885) bought three cloth factories in Penza Governorate in 1861–1874 (Bolshaya Luka, Novaya Zolotaryovka, Novaya Bogolyubovka) and re-equipped them with Belgian spinning machines. The trading house “S. A. Kazeev and Sons” under Nikolai Stepanovich (1849–1908), 1st-guild merchant, united the works. Penza was the “cloth kings’” administrative and market seat.",
         "source": "https://penza-enc.ru/wiki/%D0%9A%D0%B0%D0%B7%D0%B5%D0%B5%D0%B2%D1%8B",
         "sourceLabel": "Пензенская энциклопедия — Казеевы"
+      },
+      {
+        "name": "Золотарёвы · Zolotarev (Penza cloth)",
+        "originDe": "Dmitri Wassiljewitsch Solotarjow; Tuchfabrik Solotarjowka ab 1815.",
+        "originEn": "Dmitry Vasilyevich Zolotarev; Zolotaryovka cloth factory from 1815.",
+        "aboutDe": "Dmitri Wassiljewitsch Solotarjow (geb. 1774) gründete 1815 an der Ardym in Solotarjowka eine Tuchfabrik, die jährlich bis 60.000 Arschin Uniformtuch an die Armee lieferte; 1832 übergab er das Gut an Sergei und Pawel, die die Fabrik nach Alexejewka (heute Solotarjowka) verlegten. Die Solotarjows waren Pensaer Adlige und Fabrikanten. Pensa war Gouvernements- und Marktsitz.",
+        "aboutEn": "Dmitry Vasilyevich Zolotarev (b. 1774) founded in 1815 on the Ardym at Zolotaryovka a cloth factory that shipped up to 60,000 arshins of uniform cloth a year to the army; in 1832 he passed the estate to Sergei and Pavel, who moved the factory to Alexeyevka (today Zolotaryovka). The Zolotarevs were Penza nobles and manufacturers. Penza was the governorate and market seat.",
+        "source": "https://penzanews.ru/region/encyclopedia/9345-2009",
+        "sourceLabel": "ПензаNews — Золотаревы"
       }
     ],
     "vocab": [
@@ -9238,8 +9281,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "kemerovo": {
     "leadDe": "Für Kemerovo gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -10107,12 +10150,12 @@
       },
       {
         "name": "Толстые · Tolstoy",
-        "originDe": "Tolstoi-Linien erscheinen im Kalugaer Adelsraum.",
-        "originEn": "Tolstoy lines appear in the Kaluga noble space.",
-        "aboutDe": "Tolstoi-Linien hielten Güter im Kalugaer Raum; Landrenten trugen Adelsvermögen. Die Gouvernementsstadt Kaluga war administratives Zentrum dieses Güterraums.",
-        "aboutEn": "Tolstoy lines held estates in the Kaluga area; land rents fed noble wealth. Governorate city Kaluga was the administrative centre of that estate space. The name belongs to the region’s documented landed nobility.",
-        "source": "https://en.wikipedia.org/wiki/Tolstoy_family",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Tolstoy_family"
+        "originDe": "Ilja Lwowitsch Tolstoi; Gut Mansurowo 1901–1918.",
+        "originEn": "Ilya Lvovich Tolstoy; Mansurovo estate 1901–1918.",
+        "aboutDe": "Graf Ilja Lwowitsch Tolstoi, Sohn Lew Tolstois, besaß 1901–1918 das klassizistische Gut Mansurowo (Dubrowka) im Kreis Malojaroslawez an der Pessotschnja; Lew Nikolajewitsch selbst weilte dort. Das Ensemble aus dem späten 18. Jahrhundert dokumentiert den Kalugaer Zweig der Familie. Kaluga als Gouvernementsstadt war der Verwaltungsbezug dieses Gutsbesitzes.",
+        "aboutEn": "Count Ilya Lvovich Tolstoy, son of Leo Tolstoy, owned in 1901–1918 the neoclassical Mansurovo estate (Dubrovka) in Maloyaroslavets district on the Pesochnya; Leo Nikolayevich himself stayed there. The late-18th-century ensemble documents the Kaluga branch of the family. Kaluga as governorate city was the administrative link of that estate holding.",
+        "source": "https://visit-kaluga.ru/catalog/entry/mansurovo/",
+        "sourceLabel": "Visit Kaluga — Мансурово"
       },
       {
         "name": "Билибины · Bilibin",
@@ -10131,6 +10174,15 @@
         "aboutEn": "Afanasy Abramovich Goncharov (1702–1784), a Kaluga posad merchant, became in 1735 sole owner of the sailcloth and paper factories on the Sukhodrev founded in 1718 with Timofei Karamyshev—Polotnyany Zavod. The sailcloth reached England; in 1742 he received the rank of collegiate assessor and hereditary nobility. The estate near Kaluga remained the family seat.",
         "source": "https://belinkaluga.ru/knizhnaya-vystavka-polotnyanyj-zavod-pomeste-goncharovyh/",
         "sourceLabel": "Калужская ОНБ — Полотняный Завод / Гончаровы"
+      },
+      {
+        "name": "Щепочкины · Schepochkin",
+        "originDe": "Grigori Iwanowitsch Schtschepotschkin (1707–1781); Polotnjany Sawod.",
+        "originEn": "Grigory Ivanovich Schepochkin (1707–1781); Polotnyany Zavod.",
+        "aboutDe": "Grigori Iwanowitsch Schtschepotschkin (1707–1781), aus dem Steuerpflichtigenstand, war Mitgründer der Segeltuch- und Papierfabriken an der Suchodrew neben Timofei Karamyschew und Afanassi Gontscharow; Sohn Pawel Grigorjewitsch führte die Segeltuchfabrik in Polotnjany Sawod weiter. Der Clan wurde 1788 in die Kalugaer Adelsbücher eingetragen. Kaluga/Polotnjany Sawod war der Produktionsort.",
+        "aboutEn": "Grigory Ivanovich Schepochkin (1707–1781), from the tax-paying estates, co-founded the sailcloth and paper factories on the Sukhodrev with Timofei Karamyshev and Afanasy Goncharov; son Pavel Grigorievich continued the sailcloth factory at Polotnyany Zavod. The clan entered the Kaluga nobility books in 1788. Kaluga/Polotnyany Zavod was the production site.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%A9%D0%B5%D0%BF%D0%BE%D1%87%D0%BA%D0%B8%D0%BD%D1%8B",
+        "sourceLabel": "Wikipedia — Щепочкины"
       }
     ],
     "vocab": [
@@ -10150,9 +10202,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "kostroma": {
     "leadDe": "Für Kostroma gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -11459,12 +11509,12 @@
     "powerful": [
       {
         "name": "Ефремовы · Efremov",
-        "originDe": "Bekannteste Kaufmannsdynastie von Tscheboksary.",
-        "originEn": "Best-known merchant dynasty of Cheboksary.",
-        "aboutDe": "Die Jefremows sind die bekannteste Kaufmannsdynastie von Tscheboksary: aus bäuerlichen Anfängen bauten sie Handel und Immobilien auf, finanzierten Kirchen, Schulen und Gymnasien und hinterließen Stadthäuser wie das Haus N. Jefremow (heute Denkmal). Die Fußgängerstraße trägt ihren Namen. Tscheboksary bleibt klarer Sitz.",
-        "aboutEn": "The Efremovs are Cheboksary’s best-known merchant dynasty: from peasant beginnings they built trade and real estate, funded churches, schools and gymnasiums, and left townhouses such as the House of N. Efremov (now a monument). The pedestrian street bears their name. Cheboksary remains the clear seat.",
-        "source": "https://moygorod.online/people/people_57401.html",
-        "sourceLabel": "https://moygorod.online/people/people_57401.html"
+        "originDe": "Jefrem Jefimow (1795–1862); Handelshaus, Mühlen und Sägewerk.",
+        "originEn": "Yefrem Yefimov (1795–1862); trading house, mills and sawmill.",
+        "aboutDe": "Jefrem Jefimow (1795–1862) aus Schinerposi gründete 1840 die Familienfirma; Söhne Prokopi (1821–1907) und Michail (1823–1894), Kaufleute 1./2. Gilde, besaßen die größten Getreidespeicher Tscheboksarys, Wasser- und Windmühlen und ab 1890 ein Sägewerk; Forstbesitz im Wetluschski-Kreis 56.700 Desjatinen. 1906 entstand das Handelshaus „P. J. Jefremow mit Söhnen“ (Kapital 325.000 Rubel, Umsatz 1909: 500.000). Tscheboksary war klarer Sitz.",
+        "aboutEn": "Yefrem Yefimov (1795–1862) from Shinerposi founded the family firm in 1840; sons Prokopy (1821–1907) and Mikhail (1823–1894), 1st/2nd-guild merchants, owned Cheboksary’s largest grain warehouses, water and wind mills and from 1890 a sawmill; forest holdings in Vetluzhsky district reached 56,700 desyatins. In 1906 the trading house “P. Y. Efremov with Sons” formed (capital 325,000 rubles; 1909 turnover 500,000). Cheboksary was clearly the seat.",
+        "source": "https://xn--d1abicaihnmk6e2d.xn--80aafhebudawu3c5a9cs.xn--p1ai/a/article/2158.html",
+        "sourceLabel": "Энциклопедия Чебоксарского района — Ефремовы"
       },
       {
         "name": "Астраханцевы · Astrakhantsev",
