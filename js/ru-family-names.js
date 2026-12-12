@@ -648,6 +648,15 @@
         "aboutEn": "For several generations the Kalaushins of the stanitsa Batalpashinskaya (today Cherkessk) were saddlers; their saddles and harness won awards at exhibitions from Tiflis to Nizhny Novgorod, and officers of His Imperial Majesty’s Own Convoy bought their saddles. The Convoy historian N. V. Galushkin names the Cossack Kalaushin of Batalpashinskaya stanitsa as famous throughout the Caucasus for the work of his workshop, which supplied saddles to the Convoy’s officers. Fedot Alekseyevich Kalaushin appears in the 1915 List of Purveyors to the Imperial Court; brothers Matvey, Mikhail and Fedot received a bronze medal or honourable mention for leather goods at the 1896 All-Russian Exhibition in Nizhny Novgorod.",
         "source": "https://kalaushin.com/en/istoriya/masterskaya/",
         "sourceLabel": "Kalaushin family history — Workshop (Galushkin; 1915 Purveyors List; exhibition awards)"
+      },
+      {
+        "name": "Тамбиевы · Tambiev",
+        "originDe": "Ruslan Alijewitsch Tambijew (geb. 1963 in Tscherkessk); Generaldirektor der Tscherkessker städtischen Elektnetze; Bürgermeister von Tscherkessk 2011–2020.",
+        "originEn": "Ruslan Aliyevich Tambiev (b. 1963 in Cherkessk); general director of Cherkessk city electric networks; mayor of Cherkessk 2011–2020.",
+        "aboutDe": "Ruslan Alijewitsch Tambijew wurde am 16. Januar 1963 in Tscherkessk geboren, begann 1985 als Energetiker im Werk „Kaskad“ und war 2004–2006 Generaldirektor der OOO „Tscherkesskije gorodskije elektritscheskije seti“. Von Dezember 2011 bis 2020 war er Bürgermeister (Leiter der Stadtverwaltung) von Tscherkessk und wurde für weitere Amtszeiten bestätigt; zuvor leitete er in Tscherkessk Bau- und Agrarunternehmen und war kurz Erster Stellvertreter des Regierungsvorsitzenden der KTschR. 2020 wechselte er als Erster Stellvertreter in die Regierung der Republik.",
+        "aboutEn": "Ruslan Aliyevich Tambiev was born on 16 January 1963 in Cherkessk, began in 1985 as an energy engineer at the “Kaskad” plant, and in 2004–2006 was general director of OOO “Cherkesskiye gorodskiye elektricheskiye seti” (Cherkessk city electric networks). From December 2011 to 2020 he was mayor (head of the city administration) of Cherkessk and was confirmed for further terms; earlier he headed construction and agribusiness firms in Cherkessk and briefly served as first deputy chairman of the KCR government. In 2020 he moved to the republican government as first deputy chairman.",
+        "source": "https://er.ru/person/bcdc895c-d347-460e-8cc6-680eea4a10bf",
+        "sourceLabel": "United Russia — Тамбиев Руслан Алиевич (biography; mayor 2011–2020)"
       }
     ],
     "vocab": [
@@ -667,9 +676,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "nalchik": {
     "leadDe": "Für Nalchik gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -787,6 +794,15 @@
         "aboutDe": "Wassili Jemeljanowitsch Kalmykow, großer Grundbesitzer im Naltschiker Bezirk, betrieb Pferde- und Schafzucht, Mühle und Ölpresse, Ziegel- und Dachziegelwerke sowie Getreidehandel und trieb Pferde zum Verkauf nach Türkei und Iran. Als Bezirksgrundbesitzer war er 1906 zu den Wahlen zur Staatsduma zugelassen, saß 1911–1912 im Rat der Terekschen Landwirtschaftsgesellschaft und stiftete lokal; er steht im Zentrum von Wiktor Kotljarows Buch über Naltschiker Kaufmannsfamilien.",
         "source": "https://kbrria.ru/kultura/v-nalchike-vyshla-kniga-o-dorevolyucionnyh-kupcah-15957",
         "sourceLabel": "KBR RIA — Kotlyarov, Nalchik merchant families"
+      },
+      {
+        "name": "Бердовы · Berdov",
+        "originDe": "Chasrataili Alexandrowitsch Berdow (geb. 1950); 1999–2007 Leiter der Stadtverwaltung (Bürgermeister) von Naltschik.",
+        "originEn": "Khazratali Aleksandrovich Berdov (b. 1950); 1999–2007 head of the city administration (mayor) of Nalchik.",
+        "aboutDe": "Chasrataili Alexandrowitsch Berdow leitete 1999–2007 die Verwaltung der Stadt Naltschik und gehörte damit zu den am längsten amtierenden Bürgmeistern von Hauptstädten im Südlichen Föderationskreis. Zuvor war er 1992–1997 Chef der Verwaltung des Bezirks Baksan und 1997–1999 stellvertretender Regierungsvorsitzender sowie Landwirtschaftsminister der Kabardino-Balkarischen Republik; er begann seine Laufbahn am Naltschiker Halbleiterwerk. Nach dem Ausscheiden aus dem Bürgermeisteramt wurde er Abgeordneter des Parlaments der KBR und ab 2015 Vorsitzender der Öffentlichen Kammer der Republik.",
+        "aboutEn": "Khazratali Aleksandrovich Berdov headed the Nalchik city administration in 1999–2007 and was among the longest-serving mayors of Southern Federal District capitals. Earlier he was head of the Baksan district administration in 1992–1997 and deputy chairman of the government and agriculture minister of Kabardino-Balkaria in 1997–1999; he began his career at the Nalchik semiconductor plant. After leaving the mayor’s office he became a deputy of the KBR parliament and from 2015 chairman of the republic’s Public Chamber.",
+        "source": "https://viperson.ru/articles/mer-nalchika-hazratali-berdov-uhodit-s-gosudarstvennoy-sluzhby",
+        "sourceLabel": "Viperson — Мэр Нальчика Хазратали Бердов (1999–2007); KBR RIA biography"
       }
     ],
     "vocab": [
@@ -807,8 +823,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "vladikavkaz": {
     "leadDe": "Für Vladikavkaz gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -3453,6 +3469,15 @@
         "aboutEn": "Mongush Buyan-Badyrgy (1892–1932) headed the Council of Ministers of the Tannu-Tuva People’s Republic in 1921–22 and 1923–24 and was First Secretary of the TNRP in 1926–27. The republic’s capital was Kyzyl (then Khem-Beldyr/Kyzyl); as head of government he directed the TNR administration from that city.",
         "source": "https://ru.wikipedia.org/wiki/%D0%91%D1%83%D1%8F%D0%BD-%D0%91%D0%B0%D0%B4%D1%8B%D1%80%D0%B3%D1%8B,_%D0%9C%D0%BE%D0%BD%D0%B3%D1%83%D1%88",
         "sourceLabel": "Wikipedia — Mongush Buyan-Badyrgy"
+      },
+      {
+        "name": "Сафьяновы · Safyanov",
+        "originDe": "Georgi Pawlowitsch Safjanow; Kaufmann und Goldgräber in Tuwa; Sohn Innokenti Georgijewitsch Safjanow (1875–1953), Politiker der TNR mit Sitz in Belozarsk/Kysyl.",
+        "originEn": "Georgy Pavlovich Safyanov; merchant and gold miner in Tuva; son Innokenty Georgievich Safyanov (1875–1953), TNR politician based in Belotsarsk/Kyzyl.",
+        "aboutDe": "Georgi Pawlowitsch Safjanow betrieb in Tuwa Handelsfaktoreien, einen mechanisierten Goldabbau in Kara-Chaak und eröffnete 1890 einen Teehandelspfad über Uljasutai nach Turan und Minusinsk; auf seiner Zaïmka Soldam nahe dem Zusammenfluss von Großem und Kleinem Jenissei stand der Holzpfeiler „Zentrum Asiens“, der Vorläufer des heutigen Kysyler Wahrzeichens. Sein Sohn Innokenti Georgijewitsch Safjanow schlug im September 1920 auf dem X. Kongress der russischen Kolonie vor, Belozarsk in Krasny umzubenennen, und arbeitete 1921 am Entwurf der ersten tuwinischen Verfassung mit; er vertrat in Tuwa Sibrewkom und Komintern und wurde 1924 ausgewiesen. 1924 wurde in Kysyl die Tochter seines Bruders Michail, Wera, geboren, als Michail dort sowjetischer Handelsvertreter war.",
+        "aboutEn": "Georgy Pavlovich Safyanov ran trading factories in Tuva, a mechanized gold mine at Kara-Khaak, and in 1890 opened a tea route via Uliastai to Turan and Minusinsk; on his Soldam farmstead near the confluence of the Big and Little Yenisei stood the wooden “Center of Asia” post, the forerunner of today’s Kyzyl landmark. His son Innokenty Georgievich Safyanov proposed in September 1920 at the X Congress of the Russian colony that Belotsarsk be renamed Krasny, and in 1921 helped draft the first Tuvan constitution; he represented Sibrevkom and the Comintern in Tuva and was expelled in 1924. In 1924 Vera, daughter of his brother Mikhail, was born in Kyzyl while Mikhail served there as Soviet trade representative.",
+        "source": "http://www.centerasia.ru/issue/1999/41/4944-rod-safyanovikh-centr-azii-nachalsya-s.html",
+        "sourceLabel": "Center of Asia №41 (1999) — Род Сафьяновых; Innokenty bio via kntuva.ru / Cultural Heritage of Tuva"
       }
     ],
     "vocab": [
@@ -3473,8 +3498,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "chita": {
     "leadDe": "Für Chita gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -6335,6 +6360,15 @@
         "aboutEn": "Valentin Ivanovich Tsvetkov came to Magadan with his parents in 1953, finished Magadan School No. 4, and began work in 1963 at the Magadan woodworking plant; after university he worked at the Magadan mechanical plant, Magadanrybprom and the Magadan wood-processing combine. From 1983 he was at Magadannerud, from 1986 its director and later general director or president of AO “Magadannerud”, which he turned from a loss-making works into a strong multi-branch enterprise. In 1996 and 2000 he was elected governor of Magadan Oblast; posthumously he became the first Kolyma resident named Honorary Citizen of Magadan Oblast, and a memorial plaque was placed on the Magadan house where he lived.",
         "source": "https://mounb.ru/valentin-ivanovich-tsvetkov-2/",
         "sourceLabel": "МОУНБ им. А.С. Пушкина — Валентин Иванович Цветков; Magadannerud career"
+      },
+      {
+        "name": "Печёные · Pecheny",
+        "originDe": "Wladimir Petrowitsch Petschjony (geb. 1949); Bürgermeister von Magadan 2004–2013; danach Gouverneur der Oblast Magadan.",
+        "originEn": "Vladimir Petrovich Pecheny (b. 1949); mayor of Magadan 2004–2013; later governor of Magadan Oblast.",
+        "aboutDe": "Wladimir Petrowitsch Petschjony arbeitete ab den 1980er Jahren in der Magadaner Stadtbildungsverwaltung und wurde 1990 stellvertretender Vorsitzender des Magadaner Stadtispolkoms, später Erster Stellvertreter des Bürgermeisters. Am 10. Oktober 2004 wurde er zum Bürgermeister von Magadan gewählt und 2008 mit 85,9 % der Stimmen wiedergewählt; er blieb bis 2013 im Amt. Anschließend war er 2013–2018 Gouverneur der Oblast Magadan.",
+        "aboutEn": "Vladimir Petrovich Pecheny worked from the 1980s in Magadan’s city education department and in 1990 became deputy chairman of the Magadan city executive committee, later first deputy mayor. On 10 October 2004 he was elected mayor of Magadan and in 2008 was re-elected with 85.9% of the vote; he remained in office until 2013. He then served as governor of Magadan Oblast in 2013–2018.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B5%D1%87%D1%91%D0%BD%D1%8B%D0%B9,_%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80_%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D0%B8%D1%87",
+        "sourceLabel": "Wikipedia — Владимир Петрович Печёный; Magadan mayor 2004–2013"
       }
     ],
     "vocab": [
@@ -6355,8 +6389,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
-    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "yuzhno-sakhalinsk": {
     "leadDe": "Für Yuzhno Sakhalinsk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -8526,6 +8560,15 @@
         "aboutEn": "At the start of the twentieth century the Sheymins were among the most prosperous residents of Samarovo (today Khanty-Mansiysk), where the family had lived as coachmen of the yam service since no later than the end of the seventeenth century. Nikolai Grigoryevich Sheymin (9 March 1833 – 18 March 1887) increased the fortune he inherited: indigenous people living along the Ob and Nazym took bread, other goods and money loans from him and supplied fish, furs and cedar nuts in return; he also traded in wine, with a tavern in the village of Kondinskoye, a drinking house in Atlym, a wine warehouse in Samarovo and shops in Samarovo, Romanovskoye, Belogorskaya and Chembakchina. In his two-storey wooden house on Tserkovnaya Street, valued at 1,500 rubles, he received the governor-general of Western Siberia, N. G. Kaznakov, in 1879; the property left at his death was valued at 38,678 rubles, and he supported the Samarovo village school from his own funds. After him his sons Alexander and Nikolai carried on the family’s fishing and trade.",
         "source": "https://xn----dtbdzdfqbczhet1kob.xn--p1ai/2022/06/27/shejminy/",
         "sourceLabel": "остяко-вогульск.рф — Шеймины (В. Белобородов)"
+      },
+      {
+        "name": "Филипенко · Filipenko",
+        "originDe": "Wassili Alexandrowitsch Filipenko (geb. 1973); Sohn des langjährigen Gouverneurs Alexander Filipenko; 2006–2011 Vorsitzender der Stadtduma, 2011–2016 Stadtoberhaupt von Chanty-Mansijsk.",
+        "originEn": "Vasily Aleksandrovich Filipenko (b. 1973); son of long-time governor Alexander Filipenko; 2006–2011 chairman of the city duma, 2011–2016 head of Khanty-Mansiysk.",
+        "aboutDe": "Wassili Alexandrowitsch Filipenko, Sohn des früheren Gouverneurs des Autonomen Kreises der Chanten und Mansen Alexander Filipenko, war 2006–2011 Vorsitzender der Duma der Stadt Chanty-Mansijsk. Am 31. März 2011 wurde er zum Stadtoberhaupt von Chanty-Mansijsk gewählt und blieb bis September 2016 im Amt; zuvor hatte er im Kreis-Kapitalbau und als Erster Stellvertreter des Bau-Departements von Jugra gearbeitet. Die Familie hielt damit über eine Generation hinweg Schlüsselpositionen in der Kreis- und Stadtpolitik.",
+        "aboutEn": "Vasily Aleksandrovich Filipenko, son of former Khanty-Mansi Autonomous Okrug governor Alexander Filipenko, was chairman of the Khanty-Mansiysk city duma in 2006–2011. On 31 March 2011 he was elected head of Khanty-Mansiysk and remained in office until September 2016; earlier he had worked in okrug capital construction and as first deputy of Yugra’s construction department. The family thus held key posts in okrug and city politics across a generation.",
+        "source": "http://www.speaker.dumahmao.ru/deputies/depeightsoz/?ELEMENT_ID=90923",
+        "sourceLabel": "Duma of Yugra — Филипенко Василий Александрович; Uralinform 31 Mar 2011 on election as city head"
       }
     ],
     "vocab": [
@@ -8546,8 +8589,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "lipetsk": {
     "leadDe": "Für Lipetsk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -9703,6 +9746,15 @@
         "aboutEn": "Boris Davydovich Zubitsky was born on 16 December 1947 in Kemerovo and from 1968 worked at the Kemerovo coke-chemical plant from fitter to production head; in 1991–1995 he was department head and deputy general director, in 1995 he acquired about 10% of the shares, and in 1995–1999 he was general director of AO “Koks”. On the Kemerovo coke plant he and his sons Yevgeny and Andrey built the family’s stake in the Industrial Metallurgical Holding “Koks”; Forbes valued Boris at about US$350 million in 2016; on the 2017 Forbes list Yevgeny stood at about US$500 million and Andrey at about US$350 million. In 1999–2016 he was a State Duma deputy from the Kemerovo region.",
         "source": "https://ru.wikipedia.org/wiki/%D0%97%D1%83%D0%B1%D0%B8%D1%86%D0%BA%D0%B8%D0%B9,_%D0%91%D0%BE%D1%80%D0%B8%D1%81_%D0%94%D0%B0%D0%B2%D1%8B%D0%B4%D0%BE%D0%B2%D0%B8%D1%87",
         "sourceLabel": "Wikipedia — Борис Давыдович Зубицкий; Forbes figures via Vedomosti 18 Sep 2016 and Forbes 2017 list"
+      },
+      {
+        "name": "Михайловы · Mikhailov",
+        "originDe": "Wladimir Wassiljewitsch Michailow (geb. 1942); Vorsitzender des Kemerowoer Stadtispolkoms bzw. Stadtoberhaupt von Kemerowo 1986–2012.",
+        "originEn": "Vladimir Vasilyevich Mikhailov (b. 1942); chairman of the Kemerovo city executive committee / head of the city of Kemerovo 1986–2012.",
+        "aboutDe": "Wladimir Wassiljewitsch Michailow leitete Kemerowo vom 29. April 1986 bis zum 31. Juli 2012 – mehr als 26 Jahre als Vorsitzender des Stadtispolkoms, Verwaltungschef und später gewähltes Stadtoberhaupt. Zuvor führte er den Trust „Kemerowopromstroi“ und war stellvertretender Leiter von Glawkusbassstroi; unter seiner langen Amtszeit blieb er der bestimmende Bau- und Stadtpolitiker der Gebietshauptstadt und wurde Ehrenbürger von Kemerowo und der Oblast. Bei der Bürgermeisterwahl 2008 erhielt er über 85 % der Stimmen.",
+        "aboutEn": "Vladimir Vasilyevich Mikhailov led Kemerovo from 29 April 1986 to 31 July 2012 — more than 26 years as chairman of the city executive committee, head of administration and later elected city head. Earlier he ran the “Kemerovopromstroy” trust and was deputy head of Glavkuzbassstroy; through that long tenure he was the defining construction and city politician of the oblast capital and became an honorary citizen of Kemerovo and of the oblast. In the 2008 mayoral election he received more than 85% of the vote.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B8%D1%85%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2,_%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80_%D0%92%D0%B0%D1%81%D0%B8%D0%BB%D1%8C%D0%B5%D0%B2%D0%B8%D1%87_(%D0%BF%D0%BE%D0%BB%D0%B8%D1%82%D0%B8%D0%BA)",
+        "sourceLabel": "Wikipedia — Владимир Васильевич Михайлов (политик); Kemerovo head 1986–2012"
       }
     ],
         "vocab": [
@@ -9723,8 +9775,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "oryol": {
     "leadDe": "Für Oryol gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -10179,7 +10231,17 @@
         }
       ]
     },
-    "powerful": [],
+    "powerful": [
+      {
+        "name": "Торосовы · Torosov",
+        "originDe": "Wladislaw Michailowitsch Torossow (1937–2018); geboren in Abakan; Vorsitzender des Abakaner Stadtispolkoms und Erster Sekretär des Stadtparteikomitees 1977–1986.",
+        "originEn": "Vladislav Mikhailovich Torosov (1937–2018); born in Abakan; chairman of the Abakan city executive committee and first secretary of the city party committee 1977–1986.",
+        "aboutDe": "Wladislaw Michailowitsch Torossow wurde am 3. März 1937 in Abakan geboren und leitete die Stadt 1977–1986 als Vorsitzender des Stadtispolkoms und Erster Sekretär des Abakaner Stadtparteikomitees. Unter seiner Führung gingen die wichtigsten städtischen Umspannwerke, das Stadion „Sajany“, das Kino „Oktjabr“, die einzige Fußgängerunterführung, das Trolleybusnetz und die neue Flughafenabfertigung in Betrieb; Abakan zählte in diesen Jahren zu den Städten mit den höchsten Entwicklungstempi in der UdSSR. Später war er 1991–1992 Vorsitzender des Exekutivkomitees der Chakassischen SSR und 1992–1997 Erster Stellvertreter des Ministerratsvorsitzenden der Republik Chakassien; er starb 2018 in Abakan.",
+        "aboutEn": "Vladislav Mikhailovich Torosov was born on 3 March 1937 in Abakan and led the city in 1977–1986 as chairman of the city executive committee and first secretary of the Abakan city party committee. Under his leadership the main city substations, the “Sayany” stadium, the “Oktyabr” cinema, the city’s only underpass, the trolleybus network and a new airport terminal went into service; in those years Abakan ranked among the cities with the highest development rates in the USSR. He later chaired the executive committee of the Khakas SSR in 1991–1992 and was first deputy chairman of the Council of Ministers of the Republic of Khakassia in 1992–1997; he died in Abakan in 2018.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%A2%D0%BE%D1%80%D0%BE%D1%81%D0%BE%D0%B2,_%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D1%81%D0%BB%D0%B0%D0%B2_%D0%9C%D0%B8%D1%85%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%D0%B8%D1%87",
+        "sourceLabel": "Wikipedia — Владислав Михайлович Торосов; Abakan infrastructure detail from same article"
+      }
+    ],
     "vocab": [
       {
         "de": "der Familienname",
@@ -10198,8 +10260,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Für diese Stadt sind hier keine besonders gut belegten, namentlich genannten mächtigen oder vermögenden Familien hinterlegt; die Plätze bleiben leer, statt sie mit ungeprüften Namen aufzufüllen.",
-    "powerfulNoteEn": "No especially well-documented, named powerful or wealthy families are stored here for this city; slots stay empty rather than padding with unverified names."
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "saransk": {
     "leadDe": "Für Saransk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
