@@ -8016,7 +8016,7 @@
         "name": "Агафуровы · Agafurov",
         "originDe": "Kamaletdin und Sainetdin Agafurow; Handelshaus 1884, Laden Uspenskaja/Wainera 16.",
         "originEn": "Kamaletdin and Zainetdin Agafurov; trading house 1884, store Uspenskaya/Vainera 16.",
-        "aboutDe": "Chisametdin Agafurow, Unteroffizier a. D., wurde in den 1870ern Kaufmann 2. Gilde; 1884 gründeten die Söhne Kamaletdin und Sainetdin das Handelshaus «Bratja Agafurowy» für Gold-/Silberwaren, Galanterie und Kolonialwaren. Ihr großer Laden und die Kontor lagen im Haus Uspenskaja (heute Wainera 16) in Jekaterinburg. Die Stadt war klarer Handelssitz.",
+        "aboutDe": "Chisametdin Agafurow, Unteroffizier a. D., wurde in den 1870ern Kaufmann 2. Gilde; 1884 gründeten die Söhne Kamaletdin und Sainetdin das Handelshaus «Bratja Agafurowy» für Gold-/Silberwaren, Galanterie und Kolonialwaren. Ihr großer Laden und das Kontor lagen im Haus Uspenskaja (heute Wainera 16) in Jekaterinburg. Die Stadt war klarer Handelssitz.",
         "aboutEn": "Khisametdin Agafurov, a retired NCO, became a 2nd-guild merchant in the 1870s; in 1884 sons Kamaletdin and Zainetdin founded the trading house “Brothers Agafurov” for gold/silver, haberdashery and colonial goods. Their large shop and office occupied the house on Uspenskaya (today Vainera 16) in Yekaterinburg. The city was clearly the trading seat.",
         "source": "https://domna.pro/history",
         "sourceLabel": "Домна — историческая справка, Вайнера 16 / Братья Агафуровы"
@@ -8831,7 +8831,7 @@
         "name": "Аитовы · Aitov",
         "originDe": "Suleiman Muchametzyanowitsch Aitow; Pelz-/Rohstoffhandel, Seifenwerk, Duma.",
         "originEn": "Suleyman Mukhammetzyanovich Aitov; fur/raw-trade, soap works, city duma.",
-        "aboutDe": "Suleiman Muchametzyanowitsch Aitow (1862–1922), Kaufmann 1. Gilde in Kasan, erzielte über 1 Mio. Rubel Jahresumsatz mit Pelz-, Leder- und Rohstoffhandel; 1901 übernahm er mit Ch. W. Gisatullin die Seifen- und Glyzerinfabrik Arslanow. Ab den 1890ern war er Glasny der Stadtduma; 1898 stiftete er die 2. Freitagsmoschee in der Admiralteiskaja Sloboda, seine Frau Faticha die tatarische Mädchengymnasium. Kasan war klarer Sitz.",
+        "aboutDe": "Suleiman Muchametzyanowitsch Aitow (1862–1922), Kaufmann 1. Gilde in Kasan, erzielte über 1 Mio. Rubel Jahresumsatz mit Pelz-, Leder- und Rohstoffhandel; 1901 übernahm er mit Ch. W. Gisatullin die Seifen- und Glyzerinfabrik Arslanow. Ab den 1890ern saß er als Glasny in der Stadtduma; 1898 stiftete er die 2. Freitagsmoschee in der Admiralteiskaja Sloboda, seine Frau Faticha das tatarische Mädchengymnasium. Kasan war klarer Sitz.",
         "aboutEn": "Suleyman Mukhammetzyanovich Aitov (1862–1922), a Kazan 1st-guild merchant, took in over 1 million rubles a year from fur, leather and raw-goods trade; in 1901 with Kh. V. Gizzatullin he acquired the Arslanov soap and glycerine works. From the 1890s he sat on the city duma; in 1898 he funded the 2nd congregational mosque in Admiralteyskaya Sloboda, and his wife Fatikha the Tatar girls’ gymnasium. Kazan was clearly the seat.",
         "source": "https://ru.wikipedia.org/wiki/%D0%90%D0%B8%D1%82%D0%BE%D0%B2,_%D0%A1%D1%83%D0%BB%D0%B5%D0%B9%D0%BC%D0%B0%D0%BD_%D0%9C%D1%83%D1%85%D0%B0%D0%BC%D0%B5%D1%82%D0%B7%D1%8F%D0%BD%D0%BE%D0%B2%D0%B8%D1%87",
         "sourceLabel": "Wikipedia — Аитов, Сулейман Мухаметзянович"
