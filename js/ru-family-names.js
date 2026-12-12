@@ -266,6 +266,15 @@
         "aboutEn": "Foma Semyonovich Menshikov built the First Menshikov Chambers on Romanova Gorka in Pskov from the 1670s and added the Second Chambers for son Samuil; by 1695 the yard belonged to Samuil. The stone merchant chambers rank among Pskov’s most important seventeenth-century civil buildings.",
         "source": "https://www.museumpskov.ru/locations?slug=vtorye_palaty_menshikovyh_dom_yakovleva",
         "sourceLabel": "Pskov Museum — Вторые палаты Меншиковых"
+      },
+      {
+        "name": "Русиновы · Rusinov",
+        "originDe": "Michail Rusinow; reichste Pskower Kaufleute, Zoll- und Stadthaupt.",
+        "originEn": "Mikhail Rusinov; among Pskov’s richest merchants; customs and city head.",
+        "aboutEn": "The Rusinovs ranked among Pskov’s richest merchants from the early seventeenth century: Mikhail Rusinov was kabak head in 1631, Narva fishing-tax farmer in 1648, and a Pskov deputy who signed the 1649 Sobornoe Ulozhenie. Sons Afanasy and Timofey held dozens of shops in the city’s trading rows and in 1670–1671 exported flax, hemp, hides and furs worth 4,755 rubles; Afanasy became Pskov’s first burgomaster in 1700.",
+        "aboutDe": "Die Rusinows zählten seit dem frühen 17. Jahrhundert zu den reichsten Pskower Kaufleuten: Michail Rusinow war 1631 Kabak-Haupt, 1648 Pächter der Narva-Fischereiabgaben und Pskower Abgeordneter, der das Sobornoe Uloschenie 1649 unterzeichnete. Die Söhne Afanassi und Timofei besaßen Dutzende Läden in den Handelsreihen und führten 1670–1671 Flachs, Hanf, Häute und Pelze für 4755 Rubel aus; Afanassi wurde 1700 erster Bürgermeister Pskows.",
+        "source": "https://cyberleninka.ru/article/n/kuptsy-rusinovy-i-trubinskie",
+        "sourceLabel": "CyberLeninka — Makeenko, Rusinov and Trubinsky merchants"
       }
     ],
     "vocab": [
@@ -286,8 +295,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "krasnodar": {
     "leadDe": "Für Krasnodar gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -411,7 +420,7 @@
         "originDe": "Brüder Tarasow; Haus Krasnaja 79; Towarischtschestwo manufaktur.",
         "originEn": "Tarasov brothers; house Krasnaya 79; Partnership of Manufactories.",
         "aboutDe": "Aslan Torosjan eröffnete 1839 in Armavir eine Lädenwirtschaft; die Familie baute das «Towarischtschestwo manufaktur bratjew Tarasowych» zu einem der größten Handels- und Industrieverbünde am Nordkaukasus aus. Das Wohn- und Kontorhaus der Brüder Tarasow an der Krasnaja 79 (Ende 19. Jh. ) beherbergte u. a. eine Filiale der Wolga-Kama-Bank; ab 1903 saß die Firmenleitung in Moskau.",
-        "aboutEn": "Aslan Torosyan opened a shop in Armavir in 1839; the family built the “Partnership of Manufactories of the Tarasov Brothers” into one of the North Caucasus’s largest trade-and-industry combines. The Tarasov brothers’ house-and-office at Krasnaya 79 (late 19th c. ) held shops, offices and a Volga-Kama Bank branch; from 1903 the firm’s board sat in Moscow.",
+        "aboutEn": "Aslan Torosyan opened a shop in Armavir in 1839; the family built the “Partnership of Manufactories of the Tarasov Brothers” into one of the North Caucasus’s largest trade-and-industry combines. The Tarasov brothers’ house-and-office at Krasnaya 79 (late 19th century) held shops, offices and a Volga-Kama Bank branch; from 1903 the firm’s board sat in Moscow.",
         "source": "https://oldkrasnodar.ru/blog/krasnaya79/",
         "sourceLabel": "Old Krasnodar — Krasnaya 79 (Tarasov house)"
       },
@@ -1840,12 +1849,12 @@
     "powerful": [
       {
         "name": "von Hippel",
-        "originDe": "Von Hippel war eine Königsberger Beamten-/Gelehrtenfamilie.",
-        "originEn": "Von Hippel was a Königsberg official/scholarly family.",
-        "aboutDe": "Theodor Gottlieb von Hippel war Königsberger Beamter, Bürgermeister und Schriftsteller der Aufklärung und Freund Kants. Die Hippels verbanden Stadtverwaltung mit literarischem Prestige in der Provinzhauptstadt.",
-        "aboutEn": "Theodor Gottlieb von Hippel was a Königsberg official, mayor and Enlightenment writer and a friend of Kant. The Hippels linked city administration to literary prestige in the provincial capital.",
-        "source": "https://en.wikipedia.org/wiki/Theodor_Gottlieb_von_Hippel",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Theodor_Gottlieb_von_Hippel_the_Elder"
+        "originDe": "Theodor Gottlieb von Hippel; Oberbürgermeister und Kriegsrat in Königsberg.",
+        "originEn": "Theodor Gottlieb von Hippel; chief burgomaster and war councillor in Königsberg.",
+        "aboutDe": "Theodor Gottlieb von Hippel (1741–1796) stieg in Königsberg über das Recht 1780 zum Oberbürgermeister und 1786 zum geheimen Kriegsrat und Stadtpräsidenten auf. Er leitete jahrelang die städtische Verwaltung der Provinzhauptstadt und hinterließ bei seinem Tod in Königsberg ein beträchtliches Vermögen.",
+        "aboutEn": "Theodor Gottlieb von Hippel (1741–1796) rose through law in Königsberg to chief burgomaster in 1780 and, in 1786, privy councillor of war and president of the town. He directed the provincial capital’s civic administration for years and left a considerable fortune at his death in Königsberg.",
+        "source": "https://en.wikipedia.org/wiki/Theodor_Gottlieb_von_Hippel_the_Elder",
+        "sourceLabel": "Wikipedia — Theodor Gottlieb von Hippel the Elder"
       },
       {
         "name": "Saturgus",
@@ -3510,17 +3519,7 @@
         }
       ]
     },
-    "powerful": [
-      {
-        "name": "Диманштейны · Dimanshteyn",
-        "originDe": "Schimon Markowitsch Dimanschtejn (1886–1937); OZET-Vorsitz, JAR Birobidschan.",
-        "originEn": "Shimon Markovich Dimanshteyn (1886–1937); OZET chair, JAR Birobidzhan.",
-        "aboutDe": "Schimon (Semjon) Markowitsch Dimanschtejn (1886–1937), Bolschewik seit 1904 und später Direktor des Instituts für Nationalitäten beim ZIK der UdSSR, war Vorsitzender des OZET und schuf auf Anordnung des ZK der WKP(b) die Jüdische Nationale Region in Birobidschan. Er wurde 1937 repressiert.",
-        "aboutEn": "Shimon (Semyon) Markovich Dimanshteyn (1886–1937), a Bolshevik from 1904 and later director of the Institute of Nationalities under the USSR Central Executive Committee, chaired OZET and, on orders of the VKP(b) Central Committee, created the Jewish National Region in Birobidzhan. He was repressed in 1937.",
-        "source": "https://ozet.ort.spb.ru/rus/index.php?id=535",
-        "sourceLabel": "OZET — Диманштейн Шимон Маркович"
-      }
-    ],
+    "powerful": [],
     "vocab": [
       {
         "de": "der Familienname",
@@ -3539,8 +3538,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Für diese Stadt sind hier keine besonders gut belegten, namentlich genannten mächtigen oder vermögenden Familien hinterlegt; die Plätze bleiben leer, statt sie mit ungeprüften Namen aufzufüllen.",
+    "powerfulNoteEn": "No especially well-documented, named powerful or wealthy families are stored here for this city; slots stay empty rather than padding with unverified names."
   },
   "khabarovsk": {
     "leadDe": "Für Khabarovsk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -4012,7 +4011,7 @@
         "originDe": "Tjumener Kaufmannsfamilie; Kolmakow-Häuser.",
         "originEn": "Tyumen merchant family; Kolmakov houses.",
         "aboutDe": "Die Kolmakows hinterließen in Tjumen dokumentierte Kaufmannsbauten: das Haus mit Läden der Kolmakow-Villa an der Republikstraße 44 (Backstein-Eklektizismus, Ende 19. Jh. ) und die Villa A. W. Kolmakow (1894) an der 25-Oktjabrja-Straße 25.",
-        "aboutEn": "The Kolmakovs left documented merchant buildings in Tyumen: the house-with-shops of the Kolmakov estate at Respubliki 44 (brick eclecticism, late 19th c. ) and A. V. Kolmakov’s 1894 estate at 25 Oktyabrya 25.",
+        "aboutEn": "The Kolmakovs left documented merchant buildings in Tyumen: the house-with-shops of the Kolmakov estate at Respubliki 44 (brick eclecticism, late 19th century) and A. V. Kolmakov’s 1894 estate at 25 Oktyabrya 25.",
         "source": "https://gorod-t.info/space/arkhitekturnoe-nasledie/746/",
         "sourceLabel": "ГородТ — усадьба купцов Колмаковых"
       }
@@ -5892,7 +5891,17 @@
         }
       ]
     },
-    "powerful": [],
+    "powerful": [
+      {
+        "name": "Эндо · Endo",
+        "originDe": "Endo Yonesichi; Unternehmer und Handelskammer-Präsident in Toyohara.",
+        "originEn": "Endo Yonesichi; entrepreneur and chamber-of-commerce president in Toyohara.",
+        "aboutEn": "Endo Yonesichi settled in Karafuto after the Russo-Japanese War and built businesses in construction, timber and brick-making in Toyohara (today Yuzhno-Sakhalinsk), later chairing the Toyohara chamber of commerce. He funded promising students and left buildings that still serve the city; local historians restored a memorial to him on Detskaya Street, and Japanese consul accounts credit him among the pioneers who shaped the colonial capital’s fabric.",
+        "aboutDe": "Endo Yonesichi ließ sich nach dem Russisch-Japanischen Krieg in Karafuto nieder und baute in Toyohara (heute Juschno-Sachalinsk) Unternehmen in Bau, Holz und Ziegelproduktion auf; später war er Präsident der Handelskammer Toyohara. Er finanzierte begabte Schüler und hinterließ Bauten, die der Stadt noch dienen; Heimatforscher stellten ihm an der Detskaja eine Gedenktafel wieder her, und japanische Konsularberichte nennen ihn unter den Pionieren der Kolonialhauptstadt.",
+        "source": "https://sakhalinmedia.ru/news/714053/",
+        "sourceLabel": "SakhalinMedia — Endo Yonesichi memorial restored"
+      }
+    ],
     "vocab": [
       {
         "de": "der Familienname",
@@ -5911,8 +5920,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Für diese Stadt sind hier keine besonders gut belegten, namentlich genannten mächtigen oder vermögenden Familien hinterlegt; die Plätze bleiben leer, statt sie mit ungeprüften Namen aufzufüllen.",
-    "powerfulNoteEn": "No especially well-documented, named powerful or wealthy families are stored here for this city; slots stay empty rather than padding with unverified names."
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "sevastopol": {
     "leadDe": "Für Sevastopol gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -6462,17 +6471,7 @@
         }
       ]
     },
-    "powerful": [
-      {
-        "name": "Выучейские · Vyucheysky",
-        "originDe": "Iwan Pawlowitsch Wyutscheiski; Vorsitzender des Nenezischen Okrispolkoms 1934–1936.",
-        "originEn": "Ivan Pavlovich Vyucheysky; chair of the Nenets okrug executive committee 1934–1936.",
-        "aboutDe": "Iwan Pawlowitsch Wyutscheiski (1901–1936), erster nenzischer Lehrer, war 1929 stellvertretender und 1934–1936 Vorsitzender des Okrispolkoms des Nenezischen Nationalkreises mit Sitz in Narjan-Mar. Er gründete 1932 den ersten nenzischen Rentierkolchos; ein Kolchos und der Ort Wyutscheiski tragen seinen Namen.",
-        "aboutEn": "Ivan Pavlovich Vyucheysky (1901–1936), the first Nenets schoolteacher, was deputy chair from 1929 and chair 1934–1936 of the Nenets National Okrug executive committee based in Naryan-Mar. He founded the first Nenets reindeer kolkhoz in 1932; a kolkhoz and the settlement Vyucheysky bear his name.",
-        "source": "https://ru.wikipedia.org/wiki/%D0%92%D1%8B%D1%83%D1%87%D0%B5%D0%B9%D1%81%D0%BA%D0%B8%D0%B9,_%D0%98%D0%B2%D0%B0%D0%BD_%D0%9F%D0%B0%D0%B2%D0%BB%D0%BE%D0%B2%D0%B8%D1%87",
-        "sourceLabel": "Wikipedia — I. P. Vyucheysky"
-      }
-    ],
+    "powerful": [],
     "vocab": [
       {
         "de": "der Familienname",
@@ -6491,8 +6490,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Für diese Stadt sind hier keine besonders gut belegten, namentlich genannten mächtigen oder vermögenden Familien hinterlegt; die Plätze bleiben leer, statt sie mit ungeprüften Namen aufzufüllen.",
+    "powerfulNoteEn": "No especially well-documented, named powerful or wealthy families are stored here for this city; slots stay empty rather than padding with unverified names."
   },
   "yakutsk": {
     "leadDe": "Für Yakutsk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -6933,15 +6932,6 @@
         "sourceLabel": "GAAO — Торговый дом Сурков и Шергольд"
       },
       {
-        "name": "Шубные · Shubny",
-        "originDe": "Archangelsker Kaufmannsfamilie; Kerzenhandel und Stadtarchive.",
-        "originEn": "Arkhangelsk merchant family; candle trade and city archives.",
-        "aboutDe": "Wassili Schubny erscheint in Archiven als Archangelsker Kaufmann mit Kerzenladen am Dreifaltigkeits-Kathedralenbezirk; Iwan Schubny wurde mit altgläubigen Büchern in der Stadt in Verbindung gebracht, Ossip Schubny für kirchliche Verdienste ausgezeichnet. Die Schubnys gehören zu den namentlich belegten Stadt-Kaufleuten.",
-        "aboutEn": "Vasily Shubny appears in archives as an Arkhangelsk merchant with a candle shop at the Trinity cathedral parish; Ivan Shubny is tied to Old Believer book trade in the city, and Osip Shubny was decorated for church service. The Shubnys are named city merchants in the record.",
-        "source": "https://archives.dvinaland.ru/archive1/unit/10000057866",
-        "sourceLabel": "GAAO — Шубный свечная лавка"
-      },
-      {
         "name": "Кривоноговы · Krivonogov",
         "originDe": "Archangelsker Kaufmannsfamilie; Haus am Troizki-Prospekt.",
         "originEn": "Arkhangelsk merchant family; house on Troitsky Prospect.",
@@ -6958,6 +6948,15 @@
         "aboutEn": "Albert Julius Surkov (1848–1917), from Kovno Governorate, took Russian citizenship and joined Arkhangelsk’s merchant estate in 1875; in 1876 he built distillery and brewery works, from 1879 the famous Surkov brewery. With brother-in-law Yegor Shergold he ran “Surkov and Shergold” in timber and trade. The plant still marks the city.",
         "source": "https://openarh.ru/istorija/albert-surkov-skromnyj-genij-arhangelskogo-predprinimatelstva",
         "sourceLabel": "PLUS / openarh — Albert Surkov"
+      },
+      {
+        "name": "Дес Фонтейнес · Des Fontaines",
+        "originDe": "Abram Iwanowitsch des Fontaines; Kaufmann 1. Gilde, Stadthaupt, Zuckerfabrik.",
+        "originEn": "Abram Ivanovich des Fontaines; 1st-guild merchant, city head, sugar plant.",
+        "aboutEn": "Abram Ivanovich des Fontaines (1802–1873), Arkhangelsk 1st-guild merchant and hereditary honorary citizen, built the partnership “Gribanov, Fontaines & Co.” with turnover of 700,000–1,000,000 rubles and owned two wooden houses and a stone sugar refinery in the city. He directed the city commercial bank and the State Bank office, served as city head in 1853–1859, and as Oldenburg consul met Alexander II in Arkhangelsk in 1858.",
+        "aboutDe": "Abram Iwanowitsch des Fontaines (1802–1873), Archangelsker Kaufmann 1. Gilde und Erb-Ehrenbürger, führte das Handelshaus «Gribanow, Fontaines & Co.» mit einem Umsatz von 700.000–1.000.000 Rubel und besaß zwei Holzhäuser sowie eine steinerne Zuckerraffinerie in der Stadt. Er leitete die städtische Kommerzbank und die Staatsbankfiliale, war 1853–1859 Stadthaupt und als oldenburgischer Konsul empfing er 1858 Alexander II. in Archangelsk.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%94%D0%B5%D1%81_%D0%A4%D0%BE%D0%BD%D1%82%D0%B5%D0%B9%D0%BD%D0%B5%D1%81,_%D0%90%D0%B1%D1%80%D0%B0%D0%BC_%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%87",
+        "sourceLabel": "Wikipedia — Abram des Fontaines"
       }
     ],
     "vocab": [
@@ -8626,15 +8625,6 @@
     },
     "powerful": [
       {
-        "name": "Языковы · Yazykov",
-        "originDe": "Die Jasykows waren eine Adels-/Literatenfamilie mit Simbirsk/Uljanowsk-Bezug.",
-        "originEn": "The Yazykovs were a noble/literary family with Simbirsk/Ulyanovsk ties.",
-        "aboutDe": "Das klassizistische Stadthaus der Adelsfamilie Jasykow an der Spasskaja 22 in Simbirsk (Uljanowsk) stammt von der Wende vom 18. zum 19. Jahrhundert und ist ein föderales Denkmal. Der Dichter Nikolai Michailowitsch Jasykow (1803–1846) gehörte zu diesem Haus; im September 1833 suchte Puschkin ihn dort auf. Heute beherbergt es das Literarische Museum «Haus der Jasykows».",
-        "aboutEn": "The classical town mansion of the Yazykov nobles at Spasskaya 22 in Simbirsk (Ulyanovsk) dates from the turn of the eighteenth–nineteenth century and is a federal monument. Poet Nikolai Mikhailovich Yazykov (1803–1846) belonged to that house; in September 1833 Pushkin called there hoping to see him. Today it holds the Literary Museum “Yazykov House”.",
-        "source": "https://ru.wikipedia.org/wiki/%D0%94%D0%BE%D0%BC_%D0%AF%D0%B7%D1%8B%D0%BA%D0%BE%D0%B2%D1%8B%D1%85",
-        "sourceLabel": "Wikipedia — Yazykov House"
-      },
-      {
         "name": "Акчурины · Akchurin",
         "originDe": "Kuramscha Abdullowitsch Aktschurin; Steinhaus und Moschee an der Losewaja in Simbirsk.",
         "originEn": "Kuramsha Abdullovich Akchurin; stone house and mosque on Losevaya in Simbirsk.",
@@ -8642,6 +8632,15 @@
         "aboutDe": "Die Aktschurins stiegen vom Wollhandel zu einem der führenden tatarischen Tuchhäuser Russlands auf: Kuramscha Abdullowitsch (1796–1868) kaufte 1862 die Gurjewkaer Tuchfabrik und lebte an der Losewaja (heute Federazii) in Simbirsk, wo er ein Steinhaus mit Flügel und Speicher am Basar ausbaute. Er stiftete dort die erste Moschee Simbirsks (ab 1905 Sobornaja); Ende des 19. Jahrhunderts betrieb der Clan Tuchfabriken in Gurjewka, Starotimoschkino und weiteren Orten und zählte zu den größten Tuchfabrikanten des Reichs.",
         "source": "https://uldelo.ru/2019/10/15/mogushchestvennye-b-akchuriny-b",
         "sourceLabel": "Delovoe Obozrenie — Powerful Akchurins (Simbirsk)"
+      },
+      {
+        "name": "Сачковы · Sachkov",
+        "originDe": "Alexander Satschkow; Kaufmann 1. Gilde, Stadtvilla an der Lwa Tolstogo.",
+        "originEn": "Alexander Sachkov; 1st-guild merchant, town mansion on Lva Tolstogo.",
+        "aboutEn": "Alexander Sachkov, Simbirsk 1st-guild merchant, honorary magistrate and orphanage trustee, bought the large Pokrovskaya/Annensky estate in 1908 and had architect August Shode rebuild it in brick with garage, stables and an ice cellar. The Sachkov House at today’s Lva Tolstogo 73 remains a regional heritage mansion and marks one of the city’s major merchant residences of the late imperial years.",
+        "aboutDe": "Alexander Satschkow, Simbirsker Kaufmann 1. Gilde, Ehrenfriedensrichter und Waisenhaus-Kurator, kaufte 1908 die große Pokrowskaja/Annenski-Usadba und ließ sie von August Schode in Backstein mit Garage, Stallungen und Eiskeller ausbauen. Das Satschkow-Haus an der heutigen Lwa-Tolstogo 73 ist ein regionales Kulturdenkmal und eine der großen Kaufmannsvillen der späten Zarenzeit in der Stadt.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%94%D0%BE%D0%BC_%D0%90._%D0%90._%D0%A1%D0%B0%D1%87%D0%BA%D0%BE%D0%B2%D0%B0",
+        "sourceLabel": "Wikipedia — Sachkov House (Ulyanovsk)"
       }
     ],
     "vocab": [
@@ -12016,13 +12015,13 @@
     },
     "powerful": [
       {
-        "name": "Лебедевы · Lebedev",
-        "originDe": "Wjatkaer Kaufmann; Villa I. I. Lebedew.",
-        "originEn": "Vyatka merchant; I. I. Lebedev estate.",
-        "aboutDe": "Iwan Iwanowitsch Lebedew (um 1855–1923) kaufte 1895 die Villa in der Derendjajewa 61/61a in Wjatka (Kirov), war Kirchenältester der Spasski-Kathedrale und persönlicher Ehrenbürger. Die Holzornamente der Villa sind dokumentiert.",
-        "aboutEn": "Ivan Ivanovich Lebedev (c. 1855–1923) bought the estate at Derendyayeva 61/61a in Vyatka (Kirov) in 1895, served as churchwarden of the Spassky cathedral and personal honorary citizen. The wooden ornament of the house is documented.",
-        "source": "https://terem-vyatka.ru/doma-usadby-i-i-lebedeva-derendyaeva-61-i-61-a-1820-e-gg/",
-        "sourceLabel": "terem-vyatka — усадьба Лебедева"
+        "name": "Булычёвы · Bulychyov",
+        "originDe": "Tichon Filippowitsch Bulytschow; Kaufmann 1. Gilde, Dampfschiffe, Fabrik in Wjatka.",
+        "originEn": "Tikhon Filippovich Bulychyov; 1st-guild merchant, steamships, Vyatka factory.",
+        "aboutEn": "Tikhon Filippovich Bulychyov (1847–1926), Vyatka 1st-guild merchant and hereditary honorary citizen, built a river fleet of seven steamers and as managing director of the Vyatka–Volga Steamship Company (charter 1901) ran a firm with about three million rubles capital. In Vyatka he owned a linen-spinning and weaving mill that shipped yarn and cloth to Moscow, traded grain and kerosene, and lived in the Charushin Gothic mansion on Lenin Street; he also opened the city’s first telephone in his office.",
+        "aboutDe": "Tichon Filippowitsch Bulytschow (1847–1926), Wjatkaer Kaufmann 1. Gilde und Erb-Ehrenbürger, baute eine Flotte von sieben Dampfern auf und führte als Direktionsgeschäftsführer der Wjatka-Wolga-Dampfschiffahrt (Statut 1901) eine Firma mit etwa drei Millionen Rubel Kapital. In Wjatka besaß er eine Flachs-Spinnerei und Weberei mit Lieferungen nach Moskau, handelte mit Getreide und Petroleum und wohnte im gotischen Charuschin-Palais an der Leninstraße; in seiner Kontor erschien das erste Telefon der Stadt.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%91%D1%83%D0%BB%D1%8B%D1%87%D1%91%D0%B2,_%D0%A2%D0%B8%D1%85%D0%BE%D0%BD_%D0%A4%D0%B8%D0%BB%D0%B8%D0%BF%D0%BF%D0%BE%D0%B2%D0%B8%D1%87",
+        "sourceLabel": "Wikipedia — Tikhon Bulychyov"
       }
     ],
     "vocab": [
@@ -12303,15 +12302,6 @@
     },
     "powerful": [
       {
-        "name": "Жеребцовы · Zherebtsov",
-        "originDe": "Pjotr Wassiljewitsch Scherebzow (1847–1896); Stadthaupt von Ust-Sysolsk 1885–1889.",
-        "originEn": "Pyotr Vasilyevich Zherebtsov (1847–1896); town head of Ust-Sysolsk 1885–1889.",
-        "aboutDe": "Pjotr Wassiljewitsch Scherebzow (25.6.1847–11.9.1896) wurde in Ust-Sysolsk geboren und starb dort. 1885–1889 war er Stadthaupt der Siedlung, die später zur Komi-Hauptstadt Syktywkar wurde.",
-        "aboutEn": "Pyotr Vasilyevich Zherebtsov (25 June 1847–11 September 1896) was born and died in Ust-Sysolsk. In 1885–1889 he was town head of the settlement that later became the Komi capital Syktyvkar.",
-        "source": "https://xn--80adxb5abi4ec.xn--p1ai/attachments/category/3326/1885%20%E2%80%93%201889%20%D0%96%D0%B5%D1%80%D0%B5%D0%B1%D1%86%D0%BE%D0%B2%20%D0%9F.%D0%92",
-        "sourceLabel": "Республика Коми — Жеребцов П. В. (городской голова)"
-      },
-      {
         "name": "Сухановы · Sukhanov",
         "originDe": "Baschen Leontjewitsch Suchanow; Pelz- und Getreidehandel, Ust-Sysolsk.",
         "originEn": "Bazhen Leontyevich Sukhanov; fur and grain trade, Ust-Sysolsk.",
@@ -12339,8 +12329,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "perm": {
     "leadDe": "Für Perm gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -12830,7 +12820,7 @@
         "originDe": "Ignat Judowitsch Wolobujew; Stadthaupt 1822; Amtsstuben-Komplex.",
         "originEn": "Ignat Iudovich Volobuev; city head 1822; Presence Offices complex.",
         "aboutDe": "Ignat Judowitsch Wolobujew (geb. Ende 18. Jh. ), vom Hirten zum Kaufmann 1. Gilde (1829), handelte mit Getreide und Immobilien in Stawropol. 1822 zum Stadthaupt gewählt, als die Stadt Zentrum der Kaukasus-Oblast wurde, stellte er Land an der Komissariatskaja (heute Sowetskaja) und erbaute den Komplex der Amtsstuben (Prisutstwennyje mesta), der bis heute das Stadtbild prägt.",
-        "aboutEn": "Ignat Iudovich Volobuev (b. late 18th c. ), from shepherd to 1st-guild merchant (1829), traded grain and real estate in Stavropol. Elected city head in 1822 as the town became the Caucasus Oblast centre, he gave land on Komissariatskaya (today Sovetskaya) and built the Presence Offices complex that still marks the city centre.",
+        "aboutEn": "Ignat Iudovich Volobuev (b. late 18th century), from shepherd to 1st-guild merchant (1829), traded grain and real estate in Stavropol. Elected city head in 1822 as the town became the Caucasus Oblast centre, he gave land on Komissariatskaya (today Sovetskaya) and built the Presence Offices complex that still marks the city centre.",
         "source": "http://stavgubernia.ru/2017/06/07/kak-pastukh-kupcom-stal/",
         "sourceLabel": "Stavropolskie gubernskie vedomosti — I. I. Volobuev"
       }
