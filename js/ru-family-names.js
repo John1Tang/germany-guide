@@ -2625,6 +2625,15 @@
         "aboutEn": "The Belgorod merchant house Chumichev begins with Akim Yakovlevich (1723–1796); Nikolai Chumichev, honorary citizen, funded the Uspensko-Mikhailovskaya and Annozachatyevskaya churches, founded the public bank and an almshouse. In 2004 a central street took his name. Belgorod was clearly the dynasty’s seat.",
         "source": "https://ntb.bstu.ru/jirbis2/images/sait/belogorie/files/znamenitosti/2.html",
         "sourceLabel": "История Белгородчины — Чумичев"
+      },
+      {
+        "name": "Добрынины · Dobrynin",
+        "originDe": "Fjodor Nikolajewitsch Dobrynin; Kaufmann 1. Gilde, Mitgründer der Charkower Landbank.",
+        "originEn": "Fyodor Nikolayevich Dobrynin; 1st-guild merchant, co-founder of the Kharkov land bank.",
+        "aboutDe": "Fjodor Nikolajewitsch Dobrynin, Belgoroder Kaufmann 1. Gilde und Urgroßenkel Nikolai Tschumitschews, war 1871 Mitgründer der Charkower Landbank (Stammkapital 1 Mio. Rubel) für Hypotheken in Charkow, Kursk, Woronesch und benachbarten Gouvernements. Die Heirat Elisawetas, Enkelin Tschumitschews, mit Nikolai Nikititsch Dobrynin verband die Dynastien. Belgorod blieb der Familienort.",
+        "aboutEn": "Fyodor Nikolayevich Dobrynin, Belgorod 1st-guild merchant and great-grandson of Nikolai Chumichev, co-founded in 1871 the Kharkov land bank (charter capital 1 million rubles) for mortgages in Kharkov, Kursk, Voronezh and neighbouring governorates. The marriage of Elizaveta, Chumichev’s granddaughter, to Nikolai Nikitich Dobrynin linked the dynasties. Belgorod remained the family place.",
+        "source": "https://ntb.bstu.ru/jirbis2/images/sait/belogorie/files/znamenitosti/3.html",
+        "sourceLabel": "История Белгородчины — Добрынин / Чумичев"
       }
     ],
     "vocab": [
@@ -2645,8 +2654,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "voronezh": {
     "leadDe": "Für Voronezh gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -3391,12 +3400,12 @@
       },
       {
         "name": "Второвы · Vtorov (Chita passage)",
-        "originDe": "Sibirisches Handelshaus Wtorow; Passagen in Tschita.",
-        "originEn": "Siberian trading house Vtorov; passages in Chita.",
-        "aboutDe": "Das Handelshaus der Wtorows errichtete um 1900 dokumentierte Handels­passagen in sibirischen Städten einschließlich Tschita; Architekturstudien behandeln die „Wtorow-Passagen“. Tschita bleibt ein Standort dieses Netzes.",
-        "aboutEn": "The Vtorov trading house built documented commercial passages around 1900 in Siberian cities including Chita; architectural studies cover the “Vtorov passages.” Chita remains a site of that network.",
-        "source": "https://cyberleninka.ru/article/n/vtorovskie-passazhi-v-zastroyke-sibirskih-gorodov-v-kontse-hih-nachale-hh-v",
-        "sourceLabel": "КиберЛенинка — Второвские пассажи"
+        "originDe": "Alexander Fjodorowitsch Wtorow; Passagenbau in Tschita 1911–1912.",
+        "originEn": "Alexander Fyodorovich Vtorov; passage building in Chita 1911–1912.",
+        "aboutDe": "Das Handelshaus Wtorow errichtete 1911–1912 in Tschita den dreistöckigen Passagenblock an der Anochina 63 (heute föderales Denkmal), der einen ganzen Block zwischen Anochina und Amurskaja einnimmt; dazu gehört das Wohnhaus der Wtorow-Villa Anochina 59. Die Passage beherbergte Läden und später Bank und Kino. Tschita bewahrt eines der größten Wtorow-Handelsbauten Sibiriens.",
+        "aboutEn": "The Vtorov trading house built in 1911–1912 in Chita the three-storey passage block at Anokhina 63 (today a federal monument), occupying a full block between Anokhina and Amurskaya; the Vtorov villa house at Anokhina 59 belongs to the same estate. The passage held shops and later a bank and cinema. Chita preserves one of Siberia’s largest Vtorov commercial buildings.",
+        "source": "https://www.chita.ru/text/gorod/2023/09/06/72655178/",
+        "sourceLabel": "ЧИТА.ру — Пассаж Второва (Анохина 63)"
       }
     ],
     "vocab": [
@@ -4519,6 +4528,15 @@
         "aboutEn": "Philipp Philippovich Stumpf (1864–1921) came to Omsk in 1898 as chief agronomist of the Steppe Territory; he leased over 7,000 ha of model farming near Troitskoye, owned butter and cheese factories, and chaired the exchange committee as a city-duma deputy. His wooden house on Plotnikovskaya (today Valikhanova 10) now holds the Belov Museum. Omsk was clearly the seat.",
         "source": "http://belovmuseum.ru/about/shtumpf-house",
         "sourceLabel": "Омский музей Кондратия Белова — Дом Штумпфа"
+      },
+      {
+        "name": "Мариупольские · Mariupolsky",
+        "originDe": "Minej Jakowlewitsch Mariupolski; Getreidegroßhandel, Brauerei, AG 1913.",
+        "originEn": "Miney Yakovlevich Mariupolsky; wholesale grain, brewery, joint-stock company 1913.",
+        "aboutDe": "Minej Jakowlewitsch Mariupolski kam Ende der 1890er nach Omsk und gründete 1902 mit dem Bruder das Handelshaus «S. und M. Mariupolski», ab 1906 «Minej Mariupolski und Co.»: Getreidegroßhandel, gepachtete Mühle, modernste Bier- und Mineralwasserfabrik mit eigenen Kühlwagen und etwa 185 Läden. 1913 entstand die AG «M. Mariupolski und Söhne» (Bilanz 1915 über 1,17 Mio. Rubel). Omsk war klarer Sitz.",
+        "aboutEn": "Miney Yakovlevich Mariupolsky moved to Omsk in the late 1890s and in 1902 with his brother founded the trading house “Z. and M. Mariupolsky,” from 1906 “Miney Mariupolsky & Co.”: wholesale grain, a leased mill, a modern beer and mineral-water plant with its own refrigerator cars and about 185 shops. In 1913 the joint-stock company “M. Mariupolsky and Sons” formed (1915 balance over 1.17 million rubles). Omsk was clearly the seat.",
+        "source": "https://kraeved.omsklib.ru/index.php/articles/people/my-filter-3/111-mariupolskij-minej-yakovlevich",
+        "sourceLabel": "Омская краеведческая — Мариупольский Миней Яковлевич"
       }
     ],
     "vocab": [
@@ -4538,9 +4556,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "novosibirsk": {
     "leadDe": "Für Novosibirsk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -6887,13 +6903,13 @@
     },
     "powerful": [
       {
-        "name": "Атласовы · Atlasov",
-        "originDe": "Atlasow prägte die frühe Jakutsker Eroberungs-/Stadtgeschichte.",
-        "originEn": "Atlasov shaped early Yakutsk conquest/city history.",
-        "aboutDe": "Wladimir Atlasow führte die Kamtschatka-Züge und ist mit der frühen russischen Präsenz in Jakutsk verbunden. Kosakenführung trug Macht an der Lena. Jakutsk war Ausgangspunkt seiner Expeditionen.",
-        "aboutEn": "Vladimir Atlasov led the Kamchatka campaigns and is tied to early Russian presence at Yakutsk. Cossack leadership fed power on the Lena. Yakutsk was the starting point of his expeditions.",
-        "source": "https://en.wikipedia.org/wiki/Vladimir_Atlasov",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Vladimir_Atlasov"
+        "name": "Громовы · Gromov / Gromova",
+        "originDe": "Anna Iwanowna Gromowa; Lena-Dampfschiffe, Pelz- und Warenhandel in Jakutien.",
+        "originEn": "Anna Ivanovna Gromova; Lena steamships, fur and goods trade in Yakutia.",
+        "aboutDe": "Anna Iwanowna Gromowa, Tochter des Irkutsker Kaufmanns Iwan Gromow, erbte 1896 Vermögen über 1 Mio. Rubel und kaufte 1897 den Dampfer «Lena»; 1911 besaß die Firma 4 Dampfer und 5 Lastkähne, Umsatz 1910 über 350.000 Rubel. Sie handelte mit Tee, Mehl und Manufakturwaren, kaufte Pelze und Mammutelfenbein und kreditierte den Jakutsker Sommerjahrmarkt. Jakutsk und die Lena waren klarer Wirkungsraum.",
+        "aboutEn": "Anna Ivanovna Gromova, daughter of Irkutsk merchant Ivan Gromov, inherited over 1 million rubles in 1896 and in 1897 bought the steamer Lena; by 1911 the firm owned 4 steamers and 5 barges, with 1910 turnover over 350,000 rubles. She traded tea, flour and manufactures, bought furs and mammoth ivory and credited buyers at the Yakutsk summer fair. Yakutsk and the Lena were clearly her field of action.",
+        "source": "https://xn--80aayahbbk3bv2l.xn--p1ai/51892-2/",
+        "sourceLabel": "Маяк Арктики — Громова"
       }
     ],
     "vocab": [
@@ -8176,7 +8192,17 @@
         }
       ]
     },
-    "powerful": [],
+    "powerful": [
+      {
+        "name": "Земцовы · Zemtsov",
+        "originDe": "Wassili Trofimowitsch Semzow; Fisch-, Wein- und Getreidehandel in Samarowo.",
+        "originEn": "Vasily Trofimovich Zemtsov; fish, wine and grain trade in Samarovo.",
+        "aboutDe": "Wassili Trofimowitsch Semzow, aus dem Rjasaner Dorf Ljubitschi nach Tobolsker Norden gezogen, ließ sich in Samarowo (heute Chanty-Mansijsk) nieder und betrieb Fischfang, Weinlager und Getreidehandel mit Barkentransport aus südlichen Kreisen; 1896 lieferte er 25.000 Pud Mehl in die Samarower Wolost. Zeitgenossen rühmten seine moderaten Mehlpreise in Hungerjahren. Samarowo/Chanty-Mansijsk war klarer Sitz.",
+        "aboutEn": "Vasily Trofimovich Zemtsov, who moved from the Ryazan village of Lyubichi to the Tobolsk North, settled in Samarovo (today Khanty-Mansiysk) and ran fishing, a wine warehouse and grain trade by barge from southern districts; in 1896 he delivered 25,000 puds of flour into Samarovo volost. Contemporaries praised his moderate flour prices in famine years. Samarovo/Khanty-Mansiysk was clearly the seat.",
+        "source": "https://xn----dtbdzdfqbczhet1kob.xn--p1ai/2019/10/05/vasilij-zemtsov-i-samarovskaya-rybolovnaya-shkola/",
+        "sourceLabel": "остяко-вогульск.рф — Василий Земцов и Самарово"
+      }
+    ],
     "vocab": [
       {
         "de": "der Familienname",
@@ -8195,8 +8221,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 0 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 0 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "lipetsk": {
     "leadDe": "Für Lipetsk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -9179,6 +9205,15 @@
         "aboutEn": "Ivan Ivanovich Ochkin (1732–after 1800), 1st-guild merchant and “imenity grazhdanin,” traded in Penza from 1775, built in the early 1780s a flour mill with four runs and a sawmill, in 1795 a tannery, and was town head in 1787–1790. Mikhail Petrovich (1743–1821) and Alexei Fyodorovich continued church endowments and further town-head terms. Penza was clearly the dynasty’s seat.",
         "source": "https://penza-enc.ru/wiki/%D0%9E%D1%87%D0%BA%D0%B8%D0%BD%D1%8B",
         "sourceLabel": "Пензенская энциклопедия — Очкины"
+      },
+      {
+        "name": "Казицыны · Kazitsyn",
+        "originDe": "D. W. Kasizyn; Seifensiederei in Pensa ab 1785.",
+        "originEn": "D. V. Kazitsyn; soap works in Penza from 1785.",
+        "aboutDe": "Der Pensaer Kaufmann D. W. Kasizyn gründete 1785 eine Seifensiederei mit drei Siedekesseln, einem Talgtiegel und acht Bottichen; 15 Arbeiter erzeugten jährlich bis 4.000 Pud Seife. 1798 eröffnete er zudem eine Gerberei mit 12 Bottichen. Die Betriebe zählten zu den frühen städtischen Manufakturen Pensas. Pensa war klarer Produktionsort.",
+        "aboutEn": "Penza merchant D. V. Kazitsyn founded in 1785 a soap works with three boiling kettles, a tallow pot and eight vats; 15 workers produced up to 4,000 puds of soap a year. In 1798 he also opened a tannery with 12 vats. The works ranked among Penza’s early urban manufactories. Penza was clearly the production site.",
+        "source": "https://penzanews.ru/region/encyclopedia/9768-2009",
+        "sourceLabel": "ПензаNews — Пенза промышленная / Казицын"
       }
     ],
     "vocab": [
@@ -9198,9 +9233,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "kemerovo": {
     "leadDe": "Für Kemerovo gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -9459,15 +9492,6 @@
         "sourceLabel": "https://en.wikipedia.org/wiki/Ivan_Turgenev"
       },
       {
-        "name": "Ермоловы · Yermolov",
-        "originDe": "Jermolow erscheint unter Orjoler Adelsnamen.",
-        "originEn": "Yermolov appears among Oryol noble names.",
-        "aboutDe": "Jermolow-Adelslinien erscheinen im Orjoler Raum mit Gütern und Militärdienst. Land- und Militärprestige trugen den Status. Orjol blieb Gouvernementsbezug.",
-        "aboutEn": "Yermolov noble lines appear in the Oryol area with estates and military service. Land and military prestige sustained their standing. Oryol remained the governorate reference.",
-        "source": "https://en.wikipedia.org/wiki/Oryol",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Oryol"
-      },
-      {
         "name": "Серебренниковы · Serebrennikov",
         "originDe": "Pjotr Matwejewitsch Serebrennikow; Kaufmann 1. Gilde, Ehrenbürger von Orjol.",
         "originEn": "Pyotr Matveyevich Serebrennikov; 1st-guild merchant, honorary citizen of Oryol.",
@@ -9495,8 +9519,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "irkutsk": {
     "leadDe": "Für Irkutsk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -10751,21 +10775,21 @@
     "powerful": [
       {
         "name": "Ляпуновы · Lyapunov",
-        "originDe": "Ljapunow war eine Rjasaner Adelsfamilie.",
-        "originEn": "Lyapunov was a Ryazan noble family.",
-        "aboutDe": "Land- und Dienstadel trugen den Status. Rjasan war Fürsten- und Gouvernementsstadt.",
-        "aboutEn": "Land and service nobility sustained their standing. Ryazan was a princely and governorate city.",
-        "source": "https://en.wikipedia.org/wiki/Ryazan",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Ryazan"
+        "originDe": "Prokopi Petrowitsch Ljapunow (?–1611); dumny dworjanin, Gut Isady.",
+        "originEn": "Prokopy Petrovich Lyapunov (?–1611); duma noble, Isady estate.",
+        "aboutDe": "Prokopi Petrowitsch Ljapunow (?–1.8.1611), aus dem Rjasaner Adelsgeschlecht, wurde dumny dworjanin und führender Politiker der Smuta; die Familie zählt zu den prominentesten Rjasaner Dienstadelsgeschlechtern neben den Ismajlows. Stammsitz war das Dorf Isady an der Oka bei Staraja Rjasan – mit Anlegestelle und späterer Kirche. Rjasan bleibt der regionale Bezug der Dynastie.",
+        "aboutEn": "Prokopy Petrovich Lyapunov (?–1 Aug 1611), of the Ryazan noble house, became a duma noble and a leading politician of the Time of Troubles; the family ranks among Ryazan’s foremost service-noble houses beside the Izmaylovs. The ancestral seat was the village of Isady on the Oka near Staraya Ryazan—with a landing and later church. Ryazan remains the dynasty’s regional link.",
+        "source": "https://isadi.ru/lyapunov/",
+        "sourceLabel": "Село Исады — Прокопий Ляпунов"
       },
       {
         "name": "Измайловы · Izmaylov",
-        "originDe": "Ismajlow erscheint unter Rjasaner Adelsnamen.",
-        "originEn": "Izmaylov appears among Ryazan noble names.",
-        "aboutDe": "Die Ismajlows waren ein Adelsgeschlecht mit Hofämtern und Gütern im Rjasaner Raum. Land- und Hofmacht trugen den Status. Rjasan als alte Fürsten- und Gouvernementsstadt war Bezug.",
-        "aboutEn": "The Izmaylovs were a noble house with court offices and estates in the Ryazan area. Land and court power sustained their standing. Ryazan as old princely and governorate city was the reference.",
-        "source": "https://en.wikipedia.org/wiki/Ryazan",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Ryazan"
+        "originDe": "Ismail Prokofjewitsch Schain; Rjasaner Bojarengeschlecht ab dem 13. Jahrhundert.",
+        "originEn": "Izmail Prokofyevich Shain; Ryazan boyar house from the 13th century.",
+        "aboutDe": "Die Ismajlows stammen von Ismail Prokofjewitsch Schain, Enkel des Tschernigower Woiwoden Iwan Schain, der 1257 nach Rjasan kam; Michail Nikititsch war 1520 Gesandter auf der Krim, Andrej Jakowlewitsch 1578/1584 in Krim und Polen. Viele Ismajlows dienten als Woiwoden und Stolniki; der Rjasaner Zweig steht in Teil VI der Adelsbücher. Rjasan als Fürsten- und Gouvernementsstadt war der Bezug.",
+        "aboutEn": "The Izmaylovs descend from Izmail Prokofyevich Shain, grandson of Chernigov voivode Ivan Shain who came to Ryazan in 1257; Mikhail Nikitich was envoy to Crimea in 1520, Andrei Yakovlevich in Crimea and Poland in 1578/1584. Many Izmaylovs served as voivodes and stolniks; the Ryazan branch stands in part VI of the nobility books. Ryazan as princely and governorate city was the link.",
+        "source": "https://www.62info.ru/history/node/10559",
+        "sourceLabel": "62info — Измайловы (Рязань)"
       },
       {
         "name": "Селивановы · Selivanov",
@@ -13318,15 +13342,6 @@
     },
     "powerful": [
       {
-        "name": "Праве · Prave / Праве family",
-        "originDe": "Georgi Konstantinowitsch Prawe; Stawropoler Heimatforscher und Ehrenbürger.",
-        "originEn": "Georgy Konstantinovich Prave; Stavropol local historian and honorary citizen.",
-        "aboutDe": "Georgi Konstantinowitsch Prawe (1862–1925) war Stawropoler Heimatforscher; das Regionale Museum trägt seinen Namen neben Proswritelew. Er war Ehrenbürger der Stadt. Stawropol bleibt klarer Sitz seines Wirkens.",
-        "aboutEn": "Georgy Konstantinovich Prave (1862–1925) was a Stavropol local historian; the regional museum bears his name beside Prozritelev. He was an honorary citizen of the city. Stavropol remains clearly the seat of his work.",
-        "source": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%B0%D0%B2%D0%B5,_%D0%93%D0%B5%D0%BE%D1%80%D0%B3%D0%B8%D0%B9_%D0%9A%D0%BE%D0%BD%D1%81%D1%82%D0%B0%D0%BD%D1%82%D0%B8%D0%BD%D0%BE%D0%B2%D0%B8%D1%87",
-        "sourceLabel": "Wikipedia — Георгий Праве"
-      },
-      {
         "name": "Воронцовы · Vorontsov",
         "originDe": "Michail Semjonowitsch Woronzow; Kaukasus-Statthalter, Woronzow-Hain in Stawropol.",
         "originEn": "Mikhail Semyonovich Vorontsov; Caucasus viceroy, Vorontsov Grove in Stavropol.",
@@ -13337,12 +13352,12 @@
       },
       {
         "name": "Алафузовы · Alafuzov",
-        "originDe": "Stawropoler Ehrenbürger; Kaufmannsfamilie Alafusow.",
-        "originEn": "Stavropol honorary citizen; Alafuzov merchant family.",
-        "aboutDe": "Iwan Antonowitsch Alafusow (1813–1888) zählt zu den Ehrenbürgern Stawropols; die Familie baute Handels- und Kunstsammlungen auf, die das Regionale Kunstmuseum behandelt. Stadtpatronage band den Namen an die Gouvernementsstadt. Stawropol bleibt Sitz.",
-        "aboutEn": "Ivan Antonovich Alafuzov (1813–1888) ranks among Stavropol’s honorary citizens; the family built trade and art collections covered by the regional art museum. Civic patronage tied the name to the guberniya city. Stavropol remains the seat.",
-        "source": "https://artmuseum26.ru/about/alafuzovy/",
-        "sourceLabel": "СКМИИ — Алафузовы"
+        "originDe": "Iwan Antonowitsch Alafusow (1813–1888); Kaufmann 1. Gilde, Hotel «London», Brennerei.",
+        "originEn": "Ivan Antonovich Alafuzov (1813–1888); 1st-guild merchant, Hotel London, distillery.",
+        "aboutDe": "Iwan Antonowitsch Alafusow (1813–1888), griechischer Herkunft, kam 1827 nach Stawropol, leistete 1834 den Untertaneneid und stieg zum Kaufmann 1. Gilde und Ehrenbürger auf. 1849 erbaute er das Hotel «London» mit Läden; 1868 die Brennerei (später Likörfabrik Strischament), deren Wodka Medaillen in Moskau, Petersburg, Paris und Brüssel gewann. Die Kunstsammlung der Familie speiste später das Regionalmuseum. Stawropol war klarer Sitz.",
+        "aboutEn": "Ivan Antonovich Alafuzov (1813–1888), of Greek origin, arrived in Stavropol in 1827, swore allegiance in 1834 and rose to 1st-guild merchant and honorary citizen. In 1849 he built the Hotel London with shops; in 1868 the distillery (later Strizhament liqueur works) whose vodka won medals in Moscow, Petersburg, Paris and Brussels. The family’s art collection later fed the regional museum. Stavropol was clearly the seat.",
+        "source": "https://www.stav-cbs.ru/electronic_guide/html/pointers/2_alafuzlov.html",
+        "sourceLabel": "Ставрополь ЦБС — Алафузов Иван Антонович"
       }
     ],
     "vocab": [
@@ -13363,8 +13378,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "maykop": {
     "leadDe": "Für Maykop gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
