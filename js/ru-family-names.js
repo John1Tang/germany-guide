@@ -2470,6 +2470,15 @@
         "aboutEn": "Ivan Vasilyevich Antimonov, son of 1st-guild merchant Vasily Vasilyevich (1740–1826), honorary citizen, owned tallow and spinning works beyond the 3rd city-part boundary and stone houses on Sergievskaya (today Gorky 63 and 67). He was Kursk city head four times; he died in 1861. Kursk was clearly the dynasty’s seat.",
         "source": "http://www.old-kursk.ru/book/kupec/kup009.html",
         "sourceLabel": "old-kursk — Озеров, Курское купечество гл. 5"
+      },
+      {
+        "name": "Лавровы · Lavrov",
+        "originDe": "Grigori Iwanowitsch Lawrow; Stadthaupt 1891–1901; Lederwerk 2. Koschewennaja.",
+        "originEn": "Grigory Ivanovich Lavrov; city head 1891–1901; leather works on 2nd Kozhevennaya.",
+        "aboutDe": "Grigori Iwanowitsch Lawrow (geb. 1837), Kaufmann 1. Gilde, besaß das Lederwerk an der 2. Koschewennaja in Kursk, Mühlen in Ukolowo und Dubowez und handelte groß mit Getreide und Leder. 1891–1901 war er Stadthaupt; vor seinem Tod gehörten ihm fünf Stadthäuser (u. a. 2. Koschewennaja 34, Awraamowskaja 1). Industrie, Großhandel und Stadthauptamt banden den Namen an Kursk.",
+        "aboutEn": "Grigory Ivanovich Lavrov (b. 1837), 1st-guild merchant, owned the leather works on 2nd Kozhevennaya in Kursk, mills at Ukolovo and Dubovets, and traded wholesale in grain and hides. He was city head 1891–1901; before his death he held five town houses (including 2nd Kozhevennaya 34 and Avraamovskaya 1). Industry, wholesale trade and the mayoralty tied the name to Kursk.",
+        "source": "https://old-kursk.ru/events/ozu130831.html",
+        "sourceLabel": "Old Kursk — Yu. V. Ozerov on G. I. Lavrov"
       }
     ],
     "vocab": [
@@ -2627,6 +2636,15 @@
         "aboutEn": "The Machurins (earlier Machulins) ran a soap works from 1787 and from 1827 a pure beeswax candle factory in Belgorod; in 1861 the candle works won a diploma of public praise in Petersburg. City head Mikhail Vasilyevich Machurin and relatives Nikolai Mikhailovich and Ilya Vasilyevich funded the Machurin barracks of the 31st artillery brigade. Belgorod was clearly the dynasty’s seat.",
         "source": "https://poleznygorod.fonar.tv/article/2024/04/01/belgorodskaya-starina-kupcy-machuriny",
         "sourceLabel": "FONAR.TV — Купцы Мачурины"
+      },
+      {
+        "name": "Слатины · Slatin",
+        "originDe": "Nikolai Nikolajewitsch Slatin; lebenslanger Direktor der Tschumitschow-Bank.",
+        "originEn": "Nikolai Nikolayevich Slatin; lifetime director of the Chumichev Bank.",
+        "aboutDe": "Nikolai Nikolajewitsch Slatin, Enkel des Belgoroder Stifters Nikolai Iwanowitsch Tschumitschow, wurde auf Wunsch des Großvaters lebenslanger Direktor der 1863 eröffneten Öffentlichen Bank Tschumitschow (Gründungskapital 100 000 Rubel). Unter den Slatins blieb die Bank bis 1919 die zentrale Kredit- und Wohltätigkeitseinrichtung der Stadt; Nikolai und Fjodor Iljitsch Slatin zählen zu den bekannten Belgoroder Kaufmannsfamilien.",
+        "aboutEn": "Nikolai Nikolayevich Slatin, grandson of Belgorod benefactor Nikolai Ivanovich Chumichev, was named lifetime director of the Chumichev Public Bank opened in 1863 (charter capital 100,000 rubles). Under the Slatins the bank remained Belgorod's central credit and charity institution until 1919; Nikolai and Fyodor Ilyich Slatin rank among the city's documented merchant houses.",
+        "source": "https://ntb.bstu.ru/jirbis2/images/sait/belogorie/files/znamenitosti/9.html",
+        "sourceLabel": "BSTU — Belgorod notables (Chumichev Bank)"
       }
     ],
     "vocab": [
@@ -2769,21 +2787,12 @@
       },
       {
         "name": "Веневитиновы · Venevitinov",
-        "originDe": "Wenevitinow war eine Voronezher Adelsfamilie.",
-        "originEn": "Venevitinov was a Voronezh noble family.",
-        "aboutDe": "Die Wenevitinows waren eine Voronezher Adelsfamilie; der Dichter Dmitri Wenevitinow machte den Namen literarisch bekannt. Güter im Gouvernement Voronezh trugen den Status. Voronezh als Gouvernementsstadt war ihr Regionalzentrum.",
-        "aboutEn": "The Venevitinovs were a Voronezh noble family; poet Dmitry Venevitinov made the name literarily known. Estates in Voronezh Governorate sustained their standing. Voronezh as governorate city was their regional centre.",
-        "source": "https://en.wikipedia.org/wiki/Dmitry_Venevitinov",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Voronezh"
-      },
-      {
-        "name": "Чертковы · Chertkov",
-        "originDe": "Tschertkow war eine Adelsfamilie mit Voronezh-Bezug.",
-        "originEn": "Chertkov was a noble family with Voronezh ties.",
-        "aboutDe": "Die Tschertkows waren ein Adelsgeschlecht mit Landbesitz im südlichen Zentralrussland einschließlich des Voronezher Raums; Wladimir Tschertkow wurde als Tolstoi-Vertrauter bekannt. Landmacht trug den Status. Voronezh war Regionalhauptstadt dieses Güterraums.",
-        "aboutEn": "The Chertkovs were a noble house with land in southern central Russia including the Voronezh area; Vladimir Chertkov became known as Tolstoy’s associate. Landed power sustained their standing. Voronezh was the regional capital of that estate space.",
-        "source": "https://en.wikipedia.org/wiki/Vladimir_Chertkov",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Voronezh"
+        "originDe": "Anton Lawrentjewitsch Wenevitinow; Novoživotinnoe; Aufseher der Woronescher Schiffbauwälder 1696.",
+        "originEn": "Anton Lavrentyevich Venevitinov; Novozhivotinnoe; overseer of Voronezh ship-timber forests 1696.",
+        "aboutDe": "Terenti Wenevitinow erhielt in den frühen 1620ern Land bei Životinnoe; Enkel Lawrenti und Sohn Anton gründeten Ende des 17. Jh. Novoživotinnoe am Don. Peter I. ernannte Anton 1696 zum Aufseher der Woronescher und Usmanschen Wälder für den Schiffbau. Die steinerne Herrenhaus-Anlage dort ist heute das Museumsgut D. W. Wenevitinows; der Dichter Dmitri verbrachte Sommer auf dem Gut.",
+        "aboutEn": "Terenty Venevitinov received land near Zhivotinnoe in the early 1620s; grandson Lavrenty and son Anton founded Novozhivotinnoe on the Don in the late 17th century. Peter I appointed Anton in 1696 overseer of the Voronezh and Usman forests for ship timber. The stone manor there is today the D. V. Venevitinov museum-estate; poet Dmitry spent summers on the estate.",
+        "source": "https://voronezhliter.ru/muzei/muzej-usadba-dv-venevitinova/",
+        "sourceLabel": "Voronezh Literary Museum — Venevitinov estate"
       },
       {
         "name": "Самофаловы · Samofalov",
@@ -2793,6 +2802,24 @@
         "aboutEn": "The Samofalov brothers founded bell foundries in Voronezh in 1814 and 1827; the works buildings on Koltsovskaya now form part of the confectionery factory. Merchant D. G. Samofalov built Hotel Tsentralnaya in 1878–1880—then the city’s best hotel—and owned adjoining estates. Industry and real-estate wealth tied the name to Voronezh.",
         "source": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BB%D0%BE%D0%BA%D0%BE%D0%BB%D0%BE%D0%BB%D0%B8%D1%82%D0%B5%D0%B9%D0%BD%D1%8B%D0%B5_%D0%B7%D0%B0%D0%B2%D0%BE%D0%B4%D1%8B_%D0%B1%D1%80%D0%B0%D1%82%D1%8C%D0%B5%D0%B2_%D0%A1%D0%B0%D0%BC%D0%BE%D1%84%D0%B0%D0%BB%D0%BE%D0%B2%D1%8B%D1%85",
         "sourceLabel": "Wikipedia — Колокололитейные заводы братьев Самофаловых"
+      },
+      {
+        "name": "Столль · Stoll",
+        "originDe": "Wilhelm Germanowitsch Stoll; mechanisches Werk ab 1869; Augenheilanstalt.",
+        "originEn": "Wilhelm Germanovich Stoll; mechanical works from 1869; eye hospital.",
+        "aboutDe": "Wilhelm Germanowitsch Stoll (1842–um 1920), Sohn des Woronescher Stadtarztes, eröffnete 1869 eine Werkstatt für Landmaschinen; 1879 entstand das «Towarischtschestwo mechanitscheskogo sawoda W. G. Stoll i Ko». Das Werk an der heutigen Karl-Marx-Straße lieferte Mühlen-, Öl- und Kraftanlagen und wurde eines der größten Landtechnikunternehmen Russlands; Stoll finanzierte die Augenheilanstalt und eine Schule für blinde Mädchen in Woronesch.",
+        "aboutEn": "Wilhelm Germanovich Stoll (1842–c. 1920), son of Voronezh's chief city physician, opened a farm-machinery workshop in 1869; in 1879 it became the partnership \"Mechanical Works of W. G. Stoll & Co.\" The plant on today's Karl Marx Street supplied mill, oil-press and engine equipment and ranked among Russia's largest farm-machinery firms; Stoll funded the eye hospital and a school for blind girls in Voronezh.",
+        "source": "https://vrnency.ru/vol-1/ve-1-s/a-00316-s",
+        "sourceLabel": "Voronezh Encyclopedia — Stoll plant"
+      },
+      {
+        "name": "Кряжовы · Kryazhov",
+        "originDe": "Stepan Lukjanowitsch Krjažow; Stadthaupt; erste städtische Wasserleitung 1869.",
+        "originEn": "Stepan Lukyanovich Kryazhov; city head; first city waterworks 1869.",
+        "aboutDe": "Stepan Lukjanowitsch Krjažow (1818/19–1888), Weinhändler und 1866–1875 Stadthaupt, gehörte zu den reichsten Bürgern Woroneschs: Branntweinwerke, Güter Maklok und Ugljanez, Haus an der heutigen Karl-Marx-Straße. 1869 baute er auf eigene Kosten (rund 100–150 000 Rubel Silber) die erste städtische Wasserleitung und vermachte sie der Stadt; zehn Prozent der Einnahmen sollten der Volksbildung zugutekommen.",
+        "aboutEn": "Stepan Lukyanovich Kryazhov (1818/19–1888), wine merchant and city head 1866–1875, ranked among Voronezh's richest citizens: distilleries, Maklok and Uglyanets estates, and a house on today's Karl Marx Street. In 1869 he built the city's first waterworks at his own cost (about 100–150,000 silver rubles) and deeded it to the city; ten percent of the proceeds were to fund public education.",
+        "source": "https://visit-voronezh.ru/guide/chto-posetit/monuments/dom-kryazhova.html",
+        "sourceLabel": "Visit Voronezh — Kryazhov House"
       }
     ],
     "vocab": [
@@ -8314,6 +8341,24 @@
         "aboutEn": "Ivan Alexeyevich Zamyatin (b. 7 Nov 1834), son of Alexey Yudinovich, by the mid-1860s owned the town mansion at today’s Frunze 7a—one of Lipetsk’s most striking classical-eclectic merchant houses. The Zamyatins ranked among the city’s leading merchant families; Ivan declared 2nd-guild capital in 1891. Lipetsk was clearly the seat.",
         "source": "https://rodoslovlipetsk.ucoz.net/index/dom_kupca_zamjatina_v_lipecke_istorija_usadby_i_ee_vladelcy_chast_2/0-95",
         "sourceLabel": "rodoslovlipetsk — Дом купца Замятина, часть 2"
+      },
+      {
+        "name": "Русиновы · Rusinov",
+        "originDe": "Kaufleute Rusinow; Haus Lenin 28; Gestüt Trojekurowo.",
+        "originEn": "Rusinov merchants; house at Lenin 28; Troekurovo stud farm.",
+        "aboutDe": "Die Rusinows zählten zu den reichsten Kaufleuten Lipetsks: sie besaßen Häuser und Läden in der Stadt und ein Gut mit Gestüt in Trojekurowo. Das steinerne Stadthaus an der heutigen Leninstraße 28 (früher zum Unteren Park hin ausgerichtet) ging als «Haus Rusinow» in die Stadtgeschichte ein; eine Tochter heiratete den Adelsmarschall Alexander Michailowitsch Koschin und brachte das Haus als Mitgift ein.",
+        "aboutEn": "The Rusinovs ranked among Lipetsk's richest merchants: they owned houses and shops in the city and an estate with a stud farm at Troekurovo. The stone town house at today's Lenin Street 28 (once facing the Lower Park) entered local memory as the \"Rusinov House\"; a daughter married nobility marshal Alexander Mikhailovich Kozhin and brought the house as dowry.",
+        "source": "https://lipetsk.online/organization/upravlenie_zags_i_arkhivov_lipetskoy_oblasti_/",
+        "sourceLabel": "Lipetsk Online — Rusinov House (ZAGs)"
+      },
+      {
+        "name": "Быхановы · Bykhanov",
+        "originDe": "Wassili Wassiljewitsch Bychanow; Baumschule; Bykhanow-Garten.",
+        "originEn": "Vasily Vasilyevich Bykhanov; nursery; Bykhanov Garden.",
+        "aboutDe": "Wassili Wassiljewitsch Bychanow (1829–1896), Sohn eines erblichen Ehrenbürgers Lipetsks, baute ab den 1860ern eine Baumschule für Zier- und Obstgehölze auf; die Firma «Bychanowa A. A. i synowja» gewann Silbermedaillen in Paris und Wien. Die Anlagen am Lebedjansker Weg bilden heute den Park «Bykhanow sad»; Michurin nannte Bychanow seinen Lehrer.",
+        "aboutEn": "Vasily Vasilyevich Bykhanov (1829–1896), son of a hereditary honorary citizen of Lipetsk, built from the 1860s a nursery of ornamental and fruit stock; the firm \"Bykhanova A. A. and Sons\" won silver medals in Paris and Vienna. The grounds on the Lebedyan road are today's Bykhanov Garden park; Michurin called Bykhanov his teacher.",
+        "source": "https://calendar.lib48.ru/all-dates/bykhanov-vasilij-vasilevich-1829-1896",
+        "sourceLabel": "Lipetsk calendar — V. V. Bykhanov"
       }
     ],
     "vocab": [
@@ -9475,6 +9520,24 @@
         "aboutEn": "Alexey Nikolayevich Perelygin, hereditary honorary citizen and merchant, founded Oryol’s iron foundry (today Tekmash) with elder brother Pyotr in 1854. In 1856 he built the stone house at Moskovskaya 29 to N. T. Yefimov’s design; cast-iron balconies and canopies came from their own works. Oryol was clearly the industrial family’s seat.",
         "source": "https://cand-orel.livejournal.com/2534223.html",
         "sourceLabel": "cand_orel — Орёл, Московская 29"
+      },
+      {
+        "name": "Кулабуховы · Kulabukhov",
+        "originDe": "Maxim Fokitsch Kulabuchow; Haus Lenin 45 / Borissoglebskaja.",
+        "originEn": "Maxim Fokich Kulabukhov; house at Lenin 45 / Borisoglebskaya.",
+        "aboutDe": "Nach dem Stadtbrand von 1841 stiftete der Orjoler Kaufmann Maxim Fokitsch Kulabuchow beträchtliche Summen für den Wiederaufbau der Boris-und-Gleb-Kirche. Der steinerne zweistöckige Kaufmannshof der Kulabuchows an der Ecke der heutigen Leninstraße 45 (einst Borissoglebskaja) blieb eines der wenigen erhaltenen Häuser des Viertels; die Familie besaß weitere Stadthäuser in Orjol.",
+        "aboutEn": "After the 1841 city fire, Oryol merchant Maxim Fokich Kulabukhov gave substantial sums to rebuild the Boris and Gleb Church. The Kulabukhovs' two-storey stone merchant house at today's Lenin Street 45 (once Borisoglebskaya) is one of the few surviving buildings of that block; the family held further town houses in Oryol.",
+        "source": "https://xn---57-qdd4aqo.xn--p1ai/pages/aadress.php?page=400",
+        "sourceLabel": "Orel-57 — Kulabukhov merchants' house"
+      },
+      {
+        "name": "Аполлоновы · Apollonov",
+        "originDe": "Wassili Wassiljewitsch Apollonow; Haus Moskowskaja 26; Kolonialwarenladen 1895–1897.",
+        "originEn": "Vasily Vasilyevich Apollonov; house at Moskovskaya 26; colonial-goods shop 1895–1897.",
+        "aboutDe": "Wassili Wassiljewitsch Apollonow, Orjoler Kaufmann, ließ 1895–1897 an der Moskowskaja 26 ein neorenaissance-eklektisches Haus mit dem teuersten Feinkostladen der Stadt im Erdgeschoss bauen—nach dem Vorbild des Moskauer Jelissejew. «Apollonowscher Tee» und Kolonialwaren machten den Hof berühmt; die Familie wohnte im Obergeschoss mit eigenem Musiksalon.",
+        "aboutEn": "Vasily Vasilyevich Apollonov, an Oryol merchant, built in 1895–1897 at Moskovskaya 26 a neo-Renaissance eclectic house with the city's costliest grocery on the ground floor—modeled on Moscow's Yeliseyev. \"Apollonov tea\" and colonial goods made the house famous; the family lived upstairs with a private music salon.",
+        "source": "https://excurs-orel.ru/guidebook/dom-apollonova/",
+        "sourceLabel": "Excurs Orel — Apollonov House"
       }
     ],
     "vocab": [
@@ -12100,6 +12163,24 @@
         "aboutEn": "Prince Nikolai Borisovich Yusupov bought Arkhangelskoye from the Golitsyns in 1810; the estate stayed in Yusupov hands until the 1917 revolution and was developed into one of the most famous palace parks near Moscow. It lies in Krasnogorsk urban okrug, 2 km southwest of the city. Art collecting and large estates sustained one of Russia’s greatest noble fortunes.",
         "source": "https://en.wikipedia.org/wiki/Arkhangelskoye_Palace",
         "sourceLabel": "Wikipedia — Arkhangelskoye Palace"
+      },
+      {
+        "name": "Поляковы · Polyakov",
+        "originDe": "Alexander Jakowlewitsch Poljakow; Snamenka-Manufaktur; Gut Snamenkoe-Gubajlowo.",
+        "originEn": "Alexander Yakovlevich Polyakov; Znamenskaya manufactory; Znamenskoe-Gubailovo estate.",
+        "aboutDe": "Die Brüder Nikolai und Alexander Jakowlewitsch Poljakow übernahmen ab den 1880ern die Papiermühle an der Banka und richteten die Snamenka-Weberei ein; ab 1885 gehörte ihnen das Gut Snamenkoe-Gubajlowo im heutigen Stadtgebiet von Krasnogorsk. Alexander erweiterte die Snamenka-Kirche und die Fabrik; Neffe Sergei Alexandrowitsch Poljakow machte das Gut zu einem Treffpunkt der Symbolisten.",
+        "aboutEn": "Brothers Nikolai and Alexander Yakovlevich Polyakov took over the paper mill on the Banka from the 1880s and set up the Znamenskaya weaving works; from 1885 they owned the Znamenskoe-Gubailovo estate in what is now Krasnogorsk. Alexander enlarged the Znamenskaya church and the mill; nephew Sergei Alexandrovich Polyakov made the estate a gathering place for the Symbolists.",
+        "source": "https://www.proselki.ru/topics/znamenskoe_gubajlovo/znamenskoe_gubajlovo.topic.htm",
+        "sourceLabel": "Proselki — Znamenskoe-Gubailovo"
+      },
+      {
+        "name": "Долгоруковы · Dolgorukov",
+        "originDe": "Wassili Michailowitsch Dolgorukow-Krymski; Snamenkoe-Gubajlowo Mitte 18. Jh.–1830er.",
+        "originEn": "Vasily Mikhailovich Dolgorukov-Krymsky; Znamenskoe-Gubailovo mid-18th c.–1830s.",
+        "aboutDe": "Fürst Wassili Michailowitsch Dolgorukow-Krymski (1722–1782) erhielt Snamenkoe-Gubajlowo 1743 über die Ehe mit Anastassija Wolynskaja; unter den Dolgorukows entstand das klassizistische Ensemble mit Herrenhaus, Park und dem Teich «Schwarzes Meer». Das Gut blieb bis in die 1830er in Familienhand und liegt heute im Zentrum von Krasnogorsk.",
+        "aboutEn": "Prince Vasily Mikhailovich Dolgorukov-Krymsky (1722–1782) received Znamenskoe-Gubailovo in 1743 through marriage to Anastasia Volynskaya; under the Dolgorukovs the classical ensemble rose—manor, park, and the \"Black Sea\" pond. The estate stayed in the family into the 1830s and now sits in central Krasnogorsk.",
+        "source": "https://usadbagubailovo.ru/about",
+        "sourceLabel": "Znamenskoe-Gubailovo estate — about"
       }
     ],
     "vocab": [
@@ -13350,6 +13431,24 @@
         "aboutEn": "Gavriil Ivanovich Tamamshev, Armenian 1st-guild merchant and honorary citizen of Tiflis and Stavropol, funded the 1839–1840 clay-pipe water conduit from the Aulchik spring to Gostiny Ryad on the east slope of Fortress Hill; on 13 November 1840 about 12,000 buckets a day began to flow. He built a house and orchard by the bazaar and owned a stone shop row. Stavropol owes him its first modern water supply.",
         "source": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B0%D0%BC%D0%B0%D0%BC%D1%88%D0%B5%D0%B2,_%D0%93%D0%B0%D0%B2%D1%80%D0%B8%D0%B8%D0%BB_%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%87",
         "sourceLabel": "Wikipedia — Тамамшев, Гавриил Иванович"
+      },
+      {
+        "name": "Плотниковы · Plotnikov",
+        "originDe": "Nikita Michailowitsch Plotnikow; Stadthaupt; Brauerei am Aultschik; Wasserleitung.",
+        "originEn": "Nikita Mikhailovich Plotnikov; city head; brewery at Aulchik; water conduit.",
+        "aboutDe": "Nikita Michailowitsch Plotnikow (1775–1852), Kaufmann 1. Gilde, baute 1821 eine Brauerei am Quell Aultschik, schenkte 1840 der Stadt die Quelle für die erste Wasserleitung und stellte Häuser für Archiv und Gymnasium. Ab 1843 mehrfach Stadthaupt, stiftete er für den Kasansker Dom und wurde Ehrenbürger von Stawropol.",
+        "aboutEn": "Nikita Mikhailovich Plotnikov (1775–1852), 1st-guild merchant, built a brewery at the Aulchik spring in 1821, gave the city the spring in 1840 for its first water conduit, and provided houses for the archive and gymnasium. City head from 1843 on several terms, he funded work on the Kazan Cathedral and became an honorary citizen of Stavropol.",
+        "source": "https://stav-cbs.ru/electronic_guide/html/pointers/26_plotnikov.html",
+        "sourceLabel": "Stavropol CBS — N. M. Plotnikov"
+      },
+      {
+        "name": "Волобуевы · Volobuev",
+        "originDe": "Ignat Judowitsch Wolobujew; Stadthaupt 1822; Amtsstuben-Komplex.",
+        "originEn": "Ignat Iudovich Volobuev; city head 1822; Presence Offices complex.",
+        "aboutDe": "Ignat Judowitsch Wolobujew (geb. Ende 18. Jh.), vom Hirten zum Kaufmann 1. Gilde (1829), handelte mit Getreide und Immobilien in Stawropol. 1822 zum Stadthaupt gewählt, als die Stadt Zentrum der Kaukasus-Oblast wurde, stellte er Land an der Komissariatskaja (heute Sowetskaja) und erbaute den Komplex der Amtsstuben (Prisutstwennyje mesta), der bis heute das Stadtbild prägt.",
+        "aboutEn": "Ignat Iudovich Volobuev (b. late 18th c.), from shepherd to 1st-guild merchant (1829), traded grain and real estate in Stavropol. Elected city head in 1822 as the town became the Caucasus Oblast centre, he gave land on Komissariatskaya (today Sovetskaya) and built the Presence Offices complex that still marks the city centre.",
+        "source": "http://stavgubernia.ru/2017/06/07/kak-pastukh-kupcom-stal/",
+        "sourceLabel": "Stavropolskie gubernskie vedomosti — I. I. Volobuev"
       }
     ],
     "vocab": [
