@@ -3207,10 +3207,10 @@
         "name": "Коробейниковы · Korobeynikov",
         "originDe": "A. A. Korobejnikow; Dampfbrauerei in Werchneudinsk 1902.",
         "originEn": "A. A. Korobeynikov; steam brewery in Verkhneudinsk 1902.",
-        "aboutDe": "A. A. Korobejnikow gründete 1902 in Werchneudinsk eine Dampfbrauerei mit Dampfantrieb, 22–26 Arbeitern und einer Jahresleistung von etwa 70 000 Wedro Bier. Damit zählt das Korobejnikow-Werk zu den namentlich belegten großgewerblichen Betrieben der Stadt um die Jahrhundertwende.",
-        "aboutEn": "A. A. Korobeynikov founded in 1902 in Verkhneudinsk a steam-powered brewery with 22–26 workers and an annual output of about 70,000 vedro of beer. That places the Korobeynikov works among the city’s named large-scale industrial plants around the turn of the century.",
-        "source": "https://v-udinsk.livejournal.com/21491.html",
-        "sourceLabel": "v_udinsk — merchants K- (Korobeynikov brewery; Sib. merchants encyclopedia)"
+        "aboutDe": "A. A. Korobejnikow gründete 1902 in Werchneudinsk eine Dampfbrauerei mit 22–26 Arbeitern und einer Jahresleistung von etwa 70 000 Wedro Bier. Das Werk stand an der Mostowaja-Straße und galt als große Brauerei neben dem nur drei Arbeiter beschäftigenden Handwerksbetrieb Krawetzkis.",
+        "aboutEn": "A. A. Korobeynikov founded in 1902 in Verkhneudinsk a steam brewery with 22–26 workers and an annual output of about 70,000 vedro of beer. The plant stood on Mostovaya Street and was reckoned the large brewery beside Kravetsky’s artisan works, which employed only three workers.",
+        "source": "https://www.infpol.ru/226415-eto-pivo-lyubila-vsya-respublika-kak-rabotal-i-pochemu-ugas-ulan-udenskiy-gospivzavod/",
+        "sourceLabel": "Infpol — Korobeynikov on Mostovaya; 1902 workers/vedro also in v_udinsk K- list"
       },
       {
         "name": "Клейманы · Kleiman",
@@ -3663,6 +3663,15 @@
         "aboutEn": "Vasily Alexeevich Alekseev, a Molokan and from 1897 a 2nd-guild merchant, started in 1893 an Erlanger-system steam roller mill on the Zeya in Blagoveshchensk (yearly turnover about 170,000 rubles, medal at Nizhny Novgorod 1896). In 1899 he founded the trading house “V. A. Alekseev with Sons” (son Ivan as manager); in 1902 came the large stone mill (about 7,000 pud a day, plant about 1 million rubles) — the Amur oblast’s largest milling firm.",
         "source": "https://xn--80afg3aiou.xn--p1ai/sources/cultural/relig/relig-x=025$09.php",
         "sourceLabel": "Amur Seasons — Molokan Alekseev family mills"
+      },
+      {
+        "name": "Саяпины · Sayapin",
+        "originDe": "Brüder N. und M. Sajapin; Molokanen; Towarischtschestwo „Brüder N. und M. Sajapin“; Dampfmühle Amurskaja 17.",
+        "originEn": "Brothers N. and M. Sayapin; Molokans; Partnership “Brothers N. and M. Sayapin”; steam mill at Amurskaya 17.",
+        "aboutDe": "Die Molokanen-Brüder N. und M. Sajapin gründeten am 7. Mai 1899 in Blagoweschtschensk das Towarischtschestwo „Brüder N. und M. Sajapin“ mit 10 000 Rubel Stammkapital und bauten im selben Jahr an der Amurskaja 17 eine steinerne Dampfmühle mit etwa 3200 Pud Tagesleistung. Nach dem Umbau lief die Walzenmühle ab 15. November 1902 wieder; sie mahlte Feinmehl (Kruptschatka) auf Bellino-Fenderich- und Adolf-Bühler-Walzen, betrieb eine eigene Dampfsägerei und einen 100-PS-Lokomobil von Fleck & Söhne.",
+        "aboutEn": "Molokan brothers N. and M. Sayapin founded on 7 May 1899 in Blagoveshchensk the Partnership “Brothers N. and M. Sayapin” with 10,000 rubles capital and that same year built a stone steam mill at Amurskaya 17 with about 3,200 pud daily capacity. After rebuilding, the roller mill restarted on 15 November 1902; it ground fine flour (krupchatka) on Bellino-Fenderich and Adolf Bühler rollers, ran its own steam sawmill, and a 100 hp Fleck & Sons locomobile.",
+        "source": "https://www.amurvisit.ru/place/blagoveshchensk/725.html",
+        "sourceLabel": "Amurvisit — Sayapin steam mill, Amurskaya 17"
       }
     ],
     "vocab": [
@@ -3682,9 +3691,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "birobidzhan": {
     "leadDe": "Für Birobidzhan gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -12748,6 +12755,15 @@
         "aboutEn": "Ivan Ignatievich Laptev, a 1st-guild merchant, ran with the family the trading house “Ignaty Laptev with Sons in Vyatka” (general partnership 1891, capital 120,000 rubles) and the leather works on the Vyatka riverbank in the city. Around 1908 the plant made yuft for 433,000 rubles and goods overall for 501,399 rubles with a 180 hp steam engine and 115 workers—one of the largest leather firms in the gubernia capital.",
         "source": "https://rodnaya-vyatka.ru/blog/3521/121062",
         "sourceLabel": "Rodnaya Vyatka — Vyatka factories 1908 (Laptev leather)"
+      },
+      {
+        "name": "Поскребышевы · Poskrebyshev",
+        "originDe": "Michail Jakowlewitsch und Wassili Stepanowitsch Poskrebyschew; Wjatkaer Lederfabrikanten 2. Gilde.",
+        "originEn": "Mikhail Yakovlevich and Vasily Stepanovich Poskrebyshev; Vyatka 2nd-guild leather manufacturers.",
+        "aboutDe": "In den 1870er Jahren betrieben die Kaufleute 2. Gilde Michail Jakowlewitsch und Wassili Stepanowitsch Poskrebyschew in Wjatka eine Lederfabrik mit 80–90 Arbeitern; jährlich etwa 35 000 weiße Juchtenhäute im Wert von 210 000 Rubel. Das Werk stand in einem steinernen Gebäude und hatte eine 12-PS-Dampfmaschine zum Stampfen von Weidenrinde und zum Heben von bis zu 2500 Wedro Wasser stündlich aus der Wjatka.",
+        "aboutEn": "In the 1870s 2nd-guild merchants Mikhail Yakovlevich and Vasily Stepanovich Poskrebyshev ran a Vyatka leather works with 80–90 workers, turning out about 35,000 white yuft hides a year worth 210,000 rubles. The plant stood in a stone building and used a 12 hp steam engine to stamp willow bark and to lift up to 2,500 vedro of water an hour from the Vyatka.",
+        "source": "https://cyberleninka.ru/article/n/o-nekotoryh-chertah-razvitiya-kupecheskoy-promyshlennosti-v-vyatsko-kamskom-regione-v-kontse-xviii-nachale-xx-v",
+        "sourceLabel": "CyberLeninka — Vyatka–Kama merchant industry (Poskrebyshev)"
       }
     ],
     "vocab": [
@@ -12768,8 +12784,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "izhevsk": {
     "leadDe": "Für Izhevsk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -13736,6 +13752,15 @@
         "aboutEn": "Serafim Nikitich Chibichev co-founded with Armenian noble Artashes Khorasanov in 1891/92 in Maykop the brewery “Severny Kavkaz” (Klubnaya/Bulvarnaya corner); 1897 output worth 21,600 rubles, by 1903 about 19,700 vedro of beer. After Khorasanov left, Chibichev remained sole owner, a city-duma member and, per Yevgeny Schwartz, among the town’s richest; the brick brewhouse complex from 1910 still stands.",
         "source": "https://nashasreda.ru/armyanskie-mesta-majkopa-pivovarennyj-zavod-xarasanova-i-chibicheva/",
         "sourceLabel": "Nasha Sreda — Khorasanov & Chibichev brewery"
+      },
+      {
+        "name": "Карапетовы · Karapetov",
+        "originDe": "Stepan Karpowitsch Karapetow; armenischer Kaufmann; Ziegelei und Hotel „Rossija“ in Maikop.",
+        "originEn": "Stepan Karpovich Karapetov; Armenian merchant; brickworks and Hotel Rossiya in Maykop.",
+        "aboutDe": "Stepan Karpowitsch Karapetow, zweimal Stadtduma-Abgeordneter (1893–1897 und 1910–1913), besaß eine Ziegelei vor der Stadtgrenze; um 1900 zählte Maikop neun Ziegeleien, und Karapetow-Ziegel mit dem Stempel „K“ sind erhalten. Er besaß zudem das zweistöckige Hotel „Rossija“, das später das Rathaus von Maikop wurde; 1910 zog auch sein Bruder Ambartsum Karpowitsch in die Duma ein.",
+        "aboutEn": "Stepan Karpovich Karapetov, twice a city-duma deputy (1893–1897 and 1910–1913), owned a brickworks beyond the city line; around 1900 Maykop had nine brick plants, and Karapetov bricks stamped “K” survive. He also owned the two-storey Hotel Rossiya, later Maykop’s city hall; in 1910 his brother Ambartsum Karpovich likewise entered the duma.",
+        "source": "https://www.armmuseum.ru/news-blog/armenians-of-maykop",
+        "sourceLabel": "Armenian Museum of Moscow — Armenians of Maykop (Karapetov)"
       }
     ],
     "vocab": [
@@ -13756,8 +13781,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   }
 };
 })();
