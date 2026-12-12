@@ -1661,6 +1661,24 @@
         "aboutEn": "Aleksey Borisovich Veller was born on 9 January 1966 in Murmansk, the son of the well-known Murmansk builder Boris Naumovich Veller, and graduated from the Moscow civil-engineering institute in 1987. From 1991 he worked at the construction company “ASM” (“Agrostroymontazh”), was one of its founders and from 2000 chaired its board of directors. From 2004 he was a deputy of the Murmansk city council and chaired it from March 2009 to August 2010; on 30 November 2010 he was elected head of the city of Murmansk and held the post until October 2016, when he entered the State Duma; in 2021 he was named an honorary citizen of the hero city of Murmansk.",
         "source": "https://ru.wikipedia.org/wiki/%D0%92%D0%B5%D0%BB%D0%BB%D0%B5%D1%80,_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B5%D0%B9_%D0%91%D0%BE%D1%80%D0%B8%D1%81%D0%BE%D0%B2%D0%B8%D1%87",
         "sourceLabel": "Wikipedia — Веллер, Алексей Борисович"
+      },
+      {
+        "name": "Сотниковы · Sotnikov",
+        "originDe": "Viktor Wassiljewitsch Sotnikow (1922–2004); Vorsitzender des Murmansker Gorispolkoms 1966–1973; Ehrenbürger der Heldenstadt Murmansk (1993).",
+        "originEn": "Viktor Vasilievich Sotnikov (1922–2004); chairman of the Murmansk city executive committee 1966–1973; honorary citizen of the hero-city of Murmansk (1993).",
+        "aboutDe": "Viktor Wassiljewitsch Sotnikow, geboren 1922 in Galitsch im Gouvernement Kostroma, Absolvent des Leningrader Instituts für Eisenbahntransportingenieure und Teilnehmer am Zweiten Weltkrieg, arbeitete ab 1958 in Murmansk im Bauwesen und war 1961–1966 stellvertretender Vorsitzender des Murmansker Gorispolkoms. Von 1966 bis 1973 war er dessen Vorsitzender; in dieser Zeit setzte er gegen Pläne des Obkoms durch, dass anstelle eines Hauses der Sowjets der zentrale Stadtpark an der Platz-„Fünf Ecken“ blieb, und ließ anstelle eines baufälligen Holzhauses das Café „Junost“ errichten. Anschließend leitete er bis 1981 den Trust „Murmanskschilstroi“; 1993 wurde er Ehrenbürger der Heldenstadt Murmansk, und an seinem Wohnhaus Sofja-Perowskaja-Straße 17 erinnert eine Gedenktafel an ihn.",
+        "aboutEn": "Viktor Vasilievich Sotnikov, born in 1922 in Galich in Kostroma Governorate, a graduate of the Leningrad Institute of Railway Transport Engineers and a veteran of the Second World War, worked in construction in Murmansk from 1958 and in 1961–1966 was deputy chairman of the Murmansk city executive committee. From 1966 to 1973 he was its chairman; in that period he prevailed against the oblast party committee’s plan to put a House of Soviets on the site and kept the central city square park at Five Corners, and had the café “Yunost” built in place of a dilapidated wooden house. He then headed the Murmanskzhilstroi trust until 1981; in 1993 he was named an honorary citizen of the hero-city of Murmansk, and a memorial plaque marks his former home at 17 Sofya Perovskaya Street.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BE%D1%82%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2,_%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80_%D0%92%D0%B0%D1%81%D0%B8%D0%BB%D1%8C%D0%B5%D0%B2%D0%B8%D1%87",
+        "sourceLabel": "Wikipedia — Сотников, Виктор Васильевич; Вечерний Мурманск — Байки о мэрах Мурманска (31.08.2018, https://vmnews.ru/novosti/2018/08/31/baiki-o-merakh-murmanska)"
+      },
+      {
+        "name": "Романенко · Romanenko",
+        "originDe": "Viktor Fjodorowitsch Romanenko (geb. 1933); Vorsitzender des Murmansker Gorispolkoms Januar 1973–November 1978; Initiator des Titels „Ehrenbürger der Heldenstadt Murmansk“ (1974).",
+        "originEn": "Viktor Fyodorovich Romanenko (b. 1933); chairman of the Murmansk city executive committee January 1973–November 1978; initiator of the title “Honorary citizen of the hero-city of Murmansk” (1974).",
+        "aboutDe": "Viktor Fjodorowitsch Romanenko, geboren 1933 in Borissoglebsk in der Oblast Woronesch, Absolvent des Woronescher Ingenieurbauinstituts (1956), arbeitete ab 1956 im Murmansker Bauwesen, unter anderem als Hauptingenieur des Murmansker Wohnungsbaukombinats. Ab Juni 1968 war er Erster Stellvertreter, ab Januar 1973 Vorsitzender des Murmansker Gorispolkoms und blieb es bis November 1978; er gehörte zu den Organisatoren des Massenwohnungsbaus in Murmansk und war einer der Initiatoren der Einführung des Titels „Ehrenbürger der Heldenstadt Murmansk“ (1974). Anschließend war er Sekretär des Murmansker Obkoms für den Baukomplex; 2010 wurde er Ehrenbürger der Oblast Murmansk, und 2016 erhielt er das Ehrenzeichen „Für Verdienste um die Stadt Murmansk“.",
+        "aboutEn": "Viktor Fyodorovich Romanenko, born in 1933 in Borisoglebsk in Voronezh Oblast, a graduate of the Voronezh Civil Engineering Institute (1956), worked in Murmansk construction from 1956, including as chief engineer of the Murmansk housing-construction combine. From June 1968 he was first deputy chairman, and from January 1973 chairman, of the Murmansk city executive committee until November 1978; he was one of the organisers of mass housing construction in Murmansk and one of the initiators of the title “Honorary citizen of the hero-city of Murmansk” (1974). He then became secretary of the Murmansk oblast party committee for the construction complex; in 2010 he was named an honorary citizen of Murmansk Oblast, and in 2016 he received the badge “For services to the city of Murmansk”.",
+        "source": "https://ke-culture.gov-murman.ru/outstanding_persons/99503/",
+        "sourceLabel": "Кольский север — Романенко Виктор Фёдорович; Лексикон КС (http://lexicon.dobrohot.org/index.php/РОМАНЕНКО_Виктор_Федорович)"
       }
     ],
     "vocab": [
@@ -1680,9 +1698,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "petrozavodsk": {
     "leadDe": "Für Petrozavodsk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -4045,12 +4061,21 @@
       },
       {
         "name": "Гончаруки · Goncharuk",
-        "originDe": "Miron Iwanowitsch Gontscharuk (1912–?); Vorsitzender des Birobidschaner Gorispolkoms November 1960–Januar 1973.",
+        "originDe": "Miron Iwanowitsch Gontscharuk (geb. 1912); Vorsitzender des Birobidschaner Gorispolkoms November 1960–Januar 1973.",
         "originEn": "Miron Ivanovich Goncharuk (b. 1912); chairman of the Birobidzhan city executive committee November 1960–January 1973.",
         "aboutDe": "Miron Iwanowitsch Gontscharuk, geboren 1912 im Dorf Nowoseliza in der Ukraine, war 1950–1954 Vorsitzender des Exekutivkomitees des Stalinski-Stadtbezirks von Chabarowsk und ab 1954 in der Jüdischen Autonomen Oblast tätig; im November 1960 wurde er Vorsitzender des Birobidschaner Gorispolkoms und blieb es bis zu seinem Ruhestand im Januar 1973. In den ersten Jahren seiner Amtszeit nahm Birobidschan 1961 die Fernseh-Relaisstation mit einem 58 Meter hohen Fernsehturm in Betrieb, der Gorispolkom beantragte die Einrichtung eines Stadtkontors „Gorgas“ für die Gasversorgung, und im Oktober 1962 wurde die 435 Meter lange Brücke über die Bira abgenommen. 1965 wurde in der Scholom-Aleichem-Straße 67 ein neues Bade- und Wäschereikombinat eröffnet, und der städtische Dienstleistungskombinat bot 110 Arten von Dienstleistungen an; ausgezeichnet wurde Gontscharuk unter anderem mit dem Orden „Ehrenzeichen“.",
         "aboutEn": "Miron Ivanovich Goncharuk, born in 1912 in the village of Novoselitsa in Ukraine, chaired the executive committee of Khabarovsk’s Stalinsky district in 1950–1954 and worked in the Jewish Autonomous Oblast from 1954; in November 1960 he became chairman of the Birobidzhan city executive committee and held the post until he retired in January 1973. In the first years of his tenure Birobidzhan put its television relay station with a 58-metre TV tower into operation in 1961, the city executive committee petitioned for a city “Gorgaz” office for gas supply, and in October 1962 the 435-metre bridge over the Bira was accepted. In 1965 a new bath and laundry complex opened at 67 Sholom Aleichem Street, and the city consumer-services combine offered 110 kinds of services; Goncharuk was awarded, among other honours, the Order of the Badge of Honour.",
         "source": "https://nasledie-eao.ru/ru/book/goncharuk-miron-ivanovich",
         "sourceLabel": "Историческое и культурное наследие ЕАО (Госархив ЕАО) — Гончарук Мирон Иванович"
+      },
+      {
+        "name": "Унтевские · Untevsky",
+        "originDe": "Alexei Alexejewitsch Untewski (1939–2011); Vorsitzender des Birobidschaner Gorispolkoms März 1982–Mai 1990; Ehrenbürger von Birobidschan (1999).",
+        "originEn": "Alexei Alexeevich Untevsky (1939–2011); chairman of the Birobidzhan city executive committee March 1982–May 1990; honorary citizen of Birobidzhan (1999).",
+        "aboutDe": "Alexei Alexejewitsch Untewski, geboren 1939 im Dorf Trunowskoje in der Region Stawropol, kam 1961 mit rotem Diplom nach Birobidschan und arbeitete als Konstrukteur und später als Abteilungsleiter bei „Dalselmasch“; 1976–1982 leitete er den Bau und dann den Betrieb des Autoreparaturwerks für die BAM. Im März 1982 wurde er kommissarischer, im Juli 1982 gewählter Vorsitzender des Birobidschaner Gorispolkoms und blieb es bis Mai 1990. In diesen Jahren entstanden die Mikrobezirke Bumagina und Uschakowa sowie neue Straßen, und 1984 gingen unter anderem ein Mischfutterwerk, ein Autoreparaturwerk, ein Ziegelwerk und ein Werk für Stahlbetonfertigteile in Betrieb; gebaut wurden die Schulen Nr. 5 und 7, der Pionierpalast, das Hauptpostamt und das Gebäude der Gebietsphilharmonie, 1988 das Kunstmuseum und 1989 das pädagogische Institut. 1999 verlieh ihm die Stadtduma den Titel Ehrenbürger von Birobidschan; er starb 2011 und wurde in Birobidschan begraben.",
+        "aboutEn": "Alexei Alexeevich Untevsky, born in 1939 in the village of Trunovskoye in Stavropol Krai, came to Birobidzhan in 1961 with a red diploma and worked as a designer and later as a department head at Dalselmash; in 1976–1982 he directed the construction and then the operation of the motor-repair plant for the BAM. In March 1982 he became acting, and in July 1982 elected, chairman of the Birobidzhan city executive committee and held the post until May 1990. In those years the Bumagina and Ushakova microdistricts and new streets appeared, and in 1984 a feed mill, a motor-repair plant, a brickworks and a precast-concrete plant among others came on stream; schools Nos. 5 and 7, the Palace of Pioneers, the main post office and the oblast philharmonic building were built, the art museum in 1988 and the pedagogical institute in 1989. In 1999 the city duma named him an honorary citizen of Birobidzhan; he died in 2011 and was buried in Birobidzhan.",
+        "source": "https://riabir.ru/287438/",
+        "sourceLabel": "РИА Биробиджан — Конструктор комбайнов, директор завода, мэр … Унтевский (24.01.2021)"
       }
     ],
     "vocab": [
@@ -4071,8 +4096,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "khabarovsk": {
     "leadDe": "Für Khabarovsk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
