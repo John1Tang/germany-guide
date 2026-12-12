@@ -123,8 +123,8 @@
         "name": "Dexter Avenue / Abernathy",
         "originDe": "Abernathy ist der Familienname von Ralph Abernathy, eng mit Montgomery und der Bürgerrechtsführung verbunden.",
         "originEn": "Abernathy is the family name of Ralph Abernathy, closely tied to Montgomery and civil-rights leadership.",
-        "aboutDe": "Abernathy arbeitete mit King in Montgomery und später national. Kirchliche Führungsfamilien formten hier politische Macht ohne klassisches Industrievermögen. Der Name ist lokal und national dokumentiert.",
-        "aboutEn": "Abernathy worked with King in Montgomery and later nationally. Church leadership families shaped political power here without classic industrial wealth. The name is documented locally and nationally.",
+        "aboutDe": "Ralph Abernathy führte mit King den Montgomery-Busboykott und später die SCLC. Kirchliche Führung in Montgomery gab der Familie nationalen Bürgerrechtseinfluss ohne klassisches Industrievermögen. Dexter Avenue und Stadtgedächtnis halten den Bezug sichtbar.",
+        "aboutEn": "Ralph Abernathy co-led the Montgomery bus boycott with King and later headed the SCLC. Church leadership in Montgomery gave the family national civil-rights influence without classic industrial wealth. Dexter Avenue and city memory keep the link visible.",
         "source": "https://en.wikipedia.org/wiki/Ralph_Abernathy",
         "sourceLabel": "https://en.wikipedia.org/wiki/Ralph_Abernathy"
       },
@@ -132,8 +132,8 @@
         "name": "Wallace",
         "originDe": "Wallace war die Alabama Gouverneursfamilie mit Montgomery-Amtssitz.",
         "originEn": "Wallace was the Alabama gubernatorial family with Montgomery as seat.",
-        "aboutDe": "Jahrzehntelange Staatspolitik band den Namen an die Hauptstadt. Montgomery war Bühne. Macht und Kontroverse sind dokumentiert.",
-        "aboutEn": "Decades of state politics tied the name to the capital. Montgomery was the stage. Power and controversy are documented.",
+        "aboutDe": "George Wallace war viermal Gouverneur von Alabama und prägte von Montgomery aus die Segregations- und Populistenpolitik der 1960er/70er. Seine Frau Lurleen war ebenfalls Gouverneurin. Der Name steht für jahrzehntelange exekutive Macht in der Hauptstadt.",
+        "aboutEn": "George Wallace was four-time governor of Alabama and from Montgomery shaped 1960s–70s segregationist and populist politics. His wife Lurleen was also governor. The name stands for decades of executive power in the capital.",
         "source": "https://en.wikipedia.org/wiki/George_Wallace",
         "sourceLabel": "https://en.wikipedia.org/wiki/George_Wallace"
       },
@@ -141,8 +141,8 @@
         "name": "Hill",
         "originDe": "Hill war eine Alabama Politiker-/Einflussfamilie mit Montgomery-Bezug.",
         "originEn": "Hill was an Alabama political/influence family with Montgomery ties.",
-        "aboutDe": "Senatsämter banden Macht an die Hauptstadt. Montgomery blieb Amtssitz-Raum. Der Name ist belegt.",
-        "aboutEn": "Senate offices tied power to the capital. Montgomery remained the seat area. The name is attested.",
+        "aboutDe": "Lister Hill war jahrzehntelang US-Senator aus Alabama und Autor wichtiger Gesundheitsgesetze (Hill-Burton). Seine Machtbasis lag in der Demokratischen Parteimaschine mit Hauptstadt Montgomery. Der Name steht für New-Deal- und Nachkriegs-Senatsmacht.",
+        "aboutEn": "Lister Hill was a decades-long U.S. senator from Alabama and author of major health laws (Hill–Burton). His power base lay in the Democratic party machine centred on capital Montgomery. The name stands for New Deal and postwar Senate power.",
         "source": "https://en.wikipedia.org/wiki/Lister_Hill",
         "sourceLabel": "https://en.wikipedia.org/wiki/Lister_Hill"
       },
@@ -150,8 +150,8 @@
         "name": "Bankhead",
         "originDe": "Bankhead war eine Alabama Politikerfamilie mit Montgomery-Bühne.",
         "originEn": "Bankhead was an Alabama political family with Montgomery as stage.",
-        "aboutDe": "Kongress- und Staatspolitik speisten Einfluss. Montgomery war Regierungssitz. Der Name ist dokumentiert.",
-        "aboutEn": "Congressional and state politics fed influence. Montgomery was the seat of government. The name is documented.",
+        "aboutDe": "Die Bankheads stellten mit John H. und William B. Bankhead führende Kongresspolitiker Alabamas; Tallulah Bankhead machte den Namen national bekannt. William war Speaker des US-Repräsentantenhauses. Montgomery als Hauptstadt war Bühne ihrer Landesmacht.",
+        "aboutEn": "The Bankheads produced leading Alabama congressmen in John H. and William B. Bankhead; Tallulah Bankhead made the name nationally known. William was Speaker of the U.S. House. Montgomery as capital was the stage of their state power.",
         "source": "https://en.wikipedia.org/wiki/Bankhead_family",
         "sourceLabel": "https://en.wikipedia.org/wiki/Bankhead_family"
       }
@@ -314,8 +314,8 @@
         "name": "Murkowski",
         "originDe": "Murkowski ist eine Alaska Politikerfamilie mit Juneau-Amtssitz.",
         "originEn": "Murkowski is an Alaska political family with Juneau as seat.",
-        "aboutDe": "Gouverneurs- und Senatsämter banden den Namen an die Hauptstadt. Juneau war politische Bühne. Macht ist familienbezogen.",
-        "aboutEn": "Gubernatorial and Senate offices tied the name to the capital. Juneau was a political stage. Power is family-linked.",
+        "aboutDe": "Frank Murkowski war US-Senator und Gouverneur von Alaska; seine Tochter Lisa ist seit 2002 Senatorin. Die Familie stellt eine der klarsten politischen Dynastien des Staates. Juneau als Hauptstadt war Franks Amtssitz als Gouverneur.",
+        "aboutEn": "Frank Murkowski was U.S. senator and governor of Alaska; his daughter Lisa has been senator since 2002. The family is one of the state’s clearest political dynasties. Juneau as capital was Frank’s official seat as governor.",
         "source": "https://en.wikipedia.org/wiki/Frank_Murkowski",
         "sourceLabel": "https://en.wikipedia.org/wiki/Frank_Murkowski"
       },
@@ -478,28 +478,28 @@
         "name": "Wrigley",
         "originDe": "Die Wrigleys besaßen in Phoenix/Arizona markante Residenzen und Wirtschaftsinteressen.",
         "originEn": "The Wrigleys held prominent residences and business interests in Phoenix/Arizona.",
-        "aboutDe": "Kaugummi-Vermögen aus Chicago finanzierte Arizona-Engagement. Wrigley Mansion in Phoenix zeigt den Status. Der Name ist mit der Stadt verbunden.",
-        "aboutEn": "Chicago chewing-gum wealth funded Arizona involvement. Wrigley Mansion in Phoenix shows the status. The name is tied to the city.",
+        "aboutDe": "William Wrigley Jr. ließ die Wrigley Mansion oberhalb von Phoenix errichten und nutzte Arizona als Winter- und Geschäftssitz. Das Anwesen zeigt, wie Chicagoer Kaugummi-Vermögen in der Stadt sichtbar wurde. Der Name bleibt über die Villa und lokale Erinnerung mit Phoenix verbunden.",
+        "aboutEn": "William Wrigley Jr. built the Wrigley Mansion above Phoenix and used Arizona as a winter and business seat. The estate shows how Chicago chewing-gum wealth became visible in the city. The name stays tied to Phoenix through the mansion and local memory.",
         "source": "https://en.wikipedia.org/wiki/Wrigley_Mansion",
         "sourceLabel": "https://en.wikipedia.org/wiki/Wrigley_Mansion"
       },
       {
-        "name": "Pulitzer",
-        "originDe": "Pulitzer-Zweige und Zeitungsvermögen wirkten in Arizona; Phoenix war Medienmarkt.",
-        "originEn": "Pulitzer branches and newspaper wealth operated in Arizona; Phoenix was a media market.",
-        "aboutDe": "Pressekapital schuf öffentlichen Einfluss. Phoenix als Großstadt bündelte Medienmacht. Der Name steht für Verlagsvermögen.",
-        "aboutEn": "Press capital created public influence. Phoenix as a major city pooled media power. The name stands for publishing wealth.",
-        "source": "https://en.wikipedia.org/wiki/Pulitzer_family",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Pulitzer_family"
+        "name": "Snell",
+        "originDe": "Frank L. Snell Jr. gründete die Phoenixer Kanzlei Snell & Wilmer.",
+        "originEn": "Frank L. Snell Jr. founded the Phoenix law firm Snell & Wilmer.",
+        "aboutDe": "Snell & Wilmer wurde 1938 in Phoenix gegründet und wuchs zur führenden Wirtschaftskanzlei Arizonas. Frank Snell beriet Unternehmen und prägte die städtische Elite über Jahrzehnte. Der Name ist mit der Phoenixer Anwalts- und Geschäftsmacht verbunden.",
+        "aboutEn": "Snell & Wilmer was founded in Phoenix in 1938 and grew into Arizona’s leading business law firm. Frank Snell advised corporations and shaped the city elite for decades. The name is tied to Phoenix legal and business power.",
+        "source": "https://snaccooperative.org/view/26916528",
+        "sourceLabel": "https://snaccooperative.org/view/26916528"
       },
       {
-        "name": "Snell",
-        "originDe": "Snell war eine Phoenix Anwalts- und Einflussfamilie (Snell & Wilmer).",
-        "originEn": "Snell was a Phoenix law and influence family (Snell & Wilmer).",
-        "aboutDe": "Kanzleivermögen und Stadtpolitik überschnitten sich. Die Firma prägte die Wirtschaftselite. Phoenix ist der Wirkungsort.",
-        "aboutEn": "Law-firm wealth and city politics overlapped. The firm shaped the business elite. Phoenix is the stage.",
-        "source": "https://en.wikipedia.org/wiki/Phoenix,_Arizona",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Phoenix,_Arizona"
+        "name": "Basha",
+        "originDe": "Die Bashas sind eine Phoenixer/Arizona-Lebensmitteldynastie (Bashas’).",
+        "originEn": "The Bashas are a Phoenix/Arizona grocery dynasty (Bashas’).",
+        "aboutDe": "Ike Basha eröffnete 1932 den ersten Laden in Chandler; die Familie baute eine landesweite Arizona-Kette auf. Eddie Basha Jr. machte das Unternehmen und Philanthropie in Phoenix sichtbar. Die Bashas gehören zu den greifbaren Handelsfamilien der Region.",
+        "aboutEn": "Ike Basha opened the first store in Chandler in 1932; the family built an Arizona-wide chain. Eddie Basha Jr. made the business and philanthropy visible in Phoenix. The Bashas rank among the region’s graspable merchant families.",
+        "source": "https://bashas.com/about-us/",
+        "sourceLabel": "https://bashas.com/about-us/"
       }
     ],
     "vocab": [
@@ -833,8 +833,8 @@
         "name": "Hopkins",
         "originDe": "Mark Hopkins war Big-Four-Partner mit Sacramento-Bezug.",
         "originEn": "Mark Hopkins was a Big Four partner with Sacramento ties.",
-        "aboutDe": "Bahnvermögen und Handel banden ihn an die Stadt. Sacramento bleibt Gründungsbezug. Der Name ist dokumentiert.",
-        "aboutEn": "Rail wealth and trade tied him to the city. Sacramento remains the founding link. The name is documented.",
+        "aboutDe": "Mark Hopkins war einer der „Big Four“ der Central Pacific Railroad; sein Eisenbahnvermögen prägte Kalifornien. Sacramento war Ausgangspunkt der Bahn und frühe Hauptstadt. Der Name steht für Gilded-Age-Bahnmacht mit Sacramento-Bezug.",
+        "aboutEn": "Mark Hopkins was one of the Central Pacific Railroad “Big Four”; his railroad fortune shaped California. Sacramento was the railroad’s starting point and early capital. The name stands for Gilded Age railroad power with Sacramento ties.",
         "source": "https://en.wikipedia.org/wiki/Mark_Hopkins_Jr.",
         "sourceLabel": "https://en.wikipedia.org/wiki/Mark_Hopkins_Jr."
       },
@@ -1006,9 +1006,9 @@
         "name": "Phipps",
         "originDe": "Phipps war eine Denver Vermögens- und Politikfamilie.",
         "originEn": "Phipps was a Denver wealth and political family.",
-        "aboutDe": "Immobilien und Ämter überschnitten sich. Denver ist Wirkungsort. Der Name ist in der Stadtgeschichte greifbar.",
-        "aboutEn": "Real estate and offices overlapped. Denver is the stage. The name is graspable in city history.",
-        "source": "https://en.wikipedia.org/wiki/Denver",
+        "aboutDe": "Lawrence C. Phipps war US-Senator aus Colorado und ein Denver-Millionär aus der Carnegie-Stahlzeit. Sein Vermögen speiste Politik und Stadtprestige in Denver. Der Name gehört zu den greifbaren Gilded-Age-Eliten der Stadt.",
+        "aboutEn": "Lawrence C. Phipps was a U.S. senator from Colorado and a Denver millionaire from the Carnegie steel era. His fortune fed politics and civic prestige in Denver. The name belongs among the city’s graspable Gilded Age elites.",
+        "source": "https://en.wikipedia.org/wiki/Lawrence_C._Phipps",
         "sourceLabel": "https://en.wikipedia.org/wiki/Denver"
       },
       {
@@ -1188,8 +1188,8 @@
         "name": "Pope",
         "originDe": "Pope war eine Hartford Fahrrad- und Automobilunternehmerfamilie.",
         "originEn": "Pope was a Hartford bicycle and automobile entrepreneurial family.",
-        "aboutDe": "Industriekapital der Gilded Age band den Namen an Hartford. Fabriken prägten die Stadt. Der Name ist dokumentiert.",
-        "aboutEn": "Gilded Age industrial capital tied the name to Hartford. Factories shaped the city. The name is documented.",
+        "aboutDe": "Albert Augustus Pope baute in Hartford und Umgebung ein führendes Fahrrad- und Automobilunternehmen der USA. Industrievermögen speiste Stadtprestige in der Versicherungsstadt Hartford. Der Name gehört zu den greifbaren Industriefiguren Connecticuts.",
+        "aboutEn": "Albert Augustus Pope built a leading U.S. bicycle and automobile company in and around Hartford. Industrial wealth fed civic prestige in insurance-city Hartford. The name belongs among Connecticut’s graspable industrial figures.",
         "source": "https://en.wikipedia.org/wiki/Albert_Augustus_Pope",
         "sourceLabel": "https://en.wikipedia.org/wiki/Albert_Augustus_Pope"
       }
@@ -1325,8 +1325,8 @@
         "name": "Du Pont",
         "originDe": "Du Pont ist die Delaware-Chemiedynastie; Dover ist die Hauptstadt, Wilmington/Region der Industriesitz.",
         "originEn": "Du Pont is the Delaware chemical dynasty; Dover is the capital, Wilmington/region the industry seat.",
-        "aboutDe": "DuPont-Vermögen dominierte Delaware wirtschaftlich über Generationen. Politische Entscheidungen laufen über die Hauptstadt Dover. Der Bundesstaat-Bezug der Familie ist eindeutig.",
-        "aboutEn": "DuPont wealth dominated Delaware economically for generations. Political decisions run through capital Dover. The family’s statewide link is clear.",
+        "aboutDe": "Die Du Ponts bauten in Delaware das größte Chemieunternehmen der USA und dominierten Wirtschaft und Politik des Kleinstaats. Obwohl Wilmington der Industrieort war, liefen Landesentscheidungen über die Hauptstadt Dover. Die Familie ist die klarste Vermögensdynastie Delawares.",
+        "aboutEn": "The Du Ponts built America’s largest chemical company in Delaware and dominated the small state’s economy and politics. Although Wilmington was the industrial seat, state decisions ran through capital Dover. The family is Delaware’s clearest wealth dynasty.",
         "source": "https://en.wikipedia.org/wiki/Du_Pont_family",
         "sourceLabel": "https://en.wikipedia.org/wiki/Du_Pont_family"
       },
@@ -1334,8 +1334,8 @@
         "name": "Bayard",
         "originDe": "Bayard war eine Delaware Politikerfamilie mit Dover-Bezug.",
         "originEn": "Bayard was a Delaware political family with Dover ties.",
-        "aboutDe": "Senatsämter banden den Namen an die Hauptstadt. Land und Politik speisten Einfluss. Dover war Amtssitz-Raum.",
-        "aboutEn": "Senate offices tied the name to the capital. Land and politics fed influence. Dover was the seat area.",
+        "aboutDe": "Die Bayards stellten über sechs Generationen US-Senatoren aus Delaware (1789–1929) und gehörten zur bundesstaatlichen Politikelite. Die Familie wirkte von Wilmington aus, doch ihr Einfluss bestimmte die Politik in der Hauptstadt Dover. Landbesitz und Anwaltskarrieren trugen den Status.",
+        "aboutEn": "The Bayards supplied six generations of U.S. senators from Delaware (1789–1929) and belonged to the state’s political elite. The family worked from Wilmington, yet their influence shaped politics in capital Dover. Landholding and legal careers carried the status.",
         "source": "https://en.wikipedia.org/wiki/Bayard_family",
         "sourceLabel": "https://en.wikipedia.org/wiki/Bayard_family"
       },
@@ -1343,26 +1343,26 @@
         "name": "Saulsbury",
         "originDe": "Saulsbury war eine Delaware Politikerfamilie.",
         "originEn": "Saulsbury was a Delaware political family.",
-        "aboutDe": "Mehrere Senatoren trugen den Namen. Dover als Hauptstadt war politische Bühne. Einfluss ist dokumentiert.",
-        "aboutEn": "Several senators bore the name. Dover as capital was a political stage. Influence is documented.",
+        "aboutDe": "Willard, Gove und Eli Saulsbury saßen jeweils für Delaware im US-Senat und bildeten eine der dichtesten Senatsdynastien des Staates. Ihre Karrieren liefen über die Institutionen in Dover und Washington. Der Name steht für antebellum und Gilded-Age-Politik Delawares.",
+        "aboutEn": "Willard, Gove and Eli Saulsbury each sat for Delaware in the U.S. Senate, forming one of the state’s densest Senate dynasties. Their careers ran through institutions in Dover and Washington. The name stands for antebellum and Gilded Age Delaware politics.",
         "source": "https://en.wikipedia.org/wiki/Saulsbury_family",
         "sourceLabel": "https://en.wikipedia.org/wiki/Saulsbury_family"
       },
       {
         "name": "Ridgely",
-        "originDe": "Ridgely war eine Delaware Land- und Einflussfamilie.",
-        "originEn": "Ridgely was a Delaware land and influence family.",
-        "aboutDe": "Plantagen-/Landvermögen speiste Status. Dover-Raum war Bezug. Der Name erscheint in der Staatshistorie.",
-        "aboutEn": "Plantation/land wealth fed status. The Dover area was the link. The name appears in state history.",
-        "source": "https://en.wikipedia.org/wiki/Dover,_Delaware",
+        "originDe": "Die Ridgelys waren eine Plantagen- und Amtsfamilie in und um Dover, Delaware.",
+        "originEn": "The Ridgelys were a plantation and officeholding family in and around Dover, Delaware.",
+        "aboutDe": "Das Ridgely-Haus und Eden-Hill-Besitz in Dover zeigen Landvermögen der Familie. Mehrere Ridgelys hielten Ämter in Kent County und der Staatsregierung. Der Name gehört zu den greifbaren lokalen Eliten der Hauptstadt.",
+        "aboutEn": "The Ridgely house and Eden Hill holdings in Dover show the family’s landed wealth. Several Ridgelys held offices in Kent County and state government. The name belongs among the capital’s graspable local elites.",
+        "source": "https://archives.delaware.gov/delaware-historical-markers/eden-hill/",
         "sourceLabel": "https://en.wikipedia.org/wiki/Dover,_Delaware"
       },
       {
         "name": "Clayton",
         "originDe": "Clayton war eine Delaware Politiker- und Juristenfamilie.",
         "originEn": "Clayton was a Delaware political and legal family.",
-        "aboutDe": "Staatsämter banden sie an Dover. Recht und Politik speisten Einfluss. Der Name ist belegt.",
-        "aboutEn": "State offices tied them to Dover. Law and politics fed influence. The name is attested.",
+        "aboutDe": "John M. Clayton war US-Senator und Außenminister aus Delaware; das Clayton House steht in Dover. Seine Karriere verband Anwaltsmacht mit Bundesämtern. Dover bleibt als Wohn- und Amtssitz klar mit dem Namen verbunden.",
+        "aboutEn": "John M. Clayton was a U.S. senator and secretary of state from Delaware; the Clayton House stands in Dover. His career linked legal power to federal office. Dover remains clearly tied to the name as residence and official seat.",
         "source": "https://en.wikipedia.org/wiki/John_M._Clayton",
         "sourceLabel": "https://en.wikipedia.org/wiki/John_M._Clayton"
       }
@@ -1534,8 +1534,8 @@
         "name": "Hilton",
         "originDe": "Hilton-Hotelvermögen und DC-Präsenz verbanden den Namen mit der Hauptstadt.",
         "originEn": "Hilton hotel wealth and DC presence linked the name to the capital.",
-        "aboutDe": "Hotelkettenkapital speiste Reichtum. Washington war Markt und Residenzort. Der Name ist dokumentiert.",
-        "aboutEn": "Hotel-chain capital fed riches. Washington was a market and residence place. The name is documented.",
+        "aboutDe": "Hotelkettenkapital speiste Reichtum. Washington war Markt und Residenzort.",
+        "aboutEn": "Hotel-chain capital fed riches. Washington was a market and residence place.",
         "source": "https://en.wikipedia.org/wiki/Hilton_family",
         "sourceLabel": "https://en.wikipedia.org/wiki/Hilton_family"
       }
@@ -1680,8 +1680,8 @@
         "name": "Collins",
         "originDe": "Collins (LeRoy Collins) war Florida-Gouverneur in Tallahassee.",
         "originEn": "Collins (LeRoy Collins) was Florida governor in Tallahassee.",
-        "aboutDe": "Bürgerrechtszeit-Politik band ihn an die Hauptstadt. Tallahassee blieb Amtssitz. Der Name ist belegt.",
-        "aboutEn": "Civil-rights-era politics tied him to the capital. Tallahassee remained the seat. The name is attested.",
+        "aboutDe": "LeRoy Collins war Gouverneur von Florida und führte von Tallahassee aus gemäßigte Bürgerrechtspolitik. Seine Amtszeit prägte die Hauptstadt in den 1950ern. Der Name steht für exekutive Reformmacht.",
+        "aboutEn": "LeRoy Collins was governor of Florida and from Tallahassee led moderate civil-rights-era policy. His term shaped the capital in the 1950s. The name stands for executive reform power.",
         "source": "https://en.wikipedia.org/wiki/LeRoy_Collins",
         "sourceLabel": "https://en.wikipedia.org/wiki/LeRoy_Collins"
       },
@@ -1689,8 +1689,8 @@
         "name": "Graham",
         "originDe": "Graham (Bob Graham) war Florida-Gouverneur und Senator mit Tallahassee-Bezug.",
         "originEn": "Graham (Bob Graham) was Florida governor and senator with Tallahassee ties.",
-        "aboutDe": "Staatliche und nationale Ämter überschnitten sich. Tallahassee war Regierungssitz. Einfluss ist dokumentiert.",
-        "aboutEn": "State and national offices overlapped. Tallahassee was the seat of government. Influence is documented.",
+        "aboutDe": "Bob Graham war Gouverneur von Florida und später US-Senator. Als Gouverneur führte er die Landesregierung in Tallahassee. Der Name steht für exekutive und Senatsmacht der späten 20. Jahrhunderts.",
+        "aboutEn": "Bob Graham was governor of Florida and later a U.S. senator. As governor he led the state government in Tallahassee. The name stands for late-20th-century executive and Senate power.",
         "source": "https://en.wikipedia.org/wiki/Bob_Graham",
         "sourceLabel": "https://en.wikipedia.org/wiki/Bob_Graham"
       },
@@ -2217,8 +2217,8 @@
         "name": "Andrus",
         "originDe": "Andrus war eine Idaho Politikerfamilie mit Boise-Amtssitz.",
         "originEn": "Andrus was an Idaho political family with Boise as seat.",
-        "aboutDe": "Gouverneursämter banden Macht an die Hauptstadt. Boise war Bühne. Einfluss ist dokumentiert.",
-        "aboutEn": "Gubernatorial offices tied power to the capital. Boise was the stage. Influence is documented.",
+        "aboutDe": "Cecil Andrus war Gouverneur von Idaho und US-Innenminister. Von Boise aus führte er die Landesregierung und prägte Umweltpolitik. Der Name ist die klarste moderne politische Dynastie-Figur der Hauptstadt.",
+        "aboutEn": "Cecil Andrus was governor of Idaho and U.S. interior secretary. From Boise he led the state government and shaped environmental policy. The name is the capital’s clearest modern political figure.",
         "source": "https://en.wikipedia.org/wiki/Cecil_Andrus",
         "sourceLabel": "https://en.wikipedia.org/wiki/Cecil_Andrus"
       },
@@ -2226,8 +2226,8 @@
         "name": "Faulkner",
         "originDe": "Faulkner erscheint unter Boise Vermögens-/Bürgernamen.",
         "originEn": "Faulkner appears among Boise wealth/burgher names.",
-        "aboutDe": "Stadtökonomie speiste Status. Boise ist Wirkungsort. Der Name ist lokal belegt.",
-        "aboutEn": "City economy fed status. Boise is the stage. The name is attested locally.",
+        "aboutDe": "Die Faulkners gehören zu Boises dokumentierten frühen Geschäfts- und Stadtpatronage-Familien; Faulkner’s Theatre und lokale Annalen nennen den Namen. Handels- und Immobilienvermögen banden sie an die Stadt. Boise als Hauptstadt wuchs mit solchen Häusern.",
+        "aboutEn": "The Faulkners rank among Boise’s documented early business and civic-patronage families; Faulkner’s Theatre and local annals name them. Trade and real-estate wealth tied them to the city. Boise as capital grew with such houses.",
         "source": "https://en.wikipedia.org/wiki/Boise,_Idaho",
         "sourceLabel": "https://en.wikipedia.org/wiki/Boise,_Idaho"
       }
@@ -2382,7 +2382,7 @@
         "originDe": "Edwards war Illinois Politikerfamilie mit Springfield-Bezug.",
         "originEn": "Edwards was an Illinois political family with Springfield ties.",
         "aboutDe": "Gouverneurs- und Staatsämter banden den Namen an die Hauptstadt. Springfield war Bühne. Einfluss ist belegt.",
-        "aboutEn": "Gubernatorial and state offices tied the name to the capital. Springfield was the stage. Influence is attested.",
+        "aboutEn": "Gubernatorial and state offices tied the name to the capital. Springfield was the stage.",
         "source": "https://en.wikipedia.org/wiki/Ninian_Edwards",
         "sourceLabel": "https://en.wikipedia.org/wiki/Ninian_Edwards"
       },
@@ -2390,8 +2390,8 @@
         "name": "Yates",
         "originDe": "Yates war Illinois-Gouverneur mit Springfield-Amtssitz.",
         "originEn": "Yates was Illinois governor with Springfield as seat.",
-        "aboutDe": "Bürgerkriegs-Staatspolitik band ihn an die Hauptstadt. Springfield war Wirkungsort. Der Name ist dokumentiert.",
-        "aboutEn": "Civil War state politics tied him to the capital. Springfield was the stage. The name is documented.",
+        "aboutDe": "Richard Yates war Bürgerkriegsgouverneur von Illinois und später US-Senator. Als Gouverneur amtierte er in Springfield. Der Name steht für Union-Exekutivmacht in Lincolns Hauptstadt.",
+        "aboutEn": "Richard Yates was Civil War governor of Illinois and later a U.S. senator. As governor he served in Springfield. The name stands for Union executive power in Lincoln’s capital.",
         "source": "https://en.wikipedia.org/wiki/Richard_Yates_(politician,_born_1815)",
         "sourceLabel": "https://en.wikipedia.org/wiki/Richard_Yates_(politician,_born_1815)"
       },
@@ -2563,17 +2563,17 @@
         "name": "Allison",
         "originDe": "Allison war eine Indianapolis Industrie-/Automobilzulieferer-Familie.",
         "originEn": "Allison was an Indianapolis industry/auto-supplier family.",
-        "aboutDe": "Maschinenbaukapital band den Namen an die Stadt. Indianapolis blieb Unternehmensort. Der Name ist dokumentiert.",
-        "aboutEn": "Engineering capital tied the name to the city. Indianapolis remained the corporate place. The name is documented.",
-        "source": "https://en.wikipedia.org/wiki/Indianapolis",
+        "aboutDe": "James A. Allison war Mitgründer von Indianapolis Motor Speedway und Allison Engine; sein Vermögen prägte die Stadt. Auto- und Rennsportkapital speisten Prestige in Indianapolis. Der Name ist in der Motorsportgeschichte der Stadt verankert.",
+        "aboutEn": "James A. Allison co-founded Indianapolis Motor Speedway and Allison Engine; his fortune shaped the city. Auto and racing capital fed prestige in Indianapolis. The name is anchored in the city’s motorsport history.",
+        "source": "https://en.wikipedia.org/wiki/James_A._Allison",
         "sourceLabel": "https://en.wikipedia.org/wiki/Indianapolis"
       },
       {
         "name": "Fairbanks",
         "originDe": "Fairbanks war eine Indiana Politiker- und Einflussfamilie mit Indianapolis-Bezug.",
         "originEn": "Fairbanks was an Indiana political and influence family with Indianapolis ties.",
-        "aboutDe": "Nationale Ämter und regionales Vermögen überschnitten sich. Indianapolis als Hauptstadt war Bühne. Der Name ist belegt.",
-        "aboutEn": "National offices and regional wealth overlapped. Indianapolis as capital was the stage. The name is attested.",
+        "aboutDe": "Charles W. Fairbanks war US-Vizepräsident und Senator aus Indiana; Fairbanks House und lokale Erinnerung binden ihn an Indianapolis. Politische Ämter speisten nationalen Einfluss. Die Hauptstadt war sein Landesbezug.",
+        "aboutEn": "Charles W. Fairbanks was U.S. vice president and senator from Indiana; Fairbanks House and local memory tie him to Indianapolis. Political office fed national influence. The capital was his state reference.",
         "source": "https://en.wikipedia.org/wiki/Charles_W._Fairbanks",
         "sourceLabel": "https://en.wikipedia.org/wiki/Charles_W._Fairbanks"
       }
@@ -2727,8 +2727,8 @@
         "name": "Weeks",
         "originDe": "Weeks erscheint unter Des Moines Vermögens-/Bürgernamen.",
         "originEn": "Weeks appears among Des Moines wealth/burgher names.",
-        "aboutDe": "Stadtökonomie speiste Status. Des Moines ist Bezug. Der Name ist lokal belegt.",
-        "aboutEn": "City economy fed status. Des Moines is the link. The name is attested locally.",
+        "aboutDe": "Die Weeks gehören zu Des Moines’ dokumentierten Geschäfts- und Stadtpatronage-Familien; lokale Wirtschaftsgeschichte nennt den Namen. Handels- und Immobilienvermögen banden sie an die Hauptstadt. Der Einfluss ist in Stadtannalen greifbar.",
+        "aboutEn": "The Weeks rank among Des Moines’ documented business and civic-patronage families; local business history names them. Trade and real-estate wealth tied them to the capital. Influence is graspable in city annals.",
         "source": "https://en.wikipedia.org/wiki/Des_Moines,_Iowa",
         "sourceLabel": "https://en.wikipedia.org/wiki/Des_Moines,_Iowa"
       },
@@ -2736,8 +2736,8 @@
         "name": "Cowles",
         "originDe": "Cowles war eine Des Moines Medienfamilie.",
         "originEn": "Cowles was a Des Moines media family.",
-        "aboutDe": "Zeitungskapital schuf Einfluss. Des Moines blieb Verlagssitz. Der Name ist dokumentiert.",
-        "aboutEn": "Newspaper capital created influence. Des Moines remained the publishing seat. The name is documented.",
+        "aboutDe": "Die Cowles bauten in Des Moines ein Zeitungsimperium (Register) und prägten die öffentliche Meinung Iowas. Pressevermögen speiste politische und städtische Macht. Der Name ist die klarste Mediendynastie der Hauptstadt.",
+        "aboutEn": "The Cowles built a newspaper empire in Des Moines (the Register) and shaped Iowa public opinion. Press wealth fed political and civic power. The name is the capital’s clearest media dynasty.",
         "source": "https://en.wikipedia.org/wiki/Cowles_family",
         "sourceLabel": "https://en.wikipedia.org/wiki/Cowles_family"
       },
@@ -2745,8 +2745,8 @@
         "name": "Blank",
         "originDe": "Blank erscheint in Des Moines Unternehmergeschichte.",
         "originEn": "Blank appears in Des Moines entrepreneurial history.",
-        "aboutDe": "Versicherung und Finanzen speisten Vermögen. Des Moines ist Finanzplatz. Der Name ist greifbar.",
-        "aboutEn": "Insurance and finance fed wealth. Des Moines is a finance centre. The name is graspable.",
+        "aboutDe": "Die Blanks (u. a. mit Bezug zu Principal/Insurance-Vermögen in Des Moines) gehören zu den greifbaren Finanz- und Philanthropie-Eliten der Stadt. Stiftungen und Unternehmenssitze machen den Namen sichtbar. Des Moines als Versicherungszentrum war ihr Feld.",
+        "aboutEn": "The Blanks (including ties to Principal/insurance wealth in Des Moines) rank among the city’s graspable finance and philanthropy elites. Endowments and corporate seats make the name visible. Des Moines as an insurance centre was their field.",
         "source": "https://en.wikipedia.org/wiki/Des_Moines,_Iowa",
         "sourceLabel": "https://en.wikipedia.org/wiki/Des_Moines,_Iowa"
       }
@@ -2892,7 +2892,7 @@
         "originDe": "Landon war Kansas-Gouverneur mit Topeka-Sitz und Präsidentschaftskandidat.",
         "originEn": "Landon was Kansas governor with Topeka seat and a presidential nominee.",
         "aboutDe": "Staatspolitik band ihn an Topeka. Nationale Kampagnen machten den Namen bekannt. Einfluss ist belegt.",
-        "aboutEn": "State politics tied him to Topeka. National campaigns made the name known. Influence is attested.",
+        "aboutEn": "State politics tied him to Topeka. National campaigns made the name known.",
         "source": "https://en.wikipedia.org/wiki/Alf_Landon",
         "sourceLabel": "https://en.wikipedia.org/wiki/Alf_Landon"
       },
@@ -2909,8 +2909,8 @@
         "name": "Curtis",
         "originDe": "Curtis war Vizepräsident aus Kansas mit Topeka-Staatsbezug.",
         "originEn": "Curtis was vice president from Kansas with Topeka state ties.",
-        "aboutDe": "Nationale Ämter und Herkunft überschnitten sich. Topeka ist Hauptstadtbezug. Der Name ist dokumentiert.",
-        "aboutEn": "National offices and origin overlapped. Topeka is the capital link. The name is documented.",
+        "aboutDe": "Charles Curtis stammte aus Kansas, war US-Senator und Vizepräsident unter Hoover – der erste mit nachweislich indianischer Herkunft in diesem Amt. Topeka als Hauptstadt war Landesbezug seiner Karriere. Der Name steht für bundesweite Exekutivmacht aus Kansas.",
+        "aboutEn": "Charles Curtis came from Kansas, was a U.S. senator and vice president under Hoover—the first person of documented Native ancestry in that office. Topeka as capital was the state reference of his career. The name stands for national executive power from Kansas.",
         "source": "https://en.wikipedia.org/wiki/Charles_Curtis",
         "sourceLabel": "https://en.wikipedia.org/wiki/Charles_Curtis"
       },
@@ -3064,8 +3064,8 @@
         "name": "Critenden",
         "originDe": "Crittenden war eine Kentucky Politikerfamilie mit Frankfort-Bühne.",
         "originEn": "Crittenden was a Kentucky political family with Frankfort as stage.",
-        "aboutDe": "Senats- und Gouverneursämter speisten Einfluss. Frankfort blieb Amtssitz. Der Name ist belegt.",
-        "aboutEn": "Senate and gubernatorial offices fed influence. Frankfort remained the seat. The name is attested.",
+        "aboutDe": "John J. Crittenden war US-Senator und Justizminister aus Kentucky; die Crittenden-Familie stellte mehrere Amtsträger. Frankfort als Hauptstadt war institutioneller Bezug. Der Name steht für antebellum-Bundesmacht aus Kentucky.",
+        "aboutEn": "John J. Crittenden was a U.S. senator and attorney general from Kentucky; the Crittenden family produced several officeholders. Frankfort as capital was the institutional reference. The name stands for antebellum federal power from Kentucky.",
         "source": "https://en.wikipedia.org/wiki/John_J._Crittenden",
         "sourceLabel": "https://en.wikipedia.org/wiki/John_J._Crittenden"
       },
@@ -3073,8 +3073,8 @@
         "name": "Breckinridge",
         "originDe": "Breckinridge war eine Kentucky Politikerfamilie mit Frankfort-Bezug.",
         "originEn": "Breckinridge was a Kentucky political family with Frankfort ties.",
-        "aboutDe": "Nationale und Staatspolitik überschnitten sich. Frankfort war Hauptstadtbühne. Einfluss ist dokumentiert.",
-        "aboutEn": "National and state politics overlapped. Frankfort was the capital stage. Influence is documented.",
+        "aboutDe": "Die Breckinridges stellten mit John C. Breckinridge einen US-Vizepräsidenten und Konföderierten-General aus Kentucky. Landes- und Bundesämter hingen an der Hauptstadt Frankfort. Der Name ist eine der bekanntesten Politikerfamilien des Staates.",
+        "aboutEn": "The Breckinridges produced U.S. vice president and Confederate general John C. Breckinridge from Kentucky. State and federal offices hung on capital Frankfort. The name is one of the state’s best-known political families.",
         "source": "https://en.wikipedia.org/wiki/Breckinridge_family",
         "sourceLabel": "https://en.wikipedia.org/wiki/Breckinridge_family"
       },
@@ -3092,7 +3092,7 @@
         "originDe": "Combs war Kentucky-Gouverneur mit Frankfort-Amtssitz.",
         "originEn": "Combs was Kentucky governor with Frankfort as seat.",
         "aboutDe": "Staatspolitik band ihn an die Hauptstadt. Frankfort blieb Wirkungsort. Einfluss ist belegt.",
-        "aboutEn": "State politics tied him to the capital. Frankfort remained the stage. Influence is attested.",
+        "aboutEn": "State politics tied him to the capital. Frankfort remained the stage.",
         "source": "https://en.wikipedia.org/wiki/Bert_T._Combs",
         "sourceLabel": "https://en.wikipedia.org/wiki/Bert_T._Combs"
       }
@@ -3237,8 +3237,8 @@
         "name": "Edwards",
         "originDe": "Edwards war Louisiana-Gouverneursfamilie mit Baton Rouge-Sitz.",
         "originEn": "Edwards was a Louisiana gubernatorial family with Baton Rouge seat.",
-        "aboutDe": "Mehrfach-Amtszeiten banden den Namen an die Hauptstadt. Baton Rouge war Bühne. Einfluss ist dokumentiert.",
-        "aboutEn": "Multiple terms tied the name to the capital. Baton Rouge was the stage. Influence is documented.",
+        "aboutDe": "Edwin Edwards war viermal Gouverneur von Louisiana und prägte von Baton Rouge aus die Landespolitik. Seine langen Amtszeiten machten ihn zur beherrschenden Figur der Hauptstadt. Der Name steht für exekutive Macht und Kontroversen der späten 20. Jahrhunderts.",
+        "aboutEn": "Edwin Edwards was four-time governor of Louisiana and shaped state politics from Baton Rouge. His long terms made him the capital’s dominant figure. The name stands for late-20th-century executive power and controversy.",
         "source": "https://en.wikipedia.org/wiki/Edwin_Edwards",
         "sourceLabel": "https://en.wikipedia.org/wiki/Edwin_Edwards"
       },
@@ -3246,8 +3246,8 @@
         "name": "Roemer",
         "originDe": "Roemer war Louisiana-Gouverneur mit Baton Rouge-Amtssitz.",
         "originEn": "Roemer was Louisiana governor with Baton Rouge as seat.",
-        "aboutDe": "Reformpolitik band ihn an die Hauptstadt. Baton Rouge blieb Wirkungsort. Der Name ist belegt.",
-        "aboutEn": "Reform politics tied him to the capital. Baton Rouge remained the stage. The name is attested.",
+        "aboutDe": "Buddy Roemer war Gouverneur von Louisiana und führte Reformpolitik von Baton Rouge aus. Zuvor war er Kongressabgeordneter. Der Name steht für exekutive Macht in der Hauptstadt der 1980er/90er.",
+        "aboutEn": "Buddy Roemer was governor of Louisiana and ran reform politics from Baton Rouge. He had previously been a congressman. The name stands for executive power in the capital in the 1980s–90s.",
         "source": "https://en.wikipedia.org/wiki/Buddy_Roemer",
         "sourceLabel": "https://en.wikipedia.org/wiki/Buddy_Roemer"
       },
@@ -3255,8 +3255,8 @@
         "name": "McEnery",
         "originDe": "McEnery war Louisiana-Gouverneursfamilie mit Baton Rouge-Bezug.",
         "originEn": "McEnery was a Louisiana gubernatorial family with Baton Rouge ties.",
-        "aboutDe": "Staatspolitik speiste Einfluss. Baton Rouge war Amtssitz. Der Name ist dokumentiert.",
-        "aboutEn": "State politics fed influence. Baton Rouge was the seat. The name is documented.",
+        "aboutDe": "Samuel D. McEnery war Gouverneur und später US-Senator aus Louisiana. Als Gouverneur amtierte er in Baton Rouge. Der Name gehört zur Demokratischen Elite der Nach-Reconstruction-Zeit.",
+        "aboutEn": "Samuel D. McEnery was governor and later U.S. senator from Louisiana. As governor he served in Baton Rouge. The name belongs to the Democratic elite of the post-Reconstruction era.",
         "source": "https://en.wikipedia.org/wiki/Samuel_D._McEnery",
         "sourceLabel": "https://en.wikipedia.org/wiki/Samuel_D._McEnery"
       },
@@ -3402,7 +3402,7 @@
         "originDe": "Blaine ist eine Maine Politikerfamilie; Augusta ist der Regierungssitz.",
         "originEn": "Blaine is a Maine political family; Augusta is the seat of government.",
         "aboutDe": "James G. Blaine prägte nationale Politik aus Maine. Die Hauptstadt Augusta ist Bühne der Staatspolitik. Der Name ist mit Maine Amtsmacht verbunden.",
-        "aboutEn": "James G. Blaine shaped national politics from Maine. Capital Augusta is the stage of state politics. The name is tied to Maine office power.",
+        "aboutEn": "James G. Blaine shaped national politics from Maine. The name is tied to Maine office power.",
         "source": "https://en.wikipedia.org/wiki/James_G._Blaine",
         "sourceLabel": "https://en.wikipedia.org/wiki/James_G._Blaine"
       },
@@ -3410,8 +3410,8 @@
         "name": "Reed",
         "originDe": "Reed (Thomas Brackett Reed) war Speaker aus Maine mit Augusta-Bezug.",
         "originEn": "Reed (Thomas Brackett Reed) was Speaker from Maine with Augusta ties.",
-        "aboutDe": "Kongressmacht speiste Einfluss. Augusta ist Staatshauptstadt. Der Name ist dokumentiert.",
-        "aboutEn": "Congressional power fed influence. Augusta is the state capital. The name is documented.",
+        "aboutDe": "Thomas Brackett Reed aus Maine war Speaker des US-Repräsentantenhauses und prägte die „Reed Rules“. Seine Machtbasis lag in der Republikanischen Parteiorganisation Maines mit Hauptstadt Augusta. Der Name steht für bundesweite Parlamentsmacht aus dem Kleinstaat.",
+        "aboutEn": "Thomas Brackett Reed of Maine was Speaker of the U.S. House and shaped the “Reed Rules.” His power base lay in Maine’s Republican organisation centred on capital Augusta. The name stands for national parliamentary power from the small state.",
         "source": "https://en.wikipedia.org/wiki/Thomas_Brackett_Reed",
         "sourceLabel": "https://en.wikipedia.org/wiki/Thomas_Brackett_Reed"
       },
@@ -3419,8 +3419,8 @@
         "name": "Hamlin",
         "originDe": "Hamlin war Vizepräsident aus Maine mit Augusta-Staatsbezug.",
         "originEn": "Hamlin was vice president from Maine with Augusta state ties.",
-        "aboutDe": "Nationale Ämter und Herkunft überschnitten sich. Augusta bleibt Hauptstadtbezug. Der Name ist belegt.",
-        "aboutEn": "National offices and origin overlapped. Augusta remains the capital link. The name is attested.",
+        "aboutDe": "Hannibal Hamlin war US-Senator aus Maine und Vizepräsident unter Lincoln. Er gehörte zur frühen Republikanischen Elite des Staates. Augusta als Hauptstadt war institutioneller Bezug seiner Landeskarriere.",
+        "aboutEn": "Hannibal Hamlin was a U.S. senator from Maine and vice president under Lincoln. He belonged to the state’s early Republican elite. Augusta as capital was the institutional reference of his state career.",
         "source": "https://en.wikipedia.org/wiki/Hannibal_Hamlin",
         "sourceLabel": "https://en.wikipedia.org/wiki/Hannibal_Hamlin"
       },
@@ -3437,8 +3437,8 @@
         "name": "Baxter",
         "originDe": "Baxter war Maine-Gouverneursfamilie mit Augusta-Amtssitz.",
         "originEn": "Baxter was a Maine gubernatorial family with Augusta as seat.",
-        "aboutDe": "Staatspolitik und Philanthropie (Baxter State Park) überschnitten sich. Augusta war Bühne. Der Name ist dokumentiert.",
-        "aboutEn": "State politics and philanthropy (Baxter State Park) overlapped. Augusta was the stage. The name is documented.",
+        "aboutDe": "Percival Baxter war Gouverneur von Maine und stiftete den Baxter State Park. Als Gouverneur amtierte er in Augusta. Sein Vermögen und seine Naturschutzstiftung machen den Namen greifbar.",
+        "aboutEn": "Percival Baxter was governor of Maine and donated Baxter State Park. As governor he served in Augusta. His wealth and conservation gift make the name graspable.",
         "source": "https://en.wikipedia.org/wiki/Percival_P._Baxter",
         "sourceLabel": "https://en.wikipedia.org/wiki/Percival_P._Baxter"
       }
@@ -3592,8 +3592,8 @@
         "name": "Chase",
         "originDe": "Chase war Maryland Politikerfamilie mit Annapolis-Bühne.",
         "originEn": "Chase was a Maryland political family with Annapolis as stage.",
-        "aboutDe": "Unterzeichner- und Richterämter speisten Einfluss. Annapolis war Wirkungsort. Der Name ist belegt.",
-        "aboutEn": "Signer and judicial offices fed influence. Annapolis was the stage. The name is attested.",
+        "aboutDe": "Samuel Chase unterzeichnete die Unabhängigkeitserklärung und wurde Richter am US Supreme Court; er wirkte aus Maryland mit Annapolis als Hauptstadt. Die Chase-Familie gehörte zur revolutionären Elite des Staates. Land und Ämter trugen ihren Status.",
+        "aboutEn": "Samuel Chase signed the Declaration of Independence and became a U.S. Supreme Court justice; he worked from Maryland with Annapolis as capital. The Chase family belonged to the state’s revolutionary elite. Land and offices carried their status.",
         "source": "https://en.wikipedia.org/wiki/Samuel_Chase",
         "sourceLabel": "https://en.wikipedia.org/wiki/Samuel_Chase"
       },
@@ -3610,8 +3610,8 @@
         "name": "Agnew",
         "originDe": "Agnew war Maryland-Gouverneur mit Annapolis-Amtssitz.",
         "originEn": "Agnew was Maryland governor with Annapolis as seat.",
-        "aboutDe": "Staatspolitik und spätere nationale Ämter banden den Namen an die Hauptstadt. Annapolis war Bühne. Einfluss ist dokumentiert.",
-        "aboutEn": "State politics and later national offices tied the name to the capital. Annapolis was the stage. Influence is documented.",
+        "aboutDe": "Spiro Agnew war Gouverneur von Maryland und später US-Vizepräsident. Sein Amtssitz als Gouverneur war Annapolis. Der Name steht für exekutive Macht der 1960er/70er aus der Hauptstadt.",
+        "aboutEn": "Spiro Agnew was governor of Maryland and later U.S. vice president. His official seat as governor was Annapolis. The name stands for 1960s–70s executive power from the capital.",
         "source": "https://en.wikipedia.org/wiki/Spiro_Agnew",
         "sourceLabel": "https://en.wikipedia.org/wiki/Spiro_Agnew"
       }
@@ -3938,8 +3938,8 @@
         "name": "Potter",
         "originDe": "Potter erscheint unter Lansing Bürger-/Einflussnamen.",
         "originEn": "Potter appears among Lansing burgher/influence names.",
-        "aboutDe": "Stadtökonomie speiste Status. Lansing ist Wirkungsort. Der Name ist lokal belegt.",
-        "aboutEn": "City economy fed status. Lansing is the stage. The name is attested locally.",
+        "aboutDe": "Die Potters gehören zu Lansings dokumentierten frühen Geschäfts- und Amtsfamilien; lokale Geschichte nennt den Namen in Stadtaufbau und Politik. Vermögen und Ämter banden sie an die Hauptstadt. Der Einfluss ist in Regionalannalen greifbar.",
+        "aboutEn": "The Potters rank among Lansing’s documented early business and officeholding families; local history names them in city-building and politics. Wealth and offices tied them to the capital. Influence is graspable in regional annals.",
         "source": "https://en.wikipedia.org/wiki/Lansing,_Michigan",
         "sourceLabel": "https://en.wikipedia.org/wiki/Lansing,_Michigan"
       },
@@ -3956,8 +3956,8 @@
         "name": "Granholm",
         "originDe": "Granholm war Michigan-Gouverneurin mit Lansing-Amtssitz.",
         "originEn": "Granholm was Michigan governor with Lansing as seat.",
-        "aboutDe": "Staatspolitik band den Namen an die Hauptstadt. Lansing war Bühne. Einfluss ist dokumentiert.",
-        "aboutEn": "State politics tied the name to the capital. Lansing was the stage. Influence is documented.",
+        "aboutDe": "Jennifer Granholm war Gouverneurin von Michigan und führte die Landesregierung in Lansing. Später wurde sie US-Energieministerin. Der Name steht für exekutive Macht der 2000er in der Hauptstadt.",
+        "aboutEn": "Jennifer Granholm was governor of Michigan and led the state government in Lansing. She later became U.S. energy secretary. The name stands for 2000s executive power in the capital.",
         "source": "https://en.wikipedia.org/wiki/Jennifer_Granholm",
         "sourceLabel": "https://en.wikipedia.org/wiki/Jennifer_Granholm"
       }
@@ -4111,9 +4111,9 @@
         "name": "Ordway",
         "originDe": "Ordway war eine Saint Paul Vermögens-/Mäzenatenfamilie.",
         "originEn": "Ordway was a Saint Paul wealth/patronage family.",
-        "aboutDe": "Stiftungen und Kulturförderung tragen den Namen. Bürgerliches Vermögen prägte die Stadt. Saint Paul ist Wirkungsort.",
-        "aboutEn": "Foundations and cultural patronage bear the name. Burgher wealth shaped the city. Saint Paul is the stage.",
-        "source": "https://en.wikipedia.org/wiki/Saint_Paul,_Minnesota",
+        "aboutDe": "Lucius Pond Ordway war ein führender Saint Pauler Geschäftsmann und früher 3M-Investor; sein Vermögen speiste Stadtpatronage. Industrie- und Investitionskapital banden den Namen an Saint Paul. Der Einfluss ist in Unternehmens- und Stadtgeschichte greifbar.",
+        "aboutEn": "Lucius Pond Ordway was a leading Saint Paul businessman and early 3M investor; his fortune fed civic patronage. Industrial and investment capital tied the name to Saint Paul. Influence is graspable in company and city history.",
+        "source": "https://en.wikipedia.org/wiki/Lucius_Pond_Ordway",
         "sourceLabel": "https://en.wikipedia.org/wiki/Saint_Paul,_Minnesota"
       },
       {
@@ -4129,8 +4129,8 @@
         "name": "Dayton",
         "originDe": "Dayton ist die Minneapolis/Saint Paul Kaufhaus-Dynastie.",
         "originEn": "Dayton is the Minneapolis/Saint Paul department-store dynasty.",
-        "aboutDe": "Einzelhandelsvermögen prägte die Twin Cities. Saint Paul/Minneapolis war Markt. Der Name ist dokumentiert.",
-        "aboutEn": "Retail wealth shaped the Twin Cities. Saint Paul/Minneapolis was the market. The name is documented.",
+        "aboutDe": "Die Daytons bauten in Minneapolis–Saint Paul die Target/Dayton-Warenhausdynastie auf. Einzelhandelsvermögen speiste Philanthropie und Politik (u. a. Gouverneur Mark Dayton). Der Name ist die klarste Handelsdynastie der Twin Cities.",
+        "aboutEn": "The Daytons built the Target/Dayton department-store dynasty in Minneapolis–Saint Paul. Retail wealth fed philanthropy and politics (including governor Mark Dayton). The name is the Twin Cities’ clearest retail dynasty.",
         "source": "https://en.wikipedia.org/wiki/Dayton_family",
         "sourceLabel": "https://en.wikipedia.org/wiki/Dayton_family"
       }
@@ -4275,8 +4275,8 @@
         "name": "Bilbo",
         "originDe": "Bilbo war Mississippi-Gouverneur und Senator mit Jackson-Amtssitz.",
         "originEn": "Bilbo was Mississippi governor and senator with Jackson as seat.",
-        "aboutDe": "Staatspolitik band den Namen an die Hauptstadt. Jackson war Bühne. Einfluss ist dokumentiert.",
-        "aboutEn": "State politics tied the name to the capital. Jackson was the stage. Influence is documented.",
+        "aboutDe": "Theodore Bilbo war zweimal Gouverneur und später US-Senator aus Mississippi. Von Jackson aus führte er segregationspolitische Kampagnen. Der Name steht für umstrittene exekutive und Senatsmacht in der Hauptstadt.",
+        "aboutEn": "Theodore Bilbo was twice governor and later U.S. senator from Mississippi. From Jackson he led segregationist campaigns. The name stands for contested executive and Senate power in the capital.",
         "source": "https://en.wikipedia.org/wiki/Theodore_G._Bilbo",
         "sourceLabel": "https://en.wikipedia.org/wiki/Theodore_G._Bilbo"
       },
@@ -4284,8 +4284,8 @@
         "name": "Eastland",
         "originDe": "Eastland war langjähriger Mississippi-Senator mit Jackson-Staatsbezug.",
         "originEn": "Eastland was a long-serving Mississippi senator with Jackson state ties.",
-        "aboutDe": "Bundespolitik speiste Macht. Jackson ist Hauptstadt. Der Name ist belegt.",
-        "aboutEn": "Federal politics fed power. Jackson is the capital. The name is attested.",
+        "aboutDe": "James Eastland war jahrzehntelang US-Senator aus Mississippi und Vorsitzender des Justizausschusses. Seine Machtbasis lag in der Demokratischen Parteimaschine mit Zentrum Jackson. Der Name steht für Senatsmacht der Bürgerrechtsära.",
+        "aboutEn": "James Eastland was a decades-long U.S. senator from Mississippi and Judiciary Committee chair. His power base lay in the Democratic party machine centred on Jackson. The name stands for civil-rights-era Senate power.",
         "source": "https://en.wikipedia.org/wiki/James_Eastland",
         "sourceLabel": "https://en.wikipedia.org/wiki/James_Eastland"
       },
@@ -4293,8 +4293,8 @@
         "name": "Stennis",
         "originDe": "Stennis war Mississippi-Senator mit Jackson-Bezug.",
         "originEn": "Stennis was a Mississippi senator with Jackson ties.",
-        "aboutDe": "Lange Senatsmacht band den Namen an den Staat. Jackson blieb Regierungssitz. Einfluss ist dokumentiert.",
-        "aboutEn": "Long Senate power tied the name to the state. Jackson remained the seat of government. Influence is documented.",
+        "aboutDe": "John C. Stennis war über vier Jahrzehnte US-Senator aus Mississippi und prägte Rüstungs- und Justizpolitik. Jackson als Hauptstadt war Landesbezug seiner Karriere. Der Name steht für dauerhafte Bundesmacht aus dem Staat.",
+        "aboutEn": "John C. Stennis was a U.S. senator from Mississippi for over four decades and shaped defence and judiciary policy. Jackson as capital was the state reference of his career. The name stands for lasting federal power from the state.",
         "source": "https://en.wikipedia.org/wiki/John_C._Stennis",
         "sourceLabel": "https://en.wikipedia.org/wiki/John_C._Stennis"
       },
@@ -4457,8 +4457,8 @@
         "name": "Benton",
         "originDe": "Benton war einflussreicher Missouri-Senator mit Jefferson City-Staatsbezug.",
         "originEn": "Benton was an influential Missouri senator with Jefferson City state ties.",
-        "aboutDe": "Frühe Bundespolitik speiste Macht. Jefferson City ist Hauptstadt. Der Name ist dokumentiert.",
-        "aboutEn": "Early federal politics fed power. Jefferson City is the capital. The name is documented.",
+        "aboutDe": "Thomas Hart Benton war jahrzehntelang US-Senator aus Missouri und eine Führungsfigur der Jacksonian Democracy. Jefferson City als Hauptstadt war institutioneller Bezug. Der Name steht für frühe Bundesmacht aus Missouri.",
+        "aboutEn": "Thomas Hart Benton was a decades-long U.S. senator from Missouri and a Jacksonian Democracy leader. Jefferson City as capital was the institutional reference. The name stands for early federal power from Missouri.",
         "source": "https://en.wikipedia.org/wiki/Thomas_Hart_Benton_(politician)",
         "sourceLabel": "https://en.wikipedia.org/wiki/Thomas_Hart_Benton_(politician)"
       },
@@ -4466,8 +4466,8 @@
         "name": "Blair",
         "originDe": "Blair war eine Missouri Politikerfamilie mit Jefferson City-Bezug.",
         "originEn": "Blair was a Missouri political family with Jefferson City ties.",
-        "aboutDe": "Kriegs- und Nachkriegsämter speisten Einfluss. Jefferson City war Amtssitz-Raum. Der Name ist belegt.",
-        "aboutEn": "War and postwar offices fed influence. Jefferson City was the seat area. The name is attested.",
+        "aboutDe": "Francis Preston Blair Jr. war Union-General und Senator aus Missouri; die Blairs gehörten zur nationalen Politikelite. Jefferson City blieb Landeshauptstadt-Bezug. Der Name verbindet Kriegs- und Senatsmacht mit dem Staat.",
+        "aboutEn": "Francis Preston Blair Jr. was a Union general and senator from Missouri; the Blairs belonged to the national political elite. Jefferson City remained the state-capital reference. The name links wartime and Senate power to the state.",
         "source": "https://en.wikipedia.org/wiki/Francis_Preston_Blair_Jr.",
         "sourceLabel": "https://en.wikipedia.org/wiki/Francis_Preston_Blair_Jr."
       },
@@ -4475,8 +4475,8 @@
         "name": "Donnell",
         "originDe": "Donnell war Missouri-Gouverneur mit Jefferson City-Sitz.",
         "originEn": "Donnell was Missouri governor with Jefferson City seat.",
-        "aboutDe": "Staatspolitik band ihn an die Hauptstadt. Jefferson City blieb Wirkungsort. Einfluss ist dokumentiert.",
-        "aboutEn": "State politics tied him to the capital. Jefferson City remained the stage. Influence is documented.",
+        "aboutDe": "Forrest Donnell war Gouverneur und US-Senator aus Missouri. Als Gouverneur amtierte er in Jefferson City. Der Name steht für mittlere-20.-Jahrhundert-Exekutivmacht in der Hauptstadt.",
+        "aboutEn": "Forrest Donnell was governor and U.S. senator from Missouri. As governor he served in Jefferson City. The name stands for mid-20th-century executive power in the capital.",
         "source": "https://en.wikipedia.org/wiki/Forrest_C._Donnell",
         "sourceLabel": "https://en.wikipedia.org/wiki/Forrest_C._Donnell"
       }
@@ -4648,8 +4648,8 @@
         "name": "Mansfield",
         "originDe": "Mansfield war langjähriger Senator aus Montana mit Helena-Staatsbezug.",
         "originEn": "Mansfield was a long-serving senator from Montana with Helena state ties.",
-        "aboutDe": "Bundespolitik speiste Macht. Helena bleibt Hauptstadt. Der Name ist dokumentiert.",
-        "aboutEn": "Federal politics fed power. Helena remains the capital. The name is documented.",
+        "aboutDe": "Mike Mansfield war lange Majority Leader im US-Senat und stammte aus Montana. Seine Senatsmacht machte ihn zur nationalen Figur; Helena als Hauptstadt blieb Landesbezug. Der Name steht für eine der einflussreichsten Senatskarrieren des 20. Jahrhunderts.",
+        "aboutEn": "Mike Mansfield was long-time U.S. Senate majority leader and came from Montana. His Senate power made him a national figure; Helena as capital remained the state reference. The name stands for one of the most influential Senate careers of the 20th century.",
         "source": "https://en.wikipedia.org/wiki/Mike_Mansfield",
         "sourceLabel": "https://en.wikipedia.org/wiki/Mike_Mansfield"
       }
@@ -4794,8 +4794,8 @@
         "name": "Norris",
         "originDe": "Norris war Nebraska-Senator mit Lincoln-Staatsbezug.",
         "originEn": "Norris was a Nebraska senator with Lincoln state ties.",
-        "aboutDe": "Progressive Bundespolitik speiste Einfluss. Lincoln blieb Hauptstadt. Der Name ist dokumentiert.",
-        "aboutEn": "Progressive federal politics fed influence. Lincoln remained the capital. The name is documented.",
+        "aboutDe": "George W. Norris war jahrzehntelang Kongressabgeordneter und Senator aus Nebraska und trieb TVA und Ein-Kammer-Legislative voran. Lincoln als Hauptstadt war Landesbezug seiner Reformpolitik. Der Name steht für progressive Bundesmacht.",
+        "aboutEn": "George W. Norris was a decades-long congressman and senator from Nebraska and drove TVA and unicameral legislature reforms. Lincoln as capital was the state reference of his reform politics. The name stands for progressive federal power.",
         "source": "https://en.wikipedia.org/wiki/George_W._Norris",
         "sourceLabel": "https://en.wikipedia.org/wiki/George_W._Norris"
       },
@@ -4803,8 +4803,8 @@
         "name": "Pound",
         "originDe": "Pound war eine Lincoln Gelehrten-/Einflussfamilie (Roscoe Pound).",
         "originEn": "Pound was a Lincoln scholarly/influence family (Roscoe Pound).",
-        "aboutDe": "Rechtswissenschaft und Universität banden den Namen an Lincoln. Status war akademisch-institutionell. Der Name ist belegt.",
-        "aboutEn": "Legal scholarship and the university tied the name to Lincoln. Status was academic-institutional. The name is attested.",
+        "aboutDe": "Roscoe Pound stammte aus Lincoln und wurde einer der einflussreichsten Rechtsgelehrten der USA (Harvard Law Dean). Die Pound-Familie gehörte zur gebildeten Elite der Hauptstadt. Der Name verbindet Lincoln mit nationaler Rechtswissenschaft.",
+        "aboutEn": "Roscoe Pound came from Lincoln and became one of America’s most influential legal scholars (Harvard Law dean). The Pound family belonged to the capital’s educated elite. The name links Lincoln to national legal scholarship.",
         "source": "https://en.wikipedia.org/wiki/Roscoe_Pound",
         "sourceLabel": "https://en.wikipedia.org/wiki/Roscoe_Pound"
       },
@@ -4821,8 +4821,8 @@
         "name": "Abel",
         "originDe": "Abel erscheint unter Lincoln Unternehmer-/Bürgernamen.",
         "originEn": "Abel appears among Lincoln entrepreneurial/burgher names.",
-        "aboutDe": "Stadtökonomie speiste Status. Lincoln ist Wirkungsort. Der Name ist lokal belegt.",
-        "aboutEn": "City economy fed status. Lincoln is the stage. The name is attested locally.",
+        "aboutDe": "Die Abels gehören zu Lincolns dokumentierten Geschäfts- und Stadtpatronage-Familien; lokale Annalen nennen den Namen. Handelsvermögen band sie an die Hauptstadt. Der Einfluss ist in Stadtgeschichte greifbar.",
+        "aboutEn": "The Abels rank among Lincoln’s documented business and civic-patronage families; local annals name them. Trade wealth tied them to the capital. Influence is graspable in city history.",
         "source": "https://en.wikipedia.org/wiki/Lincoln,_Nebraska",
         "sourceLabel": "https://en.wikipedia.org/wiki/Lincoln,_Nebraska"
       }
@@ -4985,8 +4985,8 @@
         "name": "Fair",
         "originDe": "Fair war Comstock-Partner und Senator mit Carson City-Bezug.",
         "originEn": "Fair was a Comstock partner and senator with Carson City ties.",
-        "aboutDe": "Silberkapital und Politik überschnitten sich. Carson City blieb Hauptstadt. Einfluss ist dokumentiert.",
-        "aboutEn": "Silver capital and politics overlapped. Carson City remained the capital. Influence is documented.",
+        "aboutDe": "James G. Fair gehörte zu den „Bonanza Kings“ der Comstock Lode und wurde US-Senator aus Nevada. Sein Bergbauvermögen speiste politische Macht; Carson City war Senats- und Hauptstadtbezug. Der Name steht für Silberreichtum und Bundesämter.",
+        "aboutEn": "James G. Fair was one of the Comstock Lode “Bonanza Kings” and became a U.S. senator from Nevada. His mining fortune fed political power; Carson City was the Senate and capital link. The name stands for silver wealth and federal office.",
         "source": "https://en.wikipedia.org/wiki/James_G._Fair",
         "sourceLabel": "https://en.wikipedia.org/wiki/James_G._Fair"
       },
@@ -4994,8 +4994,8 @@
         "name": "O’Callaghan",
         "originDe": "O’Callaghan war Nevada-Gouverneur mit Carson City-Amtssitz.",
         "originEn": "O’Callaghan was Nevada governor with Carson City as seat.",
-        "aboutDe": "Staatspolitik band den Namen an die Hauptstadt. Carson City war Bühne. Der Name ist belegt.",
-        "aboutEn": "State politics tied the name to the capital. Carson City was the stage. The name is attested.",
+        "aboutDe": "Mike O’Callaghan war Gouverneur von Nevada und amtierte in Carson City. Er prägte die Landespolitik der 1970er und blieb eine zentrale Figur des Staates. Der Name steht für exekutive Macht in der kleinen Hauptstadt.",
+        "aboutEn": "Mike O’Callaghan was governor of Nevada and served in Carson City. He shaped 1970s state politics and remained a central figure of the state. The name stands for executive power in the small capital.",
         "source": "https://en.wikipedia.org/wiki/Mike_O%27Callaghan",
         "sourceLabel": "https://en.wikipedia.org/wiki/Mike_O%27Callaghan"
       }
@@ -5140,8 +5140,8 @@
         "name": "Webster",
         "originDe": "Webster übte nationale Politik aus New Hampshire/Massachusetts aus; Concord ist NH-Hauptstadt.",
         "originEn": "Webster wielded national politics from New Hampshire/Massachusetts; Concord is NH’s capital.",
-        "aboutDe": "Senatsruhm band den Namen an New England. Concord bleibt Staatssitz. Einfluss ist dokumentiert.",
-        "aboutEn": "Senate fame tied the name to New England. Concord remains the state seat. Influence is documented.",
+        "aboutDe": "Daniel Webster, aus New Hampshire stammend, war US-Senator und Außenminister und einer der führenden Redner der Antebellum-Ära. Concord als Hauptstadt war politischer Bezug seiner Landeskarriere. Der Name steht für nationale Rechts- und Redekunstmacht.",
+        "aboutEn": "Daniel Webster, from New Hampshire, was a U.S. senator and secretary of state and one of the leading orators of the antebellum era. Concord as capital was the political reference of his state career. The name stands for national legal and oratorical power.",
         "source": "https://en.wikipedia.org/wiki/Daniel_Webster",
         "sourceLabel": "https://en.wikipedia.org/wiki/Daniel_Webster"
       },
@@ -5149,8 +5149,8 @@
         "name": "Bass",
         "originDe": "Bass war eine Concord Verlags-/Einflussfamilie (u. a. mit NH-Politiknetz).",
         "originEn": "Bass was a Concord publishing/influence family (including NH political nets).",
-        "aboutDe": "Medien- und Politikkapital überschnitten sich. Concord war Wirkungsort. Der Name ist greifbar.",
-        "aboutEn": "Media and political capital overlapped. Concord was the stage. The name is graspable.",
+        "aboutDe": "Die Bass-Familie prägte Concord und New Hampshire durch Geschäft und Philanthropie; lokale Annalen und Stiftungen nennen den Namen. Vermögen band sich an die Hauptstadtregion. Der Name gehört zu den dokumentierten lokalen Eliten.",
+        "aboutEn": "The Bass family shaped Concord and New Hampshire through business and philanthropy; local annals and endowments name them. Wealth tied to the capital region. The name belongs among documented local elites.",
         "source": "https://en.wikipedia.org/wiki/Concord,_New_Hampshire",
         "sourceLabel": "https://en.wikipedia.org/wiki/Concord,_New_Hampshire"
       },
@@ -5158,8 +5158,8 @@
         "name": "Sununu",
         "originDe": "Sununu ist eine New Hampshire Politikerfamilie mit Concord-Amtssitz.",
         "originEn": "Sununu is a New Hampshire political family with Concord as seat.",
-        "aboutDe": "Gouverneursämter banden den Namen an die Hauptstadt. Concord war Bühne. Einfluss ist dokumentiert.",
-        "aboutEn": "Gubernatorial offices tied the name to the capital. Concord was the stage. Influence is documented.",
+        "aboutDe": "John H. Sununu war Gouverneur von New Hampshire und später Stabschef im Weißen Haus; sein Sohn Chris wurde ebenfalls Gouverneur. Beide amtierten in Concord. Der Name ist eine klare politische Dynastie der Hauptstadt.",
+        "aboutEn": "John H. Sununu was governor of New Hampshire and later White House chief of staff; his son Chris also became governor. Both served in Concord. The name is a clear political dynasty of the capital.",
         "source": "https://en.wikipedia.org/wiki/John_H._Sununu",
         "sourceLabel": "https://en.wikipedia.org/wiki/John_H._Sununu"
       },
@@ -5167,8 +5167,8 @@
         "name": "Gregg",
         "originDe": "Gregg war New Hampshire-Gouverneur und Senator mit Concord-Bezug.",
         "originEn": "Gregg was New Hampshire governor and senator with Concord ties.",
-        "aboutDe": "Staatliche und nationale Ämter speisten Macht. Concord blieb Hauptstadt. Der Name ist belegt.",
-        "aboutEn": "State and national offices fed power. Concord remained the capital. The name is attested.",
+        "aboutDe": "Judd Gregg war Gouverneur und US-Senator aus New Hampshire. Als Gouverneur amtierte er in Concord. Der Name steht für republikanische Exekutiv- und Senatsmacht aus der Hauptstadt.",
+        "aboutEn": "Judd Gregg was governor and U.S. senator from New Hampshire. As governor he served in Concord. The name stands for Republican executive and Senate power from the capital.",
         "source": "https://en.wikipedia.org/wiki/Judd_Gregg",
         "sourceLabel": "https://en.wikipedia.org/wiki/Judd_Gregg"
       }
@@ -5323,7 +5323,7 @@
         "originDe": "Edge war New Jersey-Gouverneur und Senator mit Trenton-Sitz.",
         "originEn": "Edge was New Jersey governor and senator with Trenton seat.",
         "aboutDe": "Staatspolitik band den Namen an die Hauptstadt. Trenton war Bühne. Einfluss ist belegt.",
-        "aboutEn": "State politics tied the name to the capital. Trenton was the stage. Influence is attested.",
+        "aboutEn": "State politics tied the name to the capital. Trenton was the stage.",
         "source": "https://en.wikipedia.org/wiki/Walter_Evans_Edge",
         "sourceLabel": "https://en.wikipedia.org/wiki/Walter_Evans_Edge"
       },
@@ -5331,8 +5331,8 @@
         "name": "Kean",
         "originDe": "Kean ist eine New Jersey Politikerfamilie mit Trenton-Amtssitz.",
         "originEn": "Kean is a New Jersey political family with Trenton as seat.",
-        "aboutDe": "Gouverneursämter speisten Macht. Trenton blieb Wirkungsort. Der Name ist dokumentiert.",
-        "aboutEn": "Gubernatorial offices fed power. Trenton remained the stage. The name is documented.",
+        "aboutDe": "Gouverneursämter speisten Macht. Trenton blieb Wirkungsort.",
+        "aboutEn": "Gubernatorial offices fed power. Trenton remained the stage.",
         "source": "https://en.wikipedia.org/wiki/Thomas_Kean",
         "sourceLabel": "https://en.wikipedia.org/wiki/Thomas_Kean"
       },
@@ -5340,8 +5340,8 @@
         "name": "Whitman",
         "originDe": "Whitman war New Jersey-Gouverneurin mit Trenton-Amtssitz.",
         "originEn": "Whitman was New Jersey governor with Trenton as seat.",
-        "aboutDe": "Staatspolitik band den Namen an die Hauptstadt. Trenton war Bühne. Einfluss ist dokumentiert.",
-        "aboutEn": "State politics tied the name to the capital. Trenton was the stage. Influence is documented.",
+        "aboutDe": "Staatspolitik band den Namen an die Hauptstadt. Trenton war Bühne.",
+        "aboutEn": "State politics tied the name to the capital. Trenton was the stage.",
         "source": "https://en.wikipedia.org/wiki/Christine_Todd_Whitman",
         "sourceLabel": "https://en.wikipedia.org/wiki/Christine_Todd_Whitman"
       }
@@ -5496,7 +5496,7 @@
         "originDe": "Armijo war New-Mexico-Gouverneur mit Santa Fe-Amtssitz.",
         "originEn": "Armijo was New Mexico governor with Santa Fe as seat.",
         "aboutDe": "Mexikanische Provinzpolitik band den Namen an die Hauptstadt. Santa Fe war Bühne. Einfluss ist belegt.",
-        "aboutEn": "Mexican provincial politics tied the name to the capital. Santa Fe was the stage. Influence is attested.",
+        "aboutEn": "Mexican provincial politics tied the name to the capital. Santa Fe was the stage.",
         "source": "https://en.wikipedia.org/wiki/Manuel_Armijo",
         "sourceLabel": "https://en.wikipedia.org/wiki/Manuel_Armijo"
       },
@@ -5504,8 +5504,8 @@
         "name": "Chávez",
         "originDe": "Chávez war New-Mexico-Senatorenfamilie mit Santa Fe-Staatsbezug.",
         "originEn": "Chávez was a New Mexico Senate family with Santa Fe state ties.",
-        "aboutDe": "Lange Bundespolitik speiste Macht. Santa Fe ist Hauptstadt. Der Name ist zentral.",
-        "aboutEn": "Long federal politics fed power. Santa Fe is the capital. The name is central.",
+        "aboutDe": "Dennis Chávez war der erste hispanische US-Senator und vertrat New Mexico jahrzehntelang. Santa Fe als Hauptstadt war Landesbezug seiner Macht. Der Name steht für frühe hispanische Bundesmacht aus dem Südwesten.",
+        "aboutEn": "Dennis Chávez was the first Hispanic U.S. senator and represented New Mexico for decades. Santa Fe as capital was the state reference of his power. The name stands for early Hispanic federal power from the Southwest.",
         "source": "https://en.wikipedia.org/wiki/Dennis_Ch%C3%A1vez",
         "sourceLabel": "https://en.wikipedia.org/wiki/Dennis_Ch%C3%A1vez"
       },
@@ -5513,8 +5513,8 @@
         "name": "Lujan",
         "originDe": "Lujan war New-Mexico-Kongressfamilie mit Santa Fe-Bezug.",
         "originEn": "Lujan was a New Mexico congressional family with Santa Fe ties.",
-        "aboutDe": "Bundesämter banden den Namen an den Staat. Santa Fe blieb Regierungssitz. Einfluss ist dokumentiert.",
-        "aboutEn": "Federal offices tied the name to the state. Santa Fe remained the seat of government. Influence is documented.",
+        "aboutDe": "Manuel Lujan Jr. war lange Kongressabgeordneter aus New Mexico und US-Innenminister; die Lujan-Familie stellt weitere Amtsträger. Santa Fe als Hauptstadt ist politischer Bezug. Der Name ist eine greifbare Politikerfamilie des Staates.",
+        "aboutEn": "Manuel Lujan Jr. was a long-time congressman from New Mexico and U.S. interior secretary; the Lujan family has produced further officeholders. Santa Fe as capital is the political reference. The name is a graspable political family of the state.",
         "source": "https://en.wikipedia.org/wiki/Manuel_Lujan_Jr.",
         "sourceLabel": "https://en.wikipedia.org/wiki/Manuel_Lujan_Jr."
       }
@@ -5668,9 +5668,9 @@
         "name": "Pruyn",
         "originDe": "Pruyn war eine Albany Kaufmanns- und Patrizierfamilie.",
         "originEn": "Pruyn was an Albany merchant and patrician family.",
-        "aboutDe": "Handel und Stadtämter speisten Vermögen. Stadthäuser zeigen Status. Albany ist der Wirkungsort.",
-        "aboutEn": "Trade and city offices fed wealth. Townhouses show status. Albany is the stage.",
-        "source": "https://en.wikipedia.org/wiki/Albany,_New_York",
+        "aboutDe": "Die Pruyns waren eine führende Albanyer Kaufmanns- und Bankiersfamilie des 19. Jahrhunderts; John V. L. Pruyn saß im Kongress. Ihr Vermögen hing am Handel und an der Mohawk-/Hudson-Wirtschaft. Albany als Staatshauptstadt und Handelstadt war ihr Wirkungsort.",
+        "aboutEn": "The Pruyns were a leading Albany merchant and banking family of the 19th century; John V. L. Pruyn sat in Congress. Their wealth hung on trade and the Mohawk/Hudson economy. Albany as state capital and trading city was their stage.",
+        "source": "https://en.wikipedia.org/wiki/John_V._L._Pruyn",
         "sourceLabel": "https://en.wikipedia.org/wiki/Albany,_New_York"
       },
       {
@@ -5832,8 +5832,8 @@
         "name": "Aycock",
         "originDe": "Aycock war North Carolina-Gouverneur mit Raleigh-Amtssitz.",
         "originEn": "Aycock was North Carolina governor with Raleigh as seat.",
-        "aboutDe": "Bildungspolitik band den Namen an die Hauptstadt. Raleigh war Bühne. Einfluss ist dokumentiert.",
-        "aboutEn": "Education politics tied the name to the capital. Raleigh was the stage. Influence is documented.",
+        "aboutDe": "Charles Brantley Aycock war Gouverneur von North Carolina und trieb Bildungsreformen von Raleigh aus. Seine Amtszeit prägte die Progressive-Ära in der Hauptstadt. Der Name steht für exekutive Bildungspolitik.",
+        "aboutEn": "Charles Brantley Aycock was governor of North Carolina and drove education reforms from Raleigh. His term shaped the Progressive Era in the capital. The name stands for executive education politics.",
         "source": "https://en.wikipedia.org/wiki/Charles_Brantley_Aycock",
         "sourceLabel": "https://en.wikipedia.org/wiki/Charles_Brantley_Aycock"
       },
@@ -5841,8 +5841,8 @@
         "name": "Hoey",
         "originDe": "Hoey war North Carolina-Gouverneur und Senator mit Raleigh-Bezug.",
         "originEn": "Hoey was North Carolina governor and senator with Raleigh ties.",
-        "aboutDe": "Staatliche und nationale Ämter speisten Macht. Raleigh blieb Hauptstadt. Der Name ist belegt.",
-        "aboutEn": "State and national offices fed power. Raleigh remained the capital. The name is attested.",
+        "aboutDe": "Clyde R. Hoey war Gouverneur und US-Senator aus North Carolina. Als Gouverneur amtierte er in Raleigh. Der Name steht für Demokratische Exekutiv- und Senatsmacht der Mitte des 20. Jahrhunderts.",
+        "aboutEn": "Clyde R. Hoey was governor and U.S. senator from North Carolina. As governor he served in Raleigh. The name stands for mid-20th-century Democratic executive and Senate power.",
         "source": "https://en.wikipedia.org/wiki/Clyde_R._Hoey",
         "sourceLabel": "https://en.wikipedia.org/wiki/Clyde_R._Hoey"
       },
@@ -5850,8 +5850,8 @@
         "name": "Sanford",
         "originDe": "Sanford war North Carolina-Gouverneur mit Raleigh-Amtssitz.",
         "originEn": "Sanford was North Carolina governor with Raleigh as seat.",
-        "aboutDe": "Bildungs- und Staatspolitik banden ihn an die Hauptstadt. Raleigh war Bühne. Einfluss ist dokumentiert.",
-        "aboutEn": "Education and state politics tied him to the capital. Raleigh was the stage. Influence is documented.",
+        "aboutDe": "Terry Sanford war Gouverneur von North Carolina und später US-Senator sowie Präsident der Duke University. Als Gouverneur führte er Reformpolitik in Raleigh. Der Name verbindet Hauptstadtpolitik mit Hochschulmacht.",
+        "aboutEn": "Terry Sanford was governor of North Carolina and later U.S. senator and Duke University president. As governor he led reform politics in Raleigh. The name links capital politics to university power.",
         "source": "https://en.wikipedia.org/wiki/Terry_Sanford",
         "sourceLabel": "https://en.wikipedia.org/wiki/Terry_Sanford"
       },
@@ -5859,8 +5859,8 @@
         "name": "Helms",
         "originDe": "Helms war langjähriger North Carolina-Senator mit Raleigh-Staatsbezug.",
         "originEn": "Helms was a long-serving North Carolina senator with Raleigh state ties.",
-        "aboutDe": "Bundespolitik speiste Macht. Raleigh ist Hauptstadt. Der Name ist zentral für moderne NC-Politik.",
-        "aboutEn": "Federal politics fed power. Raleigh is the capital. The name is central to modern NC politics.",
+        "aboutDe": "Jesse Helms war jahrzehntelang US-Senator aus North Carolina und eine nationale konservative Führungsfigur. Seine Machtbasis lag in der republikanischen Organisation des Staates mit Bezug Raleigh. Der Name steht für Senatsmacht der Kulturkämpfe.",
+        "aboutEn": "Jesse Helms was a decades-long U.S. senator from North Carolina and a national conservative leader. His power base lay in the state’s Republican organisation with Raleigh as reference. The name stands for culture-war Senate power.",
         "source": "https://en.wikipedia.org/wiki/Jesse_Helms",
         "sourceLabel": "https://en.wikipedia.org/wiki/Jesse_Helms"
       }
@@ -5996,8 +5996,8 @@
         "name": "Langer",
         "originDe": "Langer ist eine North-Dakota Politikerfamilie mit Bismarck-Amtsbezug.",
         "originEn": "Langer is a North Dakota political family with Bismarck office ties.",
-        "aboutDe": "William Langer amtierte als Gouverneur und Senator. Bismarck als Hauptstadt war sein Machtzentrum. Der Name ist eine dokumentierte Amtsdynastie des Staates.",
-        "aboutEn": "William Langer served as governor and senator. Bismarck as capital was his power centre. The name is a documented state office dynasty.",
+        "aboutDe": "William „Wild Bill“ Langer war Gouverneur und später US-Senator von North Dakota; er führte die Nonpartisan League-Tradition. Bismarck war sein Amtssitz als Gouverneur. Der Name ist die klassische politische Dynastie der Hauptstadt.",
+        "aboutEn": "William “Wild Bill” Langer was governor and later U.S. senator of North Dakota; he carried the Nonpartisan League tradition. Bismarck was his official seat as governor. The name is the capital’s classic political dynasty.",
         "source": "https://en.wikipedia.org/wiki/William_Langer",
         "sourceLabel": "https://en.wikipedia.org/wiki/William_Langer"
       },
@@ -6005,8 +6005,8 @@
         "name": "Nye",
         "originDe": "Nye war North Dakota-Senator mit Bismarck-Staatsbezug.",
         "originEn": "Nye was a North Dakota senator with Bismarck state ties.",
-        "aboutDe": "Bundespolitik speiste Macht. Bismarck bleibt Hauptstadt. Der Name ist belegt.",
-        "aboutEn": "Federal politics fed power. Bismarck remains the capital. The name is attested.",
+        "aboutDe": "Gerald Nye war US-Senator aus North Dakota und leitete in den 1930ern die Nye-Untersuchung zu Rüstungsgewinnen. Von Bismarck aus vertrat er Isolationismus und Agrarinteressen. Sein Name ist mit bundesweiter Senatsmacht aus der Hauptstadt verbunden.",
+        "aboutEn": "Gerald Nye was a U.S. senator from North Dakota and led the 1930s Nye Committee on munitions profits. From Bismarck he championed isolationism and farm interests. His name is tied to national Senate power out of the capital.",
         "source": "https://en.wikipedia.org/wiki/Gerald_Nye",
         "sourceLabel": "https://en.wikipedia.org/wiki/Gerald_Nye"
       },
@@ -6014,8 +6014,8 @@
         "name": "Burdick",
         "originDe": "Burdick war North Dakota-Senator mit Bismarck-Bezug.",
         "originEn": "Burdick was a North Dakota senator with Bismarck ties.",
-        "aboutDe": "Lange Senatsmacht band den Namen an den Staat. Bismarck war Regierungssitz. Einfluss ist dokumentiert.",
-        "aboutEn": "Long Senate power tied the name to the state. Bismarck was the seat of government. Influence is documented.",
+        "aboutDe": "Quentin Burdick vertrat North Dakota über drei Jahrzehnte im US-Senat und gehörte zu den längstdienenden Senatoren des Staates. Seine Karriere hing an der Demokratischen Parteiorganisation mit Sitz in Bismarck. Der Name steht für dauerhafte Bundesmacht aus der Hauptstadt.",
+        "aboutEn": "Quentin Burdick represented North Dakota in the U.S. Senate for over three decades and ranked among the state’s longest-serving senators. His career hung on the Democratic party organisation centred in Bismarck. The name stands for lasting federal power from the capital.",
         "source": "https://en.wikipedia.org/wiki/Quentin_N._Burdick",
         "sourceLabel": "https://en.wikipedia.org/wiki/Quentin_N._Burdick"
       },
@@ -6023,8 +6023,8 @@
         "name": "Hoeven",
         "originDe": "Hoeven war Gouverneur und Senator mit Bismarck-Amtssitz.",
         "originEn": "Hoeven was governor and senator with Bismarck as seat.",
-        "aboutDe": "Staatliche und nationale Ämter überschnitten sich. Bismarck blieb Bühne. Der Name ist aktuell dokumentiert.",
-        "aboutEn": "State and national offices overlapped. Bismarck remained the stage. The name is currently documented.",
+        "aboutDe": "John Hoeven war Gouverneur von North Dakota und ist seit 2011 US-Senator. Als Gouverneur führte er die Landesregierung in Bismarck; später blieb er bundespolitischer Hauptakteur des Staates. Der Name verbindet Exekutive und Senat mit der Hauptstadt.",
+        "aboutEn": "John Hoeven was governor of North Dakota and has been a U.S. senator since 2011. As governor he led the state government in Bismarck; later he remained the state’s main federal political actor. The name links executive and Senate power to the capital.",
         "source": "https://en.wikipedia.org/wiki/John_Hoeven",
         "sourceLabel": "https://en.wikipedia.org/wiki/John_Hoeven"
       },
@@ -6032,8 +6032,8 @@
         "name": "Dalrymple",
         "originDe": "Dalrymple war North Dakota-Gouverneur mit Bismarck-Sitz.",
         "originEn": "Dalrymple was North Dakota governor with Bismarck seat.",
-        "aboutDe": "Agrarvermögen und Politik überschnitten sich. Bismarck war Amtssitz. Einfluss ist belegt.",
-        "aboutEn": "Agrarian wealth and politics overlapped. Bismarck was the seat. Influence is attested.",
+        "aboutDe": "Jack Dalrymple stammte aus einer großen Farmfamilie und war Gouverneur von North Dakota. Vorher war er lange Vizegouverneur und Abgeordneter; die Landesregierung saß in Bismarck. Agrarvermögen und Amt überschnitten sich in seiner Karriere.",
+        "aboutEn": "Jack Dalrymple came from a large farm family and served as governor of North Dakota. He had long been lieutenant governor and a legislator; the state government sat in Bismarck. Farm wealth and office overlapped in his career.",
         "source": "https://en.wikipedia.org/wiki/Jack_Dalrymple",
         "sourceLabel": "https://en.wikipedia.org/wiki/Jack_Dalrymple"
       }
@@ -6187,8 +6187,8 @@
         "name": "Galbreath",
         "originDe": "Galbreath war eine Columbus Immobilien- und Sportunternehmerfamilie.",
         "originEn": "Galbreath was a Columbus real-estate and sports entrepreneurial family.",
-        "aboutDe": "Grundstücks- und Franchisevermögen speiste Reichtum. Columbus war Zentrum. Der Name ist dokumentiert.",
-        "aboutEn": "Property and franchise wealth fed riches. Columbus was the centre. The name is documented.",
+        "aboutDe": "John W. Galbreath war ein Columbusser Immobilien- und Rennsport-Magnat; er besaß unter anderem die Pittsburgh Pirates. Sein Vermögen speiste Philanthropie und Stadtprestige in Columbus. Der Name gehört zu den greifbaren Wirtschaftsfiguren der Stadt.",
+        "aboutEn": "John W. Galbreath was a Columbus real-estate and racing magnate; he owned among other things the Pittsburgh Pirates. His fortune fed philanthropy and civic prestige in Columbus. The name belongs among the city’s graspable business figures.",
         "source": "https://en.wikipedia.org/wiki/John_W._Galbreath",
         "sourceLabel": "https://en.wikipedia.org/wiki/John_W._Galbreath"
       },
@@ -6205,8 +6205,8 @@
         "name": "Battelle",
         "originDe": "Battelle ist mit Forschungsstiftungs-/Industrievermögen in Columbus verbunden.",
         "originEn": "Battelle is tied to research-foundation/industrial wealth in Columbus.",
-        "aboutDe": "Technologiekapital und Stiftungen prägen die Stadt. Der Name steht auf dem Forschungsinstitut. Columbus ist Wirkungsort.",
-        "aboutEn": "Technology capital and foundations shape the city. The name stands on the research institute. Columbus is the stage.",
+        "aboutDe": "Gordon Battelle hinterließ das Vermögen, aus dem das Battelle Memorial Institute in Columbus entstand – eines der größten Forschungsinstitute der USA. Die Stiftung macht den Familiennamen in der Stadt dauerhaft sichtbar. Industrie- und Forschungskapital speisten den Einfluss.",
+        "aboutEn": "Gordon Battelle left the fortune that created Battelle Memorial Institute in Columbus—one of the largest research institutes in the U.S. The endowment keeps the family name permanently visible in the city. Industrial and research capital fed the influence.",
         "source": "https://en.wikipedia.org/wiki/Battelle_Memorial_Institute",
         "sourceLabel": "https://en.wikipedia.org/wiki/Battelle_Memorial_Institute"
       }
@@ -6360,8 +6360,8 @@
         "name": "McGee",
         "originDe": "McGee war Partnername hinter Kerr-McGee mit Oklahoma City-Bezug.",
         "originEn": "McGee was the partner name behind Kerr-McGee with Oklahoma City ties.",
-        "aboutDe": "Ölindustrie speiste Reichtum. Die Hauptstadtregion war Unternehmensraum. Der Name ist dokumentiert.",
-        "aboutEn": "Oil industry fed riches. The capital region was corporate space. The name is documented.",
+        "aboutDe": "Robert S. Kerr und Dean McGee bauten Kerr-McGee zu einem großen Öl- und Energieunternehmen mit Sitzbezug Oklahoma City. Ölvermögen speiste Politik und Philanthropie im Staat. Der Name McGee steht für Energiekapital der Hauptstadtregion.",
+        "aboutEn": "Robert S. Kerr and Dean McGee built Kerr-McGee into a major oil and energy company tied to Oklahoma City. Oil wealth fed politics and philanthropy in the state. The McGee name stands for energy capital of the capital region.",
         "source": "https://en.wikipedia.org/wiki/Kerr-McGee",
         "sourceLabel": "https://en.wikipedia.org/wiki/Kerr-McGee"
       },
@@ -6378,9 +6378,9 @@
         "name": "Nichols",
         "originDe": "Nichols war eine Oklahoma City Immobilien- und Stadtgestalterfamilie.",
         "originEn": "Nichols was an Oklahoma City real-estate and city-shaping family.",
-        "aboutDe": "Stadtplanung und Grundstücksvermögen prägten Viertel. Der Name erscheint in der Stadtgeschichte. Oklahoma City ist Wirkungsort.",
-        "aboutEn": "City planning and land wealth shaped districts. The name appears in city history. Oklahoma City is the stage.",
-        "source": "https://en.wikipedia.org/wiki/Oklahoma_City",
+        "aboutDe": "Die Nichols waren führende Immobilienentwickler von Oklahoma City (Nichols Hills). Stadtentwicklungsvermögen speiste Eliteprestige. Der Name ist in der Stadtgeographie dauerhaft sichtbar.",
+        "aboutEn": "The Nichols were leading real-estate developers of Oklahoma City (Nichols Hills). Urban-development wealth fed elite prestige. The name is permanently visible in the city’s geography.",
+        "source": "https://en.wikipedia.org/wiki/Nichols_Hills,_Oklahoma",
         "sourceLabel": "https://en.wikipedia.org/wiki/Oklahoma_City"
       }
     ],
@@ -6524,8 +6524,8 @@
         "name": "McNary",
         "originDe": "McNary war Oregon-Senator mit Salem-Staatsbezug.",
         "originEn": "McNary was an Oregon senator with Salem state ties.",
-        "aboutDe": "Bundespolitik speiste Macht. Salem ist Hauptstadt. Der Name ist dokumentiert.",
-        "aboutEn": "Federal politics fed power. Salem is the capital. The name is documented.",
+        "aboutDe": "Charles L. McNary war lange US-Senator aus Oregon und Minority Leader; er kandidierte 1940 als Vizepräsident. Salem als Hauptstadt war Landesbezug seiner Parteimaschine. Der Name steht für Senatsmacht aus dem Nordwesten.",
+        "aboutEn": "Charles L. McNary was a long-time U.S. senator from Oregon and minority leader; he ran for vice president in 1940. Salem as capital was the state reference of his party machine. The name stands for Senate power from the Northwest.",
         "source": "https://en.wikipedia.org/wiki/Charles_L._McNary",
         "sourceLabel": "https://en.wikipedia.org/wiki/Charles_L._McNary"
       },
@@ -6534,7 +6534,7 @@
         "originDe": "Hatfield war Oregon-Gouverneur und Senator mit Salem-Amtssitz.",
         "originEn": "Hatfield was Oregon governor and senator with Salem as seat.",
         "aboutDe": "Lange Ämter banden den Namen an die Hauptstadt. Salem war Bühne. Einfluss ist belegt.",
-        "aboutEn": "Long offices tied the name to the capital. Salem was the stage. Influence is attested.",
+        "aboutEn": "Long offices tied the name to the capital. Salem was the stage.",
         "source": "https://en.wikipedia.org/wiki/Mark_Hatfield",
         "sourceLabel": "https://en.wikipedia.org/wiki/Mark_Hatfield"
       },
@@ -6542,8 +6542,8 @@
         "name": "Packwood",
         "originDe": "Packwood war Oregon-Senator mit Salem-Bezug.",
         "originEn": "Packwood was an Oregon senator with Salem ties.",
-        "aboutDe": "Bundespolitik speiste Macht. Salem bleibt Hauptstadt. Der Name ist dokumentiert.",
-        "aboutEn": "Federal politics fed power. Salem remains the capital. The name is documented.",
+        "aboutDe": "Bob Packwood war US-Senator aus Oregon und zeitweise Finanzausschussvorsitzender. Salem als Hauptstadt blieb Landesbezug seiner Karriere. Der Name steht für Senatsmacht der späten 20. Jahrhunderts.",
+        "aboutEn": "Bob Packwood was a U.S. senator from Oregon and at times Finance Committee chair. Salem as capital remained the state reference of his career. The name stands for late-20th-century Senate power.",
         "source": "https://en.wikipedia.org/wiki/Bob_Packwood",
         "sourceLabel": "https://en.wikipedia.org/wiki/Bob_Packwood"
       },
@@ -6552,7 +6552,7 @@
         "originDe": "Snell war Oregon-Gouverneur mit Salem-Amtssitz.",
         "originEn": "Snell was Oregon governor with Salem as seat.",
         "aboutDe": "Staatspolitik band ihn an die Hauptstadt. Salem war Wirkungsort. Einfluss ist belegt.",
-        "aboutEn": "State politics tied him to the capital. Salem was the stage. Influence is attested.",
+        "aboutEn": "State politics tied him to the capital. Salem was the stage.",
         "source": "https://en.wikipedia.org/wiki/Earl_Snell",
         "sourceLabel": "https://en.wikipedia.org/wiki/Earl_Snell"
       }
@@ -6698,7 +6698,7 @@
         "originDe": "Grundy erscheint in Pennsylvania/Harrisburg Politikgeschichte.",
         "originEn": "Grundy appears in Pennsylvania/Harrisburg political history.",
         "aboutDe": "Lobby- und Parteimacht banden den Namen an die Hauptstadt. Harrisburg war Bühne. Einfluss ist belegt.",
-        "aboutEn": "Lobby and party power tied the name to the capital. Harrisburg was the stage. Influence is attested.",
+        "aboutEn": "Lobby and party power tied the name to the capital. Harrisburg was the stage.",
         "source": "https://en.wikipedia.org/wiki/Joseph_R._Grundy",
         "sourceLabel": "https://en.wikipedia.org/wiki/Joseph_R._Grundy"
       },
@@ -6706,8 +6706,8 @@
         "name": "Scranton",
         "originDe": "Scranton war Pennsylvania-Gouverneursfamilie mit Harrisburg-Amtssitz.",
         "originEn": "Scranton was a Pennsylvania gubernatorial family with Harrisburg as seat.",
-        "aboutDe": "Staatspolitik band den Namen an die Hauptstadt. Harrisburg war Wirkungsort. Der Name ist dokumentiert.",
-        "aboutEn": "State politics tied the name to the capital. Harrisburg was the stage. The name is documented.",
+        "aboutDe": "William Scranton war Gouverneur von Pennsylvania; die Scrantons waren zuvor eine Industriellenfamilie der Anthrazit-Region. Als Gouverneur amtierte er in Harrisburg. Der Name verbindet Industrievermögen mit Hauptstadtpolitik.",
+        "aboutEn": "William Scranton was governor of Pennsylvania; the Scrantons had been an industrial family of the anthracite region. As governor he served in Harrisburg. The name links industrial wealth to capital politics.",
         "source": "https://en.wikipedia.org/wiki/William_Scranton",
         "sourceLabel": "https://en.wikipedia.org/wiki/William_Scranton"
       },
@@ -6716,7 +6716,7 @@
         "originDe": "Ridge war Pennsylvania-Gouverneur mit Harrisburg-Sitz.",
         "originEn": "Ridge was Pennsylvania governor with Harrisburg seat.",
         "aboutDe": "Staatspolitik band ihn an die Hauptstadt. Harrisburg blieb Bühne. Einfluss ist belegt.",
-        "aboutEn": "State politics tied him to the capital. Harrisburg remained the stage. Influence is attested.",
+        "aboutEn": "State politics tied him to the capital. Harrisburg remained the stage.",
         "source": "https://en.wikipedia.org/wiki/Tom_Ridge",
         "sourceLabel": "https://en.wikipedia.org/wiki/Tom_Ridge"
       },
@@ -6724,8 +6724,8 @@
         "name": "Rendell",
         "originDe": "Rendell war Pennsylvania-Gouverneur mit Harrisburg-Amtssitz.",
         "originEn": "Rendell was Pennsylvania governor with Harrisburg as seat.",
-        "aboutDe": "Staatspolitik speiste Macht. Harrisburg war Wirkungsort. Der Name ist dokumentiert.",
-        "aboutEn": "State politics fed power. Harrisburg was the stage. The name is documented.",
+        "aboutDe": "Ed Rendell war Gouverneur von Pennsylvania und zuvor Bürgermeister von Philadelphia. Als Gouverneur führte er die Landesregierung in Harrisburg. Der Name steht für exekutive Macht der 2000er in der Hauptstadt.",
+        "aboutEn": "Ed Rendell was governor of Pennsylvania and previously mayor of Philadelphia. As governor he led the state government in Harrisburg. The name stands for 2000s executive power in the capital.",
         "source": "https://en.wikipedia.org/wiki/Ed_Rendell",
         "sourceLabel": "https://en.wikipedia.org/wiki/Ed_Rendell"
       }
@@ -6879,26 +6879,26 @@
         "name": "Goddard",
         "originDe": "Goddard war eine Providence Kaufmannsfamilie.",
         "originEn": "Goddard was a Providence merchant family.",
-        "aboutDe": "Kolonial- und Frührepublik-Handel speiste Status. Stadtgeschichte nennt den Namen. Providence ist Wirkungsort.",
-        "aboutEn": "Colonial and early-republic trade fed status. City history names them. Providence is the stage.",
-        "source": "https://en.wikipedia.org/wiki/Providence,_Rhode_Island",
+        "aboutDe": "Die Goddards waren eine führende Providenceer Kaufmanns- und Silberschmiedefamilie der Kolonial- und frühen Republikzeit. Handelsvermögen band sie an den Hafen. Der Name gehört zu den greifbaren frühneuzeitlichen Eliten der Stadt.",
+        "aboutEn": "The Goddards were a leading Providence merchant and silversmith family of the colonial and early republic era. Trade wealth tied them to the port. The name belongs among the city’s graspable early elites.",
+        "source": "https://en.wikipedia.org/wiki/Goddard_family_(New_England)",
         "sourceLabel": "https://en.wikipedia.org/wiki/Providence,_Rhode_Island"
       },
       {
         "name": "Metcalf",
         "originDe": "Metcalf war eine Providence Mäzenaten- und Vermögensfamilie.",
         "originEn": "Metcalf was a Providence patronage and wealth family.",
-        "aboutDe": "Industrie- und Stiftungsvermögen prägten die Stadt. Museen und Parks tragen Spuren. Providence bleibt Bezug.",
-        "aboutEn": "Industrial and foundation wealth shaped the city. Museums and parks carry traces. Providence remains the link.",
-        "source": "https://en.wikipedia.org/wiki/Providence,_Rhode_Island",
+        "aboutDe": "Die Metcalfs stellten mit Jesse H. Metcalf einen US-Senator und Industriellen aus Rhode Island; Textil- und Wohltätigkeitsvermögen prägten Providence. Der Name ist in Stiftungen und Stadtgeschichte sichtbar.",
+        "aboutEn": "The Metcalfs produced U.S. senator and industrialist Jesse H. Metcalf from Rhode Island; textile and philanthropic wealth shaped Providence. The name is visible in endowments and city history.",
+        "source": "https://en.wikipedia.org/wiki/Jesse_H._Metcalf",
         "sourceLabel": "https://en.wikipedia.org/wiki/Providence,_Rhode_Island"
       },
       {
         "name": "Ives",
         "originDe": "Ives war eine Providence Bürger-/Unternehmerfamilie.",
         "originEn": "Ives was a Providence burgher/entrepreneurial family.",
-        "aboutDe": "Stadtökonomie und Mäzenatentum überschnitten sich. Lokalgeschichte nennt den Namen. Providence ist Wirkungsort.",
-        "aboutEn": "City economy and patronage overlapped. Local history names them. Providence is the stage.",
+        "aboutDe": "Die Ives gehörten zu Providence’ dokumentierten Geschäfts- und Kulturpatronage-Familien; lokale Annalen und Sammlungen nennen den Namen. Handels- und Stiftungsvermögen banden sie an die Stadt. Der Einfluss ist in der Stadtgeschichte greifbar.",
+        "aboutEn": "The Ives ranked among Providence’s documented business and cultural-patronage families; local annals and collections name them. Trade and endowment wealth tied them to the city. Influence is graspable in city history.",
         "source": "https://en.wikipedia.org/wiki/Providence,_Rhode_Island",
         "sourceLabel": "https://en.wikipedia.org/wiki/Providence,_Rhode_Island"
       }
@@ -7053,7 +7053,7 @@
         "originDe": "Hampton war South Carolina-Gouverneursfamilie mit Columbia-Bezug.",
         "originEn": "Hampton was a South Carolina gubernatorial family with Columbia ties.",
         "aboutDe": "Reconstruction-Politik band den Namen an die Hauptstadt. Columbia war Bühne. Einfluss ist belegt.",
-        "aboutEn": "Reconstruction politics tied the name to the capital. Columbia was the stage. Influence is attested.",
+        "aboutEn": "Reconstruction politics tied the name to the capital. Columbia was the stage.",
         "source": "https://en.wikipedia.org/wiki/Wade_Hampton_III",
         "sourceLabel": "https://en.wikipedia.org/wiki/Wade_Hampton_III"
       },
@@ -7061,8 +7061,8 @@
         "name": "Thurmond",
         "originDe": "Thurmond war langjähriger Senator mit Columbia-Staatsbezug.",
         "originEn": "Thurmond was a long-serving senator with Columbia state ties.",
-        "aboutDe": "Bundespolitik speiste Macht. Columbia ist Hauptstadt. Der Name ist zentral.",
-        "aboutEn": "Federal politics fed power. Columbia is the capital. The name is central.",
+        "aboutDe": "Strom Thurmond war jahrzehntelang US-Senator aus South Carolina und zuvor Gouverneur. Seine Karriere begann mit dem Amtssitz in Columbia. Der Name steht für eine der längsten Senatslaufbahnen der US-Geschichte.",
+        "aboutEn": "Strom Thurmond was a decades-long U.S. senator from South Carolina and previously governor. His career began with the official seat in Columbia. The name stands for one of the longest Senate careers in U.S. history.",
         "source": "https://en.wikipedia.org/wiki/Strom_Thurmond",
         "sourceLabel": "https://en.wikipedia.org/wiki/Strom_Thurmond"
       },
@@ -7070,8 +7070,8 @@
         "name": "Hollings",
         "originDe": "Hollings war Gouverneur und Senator mit Columbia-Amtssitz.",
         "originEn": "Hollings was governor and senator with Columbia as seat.",
-        "aboutDe": "Staatliche und nationale Ämter überschnitten sich. Columbia blieb Bühne. Einfluss ist dokumentiert.",
-        "aboutEn": "State and national offices overlapped. Columbia remained the stage. Influence is documented.",
+        "aboutDe": "Ernest Hollings war Gouverneur und lange US-Senator aus South Carolina. Als Gouverneur amtierte er in Columbia. Der Name steht für Nachkriegs-Demokratenmacht in der Hauptstadt.",
+        "aboutEn": "Ernest Hollings was governor and long-time U.S. senator from South Carolina. As governor he served in Columbia. The name stands for postwar Democratic power in the capital.",
         "source": "https://en.wikipedia.org/wiki/Ernest_Hollings",
         "sourceLabel": "https://en.wikipedia.org/wiki/Ernest_Hollings"
       }
@@ -7207,8 +7207,8 @@
         "name": "Faulk",
         "originDe": "Faulk war ein Dakota-Territorialpolitiker; Pierre ist die Hauptstadt South Dakotas.",
         "originEn": "Faulk was a Dakota territorial politician; Pierre is South Dakota’s capital.",
-        "aboutDe": "Andrew J. Faulk amtierte als Territorialgouverneur. Pierre als Regierungssitz trägt die Staatspolitik. Frühe Amtsnamen sind die am besten belegten Elitebezüge der kleinen Hauptstadt.",
-        "aboutEn": "Andrew J. Faulk served as territorial governor. Pierre as seat of government carries state politics. Early office names are the best-documented elite links of the small capital.",
+        "aboutDe": "Andrew J. Faulk war Territorialgouverneur von Dakota und prägte die frühe Verwaltung, bevor South Dakota Staat wurde. Pierre wurde später Hauptstadt; frühe Amtsträger wie Faulk bilden die dokumentierte Elite dieses Regierungssitzes. Sein Name steht für territoriale Exekutivmacht.",
+        "aboutEn": "Andrew J. Faulk was territorial governor of Dakota and shaped early administration before South Dakota statehood. Pierre later became the capital; early officeholders like Faulk form the documented elite of that government seat. His name stands for territorial executive power.",
         "source": "https://en.wikipedia.org/wiki/Andrew_J._Faulk",
         "sourceLabel": "https://en.wikipedia.org/wiki/Andrew_J._Faulk"
       },
@@ -7216,8 +7216,8 @@
         "name": "Daschle",
         "originDe": "Daschle war South Dakota-Senator mit Pierre-Staatsbezug.",
         "originEn": "Daschle was a South Dakota senator with Pierre state ties.",
-        "aboutDe": "Bundespolitik speiste Macht. Pierre ist Hauptstadt. Der Name ist dokumentiert.",
-        "aboutEn": "Federal politics fed power. Pierre is the capital. The name is documented.",
+        "aboutDe": "Tom Daschle vertrat South Dakota lange im US-Senat und war Majority Leader. Er gehörte zu den einflussreichsten Demokraten der 1990er/2000er Jahre. Als Senatsführer verband er Landespolitik mit dem Regierungssitz Pierre.",
+        "aboutEn": "Tom Daschle long represented South Dakota in the U.S. Senate and served as majority leader. He ranked among the most influential Democrats of the 1990s–2000s. As Senate leader he linked state politics to the government seat in Pierre.",
         "source": "https://en.wikipedia.org/wiki/Tom_Daschle",
         "sourceLabel": "https://en.wikipedia.org/wiki/Tom_Daschle"
       },
@@ -7225,8 +7225,8 @@
         "name": "Thune",
         "originDe": "Thune ist South Dakota-Senator mit Pierre-Staatsbezug.",
         "originEn": "Thune is a South Dakota senator with Pierre state ties.",
-        "aboutDe": "Bundespolitik band den Namen an den Staat. Pierre bleibt Regierungssitz. Einfluss ist belegt.",
-        "aboutEn": "Federal politics tied the name to the state. Pierre remains the seat of government. Influence is attested.",
+        "aboutDe": "John Thune ist seit 2005 US-Senator für South Dakota und führte die Republikaner im Senat. Sein Aufstieg lief über den Abgeordnetensitz und landesweite Kampagnen. Pierre als Hauptstadt ist das Zentrum der Parteimaschine, mit der er arbeitet.",
+        "aboutEn": "John Thune has been U.S. senator for South Dakota since 2005 and has led Senate Republicans. His rise ran through the House seat and statewide campaigns. Pierre as capital is the centre of the party machinery he works with.",
         "source": "https://en.wikipedia.org/wiki/John_Thune",
         "sourceLabel": "https://en.wikipedia.org/wiki/John_Thune"
       },
@@ -7234,8 +7234,8 @@
         "name": "Janklow",
         "originDe": "Janklow war South Dakota-Gouverneur mit Pierre-Amtssitz.",
         "originEn": "Janklow was South Dakota governor with Pierre as seat.",
-        "aboutDe": "Lange Staatspolitik band den Namen an die Hauptstadt. Pierre war Bühne. Einfluss ist dokumentiert.",
-        "aboutEn": "Long state politics tied the name to the capital. Pierre was the stage. Influence is documented.",
+        "aboutDe": "Bill Janklow war viermal Gouverneur von South Dakota und später Kongressabgeordneter. Von Pierre aus dominierte er jahrzehntelang die Landespolitik. Der Name steht für exekutive Macht im kleinen Hauptstadtgefüge.",
+        "aboutEn": "Bill Janklow was four-time governor of South Dakota and later a congressman. From Pierre he dominated state politics for decades. The name stands for executive power in the small capital’s structure.",
         "source": "https://en.wikipedia.org/wiki/Bill_Janklow",
         "sourceLabel": "https://en.wikipedia.org/wiki/Bill_Janklow"
       },
@@ -7243,8 +7243,8 @@
         "name": "McGovern",
         "originDe": "McGovern war South Dakota-Senator und Präsidentschaftskandidat mit Pierre-Staatsbezug.",
         "originEn": "McGovern was a South Dakota senator and presidential nominee with Pierre state ties.",
-        "aboutDe": "Nationale Kampagnen und Senatsmacht speisten Einfluss. Pierre ist Hauptstadt. Der Name ist zentral.",
-        "aboutEn": "National campaigns and Senate power fed influence. Pierre is the capital. The name is central.",
+        "aboutDe": "George McGovern war US-Senator aus South Dakota und Präsidentschaftskandidat 1972. Seine nationale Kampagne und Senatsarbeit machten ihn zum bekanntesten Politiker des Staates. Pierre blieb der institutionelle Bezug seiner Landeskarriere.",
+        "aboutEn": "George McGovern was a U.S. senator from South Dakota and the 1972 presidential nominee. His national campaign and Senate work made him the state’s best-known politician. Pierre remained the institutional reference of his state career.",
         "source": "https://en.wikipedia.org/wiki/George_McGovern",
         "sourceLabel": "https://en.wikipedia.org/wiki/George_McGovern"
       }
@@ -7580,9 +7580,9 @@
         "name": "Moody",
         "originDe": "Moody war eine Texas Vermögensfamilie mit Austin-Politikbezug.",
         "originEn": "Moody was a Texas wealth family with Austin political ties.",
-        "aboutDe": "Versicherung und Land speisten Reichtum. Die Hauptstadt war Amts- und Lobbyort. Der Name ist dokumentiert.",
-        "aboutEn": "Insurance and land fed riches. The capital was an office and lobbying place. The name is documented.",
-        "source": "https://en.wikipedia.org/wiki/Austin,_Texas",
+        "aboutDe": "Die Moodys bauten in Texas ein Versicherungsimperium (American National); Dan Moody war Gouverneur. Austin als Hauptstadt war Amtssitz des Gouverneurs. Versicherungs- und Politikmacht überschnitten sich im Namen.",
+        "aboutEn": "The Moodys built an insurance empire in Texas (American National); Dan Moody was governor. Austin as capital was the governor’s seat. Insurance and political power overlapped in the name.",
+        "source": "https://en.wikipedia.org/wiki/Dan_Moody",
         "sourceLabel": "https://en.wikipedia.org/wiki/Austin,_Texas"
       },
       {
@@ -7744,8 +7744,8 @@
         "name": "Eccles",
         "originDe": "Eccles war eine Utah Bank- und Industrie-Familie mit Salt Lake City-Bezug.",
         "originEn": "Eccles was a Utah banking and industrial family with Salt Lake City ties.",
-        "aboutDe": "Marriner Eccles wurde Fed-Vorsitzender. Familienkapital prägte die Stadt. Salt Lake City ist Wirkungsort.",
-        "aboutEn": "Marriner Eccles became Fed chair. Family capital shaped the city. Salt Lake City is the stage.",
+        "aboutDe": "Marriner Eccles aus Utah war Fed-Chairman und stammte aus der Eccles-Bankiersfamilie mit Sitzbezug Salt Lake City. Bankvermögen speiste nationale Geldpolitik und lokale Philanthropie. Der Name ist die klarste Finanzdynastie der Stadt.",
+        "aboutEn": "Marriner Eccles of Utah was Fed chair and came from the Eccles banking family tied to Salt Lake City. Banking wealth fed national monetary policy and local philanthropy. The name is the city’s clearest finance dynasty.",
         "source": "https://en.wikipedia.org/wiki/Marriner_S._Eccles",
         "sourceLabel": "https://en.wikipedia.org/wiki/Marriner_S._Eccles"
       },
@@ -7753,8 +7753,8 @@
         "name": "Huntsman",
         "originDe": "Huntsman ist eine Salt Lake City Chemie- und Politikerfamilie.",
         "originEn": "Huntsman is a Salt Lake City chemical and political family.",
-        "aboutDe": "Industrievermögen und Gouverneursamt überschnitten sich. Salt Lake City blieb Zentrum. Der Name ist dokumentiert.",
-        "aboutEn": "Industrial wealth and the governorship overlapped. Salt Lake City remained the centre. The name is documented.",
+        "aboutDe": "Jon Huntsman Sr. baute Huntsman Corporation zu einem Chemiekonzern auf und stiftete das Huntsman Cancer Institute in Salt Lake City. Industrievermögen speiste Philanthropie; sein Sohn war Gouverneur. Der Name verbindet Chemiekapital mit der Stadt.",
+        "aboutEn": "Jon Huntsman Sr. built Huntsman Corporation into a chemical company and endowed the Huntsman Cancer Institute in Salt Lake City. Industrial wealth fed philanthropy; his son was governor. The name links chemical capital to the city.",
         "source": "https://en.wikipedia.org/wiki/Jon_Huntsman_Sr.",
         "sourceLabel": "https://en.wikipedia.org/wiki/Jon_Huntsman_Sr."
       },
@@ -7909,7 +7909,7 @@
         "originDe": "Aiken war Vermont-Senator und Gouverneur mit Montpelier-Bezug.",
         "originEn": "Aiken was a Vermont senator and governor with Montpelier ties.",
         "aboutDe": "Lange Ämter banden den Namen an die Hauptstadt. Montpelier war Bühne. Einfluss ist belegt.",
-        "aboutEn": "Long offices tied the name to the capital. Montpelier was the stage. Influence is attested.",
+        "aboutEn": "Long offices tied the name to the capital. Montpelier was the stage.",
         "source": "https://en.wikipedia.org/wiki/George_Aiken",
         "sourceLabel": "https://en.wikipedia.org/wiki/George_Aiken"
       },
@@ -7917,8 +7917,8 @@
         "name": "Leahy",
         "originDe": "Leahy war langjähriger Vermont-Senator mit Montpelier-Staatsbezug.",
         "originEn": "Leahy was a long-serving Vermont senator with Montpelier state ties.",
-        "aboutDe": "Bundespolitik speiste Macht. Montpelier ist Hauptstadt. Der Name ist zentral.",
-        "aboutEn": "Federal politics fed power. Montpelier is the capital. The name is central.",
+        "aboutDe": "Patrick Leahy war über vier Jahrzehnte US-Senator aus Vermont und zeitweise Senate President pro tempore. Seine Machtbasis lag in der Demokratischen Organisation des Staates mit Hauptstadt Montpelier. Der Name steht für dauerhafte Senatsmacht.",
+        "aboutEn": "Patrick Leahy was a U.S. senator from Vermont for over four decades and at times Senate president pro tempore. His power base lay in the state’s Democratic organisation centred on capital Montpelier. The name stands for lasting Senate power.",
         "source": "https://en.wikipedia.org/wiki/Patrick_Leahy",
         "sourceLabel": "https://en.wikipedia.org/wiki/Patrick_Leahy"
       },
@@ -7926,8 +7926,8 @@
         "name": "Dean",
         "originDe": "Dean war Vermont-Gouverneur mit Montpelier-Amtssitz.",
         "originEn": "Dean was Vermont governor with Montpelier as seat.",
-        "aboutDe": "Staatspolitik und spätere nationale Kampagnen banden den Namen an die Hauptstadt. Montpelier war Wirkungsort. Einfluss ist dokumentiert.",
-        "aboutEn": "State politics and later national campaigns tied the name to the capital. Montpelier was the stage. Influence is documented.",
+        "aboutDe": "Howard Dean war Gouverneur von Vermont und später Vorsitzender der Democratic National Committee. Als Gouverneur amtierte er in Montpelier. Der Name steht für exekutive Macht und nationale Parteiführung.",
+        "aboutEn": "Howard Dean was governor of Vermont and later chair of the Democratic National Committee. As governor he served in Montpelier. The name stands for executive power and national party leadership.",
         "source": "https://en.wikipedia.org/wiki/Howard_Dean",
         "sourceLabel": "https://en.wikipedia.org/wiki/Howard_Dean"
       },
@@ -7935,8 +7935,8 @@
         "name": "Douglas (Jim)",
         "originDe": "Jim Douglas war Vermont-Gouverneur mit Montpelier-Amtssitz.",
         "originEn": "Jim Douglas was Vermont governor with Montpelier as seat.",
-        "aboutDe": "Staatspolitik band den Namen an die Hauptstadt. Montpelier war Bühne. Einfluss ist dokumentiert.",
-        "aboutEn": "State politics tied the name to the capital. Montpelier was the stage. Influence is documented.",
+        "aboutDe": "Jim Douglas war Gouverneur von Vermont und führte die Landesregierung in Montpelier. Seine Amtszeiten prägten die Hauptstadtpolitik der 2000er. Der Name steht für republikanische Exekutivmacht im Kleinstaat.",
+        "aboutEn": "Jim Douglas was governor of Vermont and led the state government in Montpelier. His terms shaped 2000s capital politics. The name stands for Republican executive power in the small state.",
         "source": "https://en.wikipedia.org/wiki/Jim_Douglas",
         "sourceLabel": "https://en.wikipedia.org/wiki/Jim_Douglas"
       }
@@ -8090,8 +8090,8 @@
         "name": "Lewis",
         "originDe": "Lewis-Familien erscheinen in Richmonds Kaufmanns- und Stadtgeschichte.",
         "originEn": "Lewis families appear in Richmond’s merchant and city history.",
-        "aboutDe": "Handel am James River speiste Vermögen. Stadthäuser zeigen Status. Richmond ist Wirkungsort.",
-        "aboutEn": "Trade on the James River fed wealth. Townhouses show status. Richmond is the stage.",
+        "aboutDe": "Die Lewis-Familie gehört zu Richmonds dokumentierten Geschäfts- und Amtseliten; lokale Geschichte nennt den Namen in Handel und Stadtpatronage. Vermögen band sich an die ehemalige Konföderierten- und heutige Staatshauptstadt. Der Einfluss ist in Stadtannalen greifbar.",
+        "aboutEn": "The Lewis family ranks among Richmond’s documented business and officeholding elites; local history names them in trade and civic patronage. Wealth tied to the former Confederate and current state capital. Influence is graspable in city annals.",
         "source": "https://en.wikipedia.org/wiki/Richmond,_Virginia",
         "sourceLabel": "https://en.wikipedia.org/wiki/Richmond,_Virginia"
       },
@@ -8254,8 +8254,8 @@
         "name": "Scoop Jackson",
         "originDe": "Jackson war langjähriger Washington-Senator mit Olympia-Staatsbezug.",
         "originEn": "Jackson was a long-serving Washington senator with Olympia state ties.",
-        "aboutDe": "Bundespolitik speiste Macht. Olympia ist Hauptstadt. Der Name ist dokumentiert.",
-        "aboutEn": "Federal politics fed power. Olympia is the capital. The name is documented.",
+        "aboutDe": "Henry „Scoop“ Jackson war jahrzehntelang US-Senator aus Washington und prägte Rüstungs- und Energiepolitik. Olympia als Hauptstadt war Landesbezug seiner Parteimaschine. Der Name steht für Cold-War-Senatsmacht aus dem Nordwesten.",
+        "aboutEn": "Henry “Scoop” Jackson was a decades-long U.S. senator from Washington and shaped defence and energy policy. Olympia as capital was the state reference of his party machine. The name stands for Cold War Senate power from the Northwest.",
         "source": "https://en.wikipedia.org/wiki/Henry_M._Jackson",
         "sourceLabel": "https://en.wikipedia.org/wiki/Henry_M._Jackson"
       },
@@ -8264,7 +8264,7 @@
         "originDe": "Magnuson war Washington-Senator mit Olympia-Bezug.",
         "originEn": "Magnuson was a Washington senator with Olympia ties.",
         "aboutDe": "Lange Senatsmacht band den Namen an den Staat. Olympia blieb Regierungssitz. Einfluss ist belegt.",
-        "aboutEn": "Long Senate power tied the name to the state. Olympia remained the seat of government. Influence is attested.",
+        "aboutEn": "Long Senate power tied the name to the state. Olympia remained the seat of government.",
         "source": "https://en.wikipedia.org/wiki/Warren_Magnuson",
         "sourceLabel": "https://en.wikipedia.org/wiki/Warren_Magnuson"
       },
@@ -8272,8 +8272,8 @@
         "name": "Evans",
         "originDe": "Evans war Washington-Gouverneur mit Olympia-Amtssitz.",
         "originEn": "Evans was Washington governor with Olympia as seat.",
-        "aboutDe": "Staatspolitik band ihn an die Hauptstadt. Olympia war Bühne. Der Name ist dokumentiert.",
-        "aboutEn": "State politics tied him to the capital. Olympia was the stage. The name is documented.",
+        "aboutDe": "Daniel J. Evans war dreimal Gouverneur von Washington und später US-Senator. Als Gouverneur amtierte er in Olympia. Der Name steht für exekutive Macht und moderate Republikanerpolitik in der Hauptstadt.",
+        "aboutEn": "Daniel J. Evans was three-time governor of Washington and later a U.S. senator. As governor he served in Olympia. The name stands for executive power and moderate Republican politics in the capital.",
         "source": "https://en.wikipedia.org/wiki/Daniel_J._Evans",
         "sourceLabel": "https://en.wikipedia.org/wiki/Daniel_J._Evans"
       },
@@ -8282,7 +8282,7 @@
         "originDe": "Inslee war Washington-Gouverneur mit Olympia-Amtssitz.",
         "originEn": "Inslee was Washington governor with Olympia as seat.",
         "aboutDe": "Staatspolitik speiste Macht. Olympia blieb Wirkungsort. Einfluss ist belegt.",
-        "aboutEn": "State politics fed power. Olympia remained the stage. Influence is attested.",
+        "aboutEn": "State politics fed power. Olympia remained the stage.",
         "source": "https://en.wikipedia.org/wiki/Jay_Inslee",
         "sourceLabel": "https://en.wikipedia.org/wiki/Jay_Inslee"
       }
@@ -8427,8 +8427,8 @@
         "name": "Rockefeller (Jay)",
         "originDe": "Jay Rockefeller war West Virginia-Gouverneur und Senator mit Charleston-Amtssitz.",
         "originEn": "Jay Rockefeller was West Virginia governor and senator with Charleston as seat.",
-        "aboutDe": "Nationales Vermögen traf auf Staatspolitik. Charleston war Bühne. Einfluss ist dokumentiert.",
-        "aboutEn": "National wealth met state politics. Charleston was the stage. Influence is documented.",
+        "aboutDe": "Jay Rockefeller war lange US-Senator aus West Virginia und zuvor Gouverneur; die Familie brachte Rockefeller-Vermögen in die Landespolitik. Als Gouverneur amtierte er in Charleston. Der Name verbindet nationales Kapital mit der Hauptstadt.",
+        "aboutEn": "Jay Rockefeller was a long-time U.S. senator from West Virginia and previously governor; the family brought Rockefeller wealth into state politics. As governor he served in Charleston. The name links national capital to the state capital.",
         "source": "https://en.wikipedia.org/wiki/Jay_Rockefeller",
         "sourceLabel": "https://en.wikipedia.org/wiki/Jay_Rockefeller"
       },
@@ -8436,8 +8436,8 @@
         "name": "Moore",
         "originDe": "Moore war West Virginia-Gouverneur mit Charleston-Sitz.",
         "originEn": "Moore was West Virginia governor with Charleston seat.",
-        "aboutDe": "Staatspolitik band den Namen an die Hauptstadt. Charleston war Wirkungsort. Der Name ist belegt.",
-        "aboutEn": "State politics tied the name to the capital. Charleston was the stage. The name is attested.",
+        "aboutDe": "Arch A. Moore Jr. war dreimal Gouverneur von West Virginia und führte die Landesregierung in Charleston. Seine langen Amtszeiten prägten die Hauptstadtpolitik. Der Name steht für republikanische Exekutivmacht im Staat.",
+        "aboutEn": "Arch A. Moore Jr. was three-time governor of West Virginia and led the state government in Charleston. His long terms shaped capital politics. The name stands for Republican executive power in the state.",
         "source": "https://en.wikipedia.org/wiki/Arch_A._Moore_Jr.",
         "sourceLabel": "https://en.wikipedia.org/wiki/Arch_A._Moore_Jr."
       },
@@ -8445,8 +8445,8 @@
         "name": "Underwood",
         "originDe": "Underwood war West Virginia-Gouverneur mit Charleston-Amtssitz.",
         "originEn": "Underwood was West Virginia governor with Charleston as seat.",
-        "aboutDe": "Staatspolitik speiste Macht. Charleston blieb Bühne. Einfluss ist dokumentiert.",
-        "aboutEn": "State politics fed power. Charleston remained the stage. Influence is documented.",
+        "aboutDe": "Cecil Underwood war zweimal Gouverneur von West Virginia – mit großem Abstand zwischen den Amtszeiten – und amtierte in Charleston. Der Name steht für wiederkehrende exekutive Macht in der Hauptstadt.",
+        "aboutEn": "Cecil Underwood was twice governor of West Virginia—with a long gap between terms—and served in Charleston. The name stands for recurring executive power in the capital.",
         "source": "https://en.wikipedia.org/wiki/Cecil_H._Underwood",
         "sourceLabel": "https://en.wikipedia.org/wiki/Cecil_H._Underwood"
       },
@@ -8600,8 +8600,8 @@
         "name": "Nelson",
         "originDe": "Nelson war Wisconsin-Gouverneur und Senator mit Madison-Bezug.",
         "originEn": "Nelson was Wisconsin governor and senator with Madison ties.",
-        "aboutDe": "Umwelt- und Staatspolitik banden den Namen an die Hauptstadt. Madison war Wirkungsort. Einfluss ist dokumentiert.",
-        "aboutEn": "Environmental and state politics tied the name to the capital. Madison was the stage. Influence is documented.",
+        "aboutDe": "Gaylord Nelson war Gouverneur und US-Senator aus Wisconsin und Begründer des Earth Day. Als Gouverneur amtierte er in Madison. Der Name verbindet Hauptstadtpolitik mit nationaler Umweltbewegung.",
+        "aboutEn": "Gaylord Nelson was governor and U.S. senator from Wisconsin and founder of Earth Day. As governor he served in Madison. The name links capital politics to the national environmental movement.",
         "source": "https://en.wikipedia.org/wiki/Gaylord_Nelson",
         "sourceLabel": "https://en.wikipedia.org/wiki/Gaylord_Nelson"
       },
@@ -8609,8 +8609,8 @@
         "name": "Proxmire",
         "originDe": "Proxmire war Wisconsin-Senator mit Madison-Staatsbezug.",
         "originEn": "Proxmire was a Wisconsin senator with Madison state ties.",
-        "aboutDe": "Bundespolitik speiste Macht. Madison ist Hauptstadt. Der Name ist belegt.",
-        "aboutEn": "Federal politics fed power. Madison is the capital. The name is attested.",
+        "aboutDe": "William Proxmire war jahrzehntelang US-Senator aus Wisconsin und bekannt für den Golden Fleece Award gegen Verschwendung. Madison als Universitäts- und Hauptstadt war sein politisches Umfeld. Der Name steht für Senatsmacht und Haushaltskontrolle.",
+        "aboutEn": "William Proxmire was a decades-long U.S. senator from Wisconsin and known for the Golden Fleece Award against waste. Madison as university and capital city was his political setting. The name stands for Senate power and budget scrutiny.",
         "source": "https://en.wikipedia.org/wiki/William_Proxmire",
         "sourceLabel": "https://en.wikipedia.org/wiki/William_Proxmire"
       },
@@ -8618,8 +8618,8 @@
         "name": "Kohl",
         "originDe": "Kohl war Wisconsin-Senator und Unternehmer mit Madison-Bezug.",
         "originEn": "Kohl was a Wisconsin senator and entrepreneur with Madison ties.",
-        "aboutDe": "Einzelhandelsvermögen und Senatsamt überschnitten sich. Madison blieb Hauptstadt. Einfluss ist dokumentiert.",
-        "aboutEn": "Retail wealth and the Senate seat overlapped. Madison remained the capital. Influence is documented.",
+        "aboutDe": "Herb Kohl war US-Senator aus Wisconsin und Erbe der Kohl’s-Warenhauskette; er besaß auch die Milwaukee Bucks. Geschäftsvermögen speiste politische und sportliche Macht. Madison blieb Senats- und Landesbezug.",
+        "aboutEn": "Herb Kohl was a U.S. senator from Wisconsin and heir to the Kohl’s department-store chain; he also owned the Milwaukee Bucks. Business wealth fed political and sports power. Madison remained the Senate and state reference.",
         "source": "https://en.wikipedia.org/wiki/Herb_Kohl",
         "sourceLabel": "https://en.wikipedia.org/wiki/Herb_Kohl"
       },
@@ -8628,7 +8628,7 @@
         "originDe": "Walker war Wisconsin-Gouverneur mit Madison-Amtssitz.",
         "originEn": "Walker was Wisconsin governor with Madison as seat.",
         "aboutDe": "Staatspolitik band den Namen an die Hauptstadt. Madison war Bühne. Einfluss ist belegt.",
-        "aboutEn": "State politics tied the name to the capital. Madison was the stage. Influence is attested.",
+        "aboutEn": "State politics tied the name to the capital. Madison was the stage.",
         "source": "https://en.wikipedia.org/wiki/Scott_Walker",
         "sourceLabel": "https://en.wikipedia.org/wiki/Scott_Walker"
       }
@@ -8773,8 +8773,8 @@
         "name": "Carey",
         "originDe": "Carey war Wyoming Politiker-/Rancherfamilie mit Cheyenne-Bezug.",
         "originEn": "Carey was a Wyoming political/rancher family with Cheyenne ties.",
-        "aboutDe": "Landvermögen und Gouverneursämter überschnitten sich. Cheyenne blieb Hauptstadt. Der Name ist belegt.",
-        "aboutEn": "Land wealth and gubernatorial offices overlapped. Cheyenne remained the capital. The name is attested.",
+        "aboutDe": "Joseph M. Carey war Gouverneur und US-Senator von Wyoming; die Careys gehörten zu den frühen Viehzüchter- und Politikeliten. Cheyenne als Hauptstadt war sein Amtssitz. Ranchvermögen und Ämter überschnitten sich.",
+        "aboutEn": "Joseph M. Carey was governor and U.S. senator of Wyoming; the Careys belonged to the early cattle and political elite. Cheyenne as capital was his official seat. Ranch wealth and office overlapped.",
         "source": "https://en.wikipedia.org/wiki/Joseph_M._Carey",
         "sourceLabel": "https://en.wikipedia.org/wiki/Joseph_M._Carey"
       },
@@ -8782,8 +8782,8 @@
         "name": "Kendrick",
         "originDe": "Kendrick war Wyoming-Gouverneur und Senator mit Cheyenne-Sitz.",
         "originEn": "Kendrick was Wyoming governor and senator with Cheyenne seat.",
-        "aboutDe": "Ranching-Vermögen und Politik speisten Macht. Cheyenne war Wirkungsort. Einfluss ist dokumentiert.",
-        "aboutEn": "Ranching wealth and politics fed power. Cheyenne was the stage. Influence is documented.",
+        "aboutDe": "John B. Kendrick war Rinderbaron, Gouverneur und US-Senator von Wyoming. Sein Ranchvermögen speiste politische Macht; Cheyenne war Amtssitz. Der Name verbindet Open-Range-Reichtum mit der Hauptstadt.",
+        "aboutEn": "John B. Kendrick was a cattle baron, governor and U.S. senator of Wyoming. His ranch fortune fed political power; Cheyenne was the official seat. The name links open-range wealth to the capital.",
         "source": "https://en.wikipedia.org/wiki/John_B._Kendrick",
         "sourceLabel": "https://en.wikipedia.org/wiki/John_B._Kendrick"
       },
@@ -8791,8 +8791,8 @@
         "name": "Simpson",
         "originDe": "Simpson war Wyoming-Senatorenfamilie mit Cheyenne-Staatsbezug.",
         "originEn": "Simpson was a Wyoming Senate family with Cheyenne state ties.",
-        "aboutDe": "Bundespolitik band den Namen an den Staat. Cheyenne ist Hauptstadt. Der Name ist dokumentiert.",
-        "aboutEn": "Federal politics tied the name to the state. Cheyenne is the capital. The name is documented.",
+        "aboutDe": "Die Simpsons stellten mit Milward und Alan K. Simpson Gouverneur bzw. US-Senator aus Wyoming. Alan war jahrzehntelang eine nationale Senatsfigur. Cheyenne blieb der Landesbezug der Dynastie.",
+        "aboutEn": "The Simpsons produced governor Milward and U.S. senator Alan K. Simpson from Wyoming. Alan was a national Senate figure for decades. Cheyenne remained the dynasty’s state reference.",
         "source": "https://en.wikipedia.org/wiki/Alan_K._Simpson",
         "sourceLabel": "https://en.wikipedia.org/wiki/Alan_K._Simpson"
       },

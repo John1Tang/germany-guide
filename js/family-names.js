@@ -1707,8 +1707,8 @@
         "name": "Familie Playmobil / Brandstätter",
         "originDe": "Brandstätter (Playmobil) ist eine Fränkische Spielwaren-Familie mit Nürnberg/Zirndorf-Raum.",
         "originEn": "Brandstätter (Playmobil) is a Franconian toy family in the Nuremberg/Zirndorf area.",
-        "aboutDe": "Markenvermögen bindet an die Metropolregion Nürnberg. Der Name ist dokumentiert.",
-        "aboutEn": "Brand wealth ties to the Nuremberg metro region. The name is documented.",
+        "aboutDe": "Die Brandstätters bauten Playmobil in Zirndorf bei Nürnberg zu einem der bekanntesten Spielzeugunternehmen Deutschlands aus. Horst Brandstätter prägte die Firma über Jahrzehnte; Produktion und Hauptsitz liegen in der Nürnberger Region. Der Name steht für mittelständisches Industrievermögen mit klarem Nürnberg-Bezug.",
+        "aboutEn": "The Brandstätters built Playmobil in Zirndorf near Nuremberg into one of Germany’s best-known toy companies. Horst Brandstätter shaped the firm for decades; production and headquarters sit in the Nuremberg region. The name stands for Mittelstand industrial wealth with a clear Nuremberg link.",
         "source": "https://en.wikipedia.org/wiki/Brandst%C3%A4tter_Group",
         "sourceLabel": "https://en.wikipedia.org/wiki/Brandst%C3%A4tter_Group"
       }
@@ -2399,8 +2399,8 @@
         "name": "Familie Kupferberg",
         "originDe": "Kupferberg war eine Mainzer Sektunternehmerfamilie.",
         "originEn": "Kupferberg was a Mainz sparkling-wine entrepreneurial family.",
-        "aboutDe": "Markenvermögen band sich an die Stadt. Der Name ist dokumentiert.",
-        "aboutEn": "Brand wealth tied to the city. The name is documented.",
+        "aboutDe": "Die Kupferbergs gründeten 1850 in Mainz die Sektkellerei Kupferberg und bauten sie zu einer führenden deutschen Sektmarke aus. Das Kupferbergterrasse-Areal macht den Namen in der Stadt sichtbar. Wein- und Sektvermögen band die Familie an Mainz.",
+        "aboutEn": "The Kupferbergs founded the Kupferberg sparkling-wine cellar in Mainz in 1850 and built it into a leading German Sekt brand. The Kupferbergterrasse site keeps the name visible in the city. Wine and Sekt wealth tied the family to Mainz.",
         "source": "https://en.wikipedia.org/wiki/Mainz",
         "sourceLabel": "https://en.wikipedia.org/wiki/Mainz"
       }
