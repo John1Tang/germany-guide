@@ -147,7 +147,7 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
     "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "pskov": {
@@ -477,7 +477,7 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
     "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "cherkessk": {
@@ -616,7 +616,7 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
     "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "nalchik": {
@@ -937,7 +937,7 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
     "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "magas": {
@@ -1076,7 +1076,7 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
     "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "grozny": {
@@ -1233,7 +1233,7 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
     "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "makhachkala": {
@@ -1381,7 +1381,7 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
     "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "murmansk": {
@@ -1520,7 +1520,7 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
     "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "petrozavodsk": {
@@ -1659,7 +1659,7 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
     "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "gatchina": {
@@ -1945,10 +1945,12 @@
     "powerful": [
       {
         "name": "Dönhoff",
-        "originDe": "Das Haus Dönhoff war ostpreußischer Adel mit Bezug zur Region Königsberg/Kaliningrad.",
-        "originEn": "The House of Dönhoff was East Prussian nobility tied to the Königsberg/Kaliningrad region.",
-        "aboutDe": "Landgüter und Politik prägten die preußische Elite um Königsberg. Die Stadt war geistig-politisches Zentrum Ostpreußens. Nach 1945 bricht die Kontinuität — der historische Familienname bleibt dennoch belegt.",
-        "aboutEn": "Estates and politics shaped the Prussian elite around Königsberg. The city was East Prussia’s intellectual-political centre. Continuity breaks after 1945 — yet the historical family name remains documented."
+        "originDe": "Ostpreußisches Adelsgeschlecht; Stammsitz Friedrichstein bei Königsberg.",
+        "originEn": "East Prussian noble house; seat Friedrichstein near Königsberg.",
+        "aboutDe": "Die Dönhoffs erwarben 1666 das Gut Friedrichstein östlich von Königsberg und hielten es bis 1945; Otto Magnus von Dönhoff ließ 1709–1714 das barocke Schloss Friedrichstein bauen. Marion Gräfin Dönhoff wuchs dort auf. Königsberg/Kaliningrad bleibt der Bezug der Residenzlandschaft.",
+        "aboutEn": "The Dönhoffs acquired the Friedrichstein estate east of Königsberg in 1666 and held it until 1945; Otto Magnus von Dönhoff built the baroque Friedrichstein Palace in 1709–1714. Marion Countess Dönhoff grew up there. Königsberg/Kaliningrad remains the reference of that residence landscape.",
+        "source": "https://en.wikipedia.org/wiki/Friedrichstein_Palace",
+        "sourceLabel": "Wikipedia — Friedrichstein Palace"
       },
       {
         "name": "von Hippel",
@@ -2143,12 +2145,12 @@
       },
       {
         "name": "Нахимовы · Nakhimov",
-        "originDe": "Nachimow hat Smolensker Familienbezug (Geburtsregion).",
-        "originEn": "Nakhimov has Smolensk family ties (birth region).",
-        "aboutDe": "Die Marinekarriere machte den Namen berühmt. Smolensker Herkunft ist belegt. Regionalgedächtnis hält den Namen fest.",
-        "aboutEn": "The naval career made the name famous. Smolensk origin is attested. Regional memory keeps the name.",
-        "source": "https://en.wikipedia.org/wiki/Pavel_Nakhimov",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Pavel_Nakhimov"
+        "originDe": "Smolensker Adelsfamilie; Geburtsort des Admirals in der Gouvernementsprovinz.",
+        "originEn": "Smolensk noble family; admiral’s birthplace in the governorate.",
+        "aboutDe": "Admiral Pawel Stepanowitsch Nachimow (1802–1855) wurde im Weiler Gorodok, Spass-Wolschenskaja Wolost, Kreis Wjasma, Smolensker Gouvernement, geboren – dem Gut seines Vaters, Majors Stepan Michailowitsch Nachimow. Die Familie gehört zur Smolensker Adelsgeschichte; regionale Gedenkorte tragen den Namen. Smolensk bleibt der Herkunftsbezug.",
+        "aboutEn": "Admiral Pavel Stepanovich Nakhimov (1802–1855) was born at the hamlet Gorodok, Spas-Volzhenskaya volost, Vyazma district, Smolensk Governorate—the estate of his father, Major Stepan Mikhailovich Nakhimov. The family belongs to Smolensk noble history; regional memorial sites carry the name. Smolensk remains the origin link.",
+        "source": "https://www.smoladmin.ru/o-smolenske/turizm/interesnyj-smolensk/vydayuschiesya-lyudi-smolenschiny/nahimov-pavel-stepanovich-pavel-stepanovich-nakhimov/",
+        "sourceLabel": "Администрация Смоленска — Нахимов"
       },
       {
         "name": "Хлудовы · Khludov",
@@ -2177,9 +2179,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "bryansk": {
     "leadDe": "Für Bryansk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -2499,7 +2499,7 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
     "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "belgorod": {
@@ -2647,7 +2647,7 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
     "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "voronezh": {
@@ -3132,7 +3132,7 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
     "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "kyzyl": {
@@ -3271,7 +3271,7 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
     "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "chita": {
@@ -3410,7 +3410,7 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
     "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "blagoveshchensk": {
@@ -3549,7 +3549,7 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
     "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "birobidzhan": {
@@ -3706,7 +3706,7 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
     "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "khabarovsk": {
@@ -3854,7 +3854,7 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
     "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "vladivostok": {
@@ -4184,7 +4184,7 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
     "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "kurgan": {
@@ -4323,7 +4323,7 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
     "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "omsk": {
@@ -4471,7 +4471,7 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
     "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "novosibirsk": {
@@ -4608,6 +4608,24 @@
         "aboutEn": "The Vtorovs built one of Siberia’s largest trade and banking networks with passages and department stores in several railway towns. Novo-Nikolayevsk lay in that Trans-Siberian trading space. Novosibirsk inherits the railway city’s link to the Vtorov network.",
         "source": "https://bsk.nios.ru/enciklodediya/vtorovy",
         "sourceLabel": "https://bsk.nios.ru/enciklodediya/vtorovy"
+      },
+      {
+        "name": "Винокуровы · Vinokurov",
+        "originDe": "Nowo-Nikolajewsker Handelshaus; Speicher und Kontor.",
+        "originEn": "Novo-Nikolaevsk trading house; warehouses and office.",
+        "aboutDe": "Adrian Iljitsch Winokurow führte das Handelshaus „A. I. Winokurow mit Söhnen“ in Nowo-Nikolajewsk: 1906 Pacht von vier Parzellen im Quartier 49, Genehmigungen für Speicher und Dienste, 1908 steinerner Speicher; Kontor Assinkritowskaja 23. Nach seinem Tod 1909 führten die Söhne das Geschäft fort. Nowosibirsk (Nowo-Nikolajewsk) war Sitz.",
+        "aboutEn": "Adrian Ilyich Vinokurov ran the firm “A. I. Vinokurov and Sons” in Novo-Nikolaevsk: 1906 leases of four lots in block 49, permits for warehouses and outbuildings, 1908 a stone warehouse; office at Asinkritovskaya 23. After his death in 1909 his sons continued the business. Novosibirsk (Novo-Nikolaevsk) was the seat.",
+        "source": "https://bsk.nios.ru/content/td-vinokurov-adrian-ilich-s-synovyami-istoricheskaya-veha-g-novo-nikolaevska-v-nachale-20",
+        "sourceLabel": "БСК — Т/Д Винокуров"
+      },
+      {
+        "name": "Суриковы · Surikov (Novo-Nikolaevsk)",
+        "originDe": "Nowo-Nikolajewsker Unternehmer; Surikow-Haus.",
+        "originEn": "Novo-Nikolaevsk entrepreneur; Surikov house.",
+        "aboutDe": "Iwan Timofejewitsch Surikow war ein dokumentierter Unternehmer in Nowo-Nikolajewsk; das Surikow-Haus gehört zu den bekannten Kaufmannsbauten der jungen Stadt. Handel und Immobilien trugen den Stand. Nowosibirsk (Nowo-Nikolajewsk) war Sitz.",
+        "aboutEn": "Ivan Timofeyevich Surikov was a documented entrepreneur in Novo-Nikolaevsk; the Surikov house ranks among the young city’s known merchant buildings. Trade and property carried their standing. Novosibirsk (Novo-Nikolaevsk) was the seat.",
+        "source": "https://about-nsk.ru/dom-surikova/",
+        "sourceLabel": "about-nsk — Дом Сурикова"
       }
     ],
     "vocab": [
@@ -4627,9 +4645,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "chelyabinsk": {
     "leadDe": "Für Chelyabinsk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -4776,7 +4792,7 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
     "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "barnaul": {
@@ -4915,7 +4931,7 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
     "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "orenburg": {
@@ -5072,7 +5088,7 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
     "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "saratov": {
@@ -5220,7 +5236,7 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
     "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "astrakhan": {
@@ -5359,7 +5375,7 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
     "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "volgograd": {
@@ -5654,12 +5670,12 @@
       },
       {
         "name": "Татищевы · Tatishchev",
-        "originDe": "Tatischtschew-Linien erscheinen im Krim-/Simferopoler Verwaltungsraum.",
-        "originEn": "Tatishchev lines appear in the Crimea/Simferopol administrative space.",
-        "aboutDe": "Tatischtschew-Linien erscheinen in der Verwaltungsgeschichte der Krim nach der Annexion; Simferopol wurde Hauptstadt. Amtskarrieren banden den Namen an die neue Verwaltungstadt. Der Name steht für Beamtenelite der Krim.",
-        "aboutEn": "Tatishchev lines appear in Crimean administrative history after annexation; Simferopol became the capital. Office careers tied the name to the new administrative city. The name stands for the Crimean official elite.",
-        "source": "https://en.wikipedia.org/wiki/Simferopol",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Simferopol"
+        "originDe": "Adelsfamilie; Nikita Alexejewitsch als Taurischer Gouverneur.",
+        "originEn": "Noble family; Nikita Alekseyevich as Taurida governor.",
+        "aboutDe": "Nikita Alexejewitsch Tatischtschew war von Mai 1919 Taurischer Gouverneur mit Sitz in der Gouvernementsverwaltung um Simferopol; am 15. August 1919 richtete er einen Aufruf an die tatarische Bevölkerung der Krim. Das Amt band den Namen an die Verwaltungsstadt. Simferopol blieb der Gouvernementsbezug.",
+        "aboutEn": "Nikita Alekseyevich Tatishchev served from May 1919 as Taurida governor based in the guberniya administration around Simferopol; on 15 August 1919 he issued an appeal to Crimea’s Tatar population. The office tied the name to the administrative city. Simferopol remained the guberniya reference.",
+        "source": "https://docs.historyrussia.org/ru/nodes/94715-obraschenie-tavricheskogo-gubernatora-n-a-tatischeva-k-tatarskomu-naseleniyu-kryma-15-avgusta-1919-g",
+        "sourceLabel": "ЭБИД — обращение губернатора Н. А. Татищева"
       },
       {
         "name": "Потемкины · Potemkin",
@@ -5706,9 +5722,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "magadan": {
     "leadDe": "Für Magadan gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -5846,7 +5860,7 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
     "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "yuzhno-sakhalinsk": {
@@ -5985,7 +5999,7 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
     "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "sevastopol": {
@@ -6142,7 +6156,7 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
     "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "anadyr": {
@@ -6281,7 +6295,7 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
     "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "salekhard": {
@@ -6429,7 +6443,7 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
     "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "naryan-mar": {
@@ -6568,7 +6582,7 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
     "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "yakutsk": {
@@ -6716,7 +6730,7 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
     "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "saint-petersburg": {
@@ -7010,31 +7024,31 @@
         "sourceLabel": "https://ru.wikipedia.org/wiki/%D0%91%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%BD%D1%8B"
       },
       {
-        "name": "Грибакины · Gribakin",
-        "originDe": "Die Gribakins erscheinen als namentliche Kaufmannsfamilie Archangelsks.",
-        "originEn": "The Gribakins appear as a named merchant family of Arkhangelsk.",
-        "aboutDe": "Die Gribakins gehörten zu den Archangelsker Handelshäusern des Weißmeerhandels. Holz-, Fisch- und Exportgeschäfte trugen das Vermögen im Hafen. Archangelsk war klarer Sitz.",
-        "aboutEn": "The Gribakins ranked among Arkhangelsk trading houses of the White Sea trade. Timber, fish and export business built their fortune in the port. Arkhangelsk was clearly the seat.",
-        "source": "https://en.wikipedia.org/wiki/Arkhangelsk",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Arkhangelsk"
+        "name": "Шергольды · Shergold",
+        "originDe": "Archangelsker Kaufmannshaus; Partner von Surkow in Holz und Brauerei.",
+        "originEn": "Arkhangelsk merchant house; Surkov partner in timber and brewing.",
+        "aboutDe": "Jegor Iwanowitsch Schergold (1860–1921) war Archangelsker Kaufmann und Hauptpartner Albert Surkows. 1881 entstand das Handelshaus „Surkow und Schergold“, 1905 das Nördliche Holzindustrie-Unternehmen; Schergold war auch an der Brauerei und an Sägewerken in Kem beteiligt. Archangelsk blieb der Sitz.",
+        "aboutEn": "Yegor Ivanovich Shergold (1860–1921) was an Arkhangelsk merchant and Albert Surkov’s chief partner. In 1881 they formed the firm “Surkov and Shergold,” in 1905 the Northern Timber Industry Partnership; Shergold also shared in the brewery and Kem sawmills. Arkhangelsk remained the seat.",
+        "source": "https://archives.dvinaland.ru/archive1/funds/10000121566",
+        "sourceLabel": "GAAO — Торговый дом Сурков и Шергольд"
       },
       {
-        "name": "Шубины · Shubin",
-        "originDe": "Die Schubins waren eine bedeutende Archangelsker Kaufmannsfamilie.",
-        "originEn": "The Shubins were a major Arkhangelsk merchant family.",
-        "aboutDe": "Die Schubins waren eine bekannte Archangelsker Kaufmannsfamilie mit Holz- und Seehandel. Weißmeer-Export trug den Status. Stadthäuser und Lokalchroniken nennen den Namen.",
-        "aboutEn": "The Shubins were a known Arkhangelsk merchant family in timber and sea trade. White Sea export sustained their standing. Townhouses and local chronicles name them.",
-        "source": "https://ovsyankin.ru/%d0%b0%d1%80%d1%85%d0%b0%d0%bd%d0%b5%d0%bb%d1%8c%d1%81%d0%ba-%d0%ba%d1%83%d0%bf%d0%b5%d1%87%d0%b5%d1%81%d0%ba%d0%b8%d0%b9/",
-        "sourceLabel": "https://ovsyankin.ru/%d0%b0%d1%80%d1%85%d0%b0%d0%bd%d0%b5%d0%bb%d1%8c%d1%81%d0%ba-%d0%ba%d1%83%d0%bf%d0%b5%d1%87%d0%b5%d1%81%d0%ba%d0%b8%d0%b9/"
+        "name": "Шубные · Shubny",
+        "originDe": "Archangelsker Kaufmannsfamilie; Kerzenhandel und Stadtarchive.",
+        "originEn": "Arkhangelsk merchant family; candle trade and city archives.",
+        "aboutDe": "Wassili Schubny erscheint in Archiven als Archangelsker Kaufmann mit Kerzenladen am Dreifaltigkeits-Kathedralenbezirk; Iwan Schubny wurde mit altgläubigen Büchern in der Stadt in Verbindung gebracht, Ossip Schubny für kirchliche Verdienste ausgezeichnet. Die Schubnys gehören zu den namentlich belegten Stadt-Kaufleuten. Archangelsk war Sitz.",
+        "aboutEn": "Vasily Shubny appears in archives as an Arkhangelsk merchant with a candle shop at the Trinity cathedral parish; Ivan Shubny is tied to Old Believer book trade in the city, and Osip Shubny was decorated for church service. The Shubnys are named city merchants in the record. Arkhangelsk was the seat.",
+        "source": "https://archives.dvinaland.ru/archive1/unit/10000057866",
+        "sourceLabel": "GAAO — Шубный свечная лавка"
       },
       {
         "name": "Кривоноговы · Krivonogov",
-        "originDe": "Kriwonogow erscheint unter Archangelsker Handelshäusern.",
-        "originEn": "Krivonogov appears among Arkhangelsk trading houses.",
-        "aboutDe": "Kriwonogow-Kaufleute erscheinen in Archangelsker Hafen- und Zollquellen. Weißmeerhandel band sie an die Exportstadt.",
-        "aboutEn": "Krivonogov merchants appear in Arkhangelsk port and customs sources. White Sea trade tied them to the export city.",
-        "source": "https://en.wikipedia.org/wiki/Arkhangelsk",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Arkhangelsk"
+        "originDe": "Archangelsker Kaufmannsfamilie; Haus am Troizki-Prospekt.",
+        "originEn": "Arkhangelsk merchant family; house on Troitsky Prospect.",
+        "aboutDe": "Wassili Nikolajewitsch Kriwonogow war ein erfolgreicher Archangelsker Kaufmann: mit Verwandten gründete er eine Handelsgesellschaft, baute ein großes Haus am Troizki-Prospekt und besaß eine Ziegelei. Sein Sohn Iwan Wassiljewitsch (Arzt, später Duma-Abgeordneter) stammt aus diesem Haus. Weißmeer- und Stadtgeschäft trugen die Familie.",
+        "aboutEn": "Vasily Nikolayevich Krivonogov was a successful Arkhangelsk merchant: with relatives he founded a trading partnership, built a large house on Troitsky Prospect and owned a brickworks. His son Ivan Vasilyevich (physician, later a State Duma deputy) came from this house. White Sea and city business carried the family.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%9A%D1%80%D0%B8%D0%B2%D0%BE%D0%BD%D0%BE%D0%B3%D0%BE%D0%B2,_%D0%98%D0%B2%D0%B0%D0%BD_%D0%92%D0%B0%D1%81%D0%B8%D0%BB%D1%8C%D0%B5%D0%B2%D0%B8%D1%87",
+        "sourceLabel": "Wikipedia — Иван Кривоногов"
       },
       {
         "name": "Сурковы · Surkov",
@@ -7063,9 +7077,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "krasnoyarsk": {
     "leadDe": "Für Krasnoyarsk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -7195,12 +7207,12 @@
       },
       {
         "name": "Кузнецовы · Kuznetsov (Yenisei)",
-        "originDe": "Jenissei-Kaufleute.",
-        "originEn": "Yenisei merchants.",
-        "aboutDe": "Kusnezow-Kaufleute erscheinen neben Gadalow und Judin in Krasnojarsker Handelsquellen am Jenissei. Pelz- und Liefergeschäfte trugen regionale Häuser. Krasnojarsk als Gouvernementsstadt war Geschäftszentrum.",
-        "aboutEn": "Kuznetsov merchants appear beside Gadalov and Yudin in Krasnoyarsk trade sources on the Yenisei. Fur and supply business carried regional houses. Krasnoyarsk as governorate city was the business centre.",
-        "source": "https://en.wikipedia.org/wiki/Krasnoyarsk",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Krasnoyarsk"
+        "originDe": "Krasnojarsker Kaufmanns- und Golddynastie am Jenissei.",
+        "originEn": "Krasnoyarsk merchant and gold dynasty on the Yenisei.",
+        "aboutDe": "Iwan Kirillowitsch Kusnezow (1792/93–1847), Kaufmann 1. Gilde und Goldsucher, begründete die Dynastie; Sohn Pjotr Iwanowitsch (1818–1878) war Kaufmann 1. Gilde, Goldindustrieller und Stadthaupt von Krasnojarsk. Söhne Alexander und Innokenti führten Handel und Goldbergbau weiter. Krasnojarsk war klarer Sitz.",
+        "aboutEn": "Ivan Kirillovich Kuznetsov (1792/93–1847), 1st-guild merchant and gold prospector, founded the dynasty; son Pyotr Ivanovich (1818–1878) was 1st-guild merchant, gold industrialist and mayor of Krasnoyarsk. Sons Alexander and Innokenty continued trade and gold mining. Krasnoyarsk was clearly the seat.",
+        "source": "https://bsk.nios.ru/enciklodediya/kuznecovy",
+        "sourceLabel": "Библиотека сибирского краеведения — Кузнецовы"
       },
       {
         "name": "Востротины · Vostrotin",
@@ -7238,9 +7250,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "elista": {
     "leadDe": "Für Elista gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -7387,7 +7397,7 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
     "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "petropavlovsk-kamchatsky": {
@@ -7526,7 +7536,7 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
     "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "ufa": {
@@ -7663,6 +7673,24 @@
         "aboutEn": "Gabidulla Galiullovich Usmanov founded the trading house “Usmanovy & Co.” in Ufa, owned a soap works and a two-storey shop on Upper Trading Square; in 1912 his Ufa property was valued at 39,000 rubles. With brothers he also traded manufactures and groceries in Sterlitamak. Ufa was clearly the seat.",
         "source": "https://bashenc.online/ru/articles/77348/",
         "sourceLabel": "https://bashenc.online/ru/articles/77348/"
+      },
+      {
+        "name": "Чижовы · Chizhov",
+        "originDe": "Ufaer Holzhändler und Mäzene.",
+        "originEn": "Ufa timber industrialists and patrons.",
+        "aboutDe": "Die Tschischows waren dokumentierte Ufaer Holzhändler mit Landbesitz, Ehrenbürgerstatus und Stiftungen; regionale Studien von Sinaida Gudkowa behandeln ihre Forstunternehmen an der Belaja. Holzexport und Stadtpatronage trugen den Stand. Ufa bleibt der Bezug.",
+        "aboutEn": "The Chizhovs were documented Ufa timber merchants with landholdings, honorary citizenship and charity; regional studies by Zinaida Gudkova cover their forestry enterprises on the Belaya. Timber export and city patronage carried their standing. Ufa remains the reference.",
+        "source": "https://belprost.ru/articles/kraevedenie/2026-05-12/zinaida-gudkova-ufimskie-lesopromyshlenniki-chizhovy-3200733",
+        "sourceLabel": "belprost — Уфимские лесопромышленники Чижовы"
+      },
+      {
+        "name": "Стахеевы · Stakheev (Ufa office)",
+        "originDe": "Handels-Industrie-Genossenschaft Iwan Stachejew; Ufaer Kontor.",
+        "originEn": "Ivan Stakheev trading-industrial partnership; Ufa office.",
+        "aboutDe": "Das Handels- und Industrieunternehmen „Iwan Stachejew und Co.“ unterhielt 1907–1913 eine dokumentierte Ufaer Kontor (Archivfonds I-314, drei Akten). Getreide- und Industriehandel der Stachejews band den Namen an die Gouvernementsstadt. Ufa bleibt der lokale Bezug dieses Zweigs.",
+        "aboutEn": "The trading-industrial partnership “Ivan Stakheev & Co.” kept a documented Ufa office in 1907–1913 (archive fund I-314, three files). The Stakheevs’ grain and industrial trade tied the name to the guberniya city. Ufa remains the local reference of this branch.",
+        "source": "https://ufagen.ru/fund/6782",
+        "sourceLabel": "ufagen — Уфимская контора Стахеевых"
       }
     ],
     "vocab": [
@@ -7682,9 +7710,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "yekaterinburg": {
     "leadDe": "Für Yekaterinburg gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -8004,7 +8030,7 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
     "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "lipetsk": {
@@ -8161,7 +8187,7 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
     "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "tambov": {
@@ -8309,7 +8335,7 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
     "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "tomsk": {
@@ -8810,7 +8836,7 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
     "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "penza": {
@@ -8958,7 +8984,7 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
     "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "kemerovo": {
@@ -9097,7 +9123,7 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
     "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "oryol": {
@@ -9245,7 +9271,7 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
     "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "irkutsk": {
@@ -9557,7 +9583,7 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
     "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "saransk": {
@@ -9696,7 +9722,7 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
     "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "kaluga": {
@@ -9844,7 +9870,7 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
     "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "kostroma": {
@@ -9983,7 +10009,7 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
     "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "yaroslavl": {
@@ -10120,6 +10146,24 @@
         "aboutEn": "The Vakhrameyevs (Vakhromeyevs) were a leading Yaroslavl merchant and industrial family; Andrei Fyodorovich (1st guild) began a family chronicle in 1851, and city head I. A. Vakhromeyev shaped municipal politics. Factory and trade wealth tied the name to the Volga city. Yaroslavl remains the clear seat.",
         "source": "https://yarwiki.ru/article/745/vahra",
         "sourceLabel": "https://yarwiki.ru/article/745/vahra"
+      },
+      {
+        "name": "Крохоняткины · Krokhoniatkin",
+        "originDe": "Jaroslawler Kaufmannsfamilie; erste Dampfmühle an der Kotorosl.",
+        "originEn": "Yaroslavl merchant family; first steam mill on the Kotorosl.",
+        "aboutDe": "Pawel und Andrei Krochonjatkin bauten 1847–48 in Jaroslawl die erste dampfbetriebene Getreidemühle am Kotorosl-Ufer (Ecke Duchowskaja). Die Mühle wurde zum Industrie-Landmarke der Stadt. Jaroslawl bleibt Sitz der Dynastie.",
+        "aboutEn": "Pavel and Andrei Krokhoniatkin built Yaroslavl’s first steam flour mill on the Kotorosl embankment (Dukhovskaya corner) in 1847–48. The mill became an industrial landmark of the city. Yaroslavl remains the dynasty’s seat.",
+        "source": "https://yarwiki.ru/article/2144/krohonyatkiny-kupcy-i-promyshlenniki",
+        "sourceLabel": "Яркипедия — Крохоняткины"
+      },
+      {
+        "name": "Дунаевы · Dunaev",
+        "originDe": "Jaroslawler Kaufmannsfamilie; Tabakfabrik.",
+        "originEn": "Yaroslavl merchant family; tobacco factory.",
+        "aboutDe": "Am 5. Dezember 1849 erlaubte die Jaroslawler Kammer dem Bauern Nikolai Fjodorowitsch Dunajew eine Tabakfabrik in der Stadt ab 1850; 1861 wurde er in die 3. Gilde, ab 1863 in die 2. Gilde des Jaroslawler Kaufmannsstands aufgenommen. Die Dunajews gehören zu den dokumentierten Tabak-Dynastien. Jaroslawl war Sitz.",
+        "aboutEn": "On 5 December 1849 the Yaroslavl treasury chamber allowed peasant Nikolai Fyodorovich Dunaev a tobacco factory in the city from 1850; in 1861 he entered the 3rd guild and from 1863 the 2nd guild of Yaroslavl merchants. The Dunaevs rank among documented tobacco dynasties. Yaroslavl was the seat.",
+        "source": "https://yarwiki.ru/article/783/dunaevy-kupcy",
+        "sourceLabel": "Яркипедия — Дунаевы"
       }
     ],
     "vocab": [
@@ -10139,9 +10183,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "vladimir": {
     "leadDe": "Für Vladimir gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -10253,12 +10295,12 @@
     "powerful": [
       {
         "name": "Столетовы · Stoletov",
-        "originDe": "Die Stoletows sind eine bekannte Familie aus Vladimir.",
-        "originEn": "The Stoletovs are a well-known family from Vladimir.",
-        "aboutDe": "Wissenschafts- und Bildungsprestige banden den Namen an die Stadt. Alexander Stoletow machte ihn national bekannt. Vladimir ist Herkunftsort.",
-        "aboutEn": "Scientific and educational prestige tied the name to the city. Alexander Stoletov made it nationally known. Vladimir is the place of origin.",
-        "source": "https://en.wikipedia.org/wiki/Alexander_Stoletov",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Alexander_Stoletov"
+        "originDe": "Wladimirer Kaufmanns- und Gelehrtenfamilie; Haus an der Bolschaja Moskowskaja.",
+        "originEn": "Vladimir merchant and scholarly family; house on Bolshaya Moskovskaya.",
+        "aboutDe": "Kaufmann Dmitri Akimowitsch Stoletow (1734–1794) baute nach dem Regularplan von 1781 das steinerne Eckhaus Bolschaja Moskowskaja 59 gegenüber der Geburtskathedrale – Wohnen, Läden und Speicher. Aus der Familie stammt der Physiker Alexander Grigorjewitsch Stoletow (1839–1896). Wladimir bleibt Sitz und Herkunftsort.",
+        "aboutEn": "Merchant Dmitry Akimovich Stoletov (1734–1794) built the stone corner house at Bolshaya Moskovskaya 59 opposite the Nativity cathedral after the 1781 regular plan—home, shops and stores. Physicist Alexander Grigoryevich Stoletov (1839–1896) came from the family. Vladimir remains seat and place of origin.",
+        "source": "https://culture.vladimir-city.ru/about/istoricheskaya-spravka",
+        "sourceLabel": "Владимир — историческая справка (Столетовы)"
       },
       {
         "name": "Голицыны · Golitsyn",
@@ -10314,9 +10356,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "ryazan": {
     "leadDe": "Für Ryazan gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -10463,7 +10503,7 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
     "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "ivanovo": {
@@ -10600,6 +10640,24 @@
         "aboutEn": "The Gandurins were Ivanovo textile merchants and manufacturers with cotton works. Industrial capital shaped their status in the textile city. Ivanovo remains the documented place of activity.",
         "source": "https://en.wikipedia.org/wiki/Ivanovo",
         "sourceLabel": "https://en.wikipedia.org/wiki/Ivanovo"
+      },
+      {
+        "name": "Бурылины · Burylin",
+        "originDe": "Iwanowoer Textilfabrikanten und Mäzene.",
+        "originEn": "Ivanovo textile manufacturers and patrons.",
+        "aboutDe": "Dmitri Gennadjewitsch Burylin finanzierte aus seinen Weberei- und Kattundruckereien den Bau des Museums für Industrie und Kunst in Iwanowo (Baubeginn 1912, Eröffnung 1914). Die Dynastie zählt zu den „Kattunkönigen“ von Iwanowo-Wosnessensk. Iwanowo bleibt Sitz.",
+        "aboutEn": "Dmitry Gennadyevich Burylin funded from his weaving and calico-printing works the Museum of Industry and Art in Ivanovo (building begun 1912, opened 1914). The dynasty ranks among the “calico kings” of Ivanovo-Voznesensk. Ivanovo remains the seat.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%91%D1%83%D1%80%D1%8B%D0%BB%D0%B8%D0%BD,_%D0%94%D0%BC%D0%B8%D1%82%D1%80%D0%B8%D0%B9_%D0%93%D0%B5%D0%BD%D0%BD%D0%B0%D0%B4%D1%8C%D0%B5%D0%B2%D0%B8%D1%87",
+        "sourceLabel": "Wikipedia — Дмитрий Бурылин"
+      },
+      {
+        "name": "Коноваловы · Konovalov",
+        "originDe": "Iwanowo-Wosnessensker Textil-Dynastie.",
+        "originEn": "Ivanovo-Voznesensk textile dynasty.",
+        "aboutDe": "Das „Genossenschaft der Manufakturen Iwan Konowalow mit Sohn“ war ein führendes Textilunternehmen der Region Iwanowo-Wosnessensk; Alexander Petrowitsch Konowalow (1812–1885) und Nachfahren bauten Fabriken und Sozialwesen aus. Die Familie gehört zu den dokumentierten Kattun-Dynastien. Iwanowo ist der Industriebezug.",
+        "aboutEn": "The “Partnership of Manufactories of Ivan Konovalov and Son” was a leading textile firm of the Ivanovo-Voznesensk region; Alexander Petrovich Konovalov (1812–1885) and descendants expanded mills and welfare. The family ranks among documented calico dynasties. Ivanovo is the industrial reference.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%A2%D0%BE%D0%B2%D0%B0%D1%80%D0%B8%D1%89%D0%B5%D1%81%D1%82%D0%B2%D0%BE_%D0%BC%D0%B0%D0%BD%D1%83%D1%84%D0%B0%D0%BA%D1%82%D1%83%D1%80_%D0%98%D0%B2%D0%B0%D0%BD%D0%B0_%D0%9A%D0%BE%D0%BD%D0%BE%D0%B2%D0%B0%D0%BB%D0%BE%D0%B2%D0%B0_%D1%81_%D1%81%D1%8B%D0%BD%D0%BE%D0%BC",
+        "sourceLabel": "Wikipedia — Товарищество мануфактур Ивана Коновалова"
       }
     ],
     "vocab": [
@@ -10619,9 +10677,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "nizhny-novgorod": {
     "leadDe": "Für Nizhny Novgorod gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -10930,6 +10986,24 @@
         "aboutEn": "The Mosolovs were Tula metal and arms entrepreneurs beside the Demidovs. Gun and metal crafts built their fortune. Tula as an arms city was the place of production.",
         "source": "https://en.wikipedia.org/wiki/Tula,_Russia",
         "sourceLabel": "https://en.wikipedia.org/wiki/Tula,_Russia"
+      },
+      {
+        "name": "Ливенцовы · Liventsov",
+        "originDe": "Tulaer Kaufmanns- und Metalldynastie des 18. Jahrhunderts.",
+        "originEn": "Tula merchant and metal dynasty of the 18th century.",
+        "aboutDe": "Die Liwenżows zählten im 18. Jahrhundert zu Tulas führenden Handels- und Kreditgebern und investierten in Metallurgie neben den Demidows und Bataschows. Stadt- und Gouvernementsquellen führen sie als Unternehmerdynastie. Tula bleibt der Industriestandort.",
+        "aboutEn": "The Liventsovs ranked among Tula’s leading 18th-century traders and creditors and invested in metallurgy beside the Demidovs and Batashevs. City and guberniya sources list them as an entrepreneurial dynasty. Tula remains the industrial seat.",
+        "source": "https://www.n71.ru/news/section129291/137383/",
+        "sourceLabel": "Центр71 — Ливенцовы"
+      },
+      {
+        "name": "Лугинины · Luginin",
+        "originDe": "Tulaer Kaufmannsfamilie; Außenhandel und Werke.",
+        "originEn": "Tula merchant family; foreign trade and works.",
+        "aboutDe": "Die Luginins gehörten im 18.–19. Jahrhundert zur Tulaer Kaufmannselite: Archivstudien des Staatsarchivs der Oblast Tula behandeln die „Stadthauptleute Luginin“ anhand von GATO-Dokumenten. Außenhandel und spätere Metallwerke trugen den Stand. Tula war klarer Sitz.",
+        "aboutEn": "The Luginins ranked in Tula’s 18th–19th-century merchant elite: Tula Oblast archive studies treat the “Luginin city heads” from GATO documents. Foreign trade and later metal works carried their standing. Tula was clearly the seat.",
+        "source": "https://s.esrae.ru/history2014/pdf/2026/2/505.pdf",
+        "sourceLabel": "ГАТО / history2014 — градоначальники Лугининых"
       }
     ],
     "vocab": [
@@ -10949,9 +11023,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "cheboksary": {
     "leadDe": "Für Cheboksary gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -11098,7 +11170,7 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
     "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "vologda": {
@@ -11237,7 +11309,7 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
     "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "veliky-novgorod": {
@@ -11394,7 +11466,7 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
     "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "tver": {
@@ -11531,6 +11603,24 @@
         "aboutEn": "Kuvykin merchants appear in Tver city and trade sources. Upper Volga trade built their fortune. Tver was the business seat.",
         "source": "https://en.wikipedia.org/wiki/Tver",
         "sourceLabel": "https://en.wikipedia.org/wiki/Tver"
+      },
+      {
+        "name": "Каулины · Kaulin",
+        "originDe": "Twerer Textilfabrikanten; Roschdestwenskaja-Manufaktur.",
+        "originEn": "Tver textile manufacturers; Rozhdestvenskaya manufactory.",
+        "aboutDe": "N. I. Kaulin gründete 1853 in Twer die Roschdestwenskaja-Manufaktur, bekannt als Kaulinsche Fabrik. Die Anlage prägte die Textilgeschichte der Stadt. Twer bleibt der Industriestandort.",
+        "aboutEn": "N. I. Kaulin founded the Rozhdestvenskaya manufactory in Tver in 1853, known as the Kaulin factory. The plant shaped the city’s textile history. Tver remains the industrial seat.",
+        "source": "https://region.tverlib.ru/cgi-bin/fulltext_opac.cgi?show_article=1389",
+        "sourceLabel": "Тверская область — Каулинская фабрика"
+      },
+      {
+        "name": "Морозовы · Morozov (Tver)",
+        "originDe": "Moskauer Textil-Dynastie; Morosowski-Gorodok in Twer.",
+        "originEn": "Moscow textile dynasty; Morozovsky gorodok in Tver.",
+        "aboutDe": "Die Morosows bauten in Twer den „Morosowski-Gorodok“ – Werkssiedlung und Fabrikkomplex der Twerer Manufaktur. Die Anlage ist eines der bekanntesten Industrieviertel der Stadt. Twer bleibt der Standort dieses Zweigs.",
+        "aboutEn": "The Morozovs built the “Morozovsky gorodok” in Tver—the factory settlement and mill complex of the Tver manufactory. The site is one of the city’s best-known industrial quarters. Tver remains the seat of this branch.",
+        "source": "https://projects.tverlib.ru/morozovsky_gorodok/gorodok.html",
+        "sourceLabel": "Тверская библиотека — Морозовский городок"
       }
     ],
     "vocab": [
@@ -11550,9 +11640,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "krasnogorsk": {
     "leadDe": "Für Krasnogorsk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -11708,7 +11796,7 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
     "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "moscow": {
@@ -12020,7 +12108,7 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
     "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "kirov": {
@@ -12159,7 +12247,7 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
     "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "izhevsk": {
@@ -12298,7 +12386,7 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
     "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "syktyvkar": {
@@ -12446,7 +12534,7 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
     "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "perm": {
@@ -12949,7 +13037,7 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
     "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "maykop": {
@@ -13088,7 +13176,7 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
     "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   }
 };
