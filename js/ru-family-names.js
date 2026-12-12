@@ -603,6 +603,15 @@
         "aboutDe": "Anfang des 20. Jahrhunderts errichteten die Kaufleute Mamontow und Hawschanow das Bankgebäude der Gesellschaft gegenseitigen Kredits in Batalpaschinsk (heute Tscherkessk) an der Krasnoarmeiskaja 60, ein steinern-hölzernes Denkmal mit Bankräumen unten und Wohnräumen oben. Die Batalpaschinsker Gesellschaft gegenseitigen Kredits wurde 1909 zur Kreditvergabe an Handel und Gewerbe gegründet; Hawschanow-Läden werden unter den beleuchteten Geschäftsräumen der Siedlung genannt.",
         "source": "https://museumkchr.ru/200-letie-cherkesska/1371-zdanie-banka-obschestva-vzaimnogo-kredita-bylo-postroeno-kupcami-mamontovym-i-havshanovymi.html",
         "sourceLabel": "KCHR museum — Mutual Credit bank, Cherkessk"
+      },
+      {
+        "name": "Радики · Radik",
+        "originDe": "Michail Denissowitsch Radik; Inhaber der Brauerei und Mineralwasserfabrik „Kubanskaja Bawarija“ in Batalpaschinskaja.",
+        "originEn": "Mikhail Denisovich Radik; owner of the brewery and artificial-water works “Kubanskaya Bavaria” in Batalpashinskaya.",
+        "aboutDe": "1883 nahm in der Staniza Batalpaschinskaja, dem heutigen Tscherkessk, die Brauerei und Fabrik künstlicher Wässer „Kubanskaja Bawarija“ die Arbeit auf. Inhaber war Michail Denissowitsch Radik; als Direktor arbeitete der Chemieingenieur Juli Michailowitsch Radik, der Sohn des Inhabers, als Brauer Wazlaw Irsa. Anfang des 20. Jahrhunderts erzeugten dort 12 Arbeiter Bier und Fruchtwasser im Wert von 15 500 Rubel; 1915 stellte das Werk Bier im Wert von 20 000 Rubel her und beschäftigte 8 Personen. Der Unternehmer unterhielt außerdem Lager in der Staniza Selentschukskaja und im Dorf Roschdestwenskoje sowie Bierverkaufsstellen in Bekeschewskaja und Podgornoje.",
+        "aboutEn": "In 1883 the brewery and artificial-water works “Kubanskaya Bavaria” began operating in the stanitsa Batalpashinskaya, today’s Cherkessk. Its owner was Mikhail Denisovich Radik; the chemical engineer Yuly Mikhailovich Radik, the owner’s son, worked as director, and Waclaw Jirsa was the brewer. Early in the 20th century 12 workers produced beer and fruit water worth 15,500 rubles there; in 1915 the works produced beer worth 20,000 rubles and employed 8 people. The entrepreneur also kept warehouses in the stanitsa Zelenchukskaya and the village of Rozhdestvenskoye, and beer shops in Bekeshevskaya and Podgornoye.",
+        "source": "https://www.kubanbeer.com/h_1917_8.htm",
+        "sourceLabel": "Пиво Кубани — Batalpashinsky department breweries before 1917"
       }
     ],
     "vocab": [
@@ -623,8 +632,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
+    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "nalchik": {
     "leadDe": "Für Nalchik gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -3557,8 +3566,16 @@
         "aboutEn": "Zakhar Borisovich Berman and Iuda Berman ran a large brickworks at the Far Station, about 800 metres from today’s Chita-I station. Their bricks went into the main railway workshops (today the repair works), two parish schools of 1909 and 1913, the railway assembly rooms and the carriage depot. In 1911 Zakhar Berman opened a workshop for water pipes and later a smithy; in 1914 he built the two-storey stone house at Amurskaya 109.",
         "source": "https://chita-news.ru/society/2026/05/04/60741.html",
         "sourceLabel": "Chita News — Zakhar Berman brickworks; origin also JustPast / Lobanov"
+      },
+      {
+        "name": "Коротковы · Korotkov",
+        "originDe": "Alexei Dmitrijewitsch Korotkow (1829–1897); kam als Kommis des Selenginsker Kaufmanns 1. Gilde Luschnikow nach Tschita; später Kaufmann 1. Gilde und Goldindustrieller.",
+        "originEn": "Alexei Dmitrievich Korotkov (1829–1897); came to Chita as a clerk of Selenginsk 1st-guild merchant Lushnikov; later a 1st-guild merchant and gold industrialist.",
+        "aboutDe": "Alexei Dmitrijewitsch Korotkow kam als Kommis des Selenginsker Kaufmanns 1. Gilde Luschnikow nach Tschita und begann bald ein eigenes Geschäft. 1861 war er Kaufmann 3. Gilde, stieg dann in die 2. und die 1. Gilde auf, handelte mit Manufakturwaren, Grubenbedarf und anderen Waren und wurde später Goldindustrieller. Er schenkte ein Grundstück für den Bau einer Handwerksschule in Tschita; eine von ihm geplante Brücke über die Kaidalowka wurde 1916 von seinen Erben gebaut. Er war Abgeordneter der Tschitaer Stadtduma vom ersten und den folgenden Wahlperioden und 1866 Mitglied des Wortgerichts.",
+        "aboutEn": "Alexei Dmitrievich Korotkov came to Chita as a clerk of the Selenginsk 1st-guild merchant Lushnikov and soon began trading on his own account. In 1861 he was a 3rd-guild merchant, then rose to the 2nd and 1st guilds, traded in manufactures, mining supplies and other goods, and later became a gold industrialist. He donated a plot for building a craft school in Chita; a bridge over the Kaidalovka that he planned was built by his heirs in 1916. He was a member of the Chita city duma from its first and later terms and a member of the verbal court in 1866.",
+        "source": "https://ez.chita.ru/encycl/person/?id=3009",
+        "sourceLabel": "Encyclopedia of Transbaikalia — A. D. Korotkov"
       }
-    
     ],
     "vocab": [
       {
@@ -3578,8 +3595,6 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "blagoveshchensk": {
     "leadDe": "Für Blagoveshchensk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -13198,6 +13213,15 @@
         "aboutEn": "Aifal Kiryakovich Kuzbozhev, from the peasants of Pazhga, rose into the merchant estate through petty trade and also kept drinking houses. His three sons organized the first trading house in Ust-Sysolsk and in 1912 built the large house now part of the National Museum, with shops on the ground floor and living quarters above. The Kuzbozhevs also held substantial forest tracts and logged them.",
         "source": "https://komionline.ru/node/72784",
         "sourceLabel": "KomiOnline — merchant families of Ust-Sysolsk"
+      },
+      {
+        "name": "Латкины · Latkin",
+        "originDe": "Michail Nikolajewitsch Latkin (gest. 1877); Sohn des Ust-Sysolsker Kaufmanns 2. Gilde Nikolai Maksimowitsch Latkin; Pelz- und Lederhandel, später Teilhaber sibirischer Goldgesellschaften.",
+        "originEn": "Mikhail Nikolaevich Latkin (d. 1877); son of Ust-Sysolsk 2nd-guild merchant Nikolai Maksimovich Latkin; fur and leather trade, later shareholder in Siberian gold companies.",
+        "aboutDe": "Michail Nikolajewitsch Latkin handelte mit Vater und Bruder Wassili über ein Netz von Kommis mit Wild, Pelzen, Häuten und Kalbsfellen und brachte diese Waren zu den Messen von Makarjew und Irbit sowie nach Sankt Petersburg; in Ust-Sysolsk verkauften sie aus anderen Regionen eingeführte Lebensmittel, vor allem Getreide, und Industriewaren. Nach dem Tod des Vaters 1841 verlagerten die Brüder ihre Tätigkeit nach Sibirien und wurden Teilhaber mehrerer Goldbergbau-Gesellschaften; 1845 war Michail im Kansker Kaufmannsstand eingeschrieben, 1851 ließ er sich wieder in Ust-Sysolsk eintragen. 1855 wurde er Eigentümer einer Schleifsteinproduktion und einziger Pächter des Schleifsteinbergs in der Schtschugor-Wolost; 1861 stand er als einziger von 27 Ust-Sysolsker Kaufleuten in der 2. Gilde, 1864 bereits in der 1. Gilde. Von 1859 bis 1864 war er für zwei Amtszeiten Stadthaupt; 1863 gehörte er zu den Initiatoren eines Gesuchs um eine öffentliche Bank in Ust-Sysolsk und war nach der Genehmigung von 1865 bis 1870 ihr erster Direktor.",
+        "aboutEn": "Mikhail Nikolaevich Latkin traded with his father and brother Vasily, through a network of clerks, in game, furs, hides and calfskins, taking these goods to the Makaryev and Irbit fairs and to St Petersburg; in Ust-Sysolsk they sold food, above all grain, and manufactured goods brought in from other regions. After their father died in 1841 the brothers shifted their activity to Siberia and became shareholders in several gold-mining companies; in 1845 Mikhail was enrolled among the Kansk merchants, and in 1851 he was re-enrolled in Ust-Sysolsk. In 1855 he became owner of a whetstone works and sole lessee of the whetstone mountain in Shchugor volost; in 1861 he was the only one of 27 Ust-Sysolsk merchants in the 2nd guild, and by 1864 he was already in the 1st guild. From 1859 to 1864 he served two terms as city head; in 1863 he was among those who petitioned for a public bank in Ust-Sysolsk, and after permission came in 1865 he was its first director until 1870.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B0%D1%82%D0%BA%D0%B8%D0%BD,_%D0%9C%D0%B8%D1%85%D0%B0%D0%B8%D0%BB_%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B5%D0%B2%D0%B8%D1%87",
+        "sourceLabel": "Wikipedia — Михаил Николаевич Латкин"
       }
     ],
     "vocab": [
@@ -13218,8 +13242,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
-    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
+    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "perm": {
     "leadDe": "Für Perm gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
