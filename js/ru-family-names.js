@@ -2787,12 +2787,12 @@
       },
       {
         "name": "Самофаловы · Samofalov",
-        "originDe": "D. G. Samofalow; Hotel «Zentralnaja» 1878–1880, Nachbarvillen.",
-        "originEn": "D. G. Samofalov; Hotel Tsentralnaya 1878–1880, adjoining estates.",
-        "aboutDe": "Kaufmann D. G. Samofalow ließ 1878–1880 in Woronesch das Hotel «Zentralnaja» errichten – damals das beste Haus der Stadt – und besaß mehrere benachbarte Villen. Hier übernachteten später u. a. Tschechow (1892) und Majakowski (1926). Immobilien- und Gastgewerbevermögen banden den Namen an Woronesch.",
-        "aboutEn": "Merchant D. G. Samofalov built Voronezh’s Hotel Tsentralnaya in 1878–1880—then the city’s best hotel—and owned several adjoining estates. Chekhov (1892) and Mayakovsky (1926) later stayed there. Real-estate and hospitality wealth tied the name to Voronezh.",
-        "source": "https://visit-voronezh.ru/guide/chto-posetit/monuments/gostinicza-samofalova-czentralnaya.html",
-        "sourceLabel": "ТИЦ Воронежа — Гостиница Самофалова «Центральная»"
+        "originDe": "Brüder Samofalow; Glockenwerke 1814/1827; D. G. Samofalow, Hotel «Zentralnaja».",
+        "originEn": "Samofalov brothers; bell foundries 1814/1827; D. G. Samofalov, Hotel Tsentralnaya.",
+        "aboutDe": "Die Brüder Samofalow gründeten 1814 und 1827 in Woronesch Glockenwerke; die Werksbauten an der Kolzowskaja gehören heute zur Konfektfabrik. Kaufmann D. G. Samofalow ließ 1878–1880 das Hotel «Zentralnaja» errichten – damals das beste Haus der Stadt – und besaß benachbarte Villen. Industrie- und Immobilienvermögen banden den Namen an Woronesch.",
+        "aboutEn": "The Samofalov brothers founded bell foundries in Voronezh in 1814 and 1827; the works buildings on Koltsovskaya now form part of the confectionery factory. Merchant D. G. Samofalov built Hotel Tsentralnaya in 1878–1880—then the city’s best hotel—and owned adjoining estates. Industry and real-estate wealth tied the name to Voronezh.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BB%D0%BE%D0%BA%D0%BE%D0%BB%D0%BE%D0%BB%D0%B8%D1%82%D0%B5%D0%B9%D0%BD%D1%8B%D0%B5_%D0%B7%D0%B0%D0%B2%D0%BE%D0%B4%D1%8B_%D0%B1%D1%80%D0%B0%D1%82%D1%8C%D0%B5%D0%B2_%D0%A1%D0%B0%D0%BC%D0%BE%D1%84%D0%B0%D0%BB%D0%BE%D0%B2%D1%8B%D1%85",
+        "sourceLabel": "Wikipedia — Колокололитейные заводы братьев Самофаловых"
       }
     ],
     "vocab": [
@@ -8011,6 +8011,15 @@
         "aboutEn": "Brothers Pyotr, Nikolai and Fyodor Alexeyevich Zlokazov from Kasli founded the trading house “Brothers Zlokazov” in 1882, bought the Aramil cloth factory near Yekaterinburg in 1895 and ran distilleries. Their manufacturers’ town estate at Proletarskaya 3 stands in Yekaterinburg. Trade and textile industry tied the name to the city.",
         "source": "https://kr-gazeta.ru/obshchestvo/KakrazvivalospredprinimatelstvonaYUzhnomUraleBratyaZlokazovy/",
         "sourceLabel": "Копейский рабочий — Братья Злоказовы"
+      },
+      {
+        "name": "Агафуровы · Agafurov",
+        "originDe": "Kamaletdin und Sainetdin Agafurow; Handelshaus 1884, Laden Uspenskaja/Wainera 16.",
+        "originEn": "Kamaletdin and Zainetdin Agafurov; trading house 1884, store Uspenskaya/Vainera 16.",
+        "aboutDe": "Chisametdin Agafurow, Unteroffizier a. D., wurde in den 1870ern Kaufmann 2. Gilde; 1884 gründeten die Söhne Kamaletdin und Sainetdin das Handelshaus «Bratja Agafurowy» für Gold-/Silberwaren, Galanterie und Kolonialwaren. Ihr großer Laden und die Kontor lagen im Haus Uspenskaja (heute Wainera 16) in Jekaterinburg. Die Stadt war klarer Handelssitz.",
+        "aboutEn": "Khisametdin Agafurov, a retired NCO, became a 2nd-guild merchant in the 1870s; in 1884 sons Kamaletdin and Zainetdin founded the trading house “Brothers Agafurov” for gold/silver, haberdashery and colonial goods. Their large shop and office occupied the house on Uspenskaya (today Vainera 16) in Yekaterinburg. The city was clearly the trading seat.",
+        "source": "https://domna.pro/history",
+        "sourceLabel": "Домна — историческая справка, Вайнера 16 / Братья Агафуровы"
       }
     ],
     "vocab": [
@@ -8030,9 +8039,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "khanty-mansiysk": {
     "leadDe": "Für Khanty Mansiysk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -8819,6 +8826,15 @@
         "aboutEn": "The Partnership of P. K. Ushkov Chemical Works ran, besides Bondyuga/Kokshan, a chemical plant in Kazan (Bolshaya Admiralteyskaya Sloboda) and a sales office in the city. In 1904–1907 Z. N. Ushkova, wife of industrialist A. K. Ushkov, had K. L. Myufke build the mansion on Kremlevskaya Street (now the National Library of Tatarstan). Kazan was clearly a city and plant seat of the dynasty.",
         "source": "https://tatarica.org/ru/razdely/kultura/iskusstvo/arhitektura/zdaniya-i-sooruzheniya/ushkovoj-dom",
         "sourceLabel": "Tatarica — Ушковой дом; also Ushkov partnership sketch"
+      },
+      {
+        "name": "Аитовы · Aitov",
+        "originDe": "Suleiman Muchametzyanowitsch Aitow; Pelz-/Rohstoffhandel, Seifenwerk, Duma.",
+        "originEn": "Suleyman Mukhammetzyanovich Aitov; fur/raw-trade, soap works, city duma.",
+        "aboutDe": "Suleiman Muchametzyanowitsch Aitow (1862–1922), Kaufmann 1. Gilde in Kasan, erzielte über 1 Mio. Rubel Jahresumsatz mit Pelz-, Leder- und Rohstoffhandel; 1901 übernahm er mit Ch. W. Gisatullin die Seifen- und Glyzerinfabrik Arslanow. Ab den 1890ern war er Glasny der Stadtduma; 1898 stiftete er die 2. Freitagsmoschee in der Admiralteiskaja Sloboda, seine Frau Faticha die tatarische Mädchengymnasium. Kasan war klarer Sitz.",
+        "aboutEn": "Suleyman Mukhammetzyanovich Aitov (1862–1922), a Kazan 1st-guild merchant, took in over 1 million rubles a year from fur, leather and raw-goods trade; in 1901 with Kh. V. Gizzatullin he acquired the Arslanov soap and glycerine works. From the 1890s he sat on the city duma; in 1898 he funded the 2nd congregational mosque in Admiralteyskaya Sloboda, and his wife Fatikha the Tatar girls’ gymnasium. Kazan was clearly the seat.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%90%D0%B8%D1%82%D0%BE%D0%B2,_%D0%A1%D1%83%D0%BB%D0%B5%D0%B9%D0%BC%D0%B0%D0%BD_%D0%9C%D1%83%D1%85%D0%B0%D0%BC%D0%B5%D1%82%D0%B7%D1%8F%D0%BD%D0%BE%D0%B2%D0%B8%D1%87",
+        "sourceLabel": "Wikipedia — Аитов, Сулейман Мухаметзянович"
       }
     ],
     "vocab": [
@@ -8838,9 +8854,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "ulyanovsk": {
     "leadDe": "Für Ulyanovsk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
