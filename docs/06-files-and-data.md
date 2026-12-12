@@ -123,3 +123,7 @@ Supporting JSON/text under `scripts/` (`levels-a2-c2.json`, `note_de.json`, logs
 | `build-notes/countries/ru_capitals.json` | Capitals / administrative centres |
 | `images/ru/` | Offline streets, sights, food, city-life, famous portraits |
 | Disputed territories | Crimea & Sevastopol included as Natural Earth places them; labelled disputed in UI/docs |
+
+## Family names (2026-12)
+
+Per-country `*-family-names.js` globals (`GG_*_FAMILY_NAMES`) power the city Familiennamen section. Details: [09-family-names.md](09-family-names.md).

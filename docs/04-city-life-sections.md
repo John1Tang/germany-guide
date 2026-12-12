@@ -15,7 +15,8 @@ Above the sections, a bilingual jump bar links to:
 3. Bevölkerung · People  
 4. Wohnen · Housing  
 5. Bildung · Education  
-6. Berühmte Menschen · Famous people (scrolls to the full-width band; see [05](05-famous-people.md))
+6. Familiennamen · Family names (see [09](09-family-names.md))
+7. Berühmte Menschen · Famous people (scrolls to the full-width band; see [05](05-famous-people.md))
 
 ## 1. Mainstream culture & subculture (`culture`)
 

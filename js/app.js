@@ -17,7 +17,7 @@
       legendBoxHtml: '<p class="legend-title"><span lang="de">Nachbarn und Meere</span> · Neighbouring countries and seas</p><p class="legend-body">Dänemark · Denmark · Niederlande · Netherlands · Belgien · Belgium · Luxemburg · Luxembourg · Frankreich · France · Schweiz · Switzerland · Österreich · Austria · Tschechien · Czechia · Polen · Poland · Nordsee · North Sea · Ostsee · Baltic Sea</p><p class="legend-title"><span lang="de">Die 16 Bundesländer</span> · The 16 federal states</p><p class="legend-body">Baden-Württemberg · Bayern · Berlin · Brandenburg · Bremen · Hamburg · Hessen · Mecklenburg-Vorpommern · Niedersachsen · Nordrhein-Westfalen · Rheinland-Pfalz · Saarland · Sachsen · Sachsen-Anhalt · Schleswig-Holstein · Thüringen</p>',
       regionWordDe: 'Bundesland', regionWordEn: 'federal state',
       stateOrder: ['DE-BW','DE-BY','DE-BE','DE-BB','DE-HB','DE-HH','DE-HE','DE-MV','DE-NI','DE-NW','DE-RP','DE-SL','DE-SN','DE-ST','DE-SH','DE-TH'],
-      dataKey: 'GG_DATA', lifeKey: 'GG_CITY_LIFE', famousKey: 'GG_FAMOUS_PEOPLE'
+      dataKey: 'GG_DATA', lifeKey: 'GG_CITY_LIFE', famousKey: 'GG_FAMOUS_PEOPLE', familyKey: 'GG_FAMILY_NAMES'
     },
     cn: {
       id: 'cn', mapId: 'china-map', flagClass: 'flag-cn',
@@ -29,7 +29,7 @@
       legendBoxHtml: '<p class="legend-title"><span lang="de">Nachbarn und Meere</span> · Neighbouring countries and seas</p><p class="legend-body">Russland · Russia · Mongolei · Mongolia · Nordkorea · North Korea · Vietnam · Vietnam · Laos · Laos · Myanmar · Myanmar · Indien · India · Nepal · Nepal · Bhutan · Bhutan · Pakistan · Pakistan · Afghanistan · Afghanistan · Kasachstan · Kazakhstan · Kirgisistan · Kyrgyzstan · Tadschikistan · Tajikistan · Ostchinesisches Meer · East China Sea · Südchinesisches Meer · South China Sea</p><p class="legend-title"><span lang="de">Verwaltungseinheiten</span> · Administrative units</p><p class="legend-body">Provinzen · provinces · direkt verwaltete Städte · municipalities · autonome Gebiete · autonomous regions · Sonderverwaltungszonen · SARs</p>',
       regionWordDe: 'Provinz / Region', regionWordEn: 'province / region',
       stateOrder: null,
-      dataKey: 'GG_CN_DATA', lifeKey: 'GG_CN_CITY_LIFE', famousKey: 'GG_CN_FAMOUS_PEOPLE'
+      dataKey: 'GG_CN_DATA', lifeKey: 'GG_CN_CITY_LIFE', famousKey: 'GG_CN_FAMOUS_PEOPLE', familyKey: 'GG_CN_FAMILY_NAMES'
     },
     us: {
       id: 'us', mapId: 'usa-map', flagClass: 'flag-us',
@@ -41,7 +41,7 @@
       legendBoxHtml: '<p class="legend-title"><span lang="de">Nachbarn und Meere</span> · Neighbouring countries and seas</p><p class="legend-body">Kanada · Canada · Mexiko · Mexico · Atlantik · Atlantic Ocean · Pazifik · Pacific Ocean · Golf von Mexiko · Gulf of Mexico</p><p class="legend-title"><span lang="de">Die 50 Staaten + D.C.</span> · The 50 states + D.C.</p><p class="legend-body">Bundesstaaten der USA und District of Columbia · U.S. states and the District of Columbia</p>',
       regionWordDe: 'Bundesstaat', regionWordEn: 'state',
       stateOrder: null,
-      dataKey: 'GG_US_DATA', lifeKey: 'GG_US_CITY_LIFE', famousKey: 'GG_US_FAMOUS_PEOPLE'
+      dataKey: 'GG_US_DATA', lifeKey: 'GG_US_CITY_LIFE', famousKey: 'GG_US_FAMOUS_PEOPLE', familyKey: 'GG_US_FAMILY_NAMES'
     },
     es: {
       id: 'es', mapId: 'spain-map', flagClass: 'flag-es',
@@ -53,7 +53,7 @@
       legendBoxHtml: '<p class="legend-title"><span lang="de">Nachbarn und Meere</span> · Neighbouring countries and seas</p><p class="legend-body">Frankreich · France · Portugal · Portugal · Andorra · Andorra · Marokko · Morocco · Atlantik · Atlantic Ocean · Mittelmeer · Mediterranean Sea</p><p class="legend-title"><span lang="de">Autonome Gemeinschaften</span> · Autonomous communities</p><p class="legend-body">17 Autonome Gemeinschaften plus Ceuta und Melilla · 17 autonomous communities plus Ceuta and Melilla (Kanaren als Einsatz · Canaries as inset)</p>',
       regionWordDe: 'Autonome Gemeinschaft / Stadt', regionWordEn: 'autonomous community / city',
       stateOrder: null,
-      dataKey: 'GG_ES_DATA', lifeKey: 'GG_ES_CITY_LIFE', famousKey: 'GG_ES_FAMOUS_PEOPLE'
+      dataKey: 'GG_ES_DATA', lifeKey: 'GG_ES_CITY_LIFE', famousKey: 'GG_ES_FAMOUS_PEOPLE', familyKey: 'GG_ES_FAMILY_NAMES'
     },
     it: {
       id: 'it', mapId: 'italy-map', flagClass: 'flag-it',
@@ -65,7 +65,7 @@
       legendBoxHtml: '<p class="legend-title"><span lang="de">Nachbarn und Meere</span> · Neighbouring countries and seas</p><p class="legend-body">Frankreich · France · Schweiz · Switzerland · Österreich · Austria · Slowenien · Slovenia · Mittelmeer · Mediterranean Sea · Adriatisches Meer · Adriatic Sea · Tyrrhenisches Meer · Tyrrhenian Sea</p><p class="legend-title"><span lang="de">Die 20 Regionen</span> · The 20 regions</p><p class="legend-body">Italienische Regionen mit jeweiligen Hauptstädten · Italian regions with their capital cities</p>',
       regionWordDe: 'Region', regionWordEn: 'region',
       stateOrder: null,
-      dataKey: 'GG_IT_DATA', lifeKey: 'GG_IT_CITY_LIFE', famousKey: 'GG_IT_FAMOUS_PEOPLE'
+      dataKey: 'GG_IT_DATA', lifeKey: 'GG_IT_CITY_LIFE', famousKey: 'GG_IT_FAMOUS_PEOPLE', familyKey: 'GG_IT_FAMILY_NAMES'
     },
     ru: {
       id: 'ru', mapId: 'russia-map', flagClass: 'flag-ru',
@@ -77,7 +77,7 @@
       legendBoxHtml: '<p class="legend-title"><span lang="de">Nachbarn und Meere</span> · Neighbouring countries and seas</p><p class="legend-body">Norwegen · Norway · Finnland · Finland · Estland · Estonia · Lettland · Latvia · Litauen · Lithuania · Polen · Poland · Belarus · Belarus · Ukraine · Ukraine · Georgien · Georgia · Aserbaidschan · Azerbaijan · Kasachstan · Kazakhstan · Mongolei · Mongolia · China · China · Nordkorea · North Korea · Japan · Japan · USA (Alaska) · USA (Alaska) · Ostsee · Baltic Sea · Schwarzes Meer · Black Sea · Pazifik · Pacific</p><p class="legend-title"><span lang="de">Föderationssubjekte</span> · Federal subjects</p><p class="legend-body">Natural-Earth-Admin-1-Darstellung (inkl. Kaliningrad-Einsatz; Tschukotka über den Antimeridian zusammengeführt). Krim und Sewastopol sind international umstritten und hier wie bei Natural Earth beschriftet · Natural Earth Admin-1 depiction (incl. Kaliningrad inset; Chukotka unwrapped across the antimeridian). Crimea and Sevastopol are internationally disputed and labelled here as in Natural Earth.</p>',
       regionWordDe: 'Föderationssubjekt', regionWordEn: 'federal subject',
       stateOrder: null,
-      dataKey: 'GG_RU_DATA', lifeKey: 'GG_RU_CITY_LIFE', famousKey: 'GG_RU_FAMOUS_PEOPLE'
+      dataKey: 'GG_RU_DATA', lifeKey: 'GG_RU_CITY_LIFE', famousKey: 'GG_RU_FAMOUS_PEOPLE', familyKey: 'GG_RU_FAMILY_NAMES'
     },
     uk: {
       id: 'uk', mapId: 'uk-map', flagClass: 'flag-uk',
@@ -89,7 +89,7 @@
       legendBoxHtml: '<p class="legend-title"><span lang="de">Nachbarn und Meere</span> · Neighbouring countries and seas</p><p class="legend-body">Irland · Ireland · Frankreich · France · Belgien · Belgium · Niederlande · Netherlands · Nordsee · North Sea · Irische See · Irish Sea · Atlantik · Atlantic Ocean · Ärmelkanal · English Channel</p><p class="legend-title"><span lang="de">12 Regionen</span> · 12 regions</p><p class="legend-body">Neun englische Regionen (ITL1) plus Schottland, Wales und Nordirland — aus Natural Earth Admin-1 zusammengeführt; Shetland/Orkney als Einsatz · Nine English ITL1 regions plus Scotland, Wales and Northern Ireland — dissolved from Natural Earth Admin-1; Shetland/Orkney as inset</p>',
       regionWordDe: 'Region', regionWordEn: 'region',
       stateOrder: ['GB-NE','GB-NW','GB-YH','GB-EM','GB-WM','GB-EE','GB-LN','GB-SE','GB-SW','GB-SCT','GB-WLS','GB-NIR'],
-      dataKey: 'GG_UK_DATA', lifeKey: 'GG_UK_CITY_LIFE', famousKey: 'GG_UK_FAMOUS_PEOPLE'
+      dataKey: 'GG_UK_DATA', lifeKey: 'GG_UK_CITY_LIFE', famousKey: 'GG_UK_FAMOUS_PEOPLE', familyKey: 'GG_UK_FAMILY_NAMES'
     },
     world: {
       id: 'world', mapId: 'world-map', flagClass: 'flag-world', isGlobe: true,
@@ -101,7 +101,7 @@
       legendBoxHtml: '<p class="legend-title"><span lang="de">Sieben Lernländer</span> · Seven learning countries</p><ul class="world-legend-swatches"><li><span class="swatch" style="background:#a8734c"></span> Deutschland · Germany</li><li><span class="swatch" style="background:#a05f5f"></span> China · China</li><li><span class="swatch" style="background:#5b82a6"></span> USA · United States</li><li><span class="swatch" style="background:#b8974a"></span> Spanien · Spain</li><li><span class="swatch" style="background:#4a8576"></span> Italien · Italy</li><li><span class="swatch" style="background:#756890"></span> Russland · Russia</li><li><span class="swatch" style="background:#6b7f9c"></span> Vereinigtes Königreich · UK</li></ul><p class="legend-body"><span lang="de">Ziehen zum Drehen · Mausrad oder +/− zum Zoomen · Klick öffnet die Landkarte. Alle Länder mit Grenzen; sieben Lernländer hervorgehoben. Längen- und Breitengrade beschriftet.</span><br><span class="en">Drag to rotate · mouse wheel or +/− to zoom · click opens that country map. All countries have borders; seven learning countries highlighted. Longitude and latitude labeled.</span></p><p class="legend-title"><span lang="de">Daten</span> · Data</p><p class="legend-body">Natural Earth 1:110m Admin 0 (gemeinfrei · public domain), lokal eingebettet · embedded offline</p>',
       regionWordDe: 'Land', regionWordEn: 'country',
       stateOrder: [],
-      dataKey: 'GG_WORLD_DATA', lifeKey: 'GG_WORLD_CITY_LIFE', famousKey: 'GG_WORLD_FAMOUS_PEOPLE'
+      dataKey: 'GG_WORLD_DATA', lifeKey: 'GG_WORLD_CITY_LIFE', famousKey: 'GG_WORLD_FAMOUS_PEOPLE', familyKey: 'GG_WORLD_FAMILY_NAMES'
     }
   };
 
@@ -109,6 +109,7 @@
   var DATA = { states: {}, cities: {} };
   var CITY_LIFE = {};
   var FAMOUS = {};
+  var FAMILY = {};
   var STATE_ORDER = COUNTRY_META.de.stateOrder.slice();
   var svg = document.getElementById('germany-map');
 
@@ -118,6 +119,7 @@
     DATA = pack;
     CITY_LIFE = window[meta.lifeKey] || {};
     FAMOUS = window[meta.famousKey] || {};
+    FAMILY = window[meta.familyKey] || {};
     STATE_ORDER = meta.stateOrder ? meta.stateOrder.slice() : Object.keys(DATA.states || {}).sort();
   }
   loadCountryData('de');
@@ -604,6 +606,7 @@
       '<button type="button" class="life-jump-btn" data-life-jump="life-people"><span lang="de">Bevölkerung</span> · People</button>' +
       '<button type="button" class="life-jump-btn" data-life-jump="life-housing"><span lang="de">Wohnen</span> · Housing</button>' +
       '<button type="button" class="life-jump-btn" data-life-jump="life-education"><span lang="de">Bildung</span> · Education</button>' +
+      '<button type="button" class="life-jump-btn" data-life-jump="life-family"><span lang="de">Familiennamen</span> · Family names</button>' +
       '<button type="button" class="life-jump-btn" data-life-jump="life-famous"><span lang="de">Berühmte Menschen</span> · Famous people</button>' +
       '</nav>';
   }
@@ -797,9 +800,98 @@
       }).join('') + '</ul>' +
       lifeVocab(e.vocab) + '</section>';
 
+    // 6 family names
+    html += renderFamilyNames(cid);
+
     return html;
   }
 
+
+
+  function renderFamilyNames(cid) {
+    var fam = FAMILY[cid];
+    if (!fam) {
+      return '<section class="section life-section" id="life-family">' +
+        '<h3>👪 Familiennamen-Analyse <span class="en">· Family name analysis</span></h3>' +
+        speakableBlock('p', 'life-p', 'de', 'Für diese Stadt ist noch kein Familiennamen-Abschnitt hinterlegt.') +
+        speakableBlock('p', 'life-p life-p-en', 'en', 'No family-name section is stored for this city yet.') +
+        '</section>';
+    }
+    var html = '<section class="section life-section" id="life-family">' +
+      '<h3>👪 Familiennamen-Analyse <span class="en">· Family name analysis</span></h3>' +
+      bilingualLead(fam.leadDe, fam.leadEn);
+
+    var pop = fam.popular || {};
+    html += '<h4 lang="de">Häufigste Familiennamen <span class="en">· Most common family names</span></h4>';
+    if (pop.scopeLabelDe || pop.scopeLabelEn) {
+      html += '<p class="life-chart-note"><span lang="de">' + esc(pop.scopeLabelDe || '') + '</span>' +
+        (pop.scopeLabelEn ? ' <span class="en">· ' + esc(pop.scopeLabelEn) + '</span>' : '') + '</p>';
+    }
+    var names = pop.names || [];
+    if (!names.length) {
+      html += speakableBlock('p', 'life-p', 'de', pop.unavailableDe || 'Eine belegte Top-10-Rangliste für diesen Ort liegt hier nicht vor.') +
+        speakableBlock('p', 'life-p life-p-en', 'en', pop.unavailableEn || 'A sourced top-10 ranking for this place is not available here.');
+    } else {
+      var hasCounts = names.some(function (n) { return n.count != null && n.count > 0; });
+      if (hasCounts) {
+        var chartItems = names.map(function (n) {
+          return { de: (n.rank != null ? n.rank + '. ' : '') + n.name, en: (n.rank != null ? n.rank + '. ' : '') + (n.nameEn || n.name), value: n.count, color: '#0f766e' };
+        });
+        html += barChart(chartItems, { unit: pop.countUnit || '', aria: pop.chartAria || 'Most common surnames' });
+      } else {
+        html += '<ol class="family-rank-list">';
+        for (var i = 0; i < names.length; i++) {
+          var n = names[i];
+          html += '<li><strong>' + esc(n.name) + '</strong>' +
+            (n.nameEn && n.nameEn !== n.name ? ' <span class="en">(' + esc(n.nameEn) + ')</span>' : '') +
+            (n.noteDe || n.noteEn ? '<div class="family-name-note">' +
+              (n.noteDe ? speakableBlock('span', 'life-p', 'de', n.noteDe) : '') +
+              (n.noteEn ? speakableBlock('span', 'life-p life-p-en', 'en', n.noteEn) : '') +
+              '</div>' : '') +
+            '</li>';
+        }
+        html += '</ol>';
+      }
+      html += lifeSource({
+        name: pop.srcName,
+        year: pop.year,
+        url: pop.srcUrl,
+        scope: pop.scope || 'national',
+        noteDe: pop.noteDe || '',
+        noteEn: pop.noteEn || ''
+      });
+    }
+
+    html += '<h4 lang="de">Einflussreiche / vermögende Familien <span class="en">· Powerful / wealthy families</span></h4>';
+    var powerful = fam.powerful || [];
+    if (!powerful.length) {
+      html += speakableBlock('p', 'life-p', 'de', fam.powerfulUnavailableDe || 'Keine ausreichend belegten einflussreichen oder vermögenden Familien mit klarem Stadtbezug sind hier hinterlegt.') +
+        speakableBlock('p', 'life-p life-p-en', 'en', fam.powerfulUnavailableEn || 'No sufficiently documented powerful or wealthy families with a clear city link are stored here.');
+    } else {
+      html += '<div class="family-powerful-grid">';
+      for (var pi = 0; pi < powerful.length; pi++) {
+        var pf = powerful[pi];
+        html += '<article class="family-card">' +
+          '<h5 class="family-card-title">' + esc(pf.name) + '</h5>' +
+          (pf.originDe || pf.originEn ? '<div class="family-origin">' +
+            (pf.originDe ? speakableBlock('p', 'life-p', 'de', pf.originDe) : '') +
+            (pf.originEn ? speakableBlock('p', 'life-p life-p-en', 'en', pf.originEn) : '') +
+            '</div>' : '') +
+          (pf.aboutDe ? speakableBlock('p', 'life-p', 'de', pf.aboutDe) : '') +
+          (pf.aboutEn ? speakableBlock('p', 'life-p life-p-en', 'en', pf.aboutEn) : '') +
+          (pf.source ? '<p class="life-source"><span lang="de">Quelle</span> · Source: <a href="' + esc(pf.source) + '" target="_blank" rel="noopener">' + esc(pf.sourceLabel || pf.source) + '</a></p>' : '') +
+          '</article>';
+      }
+      html += '</div>';
+      if (powerful.length < 5 && (fam.powerfulNoteDe || fam.powerfulNoteEn)) {
+        html += speakableBlock('p', 'life-p', 'de', fam.powerfulNoteDe || '') +
+          speakableBlock('p', 'life-p life-p-en', 'en', fam.powerfulNoteEn || '');
+      }
+    }
+
+    html += lifeVocab(fam.vocab) + '</section>';
+    return html;
+  }
 
   function clearFamousBand() {
     if (!famousBand) return;
@@ -1022,7 +1114,7 @@
       '<li>📸 Einen <strong lang="de">Straßenblick</strong> für jede Stadt <span class="en">· A street-view briefing for each city</span></li>' +
       '<li>💬 Ein <strong lang="de">Gespräch</strong> auf Deutsch mit englischer Übersetzung auf den Niveaus <strong>A1–C2</strong>, mit ▶ Audio <span class="en">· A German conversation with English translation at levels <strong>A1–C2</strong>, with ▶ audio</span></li>' +
       '<li>📚 Einen kleinen <strong lang="de">Wortschatz</strong> zu jedem Gespräch <span class="en">· A small vocabulary strip for each conversation</span></li>' +
-      '<li>🎭 Für jede Stadt: <strong lang="de">Kultur, Politik, Bevölkerung, Wohnen, Bildung</strong> und ein <strong lang="de">Zeitstrahl berühmter Menschen</strong> mit Fotos, Diagrammen und Grafiken <span class="en">· For each city: <strong>culture, politics, population, housing, education</strong> and a <strong>famous-people timeline</strong> with photos, diagrams and graphs</span></li>' +
+      '<li>🎭 Für jede Stadt: <strong lang="de">Kultur, Politik, Bevölkerung, Wohnen, Bildung, Familiennamen</strong> und ein <strong lang="de">Zeitstrahl berühmter Menschen</strong> mit Fotos, Diagrammen und Grafiken <span class="en">· For each city: <strong>culture, politics, population, housing, education, family names</strong> and a <strong>famous-people timeline</strong> with photos, diagrams and graphs</span></li>' +
       '</ul>' +
       '<section class="section"><h3>🗺️ ' + esc(regionListTitle[0]) + ' <span class="en">· ' + esc(regionListTitle[1]) + '</span></h3>' + stateChips() + '</section>' +
       '<section class="section"><h3>📍 Städte <span class="en">· Cities</span></h3>' + cityChips(allCities) + '</section>';
