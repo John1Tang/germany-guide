@@ -897,10 +897,20 @@
         "name": "Прохаско · Prokhasko",
         "originDe": "Franz, Karl und Slawa Prochasko; Böhmen/Tschechien; Wladikawkaser Brauerei 1876.",
         "originEn": "Franz, Karl and Slava Prokhasko; Bohemia/Czechia; Vladikavkaz brewery 1876.",
-        "aboutDe": "Die Brüder Franz, Karl und Slawa Prochasko aus Böhmen errichteten 1876 an der Michailowskaja in Wladikawkas eine Brauerei auf lokalem Gerste und Hopfen und brauten u. a. Bayerisches, Pilsener und ossetisches Bier. Mit Mozdoker Gerste öffnete Karl ein zweites Werk in Mosdok; Franz baute später eine dritte Brauerei in Georgijewsk—die Prochasko-Biere galten als die gefragtesten der Stadt.",
+        "aboutDe": "Die Brüder Franz, Karl und Slawa Prochasko aus Böhmen errichteten 1876 an der Michailowskaja in Wladikawkas eine Brauerei auf lokaler Gerste und Hopfen und brauten u. a. Bayerisches, Pilsener und ossetisches Bier. Mit Mozdoker Gerste öffnete Karl ein zweites Werk in Mosdok; Franz baute später eine dritte Brauerei in Georgijewsk—die Prochasko-Biere galten als die gefragtesten der Stadt.",
         "aboutEn": "Brothers Franz, Karl and Slava Prokhasko from Bohemia built in 1876 on Mikhailovskaya in Vladikavkaz a brewery on local barley and hops, brewing Bavarian, Pilsen and Ossetian beers among others. With Mozdok barley Karl opened a second plant in Mozdok; Franz later built a third brewery in Georgievsk—Prokhasko beers were counted the city’s most sought-after.",
         "source": "https://osetia.kvaisa.ru/1-rubriki/10-istoriya-i-sovremennost/pervye-promyshlennye-predpriyatiya-vladikavkaza/",
         "sourceLabel": "Osetia Kvaysa — first Vladikavkaz industries (Prokhasko)"
+      }
+    ,
+      {
+        "name": "Крейчи · Krejci",
+        "originDe": "Anton Filippowitsch Krejtschi; Möbelfabrik an der Markowa 42.",
+        "originEn": "Anton Filippovich Krejci; furniture factory at Markova 42.",
+        "aboutDe": "Anton Filippowitsch Krejtschi eröffnete 1882 an der Ecke Moskowskaja/Marjinskaja eine Möbelwerkstatt und baute im letzten Jahrzehnt des 19. Jahrhunderts an der Woksalnyj-Prospekt (heutige Markowa 42) eine Dampfmöbelfabrik mit Kessel, Hobel- und Drehbänken. Jahresumsatz etwa 20 000 Rubel; 1914 arbeiteten 27 Mann an geschnitzten Möbeln, Parkett, Türen und Fensterrahmen für den Wladikawkaser Hausbau—Stücke liefen auch auf der Charkower Messe.",
+        "aboutEn": "Anton Filippovich Krejci opened a furniture workshop in 1882 at the Moskovskaya/Maryinskaya corner and in the last decade of the nineteenth century built on Vokzalny Prospekt (today Markova 42) a steam furniture factory with boiler, planers and lathes. Yearly turnover about 20,000 rubles; in 1914 twenty-seven workers made carved furniture, parquet, doors and window frames for Vladikavkaz house-building—pieces also shown at the Kharkov fair.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D0%B1%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D1%84%D0%B0%D0%B1%D1%80%D0%B8%D0%BA%D0%B0_%D0%90._%D0%A4._%D0%9A%D1%80%D0%B5%D0%B9%D1%87%D0%B8",
+        "sourceLabel": "Wikipedia — Furniture factory of A. F. Krejci"
       }
     ],
     "vocab": [
@@ -921,8 +931,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "magas": {
     "leadDe": "Für Magas gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -2160,6 +2170,16 @@
         "source": "https://journal.smolensk-i.ru/103/09/",
         "sourceLabel": "O chyom govorit Smolensk — Budnikov tile works / officers' house"
       }
+    ,
+      {
+        "name": "Игнатьевы · Ignatiev",
+        "originDe": "Taras Jefimowitsch Ignatjew; Smolensker Kaufmann; zwei Ziegelwerke in der Stadt.",
+        "originEn": "Taras Efimovich Ignatiev; Smolensk merchant; two brickworks in the city.",
+        "aboutDe": "Taras Jefimowitsch Ignatjew, Smolensker Kaufmann, betrieb laut der Fabrikliste 1903 zwei Ziegelwerke in der Stadt: ein Werk von 1893 (Jahresproduktion 10 000 Rubel, 27 Arbeiter) und ein Dampfziegelwerk von 1889 (20 000 Rubel, 48 Arbeiter). Ziegel mit dem Stempel „T. I.“ stammen von seinen Betrieben; 1909/10 arbeitete zudem ein Ziegelwerk bei der Jamskaja Sloboda im Kreis.",
+        "aboutEn": "Taras Efimovich Ignatiev, a Smolensk merchant, ran according to the 1903 factory list two brickworks in the city: a plant of 1893 (yearly output 10,000 rubles, 27 workers) and a steam brickworks of 1889 (20,000 rubles, 48 workers). Bricks stamped “T. I.” come from his works; in 1909/10 he also ran a brick plant near Yamskaya Sloboda in the uezd.",
+        "source": "https://cegla.ru/istoricheskaya-spravka/kirpich-s-klejmom-t-i/",
+        "sourceLabel": "Cegla — Ignatiev brick stamp T.I. / 1903 factory list"
+      }
     ],
     "vocab": [
       {
@@ -2179,8 +2199,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
-    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
+    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "bryansk": {
     "leadDe": "Für Bryansk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -3462,6 +3482,16 @@
         "source": "https://www.chita.ru/text/gorod/2023/09/06/72655178/",
         "sourceLabel": "ЧИТА.ру — Пассаж Второва (Анохина 63)"
       }
+    ,
+      {
+        "name": "Лукины · Lukin",
+        "originDe": "Michail Timofejewitsch Lukin; Kaufmann 2. Gilde aus Sretensk; Bier-, Seifen- und Sodawerke in Tschita.",
+        "originEn": "Mikhail Timofeevich Lukin; 2nd-guild merchant from Sretensk; beer, soap and soda works in Chita.",
+        "aboutDe": "Michail Timofejewitsch Lukin (1875–?), Kaufmann 2. Gilde aus Sretensk, besaß in Tschita die Brauerei auf der Bolschoi-Insel mit Kwass-Abteilung, ein Depot für Mineralwasser „Schiwanda“ und 1912 mit R. M. Sawrassow das erste Soda- und Seifenwerk der Stadt—dort lief auch Tschitas erster kerosingetriebener Lastwagen. Er war Duma-Mitglied (1910–14) und Agent der Sankt-Petersburger Versicherungsgesellschaft.",
+        "aboutEn": "Mikhail Timofeevich Lukin (1875–?), a 2nd-guild merchant from Sretensk, owned in Chita the brewery on Bolshoi Island with a kvass section, a depot for “Shivanda” mineral water, and in 1912 with R. M. Savrasov the city’s first soda and soap works—where Chita’s first kerosene truck also ran. He sat on the city duma (1910–14) and was agent of the St Petersburg insurance society.",
+        "source": "https://ez.chita.ru/encycl/person/?id=3057",
+        "sourceLabel": "Encyclopedia of Transbaikalia — M. T. Lukin"
+      }
     ],
     "vocab": [
       {
@@ -3481,8 +3511,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
+    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "blagoveshchensk": {
     "leadDe": "Für Blagoveshchensk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -3606,10 +3636,20 @@
         "name": "Косицыны · Kositsyn",
         "originDe": "Brüder Kossizyn; Mukomolnoe Towarischtschestwo; Dampfmühle in Blagoweschtschensk 1908.",
         "originEn": "Kositsyn brothers; flour-milling partnership; steam mill in Blagoveshchensk 1908.",
-        "aboutDe": "Am 13. Februar (31. Januar a. St.) 1908 wurde in Blagoweschtschensk das „Mukomolnoe Towarischtschestwo der Brüder Kossizyn“ mit einer Mühle gegründet, die 1700 Pud Getreide täglich mahlte. Die städtische Partnerschaft verankerte eine namentliche Industriellenfamilie in der Amur-Hauptstadt neben dem älteren Handelshaus Tschurin.",
-        "aboutEn": "On 13 February (31 January O.S.) 1908 the “Flour-milling Partnership of the Kositsyn Brothers” was founded in Blagoveshchensk with a mill grinding 1,700 pud of grain a day. The city partnership anchored a named industrial family in the Amur capital alongside the older Churin trading house.",
+        "aboutDe": "Am 13. Februar (31. Januar a. St.) 1908 wurde in Blagoweschtschensk das „Mukomolnoe Towarischtschestwo der Brüder Kossizyn“ gegründet. Die Mühle mahlte 1700 Pud Getreide täglich—etwa 28 Tonnen—und stellte die Brüder zu Beginn des Amur-Mühlenbooms unter die großen industriellen Müller der Stadt.",
+        "aboutEn": "On 13 February (31 January O.S.) 1908 the “Flour-milling Partnership of the Kositsyn Brothers” was founded in Blagoveshchensk. Its mill ground 1,700 pud of grain a day—about 28 tonnes—placing the brothers among the Amur capital’s large industrial millers at the start of the local milling boom.",
         "source": "http://www.amurarhiv.ru/events/significant-dates/13-02-31-01-1908-g-v-blagoveshchenske-osnovano-mukomolnoe-tovarishchestvo-bratev-kositsinykh-s-melni/",
         "sourceLabel": "Amur Oblast State Archive — Kositsyn milling partnership 1908"
+      }
+    ,
+      {
+        "name": "Кувшиновы · Kuvshinov",
+        "originDe": "Fjodor Kusmitsch Kuwschinow; Molokaner; Handelshaus und größte Dampfmühle Blagoweschtschensks.",
+        "originEn": "Fyodor Kuzmich Kuvshinov; Molokan; trading house and Blagoveshchensk’s largest steam mill.",
+        "aboutDe": "Fjodor Kusmitsch Kuwschinow gründete am 15. September 1905 das Handelshaus „F. K. Kuwschinow mit Söhnen“ (Irkutskaja 14) und setzte die größte Dampfmühle der Stadt in Gang—250 PS Compound-Maschinen, 2500 Pud Grieß und 8000 Pud Mehl Tagesleistung, Speicher für 500 000 Pud; das Werk wurde auf der Nischni-Nowgoroder Messe ausgezeichnet. Die Söhne (u. a. Andrej als Geschäftsführer) führten auch Dampfer, Sägerei und Läden; das Mühlengebäude an der heutigen Gorkogo 15 steht noch.",
+        "aboutEn": "Fyodor Kuzmich Kuvshinov founded on 15 September 1905 the trading house “F. K. Kuvshinov with Sons” (Irkutskaya 14) and started the city’s largest steam mill—250 hp Compound engines, 2,500 pud of fine flour and 8,000 pud of ordinary flour a day, warehouses for 500,000 pud; the works were noted at the Nizhny Novgorod fair. Sons (including Andrei as managing partner) also ran steamers, a sawmill and shops; the mill building at today’s Gorkogo 15 still stands.",
+        "source": "https://asn24.ru/news/culture/139613/",
+        "sourceLabel": "ASN24 — Kuvshinov trading house / steam mill 1905"
       }
     ],
     "vocab": [
@@ -3630,8 +3670,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
-    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
+    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "birobidzhan": {
     "leadDe": "Für Birobidzhan gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -5971,8 +6011,8 @@
         "name": "Абрикосовы · Abrikosov",
         "originDe": "Towarischtschestwo A. I. Abrikosow; Moskauer Konditorei; Obstfabrik in Simferopol.",
         "originEn": "Partnership of A. I. Abrikosov; Moscow confectionery; fruit factory in Simferopol.",
-        "aboutDe": "Das Towarischtschestwo A. I. Abrikosow betrieb in Simferopol eine Obst- und Konfitürenfabrik mit etwa 146 000 Rubel Jahresumsatz—glasierte Früchte, Marmeladen, Kompotte, Tomaten und Sirup. Sie zählte zu den größten Industriebetrieben der Stadt in den 1890er Jahren neben Dampfmühlen und Tabakfabriken und verband die Moskauer Konditoreidynastie mit einer konkreten Simferopoler Produktionsstätte.",
-        "aboutEn": "The Partnership of A. I. Abrikosov ran in Simferopol a fruit and preserves factory with about 146,000 rubles yearly turnover—glazed fruit, jams, compotes, tomato and syrup. It ranked among the city’s largest industrial plants in the 1890s beside steam mills and tobacco factories and tied the Moscow confectionery dynasty to a concrete Simferopol works.",
+        "aboutDe": "Das Towarischtschestwo A. I. Abrikosow betrieb in Simferopol eine Obst- und Konfitürenfabrik mit etwa 146 000 Rubel Jahresumsatz—glasierte Früchte, Marmeladen, Kompotte, Tomaten und Sirup. Mit dem Umsatz von 146 000 Rubel übertraf sie zu Beginn der 1890er Jahre die Dampfmühle S. Granats (120 000 Rubel) und das taurische eparchiale Kerzenwerk unter den namentlich genannten Großbetrieben Simferopols.",
+        "aboutEn": "The Partnership of A. I. Abrikosov ran in Simferopol a fruit and preserves factory with about 146,000 rubles yearly turnover—glazed fruit, jams, compotes, tomato and syrup. By the early 1890s that 146,000-ruble turnover outranked S. Granat’s steam mill (120,000 rubles) and the Tauride diocesan candle works among Simferopol’s named large plants.",
         "source": "https://journal.tversu.ru/index.php/history/article/view/1312",
         "sourceLabel": "Martsinovsky — Simferopol factory industry (Abrikosov fruit works)"
       }
@@ -12679,9 +12719,9 @@
     ,
       {
         "name": "Лаптевы · Laptev",
-        "originDe": "Iwan Ignatjewitsch Laptew; Kaufmann 1. Gilde; Kolederfabrik an der Wjatka.",
+        "originDe": "Iwan Ignatjewitsch Laptew; Kaufmann 1. Gilde; Lederfabrik an der Wjatka.",
         "originEn": "Ivan Ignatievich Laptev; 1st-guild merchant; leather works on the Vyatka.",
-        "aboutDe": "Iwan Ignatjewitsch Laptew, Kaufmann 1. Gilde, führte mit der Familie das Handelshaus „Ignati Laptew mit Söhnen in Wjatka“ (Vollpartnerschaft 1891, Kapital 120 000 Rubel) und die Kolederfabrik am Wjatka-Ufer in der Stadt. Um 1908 erzeugte das Werk Juft für 433 000 Rubel und insgesamt Waren für 501 399 Rubel mit 180-PS-Dampfmaschine und 115 Arbeitern—eines der größten Lederunternehmen der Gouvernementsstadt.",
+        "aboutDe": "Iwan Ignatjewitsch Laptew, Kaufmann 1. Gilde, führte mit der Familie das Handelshaus „Ignati Laptew mit Söhnen in Wjatka“ (Vollpartnerschaft 1891, Kapital 120 000 Rubel) und die Lederfabrik am Wjatka-Ufer in der Stadt. Um 1908 erzeugte das Werk Juft für 433 000 Rubel und insgesamt Waren für 501 399 Rubel mit 180-PS-Dampfmaschine und 115 Arbeitern—eines der größten Lederunternehmen der Gouvernementsstadt.",
         "aboutEn": "Ivan Ignatievich Laptev, a 1st-guild merchant, ran with the family the trading house “Ignaty Laptev with Sons in Vyatka” (general partnership 1891, capital 120,000 rubles) and the leather works on the Vyatka riverbank in the city. Around 1908 the plant made yuft for 433,000 rubles and goods overall for 501,399 rubles with a 180 hp steam engine and 115 workers—one of the largest leather firms in the gubernia capital.",
         "source": "https://rodnaya-vyatka.ru/blog/3521/121062",
         "sourceLabel": "Rodnaya Vyatka — Vyatka factories 1908 (Laptev leather)"
