@@ -3574,12 +3574,21 @@
       },
       {
         "name": "Тинмеи · Tinmei",
-        "originDe": "Dosur-ool Laisapowitsch Tinmei (1939–2014); Vorsitzender des Kysyler Gorispolkoms März 1985–Juni 1990; Ehrenbürger von Kysyl (2003).",
-        "originEn": "Dozur-ool Laizapovich Tinmei (1939–2014); chairman of the Kyzyl city executive committee March 1985–June 1990; honorary citizen of Kyzyl (2003).",
-        "aboutDe": "Dosur-ool Laisapowitsch Tinmei, geboren 1939 im Pii-Chem-Koschuun, Absolvent des Plechanow-Instituts in Moskau und Kandidat der Wirtschaftswissenschaften, leitete von März 1985 bis Juni 1990 den Kysyler Gorispolkom. In diesen Jahren wurden 14 Straßen kapital saniert, drei neue öffentliche Parks (Skvere) angelegt, 18.300 Bäume gepflanzt und drei Hektar Rasen angelegt; 1988 erhielt Kysyl unter 50 mittelgroßen Städten Russlands die Bewertung „Gut“. Er schrieb unter anderem die Bücher „Kysyl: Errungenschaften und Verluste“ und „Mein Kysyl“; am 17. September 2003 wurde er Ehrenbürger von Kysyl.",
-        "aboutEn": "Dozur-ool Laizapovich Tinmei, born in 1939 in Piy-Khem kozhuun, a graduate of the Plekhanov Institute in Moscow and a candidate of economic sciences, headed the Kyzyl city executive committee from March 1985 to June 1990. In those years 14 streets were capital-repaired, three new public squares were laid out, 18,300 trees were planted and three hectares of lawn were laid; in 1988 Kyzyl received a “Good” rating among 50 medium-sized Russian cities. He wrote, among other books, “Kyzyl: Achievements and Losses” and “My Kyzyl”; on 17 September 2003 he was named an honorary citizen of Kyzyl.",
+        "originDe": "Dozur-ool Laisapowitsch Tinmei (1939–2014); Vorsitzender des Kysyler Gorispolkoms März 1985–1989; Ehrenbürger von Kysyl (2003).",
+        "originEn": "Dozur-ool Laizapovich Tinmei (1939–2014); chairman of the Kyzyl city executive committee March 1985–1989; honorary citizen of Kyzyl (2003).",
+        "aboutDe": "Dozur-ool Laisapowitsch Tinmei, geboren 1939 im Pii-Chem-Koschuun, Absolvent des Plechanow-Instituts in Moskau und Kandidat der Wirtschaftswissenschaften, leitete von März 1985 bis 1989 den Kysyler Gorispolkom. In diesen Jahren wurden 14 Straßen grundlegend instand gesetzt, drei neue öffentliche Parks (Skvere) angelegt, 18.300 Bäume gepflanzt und drei Hektar Rasen angelegt; 1988 erhielt Kysyl unter 50 mittelgroßen Städten Russlands die Bewertung „Gut“. Er schrieb unter anderem die Bücher „Kysyl: Errungenschaften und Verluste“ und „Mein Kysyl“; am 17. September 2003 wurde er Ehrenbürger von Kysyl.",
+        "aboutEn": "Dozur-ool Laizapovich Tinmei, born in 1939 in Piy-Khem kozhuun, a graduate of the Plekhanov Institute in Moscow and a candidate of economic sciences, headed the Kyzyl city executive committee from March 1985 to 1989. In those years 14 streets were given major repairs, three new public squares were laid out, 18,300 trees were planted and three hectares of lawn were laid; in 1988 Kyzyl received a “Good” rating among 50 medium-sized Russian cities. He wrote, among other books, “Kyzyl: Achievements and Losses” and “My Kyzyl”; on 17 September 2003 he was named an honorary citizen of Kyzyl.",
         "source": "https://www.kntuva.ru/peoples/417",
         "sourceLabel": "КН Тувы — Тинмей Дозур-оол Лайзапович; Нацархив РТ (https://gosarhivrt.ru/?p=14956); Tuva.Asia (https://www.tuva.asia/news/tuva/410-tinmey.html)"
+      },
+      {
+        "name": "Красные · Krasny",
+        "originDe": "Sergei Chotschekowitsch Krasny (1919–2006); Vorsitzender des Kysyler Gorispolkoms 1959–1974 (14 Jahre); Ehrenbürger von Kysyl (2000).",
+        "originEn": "Sergei Khochekovich Krasny (1919–2006); chairman of the Kyzyl city executive committee 1959–1974 (14 years); honorary citizen of Kyzyl (2000).",
+        "aboutDe": "Sergei Chotschekowitsch Krasny, geboren 1919 in Maly Aschyk im Kaa-Chem-Koschuun, leitete den Kysyler Gorispolkom von 1959 bis 1974 – länger als jeder andere Stadtoberhaupt der Stadt. Unter seiner Amtszeit wurde Ende 1963 die Jenissei-Brücke in Betrieb genommen, und das heutige Zentrum mit den Anlagen für das Regierungsgebäude, das Musikdrama-Theater und den Arat-Platz nahm Gestalt an. 1964 ließ er die Jenissei-Uferpromenade und den Obelisken „Zentrum Asiens“ nach dem Entwurf des Künstlers Wassili Djomin neu gestalten; außerdem holte er nach Besuchen in 13 sibirischen Städten Erfahrungen für die Begrünung und das Stadtbild von Kysyl. 2000 wurde er Ehrenbürger von Kysyl.",
+        "aboutEn": "Sergei Khochekovich Krasny, born in 1919 at Maly Azhyk in Kaa-Khem kozhuun, headed the Kyzyl city executive committee from 1959 to 1974 — longer than any other head of the city. During his tenure the Yenisei bridge opened at the end of 1963, and today’s city centre took shape with the sites of the government building, the music-drama theatre and Arat Square. In 1964 he had the Yenisei embankment and the “Centre of Asia” obelisk redesigned to a sketch by the artist Vasily Demin; after visiting 13 Siberian cities he also drew on that experience for Kyzyl’s greening and townscape. In 2000 he was named an honorary citizen of Kyzyl.",
+        "source": "https://gosarhivrt.ru/?p=14948",
+        "sourceLabel": "Национальный архив Республики Тыва — Сергей Хочекович Красный (по материалам книги «Почётные граждане города Кызыла»)"
       }
     ],
     "vocab": [
@@ -3600,8 +3609,6 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "chita": {
     "leadDe": "Für Chita gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -7184,8 +7191,8 @@
       },
       {
         "name": "Сандаловы · Sandalov",
-        "originDe": "Nikolai Iwanowitsch Sandalow (1918–?); Vorsitzender des Salecharder Gorispolkoms 1955–1958 und 1961–1968, insgesamt etwa zwölf Jahre; 2004 wurde die Straße „Bolnitschny gorodok“ nach ihm benannt.",
-        "originEn": "Nikolai Ivanovich Sandalov (b. 1918); chairman of the Salekhard city executive committee 1955–1958 and 1961–1968, about twelve years in all; in 2004 Bolnichny gorodok Street was renamed after him.",
+        "originDe": "Nikolai Iwanowitsch Sandalow (1918–1982); Vorsitzender des Salecharder Gorispolkoms 1955–1958 und 1961–1968, insgesamt etwa zwölf Jahre; 2004 wurde die Straße „Bolnitschny gorodok“ nach ihm benannt.",
+        "originEn": "Nikolai Ivanovich Sandalov (1918–1982); chairman of the Salekhard city executive committee 1955–1958 and 1961–1968, about twelve years in all; in 2004 Bolnichny gorodok Street was renamed after him.",
         "aboutDe": "Nikolai Iwanowitsch Sandalow, geboren 1918 in Tscherdyn im Gouvernement Perm, arbeitete nach dem Militärdienst und einer schweren Verwundung in Partei- und Sowjetorganen Jamals und Salechards. Als Vorsitzender des Gorispolkoms ließ er die erste Bohlenstraße an der Republik-Straße bauen – im Volksmund „Sandalow-Prospekt“ – und danach Fahrbahnen und Holzgehwege an den Straßen Lenin, Swerdlow, Karl Marx und Gawrjuschin. Am 7. November 1957 wurde unter seiner Leitung die erste Eisbahn Salechards eröffnet; später folgten eine Sportschule, eine Musikschule und eine Autobase mit zwei Buslinien, und Schulen, Kindergärten und Wohnbauten wurden auf Wasserheizung umgestellt. 2004 benannte die Stadtduma die Straße Bolnitschny gorodok in Sandalow-Straße um.",
         "aboutEn": "Nikolai Ivanovich Sandalov, born in 1918 in Cherdyn in Perm Governorate, worked after military service and a severe wound in Yamal and Salekhard party and soviet bodies. As chairman of the city executive committee he had the first plank road built on Respubliki Street — popularly “Sandalov Avenue” — and then roadways and wooden sidewalks on Lenin, Sverdlov, Karl Marx and Gavryushin Streets. On 7 November 1957 the city’s first ice rink opened under his lead; a sports school, a music school and a motor depot with two bus routes followed, and schools, kindergartens and housing were switched to water heating. In 2004 the city duma renamed Bolnichny gorodok Street Sandalov Street.",
         "source": "https://ks-yanao.ru/narrative/obschestvo/dorogi-pervyj-katok-muzykalnaja-shkola-chem-zapomnilsja-nikolaj-sandalov-za-gody-raboty-gradonachalnikom-saleharda",
@@ -10591,6 +10598,15 @@
         "aboutEn": "Dmitry Ivanovich Teplenichev headed Abakan twice as chairman of the city soviet: from November 1944 to September 1947 and again from February 1954 to July 1964, when he left for health reasons. In the war and post-war years he organised the improvement and greening of Abakan and personally directed the repair of schools and medical institutions; under him the water supply was completed, housing, roads and pavements were repaired, and in 1947 a 1,000 kW power train was commissioned that fully supplied the city with electricity. In his second term he worked to save Abakan from flooding caused by the construction of the Krasnoyarsk hydroelectric station; in this period new houses, schools and the “Abakan” hotel were built, the railway bridge and later the road bridge over the Abakan River were built in 1959, and in 1964 the city received power from Siberia’s unified grid via the Abakan–Nazarovskaya high-voltage line.",
         "source": "https://www.khakassk.ru/abakanpages/gradonachalniki/",
         "sourceLabel": "Хакасия — Абакан: Градоначальники (Дмитрий Тепленичев); Главы Абакана (Wikipedia)"
+      },
+      {
+        "name": "Кардаши · Kardash",
+        "originDe": "Alexander Sergejewitsch Kardasch (1918–1985); Direktor des Abakaner Fleischkonservenwerks 1964–1985; Verdienter Mitarbeiter der Lebensmittelindustrie der RSFSR.",
+        "originEn": "Alexander Sergeevich Kardash (1918–1985); director of the Abakan meat-canning plant 1964–1985; Honoured Worker of the Food Industry of the RSFSR.",
+        "aboutDe": "Alexander Sergejewitsch Kardasch, geboren 1918 in Nowo-Jelowka im Gouvernement Jenisseisk, Absolvent des Atschinisker Handels-Technikums, arbeitete zunächst in Komsomol- und Parteifunktionen und ab 1961 in der Wirtschaft. Von 1964 bis zu seinem Tod 1985 war er Direktor des Abakaner Fleischkonservenwerks und machte es zu einem der führenden Betriebe seiner Branche; 1974 wurde er dafür mit dem Orden der Oktoberrevolution ausgezeichnet. Der Journalist Wassili Peskow schrieb über ihn in der „Komsomolskaja Prawda“; Kardasch starb am 31. Januar 1985 in Abakan.",
+        "aboutEn": "Alexander Sergeevich Kardash, born in 1918 in Novo-Yelovka in Yeniseysk Governorate, a graduate of the Achinsk Soviet trade technical school, first worked in Komsomol and party posts and from 1961 in economic management. From 1964 until his death in 1985 he was director of the Abakan meat-canning plant and made it one of the leading enterprises in its industry; in 1974 he was awarded the Order of the October Revolution for that work. The journalist Vasily Peskov wrote about him in Komsomolskaya Pravda; Kardash died in Abakan on 31 January 1985.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%80%D0%B4%D0%B0%D1%88,_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80_%D0%A1%D0%B5%D1%80%D0%B3%D0%B5%D0%B5%D0%B2%D0%B8%D1%87",
+        "sourceLabel": "Wikipedia — Кардаш, Александр Сергеевич; Энциклопедия Республики Хакасия; книга об АПК «МаВР»"
       }
     ],
     "vocab": [
@@ -10611,8 +10627,6 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "saransk": {
     "leadDe": "Für Saransk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
