@@ -6818,6 +6818,15 @@
         "aboutDe": "Ossip Terentjew, Obdorisker (heute Salechard) Kaufmann einer alteingesessenen Dynastie, handelte mit Pelz, Fisch und Fleisch und stiftete in der Siedlung; seine hölzerne Stadtsusadba mit Haus, Toren und Speicher ist die einzige restaurierte Kaufmanns-Museumssusadba des Kreises. Der Speicher zeigt noch Boote, Netze und Störfanggerät aus diesem Handel; nach Jahren als Kommunalwohnung wurde der Komplex vom Fundament her wiederaufgebaut und als Museum des Obdorisker Kaufmannslebens eröffnet.",
         "source": "https://yamal-media.ru/news/21545",
         "sourceLabel": "Yamal-Media — Terentyev merchant estate reopening"
+      },
+      {
+        "name": "Голевы-Лебедевы · Golev-Lebedev",
+        "originDe": "Dmitri Iwanowitsch Golew-Lebedew; Tobolsker Kaufmann und Reeder; regelmäßige Dampfschifffahrt nach Obdorsk.",
+        "originEn": "Dmitry Ivanovich Golev-Lebedev; Tobolsk merchant and shipowner; regular steamship service to Obdorsk.",
+        "aboutDe": "Dmitri Iwanowitsch Golew-Lebedew, Kaufmann aus Tobolsk und Schiffseigner, richtete als Erster eine regelmäßige Dampfschiffsverbindung zwischen Obdorsk (heute Salechard) und Tobolsk ein; ihm gehörten zwei Dampfer, und sein Fischfang erstreckte sich über viele Dörfer des Obdorischen Gebiets. Neben dem Haus Kornilows errichtete er ein zweistöckiges Haus, dessen Erdgeschoss Handels- und Wirtschaftsräume aufnahm; außerdem gehörten ihm in Obdorsk ein einstöckiges Haus, ein großer Speicher, ein Stall und eine Bäckerei für Brot und Kringel. Er selbst wohnte nicht in dem Neubau; ein Bevollmächtigter verwaltete das Anwesen.",
+        "aboutEn": "Dmitry Ivanovich Golev-Lebedev, a Tobolsk merchant and shipowner, was the first to set up regular steamship service between Obdorsk (today Salekhard) and Tobolsk; he had two steamers, and his fisheries spread through many villages of the Obdorsk district. Beside Kornilov’s house he built a two-storey house whose ground floor held trading and storage rooms; he also owned in Obdorsk a one-storey house, a large barn, a stable and a bakery that made bread and pretzels. He did not live in the new house himself; a trusted agent managed the property.",
+        "source": "https://ura.news/news/1052831039",
+        "sourceLabel": "URA.RU — Obdorsk merchants Kornilov, Rochev and Golev-Lebedev"
       }
     ],
     "vocab": [
@@ -6838,8 +6847,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
+    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "naryan-mar": {
     "leadDe": "Für Naryan Mar gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -7095,6 +7104,15 @@
         "aboutEn": "In 1903 P. A. Kushnarev took a Yakutsk 1st-guild certificate and founded the trading house “Heirs of A. M. Kushnarev”; in 1917 fur turnover reached 2 million rubles, in 1913–1917 his firms supplied the Yakutsk oblast population with consumer goods worth over 2.5 million rubles, and fur exports exceeded 900,000 rubles. The house owned the steamer “Akepsim Kushnarev” and the icebreaker “Polyarny” (over 100,000 pud of cargo a year on the oblast’s rivers) and in 1916 built a steam mill in Yakutsk that in 1917 turned out flour worth 100,000 rubles.",
         "source": "https://cyberleninka.ru/article/n/istoricheskiy-portret-yakutskogo-kuptsa-1-y-gildii-p-a-kushnareva",
         "sourceLabel": "CyberLeninka — Historical portrait of P. A. Kushnarev"
+      },
+      {
+        "name": "Никифоровы · Nikiforov",
+        "originDe": "Gawrila Wassiljewitsch Nikiforow (geb. 1871); jakutischer Kaufmann 1. Gilde; Handelshaus in Jakutsk.",
+        "originEn": "Gavrila Vasilyevich Nikiforov (b. 1871); Yakut 1st-guild merchant; trading house in Yakutsk.",
+        "aboutDe": "Gawrila Wassiljewitsch Nikiforow wurde 1871 im Tyllyminski-Nasleg des Ost-Kangalas-Ulus geboren und erbte sein Anfangskapital vom Vater, dem Kaufmann 2. Gilde Wassili Sergejewitsch Nikiforow, der Vieh und Agrarprodukte an die Goldfelder des Lena-Oljokma-Systems lieferte. 1905 wurde in Jakutsk das Handelshaus „G. W. Nikiforow“ mit 250 000 Rubel Stammkapital eingetragen; es kaufte Pelze und Mammutelfenbein in den Bezirken Werchojansk und Kolyma auf und betrieb Großhandel mit Konsumgütern. 1909 gründete er in Jakutsk drei Groß- und Einzelhandelsgeschäfte, die er selbst führte; zwei zentrale Läden lagen an der Bolschaja-Straße, und Laden Nr. 2 setzte 1910 580 000 Rubel um. 1914 kaufte er die Handelsgeschäfte mehrerer Pelzhändler auf und gehörte zu den großen Firmen Nordostsibiriens mit über 1 Mio. Rubel Jahresumsatz; im selben Jahr baute er an der Ecke Bolschaja und Gostinodworskaja ein steinernes Geschäftshaus.",
+        "aboutEn": "Gavrila Vasilyevich Nikiforov was born in 1871 in the Tyllyminsky nasleg of the East Kangalas ulus and inherited his starting capital from his father, 2nd-guild merchant Vasily Sergeyevich Nikiforov, who supplied livestock and farm produce to the Lena–Olyokma goldfields. In 1905 the trading house “G. V. Nikiforov” was registered in Yakutsk with 250,000 rubles of capital; it bought furs and mammoth ivory in the Verkhoyansk and Kolyma districts and wholesaled consumer goods. In 1909 he opened three wholesale and retail shops in Yakutsk that he managed himself; two central shops stood on Bolshaya Street, and shop No. 2 turned over 580,000 rubles in 1910. In 1914 he bought out the businesses of several fur traders and joined the large firms of north-east Siberia, with yearly turnover above 1 million rubles; the same year he built a stone shop at the corner of Bolshaya and Gostinodvorskaya streets.",
+        "source": "https://cyberleninka.ru/article/n/istoricheskiy-portret-yakutskogo-kuptsa-1-y-gildii-g-v-nikiforova",
+        "sourceLabel": "CyberLeninka — Historical portrait of G. V. Nikiforov"
       }
     ],
     "vocab": [
@@ -7115,8 +7133,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
-    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
+    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "saint-petersburg": {
     "leadDe": "Für Saint Petersburg gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -12677,6 +12695,15 @@
         "aboutEn": "Ivan Andreevich Pchelin, the leading Tsarevokokshaysk merchant of the 18th century, built a tannery in the town and in 1764 shipped red yuft worth 2,000 rubles to the St Petersburg port; in 1787, with 10,500 rubles capital, he was the town’s only 1st-guild merchant. In 1766 he built on the Malaya Kokshaga one of the region’s first water-powered sawmills and by century’s end owned eight sawmills (up to 17,400 boards a year) plus two brick sheds in the town.",
         "source": "http://marihistory.ru/index.php/2011-01-01-19-53-23-112/130-2010-11-05-18-51-49",
         "sourceLabel": "Mari History — Ivan Pchelin (Tsarevokokshaysk)"
+      },
+      {
+        "name": "Тихоновы · Tikhonov",
+        "originDe": "Alexei Jakowlewitsch Tichonow; Kasaner Kaufmannsfamilie; Nikolajewski-Brennerei Nr. 13 in Zarewokokschaisk.",
+        "originEn": "Alexei Yakovlevich Tikhonov; Kazan merchant family; Nikolaevsky distillery No. 13 in Tsarevokokshaysk.",
+        "aboutDe": "Alexei Jakowlewitsch Tichonow aus einer Kasaner Kaufmannsfamilie zog 1858 mit der Familie nach Zarewokokschaisk, pachtete die auf seinem Land errichtete Brennerei und war 1869 Eigentümer der Nikolajewski-Brennerei Nr. 13 am Stadtrand an der Malaja Kokschaga. 1864 arbeiteten dort 41 Arbeiter, der Jahreswert der Erzeugung lag bei 100 000 Rubel, und der Absatz reichte in die Gouvernements Kasan, Wjatka, Nischni Nowgorod und Kostroma; im selben Jahr gründete er eine Ziegelei an der Straße nach Schukowo. Nach dem Brand vom April 1868, der die hölzerne Anlage zerstörte, baute er sie bis Ende 1868 steinern unter einem Eisendach wieder auf; 1868 wurde er in die Kreis-Semstwoversammlung gewählt.",
+        "aboutEn": "Alexei Yakovlevich Tikhonov of a Kazan merchant family moved with his household to Tsarevokokshaysk in 1858, leased the distillery built on his land, and by 1869 owned Nikolaevsky distillery No. 13 on the edge of town by the Malaya Kokshaga. In 1864 the plant employed 41 workers, yearly output was worth 100,000 rubles, and sales reached Kazan, Vyatka, Nizhny Novgorod and Kostroma provinces; the same year he founded a brickworks on the road to Zhukovo. After the April 1868 fire destroyed the wooden plant, he rebuilt it in stone under an iron roof by the end of 1868; in 1868 he was elected to the district zemstvo assembly.",
+        "source": "https://cyberleninka.ru/article/n/tsarevokokshayskoe-kupechestvo-v-poreformennyy-period-60-80-e-gg-xix-v",
+        "sourceLabel": "CyberLeninka — Tsarevokokshaysk merchants, Tikhonov distillery"
       }
     ],
     "vocab": [
@@ -12697,8 +12724,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "kirov": {
     "leadDe": "Für Kirov gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -13162,6 +13189,15 @@
         "aboutEn": "The Sukhanovs, attested in Ust-Sysolsk from the 17th century, became the pogost’s most influential merchant house; Bazhen Leontyevich bought furs for Veliky Ustyug and Moscow, traded grain and manufactures, and in 1682 leased a river, lakes and land. Sons were enrolled as Yarensk merchants in 1723 and built a distillery on the Chovyu.",
         "source": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83%D1%85%D0%B0%D0%BD%D0%BE%D0%B2%D1%8B",
         "sourceLabel": "Wikipedia — Сухановы"
+      },
+      {
+        "name": "Кузьбожевы · Kuzbozhev",
+        "originDe": "Aifal Kirjakowitsch Kusboschew; aus Bauern von Paschga; Kleinhandel und Schankstätten, später Handelshaus der Söhne in Ust-Sysolsk.",
+        "originEn": "Aifal Kiryakovich Kuzbozhev; from peasants of Pazhga; petty trade and drinking houses, later his sons’ trading house in Ust-Sysolsk.",
+        "aboutDe": "Aifal Kirjakowitsch Kusboschew aus den Bauern von Paschga stieg durch Kleinhandel zum Kaufmann auf und unterhielt außerdem Schankstätten. Seine drei Söhne gründeten das erste Handelshaus in Ust-Sysolsk und bauten 1912 das große Haus, das heute zum Nationalmuseum gehört, mit Läden im Erdgeschoss und Wohnung im Obergeschoss. Die Kusboschews besaßen größere Waldparzellen und betrieben dort Holzeinschlag.",
+        "aboutEn": "Aifal Kiryakovich Kuzbozhev, from the peasants of Pazhga, rose into the merchant estate through petty trade and also kept drinking houses. His three sons organized the first trading house in Ust-Sysolsk and in 1912 built the large house now part of the National Museum, with shops on the ground floor and living quarters above. The Kuzbozhevs also held substantial forest tracts and logged them.",
+        "source": "https://komionline.ru/node/72784",
+        "sourceLabel": "KomiOnline — merchant families of Ust-Sysolsk"
       }
     ],
     "vocab": [
@@ -13182,8 +13218,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
+    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "perm": {
     "leadDe": "Für Perm gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
