@@ -2121,8 +2121,8 @@
         "name": "Нахимовы · Nakhimov",
         "originDe": "Smolensker Adelsfamilie; Geburtsort des Admirals in der Gouvernementsprovinz.",
         "originEn": "Smolensk noble family; admiral’s birthplace in the governorate.",
-        "aboutDe": "Admiral Pawel Stepanowitsch Nachimow (1802–1855) wurde im Weiler Gorodok, Spass-Wolschenskaja Wolost, Kreis Wjasma, Smolensker Gouvernement, geboren – dem Gut seines Vaters, Majors Stepan Michailowitsch Nachimow. Die Familie gehört zur Smolensker Adelsgeschichte; regionale Gedenkorte tragen den Namen. Smolensk bleibt der Herkunftsbezug.",
-        "aboutEn": "Admiral Pavel Stepanovich Nakhimov (1802–1855) was born at the hamlet Gorodok, Spas-Volzhenskaya volost, Vyazma district, Smolensk Governorate—the estate of his father, Major Stepan Mikhailovich Nakhimov. The family belongs to Smolensk noble history; regional memorial sites carry the name. Smolensk remains the origin link.",
+        "aboutDe": "Admiral Pawel Stepanowitsch Nachimow (1802–1855) wurde im Weiler Gorodok, Spass-Wolschenskaja Wolost, Kreis Wjasma, Smolensker Gouvernement, geboren – dem Gut seines Vaters, Majors Stepan Michailowitsch Nachimow. Die Familie gehört zur Smolensker Adelsgeschichte; regionale Gedenkorte tragen den Namen.",
+        "aboutEn": "Admiral Pavel Stepanovich Nakhimov (1802–1855) was born at the hamlet Gorodok, Spas-Volzhenskaya volost, Vyazma district, Smolensk Governorate—the estate of his father, Major Stepan Mikhailovich Nakhimov. The family belongs to Smolensk noble history; regional memorial sites carry the name.",
         "source": "https://www.smoladmin.ru/o-smolenske/turizm/interesnyj-smolensk/vydayuschiesya-lyudi-smolenschiny/nahimov-pavel-stepanovich-pavel-stepanovich-nakhimov/",
         "sourceLabel": "Администрация Смоленска — Нахимов"
       },
@@ -3404,7 +3404,7 @@
         "originDe": "Transbaikaler Kaufmannsdynastie; Wassili Jegorowitsch Polutow.",
         "originEn": "Transbaikal merchant dynasty; Vasily Yegorovich Polutov.",
         "aboutDe": "Wassili Jegorowitsch Polutow gründete 1869 die Firma; nach seinem Tod 1876 führten die Söhne Nikolai, Iwan, Alexander, Dmitri und Georgi das Geschäft. Dmitri Wassiljewitsch wurde Nerchinsker Kaufmann. Tschita/Transbaikalien bleibt der Bezug der Dynastie.",
-        "aboutEn": "Vasily Yegorovich Polutov founded the firm in 1869; after his death in 1876 sons Nikolai, Ivan, Alexander, Dmitry and Georgy continued the business. Dmitry Vasilyevich became a Nerchinsk merchant. Chita/Transbaikalia remains the dynasty’s reference.",
+        "aboutEn": "Vasily Yegorovich Polutov founded the firm in 1869; after his death in 1876 sons Nikolai, Ivan, Alexander, Dmitry and Georgy continued the business. Dmitry Vasilyevich became a Nerchinsk merchant.",
         "source": "https://history.wikireading.ru/208077",
         "sourceLabel": "1000 лет русского предпринимательства — Полутовы"
       },
@@ -9925,8 +9925,8 @@
         "name": "Полежаевы · Polezhayev",
         "originDe": "Alexander Iwanowitsch Polezhajew; Saransker Herkunft.",
         "originEn": "Alexander Ivanovich Polezhayev; Saransk origin.",
-        "aboutDe": "Alexander Iwanowitsch Polezhajew (1804–1838), Dichter, stammt aus dem Saransker Milieu; ZGARM Fond 17 enthält 1810 den Waisengerichts-Beschluss zur Vormundschaft über Alexander und Konstantin Polezhajew. Ein Denkmal steht in Saransk. Saransk bleibt der Herkunftsbezug.",
-        "aboutEn": "Alexander Ivanovich Polezhayev (1804–1838), the poet, came from the Saransk milieu; TsGARM fond 17 holds the 1810 orphan-court ruling placing Alexander and Konstantin Polezhayev under guardianship. A monument stands in Saransk. Saransk remains the origin link.",
+        "aboutDe": "Alexander Iwanowitsch Polezhajew (1804–1838), Dichter, stammt aus dem Saransker Milieu; ZGARM Fond 17 enthält 1810 den Waisengerichts-Beschluss zur Vormundschaft über Alexander und Konstantin Polezhajew. Ein Denkmal steht in Saransk.",
+        "aboutEn": "Alexander Ivanovich Polezhayev (1804–1838), the poet, came from the Saransk milieu; TsGARM fond 17 holds the 1810 orphan-court ruling placing Alexander and Konstantin Polezhayev under guardianship. A monument stands in Saransk.",
         "source": "https://saransk.13rus.ru/sight/1/10/",
         "sourceLabel": "Саранск — памятник Полежаеву"
       }
@@ -10757,7 +10757,7 @@
         "originDe": "Prokopi Petrowitsch Ljapunow (?–1611); dumny dworjanin, Gut Isady.",
         "originEn": "Prokopy Petrovich Lyapunov (?–1611); duma noble, Isady estate.",
         "aboutDe": "Prokopi Petrowitsch Ljapunow (? –1. 8. 1611), aus dem Rjasaner Adelsgeschlecht, wurde dumny dworjanin und führender Politiker der Smuta; die Familie zählt zu den prominentesten Rjasaner Dienstadelsgeschlechtern neben den Ismajlows. Stammsitz war das Dorf Isady an der Oka bei Staraja Rjasan – mit Anlegestelle und späterer Kirche. Rjasan bleibt der regionale Bezug der Dynastie.",
-        "aboutEn": "Prokopy Petrovich Lyapunov (? –1 Aug 1611), of the Ryazan noble house, became a duma noble and a leading politician of the Time of Troubles; the family ranks among Ryazan’s foremost service-noble houses beside the Izmaylovs. The ancestral seat was the village of Isady on the Oka near Staraya Ryazan—with a landing and later church. Ryazan remains the dynasty’s regional link.",
+        "aboutEn": "Prokopy Petrovich Lyapunov (? –1 Aug 1611), of the Ryazan noble house, became a duma noble and a leading politician of the Time of Troubles; the family ranks among Ryazan’s foremost service-noble houses beside the Izmaylovs. The ancestral seat was the village of Isady on the Oka near Staraya Ryazan—with a landing and later church.",
         "source": "https://isadi.ru/lyapunov/",
         "sourceLabel": "Село Исады — Прокопий Ляпунов"
       },
@@ -11284,8 +11284,8 @@
         "name": "Баташёвы · Batashev",
         "originDe": "Tulaer Eisenhütten-Dynastie; Brüder Andrei und Iwan.",
         "originEn": "Tula ironworks dynasty; brothers Andrei and Ivan.",
-        "aboutDe": "Andrei und Iwan Rodionowitsch Bataschow erbten nach 1754 die Tulaer Werke des Vaters Rodion; nach der Schließung der Tulaer Anlagen gründeten sie 1755 das Unscha- und 1759 das Gussewski-Werk an der Oka. 1783 teilten sie den Besitz. Tula bleibt der Ursprung der Dynastie.",
-        "aboutEn": "Andrei and Ivan Rodionovich Batashev inherited their father Rodion’s Tula works after 1754; after those plants closed they founded the Unzha works in 1755 and the Gusevsky works on the Oka in 1759. In 1783 they divided the estate. Tula remains the dynasty’s origin.",
+        "aboutDe": "Andrei und Iwan Rodionowitsch Bataschow erbten nach 1754 die Tulaer Werke des Vaters Rodion; nach der Schließung der Tulaer Anlagen gründeten sie 1755 das Unscha- und 1759 das Gussewski-Werk an der Oka. 1783 teilten sie den Besitz.",
+        "aboutEn": "Andrei and Ivan Rodionovich Batashev inherited their father Rodion’s Tula works after 1754; after those plants closed they founded the Unzha works in 1755 and the Gusevsky works on the Oka in 1759. In 1783 they divided the estate.",
         "source": "https://ru.wikipedia.org/wiki/%D0%91%D1%80%D0%B0%D1%82%D1%8C%D1%8F_%D0%91%D0%B0%D1%82%D0%B0%D1%88%D1%91%D0%B2%D1%8B",
         "sourceLabel": "Wikipedia — Братья Баташёвы"
       },
