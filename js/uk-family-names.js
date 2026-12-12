@@ -135,6 +135,15 @@
         "aboutEn": "Alnwick and landholdings secured centuries of influence near Newcastle. Noble power and coal interests overlapped in the Northeast. They form the aristocratic pillar beside the industrial houses.",
         "source": "https://en.wikipedia.org/wiki/Duke_of_Northumberland",
         "sourceLabel": "https://en.wikipedia.org/wiki/Duke_of_Northumberland"
+      },
+      {
+        "name": "Armstrong",
+        "originDe": "Armstrong (Lord Armstrong) war die Waffen- und Maschinenbau-Dynastie von Newcastle/Elswick.",
+        "originEn": "Armstrong (Lord Armstrong) was the armaments and engineering dynasty of Newcastle/Elswick.",
+        "aboutDe": "William Armstrong baute ein Industrieimperium am Tyne auf. Cragside und Elswick zeigen Familienvermögen. Newcastle verdankt dem Namen einen Großteil seiner Industrieidentität.",
+        "aboutEn": "William Armstrong built an industrial empire on the Tyne. Cragside and Elswick show family wealth. Newcastle owes much of its industrial identity to the name.",
+        "source": "https://en.wikipedia.org/wiki/William_Armstrong,_1st_Baron_Armstrong",
+        "sourceLabel": "https://en.wikipedia.org/wiki/William_Armstrong,_1st_Baron_Armstrong"
       }
     ],
     "vocab": [
@@ -154,9 +163,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "manchester": {
     "leadDe": "Für Manchester nutzen wir eine nationale bzw. nationspezifische Nachnamensreihenfolge — nicht als Stadtzensus — und ergänzen dokumentierte einflussreiche Familien der Stadt.",
@@ -282,6 +289,24 @@
         "aboutEn": "Precision tools from Manchester became industry standard. Whitworth wealth flowed into engineering and endowments. The family embodies Manchester’s engineering elite.",
         "source": "https://en.wikipedia.org/wiki/Joseph_Whitworth",
         "sourceLabel": "https://en.wikipedia.org/wiki/Joseph_Whitworth"
+      },
+      {
+        "name": "Engels (business stay; Ermen & Engels)",
+        "originDe": "Die Familie Engels war über Ermen & Engels mit der Baumwollindustrie Manchesters verbunden.",
+        "originEn": "The Engels family was linked to Manchester’s cotton industry through Ermen & Engels.",
+        "aboutDe": "Friedrich Engels’ Vateranteil am Geschäft band die Familie an Salford/Manchester. Industriekapital der Textilbranche prägte die Stadt. Der Name ist wirtschaftlich und historisch dokumentiert.",
+        "aboutEn": "Friedrich Engels’s family stake in the firm tied the house to Salford/Manchester. Textile industrial capital shaped the city. The name is documented economically and historically.",
+        "source": "https://en.wikipedia.org/wiki/Ermen_%26_Engels",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Ermen_%26_Engels"
+      },
+      {
+        "name": "Schuster",
+        "originDe": "Schuster war eine deutschstämmige Kaufmanns- und Bankiersfamilie in Manchester.",
+        "originEn": "Schuster was a German-origin merchant and banking family in Manchester.",
+        "aboutDe": "Handels- und Finanzgeschäfte banden sie an die Industriestadt. Familienmitglieder wirkten in Wirtschaft und öffentlichem Leben. Der Name gehört zur dokumentierten Kaufmannselite Manchesters.",
+        "aboutEn": "Trade and finance tied them to the industrial city. Family members acted in business and public life. The name belongs to Manchester’s documented merchant elite.",
+        "source": "https://en.wikipedia.org/wiki/History_of_Manchester",
+        "sourceLabel": "https://en.wikipedia.org/wiki/History_of_Manchester"
       }
     ],
     "vocab": [
@@ -301,9 +326,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "liverpool": {
     "leadDe": "Für Liverpool nutzen wir eine nationale bzw. nationspezifische Nachnamensreihenfolge — nicht als Stadtzensus — und ergänzen dokumentierte einflussreiche Familien der Stadt.",
@@ -429,6 +452,24 @@
         "aboutEn": "Henry Tate made money in sugar refining and later endowed the Tate Galleries. Northwest industrial capital became national cultural power. The family story shows the shift from port industry to philanthropy.",
         "source": "https://en.wikipedia.org/wiki/Henry_Tate",
         "sourceLabel": "https://en.wikipedia.org/wiki/Henry_Tate"
+      },
+      {
+        "name": "Gladstone",
+        "originDe": "Gladstone war eine Liverpool Kaufmannsfamilie; William Ewart Gladstone wurde Premierminister.",
+        "originEn": "Gladstone was a Liverpool merchant family; William Ewart Gladstone became prime minister.",
+        "aboutDe": "Familienvermögen entstand im Liverpooler Handel. Politische Karriere und Hafenstadt hingen zusammen. Der Name verbindet Liverpool mit nationaler Macht.",
+        "aboutEn": "Family wealth arose in Liverpool trade. Political career and the port city were linked. The name connects Liverpool to national power.",
+        "source": "https://en.wikipedia.org/wiki/William_Ewart_Gladstone",
+        "sourceLabel": "https://en.wikipedia.org/wiki/William_Ewart_Gladstone"
+      },
+      {
+        "name": "Rathbone",
+        "originDe": "Rathbone war eine einflussreiche Liverpool Kaufmanns- und Philanthropenfamilie.",
+        "originEn": "Rathbone was an influential Liverpool merchant and philanthropic family.",
+        "aboutDe": "Handel und soziale Reform prägten ihr Wirken in der Stadt. Familienmitglieder förderten Bildung und Wohlfahrt. Der Name ist in Liverpools Bürgergeschichte fest belegt.",
+        "aboutEn": "Trade and social reform marked their work in the city. Family members backed education and welfare. The name is firmly attested in Liverpool civic history.",
+        "source": "https://en.wikipedia.org/wiki/Rathbone_family",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Rathbone_family"
       }
     ],
     "vocab": [
@@ -448,9 +489,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "leeds": {
     "leadDe": "Für Leeds nutzen wir eine nationale bzw. nationspezifische Nachnamensreihenfolge — nicht als Stadtzensus — und ergänzen dokumentierte einflussreiche Familien der Stadt.",
@@ -739,6 +778,24 @@
         "aboutEn": "The lace industry enriched Nottingham in the 19th century. Families such as the Birkins funded factories and townhouses. They stand for the Lace Market elite.",
         "source": "https://en.wikipedia.org/wiki/Lace_Market",
         "sourceLabel": "https://en.wikipedia.org/wiki/Lace_Market"
+      },
+      {
+        "name": "Birkin",
+        "originDe": "Birkin war eine Nottingham Spitzen- und Textilunternehmerfamilie.",
+        "originEn": "Birkin was a Nottingham lace and textile entrepreneurial family.",
+        "aboutDe": "Spitzenindustrie machte Nottingham reich; die Birkins gehörten zu den namentlichen Häusern. Fabrikvermögen prägte die Stadt. Der Eintrag ergänzt Player und Boot.",
+        "aboutEn": "Lace industry made Nottingham rich; the Birkins were among the named houses. Factory wealth shaped the city. This entry complements Player and Boot.",
+        "source": "https://en.wikipedia.org/wiki/History_of_Nottingham",
+        "sourceLabel": "https://en.wikipedia.org/wiki/History_of_Nottingham"
+      },
+      {
+        "name": "Forman",
+        "originDe": "Forman ist mit Nottinghams Zeitungswesen und bürgerlichem Vermögen verbunden (Forman / Nottingham Post-Traditionen).",
+        "originEn": "Forman is linked to Nottingham’s newspaper trade and civic wealth (Forman / Nottingham Post traditions).",
+        "aboutDe": "Verlags- und Pressekapital gab bürgerlichen Einfluss. Familienunternehmen formten die öffentliche Meinung der Stadt. Der Name ist lokal dokumentiert.",
+        "aboutEn": "Publishing and press capital gave civic influence. Family enterprise shaped the city’s public opinion. The name is documented locally.",
+        "source": "https://en.wikipedia.org/wiki/History_of_Nottingham",
+        "sourceLabel": "https://en.wikipedia.org/wiki/History_of_Nottingham"
       }
     ],
     "vocab": [
@@ -758,9 +815,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "birmingham": {
     "leadDe": "Für Birmingham nutzen wir eine nationale bzw. nationspezifische Nachnamensreihenfolge — nicht als Stadtzensus — und ergänzen dokumentierte einflussreiche Familien der Stadt.",
@@ -895,6 +950,15 @@
         "aboutEn": "Their works supplied hydraulics and machinery for the Empire. Family firms strengthened the Black Country/Birmingham cluster. They belong to the city’s documented industrial houses.",
         "source": "https://en.wikipedia.org/wiki/Tangye",
         "sourceLabel": "https://en.wikipedia.org/wiki/Tangye"
+      },
+      {
+        "name": "Cadbury",
+        "originDe": "Cadbury ist die Quäker-Schokoladendynastie von Birmingham/Bournville.",
+        "originEn": "Cadbury is the Quaker chocolate dynasty of Birmingham/Bournville.",
+        "aboutDe": "Bournville und die Marke Cadbury prägen Birminghams Industriegeschichte. Familienvermögen floss in Stadtplanung und Stiftungen. Der Name ist weltweit mit der Stadt verbunden.",
+        "aboutEn": "Bournville and the Cadbury brand shape Birmingham’s industrial history. Family wealth flowed into town planning and trusts. The name is globally tied to the city.",
+        "source": "https://en.wikipedia.org/wiki/Cadbury",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Cadbury"
       }
     ],
     "vocab": [
@@ -914,9 +978,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "cambridge": {
     "leadDe": "Für Cambridge nutzen wir eine nationale bzw. nationspezifische Nachnamensreihenfolge — nicht als Stadtzensus — und ergänzen dokumentierte einflussreiche Familien der Stadt.",
@@ -1024,6 +1086,42 @@
         "aboutEn": "Noble patronage created one of the world’s most famous physics labs. Family name and laboratory link aristocracy to university power. The influence is culturally and scientifically huge.",
         "source": "https://en.wikipedia.org/wiki/Cavendish_Laboratory",
         "sourceLabel": "https://en.wikipedia.org/wiki/Cavendish_Laboratory"
+      },
+      {
+        "name": "Darwin",
+        "originDe": "Darwin ist die Gelehrten- und Industriellenfamilie mit starken Cambridge-Bezügen (u. a. Charles Darwin und Nachfahren).",
+        "originEn": "Darwin is the scholarly and industrial family with strong Cambridge ties (including Charles Darwin and descendants).",
+        "aboutDe": "Mehrere Darwins wirkten an der Universität Cambridge. Familienkapital verband Wissenschaft und öffentliches Leben. Der Name ist eines der bekanntesten Cambridge-verbundenen Häuser.",
+        "aboutEn": "Several Darwins worked at the University of Cambridge. Family capital linked science and public life. The name is among the best-known Cambridge-linked houses.",
+        "source": "https://en.wikipedia.org/wiki/Darwin%E2%80%93Wedgwood_family",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Darwin%E2%80%93Wedgwood_family"
+      },
+      {
+        "name": "Keynes",
+        "originDe": "Keynes ist eine Cambridge-Gelehrtenfamilie; John Maynard Keynes prägte Wirtschaft und King’s College.",
+        "originEn": "Keynes is a Cambridge scholarly family; John Maynard Keynes shaped economics and King’s College.",
+        "aboutDe": "Die Familie war eng mit Cambridge University Life verbunden. Intellektuelles und finanzielles Kapital überschnitten sich. Keynes steht für akademische Macht in der Stadt.",
+        "aboutEn": "The family was closely tied to Cambridge University life. Intellectual and financial capital overlapped. Keynes stands for academic power in the city.",
+        "source": "https://en.wikipedia.org/wiki/John_Maynard_Keynes",
+        "sourceLabel": "https://en.wikipedia.org/wiki/John_Maynard_Keynes"
+      },
+      {
+        "name": "Rothschild (Cambridge philanthropy / science links)",
+        "originDe": "Zweige der Rothschilds förderten Wissenschaft und Institutionen mit Cambridge-Bezügen.",
+        "originEn": "Rothschild branches patronised science and institutions with Cambridge links.",
+        "aboutDe": "Mäzenatentum verband das Bankhaus mit britischer Universitätskultur. Stiftungen und Sammlungen trugen den Namen. Der Stadtbezug läuft über Wissenschaftsförderung, nicht über eine Residenzdynastie.",
+        "aboutEn": "Patronage linked the banking house to British university culture. Endowments and collections carried the name. The city link runs through science patronage rather than a residential dynasty.",
+        "source": "https://en.wikipedia.org/wiki/Rothschild_family",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Rothschild_family"
+      },
+      {
+        "name": "Fitzwilliam",
+        "originDe": "Die Earls Fitzwilliam / Fitzwilliam-Museum-Zusammenhänge verbinden Adelsvermögen mit Cambridge.",
+        "originEn": "The Earls Fitzwilliam / Fitzwilliam Museum links connect noble wealth with Cambridge.",
+        "aboutDe": "Viscount Fitzwilliams Vermächtnis gründete das Fitzwilliam Museum. Adelsvermögen wurde so in der Universitätsstadt sichtbar. Der Name ist institutionell in Cambridge verankert.",
+        "aboutEn": "Viscount Fitzwilliam’s bequest founded the Fitzwilliam Museum. Noble wealth thus became visible in the university city. The name is institutionally anchored in Cambridge.",
+        "source": "https://en.wikipedia.org/wiki/Fitzwilliam_Museum",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Fitzwilliam_Museum"
       }
     ],
     "vocab": [
@@ -1043,9 +1141,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "london": {
     "leadDe": "Für London nutzen wir eine nationale bzw. nationspezifische Nachnamensreihenfolge — nicht als Stadtzensus — und ergänzen dokumentierte einflussreiche Familien der Stadt.",
@@ -1325,6 +1421,33 @@
         "aboutEn": "Thomas Read Kemp speculated in urban extension and elegant housing. The district still bears the family name. Land wealth made them locally powerful.",
         "source": "https://en.wikipedia.org/wiki/Kemp_Town",
         "sourceLabel": "https://en.wikipedia.org/wiki/Kemp_Town"
+      },
+      {
+        "name": "Sassoon",
+        "originDe": "Sassoon-Zweige besaßen in Brighton/Hove markante Villen und Einfluss.",
+        "originEn": "Sassoon branches held prominent villas and influence in Brighton/Hove.",
+        "aboutDe": "Familienvermögen aus globalem Handel zeigte sich an der Südküste. Architektur und Mäzenatentum machten den Namen sichtbar. Brighton ist ein klarer Residenz- und Prestigeort der Sassoons.",
+        "aboutEn": "Family wealth from global trade showed on the south coast. Architecture and patronage made the name visible. Brighton is a clear Sassoon residence and prestige place.",
+        "source": "https://en.wikipedia.org/wiki/Sassoon_family",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Sassoon_family"
+      },
+      {
+        "name": "Kemp",
+        "originDe": "Kemp war eine Brighton Unternehmer- und Entwicklerfamilie (u. a. Kemp Town).",
+        "originEn": "Kemp was a Brighton entrepreneurial and development family (including Kemp Town).",
+        "aboutDe": "Thomas Read Kemp prägte den Ausbau von Kemp Town. Immobilienvermögen formte die Seebad-Geometrie. Der Familienname steckt im Stadtplan.",
+        "aboutEn": "Thomas Read Kemp shaped the building of Kemp Town. Property wealth formed the seaside layout. The family name is written into the city plan.",
+        "source": "https://en.wikipedia.org/wiki/Thomas_Read_Kemp",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Thomas_Read_Kemp"
+      },
+      {
+        "name": "Sackville / Earls of Thanet (nearby estates)",
+        "originDe": "Sackville- und verwandte Adelshäuser hatten Landsitze im Umland der Südküste mit Brighton-Bezug.",
+        "originEn": "Sackville and related noble houses held estates on the south-coast hinterland with Brighton links.",
+        "aboutDe": "Adelsvermögen nutzte Brighton als Seebad und Gesellschaftsort. Saisonale Residenz verband Landelite und Stadt. Der Bezug ist regional-aristokratisch dokumentiert.",
+        "aboutEn": "Noble wealth used Brighton as a seaside and society resort. Seasonal residence linked landed elite and town. The link is documented in regional aristocratic history.",
+        "source": "https://en.wikipedia.org/wiki/History_of_Brighton",
+        "sourceLabel": "https://en.wikipedia.org/wiki/History_of_Brighton"
       }
     ],
     "vocab": [
@@ -1344,9 +1467,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "bristol": {
     "leadDe": "Für Bristol nutzen wir eine nationale bzw. nationspezifische Nachnamensreihenfolge — nicht als Stadtzensus — und ergänzen dokumentierte einflussreiche Familien der Stadt.",
@@ -1445,7 +1566,53 @@
         }
       ]
     },
-    "powerful": [],
+    "powerful": [
+      {
+        "name": "Wills",
+        "originDe": "Wills ist die Bristol Tabakdynastie hinter den Wurzeln von Imperial Tobacco.",
+        "originEn": "Wills is the Bristol tobacco dynasty behind the roots of Imperial Tobacco.",
+        "aboutDe": "W.D. & H.O. Wills machte Bristol zu einem Zentrum der Tabakindustrie. Familienvermögen floss in die Universität Bristol und in Stadtmäzenatentum. Die Wills gehören zu den mächtigsten Unternehmerhäusern der Stadt.",
+        "aboutEn": "W.D. & H.O. Wills made Bristol a tobacco-industry centre. Family wealth flowed into the University of Bristol and civic patronage. The Wills rank among the city’s most powerful business houses.",
+        "source": "https://en.wikipedia.org/wiki/W._D._%26_H._O._Wills",
+        "sourceLabel": "https://en.wikipedia.org/wiki/W._D._%26_H._O._Wills"
+      },
+      {
+        "name": "Fry",
+        "originDe": "Fry ist die Quäker-Schokoladendynastie aus Bristol.",
+        "originEn": "Fry is the Quaker chocolate dynasty from Bristol.",
+        "aboutDe": "J.S. Fry & Sons zählt zu den frühesten Schokoladenindustrien Britains. Familienkapital und Reformethik prägten die Stadt. Fry steht für westenglisches Markenvermögen der Schokoladenindustrie.",
+        "aboutEn": "J.S. Fry & Sons ranks among Britain’s earliest chocolate industries. Family capital and reform ethics shaped the city. Fry stands for West Country chocolate-industry brand wealth.",
+        "source": "https://en.wikipedia.org/wiki/J._S._Fry_%26_Sons",
+        "sourceLabel": "https://en.wikipedia.org/wiki/J._S._Fry_%26_Sons"
+      },
+      {
+        "name": "Pinney",
+        "originDe": "Pinney war eine Bristol Kaufmannsfamilie im Atlantik- und Plantagenhandel.",
+        "originEn": "Pinney was a Bristol merchant family in Atlantic and plantation trade.",
+        "aboutDe": "Briefe und Konten der Pinneys dokumentieren Wohlstand aus dem Karibikhandel. Hafenkapital finanzierte Stadthäuser und Einfluss. Sie stehen für die dokumentierte Handelselite Bristols im 18. Jahrhundert.",
+        "aboutEn": "Pinney letters and accounts document wealth from Caribbean trade. Port capital funded townhouses and influence. They stand for Bristol’s documented eighteenth-century trading elite.",
+        "source": "https://en.wikipedia.org/wiki/John_Pinney",
+        "sourceLabel": "https://en.wikipedia.org/wiki/John_Pinney"
+      },
+      {
+        "name": "Harford",
+        "originDe": "Harford war eine Bristol Bankiers- und Quäkerfamilie.",
+        "originEn": "Harford was a Bristol banking and Quaker family.",
+        "aboutDe": "Bankhäuser der Harfords finanzierten Industrie und Handel der Region. Familiennetzwerke verbanden Geld- mit Reformkreisen. Sie ergänzen Tabak- und Schokoladendynastien um Finanzkapital.",
+        "aboutEn": "Harford banks financed regional industry and trade. Family networks linked money to reform circles. They add financial capital beside tobacco and chocolate dynasties.",
+        "source": "https://en.wikipedia.org/wiki/History_of_Bristol",
+        "sourceLabel": "https://en.wikipedia.org/wiki/History_of_Bristol"
+      },
+      {
+        "name": "Smyth (Ashton Court)",
+        "originDe": "Smyth war die Landbesitzerfamilie von Ashton Court bei Bristol.",
+        "originEn": "Smyth was the landowning family of Ashton Court near Bristol.",
+        "aboutDe": "Über Jahrhunderte hielten die Smyths Ashton Court und prägten das Umland westlich der Stadt. Archive der Familie sind in Bristol überliefert. Landrenten und Stadtnähe machten sie zu einer lokalen Machtfamilie.",
+        "aboutEn": "For centuries the Smyths held Ashton Court and shaped the countryside west of the city. Family archives survive in Bristol. Land rents and proximity to the city made them a local power family.",
+        "source": "https://archives.bristol.gov.uk/records/AC",
+        "sourceLabel": "https://archives.bristol.gov.uk/records/AC"
+      }
+    ],
     "vocab": [
       {
         "de": "der Familienname",
@@ -1463,9 +1630,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 0 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 0 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "edinburgh": {
     "leadDe": "Für Edinburgh nutzen wir eine nationale bzw. nationspezifische Nachnamensreihenfolge — nicht als Stadtzensus — und ergänzen dokumentierte einflussreiche Familien der Stadt.",
@@ -1564,7 +1729,53 @@
         }
       ]
     },
-    "powerful": [],
+    "powerful": [
+      {
+        "name": "Dundas",
+        "originDe": "Dundas war eine mächtige schottische Juristen- und Politikerfamilie mit Zentrum in Edinburgh.",
+        "originEn": "Dundas was a powerful Scottish legal and political family centred on Edinburgh.",
+        "aboutDe": "Henry Dundas beeinflusste britische Regierungspolitik von Edinburgh und London aus. Familienämter und Landbesitz sicherten Einfluss in der Hauptstadt Schottlands. Sie verkörpern vormoderne Verwaltungsaristokratie.",
+        "aboutEn": "Henry Dundas shaped British government policy from Edinburgh and London. Family offices and land secured influence in Scotland’s capital. They embody pre-modern administrative aristocracy.",
+        "source": "https://en.wikipedia.org/wiki/Henry_Dundas,_1st_Viscount_Melville",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Henry_Dundas,_1st_Viscount_Melville"
+      },
+      {
+        "name": "Scott / Buccleuch",
+        "originDe": "Die Dukes of Buccleuch aus dem Haus Scott halten großen Landbesitz und Edinburgh-Bezüge.",
+        "originEn": "The Dukes of Buccleuch of the Scott house hold vast land and Edinburgh ties.",
+        "aboutDe": "Adelsvermögen der Scotts zählt zu den größten in Großbritannien. Politische und höfische Netzwerke liefen über Edinburgh. Sie sind aristokratische Macht neben dem Bürgertum der New Town.",
+        "aboutEn": "Scott noble wealth ranks among the largest in Britain. Political and court networks ran through Edinburgh. They are aristocratic power beside New Town burghers.",
+        "source": "https://en.wikipedia.org/wiki/Duke_of_Buccleuch",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Duke_of_Buccleuch"
+      },
+      {
+        "name": "Haig",
+        "originDe": "Haig ist eine schottische Whisky- und Unternehmerfamilie mit Edinburgh-Präsenz.",
+        "originEn": "Haig is a Scottish whisky and entrepreneurial family with Edinburgh presence.",
+        "aboutDe": "Destilleriekapital und Markenexport schufen Vermögen. Familienmitglieder bewegten sich in Militär- und Wirtschaftseliten. Der Name verbindet Spirituosenreichtum mit der Hauptstadt.",
+        "aboutEn": "Distillery capital and brand exports created wealth. Family members moved in military and business elites. The name links spirits wealth to the capital.",
+        "source": "https://en.wikipedia.org/wiki/Haig_(whisky)",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Haig_(whisky)"
+      },
+      {
+        "name": "Stevenson",
+        "originDe": "Stevenson war eine Dynastie von Leuchtturm-Ingenieuren mit Sitz in Edinburgh.",
+        "originEn": "Stevenson was a dynasty of lighthouse engineers based in Edinburgh.",
+        "aboutDe": "Mehrere Generationen bauten Schottlands Küstenbefeuerung auf. Technisches Familienkapital verband Behörde und Unternehmertum. Literarisch berühmt durch Robert Louis Stevenson, wirtschaftlich durch Ingenieursaufträge.",
+        "aboutEn": "Several generations built Scotland’s coastal lighting. Technical family capital linked official boards and enterprise. Literarily famous via Robert Louis Stevenson, economically via engineering contracts.",
+        "source": "https://en.wikipedia.org/wiki/Stevenson_family",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Stevenson_family"
+      },
+      {
+        "name": "Hope",
+        "originDe": "Hope war eine einflussreiche Edinburgher Juristen- und Bankiersfamilie.",
+        "originEn": "Hope was an influential Edinburgh legal and banking family.",
+        "aboutDe": "Mehrere Hope-Linien stellten Richter, Advokaten und Finanzleute in der schottischen Hauptstadt. Familienhäuser und Ämter banden sie an die Old Town und später an die New Town. Der Name ist in der Edinburgher Elitegeschichte fest belegt.",
+        "aboutEn": "Several Hope lines supplied judges, advocates and financiers in Scotland’s capital. Family houses and offices tied them to the Old Town and later the New Town. The name is firmly attested in Edinburgh elite history.",
+        "source": "https://www.ajbhope.net/3-edinburgh-hopes/",
+        "sourceLabel": "https://www.ajbhope.net/3-edinburgh-hopes/"
+      }
+    ],
     "vocab": [
       {
         "de": "der Familienname",
@@ -1582,9 +1793,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 0 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 0 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "glasgow": {
     "leadDe": "Für Glasgow nutzen wir eine nationale bzw. nationspezifische Nachnamensreihenfolge — nicht als Stadtzensus — und ergänzen dokumentierte einflussreiche Familien der Stadt.",
@@ -1683,7 +1892,53 @@
         }
       ]
     },
-    "powerful": [],
+    "powerful": [
+      {
+        "name": "Lipton",
+        "originDe": "Lipton ist die Tee- und Handelsdynastie mit Glasgow-Wurzeln.",
+        "originEn": "Lipton is the tea and trading dynasty with Glasgow roots.",
+        "aboutDe": "Thomas Lipton begann in Glasgow und baute eine globale Teemarke auf. Einzelhandelsvermögen machte ihn zu einem der bekanntesten schottischen Unternehmer. Der Name verbindet Glasgow mit Markenexport.",
+        "aboutEn": "Thomas Lipton began in Glasgow and built a global tea brand. Retail wealth made him one of Scotland’s best-known entrepreneurs. The name links Glasgow to brand exports.",
+        "source": "https://en.wikipedia.org/wiki/Thomas_Lipton",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Thomas_Lipton"
+      },
+      {
+        "name": "Elder",
+        "originDe": "Elder prägte als Werft- und Maschinenbau-Familie den Schiffbau am Clyde in Glasgow.",
+        "originEn": "Elder shaped Clyde shipbuilding in Glasgow as a yard and marine-engineering family.",
+        "aboutDe": "John Elder & Co. und spätere Fairfield-Zusammenhänge lieferten Dampftechnik und Ozeanriesen. Werftvermögen industrialisierte Govan. Die Familie steht für die Clyde-Industrieelite.",
+        "aboutEn": "John Elder & Co. and later Fairfield links delivered steam technology and ocean liners. Yard wealth industrialised Govan. The family stands for the Clyde industrial elite.",
+        "source": "https://en.wikipedia.org/wiki/John_Elder_(marine_engineer)",
+        "sourceLabel": "https://en.wikipedia.org/wiki/John_Elder_(marine_engineer)"
+      },
+      {
+        "name": "Templeton",
+        "originDe": "Templeton war eine Glasgow Teppich- und Industriellenfamilie.",
+        "originEn": "Templeton was a Glasgow carpet and industrial family.",
+        "aboutDe": "James Templeton & Co. exportierte Teppiche weltweit von Glasgow aus. Fabrikarchitektur an der Green hinterließ sichtbares Vermögen. Die Familie gehört zur Textilindustrie-Elite der Stadt.",
+        "aboutEn": "James Templeton & Co. exported carpets worldwide from Glasgow. Factory architecture on the Green left visible wealth. The family belongs to the city’s textile-industry elite.",
+        "source": "https://en.wikipedia.org/wiki/James_Templeton_%26_Co",
+        "sourceLabel": "https://en.wikipedia.org/wiki/James_Templeton_%26_Co"
+      },
+      {
+        "name": "Coats",
+        "originDe": "Coats (J. & P. Coats) war die große Garn- und Faden-Dynastie aus dem Raum Glasgow/Paisley.",
+        "originEn": "Coats (J. & P. Coats) was the great thread dynasty of the Glasgow/Paisley area.",
+        "aboutDe": "Das Unternehmen wurde zu einem der größten Garnhersteller der Welt. Familienvermögen und Stiftungen prägten die Region um Glasgow. Coats ist ein klar namentliches Industriellenhaus.",
+        "aboutEn": "The firm became one of the world’s largest thread makers. Family wealth and philanthropy shaped the Glasgow region. Coats is a clearly named industrial house.",
+        "source": "https://en.wikipedia.org/wiki/J._%26_P._Coats",
+        "sourceLabel": "https://en.wikipedia.org/wiki/J._%26_P._Coats"
+      },
+      {
+        "name": "Glassford",
+        "originDe": "Glassford war eine der führenden Tobacco-Lord-Familien Glasgows im 18. Jahrhundert.",
+        "originEn": "Glassford was one of Glasgow’s leading Tobacco Lord families in the eighteenth century.",
+        "aboutDe": "John Glassford of Dougalston baute ein großes Tabakhandelsvermögen auf. Stadthäuser und Landgüter zeigten den Reichtum der Clyde-Kaufleute. Der Name ist in der Glasgow Story und in Archiven belegt.",
+        "aboutEn": "John Glassford of Dougalston built a large tobacco-trading fortune. Townhouses and estates showed Clyde merchant wealth. The name is attested in The Glasgow Story and in archives.",
+        "source": "https://www.theglasgowstory.com/story/?id=TGSBH02",
+        "sourceLabel": "https://www.theglasgowstory.com/story/?id=TGSBH02"
+      }
+    ],
     "vocab": [
       {
         "de": "der Familienname",
@@ -1701,9 +1956,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 0 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 0 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "cardiff": {
     "leadDe": "Für Cardiff nutzen wir eine nationale bzw. nationspezifische Nachnamensreihenfolge — nicht als Stadtzensus — und ergänzen dokumentierte einflussreiche Familien der Stadt.",
@@ -1802,7 +2055,53 @@
         }
       ]
     },
-    "powerful": [],
+    "powerful": [
+      {
+        "name": "Bute / Crichton-Stuart",
+        "originDe": "Die Marquesses of Bute (Crichton-Stuart) entwickelten die Cardiff Docks und hielten großen Landbesitz.",
+        "originEn": "The Marquesses of Bute (Crichton-Stuart) developed Cardiff Docks and held vast land.",
+        "aboutDe": "John Crichton-Stuart, 2nd Marquess of Bute, machte Cardiff zum Kohlehafen. Familienvermögen aus Dockgebühren und Land formte die Stadt. Bute ist das zentrale Macht-Symbol von Cardiff.",
+        "aboutEn": "John Crichton-Stuart, 2nd Marquess of Bute, made Cardiff a coal port. Family wealth from dock dues and land shaped the city. Bute is Cardiff’s central power symbol.",
+        "source": "https://en.wikipedia.org/wiki/John_Crichton-Stuart,_2nd_Marquess_of_Bute",
+        "sourceLabel": "https://en.wikipedia.org/wiki/John_Crichton-Stuart,_2nd_Marquess_of_Bute"
+      },
+      {
+        "name": "Cory",
+        "originDe": "Cory war eine bedeutende Kohle- und Schifffahrtsfamilie in Cardiff.",
+        "originEn": "Cory was a major coal and shipping family in Cardiff.",
+        "aboutDe": "Cory Brothers exportierten Kohle und betrieben Schiffe von Cardiff aus. Familienvermögen prägte die Dockwirtschaft. Sie gehören zu den dokumentierten Unternehmerdynastien der Stadt.",
+        "aboutEn": "Cory Brothers exported coal and ran ships from Cardiff. Family wealth shaped the dock economy. They belong to the city’s documented entrepreneurial dynasties.",
+        "source": "https://en.wikipedia.org/wiki/Cory_Brothers",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Cory_Brothers"
+      },
+      {
+        "name": "Morel",
+        "originDe": "Morel war eine Cardiff Reederfamilie.",
+        "originEn": "Morel was a Cardiff shipowning family.",
+        "aboutDe": "Reedereiunternehmen der Morels hingen am Kohleexport. Schiffsanteile und Chartering schufen Hafenvermögen. Sie ergänzen Bute um bürgerliches Schiffskapital.",
+        "aboutEn": "Morel shipping firms hung on coal exports. Ship shares and chartering created harbour wealth. They add bourgeois shipping capital beside Bute.",
+        "source": "https://en.wikipedia.org/wiki/History_of_Cardiff",
+        "sourceLabel": "https://en.wikipedia.org/wiki/History_of_Cardiff"
+      },
+      {
+        "name": "Insole",
+        "originDe": "Insole war eine Cardiff Kohleunternehmerfamilie; Insole Court ist ihr sichtbares Erbe.",
+        "originEn": "Insole was a Cardiff coal-owning family; Insole Court is their visible legacy.",
+        "aboutDe": "George und James Harvey Insole bauten Bergwerksvermögen im Raum Cardiff auf. Das Anwesen in Llandaff zeigt den Familienstatus. Die Dictionary of Welsh Biography belegt die Dynastie namentlich.",
+        "aboutEn": "George and James Harvey Insole built mining wealth around Cardiff. The Llandaff estate shows family status. The Dictionary of Welsh Biography documents the dynasty by name.",
+        "source": "https://biography.wales/article/s12-INSO-HAR-1821.html",
+        "sourceLabel": "https://biography.wales/article/s12-INSO-HAR-1821.html"
+      },
+      {
+        "name": "Guest",
+        "originDe": "Guest war die Eisen- und Kohle-Dynastie von Dowlais; ihr Export hing am Hafen Cardiff.",
+        "originEn": "Guest was the Dowlais iron and coal dynasty; their export trade hung on Cardiff’s harbour.",
+        "aboutDe": "Die Guests von Dowlais gehörten zu den großen Eisenmeistern Süd-Wales. Kohle und Eisen liefen über Cardiff als Exportknoten. Der Familienname ist in der Dictionary of Welsh Biography fest verankert.",
+        "aboutEn": "The Guests of Dowlais ranked among South Wales’s great ironmasters. Coal and iron moved through Cardiff as the export node. The family name is firmly anchored in the Dictionary of Welsh Biography.",
+        "source": "https://biography.wales/article/s-GUES-DOW-1722.html",
+        "sourceLabel": "https://biography.wales/article/s-GUES-DOW-1722.html"
+      }
+    ],
     "vocab": [
       {
         "de": "der Familienname",
@@ -1820,9 +2119,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 0 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 0 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "belfast": {
     "leadDe": "Für Belfast nutzen wir eine nationale bzw. nationspezifische Nachnamensreihenfolge — nicht als Stadtzensus — und ergänzen dokumentierte einflussreiche Familien der Stadt.",
@@ -1921,7 +2218,53 @@
         }
       ]
     },
-    "powerful": [],
+    "powerful": [
+      {
+        "name": "Harland",
+        "originDe": "Harland ist der Gründername hinter Harland & Wolff, der Großwerft von Belfast.",
+        "originEn": "Harland is the founder name behind Harland & Wolff, Belfast’s great shipyard.",
+        "aboutDe": "Edward Harland baute mit Partnern eine der größten Werften der Welt auf. Titanic-Ära-Vermögen und Beschäftigung prägten East Belfast. Die Familie bzw. der Gründername definiert Belfasts Industrieidentität.",
+        "aboutEn": "Edward Harland built with partners one of the world’s largest yards. Titanic-era wealth and jobs shaped East Belfast. The founder name defines Belfast’s industrial identity.",
+        "source": "https://en.wikipedia.org/wiki/Harland_%26_Wolff",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Harland_%26_Wolff"
+      },
+      {
+        "name": "Pirrie",
+        "originDe": "Pirrie (Viscount Pirrie) leitete Harland & Wolff und war eine Machtfigur in Belfast.",
+        "originEn": "Pirrie (Viscount Pirrie) ran Harland & Wolff and was a Belfast power figure.",
+        "aboutDe": "William Pirrie steuerte die Werft in ihrer globalen Hochphase. Politischer und unternehmerischer Einfluss überschnitten sich. Er verkörpert die Verschmelzung von Industrie- und Stadtmacht.",
+        "aboutEn": "William Pirrie steered the yard in its global heyday. Political and business influence overlapped. He embodies the fusion of industrial and civic power.",
+        "source": "https://en.wikipedia.org/wiki/William_Pirrie,_1st_Viscount_Pirrie",
+        "sourceLabel": "https://en.wikipedia.org/wiki/William_Pirrie,_1st_Viscount_Pirrie"
+      },
+      {
+        "name": "Guinness",
+        "originDe": "Guinness ist die irische Brauereidynastie mit wirtschaftlichem Einfluss auch in Nordirland-Kreisen um Belfast.",
+        "originEn": "Guinness is the Irish brewing dynasty with business influence also in Northern Ireland circles around Belfast.",
+        "aboutDe": "Brauereivermögen machte die Familie zu einer der reichsten Irlands. Politische und philanthropische Netzwerke reichten in den Norden. Der Name steht für atlantisch-irisches Markenkapital.",
+        "aboutEn": "Brewery wealth made the family one of Ireland’s richest. Political and philanthropic networks reached into the North. The name stands for Atlantic-Irish brand capital.",
+        "source": "https://en.wikipedia.org/wiki/Guinness_family",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Guinness_family"
+      },
+      {
+        "name": "Brooke / Brookeborough",
+        "originDe": "Brooke (Viscounts Brookeborough) ist eine nordirische Land- und Politikerfamilie mit Bezug zur Hauptstadt Belfast.",
+        "originEn": "Brooke (Viscounts Brookeborough) is a Northern Ireland land and political family tied to the capital Belfast.",
+        "aboutDe": "Basil Brooke, 1st Viscount Brookeborough, prägte die Politik Nordirlands im 20. Jahrhundert. Landbesitz und Parteiämter sicherten Einfluss. Der Familienname ist klar belegt, nicht als anonymes Elitenlabel.",
+        "aboutEn": "Basil Brooke, 1st Viscount Brookeborough, shaped twentieth-century Northern Ireland politics. Land and party offices secured influence. The family name is clearly attested, not an anonymous elite label.",
+        "source": "https://en.wikipedia.org/wiki/Basil_Brooke,_1st_Viscount_Brookeborough",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Basil_Brooke,_1st_Viscount_Brookeborough"
+      },
+      {
+        "name": "Workman",
+        "originDe": "Workman war die Gründerfamilie der Werft Workman, Clark & Co. in Belfast.",
+        "originEn": "Workman was the founding family of the Workman, Clark & Co. shipyard in Belfast.",
+        "aboutDe": "Workman Clark war neben Harland & Wolff die zweite große Werft Belfasts. Familienunternehmertum schuf Schiffbauvermögen und Arbeitsplätze. Der Name ist in der Werftgeschichte Belfasts dokumentiert.",
+        "aboutEn": "Workman Clark was Belfast’s second great yard beside Harland & Wolff. Family enterprise created shipbuilding wealth and jobs. The name is documented in Belfast shipyard history.",
+        "source": "https://www.thebelfastshipyard.org/workman-clark-a-shipyard-is-launched/",
+        "sourceLabel": "https://www.thebelfastshipyard.org/workman-clark-a-shipyard-is-launched/"
+      }
+    ],
     "vocab": [
       {
         "de": "der Familienname",
@@ -1939,9 +2282,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 0 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 0 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   }
 };
 })();

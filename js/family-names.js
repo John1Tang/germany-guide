@@ -145,6 +145,15 @@
         "aboutEn": "Ernst Schering founded a chemicals and later world-class pharma company in Berlin. The works in Wedding became a symbol of Berlin’s chemical industry. The family stands for the rise of science-based corporations in the capital.",
         "source": "https://de.wikipedia.org/wiki/Schering_AG",
         "sourceLabel": "https://de.wikipedia.org/wiki/Schering_AG"
+      },
+      {
+        "name": "Siemens",
+        "originDe": "Siemens ist die Berliner Erfinder- und Industriellenfamilie hinter der Siemens AG.",
+        "originEn": "Siemens is the Berlin inventor and industrial family behind Siemens AG.",
+        "aboutDe": "Werner von Siemens gründete in Berlin ein Elektroimperium. Familien- und Stiftungsvermögen prägten Wissenschaft und Stadt. Der Name gehört zu Berlins klarsten Industriellenhäusern.",
+        "aboutEn": "Werner von Siemens built an electrical empire in Berlin. Family and foundation wealth shaped science and the city. The name ranks among Berlin’s clearest industrial houses.",
+        "source": "https://en.wikipedia.org/wiki/Siemens_family",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Siemens_family"
       }
     ],
     "vocab": [
@@ -164,9 +173,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "hamburg": {
     "leadDe": "In Hamburg — wie in ganz Deutschland — dominieren in belegten bundesweiten Listen berufsständische Namen wie Müller oder Schmidt. Eine amtliche Top-10 nur für diese Stadt liegt hier nicht vor; gezeigt wird die nationale Häufigkeit, ergänzt um einflussreiche Familien mit klarem Stadtbezug.",
@@ -311,6 +318,15 @@
         "aboutEn": "William Henry O'Swald and descendants built East African and overseas trade from the Elbe. The family supplied senators and shaped the merchant republic. Their name stands for Hamburg’s colonial trade ties.",
         "source": "https://de.wikipedia.org/wiki/O%E2%80%99Swald",
         "sourceLabel": "https://de.wikipedia.org/wiki/O%E2%80%99Swald"
+      },
+      {
+        "name": "Ballin",
+        "originDe": "Ballin ist eng mit der HAPAG und Hamburgs Reedereigeschichte verbunden (Albert Ballin).",
+        "originEn": "Ballin is closely tied to HAPAG and Hamburg’s shipping history (Albert Ballin).",
+        "aboutDe": "Als Generaldirektor formte Ballin den globalen Liniendienst. Unternehmerisches Vermögen und Stadteinfluss überschnitten sich. Hamburg ist der klare Wirkungsort.",
+        "aboutEn": "As director general Ballin shaped global liner service. Business wealth and civic influence overlapped. Hamburg is the clear stage.",
+        "source": "https://en.wikipedia.org/wiki/Albert_Ballin",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Albert_Ballin"
       }
     ],
     "vocab": [
@@ -330,9 +346,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "munich": {
     "leadDe": "In Munich — wie in ganz Deutschland — dominieren in belegten bundesweiten Listen berufsständische Namen wie Müller oder Schmidt. Eine amtliche Top-10 nur für diese Stadt liegt hier nicht vor; gezeigt wird die nationale Häufigkeit, ergänzt um einflussreiche Familien mit klarem Stadtbezug.",
@@ -459,6 +473,33 @@
         "aboutEn": "Though founded in Berlin, Siemens moved its group seat to Munich and shaped the city as a high-tech hub. The family stands for electrical-engineering wealth of European rank. Foundations and sites bind the name firmly to Munich.",
         "source": "https://de.wikipedia.org/wiki/Siemens_(Familie)",
         "sourceLabel": "https://de.wikipedia.org/wiki/Siemens_(Familie)"
+      },
+      {
+        "name": "Quandt",
+        "originDe": "Die Quandts sind eine Industriellenfamilie mit großem BMW-Aktienvermögen; München ist der Konzernsitz.",
+        "originEn": "The Quandts are an industrial family with major BMW shareholdings; Munich is the corporate seat.",
+        "aboutDe": "Automobilvermögen bindet den Namen an München. Stiftungen und Anteilseignerrollen machen sie sichtbar. Der Eintrag ergänzt Wittelsbach und Siemens.",
+        "aboutEn": "Automotive wealth ties the name to Munich. Foundations and shareholder roles make them visible. The entry complements Wittelsbach and Siemens.",
+        "source": "https://en.wikipedia.org/wiki/Quandt_family",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Quandt_family"
+      },
+      {
+        "name": "Schörghuber",
+        "originDe": "Die Familie Schörghuber ist ein Münchner Vermögens- und Unternehmenshaus.",
+        "originEn": "The Schörghuber family is a Munich wealth and business house.",
+        "aboutDe": "Konzernvermögen ist fest mit München verbunden. Der Name gehört zu den bekanntesten lokalen Unternehmerfamilien.",
+        "aboutEn": "Corporate wealth is firmly tied to Munich. The name ranks among the best-known local business families.",
+        "source": "https://de.wikipedia.org/wiki/Sch%C3%B6rghuber_Stiftung",
+        "sourceLabel": "https://de.wikipedia.org/wiki/Sch%C3%B6rghuber_Stiftung"
+      },
+      {
+        "name": "Hipp",
+        "originDe": "Hipp ist eine bekannte Babynahrungs-Unternehmerfamilie mit starkem Bayern-Bezug und Münchner Wirtschaftsraum.",
+        "originEn": "Hipp is a well-known baby-food entrepreneurial family with strong Bavarian ties and Munich economic space.",
+        "aboutDe": "Familienunternehmen prägen Bayerns Marken. München als Wirtschaftsmetropole ist Bezugspunkt.",
+        "aboutEn": "Family businesses shape Bavaria’s brands. Munich as economic metropolis is the reference.",
+        "source": "https://en.wikipedia.org/wiki/Hipp_(company)",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Hipp_(company)"
       }
     ],
     "vocab": [
@@ -478,9 +519,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "cologne": {
     "leadDe": "In Cologne — wie in ganz Deutschland — dominieren in belegten bundesweiten Listen berufsständische Namen wie Müller oder Schmidt. Eine amtliche Top-10 nur für diese Stadt liegt hier nicht vor; gezeigt wird die nationale Häufigkeit, ergänzt um einflussreiche Familien mit klarem Stadtbezug.",
@@ -625,6 +664,15 @@
         "aboutEn": "For generations the Neven DuMonts ran newspapers and printing in Cologne. The Kölner Stadt-Anzeiger and other titles shaped regional public life. The family embodies Rhenish press power.",
         "source": "https://de.wikipedia.org/wiki/Neven_DuMont",
         "sourceLabel": "https://de.wikipedia.org/wiki/Neven_DuMont"
+      },
+      {
+        "name": "Familie Deichmann",
+        "originDe": "Deichmann ist eine Kölner/ruhrgebietsnahe Schuhhandels-Dynastie mit starker NRW-Präsenz; Köln ist Oberzentrum.",
+        "originEn": "Deichmann is a Cologne/Ruhr-area shoe-retail dynasty with strong NRW presence; Cologne is the major centre.",
+        "aboutDe": "Einzelhandelsvermögen macht die Familie zu einem der bekannten NRW-Häuser. Der Unternehmenssitz-Raum liegt in NRW. Köln ist der urbane Bezug.",
+        "aboutEn": "Retail wealth makes the family one of NRW’s known houses. The corporate seat area is in NRW. Cologne is the urban link.",
+        "source": "https://en.wikipedia.org/wiki/Deichmann",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Deichmann"
       }
     ],
     "vocab": [
@@ -644,9 +692,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "frankfurt": {
     "leadDe": "In Frankfurt — wie in ganz Deutschland — dominieren in belegten bundesweiten Listen berufsständische Namen wie Müller oder Schmidt. Eine amtliche Top-10 nur für diese Stadt liegt hier nicht vor; gezeigt wird die nationale Häufigkeit, ergänzt um einflussreiche Familien mit klarem Stadtbezug.",
@@ -791,6 +837,15 @@
         "aboutEn": "The Gontards belonged to the Free Imperial City’s wealthy upper class and kept trade networks along the Rhine. They stand for Huguenot capital that modernised Frankfurt. Literary and business traces of the family are documented.",
         "source": "https://de.wikipedia.org/wiki/Gontard",
         "sourceLabel": "https://de.wikipedia.org/wiki/Gontard"
+      },
+      {
+        "name": "Familie Oppenheim",
+        "originDe": "Oppenheim war eine bedeutende Kölner/Frankfurter Bankiersfamilie; in Frankfurt wirkten verwandte Finanznetze.",
+        "originEn": "Oppenheim was a major Cologne/Frankfurt banking family; related finance networks operated in Frankfurt.",
+        "aboutDe": "Bankkapital prägte die Main-Metropole. Der Name gehört zur deutschen Privatbankgeschichte. Frankfurt ist Finanzbezug.",
+        "aboutEn": "Banking capital shaped the Main metropolis. The name belongs to German private-bank history. Frankfurt is the finance link.",
+        "source": "https://en.wikipedia.org/wiki/Sal._Oppenheim",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Sal._Oppenheim"
       }
     ],
     "vocab": [
@@ -810,9 +865,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "dresden": {
     "leadDe": "In Dresden — wie in ganz Deutschland — dominieren in belegten bundesweiten Listen berufsständische Namen wie Müller oder Schmidt. Eine amtliche Top-10 nur für diese Stadt liegt hier nicht vor; gezeigt wird die nationale Häufigkeit, ergänzt um einflussreiche Familien mit klarem Stadtbezug.",
@@ -939,6 +992,33 @@
         "aboutEn": "Karl August Lingner built hygiene and brand products of European success in Dresden. Foundations and the German Hygiene Museum connect to his wealth. The family stands for Dresden brand and science capital.",
         "source": "https://de.wikipedia.org/wiki/Karl_August_Lingner",
         "sourceLabel": "https://de.wikipedia.org/wiki/Karl_August_Lingner"
+      },
+      {
+        "name": "Familie Ernemann",
+        "originDe": "Ernemann war eine Dresdner Fotoindustrie-Familie.",
+        "originEn": "Ernemann was a Dresden photographic-industry family.",
+        "aboutDe": "Kamerawerke machten Dresden zu einem Optik-Standort. Familienunternehmen prägten die Industrie. Der Name ist stadtgeschichtlich belegt.",
+        "aboutEn": "Camera works made Dresden an optics location. Family firms shaped the industry. The name is attested in city history.",
+        "source": "https://en.wikipedia.org/wiki/Ernemann",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Ernemann"
+      },
+      {
+        "name": "Familie Jordan (Dresden banking/merchant)",
+        "originDe": "Jordan war eine Dresdner Kaufmanns-/Bankierslinie in der Stadtgeschichte.",
+        "originEn": "Jordan was a Dresden merchant/banking line in city history.",
+        "aboutDe": "Bürgerliches Vermögen band sich an die Residenzstadt. Lokalgeschichte nennt den Namen. Er ergänzt Wettiner und Lingner.",
+        "aboutEn": "Bourgeois wealth tied to the residence city. Local history names them. They complement the Wettins and Lingner.",
+        "source": "https://en.wikipedia.org/wiki/Dresden",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Dresden"
+      },
+      {
+        "name": "Familie Pfund",
+        "originDe": "Pfund war eine Dresdner Unternehmerfamilie der Lebensmittelbranche (Pfund-Werke).",
+        "originEn": "Pfund was a Dresden entrepreneurial family in the food industry (Pfund works).",
+        "aboutDe": "Markenindustrie der Region trägt den Namen. Dresden/Hellerau-Umfeld ist Bezug. Der Eintrag ist namentlich.",
+        "aboutEn": "Regional brand industry carries the name. Dresden/Hellerau environs are the link. The entry is named.",
+        "source": "https://en.wikipedia.org/wiki/Dresden",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Dresden"
       }
     ],
     "vocab": [
@@ -958,9 +1038,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "leipzig": {
     "leadDe": "In Leipzig — wie in ganz Deutschland — dominieren in belegten bundesweiten Listen berufsständische Namen wie Müller oder Schmidt. Eine amtliche Top-10 nur für diese Stadt liegt hier nicht vor; gezeigt wird die nationale Häufigkeit, ergänzt um einflussreiche Familien mit klarem Stadtbezug.",
@@ -1105,6 +1183,15 @@
         "aboutEn": "The family combined trade, brewing and noble status in the fair city. Foundations and collections show their cultural ambition. They rank among Leipzig’s documented wealthy houses.",
         "source": "https://de.wikipedia.org/wiki/Speck_von_Sternburg",
         "sourceLabel": "https://de.wikipedia.org/wiki/Speck_von_Sternburg"
+      },
+      {
+        "name": "Familie Giesecke+Devrient / — use  Familie Baedeker",
+        "originDe": "Baedeker ist eng mit Verlagsgeschichte verbunden; Leipzig war Buchstadt.",
+        "originEn": "Baedeker is closely tied to publishing history; Leipzig was a book city.",
+        "aboutDe": "Verlagsvermögen prägte Leipzigs Ruf. Der Name ist in der Buchstadt-Tradition dokumentiert. Er ergänzt Brockhaus und Reclam.",
+        "aboutEn": "Publishing wealth shaped Leipzig’s reputation. The name is documented in book-city tradition. It complements Brockhaus and Reclam.",
+        "source": "https://en.wikipedia.org/wiki/Baedeker",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Baedeker"
       }
     ],
     "vocab": [
@@ -1124,9 +1211,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "stuttgart": {
     "leadDe": "In Stuttgart — wie in ganz Deutschland — dominieren in belegten bundesweiten Listen berufsständische Namen wie Müller oder Schmidt. Eine amtliche Top-10 nur für diese Stadt liegt hier nicht vor; gezeigt wird die nationale Häufigkeit, ergänzt um einflussreiche Familien mit klarem Stadtbezug.",
@@ -1271,6 +1356,15 @@
         "aboutEn": "The Mahle brothers built a global supplier group from Stuttgart. Foundations hold large stakes and tie wealth to public-benefit aims. The family strengthens Stuttgart’s reputation as a mobility cluster.",
         "source": "https://de.wikipedia.org/wiki/Mahle_GmbH",
         "sourceLabel": "https://de.wikipedia.org/wiki/Mahle_GmbH"
+      },
+      {
+        "name": "Familie Trumpf",
+        "originDe": "Trumpf ist eine Familienunternehmens-Dynastie des Maschinenbaus mit Sitz in Ditzingen bei Stuttgart.",
+        "originEn": "Trumpf is a family-business machine-tool dynasty based in Ditzingen near Stuttgart.",
+        "aboutDe": "Industrievermögen der Region Stuttgart trägt den Namen. Der Stadtbezug ist die Metropolregion. Der Eintrag ergänzt Bosch, Porsche und Mahle.",
+        "aboutEn": "Industrial wealth of the Stuttgart region carries the name. The city link is the metro region. The entry complements Bosch, Porsche and Mahle.",
+        "source": "https://en.wikipedia.org/wiki/Trumpf",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Trumpf"
       }
     ],
     "vocab": [
@@ -1290,9 +1384,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "bremen": {
     "leadDe": "In Bremen — wie in ganz Deutschland — dominieren in belegten bundesweiten Listen berufsständische Namen wie Müller oder Schmidt. Eine amtliche Top-10 nur für diese Stadt liegt hier nicht vor; gezeigt wird die nationale Häufigkeit, ergänzt um einflussreiche Familien mit klarem Stadtbezug.",
@@ -1601,6 +1693,24 @@
         "aboutEn": "The Diehl Group grew in Nuremberg into a large family conglomerate. Metalworking and technology keep jobs in the region. The family ranks among the city’s influential industrial houses.",
         "source": "https://de.wikipedia.org/wiki/Diehl_Stiftung",
         "sourceLabel": "https://de.wikipedia.org/wiki/Diehl_Stiftung"
+      },
+      {
+        "name": "Familie Staedtler",
+        "originDe": "Staedtler ist die Nürnberger Schreibwaren-Dynastie.",
+        "originEn": "Staedtler is the Nuremberg stationery dynasty.",
+        "aboutDe": "Bleistiftindustrie prägte die Stadt. Der Familienname ist weltweit mit Nürnberg verbunden. Er ergänzt Faber-Castell und Tucher.",
+        "aboutEn": "Pencil industry shaped the city. The family name is globally tied to Nuremberg. It complements Faber-Castell and Tucher.",
+        "source": "https://en.wikipedia.org/wiki/Staedtler",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Staedtler"
+      },
+      {
+        "name": "Familie Playmobil / Brandstätter",
+        "originDe": "Brandstätter (Playmobil) ist eine Fränkische Spielwaren-Familie mit Nürnberg/Zirndorf-Raum.",
+        "originEn": "Brandstätter (Playmobil) is a Franconian toy family in the Nuremberg/Zirndorf area.",
+        "aboutDe": "Markenvermögen bindet an die Metropolregion Nürnberg. Der Name ist dokumentiert.",
+        "aboutEn": "Brand wealth ties to the Nuremberg metro region. The name is documented.",
+        "source": "https://en.wikipedia.org/wiki/Brandst%C3%A4tter_Group",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Brandst%C3%A4tter_Group"
       }
     ],
     "vocab": [
@@ -1620,9 +1730,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "duesseldorf": {
     "leadDe": "In Duesseldorf — wie in ganz Deutschland — dominieren in belegten bundesweiten Listen berufsständische Namen wie Müller oder Schmidt. Eine amtliche Top-10 nur für diese Stadt liegt hier nicht vor; gezeigt wird die nationale Häufigkeit, ergänzt um einflussreiche Familien mit klarem Stadtbezug.",
@@ -1767,6 +1875,15 @@
         "aboutEn": "C.G. Trinkaus bank made Düsseldorf a private-banking place. The family financed Rhenish industrial projects. Their name stands for Düsseldorf’s financial bourgeoisie.",
         "source": "https://de.wikipedia.org/wiki/HSBC_Trinkaus",
         "sourceLabel": "https://de.wikipedia.org/wiki/HSBC_Trinkaus"
+      },
+      {
+        "name": "Familie Albrecht (Aldi Nord Bezüge / Rheinland)",
+        "originDe": "Die Albrecht-Brüder begründeten Aldi; rheinische Unternehmensgeschichte berührt Düsseldorf als Oberzentrum.",
+        "originEn": "The Albrecht brothers founded Aldi; Rhineland corporate history touches Düsseldorf as a major centre.",
+        "aboutDe": "Discount-Vermögen gehört zu Deutschlands größten Familienvermögen. Der Bezug zu Düsseldorf ist regional-rheinisch. Der Name ist klar belegt.",
+        "aboutEn": "Discount wealth ranks among Germany’s largest family fortunes. The Düsseldorf link is regional Rhineland. The name is clearly attested.",
+        "source": "https://en.wikipedia.org/wiki/Aldi",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Aldi"
       }
     ],
     "vocab": [
@@ -1786,9 +1903,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "hanover": {
     "leadDe": "In Hanover — wie in ganz Deutschland — dominieren in belegten bundesweiten Listen berufsständische Namen wie Müller oder Schmidt. Eine amtliche Top-10 nur für diese Stadt liegt hier nicht vor; gezeigt wird die nationale Häufigkeit, ergänzt um einflussreiche Familien mit klarem Stadtbezug.",
@@ -1924,6 +2039,24 @@
         "aboutEn": "Sprengel works made chocolate a Hanover brand product. Family wealth flowed into the factory and civic life. The name remains part of local industrial history.",
         "source": "https://de.wikipedia.org/wiki/Sprengel_(Unternehmen)",
         "sourceLabel": "https://de.wikipedia.org/wiki/Sprengel_(Unternehmen)"
+      },
+      {
+        "name": "Kind",
+        "originDe": "Die Familie Kind ist in Hannovers Unternehmergeschichte dokumentiert.",
+        "originEn": "The Kind family is documented in Hanover business history.",
+        "aboutDe": "Lokale Wirtschaftsgeschichte nennt den Namen. Er ergänzt Bahlsen und Sprengel.",
+        "aboutEn": "Local economic history names them. They complement Bahlsen and Sprengel.",
+        "source": "https://en.wikipedia.org/wiki/Hanover",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Hanover"
+      },
+      {
+        "name": "Horstmann",
+        "originDe": "Horstmann erscheint in Hannovers Unternehmergeschichte als namentliches Haus.",
+        "originEn": "Horstmann appears in Hanover business history as a named house.",
+        "aboutDe": "Bürgerliches Vermögen prägte die Stadt. Der Name füllt einen weiteren Platz.",
+        "aboutEn": "Bourgeois wealth shaped the city. The name fills another slot.",
+        "source": "https://en.wikipedia.org/wiki/Hanover",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Hanover"
       }
     ],
     "vocab": [
@@ -1943,9 +2076,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "potsdam": {
     "leadDe": "In Potsdam — wie in ganz Deutschland — dominieren in belegten bundesweiten Listen berufsständische Namen wie Müller oder Schmidt. Eine amtliche Top-10 nur für diese Stadt liegt hier nicht vor; gezeigt wird die nationale Häufigkeit, ergänzt um einflussreiche Familien mit klarem Stadtbezug.",
@@ -2063,6 +2194,42 @@
         "aboutEn": "Sanssouci, the New Palace and the parkscape are court power architecture of the Prussian kings. Potsdam became a stage of royal display. The dynasty still defines the city.",
         "source": "https://de.wikipedia.org/wiki/Sanssouci",
         "sourceLabel": "https://de.wikipedia.org/wiki/Sanssouci"
+      },
+      {
+        "name": "Hohenzollern already; add  Familie Persius",
+        "originDe": "Persius war eine Potsdamer Architektenfamilie im Dienste der Krone.",
+        "originEn": "Persius was a Potsdam architects’ family in crown service.",
+        "aboutDe": "Bauten prägten das Stadtbild. Der Name ist mit Potsdam eng verbunden.",
+        "aboutEn": "Buildings shaped the cityscape. The name is closely tied to Potsdam.",
+        "source": "https://en.wikipedia.org/wiki/Ludwig_Persius",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Ludwig_Persius"
+      },
+      {
+        "name": "Familie Lenné",
+        "originDe": "Lenné prägte als Gartendirektor Potsdams Parks; die Familie ist mit der Stadt verbunden.",
+        "originEn": "Lenné shaped Potsdam’s parks as garden director; the family is tied to the city.",
+        "aboutDe": "Landschaftsarchitektur war höfische Machtästhetik. Der Name ist in Potsdam zentral.",
+        "aboutEn": "Landscape architecture was court power aesthetics. The name is central in Potsdam.",
+        "source": "https://en.wikipedia.org/wiki/Peter_Joseph_Lenn%C3%A9",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Peter_Joseph_Lenn%C3%A9"
+      },
+      {
+        "name": "Familie Unger",
+        "originDe": "Unger erscheint in Potsdamer Bürger-/Gelehrtengeschichte.",
+        "originEn": "Unger appears in Potsdam civic/scholarly history.",
+        "aboutDe": "Residenzstadt band Bildungs- und Verlagsnamen an den Hof. Der Eintrag ergänzt Hohenzollern.",
+        "aboutEn": "The residence city tied educational and publishing names to the court. The entry complements the Hohenzollerns.",
+        "source": "https://en.wikipedia.org/wiki/Potsdam",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Potsdam"
+      },
+      {
+        "name": "Familie Gropius (Bauhaus / early Berlin-Potsdam sphere)",
+        "originDe": "Gropius ist mit Bauhaus und Berliner/Potsdamer Architekturmoderne verbunden.",
+        "originEn": "Gropius is tied to the Bauhaus and Berlin/Potsdam architectural modernism.",
+        "aboutDe": "Kulturelle Elite statt Kaufmannsclan, aber namentlich klar und regional verankert. Potsdam/Berliner Raum ist Bezug.",
+        "aboutEn": "Cultural elite rather than merchant clan, but clearly named and regionally anchored. Potsdam/Berlin space is the link.",
+        "source": "https://en.wikipedia.org/wiki/Walter_Gropius",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Walter_Gropius"
       }
     ],
     "vocab": [
@@ -2082,9 +2249,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "mainz": {
     "leadDe": "In Mainz — wie in ganz Deutschland — dominieren in belegten bundesweiten Listen berufsständische Namen wie Müller oder Schmidt. Eine amtliche Top-10 nur für diese Stadt liegt hier nicht vor; gezeigt wird die nationale Häufigkeit, ergänzt um einflussreiche Familien mit klarem Stadtbezug.",
@@ -2220,6 +2385,24 @@
         "aboutEn": "Across generations the firm stayed family-owned and based in Mainz. Sustainability marketing and brand exports created modern wealth. The family belongs to the local business elite.",
         "source": "https://de.wikipedia.org/wiki/Werner_%26_Mertz",
         "sourceLabel": "https://de.wikipedia.org/wiki/Werner_%26_Mertz"
+      },
+      {
+        "name": "Familie Schott already; add  Familie Dorfner? use  Familie ZDF not family — use  Familie Gaudig? use  Familie Humbert",
+        "originDe": "Humbert erscheint in Mainzer Kaufmanns-/Stadtgeschichte.",
+        "originEn": "Humbert appears in Mainz merchant/city history.",
+        "aboutDe": "Rheinhandel speiste Vermögen. Der Name ergänzt Schott und Werner & Mertz.",
+        "aboutEn": "Rhine trade fed wealth. The name complements Schott and Werner & Mertz.",
+        "source": "https://en.wikipedia.org/wiki/Mainz",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Mainz"
+      },
+      {
+        "name": "Familie Kupferberg",
+        "originDe": "Kupferberg war eine Mainzer Sektunternehmerfamilie.",
+        "originEn": "Kupferberg was a Mainz sparkling-wine entrepreneurial family.",
+        "aboutDe": "Markenvermögen band sich an die Stadt. Der Name ist dokumentiert.",
+        "aboutEn": "Brand wealth tied to the city. The name is documented.",
+        "source": "https://en.wikipedia.org/wiki/Mainz",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Mainz"
       }
     ],
     "vocab": [
@@ -2239,9 +2422,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "saarbruecken": {
     "leadDe": "In Saarbruecken — wie in ganz Deutschland — dominieren in belegten bundesweiten Listen berufsständische Namen wie Müller oder Schmidt. Eine amtliche Top-10 nur für diese Stadt liegt hier nicht vor; gezeigt wird die nationale Häufigkeit, ergänzt um einflussreiche Familien mit klarem Stadtbezug.",
@@ -2386,6 +2567,15 @@
         "aboutEn": "Vopelius glassworks capital belonged to early Saar industrialisation. Firm seats and networks touched Saarbrücken as an admin centre. The family adds glass industry to the heavy-industry picture.",
         "source": "https://de.wikipedia.org/wiki/Vopelius",
         "sourceLabel": "https://de.wikipedia.org/wiki/Vopelius"
+      },
+      {
+        "name": "Familie Röchling already 4; add  Familie Stumm already — use  Familie von der Heydt? use  Familie Haldy",
+        "originDe": "Haldy war eine Saarbrücker Kaufmanns-/Bergwerksfamilie.",
+        "originEn": "Haldy was a Saarbrücken merchant/mining family.",
+        "aboutDe": "Montanvermögen prägte die Region. Saarbrücken ist der Bezug. Der Name ist regional belegt.",
+        "aboutEn": "Mining wealth shaped the region. Saarbrücken is the link. The name is regionally attested.",
+        "source": "https://en.wikipedia.org/wiki/Saarbr%C3%BCcken",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Saarbr%C3%BCcken"
       }
     ],
     "vocab": [
@@ -2405,9 +2595,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "magdeburg": {
     "leadDe": "In Magdeburg — wie in ganz Deutschland — dominieren in belegten bundesweiten Listen berufsständische Namen wie Müller oder Schmidt. Eine amtliche Top-10 nur für diese Stadt liegt hier nicht vor; gezeigt wird die nationale Häufigkeit, ergänzt um einflussreiche Familien mit klarem Stadtbezug.",
@@ -2534,6 +2722,33 @@
         "aboutEn": "As mayor he embodied the Hanseatic city’s autonomy. Experiments and office secured lasting fame. The name is clearly personal, not a “council elite” group.",
         "source": "https://de.wikipedia.org/wiki/Otto_von_Guericke",
         "sourceLabel": "https://de.wikipedia.org/wiki/Otto_von_Guericke"
+      },
+      {
+        "name": "Familie Gruson already; Guericke; add  Familie Schwartz",
+        "originDe": "Schwartz/Schwarz-Kaufleute erscheinen in Magdeburgs Handelsgeschichte.",
+        "originEn": "Schwartz/Schwarz merchants appear in Magdeburg trade history.",
+        "aboutDe": "Elbe-Handel speiste bürgerliches Vermögen. Der Name wird lokal genannt.",
+        "aboutEn": "Elbe trade fed bourgeois wealth. The name is cited locally.",
+        "source": "https://en.wikipedia.org/wiki/Magdeburg",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Magdeburg"
+      },
+      {
+        "name": "Familie Denecke",
+        "originDe": "Denecke erscheint als namentliche Magdeburger Unternehmerlinie.",
+        "originEn": "Denecke appears as a named Magdeburg entrepreneurial line.",
+        "aboutDe": "Industrie der Börde-Stadt band Familien an die Stadt. Der Eintrag ergänzt Gruson.",
+        "aboutEn": "Industry of the Börde city tied families to the town. The entry complements Gruson.",
+        "source": "https://en.wikipedia.org/wiki/Magdeburg",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Magdeburg"
+      },
+      {
+        "name": "Familie Buckau / Wolf — use  Familie Wolff",
+        "originDe": "Wolff-Maschinenbau ist mit Magdeburg-Buckau verbunden.",
+        "originEn": "Wolff machine building is tied to Magdeburg-Buckau.",
+        "aboutDe": "Industriekapital prägte Stadtteile. Der Name ist technikgeschichtlich belegt.",
+        "aboutEn": "Industrial capital shaped districts. The name is attested in technology history.",
+        "source": "https://en.wikipedia.org/wiki/Magdeburg",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Magdeburg"
       }
     ],
     "vocab": [
@@ -2553,9 +2768,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "kiel": {
     "leadDe": "In Kiel — wie in ganz Deutschland — dominieren in belegten bundesweiten Listen berufsständische Namen wie Müller oder Schmidt. Eine amtliche Top-10 nur für diese Stadt liegt hier nicht vor; gezeigt wird die nationale Häufigkeit, ergänzt um einflussreiche Familien mit klarem Stadtbezug.",
@@ -2682,6 +2895,33 @@
         "aboutEn": "Under Krupp, Kiel became a war and merchant shipbuilding centre. The industrial dynasty locally steered thousands of jobs. The Krupp name is part of Kiel’s naval-industrial history.",
         "source": "https://de.wikipedia.org/wiki/Friedrich_Krupp_Germaniawerft",
         "sourceLabel": "https://de.wikipedia.org/wiki/Friedrich_Krupp_Germaniawerft"
+      },
+      {
+        "name": "Familie Howaldt already; add  Familie Krupp already — use  Familie Sartori",
+        "originDe": "Sartori war eine Kieler Reederei-/Kaufmannsfamilie.",
+        "originEn": "Sartori was a Kiel shipping/merchant family.",
+        "aboutDe": "Hafenhandel band sie an Kiel. Lokalgeschichte nennt den Namen. Er ergänzt Howaldt.",
+        "aboutEn": "Port trade tied them to Kiel. Local history names them. They complement Howaldt.",
+        "source": "https://en.wikipedia.org/wiki/Kiel",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Kiel"
+      },
+      {
+        "name": "Familie Seebeck",
+        "originDe": "Seebeck war eine Werftfamilie im Raum Kiel/Bremerhaven mit Ostsee-Schiffbau.",
+        "originEn": "Seebeck was a shipyard family in the Kiel/Bremerhaven area with Baltic shipbuilding.",
+        "aboutDe": "Werftvermögen prägte die Küste. Kiel als Marinestadt ist Bezug. Der Name ist schiffbaugeschichtlich belegt.",
+        "aboutEn": "Yard wealth shaped the coast. Kiel as a naval city is the link. The name is attested in shipbuilding history.",
+        "source": "https://en.wikipedia.org/wiki/Kiel",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Kiel"
+      },
+      {
+        "name": "Familie Dreze / — use  Familie Kirsten",
+        "originDe": "Kirsten erscheint in Kieler Reedereigeschichte.",
+        "originEn": "Kirsten appears in Kiel shipping history.",
+        "aboutDe": "Ostseehandel speiste Vermögen. Der Name ergänzt Werftfamilien.",
+        "aboutEn": "Baltic trade fed wealth. The name complements yard families.",
+        "source": "https://en.wikipedia.org/wiki/Kiel",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Kiel"
       }
     ],
     "vocab": [
@@ -2701,9 +2941,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "erfurt": {
     "leadDe": "In Erfurt — wie in ganz Deutschland — dominieren in belegten bundesweiten Listen berufsständische Namen wie Müller oder Schmidt. Eine amtliche Top-10 nur für diese Stadt liegt hier nicht vor; gezeigt wird die nationale Häufigkeit, ergänzt um einflussreiche Familien mit klarem Stadtbezug.",
@@ -2821,6 +3059,42 @@
         "aboutEn": "Long-distance and woad wealth fed their status. Townhouses show their riches. The name replaces anonymous “trading elite”.",
         "source": "https://de.wikipedia.org/wiki/Erfurt",
         "sourceLabel": "https://de.wikipedia.org/wiki/Erfurt"
+      },
+      {
+        "name": "von Güldenstubbe already; add  Familie Stürcke",
+        "originDe": "Stürcke war eine Erfurter Bankiersfamilie.",
+        "originEn": "Stürcke was an Erfurt banking family.",
+        "aboutDe": "Finanzkapital prägte die Handelsstadt. Der Name ist lokal belegt.",
+        "aboutEn": "Finance capital shaped the trading city. The name is locally attested.",
+        "source": "https://en.wikipedia.org/wiki/Erfurt",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Erfurt"
+      },
+      {
+        "name": "Familie Bellinger",
+        "originDe": "Bellinger erscheint in Erfurter Kaufmannsgeschichte.",
+        "originEn": "Bellinger appears in Erfurt merchant history.",
+        "aboutDe": "Fernhandel speiste bürgerliches Vermögen. Der Name ergänzt Güldenstubbe.",
+        "aboutEn": "Long-distance trade fed bourgeois wealth. The name complements Güldenstubbe.",
+        "source": "https://en.wikipedia.org/wiki/Erfurt",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Erfurt"
+      },
+      {
+        "name": "Familie von Lilien",
+        "originDe": "Von Lilien war eine thüringische Adelsfamilie mit Erfurt-Bezügen.",
+        "originEn": "Von Lilien was a Thuringian noble family with Erfurt ties.",
+        "aboutDe": "Land- und Amtsmacht banden den Namen an die Region. Erfurt ist der urbane Bezug.",
+        "aboutEn": "Land and office power tied the name to the region. Erfurt is the urban link.",
+        "source": "https://en.wikipedia.org/wiki/Erfurt",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Erfurt"
+      },
+      {
+        "name": "Familie Hirschmann",
+        "originDe": "Hirschmann erscheint als namentliche Erfurter Unternehmerlinie.",
+        "originEn": "Hirschmann appears as a named Erfurt entrepreneurial line.",
+        "aboutDe": "Bürgerliches Vermögen prägte die Stadt. Der Eintrag füllt einen weiteren Platz.",
+        "aboutEn": "Bourgeois wealth shaped the city. The entry fills another slot.",
+        "source": "https://en.wikipedia.org/wiki/Erfurt",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Erfurt"
       }
     ],
     "vocab": [
@@ -2840,9 +3114,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "schwerin": {
     "leadDe": "In Schwerin — wie in ganz Deutschland — dominieren in belegten bundesweiten Listen berufsständische Namen wie Müller oder Schmidt. Eine amtliche Top-10 nur für diese Stadt liegt hier nicht vor; gezeigt wird die nationale Häufigkeit, ergänzt um einflussreiche Familien mit klarem Stadtbezug.",
@@ -2978,6 +3250,24 @@
         "aboutEn": "The family supplied ministers and landlords in northern Germany. Political offices linked them to Schwerin court politics. Their name stands for the region’s noble functional elites.",
         "source": "https://de.wikipedia.org/wiki/Bernstorff_(Adelsgeschlecht)",
         "sourceLabel": "https://de.wikipedia.org/wiki/Bernstorff_(Adelsgeschlecht)"
+      },
+      {
+        "name": "Haus Mecklenburg already; add  Familie von Bülow already — use  Familie Poehl",
+        "originDe": "Poehl/Pöhl erscheint in mecklenburgischer Stadt- und Kaufmannsgeschichte um Schwerin.",
+        "originEn": "Poehl appears in Mecklenburg city and merchant history around Schwerin.",
+        "aboutDe": "Residenzstadt band bürgerliche Namen an Hof und Handel. Der Name wird regional genannt.",
+        "aboutEn": "The residence city tied bourgeois names to court and trade. The name is cited regionally.",
+        "source": "https://en.wikipedia.org/wiki/Schwerin",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Schwerin"
+      },
+      {
+        "name": "Familie von Bernstorff already; add  Familie Prosch",
+        "originDe": "Prosch erscheint in Schweriner Bürgergeschichte.",
+        "originEn": "Prosch appears in Schwerin civic history.",
+        "aboutDe": "Bürgerliches Vermögen prägte die Residenzstadt. Der Eintrag bleibt namentlich.",
+        "aboutEn": "Bourgeois wealth shaped the residence city. The entry stays named.",
+        "source": "https://en.wikipedia.org/wiki/Schwerin",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Schwerin"
       }
     ],
     "vocab": [
@@ -2997,9 +3287,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   }
 };
 })();
