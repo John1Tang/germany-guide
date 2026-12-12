@@ -612,6 +612,15 @@
         "aboutEn": "In 1883 the brewery and artificial-water works “Kubanskaya Bavaria” began operating in the stanitsa Batalpashinskaya, today’s Cherkessk. Its owner was Mikhail Denisovich Radik; the chemical engineer Yuly Mikhailovich Radik, the owner’s son, worked as director, and Waclaw Jirsa was the brewer. Early in the 20th century 12 workers produced beer and fruit water worth 15,500 rubles there; in 1915 the works produced beer worth 20,000 rubles and employed 8 people. The entrepreneur also kept warehouses in the stanitsa Zelenchukskaya and the village of Rozhdestvenskoye, and beer shops in Bekeshevskaya and Podgornoye.",
         "source": "https://www.kubanbeer.com/h_1917_8.htm",
         "sourceLabel": "Пиво Кубани — Batalpashinsky department breweries before 1917"
+      },
+      {
+        "name": "Деревы · Derev",
+        "originDe": "Stanislaw Edikowitsch Derew (1947–2006); Unternehmer und 1997–2000 Bürgermeister von Tscherkessk; Firma „Merkuri“.",
+        "originEn": "Stanislav Edikovich Derev (1947–2006); entrepreneur and 1997–2000 mayor of Cherkessk; firm “Mercury”.",
+        "aboutDe": "Stanislaw Edikowitsch Derew, geboren am 14. September 1947, arbeitete ab 1982 als Meister in einem Chemiewerk in Tscherkessk und eröffnete 1986 das erste genossenschaftliche Café der Stadt; er gründete die Genossenschaft und spätere Firma „Merkuri“, die in den 1990er Jahren Mineralwasser und mehrere Wodkasorten herstellte und zu den fünf größten Wodka-Lieferanten Russlands zählte. 1997–2000 war er Bürgermeister von Tscherkessk; die Firma beschäftigte über 2000 Menschen, und er galt mit einem Vermögen von etwa 50 Mio. US-Dollar als reichster Mann der Region. Sein Bruder Wjatscheslaw Derew, Präsident von „Merkuri“, eröffnete 2004 in Tscherkessk das Automobilwerk „Derways“ mit einer geplanten Jahresproduktion von 5000 Geländewagen; der Werkskomplex umfasste später etwa 53 500 m² Gebäude auf 225 000 m² Grundstück.",
+        "aboutEn": "Stanislav Edikovich Derev, born on 14 September 1947, worked from 1982 as a shop foreman at a chemical plant in Cherkessk and in 1986 opened the city’s first cooperative café; he founded the cooperative and later firm “Mercury”, which in the 1990s produced mineral water and several vodka brands and ranked among Russia’s five largest vodka suppliers. In 1997–2000 he was mayor of Cherkessk; the firm employed more than 2,000 people, and with a fortune of about US$50 million he was regarded as the richest man in the region. His brother Vyacheslav Derev, president of “Mercury”, opened the “Derways” automobile plant in Cherkessk in 2004 with a planned yearly output of 5,000 off-road vehicles; the plant complex later covered about 53,500 m² of buildings on a 225,000 m² site.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%94%D0%B5%D1%80%D0%B5%D0%B2,_%D0%A1%D1%82%D0%B0%D0%BD%D0%B8%D1%81%D0%BB%D0%B0%D0%B2_%D0%AD%D0%B4%D0%B8%D0%BA%D0%BE%D0%B2%D0%B8%D1%87",
+        "sourceLabel": "Wikipedia — Станислав Эдикович Дерев; Derways opening and sale from Kavkazsky Uzel / AiF"
       }
     ],
     "vocab": [
@@ -632,8 +641,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
-    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
+    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "nalchik": {
     "leadDe": "Für Nalchik gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -7817,10 +7826,19 @@
       {
         "de": "die Dynastie",
         "en": "dynasty"
+      },
+      {
+        "name": "Илюмжиновы · Ilyumzhinov",
+        "originDe": "Kirsan Nikolajewitsch Iljumschinow (geb. 1962 in Elista); Unternehmer; 1993–2010 Präsident bzw. Oberhaupt Kalmückiens.",
+        "originEn": "Kirsan Nikolayevich Ilyumzhinov (b. 1962 in Elista); entrepreneur; 1993–2010 president/head of Kalmykia.",
+        "aboutDe": "Kirsan Nikolajewitsch Iljumschinow wurde am 5. April 1962 in Elista geboren, besuchte dort die Schule Nr. 3 und arbeitete am örtlichen Werk „Swesda“. 1990 gründete er die internationale Körperschaft „SAN“ und stand bis 1993 an der Spitze von mehr als 50 Firmen, Banken und Börsen; im selben Jahr wurde er zum ersten Präsidenten der Republik Kalmückien gewählt und blieb bis 2010 an der Spitze der Republik. In Elista ließ er für die Schacholympiade 1998 den Komplex „Siti-Chess“ (Stadt der Schache) errichten und war ab 2000 Präsident des Fußballklubs „Uralan“ Elista; 1995–2018 war er Präsident des Weltschachbunds FIDE.",
+        "aboutEn": "Kirsan Nikolayevich Ilyumzhinov was born on 5 April 1962 in Elista, attended School No. 3 there and worked at the local “Zvezda” plant. In 1990 he founded the international corporation “SAN” and until 1993 headed more than 50 companies, banks and exchanges; the same year he was elected the first president of the Republic of Kalmykia and remained at the head of the republic until 2010. In Elista he had the “City-Chess” complex built for the 1998 Chess Olympiad and from 2000 was president of the football club “Uralan” Elista; from 1995 to 2018 he was president of the world chess federation FIDE.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%98%D0%BB%D1%8E%D0%BC%D0%B6%D0%B8%D0%BD%D0%BE%D0%B2,_%D0%9A%D0%B8%D1%80%D1%81%D0%B0%D0%BD_%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B5%D0%B2%D0%B8%D1%87",
+        "sourceLabel": "Wikipedia — Кирсан Николаевич Илюмжинов; City-Chess and business from kirsan.today"
       }
     ],
-    "powerfulNoteDe": "Für diese Stadt sind hier keine besonders gut belegten, namentlich genannten mächtigen oder vermögenden Familien hinterlegt; die Plätze bleiben leer, statt sie mit ungeprüften Namen aufzufüllen.",
-    "powerfulNoteEn": "No especially well-documented, named powerful or wealthy families are stored here for this city; slots stay empty rather than padding with unverified names."
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
+    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "petropavlovsk-kamchatsky": {
     "leadDe": "Für Petropavlovsk Kamchatsky gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -9617,10 +9635,19 @@
       {
         "de": "die Dynastie",
         "en": "dynasty"
+      },
+      {
+        "name": "Зубицкие · Zubitsky",
+        "originDe": "Boris Dawydowitsch Subizki (1947–2017); Generaldirektor des Kemerowoer Kokswerks 1995–1999; Mitinhaber der Industrie-Metallurgie-Holding „Koks“.",
+        "originEn": "Boris Davydovich Zubitsky (1947–2017); general director of the Kemerovo coke plant 1995–1999; co-owner of the Industrial Metallurgical Holding “Koks”.",
+        "aboutDe": "Boris Dawydowitsch Subizki wurde am 16. Dezember 1947 in Kemerowo geboren und arbeitete ab 1968 am Kemerowoer Kokschemiewerk vom Schlosser bis zum Produktionsleiter; 1991–1995 war er Abteilungsleiter und stellvertretender Generaldirektor, 1995 erwarb er etwa 10 % der Aktien und war 1995–1999 Generaldirektor von AO „Koks“. Auf dem Kemerowoer Kokswerk baute er mit seinen Söhnen Jewgeni und Andrei den Familienanteil am Industrie-Metallurgie-Holding „Koks“ auf; Forbes schätzte das Vermögen jedes der drei um 2016 auf etwa 0,35 Mrd. US-Dollar. 1999–2016 war er Abgeordneter der Staatsduma von der Kemerowoer Region.",
+        "aboutEn": "Boris Davydovich Zubitsky was born on 16 December 1947 in Kemerovo and from 1968 worked at the Kemerovo coke-chemical plant from fitter to production head; in 1991–1995 he was department head and deputy general director, in 1995 he acquired about 10% of the shares, and in 1995–1999 he was general director of AO “Koks”. On the Kemerovo coke plant he and his sons Yevgeny and Andrey built the family’s stake in the Industrial Metallurgical Holding “Koks”; around 2016 Forbes put each of the three at about US$0.35 billion. In 1999–2016 he was a State Duma deputy from the Kemerovo region.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%97%D1%83%D0%B1%D0%B8%D1%86%D0%BA%D0%B8%D0%B9,_%D0%91%D0%BE%D1%80%D0%B8%D1%81_%D0%94%D0%B0%D0%B2%D1%8B%D0%B4%D0%BE%D0%B2%D0%B8%D1%87",
+        "sourceLabel": "Wikipedia — Борис Давыдович Зубицкий; Forbes family figures from Sibdepo"
       }
     ],
-    "powerfulNoteDe": "Für diese Stadt sind hier keine besonders gut belegten, namentlich genannten mächtigen oder vermögenden Familien hinterlegt; die Plätze bleiben leer, statt sie mit ungeprüften Namen aufzufüllen.",
-    "powerfulNoteEn": "No especially well-documented, named powerful or wealthy families are stored here for this city; slots stay empty rather than padding with unverified names."
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
+    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "oryol": {
     "leadDe": "Für Oryol gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -10213,6 +10240,15 @@
         "aboutDe": "Matwej Wassiljewitsch Syromjatnikow stammte aus einem alten Saransker Kaufmannsgeschlecht seit der Stadtgründung; er führte die Stadt ab 1891 als Stellvertreter und 1894–1905 in drei Amtszeiten als Stadthaupt, insgesamt fast fünfzehn Jahre. Unter ihm kaufte Saransk ein steinernes Knabenasyl, eröffnete Schulen, baute 1902 die artesischen Pumpwerke Uspenskaja und Pokrowskaja und erstritt 1901 von der Moskau-Kasaner Bahn 25.000 Rubel für Stadtland – Mittel für eine Pfarrschule und eine städtische Schlachterei.",
         "source": "https://mrkm.ru/vazhnoe/saransk/gorodskoy-golova-g-saranska-matvey-vasilevich-syromyatnikovv/",
         "sourceLabel": "Saransk 380 — M. V. Syromyatnikov"
+      },
+      {
+        "name": "Боксимеры · Boximer",
+        "originDe": "Ewir Awramowitsch Boximer (geb. 1937); Generaldirektor von „Saranskkabel“ 1982–2009; Gründer der Firmengruppe „Optikenergo“ in Saransk.",
+        "originEn": "Evir Avramovich Boximer (b. 1937); general director of “Saranskabel” 1982–2009; founder of the “Optikenergo” group in Saransk.",
+        "aboutDe": "Ewir Awramowitsch Boximer, geboren am 19. September 1937, kam 1959 nach Mordowien und begann als Oberingenieur am Saransker Kabelwerk; 1982–2009 war er Generaldirektor von „Saranskkabel“ und führte das Werk durch die Umstellung auf die Marktwirtschaft. 2009 gründete er die Firmengruppe „Optikenergo“ mit Sitz in Saransk (heute über 20 Betriebe, darunter „Saranskkabel-Optika“, „EM-Kabel“ und „EM-Kat“); 2010 wurde er Vorsitzender des Direktorenrats, Generaldirektor sein Sohn Michail Ewirowitsch. Die Gruppe produziert in Saransk Glasfaserkabel, Starkstromkabel, Aluminiumdraht und verwandte Erzeugnisse und beschäftigt über 2000 Mitarbeiter; Boximer ist Ehrenbürger von Saransk und der Republik Mordowien.",
+        "aboutEn": "Evir Avramovich Boximer, born on 19 September 1937, came to Mordovia in 1959 and began as a senior engineer at the Saransk cable works; from 1982 to 2009 he was general director of “Saranskabel” and steered the plant through the shift to a market economy. In 2009 he founded the “Optikenergo” group based in Saransk (today more than 20 enterprises, including “Saranskabel-Optika”, “EM-Kabel” and “EM-Kat”); in 2010 he became chairman of the board of directors, with his son Mikhail Evirovich as general director. The group makes fibre-optic and power cables, aluminium wire and related products in Saransk and employs over 2,000 people; Boximer is an honorary citizen of Saransk and of the Republic of Mordovia.",
+        "source": "http://www.kp-info.ru/sites/default/files/7st-2022-4.pdf",
+        "sourceLabel": "Кабели и провода — юбилей Э. А. Боксимера; Optikenergo site and RusCable interview"
       }
     ],
     "vocab": [
@@ -10233,8 +10269,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
+    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "kaluga": {
     "leadDe": "Für Kaluga gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
