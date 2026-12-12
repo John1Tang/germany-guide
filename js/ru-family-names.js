@@ -1183,6 +1183,15 @@
         "aboutEn": "Aslambek Idrisovich Sagov, born 26 September 1961 in Nazran, was appointed head of Magas’s city administration by President Yevkurov on 3 December 2008 and served until July 2011. In a 2011 interview he said the city’s population had grown from about 600 when he took office to around 6,000; he stopped “stroyvariant” self-finish housing in favour of turnkey flats, brought dozens of cases against unlawful plot allocations, and worked on the city’s general plan and detailed layout.",
         "source": "https://vestikavkaza.ru/interview/39716.html",
         "sourceLabel": "Вестник Кавказа — интервью Асламбека Сагова (06.07.2011); РИА Новости 03.12.2008; bujet.ru / Главы Магаса (Wikipedia)"
+      },
+      {
+        "name": "Дарсиговы · Darsigov",
+        "originDe": "Bembulat Bamatowitsch Darsigow (* 1953); Vorsitzender des Gosstroi der Republik Inguschetien 1993–1997; Hauptarchitekt der Republik; Hauptarchitekt der Direktion für den Bau von Magas; Verdienter Bauingenieur der RI.",
+        "originEn": "Bembulat Bamatovich Darsigov (b. 1953); chair of Gosstroy of the Republic of Ingushetia 1993–1997; chief architect of the republic; chief architect of the Magas construction directorate; Honoured Builder of RI.",
+        "aboutDe": "Bembulat Bamatowitsch Darsigow, Absolvent des Moskauer Architekturinstituts, wurde 1993 Vorsitzender des Gosstroi der jungen Republik Inguschetien und deren Hauptarchitekt. Er arbeitete am technisch-wirtschaftlichen Gutachten und am ersten Generalplan der neuen Hauptstadt Magas mit und wurde anschließend Hauptarchitekt der Baudirektion Magas; Skizzenprojekte für Parlament, Regierung und Verwaltung stammen aus seinem Archiv. Er lebt in Magas.",
+        "aboutEn": "Bembulat Bamatovich Darsigov, a graduate of the Moscow Architectural Institute, became in 1993 chair of Gosstroy of the young Republic of Ingushetia and its chief architect. He took part in the feasibility study and the first general plan of the new capital Magas and was then made chief architect of the Magas construction directorate; sketch designs for the parliament, government and administration buildings remain in his archive. He lives in Magas.",
+        "source": "https://gazetaingush.ru/obshchestvo/bembulat-darsigov-zasluzhennyy-stroitel-respubliki-ingushetiya-u-istokov-stanovleniya",
+        "sourceLabel": "Газета «Ингушетия» — Бембулат Дарсигов… у истоков… города Магаса (31.05.2023)"
       }
     ],
     "vocab": [
@@ -1203,8 +1212,6 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "grozny": {
     "leadDe": "Für Grozny gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -8253,6 +8260,15 @@
         "aboutEn": "Ubush Erdni-Goryaevich Bembeev, born about 1933 in Lagansky District, served among other posts as aide to first secretary Basan Gorodovikov, chair of the Kaspiysky district executive committee and first secretary of the Yustinsky raikom; from 1979 he headed Elista’s city administration as chair of the city executive committee. He later worked for years in the Kalmyk ASSR ministries of food industry and consumer services. On 12 September 2011 he was named an honorary citizen of Elista; his decorations included two Orders of the Badge of Honour.",
         "source": "https://riakalm.ru/news/society/1384-ushel-iz-zhizni-pochetnyj-elistinets-ubush-bembeev",
         "sourceLabel": "РИА Калмыкия — некролог Убуша Бембеева (16.03.2016, пресс-служба администрации Элисты); ЭГС — Почётные граждане (постановление 12.09.2011 №16)"
+      },
+      {
+        "name": "Джимбиновы · Dzhimbinov",
+        "originDe": "Apusch Mutlowitsch Dschimbinow (1910–1992); Vorsitzender des Exekutivkomitees des Elister Stadtsowjets 1957–1962; erster Stadtexekutivchef nach der Rückkehr der Kalmücken; Mitglied der Initiativgruppe zur Wiederherstellung der Autonomie.",
+        "originEn": "Apush Mutlovich Dzhimbinov (1910–1992); chair of the Elista city soviet executive committee 1957–1962; first city executive chair after the Kalmyk return; member of the initiative group to restore Kalmyk autonomy.",
+        "aboutDe": "Apusch Mutlowitsch Dschimbinow, Offizier des Zweiten Weltkriegs und Mitinitiator der Wiederherstellung der kalmückischen Autonomie, wurde 1957 erster Vorsitzender des Elister Stadtexekutivkomitees nach der Rückkehr aus der Deportation und blieb es bis 1962. In einer Stadt in Trümmern und ohne ausreichende Wohnungen, Wasser und Strom organisierte er den Empfang der Rückkehrerzüge und die Versorgung zehntausender Familien mit Wohnraum, Arbeit, Nahrung, Trinkwasser, Medikamenten, Schulen und Kindergärten. 2026 wurde in Elista an seinem Wohnhaus eine Gedenktafel enthüllt.",
+        "aboutEn": "Apush Mutlovich Dzhimbinov, a Second World War officer and co-initiator of restoring Kalmyk autonomy, became in 1957 the first chair of the Elista city executive committee after the return from deportation and held the post until 1962. In a ruined city short of housing, water and electricity he organised the reception of returning trains and the provision of tens of thousands of families with housing, work, food, drinking water, medicines, schools and kindergartens. In 2026 a memorial plaque was unveiled at his house in Elista.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%94%D0%B6%D0%B8%D0%BC%D0%B1%D0%B8%D0%BD%D0%BE%D0%B2,_%D0%90%D0%BF%D1%83%D1%88_%D0%9C%D1%83%D1%82%D0%BB%D0%BE%D0%B2%D0%B8%D1%87",
+        "sourceLabel": "Wikipedia — Джимбинов, Апуш Мутлович; tegrk.ru / Степные вести 30.10.2026; kprf08.ru 30.10.2026; biography.wikireading.ru/344111"
       }
     ],
         "vocab": [
@@ -8273,8 +8289,6 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "petropavlovsk-kamchatsky": {
     "leadDe": "Für Petropavlovsk Kamchatsky gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
