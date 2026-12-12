@@ -2223,6 +2223,15 @@
         "aboutEn": "Ensign Nikolai Sherwood-Verny bought a plot in Zadneprovye beside the “Zdorovets” spring in 1863 and took over the Smolensk brewery. In 1874 he headed the Smolensk Joint-Stock Beer and Mead Company, which he founded with Moscow 1st-guild merchant Grigory Ginzburg and Novgorod-Seversky 1st-guild merchant Ivan Filatov. The plant won gold medals in Naples in 1883 and Paris in 1884.",
         "source": "https://534510.ru/varnica.html",
         "sourceLabel": "Varnitsa — history of Smolensk beer before the revolution (Sherwood-Verny)"
+      },
+      {
+        "name": "Пискарёвы · Piskarev",
+        "originDe": "Boris Sacharowitsch Piskarjow; Smolensker Kaufmann; Söhne Iwan, Matwei und Semjon, Kaufleute 1. Gilde, Hanf- und Getreidehandel nach Riga.",
+        "originEn": "Boris Zakharovich Piskarev; Smolensk merchant; sons Ivan, Matvey and Semyon, 1st-guild merchants, hemp and grain trade to Riga.",
+        "aboutDe": "Der Smolensker Kaufmann Boris Sacharowitsch Piskarjow ließ 1755 eine steinerne Kirche im Smolensker Awraamijew-Kloster errichten; sein Vater war 1712 aus Soldatensöhnen wegen seines Handelsgewerbes in den Smolensker Possad eingeschrieben worden. Sein ältester Sohn Iwan Borissowitsch, Kaufmann 1. Gilde und Präsident des Smolensker Gouvernementsmagistrats, trieb jährlich Handel mit Hanf und Getreide zum Rigaer Hafen im Wert von 40 000 Rubel und besaß eine Segeltuchfabrik; 1767 wählten ihn die Einwohner Smolensks zum Abgeordneten der Gesetzgebenden Kommission. Die jüngeren Söhne Matwei und Semjon, ebenfalls Kaufleute 1. Gilde, führten denselben Handel auf dem Wasserweg nach Riga im Wert von 20 000 Rubel und unterhielten in der Ratschewskaja-Sloboda Smolensks eine Hutfabrik, die 1774 von der Schließung bedroht war, aber erhalten blieb.",
+        "aboutEn": "The Smolensk merchant Boris Zakharovich Piskarev had a stone church built in the Smolensk Avraamiev Monastery in 1755; his father had been enrolled in the Smolensk posad in 1712 from among soldiers’ sons because of his trading business. His eldest son Ivan Borisovich, a 1st-guild merchant and president of the Smolensk gubernia magistrate, traded yearly in hemp and grain to the port of Riga, worth 40,000 rubles, and owned a sailcloth factory; in 1767 the inhabitants of Smolensk elected him deputy to the Legislative Commission. The younger sons Matvey and Semyon, also 1st-guild merchants, carried on the same trade by water to Riga, worth 20,000 rubles, and kept a hat factory in the Rachevskaya sloboda of Smolensk, which was threatened with closure in 1774 but was preserved.",
+        "source": "https://baza.vgd.ru/1/24925/",
+        "sourceLabel": "Всероссийское генеалогическое древо — Пискаревы, смоленская купеческая семья"
       }
     ],
     "vocab": [
@@ -2242,9 +2251,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "bryansk": {
     "leadDe": "Für Bryansk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -7137,6 +7144,15 @@
         "aboutEn": "Nikolai Dmitrievich Everstov was born in 1828 in the Namsky ulus, entered the Yakut meshchanstvo in 1852, and received a 3rd-guild certificate with 2,400 rubles of capital in 1860 and a 2nd-guild certificate in 1864. In the 1860s–1870s he organized wholesale fur trade with a wide network of agents, reached the Irbit and Nizhny Novgorod fairs, and had yearly turnovers of 200,000 to 800,000 rubles; in 1867–1878 he sold more than 50 lots of furs at Leipzig auctions, worth 865,000 rubles. In Yakutsk he had his own shop selling tea, manufactures, groceries, hardware and tobacco; in 1894 he became the first Yakut 1st-guild merchant and remained in that guild until 1913. In 1900 he founded the trading house “N. D. Everstov” in Yakutsk; in 1901 he received the title of commerce councillor and became an honorary citizen of Yakutsk; in 1915 his fortune was estimated at 1 million rubles.",
         "source": "https://journals.rcsi.science/1996-7853/article/download/463336/725964",
         "sourceLabel": "Kushnareva — Historical portrait of Yakut 1st-guild merchant N. D. Everstov"
+      },
+      {
+        "name": "Захаровы · Zakharov",
+        "originDe": "Pjotr Illarionowitsch Sacharow (geb. 1853); aus dem Ost-Kangalas-Ulus; jakutischer Kaufmann 2. Gilde; Großhandel und Handelsbauten in Jakutsk.",
+        "originEn": "Pyotr Illarionovich Zakharov (b. 1853); from the East Kangalas ulus; Yakutsk 2nd-guild merchant; wholesale trade and commercial buildings in Yakutsk.",
+        "aboutDe": "Pjotr Illarionowitsch Sacharow wurde 1853 im Dogdoginski-Nasleg des Ost-Kangalas-Ulus geboren; wegen knapper Heuwiesen brachte sein Vater ihn und seine Brüder Konstantin, Tichon und Fjodor nach Jakutsk, ließ sie in die Kleinbürgerschaft einschreiben und als Handlungsgehilfen arbeiten. Pjotr erhielt 1879 als erster der Brüder die 2. Kaufmannsgilde und eröffnete mehrere Geschäfte und Läden für Manufaktur-, Galanterie- und Kolonialwaren. Mit seinen Brüdern besaß er Anteile am Jakutsker Gostiny Dwor und bezog daraus Dividenden; er kaufte mehrere Hofstellen mit Gebäuden im Stadtzentrum und ein zweistöckiges Steinhaus mit fünf Läden, die er an andere Unternehmer vermietete, und handelte auf den Goldfeldern des Oljokminsker Bezirks. Er unterstützte das Jakutsker Mädchenprogymnasium und die Eparchialschule finanziell und wurde von der Stadtduma für 1890–1894 und 1894–1898 zum Kleinbürger- und Kaufmannsältesten gewählt.",
+        "aboutEn": "Pyotr Illarionovich Zakharov was born in 1853 in the Dogdoginsky nasleg of the East Kangalas ulus; because of a shortage of hayfields, his father took him and his brothers Konstantin, Tikhon and Fyodor to Yakutsk, had them enrolled in the meshchanstvo and placed them as shop assistants. In 1879 Pyotr was the first of the brothers to receive the 2nd merchant guild, and he opened several shops and stores selling manufactures, haberdashery and groceries. With his brothers he held shares in the Yakutsk Gostiny Dvor and received dividends from them; he bought several yard plots with buildings in the city centre and a two-storey stone house with five shops, which he rented to other entrepreneurs, and he traded at the goldfields of the Olyokminsk district. He funded the Yakutsk girls’ progymnasium and the diocesan school, and the city duma elected him meshchan and merchant starosta for 1890–1894 and 1894–1898.",
+        "source": "https://cyberleninka.ru/article/n/yakutskiy-kupets-petr-zaharov-predprinimatel-i-blagotvoritel",
+        "sourceLabel": "CyberLeninka — Антонов, Якутский купец Петр Захаров"
       }
     ],
     "vocab": [
@@ -7156,9 +7172,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "saint-petersburg": {
     "leadDe": "Für Saint Petersburg gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -11731,6 +11745,24 @@
         "aboutEn": "Andrey Petrovich Astrakhantsev, born on 15 October 1823 in Cheboksary, was a 1st-guild merchant and from 1885 an honorary citizen of the town. In 1867 he owned a wooden two-storey house, a house with a factory and outbuildings, and a vegetable garden; in the 1860s–1870s his bast-sack workshop employed 12 workers and produced 8,000 sacks a year. In 1894 he owned a four-run mill on the Cheboksarka and a tug steamer; ten years later he already had four mills, three houses and a shop, bought grain, and his wife Varvara Petrovna owned a barn at the wharf. He was merchant starosta in 1849 and city head in several terms, including 1868–1888.",
         "source": "https://ru.wikipedia.org/wiki/%D0%90%D1%81%D1%82%D1%80%D0%B0%D1%85%D0%B0%D0%BD%D1%86%D0%B5%D0%B2,_%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B9_%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D0%B8%D1%87",
         "sourceLabel": "Wikipedia — Андрей Петрович Астраханцев; bast-sack figures from Cheboksary crafts and industry"
+      },
+      {
+        "name": "Клюевы · Klyuev",
+        "originDe": "Wassili Klimentjewitsch Kljuew; Tscheboksaryer Kaufmann und Industrieller; Leder-, Talg- und Seifenwerke, Flussschiffe und Mühlen.",
+        "originEn": "Vasily Klementyevich Klyuev; Cheboksary merchant and industrialist; leather, tallow and soap works, river boats and mills.",
+        "aboutDe": "Die Kljuews sind in Tscheboksary seit der zweiten Hälfte des 17. Jahrhunderts bekannt; der reiche Kaufmann Klimenti Wassiljewitsch Kljuew (1713–1771) besaß dort ein Haus an der Tscheboksarka. Nach dem Tod des Vaters und des älteren Bruders Stepan (1733–1770) gingen Haus und Familienkapital an Wassili Klimentjewitsch Kljuew über, der das väterliche Geschäft ausbaute und ein großer Kaufmann und Industrieller wurde. Er besaß ein Lederwerk, eine Talgsiederei und eine Seifensiederei, Flussschiffe und Mühlen, führte Getreide, Talg und Häute zum Verkauf in den Petersburger Hafen aus und übernahm Aufträge zur Lieferung von staatlichem Salz in Städte an der Wolga. 1798 wurde sein Haus in Tscheboksary als Unterkunft für Kaiser Paul I. bestimmt.",
+        "aboutEn": "The Klyuevs are known in Cheboksary from the second half of the 17th century; the wealthy merchant Klementy Vasilyevich Klyuev (1713–1771) owned a house there on the Cheboksarka. After the death of his father and his elder brother Stepan (1733–1770), the house and the family capital passed to Vasily Klementyevich Klyuev, who expanded his father’s business and became a large merchant and industrialist. He owned a leather works, a tallow-melting works and a soap works, river boats and mills, exported grain, tallow and hides for sale to the port of St Petersburg, and took contracts to supply state salt to towns on the Volga. In 1798 his house in Cheboksary was assigned as lodging for Emperor Paul I.",
+        "source": "http://sovch.chuvashia.com/?p=153195",
+        "sourceLabel": "Советская Чувашия — Гусаров, дом Клюевых и Таланцевых в Чебоксарах"
+      },
+      {
+        "name": "Таланцевы · Talantsev",
+        "originDe": "Sinowi Michailowitsch Talanzew (um 1833–1868); Tscheboksaryer Kaufmann 1. Gilde; Getreidehandel, Bäckerei und Branntweinwerk; Handelshaus „Brüder Talanzew“.",
+        "originEn": "Zinovy Mikhailovich Talantsev (c. 1833–1868); Cheboksary 1st-guild merchant; grain trade, bakery and vodka works; trading house “Talantsev Brothers”.",
+        "aboutDe": "Michail Michailowitsch Talanzew (gestorben 1844) war Kaufmann 2. Gilde in Tscheboksary und Zarewokokschaisk und handelte mit Getreide. Sein Sohn Sinowi Michailowitsch (um 1833–1868), Kaufmann 1. Gilde in Tscheboksary und großer Getreidehändler, verwaltete 1860 den Getränkepachtbetrieb in Tscheboksary; ab 1863 war er Stadthaupt und ab 1865 zugleich Vorsitzender der Tscheboksaryer Semstwo-Verwaltung. Er legte in Tscheboksary einen öffentlichen Garten an und erreichte die Eröffnung einer städtischen öffentlichen Bank und einer Messe; er besaß eine Bäckerei, Speicher, zwei steinerne zweistöckige Häuser, ein Wein-Großlager und ein Branntweinwerk. Nach seinem Tod übernahm sein Bruder Michail Michailowitsch (um 1834–1875) die Geschäfte und unterhielt ab 1873 eine Anlegestelle in Tscheboksary; dessen Witwe Sofja Iwanowna, Tscheboksaryer Kaufmannsfrau 2. Gilde mit einem Jahresumsatz bis 40 000 Rubel (1885), hatte in Tscheboksary ein Hotel mit Gasthaus und ein Branntweinwerk. 1890 gründeten ihre Söhne das Handelshaus „Brüder Talanzew“.",
+        "aboutEn": "Mikhail Mikhailovich Talantsev (died 1844) was a 2nd-guild merchant of Cheboksary and Tsarevokokshaysk and traded in grain. His son Zinovy Mikhailovich (c. 1833–1868), a Cheboksary 1st-guild merchant and large grain trader, managed the liquor tax farm in Cheboksary in 1860; from 1863 he was city head and from 1865 also chairman of the Cheboksary zemstvo board. He laid out a public garden in Cheboksary and secured the opening of a municipal public bank and a fair; he owned a bakery, barns, two stone two-storey houses, a wholesale wine warehouse and a vodka works. After his death his brother Mikhail Mikhailovich (c. 1834–1875) took over the business and from 1873 kept a wharf in Cheboksary; his widow Sofya Ivanovna, a Cheboksary 2nd-guild merchant woman with yearly turnover of up to 40,000 rubles (1885), had a hotel with a tavern and a vodka works in Cheboksary. In 1890 her sons founded the trading house “Talantsev Brothers”.",
+        "source": "http://chuvenc.ru/show_Publication/537",
+        "sourceLabel": "Чувашская энциклопедия — Таланцевы"
       }
     ],
     "vocab": [
@@ -11751,8 +11783,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
-    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "vologda": {
     "leadDe": "Für Vologda gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
