@@ -7056,6 +7056,24 @@
         "aboutEn": "Viktor Anatolyevich Tyukhtiy, born 9 May 1959 in Ananyev (Odessa), joined the Anadyr sea port in 1981 after graduating from the Odessa Institute of Marine Engineers and held successive posts there before becoming general director in 2002. Under his leadership the enterprise includes the ports of Anadyr, Provideniya and Egvekinot — about 240,000 tonnes handled in a navigation year and roughly 20 own vessels, including the passenger ships Kamchatka and Kapitan Sotnikov, according to a 2025 interview. He chairs the Anadyr city council of deputies and holds, among other honours, the title Honorary Transport Worker of Russia.",
         "source": "https://morport.com/rus/about/board/tyuhtiy-viktor-anatolevich",
         "sourceLabel": "АСОП — Тюхтий Виктор Анатольевич; Администрация Анадыря — Совет депутатов; Крайний север — Когда загудят теплоходы (06.06.2025)"
+      },
+      {
+        "name": "Хваны · Khvan",
+        "originDe": "Wiktor Alexejewitsch Chwan; Leiter der Anadyrer Stadtverwaltung, 1997 gewählt, bis Ende 2003; zuvor im Seehafen und in der Stadt-/Bezirksexekutive; Ehrenbürger von Anadyr (2003).",
+        "originEn": "Viktor Alekseevich Khvan; head of the Anadyr city administration, elected in 1997, until the end of 2003; earlier at the sea port and in the city/district executive; honorary citizen of Anadyr (2003).",
+        "aboutDe": "Wiktor Alexejewitsch Chwan arbeitete vor der Stadtverwaltung im Anadyrer Seehafen und verbrachte nach eigenen Angaben zwölf Jahre im Stadtexekutivkomitee und der Stadtverwaltung; 1997 wurde er zum Stadtoberhaupt gewählt und blieb es bis Dezember 2003. In einem Text vom November 2003 beschrieb er Jahre ohne Geld in der Stadtkasse, in denen die Stadt dennoch nicht einfror, Wasser hatte, Schulen und Kindergärten offen blieben und ein Kinderheim eröffnet wurde; später gab es Mittel für Netz- und Hausreparaturen, Straßen und sogar Begrünung — die sichtbare Verwandlung des Ortes schrieb er ausdrücklich auch dem Gouverneur zu.",
+        "aboutEn": "Viktor Alekseevich Khvan worked at the Anadyr sea port before city government and, by his own account, spent twelve years in the city executive committee and the city administration; he was elected city head in 1997 and remained until December 2003. In a November 2003 text he described years when the city treasury had no money, yet the city did not freeze, always had water, schools and kindergartens stayed open, and a children’s shelter was opened; later there was money for repairing networks and houses, building roads and even landscaping — he credited the city’s visible transformation expressly also to the governor.",
+        "source": "https://anadyr.org/pub/viktor-hvan",
+        "sourceLabel": "anadyr.org — Виктор Хван (13.11.2003); Почётные жители Анадыря (novomariinsk.ru); Wikipedia Почётный гражданин Анадыря"
+      },
+      {
+        "name": "Николаевы · Nikolaev",
+        "originDe": "Leonid Anatoljewitsch Nikolajew (* 1971); Leiter des Stadtkreises Anadyr 8.9.2019–18.9.2024; seither Vorsitzender der Duma des Tschuktschischen AO.",
+        "originEn": "Leonid Anatolyevich Nikolaev (b. 1971); head of the Anadyr urban okrug 8 Sept 2019–18 Sept 2024; since then chair of the Duma of Chukotka Autonomous Okrug.",
+        "aboutDe": "Leonid Anatoljewitsch Nikolajew, geboren am 29. Mai 1971 in Seimtschan, wurde am 8. September 2019 zum Leiter des Stadtkreises Anadyr gewählt und blieb es bis zum 18. September 2024. In einem Interview Anfang 2021 nannte er die erste städtische Subvention an die Hausverwaltungen für den Treppenhausreparatur — die Zahl der reparierten Aufgänge stieg auf 38 — sowie die Pflege der Kinderspielplätze und die Erschließung von Einfamilienhaus-Grundstücken an der oberen Otke-Straße mit Wärme-, Wasser- und Abwassernetzen. Seit dem 20. September 2024 ist er Vorsitzender der Duma des Tschuktschischen AO.",
+        "aboutEn": "Leonid Anatolyevich Nikolaev, born 29 May 1971 in Seymchan, was elected head of the Anadyr urban okrug on 8 September 2019 and held the post until 18 September 2024. In an early-2021 interview he cited the city’s first subsidy to management companies for entrance-hall repairs — raising repaired entrances to 38 — plus year-round upkeep of children’s playgrounds and bringing heat, water and sewerage to individual-housing plots on upper Otke Street. Since 20 September 2024 he has chaired the Duma of Chukotka Autonomous Okrug.",
+        "source": "https://ks87.ru/articles/stolitsa/news_12311/",
+        "sourceLabel": "Крайний север — «К критике отношусь положительно» (22.01.2021); Wikipedia — Николаев, Леонид Анатольевич"
       }
     ],
     "vocab": [
@@ -7076,8 +7094,6 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "salekhard": {
     "leadDe": "Für Salekhard gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
