@@ -111,13 +111,13 @@
     },
     "powerful": [
       {
-        "name": "Гуркины · Gurkin",
-        "originDe": "Grigori Gurkin und die Gurkins sind eine bekannte altaische Künstlerfamilie; Gorno-Altaisk ist die Hauptstadt.",
-        "originEn": "Grigory Gurkin and the Gurkins are a well-known Altai artist family; Gorno-Altaysk is the capital.",
-        "aboutDe": "Grigori Iwanowitsch Tschoros-Gurkin (1870–1937) wurde in Ulala (heute Gorno-Altaisk) geboren, studierte an der Kunstakademie bei Schischkin und wurde der erste professionelle altaische Landschaftsmaler. 1918 wirkte er an der Gründung der altaischen Selbstverwaltung in Ulala mit. Ein Denkmal in Gorno-Altaisk ehrt ihn.",
-        "aboutEn": "Grigory Ivanovich Choros-Gurkin (1870–1937) was born in Ulala (today Gorno-Altaysk), studied at the Academy under Shishkin, and became the first professional Altaian landscape painter. In 1918 he helped establish Altai self-government in Ulala. A monument in Gorno-Altaysk honours him.",
-        "source": "https://en.wikipedia.org/wiki/Grigory_Gurkin",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Grigory_Gurkin"
+        "name": "Тобоковы · Tobokov",
+        "originDe": "Michail Wassiljewitsch Tobokow; Weinfladen und Häuser am Basarplatz in Ulala.",
+        "originEn": "Mikhail Vasilyevich Tobokov; wine shop and houses on Ulala bazaar square.",
+        "aboutEn": "Mikhail Vasilyevich Tobokov, among the richest men of his day and last-but-one zaisan of the Komdosh seok, headed an Ulala (today Gorno-Altaysk) merchant dynasty tied to Siberian trade capital. By 1897 the Tobokovs ran a bazaar shop with about 3,000 rubles clear yearly profit; son Daniil opened his own premises on the square in 1904, and in 1910 Mikhail built a two-storey brick house with six rooms upstairs, four below, a stone storeroom and a shop—today part of GAGU campus.",
+        "aboutDe": "Michail Wassiljewitsch Tobokow, einer der reichsten Männer seiner Zeit und vorletzter Zaisan des Seoks Komdosch, stand einer Ulalaer (heute Gorno-Altaisk) Kaufmannsdynastie mit Verbindungen zum sibirischen Handelskapital vor. Bis 1897 betrieben die Tobokows einen Basarladen mit etwa 3000 Rubel Reingewinn im Jahr; Sohn Daniil eröffnete 1904 eigene Räume am Platz, und 1910 baute Michail ein zweistöckiges Backsteinhaus mit sechs Zimmern oben, vier unten, Steinspeicher und Laden – heute Teil des GAGU-Campus.",
+        "source": "https://www.gorno-altaisk.info/news/166366",
+        "sourceLabel": "Gorno-Altaisk.info — Ulala merchant Tobokov"
       }
     ],
     "vocab": [
@@ -250,15 +250,6 @@
     },
     "powerful": [
       {
-        "name": "Шереметевы · Sheremetev",
-        "originDe": "Scheremetew spielte in der Pskower Regionalgeschichte eine Rolle.",
-        "originEn": "Sheremetev played a role in Pskov regional history.",
-        "aboutDe": "Im „Pskower Sitz“ 1615 verteidigte Michail Scheremetew die Stadt gegen die Schweden und fiel bei der Belagerung. Die Scheremetews verbanden damit Militärkommando mit der Festungsstadt an der Westgrenze.",
-        "aboutEn": "In the 1615 “Pskov siege,” Mikhail Sheremetev defended the city against the Swedes and fell during the siege. The Sheremetevs thus linked military command to the western frontier fortress. The name belongs to Pskov’s documented defence history.",
-        "source": "http://www.russiancity.ru/books/b81.htm",
-        "sourceLabel": "http://www.russiancity.ru/books/b81.htm"
-      },
-      {
         "name": "Поганкины · Pogankin",
         "originDe": "Sergei Iwanowitsch Pogankin; Gostinaja Sotnja, Pogankin-Paläste.",
         "originEn": "Sergey Ivanovich Pogankin; Gostinaya Sotnya, Pogankin Chambers.",
@@ -295,8 +286,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "krasnodar": {
     "leadDe": "Für Krasnodar gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -578,7 +569,17 @@
         }
       ]
     },
-    "powerful": [],
+    "powerful": [
+      {
+        "name": "Хавшановы · Khavshanov",
+        "originDe": "Kaufleute Hawschanow; Bankbau in Batalpaschinsk.",
+        "originEn": "Khavshanov merchants; bank building in Batalpashinsk.",
+        "aboutEn": "In the early twentieth century the merchants Mamontov and Khavshanov built the Mutual Credit Society bank in Batalpashinsk (today Cherkessk) at Krasnoarmeyskaya 60, a stone-and-timber heritage building with banking halls below and living rooms above. The Batalpashinsk Mutual Credit Society was founded in 1909 to lend to local trade and industry; Khavshanov shops are also named among the settlement’s lit commercial premises of the period.",
+        "aboutDe": "Anfang des 20. Jahrhunderts errichteten die Kaufleute Mamontow und Hawschanow das Bankgebäude der Gesellschaft gegenseitigen Kredits in Batalpaschinsk (heute Tscherkessk) an der Krasnoarmeiskaja 60, ein steinern-hölzernes Denkmal mit Bankräumen unten und Wohnräumen oben. Die Batalpaschinsker Gesellschaft gegenseitigen Kredits wurde 1909 zur Kreditvergabe an Handel und Gewerbe gegründet; Hawschanow-Läden werden unter den beleuchteten Geschäftsräumen der Siedlung genannt.",
+        "source": "https://museumkchr.ru/200-letie-cherkesska/1371-zdanie-banka-obschestva-vzaimnogo-kredita-bylo-postroeno-kupcami-mamontovym-i-havshanovymi.html",
+        "sourceLabel": "KCHR museum — Mutual Credit bank, Cherkessk"
+      }
+    ],
     "vocab": [
       {
         "de": "der Familienname",
@@ -597,8 +598,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Für diese Stadt sind hier keine besonders gut belegten, namentlich genannten mächtigen oder vermögenden Familien hinterlegt; die Plätze bleiben leer, statt sie mit ungeprüften Namen aufzufüllen.",
-    "powerfulNoteEn": "No especially well-documented, named powerful or wealthy families are stored here for this city; slots stay empty rather than padding with unverified names."
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "nalchik": {
     "leadDe": "Für Nalchik gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -709,13 +710,13 @@
     },
     "powerful": [
       {
-        "name": "Барановы · Baranov",
-        "originDe": "Naltschiker Händler und Schulmäzene.",
-        "originEn": "Nalchik traders and school patrons.",
-        "aboutDe": "Iwan Baranow, als Pjatigorsker Kleinbürger in der Sloboda Naltschik handelnd, finanzierte jahrelang Reparaturen der Naltschiker Michailow-Mädchenschule. Archivquellen nennen seine materielle Hilfe.",
-        "aboutEn": "Ivan Baranov, a Pyatigorsk burgher trading in the Nalchik settlement, funded repairs of the Nalchik Mikhailov girls’ school for years. Archival sources record his material help.",
+        "name": "Калмыковы · Kalmykov",
+        "originDe": "Wassili Jemeljanowitsch Kalmykow; Großgrundbesitzer und Unternehmer in Naltschik.",
+        "originEn": "Vasily Yemelyanovich Kalmykov; large landowner and entrepreneur in Nalchik.",
+        "aboutEn": "Vasily Yemelyanovich Kalmykov, a major Nalchik-district landowner, ran horse and sheep breeding, a mill and oil press, brick and tile works, and grain trade, and drove horses for sale to Turkey and Iran. As a district landowner he was eligible for the 1906 State Duma elections, sat on the Terek Agricultural Society council (1911–1912), and funded local charities; he is a central figure in Viktor Kotlyarov’s book on Nalchik merchant families.",
+        "aboutDe": "Wassili Jemeljanowitsch Kalmykow, großer Grundbesitzer im Naltschiker Bezirk, betrieb Pferde- und Schafzucht, Mühle und Ölpresse, Ziegel- und Dachziegelwerke sowie Getreidehandel und trieb Pferde zum Verkauf nach Türkei und Iran. Als Bezirksgrundbesitzer war er 1906 zu den Wahlen zur Staatsduma zugelassen, saß 1911–1912 im Rat der Terekschen Landwirtschaftsgesellschaft und stiftete lokal; er steht im Zentrum von Wiktor Kotljarows Buch über Naltschiker Kaufmannsfamilien.",
         "source": "https://kbrria.ru/kultura/v-nalchike-vyshla-kniga-o-dorevolyucionnyh-kupcah-15957",
-        "sourceLabel": "https://kbrria.ru/kultura/v-nalchike-vyshla-kniga-o-dorevolyucionnyh-kupcah-15957"
+        "sourceLabel": "KBR RIA — Kotlyarov, Nalchik merchant families"
       }
     ],
     "vocab": [
@@ -1272,7 +1273,17 @@
         }
       ]
     },
-    "powerful": [],
+    "powerful": [
+      {
+        "name": "Воробьёвы · Vorobyov",
+        "originDe": "Konstantin Petrowitsch Worobjow; Fischereien und Kühlhaus in Port-Petrowsk.",
+        "originEn": "Konstantin Petrovich Vorobyov; fisheries and cold store in Port-Petrovsk.",
+        "aboutEn": "Astrakhan 1st-guild merchant Konstantin Petrovich Vorobyov opened several fisheries north of Petrovsk (today Makhachkala) in 1892 and then built in Petrovsk-Kavkazsky a cold store, a cooperage and an artificial fish-freezing plant—the first industrial use of cold in the Caucasus. With brothers Ivan and Vasily he had formed the firm Brothers Vorobyov for Caspian fishing and trade; the Port-Petrovsk plants supplied southern Russian cities and shaped the town’s fish-industry shoreline.",
+        "aboutDe": "Der Astrachaner Kaufmann 1. Gilde Konstantin Petrowitsch Worobjow eröffnete 1892 mehrere Fischereien nördlich von Petrowsk (heute Machatschkala) und baute in Petrowsk-Kawkasski Kühlhaus, Böttcherei und eine künstliche Fischgefrieranlage – die erste industrielle Kälteanwendung im Kaukasus. Mit den Brüdern Iwan und Wassili hatte er die Firma Brüder Worobjow für kaspische Fischerei und Handel gegründet; die Port-Petrowsker Anlagen belieferten südliche russische Städte und prägten die Fischerei-Uferzone der Stadt.",
+        "source": "http://historybiz.ru/vorobev-konstantin-petrovich.html",
+        "sourceLabel": "History of Russian Entrepreneurship — K. P. Vorobyov"
+      }
+    ],
     "vocab": [
       {
         "de": "der Familienname",
@@ -1291,8 +1302,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Für diese Stadt sind hier keine besonders gut belegten, namentlich genannten mächtigen oder vermögenden Familien hinterlegt; die Plätze bleiben leer, statt sie mit ungeprüften Namen aufzufüllen.",
-    "powerfulNoteEn": "No especially well-documented, named powerful or wealthy families are stored here for this city; slots stay empty rather than padding with unverified names."
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "murmansk": {
     "leadDe": "Für Murmansk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -1401,17 +1412,7 @@
         }
       ]
     },
-    "powerful": [
-      {
-        "name": "Ляхницкие · Lyakhnitsky",
-        "originDe": "Walerian Jewgenjewitsch Ljachnizki; Projekt des Murmansker Hafens.",
-        "originEn": "Valerian Yevgenyevich Lyakhnitsky; Murmansk port project.",
-        "aboutDe": "Walerian Jewgenjewitsch Ljachnizki war Erkunder und Autor des Projekts für den Murmansker Handelshafen. Regionale Kulturquellen führen ihn unter den Begründern der Hafenstadt.",
-        "aboutEn": "Valerian Yevgenyevich Lyakhnitsky was a surveyor and author of the Murmansk commercial port project. Regional culture sources list him among the founders of the port city.",
-        "source": "https://ke-culture.gov-murman.ru/slovnik/?ELEMENT_ID=97184",
-        "sourceLabel": "Мурманская культура — Ляхницкий"
-      }
-    ],
+    "powerful": [],
     "vocab": [
       {
         "de": "der Familienname",
@@ -1430,8 +1431,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Für diese Stadt sind hier keine besonders gut belegten, namentlich genannten mächtigen oder vermögenden Familien hinterlegt; die Plätze bleiben leer, statt sie mit ungeprüften Namen aufzufüllen.",
+    "powerfulNoteEn": "No especially well-documented, named powerful or wealthy families are stored here for this city; slots stay empty rather than padding with unverified names."
   },
   "petrozavodsk": {
     "leadDe": "Für Petrozavodsk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -1984,7 +1985,17 @@
         }
       ]
     },
-    "powerful": [],
+    "powerful": [
+      {
+        "name": "Павловы · Pavlov",
+        "originDe": "Grigori Pawlow; Kaufmannshaus an der Bolschaja Sowetskaja.",
+        "originEn": "Grigory Pavlov; merchant house on Bolshaya Sovetskaya.",
+        "aboutEn": "Merchant Grigory Pavlov built up the Pavlov house in Smolensk (1889, architect Mikhail Meishner) on a plot bought earlier by merchant Elizaveta Pavlova overlooking the Assumption Cathedral; he lived there with his family and kept a fashion shop on the ground floor. He owned several income houses in the city whose lower floors were let as shops; a third storey was added in 1903. The building is today’s Dom Knigi at Bolshaya Sovetskaya and Kozlova.",
+        "aboutDe": "Kaufmann Grigori Pawlow ließ in Smolensk das Pawlow-Haus (1889, Architekt Michail Meischner) auf einem früher von der Kaufmannsfrau Jelisaweta Pawlowa gekauften Grundstück mit Blick auf die Uspenski-Kathedrale errichten; er wohnte dort mit der Familie und führte im Erdgeschoss einen Modewarenladen. Ihm gehörten mehrere Mietshäuser in der Stadt, deren untere Stockwerke als Läden vermietet wurden; 1903 wurde ein drittes Geschoss aufgesetzt. Das Gebäude ist heutiger Dom Knigi an Bolschaja Sowetskaja und Koslowa.",
+        "source": "https://www.smoladmin.ru/o-smolenske/turizm/dostoprimechatelnosti/arhitektura/dom-knigi-byvshij-dom-kupca-pavlova/",
+        "sourceLabel": "Smolensk city admin — Dom Knigi (Pavlov house)"
+      }
+    ],
     "vocab": [
       {
         "de": "der Familienname",
@@ -2003,8 +2014,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Für diese Stadt sind hier keine besonders gut belegten, namentlich genannten mächtigen oder vermögenden Familien hinterlegt; die Plätze bleiben leer, statt sie mit ungeprüften Namen aufzufüllen.",
-    "powerfulNoteEn": "No especially well-documented, named powerful or wealthy families are stored here for this city; slots stay empty rather than padding with unverified names."
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "bryansk": {
     "leadDe": "Für Bryansk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -2281,15 +2292,6 @@
     },
     "powerful": [
       {
-        "name": "Анненковы · Annenkov",
-        "originDe": "Iwan Petrowitsch Annenkow (1711–1784); Kursker Adelsmarschall, Gut Karmanowo.",
-        "originEn": "Ivan Petrovich Annenkov (1711–1784); Kursk marshal of nobility, Karmanovo estate.",
-        "aboutDe": "Iwan Petrowitsch Annenkow (1711–1784), Kursker Gutsbesitzer und Gouvernements-Adelsmarschall, verdreifachte in 40 Jahren seine Güter auf rund 4.000 Desjatinen und etwa 150 Leibeigene; Hauptsitz war Karmanowo, daneben Scherebzowo, Lebjaschje und Mokwa. Er unterhielt ein Leibeigenentheater und ließ Archivquellen zur Kursker Geschichte kopieren.",
-        "aboutEn": "Ivan Petrovich Annenkov (1711–1784), Kursk landowner and provincial marshal of the nobility, tripled his estates in 40 years to about 4,000 desyatins and some 150 serfs; the head seat was Karmanovo, with Zherebtsovo, Lebyazhye and Mokva besides. He kept a serf theatre and had archival sources on Kursk history copied.",
-        "source": "https://nashural.ru/russia/usadba-annenkova/",
-        "sourceLabel": "Наш Урал — Усадьба Анненковых (Карманово)"
-      },
-      {
         "name": "Новосильцевы · Novosiltsev",
         "originDe": "Georgi Alexandrowitsch Nowosilzew (1845–?); Kaufmann 1. Gilde, Stadthaupt.",
         "originEn": "Georgy Alexandrovich Novosiltsev (1845–?); 1st-guild merchant, town head.",
@@ -2343,7 +2345,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "belgorod": {
     "leadDe": "Für Belgorod gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -2629,15 +2633,6 @@
         "sourceLabel": "Wikipedia — Тулиновы"
       },
       {
-        "name": "Веневитиновы · Venevitinov",
-        "originDe": "Anton Lawrentjewitsch Wenevitinow; Novoživotinnoe; Aufseher der Woronescher Schiffbauwälder 1696.",
-        "originEn": "Anton Lavrentyevich Venevitinov; Novozhivotinnoe; overseer of Voronezh ship-timber forests 1696.",
-        "aboutDe": "Terenti Wenevitinow erhielt in den frühen 1620ern Land bei Životinnoe; Enkel Lawrenti und Sohn Anton gründeten Ende des 17. Jh. Novoživotinnoe am Don. Peter I. ernannte Anton 1696 zum Aufseher der Woronescher und Usmanschen Wälder für den Schiffbau. Die steinerne Herrenhaus-Anlage dort ist heute das Museumsgut D. W. Wenevitinows; der Dichter Dmitri verbrachte Sommer auf dem Gut.",
-        "aboutEn": "Terenty Venevitinov received land near Zhivotinnoe in the early 1620s; grandson Lavrenty and son Anton founded Novozhivotinnoe on the Don in the late 17th century. Peter I appointed Anton in 1696 overseer of the Voronezh and Usman forests for ship timber. The stone manor there is today the D. V. Venevitinov museum-estate; poet Dmitry spent summers on the estate.",
-        "source": "https://voronezhliter.ru/muzei/muzej-usadba-dv-venevitinova/",
-        "sourceLabel": "Voronezh Literary Museum — Venevitinov estate"
-      },
-      {
         "name": "Самофаловы · Samofalov",
         "originDe": "Brüder Samofalow; Glockenwerke 1814/1827; D. G. Samofalow, Hotel «Zentralnaja».",
         "originEn": "Samofalov brothers; bell foundries 1814/1827; D. G. Samofalov, Hotel Tsentralnaya.",
@@ -2682,7 +2677,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "rostov-on-don": {
     "leadDe": "Für Rostov On Don gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -5463,15 +5460,6 @@
     },
     "powerful": [
       {
-        "name": "Максимовы · Maksimov",
-        "originDe": "Die Maximows erscheinen in Zarizyner Kaufmannsgeschichte als namentliches Haus.",
-        "originEn": "The Maksimovs appear in Tsaritsyn merchant history as a named house.",
-        "aboutDe": "Maximow erscheint in Zarizyner Kaufmannsverzeichnissen neben Lapschin und Woronin als namentliches Handelshaus am Wolgahafen. Getreideexport prägte das Geschäft. Die Stadtgeschichte führt den Namen unter den dokumentierten Häusern Zarizyns.",
-        "aboutEn": "Maksimov appears in Tsaritsyn merchant directories beside Lapshin and Voronin as a named trading house at the Volga port. Grain export shaped the business. City history lists the name among Tsaritsyn’s documented houses.",
-        "source": "https://en.wikipedia.org/wiki/Volgograd",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Volgograd"
-      },
-      {
         "name": "Репниковы · Repnikov",
         "originDe": "Repnikow-Kaufleute erscheinen in Zarizyner/Wolgograder Quellen.",
         "originEn": "Repnikov merchants appear in Tsaritsyn/Volgograd sources.",
@@ -5525,7 +5513,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "simferopol": {
     "leadDe": "Für Simferopol gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -5643,15 +5633,6 @@
         "aboutEn": "Efraim Simonovich Kefeli opened a canning factory in Simferopol in 1898; Iosif-Shelomo Moiseyevich Kefeli rose from meshchanin to merchant and lived in his own house at Fontannaya 18. The Kefelis rank among the documented Karaite business houses of the guberniya capital.",
         "source": "https://journal.tversu.ru/index.php/history/article/download/1312/941/1894",
         "sourceLabel": "Тверской университет — промышленность Симферополя"
-      },
-      {
-        "name": "Дуваны · Duvan (Shabbetay)",
-        "originDe": "Schabetaj Weniaminowitsch Duwan; Anwalt, Stadtduma, Haus Lenin-Str. 11.",
-        "originEn": "Shabbetay Veniaminovich Duvan; lawyer, city duma, Lenin St 11 house.",
-        "aboutDe": "Schabbetaj Duwan war in der späten Zarenzeit als Anwalt tätig und hielt Immobilien in Simferopol. Er ist nicht zu verwechseln mit Semjon Duwan, dem bekannten Stadtoberhaupt von Jewpatorija.",
-        "aboutEn": "Shabbetay Duvan practised law and held real estate in Simferopol in the late imperial period. He is distinct from Semyon Duvan, the well-known city head of Yevpatoria.",
-        "source": "https://ru.wikipedia.org/wiki/%D0%94%D0%BE%D0%BC_%D0%A8%D0%B0%D0%B1%D0%B5%D1%82%D0%B0%D1%8F_%D0%94%D1%83%D0%B2%D0%B0%D0%BD%D0%B0",
-        "sourceLabel": "Wikipedia — Дом Шабетая Дувана"
       }
     ],
     "vocab": [
@@ -5672,8 +5653,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "magadan": {
     "leadDe": "Für Magadan gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -6342,7 +6323,17 @@
         }
       ]
     },
-    "powerful": [],
+    "powerful": [
+      {
+        "name": "Терентьевы · Terentyev",
+        "originDe": "Ossip Terentjew; Kaufmannsusadba in Obdorsk (Salechard).",
+        "originEn": "Osip Terentyev; merchant estate in Obdorsk (Salekhard).",
+        "aboutEn": "Osip Terentyev, an Obdorsk (today Salekhard) merchant of a long-settled local dynasty, traded furs, fish and meat and took part in town charity; his wooden town estate with house, gates and barn is the okrug’s only restored merchant museum-estate. The barn still shows boats, nets and sturgeon gear from that trade; after years as a communal flat the complex was rebuilt from the foundations and reopened as a museum of Obdorsk merchant life.",
+        "aboutDe": "Ossip Terentjew, Obdorisker (heute Salechard) Kaufmann einer alteingesessenen Dynastie, handelte mit Pelz, Fisch und Fleisch und stiftete in der Siedlung; seine hölzerne Stadtsusadba mit Haus, Toren und Speicher ist die einzige restaurierte Kaufmanns-Museumssusadba des Kreises. Der Speicher zeigt noch Boote, Netze und Störfanggerät aus diesem Handel; nach Jahren als Kommunalwohnung wurde der Komplex vom Fundament her wiederaufgebaut und als Museum des Obdorisker Kaufmannslebens eröffnet.",
+        "source": "https://yamal-media.ru/news/21545",
+        "sourceLabel": "Yamal-Media — Terentyev merchant estate reopening"
+      }
+    ],
     "vocab": [
       {
         "de": "der Familienname",
@@ -6361,8 +6352,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Für diese Stadt sind hier keine besonders gut belegten, namentlich genannten mächtigen oder vermögenden Familien hinterlegt; die Plätze bleiben leer, statt sie mit ungeprüften Namen aufzufüllen.",
-    "powerfulNoteEn": "No especially well-documented, named powerful or wealthy families are stored here for this city; slots stay empty rather than padding with unverified names."
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "naryan-mar": {
     "leadDe": "Für Naryan Mar gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -7554,15 +7545,6 @@
         "aboutEn": "The Chizhovs were documented Ufa timber merchants with landholdings, honorary citizenship and charity. Regional studies by Zinaida Gudkova cover their forestry enterprises on the Belaya tied to the city of Ufa.",
         "source": "https://belprost.ru/articles/kraevedenie/2026-05-12/zinaida-gudkova-ufimskie-lesopromyshlenniki-chizhovy-3200733",
         "sourceLabel": "belprost — Уфимские лесопромышленники Чижовы"
-      },
-      {
-        "name": "Стахеевы · Stakheev (Ufa office)",
-        "originDe": "Handels-Industrie-Genossenschaft Iwan Stachejew; Ufaer Kontor.",
-        "originEn": "Ivan Stakheev trading-industrial partnership; Ufa office.",
-        "aboutDe": "Das Handels- und Industrieunternehmen „Iwan Stachejew und Co.“ unterhielt 1907–1913 eine dokumentierte Ufaer Kontor. Archivfonds I-314 umfasst drei Akten zu dieser Ufaer Filiale der Stachejews.",
-        "aboutEn": "The trading-industrial partnership “Ivan Stakheev & Co.” kept a documented Ufa office in 1907–1913. Archive fund I-314 holds three files for that Ufa branch of the Stakheev firm.",
-        "source": "https://ufagen.ru/fund/6782",
-        "sourceLabel": "ufagen — Уфимская контора Стахеевых"
       }
     ],
     "vocab": [
@@ -7583,8 +7565,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "yekaterinburg": {
     "leadDe": "Für Yekaterinburg gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -8164,6 +8146,15 @@
         "aboutEn": "Andrei Mikhailovich Nosov (1814–1893), merchant and honorary citizen of Tambov (1883), grew rich on cattle trade, bought over 6,000 desyatins in Borisoglebsk district, and in 1869 founded the city almshouse with four stone blocks plus overnight shelter, free clinic and craft school—about 700 people supported. Tambov bore his name in street and square.",
         "source": "https://tambweb.ru/%D0%9D%D0%9E%CC%81%D0%A1%D0%9E%D0%92_%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B9_%D0%9C%D0%B8%D1%85%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%D0%B8%D1%87",
         "sourceLabel": "Тамбовская энциклопедия — Носов Андрей Михайлович"
+      },
+      {
+        "name": "Асеевы · Aseev",
+        "originDe": "Michail Wassiljewitsch Assejew; Villa in Tambow.",
+        "originEn": "Mikhail Vasilyevich Aseev; mansion in Tambov.",
+        "aboutEn": "Mikhail Vasilyevich Aseev (1858–1933), 1st-guild merchant and honorary citizen of Tambov (1915), co-founded the trading house “Brothers M. and V. Aseev” with cloth mills and owned shops and income houses in Tambov as well as a riverside mansion and park on the Tsna (Kekushev, 1905), now the Aseev Estate museum. He sat on the Tambov city duma and many civic boards and funded schools, churches and charities in the city.",
+        "aboutDe": "Michail Wassiljewitsch Assejew (1858–1933), Kaufmann 1. Gilde und Ehrenbürger von Tambow (1915), gründete mit das Handelshaus «Brüder M. und W. Assejew» mit Tuchfabriken und besaß Läden und Mietshäuser in Tambow sowie eine Villenanlage mit Park an der Zna (Kekuschew, 1905), heute Museum «Usadba Assejewych». Er saß in der Tambower Stadtduma und zahlreichen städtischen Gremien und stiftete für Schulen, Kirchen und Wohlfahrt in der Stadt.",
+        "source": "https://tambweb.ru/АСЕ́ЕВ_Михаил_Васильевич",
+        "sourceLabel": "Tambov encyclopedia — M. V. Aseev"
       }
     ],
     "vocab": [
@@ -8184,8 +8175,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "tomsk": {
     "leadDe": "Für Tomsk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -8492,7 +8483,7 @@
         "name": "Ушковы · Ushkov",
         "originDe": "P. K. Uschkow; Chemiewerk in Kasan (Admiralteiskaja Sloboda); Haus Uschkowa, Kremljowskaja.",
         "originEn": "P. K. Ushkov; Kazan chemical plant (Admiralteyskaya Sloboda); Ushkova house, Kremlevskaya.",
-        "aboutDe": "Das «To­warischtschestwo chemitscheskich sawodow P. K. Uschkowa» betrieb neben Bondjuga/Kokschan ein Chemiewerk in Kasan (Bolschaja Admiralteiskaja Sloboda) und eine Verkaufskontor in der Stadt. 1904–1907 ließ S. N. Uschkowa, Ehefrau des Unternehmers A. K. Uschkow, nach Plan von K. L. Müfke den Palast an der Kremljowskaja errichten (heute Nationalbibliothek Tatarstans).",
+        "aboutDe": "Das «To­warischtschestwo chemitscheskich sawodow P. K. Uschkowa» betrieb neben Bondjuga/Kokschan ein Chemiewerk in Kasan (Bolschaja Admiralteiskaja Sloboda) und ein Verkaufskontor in der Stadt. 1904–1907 ließ S. N. Uschkowa, Ehefrau des Unternehmers A. K. Uschkow, nach Plan von K. L. Müfke den Palast an der Kremljowskaja errichten (heute Nationalbibliothek Tatarstans).",
         "aboutEn": "The Partnership of P. K. Ushkov Chemical Works ran, besides Bondyuga/Kokshan, a chemical plant in Kazan (Bolshaya Admiralteyskaya Sloboda) and a sales office in the city. In 1904–1907 Z. N. Ushkova, wife of industrialist A. K. Ushkov, had K. L. Myufke build the mansion on Kremlevskaya Street (now the National Library of Tatarstan).",
         "source": "https://tatarica.org/ru/razdely/kultura/iskusstvo/arhitektura/zdaniya-i-sooruzheniya/ushkovoj-dom",
         "sourceLabel": "Tatarica — Ушковой дом; also Ushkov partnership sketch"
@@ -8644,22 +8635,13 @@
         "sourceLabel": "Wikipedia — Yazykov House"
       },
       {
-        "name": "Гончаровы · Goncharov",
-        "originDe": "Simbirsker Adels- und Kaufmannsfamilie; I. A. Gontscharow.",
-        "originEn": "Simbirsk noble/merchant family; I. A. Goncharov.",
-        "aboutDe": "Iwan Alexandrowitsch Gontscharow (1812–1891), Autor von Oblomow, wurde in Simbirsk in eine Kaufmanns- und Beamtenfamilie geboren; Getreide- und Handelsgeschäft der Familie finanzierten seine Ausbildung. Das Gontscharow-Museum in Uljanowsk bewahrt das Familienhaus und bindet den Namen an die Stadt.",
-        "aboutEn": "Ivan Alexandrovich Goncharov (1812–1891), author of Oblomov, was born in Simbirsk to a merchant-official household; the family grain and trade business funded his education. The Goncharov Memorial Museum in Ulyanovsk occupies the preserved family house and anchors the name to the city.",
-        "source": "https://en.wikipedia.org/wiki/Ivan_Goncharov",
-        "sourceLabel": "Wikipedia — Ivan Goncharov"
-      },
-      {
-        "name": "Карамзины · Karamzin",
-        "originDe": "Simbirsker Adelsfamilie; N. M. Karamzin.",
-        "originEn": "Simbirsk noble family; N. M. Karamzin.",
-        "aboutDe": "Nikolai Michailowitsch Karamzin (1766–1826), Autor der Geschichte des russischen Staates, nannte 1815 das Gouvernement Simbirsk als Geburtsort. Das zweistöckige Haus seines älteren Bruders Wassili Michailowitsch am Wenez (Ecke heutige Proletarskaja/Plastowa) blickte auf die Wolga; 1804 an die Krone verkauft, ist es das bestbelegte Karamzin-Stadthaus in Simbirsk/Uljanowsk.",
-        "aboutEn": "Nikolai Mikhailovich Karamzin (1766–1826), author of the History of the Russian State, named Simbirsk Governorate as his birthplace in his 1815 autobiography. His elder brother Vasily Mikhailovich’s two-storey house on the Venets (corner of today’s Proletarskaya / Plastova) faced the Volga; sold to the treasury in 1804, it is the best-documented Karamzin town house in Simbirsk/Ulyanovsk.",
-        "source": "https://www.karamzin.mukcbs.org/",
-        "sourceLabel": "Karamzin house museum — Venets"
+        "name": "Акчурины · Akchurin",
+        "originDe": "Kuramscha Abdullowitsch Aktschurin; Steinhaus und Moschee an der Losewaja in Simbirsk.",
+        "originEn": "Kuramsha Abdullovich Akchurin; stone house and mosque on Losevaya in Simbirsk.",
+        "aboutEn": "The Akchurins rose from wool dealing to one of Russia’s leading Tatar cloth houses: Kuramsha Abdullovich (1796–1868) bought the Guryevka cloth factory in 1862 and lived on Losevaya (today Federatsii) in Simbirsk, rebuilding a stone mansion with wing and store beside the bazaar. He founded Simbirsk’s first mosque on that street (from 1905 the cathedral mosque); by the late nineteenth century the clan ran cloth mills at Guryevka, Starotimoshkino and other sites and ranked among the empire’s top cloth manufacturers.",
+        "aboutDe": "Die Aktschurins stiegen vom Wollhandel zu einem der führenden tatarischen Tuchhäuser Russlands auf: Kuramscha Abdullowitsch (1796–1868) kaufte 1862 die Gurjewkaer Tuchfabrik und lebte an der Losewaja (heute Federazii) in Simbirsk, wo er ein Steinhaus mit Flügel und Speicher am Basar ausbaute. Er stiftete dort die erste Moschee Simbirsks (ab 1905 Sobornaja); Ende des 19. Jahrhunderts betrieb der Clan Tuchfabriken in Gurjewka, Starotimoschkino und weiteren Orten und zählte zu den größten Tuchfabrikanten des Reichs.",
+        "source": "https://uldelo.ru/2019/10/15/mogushchestvennye-b-akchuriny-b",
+        "sourceLabel": "Delovoe Obozrenie — Powerful Akchurins (Simbirsk)"
       }
     ],
     "vocab": [
@@ -8680,8 +8662,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "penza": {
     "leadDe": "Für Penza gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -8947,17 +8929,7 @@
         }
       ]
     },
-    "powerful": [
-      {
-        "name": "Жарковы · Zharkov",
-        "originDe": "Alexander Alexandrowitsch Scharkow; Gründer des Kemerowoer Bergwerks.",
-        "originEn": "Alexander Alexandrovich Zharkov; founder of the Kemerovo mine.",
-        "aboutDe": "Alexander Alexandrowitsch Scharkow, Bergingenieur, gehörte 1907 zu den Gründern des Kemerowoer Bergwerks und leitete Erkundungen mit N. S. Wjukow und anderen. Die Grube wurde zur Keimzelle der Stadt.",
-        "aboutEn": "Alexander Alexandrovich Zharkov, a mining engineer, was among the founders of the Kemerovo mine in 1907 and led exploration with N. S. Vyukov and others. The pit became the nucleus of the city.",
-        "source": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B5%D0%BC%D0%B5%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA",
-        "sourceLabel": "Wikipedia — Кемеровский рудник"
-      }
-    ],
+    "powerful": [],
     "vocab": [
       {
         "de": "der Familienname",
@@ -8976,8 +8948,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Für diese Stadt sind hier keine besonders gut belegten, namentlich genannten mächtigen oder vermögenden Familien hinterlegt; die Plätze bleiben leer, statt sie mit ungeprüften Namen aufzufüllen.",
+    "powerfulNoteEn": "No especially well-documented, named powerful or wealthy families are stored here for this city; slots stay empty rather than padding with unverified names."
   },
   "oryol": {
     "leadDe": "Für Oryol gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -9088,15 +9060,6 @@
     },
     "powerful": [
       {
-        "name": "Тургеневы · Turgenev",
-        "originDe": "Iwan Sergejewitsch Turgenew; Geburt in Orjol, Spasskoje-Lutowinowo.",
-        "originEn": "Ivan Sergeyevich Turgenev; born in Oryol, Spasskoye-Lutovinovo.",
-        "aboutDe": "Iwan Sergejewitsch Turgenew wurde am 9. November 1818 in Orjol geboren. Kindheit und Jugend verbrachte er auf dem Gut Spasskoje-Lutowinowo seiner Mutter Warwara Petrowna Lutowinowa im Orjoler Gouvernement.",
-        "aboutEn": "Ivan Sergeyevich Turgenev was born in Oryol on 9 November 1818. He spent childhood and youth at Spasskoye-Lutovinovo, the Oryol Governorate estate of his mother Varvara Petrovna Lutovinova.",
-        "source": "https://en.wikipedia.org/wiki/Ivan_Turgenev",
-        "sourceLabel": "Wikipedia — Ivan Turgenev"
-      },
-      {
         "name": "Серебренниковы · Serebrennikov",
         "originDe": "Pjotr Matwejewitsch Serebrennikow; Kaufmann 1. Gilde, Ehrenbürger von Orjol.",
         "originEn": "Pyotr Matveyevich Serebrennikov; 1st-guild merchant, honorary citizen of Oryol.",
@@ -9150,7 +9113,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "irkutsk": {
     "leadDe": "Für Irkutsk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -9561,7 +9526,17 @@
         }
       ]
     },
-    "powerful": [],
+    "powerful": [
+      {
+        "name": "Сыромятниковы · Syromyatnikov",
+        "originDe": "Matwej Wassiljewitsch Syromjatnikow; Stadthaupt 1894–1905.",
+        "originEn": "Matvey Vasilyevich Syromyatnikov; city head 1894–1905.",
+        "aboutEn": "Matvey Vasilyevich Syromyatnikov came from an old Saransk merchant family known since the town’s founding; he led the city as deputy head from 1891 and as city head for three terms in 1894–1905, nearly fifteen years in all. Under him Saransk bought a stone boys’ shelter, opened schools, built the Uspenskaya and Pokrovskaya artesian pumping stations (1902), and in 1901 recovered 25,000 rubles from the Moscow–Kazan Railway for city land—funds used for a parish school and a municipal slaughterhouse.",
+        "aboutDe": "Matwej Wassiljewitsch Syromjatnikow stammte aus einem alten Saransker Kaufmannsgeschlecht seit der Stadtgründung; er führte die Stadt ab 1891 als Stellvertreter und 1894–1905 in drei Amtszeiten als Stadthaupt, insgesamt fast fünfzehn Jahre. Unter ihm kaufte Saransk ein steinernes Knabenasyl, eröffnete Schulen, baute 1902 die artesischen Pumpwerke Uspenskaja und Pokrowskaja und erstritt 1901 von der Moskau-Kasaner Bahn 25.000 Rubel für Stadtland – Mittel für eine Pfarrschule und eine städtische Schlachterei.",
+        "source": "https://mrkm.ru/vazhnoe/saransk/gorodskoy-golova-g-saranska-matvey-vasilevich-syromyatnikovv/",
+        "sourceLabel": "Saransk 380 — M. V. Syromyatnikov"
+      }
+    ],
     "vocab": [
       {
         "de": "der Familienname",
@@ -9580,8 +9555,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Für diese Stadt sind hier keine besonders gut belegten, namentlich genannten mächtigen oder vermögenden Familien hinterlegt; die Plätze bleiben leer, statt sie mit ungeprüften Namen aufzufüllen.",
-    "powerfulNoteEn": "No especially well-documented, named powerful or wealthy families are stored here for this city; slots stay empty rather than padding with unverified names."
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "kaluga": {
     "leadDe": "Für Kaluga gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -9717,15 +9692,6 @@
         "aboutEn": "Afanasy Abramovich Goncharov (1702–1784), a Kaluga posad merchant, became in 1735 sole owner of the sailcloth and paper factories on the Sukhodrev founded in 1718 with Timofei Karamyshev—Polotnyany Zavod. The sailcloth reached England; in 1742 he received the rank of collegiate assessor and hereditary nobility.",
         "source": "https://belinkaluga.ru/knizhnaya-vystavka-polotnyanyj-zavod-pomeste-goncharovyh/",
         "sourceLabel": "Калужская ОНБ — Полотняный Завод / Гончаровы"
-      },
-      {
-        "name": "Щепочкины · Schepochkin",
-        "originDe": "Grigori Iwanowitsch Schtschepotschkin (1707–1781); Polotnjany Sawod.",
-        "originEn": "Grigory Ivanovich Schepochkin (1707–1781); Polotnyany Zavod.",
-        "aboutDe": "Grigori Iwanowitsch Schtschepotschkin (1707–1781), aus dem Steuerpflichtigenstand, war Mitgründer der Segeltuch- und Papierfabriken an der Suchodrew neben Timofei Karamyschew und Afanassi Gontscharow; Sohn Pawel Grigorjewitsch führte die Segeltuchfabrik in Polotnjany Sawod weiter. Der Clan wurde 1788 in die Kalugaer Adelsbücher eingetragen.",
-        "aboutEn": "Grigory Ivanovich Schepochkin (1707–1781), from the tax-paying estates, co-founded the sailcloth and paper factories on the Sukhodrev with Timofei Karamyshev and Afanasy Goncharov; son Pavel Grigorievich continued the sailcloth factory at Polotnyany Zavod. The clan entered the Kaluga nobility books in 1788.",
-        "source": "https://ru.wikipedia.org/wiki/%D0%A9%D0%B5%D0%BF%D0%BE%D1%87%D0%BA%D0%B8%D0%BD%D1%8B",
-        "sourceLabel": "Wikipedia — Щепочкины"
       }
     ],
     "vocab": [
@@ -9746,8 +9712,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "kostroma": {
     "leadDe": "Für Kostroma gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -10659,15 +10625,6 @@
     },
     "powerful": [
       {
-        "name": "Рябушинские (ярмарка)",
-        "originDe": "Die Familie Rjabulinski (Ryabushinsky) nutzte die Messe von Nischni Nowgorod für ihren Handel.",
-        "originEn": "Ryabushinsky trade used the Nizhny Novgorod fair.",
-        "aboutDe": "Die Rjabuschinskis (Pawel und Wassili) bauten ab der Mitte des 19. Jahrhunderts ein Textil- und Bankimperium auf. Sie handelten intensiv auf der Nischni-Nowgoroder Messe, dem wichtigsten Jahrmarkt Russlands.",
-        "aboutEn": "The Ryabushinskys (Pavel and Vasily) built a textile and banking empire from the mid-19th century. They traded heavily at the Nizhny Novgorod Fair, Russia’s chief annual market.",
-        "source": "https://ru.wikipedia.org/wiki/%D0%A0%D1%8F%D0%B1%D1%83%D1%88%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B5",
-        "sourceLabel": "https://ru.wikipedia.org/wiki/%D0%A0%D1%8F%D0%B1%D1%83%D1%88%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B5"
-      },
-      {
         "name": "Бугровы · Bugrov",
         "originDe": "Die Bugrows waren eine reiche altgläubige Kaufmannsfamilie in Nischni.",
         "originEn": "The Bugrovs were a wealthy Old Believer merchant family in Nizhny.",
@@ -10721,7 +10678,9 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ]
+    ],
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "tula": {
     "leadDe": "Für Tula gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -10862,7 +10821,7 @@
         "name": "Ливенцовы · Liventsov",
         "originDe": "Tulaer Kaufmann; Partner am Nikolaje-Pawdinski-Werk.",
         "originEn": "Tula merchant; partner in the Nikolaye-Pavdinsky works.",
-        "aboutDe": "Wassili Artjemjewitsch Liwenżow („Wassili der Jüngere“) trat 1759 als Geldgeber und Konzessionsnehmer in die Gesellschaft mit Maxim Pochodjaschin ein; 1763 ging das Nikolaje-Pawdinski-Eisenwerk in Betrieb. Die Liwenżows zählten zu Tulas Kredit- und Metallinvestoren.",
+        "aboutDe": "Wassili Artjemjewitsch Liwenzow („Wassili der Jüngere“) trat 1759 als Geldgeber und Konzessionsnehmer in die Gesellschaft mit Maxim Pochodjaschin ein; 1763 ging das Nikolaje-Pawdinski-Eisenwerk in Betrieb. Die Liwenzows zählten zu Tulas Kredit- und Metallinvestoren.",
         "aboutEn": "Vasily Artemyevich Liventsov (“Vasily the Younger”) entered in 1759 as financier and permit-holder in partnership with Maxim Pokhodyashin; the Nikolaye-Pavdinsky ironworks started in 1763. The Liventsovs ranked among Tula’s credit and metal investors.",
         "source": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B8%D0%B2%D0%B5%D0%BD%D1%86%D0%BE%D0%B2,_%D0%92%D0%B0%D1%81%D0%B8%D0%BB%D0%B8%D0%B9_%D0%90%D1%80%D1%82%D0%B5%D0%BC%D1%8C%D0%B5%D0%B2%D0%B8%D1%87",
         "sourceLabel": "Wikipedia — Ливенцов, Василий Артёмьевич"
@@ -11449,15 +11408,6 @@
     },
     "powerful": [
       {
-        "name": "Тюльпины · Tyulpin",
-        "originDe": "Twerer Kaufmann; Chronik 1762–1823.",
-        "originEn": "Tver merchant; chronicle 1762–1823.",
-        "aboutDe": "Michail Tjulpin, Twerer Kaufmann, verfasste die „Chronik der Ereignisse in Twer 1762–1823“, 1902 von der Twerer Gelehrten Archivkommission herausgegeben. Das Werk ist eine der wichtigsten städtischen Kaufmannsquellen.",
-        "aboutEn": "Mikhail Tyulpin, a Tver merchant, wrote the “Chronicle of Events in Tver 1762–1823,” published in 1902 by the Tver Scholarly Archival Commission. The work is one of the city’s key merchant sources.",
-        "source": "https://elib.tverlib.ru/tyulpin_letopis_o_sobytiyah_v_g_tveri_tverskogo_kupca_mihaila_tyulpina_1762_1823_gg_prigotovil_k",
-        "sourceLabel": "Тверская библиотека — Летопись Тюльпина"
-      },
-      {
         "name": "Каулины · Kaulin",
         "originDe": "Twerer Textilfabrikanten; Roschdestwenskaja-Manufaktur.",
         "originEn": "Tver textile manufacturers; Rozhdestvenskaya manufactory.",
@@ -11494,8 +11444,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "krasnogorsk": {
     "leadDe": "Für Krasnogorsk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -11925,7 +11875,17 @@
         }
       ]
     },
-    "powerful": [],
+    "powerful": [
+      {
+        "name": "Кореповы · Korepov",
+        "originDe": "Kaufmannsdynastie von Zarewokokschaisk; Stadtvorsteher.",
+        "originEn": "Tsarevokokshaysk merchant dynasty; city heads.",
+        "aboutEn": "The Korepovs were a Tsarevokokshaysk (today Yoshkar-Ola) merchant dynasty: Alexei Abramovich was city head in 1844–1845, and his son Grigory Alexeyevich, a 2nd-guild merchant, held the same office in 1875–1878. In 1907 Matryona Ivanovna Korepova handed the trade to her sons as the Brothers Korepov trading house; they took building contracts for the town hospital and craft school, and Nikolai Grigoryevich later served as city starosta and city head.",
+        "aboutDe": "Die Korepows waren eine Kaufmannsdynastie von Zarewokokschaisk (heute Joschkar-Ola): Alexei Abramowitsch war 1844–1845 Stadthaupt, sein Sohn Grigori Alexejewitsch, Kaufmann 2. Gilde, 1875–1878. Im Jahr 1907 übergab Matrjona Iwanowna Korepowa den Handel den Söhnen als Handelshaus der Brüder Korepow; sie übernahmen Bauaufträge für Stadtkrankenhaus und Handwerksschule, und Nikolai Grigorjewitsch war später Stadtstarost und Stadthaupt.",
+        "source": "https://i-ola-museum.ru/clauses/issledovaniya/publikatsii-i-stati/dinastiya-korepovykh/",
+        "sourceLabel": "Yoshkar-Ola city museum — Korepov dynasty"
+      }
+    ],
     "vocab": [
       {
         "de": "der Familienname",
@@ -11944,8 +11904,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Für diese Stadt sind hier keine besonders gut belegten, namentlich genannten mächtigen oder vermögenden Familien hinterlegt; die Plätze bleiben leer, statt sie mit ungeprüften Namen aufzufüllen.",
-    "powerfulNoteEn": "No especially well-documented, named powerful or wealthy families are stored here for this city; slots stay empty rather than padding with unverified names."
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "kirov": {
     "leadDe": "Für Kirov gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -12833,7 +12793,7 @@
         "name": "Воронцовы · Vorontsov",
         "originDe": "Michail Semjonowitsch Woronzow; Kaukasus-Statthalter, Woronzow-Hain in Stawropol.",
         "originEn": "Mikhail Semyonovich Vorontsov; Caucasus viceroy, Vorontsov Grove in Stavropol.",
-        "aboutDe": "Graf Michail Semjonowitsch Woronzow wurde 1844 Oberbefehlshaber und Statthalter im Kaukasus; unter ihm wurde die Kaukasus-Oblast zur Stawropoler Gouvernements umbenannt, 1850 erschienen die „Stawropolskie gubernskie wedomosti“, und aus dem Stadtforst entstand der Woronzow-Hain – heutiger Zentralpark. Gymnasial-Pensionate für Bergvölker und die Gouvernementsdruckerei gehen auf seine Verwaltung zurück.",
+        "aboutDe": "Graf Michail Semjonowitsch Woronzow wurde 1844 Oberbefehlshaber und Statthalter im Kaukasus; unter ihm wurde die Kaukasus-Oblast zum Stawropoler Gouvernement umbenannt, 1850 erschienen die „Stawropolskie gubernskie wedomosti“, und aus dem Stadtforst entstand der Woronzow-Hain – heutiger Zentralpark. Gymnasial-Pensionate für Bergvölker und die Gouvernementsdruckerei gehen auf seine Verwaltung zurück.",
         "aboutEn": "Count Mikhail Semyonovich Vorontsov became commander-in-chief and viceroy in the Caucasus in 1844; under him the Caucasus Oblast was renamed Stavropol Governorate, the Stavropolskie gubernskie vedomosti began in 1850, and the city forest became the Vorontsov Grove—today’s Central Park. Boarding places for highlanders’ children and the guberniya press date from his administration.",
         "source": "https://vechorka.ru/article/grafskie-korni-starinnogo-parka",
         "sourceLabel": "Вечерний Ставрополь — Воронцовская роща"
