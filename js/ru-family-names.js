@@ -287,9 +287,9 @@
       },
       {
         "name": "Постниковы · Postnikov",
-        "originDe": "Pskower Kaufmannsdynastie; Paläste «Postnikow-Hof»; Wassili Postnikow Burgermeister.",
+        "originDe": "Pskower Kaufmannsdynastie; Paläste «Postnikow-Hof»; Wassili Postnikow Bürgermeister.",
         "originEn": "Pskov merchant dynasty; Postnikov courtyard chambers; Vasily Postnikov burgomaster.",
-        "aboutDe": "Die Postnikows zählten Ende des 17. Jahrhunderts zu den reichsten Pskower Kaufleuten und ließen die steinernen Paläste des Postnikow-Hofs (heute Museum «Dwor Postnikowa», O. Koschewoi 2) errichten. Wassili Postnikow war 1726–1727 Pskower Burgermeister; Anton Postnikow verkaufte die Paläste 1784 an eine Bankkontor, nachdem die Familie sie noch vermietet hatte.",
+        "aboutDe": "Die Postnikows zählten Ende des 17. Jahrhunderts zu den reichsten Pskower Kaufleuten und ließen die steinernen Paläste des Postnikow-Hofs (heute Museum «Dwor Postnikowa», O. Koschewoi 2) errichten. Wassili Postnikow war 1726–1727 Pskower Bürgermeister; Anton Postnikow verkaufte die Paläste 1784 an eine Bankkontor, nachdem die Familie sie noch vermietet hatte.",
         "aboutEn": "The Postnikovs ranked among Pskov’s richest merchants in the late seventeenth century and had the stone chambers of the Postnikov courtyard built (today the museum “Dvor Postnikova,” O. Koshevogo 2). Vasily Postnikov was Pskov burgomaster in 1726–1727; Anton Postnikov sold the chambers to a bank office in 1784 after the family had still been letting them.",
         "source": "https://museumpskov.ru/locations?slug=dvor_postnikova",
         "sourceLabel": "Pskov Museum — Двор Постникова"
@@ -7680,6 +7680,24 @@
         "aboutEn": "The Stakheevs built capital on Volga grain trade and in 1904 founded the trading house “I. G. Stakheev,” one of the largest grain firms of the Volga–Kama region with tugboats, barges and oil tankers. In Ufa they owned the large town estate at Kommunisticheskaya 45 with wings, a goods warehouse and a bathhouse.",
         "source": "https://posredi.ru/enc_s_staheevih_dom.html",
         "sourceLabel": "Posredi Rossii — Stakheev house, Ufa"
+      },
+      {
+        "name": "Блохины · Blokhin",
+        "originDe": "Nikolai Kondratjewitsch Blochin; Ufaer Kaufmann 1. Gilde; Druckerei und Buchhandlung.",
+        "originEn": "Nikolai Kondratyevich Blokhin; Ufa 1st-guild merchant; printing works and bookshop.",
+        "aboutDe": "Nikolai Kondratjewitsch Blochin (1843–1918), Kaufmann 1. Gilde, führte die familiäre Papier- und Buchhandlung und eröffnete Ende der 1860er die erste große private Druckerei Ufas («Petschatnja Blochina») im Eckhaus an der heutigen Lenina 22/24. Dort erschienen die Zeitung «Ufinski listok» sowie Bücher; Vater Kondrati betrieb zuvor Weinbrennerei, Bierbrauerei und 16 Schänken.",
+        "aboutEn": "Nikolai Kondratyevich Blokhin (1843–1918), a 1st-guild merchant, ran the family paper-and-book trade and in the late 1860s opened Ufa’s first large private printing works (“Pechatnya Blokhina”) in the corner house at today’s Lenina 22/24. The newspaper “Ufimsky Listok” and books were issued there; father Kondraty earlier ran a distillery, a brewery and sixteen drinking houses.",
+        "source": "https://www.bashenc.online/ru/articles/81196/",
+        "sourceLabel": "Bashkir Encyclopedia — БЛОХИНЫ"
+      },
+      {
+        "name": "Видинеевы · Vidineev",
+        "originDe": "Wassili Iljitsch Widinejew; Ufaer Kaufmann 1. Gilde; Brennerei, Brauerei, Theater.",
+        "originEn": "Vasily Ilyich Vidineev; Ufa 1st-guild merchant; distillery, brewery, theatre.",
+        "aboutDe": "Wassili Iljitsch Widinejew (†1903), Kaufmann 1. Gilde aus Menselinsk, besaß in Ufa Weinbrennereien und eine Brauerei sowie Läden im Gostiny Dwor. 1888 kaufte er den Blochin-Garten mit Brennerei und erbaute 1894 das Widinejew-Sommertheater; um 1900 kam das Mietshaus an der Karl-Marx-Straße 15 mit Hotel, Bankfiliale und Läden hinzu.",
+        "aboutEn": "Vasily Ilyich Vidineev (d. 1903), a 1st-guild merchant from Menzelinsk, owned distilleries and a brewery in Ufa plus shops in the Gostiny Dvor. In 1888 he bought the Blokhin garden with its distillery and in 1894 built the Vidineev summer theatre; around 1900 came the income house at Karl Marx 15 with hotel, bank branch and shops.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%92%D0%B8%D0%B4%D0%B8%D0%BD%D0%B5%D0%B5%D0%B2,_%D0%92%D0%B0%D1%81%D0%B8%D0%BB%D0%B8%D0%B9_%D0%98%D0%BB%D1%8C%D0%B8%D1%87",
+        "sourceLabel": "Wikipedia — В. И. Видинеев"
       }
     ],
     "vocab": [
@@ -7699,9 +7717,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "yekaterinburg": {
     "leadDe": "Für Yekaterinburg gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -8816,6 +8832,24 @@
         "aboutEn": "Alexei Petrovich Kirpichnikov (1810–1886), one of Simbirsk’s richest traders, owned two stone town houses and several stone shops in the Gostiny Dvor for salt, drugstore and haberdashery goods; in 1865 he was city head and later deputy director of the city bank. He gave houses for an almshouse and orphanage and left the city 200,000 rubles for their upkeep.",
         "source": "https://ulpravda.ru/rubrics/nash-krai/chto-ostavili-ulianovtsam-blagotvoriteli-kirpichnikovy",
         "sourceLabel": "Ulpravda — Kirpichnikov patrons"
+      },
+      {
+        "name": "Балакирщиковы · Balakirshchikov",
+        "originDe": "Pawel und Alexei Balakirschtschikow; Simbirsker Kaufleute; Stadthaupt und Druckerei.",
+        "originEn": "Pavel and Alexei Balakirshchikov; Simbirsk merchants; city head and printing works.",
+        "aboutDe": "Pawel Stepanowitsch Balakirschtschikow (1837–1899) war 1897 Simbirsker Stadthaupt, als die Eisenbahn die Stadt erreichte. Sohn Alexei Pawlowitsch (1871–1916), erblicher Ehrenbürger, kaufte 1911 für 150.000 Rubel das neugotische Lager-Geschäft an der heutigen Lenina 138 samt Goncharow-Haus und richtete dort 1912 seine Privatdruckerei ein.",
+        "aboutEn": "Pavel Stepanovich Balakirshchikov (1837–1899) was Simbirsk city head in 1897 when the railway reached the city. Son Alexei Pavlovich (1871–1916), a hereditary honorary citizen, bought in 1911 for 150,000 rubles the neo-Gothic warehouse-store at today’s Lenina 138 plus the Goncharov house and in 1912 placed his private printing works there.",
+        "source": "https://xn-----glcecwcww5kob.xn--p1ai/entry/8200",
+        "sourceLabel": "Gody i lyudi — Balakirshchikov printing house"
+      },
+      {
+        "name": "Юргенсы · Yurgens",
+        "originDe": "Karl Iwanowitsch Jürgens; Simbirsker Kaufmann; Landmaschinenlager und Läden.",
+        "originEn": "Karl Ivanovich Yurgens; Simbirsk merchant; farm-implement warehouse and shops.",
+        "aboutDe": "Karl Iwanowitsch Jürgens ließ 1894–1895 an der Moskauer Straße (heute Lenina 138) das neugotische Lager-Geschäft für landwirtschaftliche Geräte errichten; die Firma handelte auch mit Büchern und Musikwaren im umgebauten Goncharow-Haus. Söhne führten das Haus bis 1910; 1911 verkauften die Erben die Immobilien für 150.000 Rubel an Balakirschtschikow.",
+        "aboutEn": "Karl Ivanovich Yurgens had the neo-Gothic warehouse-store for farm implements built in 1894–1895 on Moskovskaya Street (today Lenina 138); the firm also sold books and sheet music in the rebuilt Goncharov house. Sons ran the house until 1910; in 1911 the heirs sold the properties for 150,000 rubles to Balakirshchikov.",
+        "source": "https://ulpressa.ru/2023/04/22/vnutri-doma-pod-tryapkoj-brandergofer-ob-istorii-byvshego-sklada-magazina-yurgensa-na-ulice-lenina/",
+        "sourceLabel": "Ulpressa — Yurgens warehouse-store"
       }
     ],
     "vocab": [
@@ -8835,9 +8869,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "penza": {
     "leadDe": "Für Penza gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -10408,6 +10440,15 @@
         "aboutEn": "Brothers Luka and Matvey Vasilyevich Losev, from Vladimir 3rd-guild merchants, founded the Sobinka cotton manufactory with partners in 1858 and became honorary citizens of Vladimir after giving 5000 rubles for the pump of the city’s first waterworks. Alexander Lukich Losev funded in Vladimir the school-home for the blind in Streletskaya Sloboda and 50,000 rubles toward the real school.",
         "source": "https://vedom.ru/news/2022/11/22/57704-kupcy-losevy-voshli-v-istoriyu-vladimirskoy-gubernii",
         "sourceLabel": "Vedom — Losev merchants"
+      },
+      {
+        "name": "Тарасовы · Tarasov",
+        "originDe": "Wladimir Michailowitsch Tarassow; Wladimirer Kaufmann; Stoffhandel und Ziegelei.",
+        "originEn": "Vladimir Mikhailovich Tarasov; Vladimir merchant; cloth trade and brickworks.",
+        "aboutDe": "Wladimir Michailowitsch Tarassow (geb. 1857), Kaufmann 2. Gilde, kaufte eine steinerne Bude im Panski-Reihen des Gostiny Dwor und handelte mit Kattun und Tüchern; später verkaufte er Nobel-Öle und führte die Ziegelei «Tarassow und Andrejew» mit 178 Arbeitern. Sein Haus an der Dworjanskaja 11 steht noch; Ziegel der Firma gingen an Museum, Realgymnasium und Entbindungshaus der Stadt.",
+        "aboutEn": "Vladimir Mikhailovich Tarasov (b. 1857), a 2nd-guild merchant, bought a stone stall in the Pansky row of the Gostiny Dvor and traded calico and shawls; later he sold Nobel oils and ran the “Tarasov and Andreev” brickworks with 178 workers. His house at Dvoryanskaya 11 still stands; the firm’s brick went into the city’s museum, real school and maternity shelter.",
+        "source": "https://www.kluch.media/materials/kak-kupets-tarasov-gorod-vladimir-otstroil/",
+        "sourceLabel": "Kluch Media — Tarasov house, Vladimir"
       }
     ],
     "vocab": [
@@ -10428,8 +10469,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "ryazan": {
     "leadDe": "Für Ryazan gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -11569,6 +11610,24 @@
         "aboutEn": "Yakov Ivanovich Zhuravlev (1837–1908), a Novgorod merchant from 1863, traded silver, iron and drugstore goods and was director of the city public bank in 1869–1871. He sat for decades on the duma and was city head for about seventeen years in all; his stone corner house stands at Bolshaya Moskovskaya 34 / Rogatitsa 13.",
         "source": "https://novtop.ru/index.php/chastnye-doma/dom-zhuravleva-s-fligelem",
         "sourceLabel": "Novtop — Zhuravlev house"
+      },
+      {
+        "name": "Соловьёвы · Solovyov",
+        "originDe": "Alexander Alexandrowitsch Solowjow; Nowgoroder Kaufmann; Hotel und Stadthaupt.",
+        "originEn": "Alexander Alexandrovich Solovyov; Novgorod merchant; hotel and city head.",
+        "aboutDe": "Die Solowjows führten ab 1847 das als bestes geltende Hotel der Stadt; Alexander Alexandrowitsch Solowjow, erblicher Ehrenbürger, betrieb im steinernen Eckhaus an der Bolschaja Moskowskaja 11 / Bojana 11 Hotel, Traktir, Bäckerei und Konditorei. Anfang des 20. Jahrhunderts war er Stadthaupt, Duma- und Semstwo-Mitglied sowie Kirchenältester der Sophienkathedrale.",
+        "aboutEn": "The Solovyovs ran from 1847 what was rated the city’s best hotel; Alexander Alexandrovich Solovyov, a hereditary honorary citizen, operated hotel, tavern, bakery and pastry shop in the stone corner house at Bolshaya Moskovskaya 11 / Boyana 11. In the early twentieth century he was city head, a duma and zemstvo member, and churchwarden of St Sophia Cathedral.",
+        "source": "https://www.novtop.ru/index.php/chastnye-doma/dom-soloveva-s-fligelem",
+        "sourceLabel": "Novtop — Solovyov house"
+      },
+      {
+        "name": "Стальновы · Stalnov",
+        "originDe": "Ioakim Minowitsch Stalnow; Nowgoroder Kaufmann; Stadtvilla und Spirituosenfabrik.",
+        "originEn": "Ioakim Minovich Stalnov; Novgorod merchant; town estate and spirits factory.",
+        "aboutDe": "Ioakim Minowitsch Stalnow, erblicher Ehrenbürger und Kaufmann Nowgorods, besaß um 1900 die große Stadtvilla an der Michailowa 10 / Nutnaja 1 mit mehreren Häusern und Hofbauten. An der Nutnaja erweiterte er ein Gebäude zum Spirituosenwerk; die Anlage prägte den Block bis in die Sowjetzeit.",
+        "aboutEn": "Ioakim Minovich Stalnov, a hereditary honorary citizen and Novgorod merchant, around 1900 owned the large town estate at Mikhailova 10 / Nutnaya 1 with several houses and yard buildings. On Nutnaya he expanded a building into a spirits factory; the plant shaped the block into the Soviet era.",
+        "source": "https://novtop.ru/index.php?catid=8&id=110&option=com_content&view=article",
+        "sourceLabel": "Novtop — Stalnov and Danilevich houses"
       }
     ],
     "vocab": [
@@ -11588,9 +11647,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "tver": {
     "leadDe": "Für Tver gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
