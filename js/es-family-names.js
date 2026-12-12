@@ -1353,7 +1353,7 @@
         "originDe": "Vivero erscheint in der Valladolid Adels-/Stadtgeschichte.",
         "originEn": "Vivero appears in Valladolid noble/city history.",
         "aboutDe": "Die Vivero waren ein Adelsgeschlecht Valladolids; Beatriz de Vivero und Verwandte erscheinen in der Stadt- und Hofgeschichte. Land- und Stadtämter speisten Einfluss in der zeitweiligen Königsresidenz. Valladolid war klarer Sitz.",
-        "aboutEn": "The Vivero were a Valladolid noble house; Beatriz de Vivero and kin appear in city and court history. Land and city offices fed influence in the occasional royal residence. Valladolid was clearly the seat.",
+        "aboutEn": "The Vivero were a Valladolid noble house; Beatriz de Vivero and kin appear in city and court history. Land and city offices built standing in the occasional royal residence. Valladolid was clearly the seat.",
         "source": "https://en.wikipedia.org/wiki/Valladolid",
         "sourceLabel": "https://en.wikipedia.org/wiki/Valladolid"
       },
@@ -1845,7 +1845,7 @@
         "originDe": "Fonseca war eine mächtige galicische Familie; mehrere Fonseca waren Erzbischöfe von Santiago de Compostela.",
         "originEn": "Fonseca was a powerful Galician family; several Fonsecas were archbishops of Santiago de Compostela.",
         "aboutDe": "Mehrere Fonsecas waren Erzbischöfe von Santiago de Compostela und führten eines der mächtigsten galicischen Häuser. Kirchenpatronage und Landmacht speisten Einfluss in der Pilgerstadt. Santiago bleibt ihr klarer Wirkungsort.",
-        "aboutEn": "Several Fonsecas were archbishops of Santiago de Compostela and headed one of Galicia’s most powerful houses. Church patronage and landed power fed influence in the pilgrimage city. Santiago remains their clear place of activity.",
+        "aboutEn": "Several Fonsecas were archbishops of Santiago de Compostela and headed one of Galicia’s most powerful houses. Church patronage and landed power built standing in the pilgrimage city. Santiago remains their clear place of activity.",
         "source": "https://en.wikipedia.org/wiki/Santiago_de_Compostela",
         "sourceLabel": "https://en.wikipedia.org/wiki/Santiago_de_Compostela"
       },

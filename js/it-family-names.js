@@ -1870,7 +1870,7 @@
         "originDe": "Sanjust erscheint in der Cagliari Adelsgeschichte.",
         "originEn": "Sanjust appears in Cagliari noble history.",
         "aboutDe": "Die Sanjust di Teulada sind ein sardisches Adelsgeschlecht; Bürgermeister und Abgeordnete Cagliaris trugen den Namen. Land- und Stadtämter speisten Einfluss in der Inselhauptstadt. Cagliari war urbaner Kern der Familie.",
-        "aboutEn": "The Sanjust di Teulada are a Sardinian noble house; mayors and deputies of Cagliari bore the name. Land and city offices fed influence in the island capital. Cagliari was the family’s urban core.",
+        "aboutEn": "The Sanjust di Teulada are a Sardinian noble house; mayors and deputies of Cagliari bore the name. Land and city offices built standing in the island capital. Cagliari was the family’s urban core.",
         "source": "https://en.wikipedia.org/wiki/Cagliari",
         "sourceLabel": "https://en.wikipedia.org/wiki/Cagliari"
       },
@@ -2216,7 +2216,7 @@
         "originDe": "Firmian war ein Adelsgeschlecht mit Trient-/Tirol-Bezug.",
         "originEn": "Firmian was a noble house with Trent/Tyrol ties.",
         "aboutDe": "Die Firmian stellten Fürstbischöfe und Amtsträger in Tirol und um Trient; Leopold Ernst von Firmian wurde Erzbischof. Kirchen- und Landmacht speisten Einfluss im Fürstbistum. Trient lag in ihrem kirchlich-politischen Raum.",
-        "aboutEn": "The Firmian supplied prince-bishops and officeholders in Tyrol and around Trent; Leopold Ernst von Firmian became an archbishop. Church and landed power fed influence in the prince-bishopric. Trent lay in their church-political space.",
+        "aboutEn": "The Firmian supplied prince-bishops and officeholders in Tyrol and around Trent; Leopold Ernst von Firmian became an archbishop. Church and landed power built standing in the prince-bishopric. Trent lay in their church-political space.",
         "source": "https://en.wikipedia.org/wiki/Trento",
         "sourceLabel": "https://en.wikipedia.org/wiki/Trento"
       },
