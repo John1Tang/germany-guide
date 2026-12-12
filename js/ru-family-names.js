@@ -1600,6 +1600,15 @@
         "aboutEn": "Vitaly Petrovich Orlov, a 1991 graduate of the Murmansk Higher Marine Engineering School, co-founded in 1997/98 what became the “Norebo” fishing holding (first “Karat”); the group’s head office is in Murmansk at 43 Schmidt Street. “Norebo” grew into Russia’s largest fishing holding, with catching companies in the Northwest and Far East plus its own processing and trading arms; in 2017 Bloomberg put Orlov’s fortune above US$1 billion. RBC called the Murmansk native the richest person in the region; in 2018 the holding’s enterprises caught about 600,000 tonnes.",
         "source": "https://ru.wikipedia.org/wiki/%D0%9D%D0%BE%D1%80%D0%B5%D0%B1%D0%BE",
         "sourceLabel": "Wikipedia — Норебо; RBC «Рыбный король» (Murmansk native, HQ, billionaire)"
+      },
+      {
+        "name": "Найдёновы · Naydenov",
+        "originDe": "Oleg Petrowitsch Najdjonow (1947–2003); Leiter der Stadtverwaltung von Murmansk ab 1991; erster gewählter Bürgermeister von Murmansk; Ehrenbürger von Murmansk.",
+        "originEn": "Oleg Petrovich Naydenov (1947–2003); head of the Murmansk city administration from 1991; first elected mayor of Murmansk; honorary citizen of Murmansk.",
+        "aboutDe": "Oleg Petrowitsch Najdjonow kam Anfang 1969 nach Murmansk und arbeitete dort 18 Jahre in Bauorganisationen; 1987 wurde er stellvertretender Vorsitzender und 1990 Vorsitzender des Exekutivkomitees des Perwomaiski-Bezirksrats. Im November 1991 wurde er zum Leiter der Stadtverwaltung von Murmansk ernannt und im November 1996 als erster in der Geschichte der Stadt vom Volk gewählter Bürgermeister gewählt; im März 2000 wurde er mit 84,1 % der Stimmen wiedergewählt. Er starb am 22. Mai 2003 in Murmansk und wurde 2004 postum Ehrenbürger der Heldenstadt Murmansk; der Kultur- und Parkkomplex am Semjonowskoje-See trägt seinen Namen.",
+        "aboutEn": "Oleg Petrovich Naydenov came to Murmansk in early 1969 and worked there for 18 years in construction organisations; in 1987 he became deputy chairman and in 1990 chairman of the executive committee of the Pervomaisky district council. In November 1991 he was appointed head of the Murmansk city administration, and in November 1996 he became the first popularly elected mayor in the city’s history; in March 2000 he was re-elected with 84.1% of the vote. He died in Murmansk on 22 May 2003 and in 2004 was posthumously named an honorary citizen of the hero city of Murmansk; the cultural and park complex at Semyonovskoye Lake bears his name.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B0%D0%B9%D0%B4%D1%91%D0%BD%D0%BE%D0%B2,_%D0%9E%D0%BB%D0%B5%D0%B3_%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D0%B8%D1%87",
+        "sourceLabel": "Wikipedia — Найдёнов, Олег Петрович"
       }
     ],
     "vocab": [
@@ -1620,8 +1629,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
+    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "petrozavodsk": {
     "leadDe": "Für Petrozavodsk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -3469,15 +3478,6 @@
         "aboutEn": "Mongush Buyan-Badyrgy (1892–1932) headed the Council of Ministers of the Tannu-Tuva People’s Republic in 1921–22 and 1923–24 and was First Secretary of the TNRP in 1926–27. The republic’s capital was Kyzyl (then Khem-Beldyr/Kyzyl); as head of government he directed the TNR administration from that city.",
         "source": "https://ru.wikipedia.org/wiki/%D0%91%D1%83%D1%8F%D0%BD-%D0%91%D0%B0%D0%B4%D1%8B%D1%80%D0%B3%D1%8B,_%D0%9C%D0%BE%D0%BD%D0%B3%D1%83%D1%88",
         "sourceLabel": "Wikipedia — Mongush Buyan-Badyrgy"
-      },
-      {
-        "name": "Сафьяновы · Safyanov",
-        "originDe": "Georgi Pawlowitsch Safjanow; Kaufmann und Goldgräber in Tuwa; Sohn Innokenti Georgijewitsch Safjanow (1875–1953), Politiker der TNR mit Sitz in Belozarsk/Kysyl.",
-        "originEn": "Georgy Pavlovich Safyanov; merchant and gold miner in Tuva; son Innokenty Georgievich Safyanov (1875–1953), TNR politician based in Belotsarsk/Kyzyl.",
-        "aboutDe": "Georgi Pawlowitsch Safjanow betrieb in Tuwa Handelsfaktoreien, einen mechanisierten Goldabbau in Kara-Chaak und eröffnete 1890 einen Teehandelspfad über Uljasutai nach Turan und Minusinsk; auf seiner Zaïmka Soldam nahe dem Zusammenfluss von Großem und Kleinem Jenissei stand der Holzpfeiler „Zentrum Asiens“, der Vorläufer des heutigen Kysyler Wahrzeichens. Sein Sohn Innokenti Georgijewitsch Safjanow schlug im September 1920 auf dem X. Kongress der russischen Kolonie vor, Belozarsk in Krasny umzubenennen, und arbeitete 1921 am Entwurf der ersten tuwinischen Verfassung mit; er vertrat in Tuwa Sibrewkom und Komintern und wurde 1924 ausgewiesen. 1924 wurde in Kysyl die Tochter seines Bruders Michail, Wera, geboren, als Michail dort sowjetischer Handelsvertreter war.",
-        "aboutEn": "Georgy Pavlovich Safyanov ran trading factories in Tuva, a mechanized gold mine at Kara-Khaak, and in 1890 opened a tea route via Uliastai to Turan and Minusinsk; on his Soldam farmstead near the confluence of the Big and Little Yenisei stood the wooden “Center of Asia” post, the forerunner of today’s Kyzyl landmark. His son Innokenty Georgievich Safyanov proposed in September 1920 at the X Congress of the Russian colony that Belotsarsk be renamed Krasny, and in 1921 helped draft the first Tuvan constitution; he represented Sibrevkom and the Comintern in Tuva and was expelled in 1924. In 1924 Vera, daughter of his brother Mikhail, was born in Kyzyl while Mikhail served there as Soviet trade representative.",
-        "source": "http://www.centerasia.ru/issue/1999/41/4944-rod-safyanovikh-centr-azii-nachalsya-s.html",
-        "sourceLabel": "Center of Asia №41 (1999) — Род Сафьяновых; Innokenty bio via kntuva.ru / Cultural Heritage of Tuva"
       }
     ],
     "vocab": [
@@ -3498,8 +3498,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "chita": {
     "leadDe": "Für Chita gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -6369,6 +6369,15 @@
         "aboutEn": "Vladimir Petrovich Pecheny worked from the 1980s in Magadan’s city education department and in 1990 became deputy chairman of the Magadan city executive committee, later first deputy mayor. On 10 October 2004 he was elected mayor of Magadan and in 2008 was re-elected with 85.9% of the vote; he remained in office until 2013. He then served as governor of Magadan Oblast in 2013–2018.",
         "source": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B5%D1%87%D1%91%D0%BD%D1%8B%D0%B9,_%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80_%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D0%B8%D1%87",
         "sourceLabel": "Wikipedia — Владимир Петрович Печёный; Magadan mayor 2004–2013"
+      },
+      {
+        "name": "Карпенко · Karpenko",
+        "originDe": "Nikolai Borissowitsch Karpenko (geb. 1949); Leiter der Stadtverwaltung von Magadan 1993–1997; Bürgermeister von Magadan 1997–2004; Ehrenbürger der Stadt Magadan.",
+        "originEn": "Nikolai Borisovich Karpenko (b. 1949); head of the Magadan city administration 1993–1997; mayor of Magadan 1997–2004; honorary citizen of Magadan.",
+        "aboutDe": "Nikolai Borissowitsch Karpenko, Bauingenieur, arbeitete ab 1977 in der Oblast Magadan und stieg vom Brigadier einer Bauverwaltung in leitende Positionen Magadaner Bauorganisationen auf; 1990–1993 war er Erster Stellvertreter des Vorsitzenden des Magadaner Stadtispolkoms und des Leiters der Stadtverwaltung. 1993–1997 leitete er die Stadtverwaltung von Magadan; im Mai 1997 wurde er zum Bürgermeister gewählt und 2001 für eine zweite Amtszeit wiedergewählt, bis 2004. Am 6. Mai 2005 wurde ihm für seinen langjährigen Beitrag zur Entwicklung der Stadt Magadan der Titel Ehrenbürger der Stadt Magadan verliehen.",
+        "aboutEn": "Nikolai Borisovich Karpenko, a civil engineer, worked in Magadan Oblast from 1977 and rose from foreman in a construction department to senior posts in Magadan construction organisations; in 1990–1993 he was first deputy chairman of the Magadan city executive committee and first deputy head of the city administration. In 1993–1997 he headed the Magadan city administration; in May 1997 he was elected mayor of Magadan and in 2001 was re-elected for a second term, serving until 2004. On 6 May 2005 he was named an honorary citizen of the city of Magadan for his long-standing contribution to the development of Magadan.",
+        "source": "https://old.magadangorod.ru/magadan/pochet/6103-karpenko_nikolajj_borisovich.html",
+        "sourceLabel": "Magadan City Administration — honorary citizens: Карпенко Николай Борисович"
       }
     ],
     "vocab": [
@@ -6389,8 +6398,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "yuzhno-sakhalinsk": {
     "leadDe": "Für Yuzhno Sakhalinsk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -6508,6 +6517,15 @@
         "aboutDe": "Endo Yonesichi ließ sich nach dem Russisch-Japanischen Krieg in Karafuto nieder und baute in Toyohara (heute Juschno-Sachalinsk) Unternehmen in Bau, Holz und Ziegelproduktion auf; später war er Präsident der Handelskammer Toyohara. Er finanzierte begabte Schüler und hinterließ Bauten, die der Stadt noch dienen; Heimatforscher stellten ihm an der Detskaja eine Gedenktafel wieder her, und japanische Konsularberichte nennen ihn unter den Pionieren der Kolonialhauptstadt.",
         "source": "https://sakhalinmedia.ru/news/714053/",
         "sourceLabel": "SakhalinMedia — Endo Yonesichi memorial restored"
+      },
+      {
+        "name": "Надсадины · Nadsadin",
+        "originDe": "Sergei Alexandrowitsch Nadsadin (geb. 1962 in Juschno-Sachalinsk); Mitgründer des Telekommunikationsunternehmens „Krilon-Servis“; Oberhaupt (Bürgermeister) von Juschno-Sachalinsk seit 2014.",
+        "originEn": "Sergey Aleksandrovich Nadsadin (b. 1962 in Yuzhno-Sakhalinsk); co-founder of the telecommunications company “Krilyon-Service”; head (mayor) of Yuzhno-Sakhalinsk since 2014.",
+        "aboutDe": "Sergei Alexandrowitsch Nadsadin wurde am 20. Januar 1962 in Juschno-Sachalinsk geboren und begann 1985 als Ingenieur der flugtechnischen Basis der Sachaliner Zivilluftfahrt-Produktionsvereinigung. In den 1990er Jahren war er einer der Gründer des Unternehmens „Krilon-Servis“, das zu einem wichtigen Lieferanten von Systemintegratoren auf dem Telekommunikationsmarkt der Oblast Sachalin wurde und die Schelfprojekte „Sachalin-1“ und „Sachalin-2“ betreute. 2007 verließ er das Geschäft und wurde Erster Vizebürgermeister von Juschno-Sachalinsk; am 14. September 2014 wurde er zum Bürgermeister gewählt, und 2024 bestätigte ihn die Stadtduma für eine weitere Amtszeit.",
+        "aboutEn": "Sergey Aleksandrovich Nadsadin was born on 20 January 1962 in Yuzhno-Sakhalinsk and in 1985 began work as an engineer at the aviation technical base of the Sakhalin civil aviation production association. In the 1990s he was one of the founders of “Krilyon-Service”, which became an important supplier of systems integrators on the telecommunications market of Sakhalin Oblast and serviced the Sakhalin-1 and Sakhalin-2 shelf projects. In 2007 he left business and became first vice-mayor of Yuzhno-Sakhalinsk; on 14 September 2014 he was elected mayor, and in 2024 the city duma confirmed him for a further term.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B0%D0%B4%D1%81%D0%B0%D0%B4%D0%B8%D0%BD,_%D0%A1%D0%B5%D1%80%D0%B3%D0%B5%D0%B9_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%BE%D0%B2%D0%B8%D1%87",
+        "sourceLabel": "Wikipedia — Надсадин, Сергей Александрович; 2024 re-appointment: Советский Сахалин, 12 Sep 2024"
       }
     ],
     "vocab": [
@@ -6528,8 +6546,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "sevastopol": {
     "leadDe": "Für Sevastopol gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -6958,6 +6976,15 @@
         "aboutEn": "Dmitry Ivanovich Golev-Lebedev, a Tobolsk merchant and shipowner, was the first to set up regular steamship service between Obdorsk (today Salekhard) and Tobolsk; he had two steamers, and his fisheries spread through many villages of the Obdorsk district. Beside Kornilov’s house he built a two-storey house whose ground floor held trading and storage rooms; he also owned in Obdorsk a one-storey house, a large barn, a stable and a bakery that made bread and pretzels. He did not live in the new house himself; a trusted agent managed the property.",
         "source": "https://ura.news/news/1052831039",
         "sourceLabel": "URA.RU — Obdorsk merchants Kornilov, Rochev and Golev-Lebedev"
+      },
+      {
+        "name": "Спирины · Spirin",
+        "originDe": "Alexander Michailowitsch Spirin; Oberhaupt der Gemeinde Salechard 2000–2009; später Vorsitzender der Stadtduma.",
+        "originEn": "Alexander Mikhailovich Spirin; head of the Salekhard municipality 2000–2009; later chairman of the city duma.",
+        "aboutDe": "Alexander Michailowitsch Spirin war zuvor unter anderem Vorsitzender des Stadtispolkoms von Nojabrsk und stellvertretender Gouverneur des Autonomen Kreises der Jamal-Nenzen; von Mai bis September 2000 war er Erster Stellvertreter des Bürgermeisters von Salechard. Im September 2000 wurde er zum Oberhaupt der Gemeinde Salechard gewählt und im September 2004 für eine zweite Amtszeit wiedergewählt; er führte die Bezirksstadt bis November 2009. Später war er bis 2014 Vorsitzender der Stadtduma von Salechard und erhielt den Titel „Verdienter Mitarbeiter der kommunalen Selbstverwaltung im Autonomen Kreis der Jamal-Nenzen“.",
+        "aboutEn": "Alexander Mikhailovich Spirin had earlier been, among other posts, chairman of the Noyabrsk city executive committee and deputy governor of the Yamalo-Nenets Autonomous Okrug; from May to September 2000 he was first deputy mayor of Salekhard. In September 2000 he was elected head of the Salekhard municipality and in September 2004 was re-elected for a second term, leading the okrug capital until November 2009. He later chaired the Salekhard city duma until 2014 and received the title “Honoured Worker of Local Self-Government of the Yamalo-Nenets Autonomous Okrug”.",
+        "source": "https://sever-press.ru/narrative/obschestvo/jubilejnaja-istorija-vse-rukovoditeli-saleharda-s-1938-goda/",
+        "sourceLabel": "Север-Пресс — Юбилейная история: все руководители Салехарда с 1938 года; tenure also Главы Салехарда (Wikipedia)"
       }
     ],
     "vocab": [
@@ -6978,8 +7005,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
-    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
+    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "naryan-mar": {
     "leadDe": "Für Naryan Mar gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -8066,6 +8093,15 @@
         "aboutEn": "Gavriil Timofeyevich Podprugin moved to Petropavlovsk around 1850, still under Zavoiko, took part in the defence of the town in 1854, and founded a substantial trading business. He traded in grain and flour and bought sable skins from hunters; he had a farm at the Paratunskie springs and a trading warehouse in the harbour, and every winter he made a trading journey into the interior to buy furs. His son Ivan Gavrilovich was elected twice to the Petropavlovsk city duma.",
         "source": "https://www.kamchadaly.ru/files/doc/kambookshort.pdf",
         "sourceLabel": "Камчатская родословная книга — Подпругины, quoting Komarov 1908–1909; trade also AiF Kamchatka"
+      },
+      {
+        "name": "Косыгины · Kosygin",
+        "originDe": "Pjotr Nikolajewitsch Kossygin (1830er Jahre geboren); Petropawlowsker Kaufmann 2. Gilde; 1907 zum Stadtältesten von Petropawlowsk gewählt.",
+        "originEn": "Pyotr Nikolaevich Kosygin (born in the 1830s); Petropavlovsk 2nd-guild merchant; elected elder (starosta) of Petropavlovsk in 1907.",
+        "aboutDe": "Die Kossygins stammten aus einer Kaufmannsfamilie in Kirensk; der Vater Nikolai Petrowitsch kam 1820 nach Ochotsk und ließ sich später im Petropawlowsker Hafen nieder, wo er 1855 Kirchenältester der Kamtschatka-Kathedrale war. Sein Sohn Pjotr Nikolajewitsch, Petropawlowsker Kaufmann 2. Gilde, bewachte während der Verteidigung des Petropawlowsker Hafens 1854 die Kathedrale und das Kirchenvermögen und versorgte die Kämpfenden unter feindlichem Feuer mit Vorräten. Er gehörte zu den neun Veteranen der Verteidigung, die 1902 für eine lebenslange Rente vorgeschlagen wurden, und wurde 1907 zum Stadtältesten von Petropawlowsk gewählt; im Sommer lebte er auf den Salzsiedereien, wo er einen eigenen Wirtschaftsbetrieb hatte, und kehrte im Winter in die Stadt zurück.",
+        "aboutEn": "The Kosygins came from a merchant family in Kirensk; the father, Nikolai Petrovich, moved to Okhotsk in 1820 and later settled in the port of Petropavlovsk, where in 1855 he was churchwarden of the Kamchatka cathedral. His son Pyotr Nikolaevich, a Petropavlovsk 2nd-guild merchant, guarded the cathedral and church property during the 1854 defence of the port of Petropavlovsk and supplied the defenders with provisions under enemy fire. He was one of the nine veterans of the defence put forward in 1902 for a lifelong pension, and in 1907 he was elected elder (starosta) of the town of Petropavlovsk; in summer he lived at the saltworks, where he had his own farm, and returned to the town for the winter.",
+        "source": "https://kamchadaly.ru/files/doc/krm_325_Compressed.pdf",
+        "sourceLabel": "Sergey Vakhrin, Kamchatka local-history volume (kamchadaly.ru) — Косыгины, pp. 478–483; genealogy at forum.svrt.ru"
       }
     ],
     "vocab": [
@@ -8086,8 +8122,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
-    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
+    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "ufa": {
     "leadDe": "Für Ufa gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -10240,6 +10276,15 @@
         "aboutEn": "Vladislav Mikhailovich Torosov was born on 3 March 1937 in Abakan and led the city in 1977–1986 as chairman of the city executive committee and first secretary of the Abakan city party committee. Under his leadership the main city substations, the “Sayany” stadium, the “Oktyabr” cinema, the city’s only underpass, the trolleybus network and a new airport terminal went into service; in those years Abakan ranked among the cities with the highest development rates in the USSR. He later chaired the executive committee of the Khakas SSR in 1991–1992 and was first deputy chairman of the Council of Ministers of the Republic of Khakassia in 1992–1997; he died in Abakan in 2018.",
         "source": "https://ru.wikipedia.org/wiki/%D0%A2%D0%BE%D1%80%D0%BE%D1%81%D0%BE%D0%B2,_%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D1%81%D0%BB%D0%B0%D0%B2_%D0%9C%D0%B8%D1%85%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%D0%B8%D1%87",
         "sourceLabel": "Wikipedia — Владислав Михайлович Торосов; Abakan infrastructure detail from same article"
+      },
+      {
+        "name": "Булакины · Bulakin",
+        "originDe": "Nikolai Genrichowitsch Bulakin (1952–2019); Leiter der Stadtverwaltung (Bürgermeister) von Abakan 1995–2019; Ehrenbürger von Abakan.",
+        "originEn": "Nikolai Genrikhovich Bulakin (1952–2019); head of the city administration (mayor) of Abakan 1995–2019; honorary citizen of Abakan.",
+        "aboutDe": "Nikolai Genrichowitsch Bulakin, Absolvent der Mechanik-Mathematik-Fakultät der Moskauer Universität und Kandidat der technischen Wissenschaften, zog 1985 nach Abakan und lehrte dort Mathematik und Informatik an den Hochschulen der Stadt. Am 29. April 1995 gewann er die Wahl zum Leiter der Stadtverwaltung von Abakan und wurde danach fünfmal wiedergewählt (1999, 2004, 2008, 2013 und 2018), sodass er die Stadt bis zu seinem Tod 2019 fast 24 Jahre lang führte. Er starb am 14. Oktober 2019 bei einem Verkehrsunfall und wurde postum zum Ehrenbürger der Stadt Abakan ernannt; in Abakan tragen ein technisches Lyzeum und ein Sportkomplex seinen Namen.",
+        "aboutEn": "Nikolai Genrikhovich Bulakin, a graduate of the mechanics and mathematics faculty of Moscow University and a candidate of technical sciences, moved to Abakan in 1985 and taught mathematics and computer science at the city’s higher schools. On 29 April 1995 he won the election for head of the Abakan city administration and was re-elected five more times (1999, 2004, 2008, 2013 and 2018), leading the city for almost 24 years until his death in 2019. He died in a car accident on 14 October 2019 and was posthumously named an honorary citizen of Abakan; a technical lyceum and a sports complex in Abakan bear his name.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%91%D1%83%D0%BB%D0%B0%D0%BA%D0%B8%D0%BD,_%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B9_%D0%93%D0%B5%D0%BD%D1%80%D0%B8%D1%85%D0%BE%D0%B2%D0%B8%D1%87",
+        "sourceLabel": "Wikipedia — Булакин, Николай Генрихович"
       }
     ],
     "vocab": [
@@ -10260,8 +10305,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "saransk": {
     "leadDe": "Für Saransk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
