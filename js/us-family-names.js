@@ -5302,12 +5302,12 @@
     "powerful": [
       {
         "name": "Stokes",
-        "originDe": "Stokes war eine New-Jersey Politikerfamilie mit Trenton-Amtsbezug.",
-        "originEn": "Stokes was a New Jersey political family with Trenton office ties.",
-        "aboutDe": "Edward C. Stokes amtierte als Gouverneur in Trenton. Die Hauptstadt ist das Machtzentrum der Familie.",
-        "aboutEn": "Edward C. Stokes served as governor in Trenton. The capital is the family’s power centre. The name belongs to documented office lines.",
+        "originDe": "Edward Casper Stokes; Gouverneur und Bankier in Trenton.",
+        "originEn": "Edward Casper Stokes; governor and banker in Trenton.",
+        "aboutDe": "Edward Casper Stokes (1860–1942) war von Januar 1905 bis Januar 1908 der 32. Gouverneur von New Jersey mit Amtssitz in Trenton. Als Republikaner und Präsident der Mechanics National Bank sowie erster Präsident der New Jersey Bankers Association förderte er Naturschutzgesetze zu Wäldern und Wasser. Trenton bleibt sein dokumentierter Wirkungsort.",
+        "aboutEn": "Edward Casper Stokes (1860–1942) was New Jersey’s 32nd governor from January 1905 to January 1908, with his seat in Trenton. A Republican, president of Mechanics National Bank and first president of the New Jersey Bankers Association, he championed conservation laws on forests and water supply. Trenton remains his documented seat of office.",
         "source": "https://en.wikipedia.org/wiki/Edward_C._Stokes",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Edward_C._Stokes"
+        "sourceLabel": "Wikipedia — Edward C. Stokes"
       },
       {
         "name": "Wilson",

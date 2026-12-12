@@ -1510,12 +1510,12 @@
     "powerful": [
       {
         "name": "Ляхницкие · Lyakhnitsky",
-        "originDe": "Wladimir Jewgenjewitsch Ljachnizki leitete die Planung des Murmansker Handelshafens.",
-        "originEn": "Vladimir Yevgenyevich Lyakhnitsky led the planning of the Murmansk commercial port.",
-        "aboutDe": "Wladimir Jewgenjewitsch Ljachnizki leitete die Planung des Murmansker Handelshafens ab den 1910er Jahren. Seine Hafenentwürfe schufen die technische Grundlage der Arktisstadt. Murmansk als Hafenstadt trägt diese Planungsgeschichte.",
-        "aboutEn": "Vladimir Yevgenyevich Lyakhnitsky led planning of the Murmansk commercial port from the 1910s. His harbour designs created the technical basis of the Arctic city. Murmansk as a port city carries that planning history.",
-        "source": "https://cyberleninka.ru/article/n/v-e-lyakhnitskiy-izyskatel-avtor-proekta-murmanskogo-porta",
-        "sourceLabel": "https://cyberleninka.ru/article/n/v-e-lyakhnitskiy-izyskatel-avtor-proekta-murmanskogo-porta"
+        "originDe": "Waleriаn Jewgenjewitsch Ljachnizki; Projekt des Murmansker Hafens.",
+        "originEn": "Valerian Yevgenyevich Lyakhnitsky; Murmansk port project.",
+        "aboutDe": "Waleriаn Jewgenjewitsch Ljachnizki war Erkunder und Autor des Projekts für den Murmansker Handelshafen; regionale Kulturquellen führen ihn unter den Begründern der Hafenstadt. Ingenieur- und Staatsdienst banden den Namen an Murmansk. Murmansk bleibt der Bezug.",
+        "aboutEn": "Valerian Yevgenyevich Lyakhnitsky was a surveyor and author of the Murmansk commercial port project; regional culture sources list him among the founders of the port city. Engineering and state service tied the name to Murmansk. Murmansk remains the reference.",
+        "source": "https://ke-culture.gov-murman.ru/slovnik/?ELEMENT_ID=97184",
+        "sourceLabel": "Мурманская культура — Ляхницкий"
       }
     ],
     "vocab": [
@@ -1649,12 +1649,12 @@
     "powerful": [
       {
         "name": "Громовы · Gromov",
-        "originDe": "Gromow-Kaufleute erscheinen in der Geschichte Petrosawodsks/Kareliens.",
-        "originEn": "Gromov merchants appear in Petrozavodsk/Karelia history.",
-        "aboutDe": "Gromow-Kaufleute erscheinen in Petrosawodsker Quellen der Hütten- und Handelsstadt am Onegasee. Fabrik- und Stadtökonomie trugen das Vermögen. Petrosawodsk war Sitz.",
-        "aboutEn": "Gromov merchants appear in Petrozavodsk sources of the works and trading town on Lake Onega. Factory and city economy built their fortune. Petrozavodsk was the seat.",
-        "source": "https://en.wikipedia.org/wiki/Petrozavodsk",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Petrozavodsk"
+        "originDe": "Petrosawodsker Holzindustrie; Fedul Grigorjewitsch Gromow.",
+        "originEn": "Petrozavodsk timber industry; Fedul Grigoryevich Gromov.",
+        "aboutDe": "Fedul Grigorjewitsch Gromow begründete das dokumentierte Familien-Sägewerksgeschäft am Onegasee; die Gromows zählen zur holzindustriellen Elite Petrosawodsks. Fabrik- und Handelskapital trugen den Stand. Petrosawodsk bleibt Sitz.",
+        "aboutEn": "Fedul Grigoryevich Gromov founded the documented family sawmill business on Lake Onega; the Gromovs rank in Petrozavodsk’s timber-industrial elite. Factory and trade capital carried their standing. Petrozavodsk remains the seat.",
+        "source": "https://ptzgovorit.ru/encyclopedia/gg/gromovy",
+        "sourceLabel": "Энциклопедия Карелия — Громовы"
       }
     ],
     "vocab": [
@@ -3400,12 +3400,12 @@
     "powerful": [
       {
         "name": "Полутовы · Polutov",
-        "originDe": "Tschitaer Kaufmannsdynastie.",
-        "originEn": "Chita merchant dynasty.",
-        "aboutDe": "Die Polutows waren eine führende Kaufmannsfamilie Transbaikaliens; Tschita bewahrt das Polutowski-Viertel und Familienhäuser in der Lokalgeschichte. Handel und Immobilien prägten die Gouvernementsstadt. Tschita bleibt klarer Bezug.",
-        "aboutEn": "The Polutovs were a leading Transbaikal merchant family; Chita preserves the Polutovsky quarter and family houses in local heritage writing. Trade and real estate shaped the governorate city. Chita remains the clear reference.",
-        "source": "https://www.chita.ru/text/gorod/2014/03/10/70911260/",
-        "sourceLabel": "https://www.chita.ru/text/gorod/2014/03/10/70911260/"
+        "originDe": "Transbaikaler Kaufmannsdynastie; Wassili Jegorowitsch Polutow.",
+        "originEn": "Transbaikal merchant dynasty; Vasily Yegorovich Polutov.",
+        "aboutDe": "Wassili Jegorowitsch Polutow gründete 1869 die Firma; nach seinem Tod 1876 führten die Söhne Nikolai, Iwan, Alexander, Dmitri und Georgi das Geschäft. Dmitri Wassiljewitsch wurde Nerchinsker Kaufmann. Tschita/Transbaikalien bleibt der Bezug der Dynastie.",
+        "aboutEn": "Vasily Yegorovich Polutov founded the firm in 1869; after his death in 1876 sons Nikolai, Ivan, Alexander, Dmitry and Georgy continued the business. Dmitry Vasilyevich became a Nerchinsk merchant. Chita/Transbaikalia remains the dynasty’s reference.",
+        "source": "https://history.wikireading.ru/208077",
+        "sourceLabel": "1000 лет русского предпринимательства — Полутовы"
       }
     ],
     "vocab": [
@@ -3545,6 +3545,15 @@
         "aboutEn": "Department-store capital built their fortune. Blagoveshchensk was a border city.",
         "source": "https://en.wikipedia.org/wiki/Blagoveshchensk",
         "sourceLabel": "https://en.wikipedia.org/wiki/Blagoveshchensk"
+      },
+      {
+        "name": "Касьяновы · Kasyanov",
+        "originDe": "Amur-Kaufmann; Miteigentümer von Tschurin & Co. in Blagoweschtschensk.",
+        "originEn": "Amur merchant; co-owner of Churin & Co. in Blagoveshchensk.",
+        "aboutDe": "Alexander Kasjanow war leitender Teilhaber und Manager des Handelshauses „Tschurin und Co.“ in Blagoweschtschensk; Lokalgeschichte behandelt seine Handelsmethoden am Amur. Das Haus Tschurin prägte den Stadt-Einzelhandel. Blagoweschtschensk bleibt Sitz dieses Zweigs.",
+        "aboutEn": "Alexander Kasyanov was a leading partner and manager of the trading house “Churin & Co.” in Blagoveshchensk; local history covers his Amur commercial methods. The Churin firm shaped the city’s retail. Blagoveshchensk remains the seat of this branch.",
+        "source": "https://ampravda.ru/2024/08/06/genijj-marketinga-i-chernogo-piara-v-dorevolyucionnojj-rossii-istorija-zabytogo-amurskogo-kupca-kasjanova",
+        "sourceLabel": "Амурская правда — Касьянов"
       }
     ],
     "vocab": [
@@ -3565,8 +3574,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "birobidzhan": {
     "leadDe": "Für Birobidzhan gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -4329,12 +4338,12 @@
     "powerful": [
       {
         "name": "Смолины · Smolin",
-        "originDe": "Smolin-Kaufleute erscheinen in der Kurganser Stadtgeschichte.",
-        "originEn": "Smolin merchants appear in Kurgan city history.",
-        "aboutDe": "Smolin-Kaufleute erscheinen in Kurganser Handelsquellen hinter dem Ural. Transural-Handel trug das Vermögen. Kurgan war Geschäftssitz.",
-        "aboutEn": "Smolin merchants appear in Kurgan trade sources beyond the Urals. Trans-Urals trade built their fortune. Kurgan was the business seat.",
-        "source": "https://en.wikipedia.org/wiki/Kurgan",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Kurgan"
+        "originDe": "Kurgанер Kaufmann 1. Gilde; Dmitri Iwanowitsch Smolin.",
+        "originEn": "Kurgan 1st-guild merchant; Dmitry Ivanovich Smolin.",
+        "aboutDe": "Dmitri Iwanowitsch Smolin (1833–1898) kam 1855 nach Kurgan und stieg zum Kaufmann 1. Gilde auf; die Brennerei an der heutigen Kuibyschew-Straße 122 und die Sammlung der Smolins sind dokumentiert. Transural-Handel trug den Stand. Kurgan bleibt Sitz.",
+        "aboutEn": "Dmitry Ivanovich Smolin (1833–1898) came to Kurgan in 1855 and rose to 1st-guild merchant; the distillery at today’s Kuibysheva 122 and the Smolin collection are documented. Trans-Urals trade carried his standing. Kurgan remains the seat.",
+        "source": "https://persona.kurganobl.ru/smolin-dmitrij-ivanovich",
+        "sourceLabel": "Лица Зауралья — Смолин"
       }
     ],
     "vocab": [
@@ -4943,6 +4952,24 @@
         "aboutEn": "Barnaul grew as a mining city under Demidov works. Metallurgical capital was the early form of power. The name is the clearest early industrial link.",
         "source": "https://en.wikipedia.org/wiki/Barnaul",
         "sourceLabel": "https://en.wikipedia.org/wiki/Barnaul"
+      },
+      {
+        "name": "Суховы · Sukhov",
+        "originDe": "Barnauler Kaufmannsdynastie; Villa und Großhandel.",
+        "originEn": "Barnaul merchant dynasty; estate and wholesale trade.",
+        "aboutDe": "Nikifor Trifonowitsch Suchow begründete die Barnauler Dynastie; Dmitri und die Söhne Wassili, Pawel und Prokopi führten den Großhandel. Um 1910 zählte die Familie etwa 32 Personen und besaß mindestens 15 Gebäude; die Suchow-Villa ist dokumentiert. Barnaul bleibt Sitz.",
+        "aboutEn": "Nikifor Trifonovich Sukhov founded the Barnaul dynasty; Dmitry and sons Vasily, Pavel and Prokopy ran the wholesale trade. Around 1910 the family numbered about 32 people and held at least 15 buildings; the Sukhov estate is documented. Barnaul remains the seat.",
+        "source": "https://bsk.nios.ru/enciklodediya/suhovy",
+        "sourceLabel": "БСК — Суховы"
+      },
+      {
+        "name": "Платоновы · Platonov",
+        "originDe": "Barnauler Kaufmannsfamilie; Villa Puschkinstraße 40.",
+        "originEn": "Barnaul merchant family; Pushkin Street 40 estate.",
+        "aboutDe": "Iwan Konstantinowitsch Platonow (1851–1925), Kaufmann und Industrieller, besaß die Villa an der Puschkinstraße 40 in Barnaul; Lokalgeschichte behandelt Haus und Unternehmen. Handel und Stadtbau trugen den Stand. Barnaul bleibt Sitz.",
+        "aboutEn": "Ivan Konstantinovich Platonov (1851–1925), merchant and industrialist, owned the estate at Pushkin Street 40 in Barnaul; local history covers the house and firm. Trade and city building carried his standing. Barnaul remains the seat.",
+        "source": "https://barnaulheritage.ru/bu/2394-dom-kuptsa-platonova",
+        "sourceLabel": "Barnaulheritage — дом купца Платонова"
       }
     ],
     "vocab": [
@@ -4963,8 +4990,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "orenburg": {
     "leadDe": "Für Orenburg gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -5264,6 +5291,15 @@
         "aboutEn": "Borel was a Saratov entrepreneurial family with milling and industrial capital on the Volga. Factory wealth shaped the city. Saratov was the place of activity.",
         "source": "https://en.wikipedia.org/wiki/Saratov",
         "sourceLabel": "https://en.wikipedia.org/wiki/Saratov"
+      },
+      {
+        "name": "Зейферты · Seyfert",
+        "originDe": "Saratower Kaufmann; Schulstiftungen.",
+        "originEn": "Saratov merchant; school endowments.",
+        "aboutDe": "Kaufmann Seifert stiftete 1871 ein Stipendium am Alexandrow-Stadtschule und 1877 ein Haus für eine Schule in Saratow; kaiserliche Genehmigungen dokumentieren die Stiftungen. Die Seiferts zählen zu den wolgadeutschen Mäzenen der Stadt. Saratow bleibt Sitz.",
+        "aboutEn": "Merchant Seyfert endowed an 1871 scholarship at the Alexander city school and in 1877 a house for a school in Saratov; imperial approvals document the gifts. The Seyferts rank among the city’s Volga German patrons. Saratov remains the seat.",
+        "source": "https://docs.historyrussia.org/ru/nodes/429362-1871-noyabrya-5-ob-uchrezhdenii-stipendii-kuptsa-zeyferta-pri-saratovskom-gorodskom-aleksandrovskom-uchilische-vysochayshe-utverzhdennyy-vsepoddanneyshiy-doklad",
+        "sourceLabel": "ЭБИД — стипендия купца Зейферта"
       }
     ],
     "vocab": [
@@ -5284,8 +5320,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "astrakhan": {
     "leadDe": "Für Astrakhan gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -5397,12 +5433,21 @@
     "powerful": [
       {
         "name": "Сапожниковы · Sapozhnikov",
-        "originDe": "Die Sapozhnikows waren eine bekannte Kaufmannsfamilie in Astrachan.",
-        "originEn": "The Sapozhnikovs were a well-known merchant family in Astrakhan.",
-        "aboutDe": "Wolga-Kaspischer Handel trug das Vermögen. Astrachan war ihr Wirkungsort. Der Name erscheint in Darstellungen zur Kaufmannschaft der Stadt.",
-        "aboutEn": "Volga-Caspian trade built their fortune. Astrakhan was their stage. The name appears in accounts of the city’s merchant class.",
-        "source": "https://en.wikipedia.org/wiki/Astrakhan",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Astrakhan"
+        "originDe": "Astrachaner Fischerei-Dynastie; Brüder Sapozhnikow.",
+        "originEn": "Astrakhan fishing dynasty; Sapozhnikov brothers.",
+        "aboutDe": "Pjotr Semjonowitsch Sapozhnikow gründete die Firma „Brüder Sapozhnikow in Astrachan“; Alexei und Alexander Petrowitsch sowie später Alexander Alexejewitsch führten das Fischerei- und Handelshaus weiter. Die Dynastie zählt zu den dokumentierten Fischmagnaten der Wolgamündung. Astrachan bleibt Sitz.",
+        "aboutEn": "Pyotr Semyonovich Sapozhnikov founded the firm “Sapozhnikov Brothers in Astrakhan”; Aleksei and Alexander Petrovich and later Alexander Alekseyevich continued the fishing and trading house. The dynasty ranks among the documented fish magnates of the Volga mouth. Astrakhan remains the seat.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B0%D0%BF%D0%BE%D0%B6%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%D1%8B_(%D1%80%D1%8B%D0%B1%D0%BE%D0%BF%D1%80%D0%BE%D0%BC%D1%8B%D1%88%D0%BB%D0%B5%D0%BD%D0%BD%D0%B8%D0%BA%D0%B8)",
+        "sourceLabel": "Wikipedia — Сапожниковы (рыбопромышленники)"
+      },
+      {
+        "name": "Тетюшиновы · Tetyushinov",
+        "originDe": "Astrachaner Kaufmann; Haus G. W. Tetjuschinow.",
+        "originEn": "Astrakhan merchant; G. V. Tetyushinov house.",
+        "aboutDe": "Grigori Wassiljewitsch Tetjuschinow, Kaufmann 1. Gilde, ließ in der zweiten Hälfte des 19. Jahrhunderts den holzgeschnitzten Stadtpalais in „russischem Stil“ an der heutigen Kommunistitscheskaja 26 bauen – heute Museum „Haus des Kaufmanns G. W. Tetjuschinow“. Fisch- und Handelskapital trugen den Stand. Astrachan bleibt Sitz.",
+        "aboutEn": "Grigory Vasilyevich Tetyushinov, a 1st-guild merchant, built in the later 19th century the carved wooden mansion in “Russian style” at today’s Kommunisticheskaya 26—now the Museum House of Merchant G. V. Tetyushinov. Fishing and trade capital carried his standing. Astrakhan remains the seat.",
+        "source": "https://domtetushinova.ru/",
+        "sourceLabel": "Дом купца Г.В. Тетюшинова"
       }
     ],
     "vocab": [
@@ -5423,8 +5468,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "volgograd": {
     "leadDe": "Für Volgograd gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -8379,6 +8424,24 @@
         "aboutEn": "Sergei Rachmaninoff came from a Tambov landowning family; childhood and early years tied him to the governorate. Landed status and later musical fame carried the name. Tambov remains the family’s regional reference.",
         "source": "https://en.wikipedia.org/wiki/Sergei_Rachmaninoff",
         "sourceLabel": "https://en.wikipedia.org/wiki/Sergei_Rachmaninoff"
+      },
+      {
+        "name": "Асеевы · Aseev",
+        "originDe": "Tambower Tuchfabrikanten; Rasskasowoer Fabrik.",
+        "originEn": "Tambov cloth manufacturers; Rasskazovo factory.",
+        "aboutDe": "Die Brüder M. und W. Assejew betrieben die Rasskasowoer Tuchfabrik im Tambower Gouvernement; GATO Fond 197 dokumentiert den Betrieb 1904–1911. Fabriksunternehmertum band den Namen an die Region. Tambow bleibt der Gouvernementsbezug.",
+        "aboutEn": "Brothers M. and V. Aseev ran the Rasskazovo cloth factory in Tambov Governorate; GATO fond 197 documents the works 1904–1911. Factory entrepreneurship tied the name to the region. Tambov remains the guberniya reference.",
+        "source": "https://vestsutmb.elpub.ru/jour/article/view/571",
+        "sourceLabel": "Вестник ТГУ — Асеевы"
+      },
+      {
+        "name": "Давыдовы · Davydov",
+        "originDe": "Tambower Adelsfamilie; Staats- und Stadtämter.",
+        "originEn": "Tambov noble family; state and civic offices.",
+        "aboutDe": "Die Dawydows sind ein dokumentiertes Tambower Adelsgeschlecht mit Staats- und Gesellschaftsämtern vom späten 18. bis frühen 20. Jahrhundert; Forschungen behandeln ihre Dienstkarrieren im Gouvernement. Tambow bleibt der Bezug.",
+        "aboutEn": "The Davydovs are a documented Tambov noble house with state and civic offices from the late 18th to early 20th century; research covers their service careers in the guberniya. Tambov remains the reference.",
+        "source": "https://cyberleninka.ru/article/n/gosudarstvennaya-i-obschestvennaya-sluzhba-tambovskih-dvoryan-davydovyh-v-kontse-xviii-pervoy-chetverti-xx-v",
+        "sourceLabel": "КиберЛенинка — Давыдовы Тамбов"
       }
     ],
     "vocab": [
@@ -8399,8 +8462,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "tomsk": {
     "leadDe": "Für Tomsk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -11363,12 +11426,21 @@
     "powerful": [
       {
         "name": "Колесниковы · Kolesnikov",
-        "originDe": "Die Kolesnikows erscheinen als Kaufmannsfamilie in Wologda.",
-        "originEn": "The Kolesnikovs appear as a merchant family in Vologda.",
-        "aboutDe": "Die Kolesnikows waren Wologdaer Kaufleute des nordrussischen Handels. Butter-, Flachs- und Liefergeschäfte trugen das Vermögen. Wologda war Handelsskoten.",
-        "aboutEn": "The Kolesnikovs were Vologda merchants of the north-Russian trade. Butter, flax and supply business built their fortune. Vologda was a trade node.",
-        "source": "https://en.wikipedia.org/wiki/Vologda",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Vologda"
+        "originDe": "Wologdaer Kaufmann und Mäzen; Timofei Jemeljanowitsch Kolesnikow.",
+        "originEn": "Vologda merchant and patron; Timofey Yemelyanovich Kolesnikov.",
+        "aboutDe": "Timofei Jemeljanowitsch Kolesnikow, Wologdaer Kaufmann, hinterließ Stiftungsvermögen mit der Auflage, das Kapital unangetastet zu lassen; Studien und die Stadtgeschichte behandeln seine Wohltätigkeit. Handel und Mäzenatentum banden den Namen an die Stadt. Wologda bleibt Sitz.",
+        "aboutEn": "Timofey Yemelyanovich Kolesnikov, a Vologda merchant, left endowment capital with the condition that the principal remain untouched; studies and city history cover his charity. Trade and patronage tied the name to the city. Vologda remains the seat.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BB%D0%B5%D1%81%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2,_%D0%A2%D0%B8%D0%BC%D0%BE%D1%84%D0%B5%D0%B9_%D0%95%D0%BC%D0%B5%D0%BB%D1%8C%D1%8F%D0%BD%D0%BE%D0%B2%D0%B8%D1%87",
+        "sourceLabel": "Wikipedia — Колесников, Тимофей Емельянович"
+      },
+      {
+        "name": "Рыбниковы · Rybnikov",
+        "originDe": "Wologdaer Kaufmann 1. Gilde; Maxim Iwanowitsch Rybnikow.",
+        "originEn": "Vologda 1st-guild merchant; Maxim Ivanovich Rybnikov.",
+        "aboutDe": "Maxim Iwanowitsch Rybnikow, Wologdaer Kaufmann 1. Gilde, erscheint mit Bruder Fjodor in Wechselklagen und Salzhandelsakten unter Katharina II. Die Rybnikows zählen zu den dokumentierten Erstgilde-Häusern der Stadt. Wologda bleibt Sitz.",
+        "aboutEn": "Maxim Ivanovich Rybnikov, a Vologda 1st-guild merchant, appears with brother Fyodor in bill-of-exchange suits and salt-trade records under Catherine II. The Rybnikovs rank among the city’s documented first-guild houses. Vologda remains the seat.",
+        "source": "https://vologdahistory.ru/wiki/%D0%A0%D1%8B%D0%B1%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2,_%D0%9C%D0%B0%D0%BA%D1%81%D0%B8%D0%BC_%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%87",
+        "sourceLabel": "История Вологды — Рыбников"
       }
     ],
     "vocab": [
@@ -11389,8 +11461,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 1 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 1 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "veliky-novgorod": {
     "leadDe": "Für Veliky Novgorod gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -11520,12 +11592,12 @@
       },
       {
         "name": "Есиповы · Yesipov",
-        "originDe": "Jessipow-Bojarenlinien erscheinen in Nowgoroder Quellen.",
-        "originEn": "Yesipov boyar lines appear in Novgorod sources.",
-        "aboutDe": "Jessipow-Bojaren erscheinen in Nowgoroder Chroniken und Ratslisten der Republik. Politische Ämter trugen den Status. Weliki Nowgorod war Stadtstaat-Zentrum.",
-        "aboutEn": "Yesipov boyars appear in Novgorod chronicles and council lists of the republic. Political offices sustained their standing. Veliky Novgorod was the city-state centre.",
-        "source": "https://en.wikipedia.org/wiki/Veliky_Novgorod",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Veliky_Novgorod"
+        "originDe": "Nowgoroder Bojarengeschlecht; Esip Wassiljewitsch.",
+        "originEn": "Novgorod boyar family; Esip Vasilyevich.",
+        "aboutDe": "Esip Wassiljewitsch erscheint 1435 in der Nowgoroder Chronik unter den Wojwoden und Bojaren der Republik. Prosopografische Studien zur Nowgoroder Elite des 15. Jahrhunderts führen die Esipows unter den dokumentierten Häusern. Weliki Nowgorod bleibt der Stadtstaatsbezug.",
+        "aboutEn": "Esip Vasilyevich appears in 1435 in the Novgorod chronicle among the republic’s voevodas and boyars. Prosopographic studies of the 15th-century Novgorod elite list the Yesipovs among documented houses. Veliky Novgorod remains the city-state reference.",
+        "source": "https://cyberleninka.ru/article/n/novgorodskaya-elita-vo-vtoroy-polovine-xv-v-vozmozhnosti-prosopograficheskogo-issledovaniya",
+        "sourceLabel": "КиберЛенинка — Новгородская элита XV в."
       },
       {
         "name": "Гюрятиничи-Роговичи · Guryatinichi-Rogovichi",
@@ -11537,13 +11609,13 @@
         "sourceLabel": "Wikipedia — Гюрятиничи-Роговичи"
       },
       {
-        "name": "Мирославичи · Miroslavichi",
-        "originDe": "Nowgoroder Posadnik-Zweig um Miroslaw Gjurjatinitsch.",
-        "originEn": "Novgorod posadnik branch around Miroslav Gyuryatinich.",
-        "aboutDe": "Miroslaw Gjurjatinitsch erscheint in der Posadnik-Genealogie Nowgorods als Glied der Gjurjatinitschi; die Linie prägte Bojarenämter der Republik. Chroniken und Forschungen Janins behandeln die Posadnik-Dynastien. Weliki Nowgorod bleibt Sitz.",
-        "aboutEn": "Miroslav Gyuryatinich appears in Novgorod’s posadnik genealogy as a link of the Guryatinichi; the line shaped boyar offices of the republic. Chronicles and Yanin’s research treat the posadnik dynasties. Veliky Novgorod remains the seat.",
-        "source": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%BE%D0%B2%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D1%81%D0%BA%D0%B8%D1%85_%D0%BF%D0%BE%D1%81%D0%B0%D0%B4%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2",
-        "sourceLabel": "Wikipedia — Список новгородских посадников"
+        "name": "Овиновы · Ovinov",
+        "originDe": "Nowgoroder Bojarengeschlecht Owinow/Awinow.",
+        "originEn": "Novgorod boyar house Ovinov/Avinov.",
+        "aboutDe": "Die Owinows (auch Awinows) sind ein dokumentiertes Nowgoroder Bojarengeschlecht der Republikzeit; genealogische und prosopografische Arbeiten behandeln ihre Ämter und Güter. Sie stehen neben Borezki und Mischinitschi als eigene Linie. Weliki Nowgorod bleibt Sitz.",
+        "aboutEn": "The Ovinovs (also Avinovs) are a documented Novgorod boyar house of the republic era; genealogical and prosopographic work covers their offices and estates. They stand beside the Boretskys and Mishinichi as a separate line. Veliky Novgorod remains the seat.",
+        "source": "https://ru.wikisource.org/wiki/%D0%A0%D0%91%D0%A1/%D0%92%D0%A2/%D0%90%D0%B2%D0%B8%D0%BD%D0%BE%D0%B2%D1%8B_%E2%80%94_%D0%9E%D0%B2%D0%B8%D0%BD%D0%BE%D0%B2%D1%8B",
+        "sourceLabel": "РБС — Авиновы — Овиновы"
       }
     ],
     "vocab": [
@@ -12317,12 +12389,12 @@
     "powerful": [
       {
         "name": "Лебедевы · Lebedev",
-        "originDe": "Lebedew-Kaufleute erscheinen in der Geschichte von Vjatka/Kirow.",
-        "originEn": "Lebedev merchants appear in the history of Vyatka/Kirov.",
-        "aboutDe": "Lebedew-Kaufleute erscheinen in Wjatkaer/Kirower Handelsquellen. Provinzhandel trug das Vermögen. Kirow (Wjatka) war Gouvernementsstadt.",
-        "aboutEn": "Lebedev merchants appear in Vyatka/Kirov trade sources. Provincial trade built their fortune. Kirov (Vyatka) was the governorate city.",
-        "source": "https://en.wikipedia.org/wiki/Kirov,_Kirov_Oblast",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Kirov,_Kirov_Oblast"
+        "originDe": "Wjatkaer Kaufmann; Villa I. I. Lebedew.",
+        "originEn": "Vyatka merchant; I. I. Lebedev estate.",
+        "aboutDe": "Iwan Iwanowitsch Lebedew (um 1855–1923) kaufte 1895 die Villa in der Derendjajewa 61/61a in Wjatka (Kirov), war Kirchenältester der Spasski-Kathedrale und persönlicher Ehrenbürger. Die Holzornamente der Villa sind dokumentiert. Kirov (Wjatka) bleibt Sitz.",
+        "aboutEn": "Ivan Ivanovich Lebedev (c. 1855–1923) bought the estate at Derendyayeva 61/61a in Vyatka (Kirov) in 1895, served as churchwarden of the Spassky cathedral and personal honorary citizen. The wooden ornament of the house is documented. Kirov (Vyatka) remains the seat.",
+        "source": "https://terem-vyatka.ru/doma-usadby-i-i-lebedeva-derendyaeva-61-i-61-a-1820-e-gg/",
+        "sourceLabel": "terem-vyatka — усадьба Лебедева"
       }
     ],
     "vocab": [
@@ -12456,12 +12528,12 @@
     "powerful": [
       {
         "name": "Дерябины · Deryabin",
-        "originDe": "Andrei Derjabin prägte den Aufbau der Ischewer Waffenwerke; der Name ist mit Ischewsk verbunden.",
-        "originEn": "Andrei Deryabin shaped the building of the Izhevsk armory works; the name is tied to Izhevsk.",
-        "aboutDe": "Rüstungsindustrie schuf die Stadtökonomie. Der Personenname ist industriegeschichtlich zentral.",
-        "aboutEn": "Armaments industry created the city economy. The personal name is central in industrial history.",
-        "source": "https://en.wikipedia.org/wiki/Izhevsk",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Izhevsk"
+        "originDe": "Andrei Fjodorowitsch Derjabin; Gründer der Ischewsker Waffenfabrik.",
+        "originEn": "Andrei Fyodorovich Deryabin; founder of the Izhevsk arms works.",
+        "aboutDe": "Andrei Fjodorowitsch Derjabin (1770–1820), Bergingenieur, organisierte den Bau der Ischewsker Waffenfabrik; die Stadt führt ihn als Gründergestalt. Bergbau- und Rüstungsämter banden den Namen an den Standort. Ischewsk bleibt der Bezug.",
+        "aboutEn": "Andrei Fyodorovich Deryabin (1770–1820), a mining engineer, organised the building of the Izhevsk arms factory; the city remembers him as a founding figure. Mining and arms office tied the name to the site. Izhevsk remains the reference.",
+        "source": "https://ar.culture.ru/ru/subject/af-deryabin",
+        "sourceLabel": "Культура.РФ — А.Ф. Дерябин"
       }
     ],
     "vocab": [
@@ -13089,12 +13161,12 @@
     "powerful": [
       {
         "name": "Праве · Prave / Праве family",
-        "originDe": "Stawropoler Kaufmanns- und Stadtelite; Familie Prawe.",
-        "originEn": "Stavropol merchant and civic elite; Prave family.",
-        "aboutDe": "Die Familie Prawe gehört zu den dokumentierten Kaufmanns- und Stadtgeschlechtern Stawropols; Lokalgeschichte führt den Namen unter den führenden Häusern der Gouvernementsstadt. Handel und Stadtämter trugen den Stand. Stawropol bleibt Sitz.",
-        "aboutEn": "The Prave family ranks among Stavropol’s documented merchant and civic houses; local history lists the name among leading houses of the guberniya city. Trade and city office carried their standing. Stavropol remains the seat.",
-        "source": "https://en.wikipedia.org/wiki/Stavropol",
-        "sourceLabel": "Stavropol local history (Prawe)"
+        "originDe": "Georgi Konstantinowitsch Prawe; Stawropoler Heimatforscher und Ehrenbürger.",
+        "originEn": "Georgy Konstantinovich Prave; Stavropol local historian and honorary citizen.",
+        "aboutDe": "Georgi Konstantinowitsch Prawe (1862–1925) war Stawropoler Heimatforscher; das Regionale Museum trägt seinen Namen neben Proswritelew. Er war Ehrenbürger der Stadt. Stawropol bleibt klarer Sitz seines Wirkens.",
+        "aboutEn": "Georgy Konstantinovich Prave (1862–1925) was a Stavropol local historian; the regional museum bears his name beside Prozritelev. He was an honorary citizen of the city. Stavropol remains clearly the seat of his work.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%B0%D0%B2%D0%B5,_%D0%93%D0%B5%D0%BE%D1%80%D0%B3%D0%B8%D0%B9_%D0%9A%D0%BE%D0%BD%D1%81%D1%82%D0%B0%D0%BD%D1%82%D0%B8%D0%BD%D0%BE%D0%B2%D0%B8%D1%87",
+        "sourceLabel": "Wikipedia — Георгий Праве"
       },
       {
         "name": "Воронцовы · Vorontsov",
