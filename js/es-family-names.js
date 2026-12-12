@@ -1323,12 +1323,12 @@
     "powerful": [
       {
         "name": "Lerma (Francisco de Sandoval y Rojas)",
-        "originDe": "Der Herzog von Lerma war Favorit Philipps III. mit starkem Valladolid-Bezug der Hofzeit.",
-        "originEn": "The Duke of Lerma was favourite of Philip III with a strong Valladolid link in the court period.",
-        "aboutDe": "Die Sandoval (u. a. Lerma/Sandoval) gehörten zur kastilischen Hochadel-Elite mit starkem Valladolid-Bezug der Habsburgerzeit. Herzogstitel und Hofämter trugen enormen Einfluss. Valladolid als zeitweilige Königsresidenz war Bühne dieser Macht.",
-        "aboutEn": "The Sandoval (including Lerma/Sandoval) belonged to the Castilian high-noble elite with strong Valladolid ties in the Habsburg era. Ducal titles and court offices fed huge influence. Valladolid as occasional royal residence was the stage of that power.",
-        "source": "https://en.wikipedia.org/wiki/Francisco_G%C3%B3mez_de_Sandoval,_1st_Duke_of_Lerma",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Francisco_G%C3%B3mez_de_Sandoval,_1st_Duke_of_Lerma"
+        "originDe": "Haus Sandoval y Rojas; Cristóbal, 1. Herzog von Uceda.",
+        "originEn": "House of Sandoval y Rojas; Cristóbal, 1st Duke of Uceda.",
+        "aboutDe": "Cristóbal Gómez de Sandoval y de la Cerda (1581–1624), Sohn Lermas und 1. Herzog von Uceda, erbte den Günstlingsstatus unter Philipp III. und führte die Linie Sandoval am Hof weiter. Markgrafschaft Denia und verwandte Titel banden das Haus an Kastilien. Valladolid bleibt Bezug der Residenzzeit, getrennt von Lermas eigener Biografie.",
+        "aboutEn": "Cristóbal Gómez de Sandoval y de la Cerda (1581–1624), Lerma’s son and 1st Duke of Uceda, inherited the favourite’s role under Philip III and continued the Sandoval line at court. The marquisate of Denia and related titles tied the house to Castile. Valladolid remains the residence-era reference, distinct from Lerma’s own career.",
+        "source": "https://es.wikipedia.org/wiki/Casa_de_Sandoval_y_Rojas",
+        "sourceLabel": "Wikipedia — Casa de Sandoval y Rojas"
       },
       {
         "name": "Sandoval",
@@ -1341,12 +1341,12 @@
       },
       {
         "name": "Enríquez",
-        "originDe": "Enríquez war ein großes kastilisches Adelsgeschlecht mit Valladolid-Bezügen.",
-        "originEn": "Enríquez was a major Castilian noble house with Valladolid ties.",
-        "aboutDe": "Admiralität von Kastilien und Landmacht trugen den Status. Valladolid war Königsstadt.",
-        "aboutEn": "Admiralty of Castile and landed power sustained their standing. Valladolid was a royal city.",
-        "source": "https://en.wikipedia.org/wiki/Valladolid",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Valladolid"
+        "originDe": "Enríquez, Admirale von Kastilien; Besitz in Valladolid.",
+        "originEn": "Enríquez, Admirals of Castile; property in Valladolid.",
+        "aboutDe": "Die Enríquez stellten die erblichen Admirale von Kastilien; Alfonso Enríquez und Juana de Mendoza hielten Besitz an der Calle Piñonería in Valladolid. Fadrique Enríquez de Mendoza, 2. Admiral, starb in Torrelobatón in der Provinz Valladolid. Land- und Seeämter trugen den Stand.",
+        "aboutEn": "The Enríquez supplied the hereditary Admirals of Castile; Alfonso Enríquez and Juana de Mendoza held property on Calle Piñonería in Valladolid. Fadrique Enríquez de Mendoza, the second Admiral, died at Torrelobatón in Valladolid province. Land and naval office carried their standing.",
+        "source": "https://en.wikipedia.org/wiki/House_of_Enr%C3%ADquez",
+        "sourceLabel": "Wikipedia — House of Enríquez"
       },
       {
         "name": "Vivero",
@@ -1358,13 +1358,13 @@
         "sourceLabel": "https://en.wikipedia.org/wiki/Valladolid"
       },
       {
-        "name": "Aristizábal",
-        "originDe": "Aristizábal erscheint unter Valladolid Bürger-/Elitenamen.",
-        "originEn": "Aristizábal appears among Valladolid burgher/elite names.",
-        "aboutDe": "Stadtbürgertum trug lokalen Status. Der Name ist lokal belegt.",
-        "aboutEn": "City burghers fed local status. The name is locally attested.",
-        "source": "https://en.wikipedia.org/wiki/Valladolid",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Valladolid"
+        "name": "Benavente (Pimentel)",
+        "originDe": "Grafen von Benavente; Palast in Valladolid.",
+        "originEn": "Counts of Benavente; palace in Valladolid.",
+        "aboutDe": "Die Grafen von Benavente (Haus Pimentel) besaßen in Valladolid den Palacio de los Condes de Benavente, einen Renaissancebau, der später Cortes und königliche Räte beherbergte und heute öffentliche Bibliothek ist. Hof- und Landmacht banden den Namen an die Residenzstadt. Valladolid bleibt klarer Sitz.",
+        "aboutEn": "The Counts of Benavente (House of Pimentel) held in Valladolid the Palacio de los Condes de Benavente, a Renaissance palace that later housed Cortes and royal councils and is now a public library. Court and landed power tied the name to the residence city. Valladolid remains clearly the seat.",
+        "source": "https://www.elnortedecastilla.es/valladolid/el-cronista/palacio-siglo-sede-20201103213216-nt.html",
+        "sourceLabel": "El Norte de Castilla — Palacio de los Condes de Benavente"
       }
     ],
     "vocab": [

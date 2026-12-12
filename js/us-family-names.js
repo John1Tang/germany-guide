@@ -5311,39 +5311,39 @@
       },
       {
         "name": "Wilson",
-        "originDe": "Woodrow Wilson war New Jersey-Gouverneur in Trenton vor der Präsidentschaft.",
-        "originEn": "Woodrow Wilson was New Jersey governor in Trenton before the presidency.",
-        "aboutDe": "Amtssitz Trenton band nationale Karriere an die Stadt. Politisches Kapital trug Macht.",
-        "aboutEn": "The Trenton seat tied a national career to the city. Political capital fed power.",
-        "source": "https://en.wikipedia.org/wiki/Woodrow_Wilson",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Woodrow_Wilson"
+        "originDe": "Woodrow Wilson; Gouverneur von New Jersey in Trenton.",
+        "originEn": "Woodrow Wilson; Governor of New Jersey in Trenton.",
+        "aboutDe": "Woodrow Wilson wurde am 17. Januar 1911 in Trenton als Gouverneur von New Jersey vereidigt und erhielt das Great Seal vom Amtsvorgänger John F. Fort. Von diesem Amtssitz aus führte er Reformen, bevor er 1913 US-Präsident wurde. Trenton bleibt der dokumentierte Gouverneursbezug.",
+        "aboutEn": "Woodrow Wilson was inaugurated as governor of New Jersey in Trenton on 17 January 1911 and received the Great Seal from outgoing Governor John F. Fort. From that capital seat he pursued reform before becoming U.S. president in 1913. Trenton remains the documented gubernatorial reference.",
+        "source": "https://governors.rutgers.edu/woodrow-wilson-and-the-election-of-1912/",
+        "sourceLabel": "Eagleton — Woodrow Wilson"
       },
       {
         "name": "Edge",
         "originDe": "Edge war New Jersey-Gouverneur und Senator mit Trenton-Sitz.",
         "originEn": "Edge was New Jersey governor and senator with Trenton seat.",
-        "aboutDe": "Walter Evans Edge (1873–1956) war zweimal Gouverneur von New Jersey und US-Senator; Trenton als Hauptstadt war Bühne seiner Amtszeiten. Die Edge-Familie zählt zur dokumentierten Politikelite des Staates.",
-        "aboutEn": "Walter Evans Edge (1873–1956) was twice governor of New Jersey and a U.S. senator; Trenton as capital was the stage of his terms. The Edge family ranks in the state’s documented political elite.",
+        "aboutDe": "Walter Evans Edge (1873–1956) war zweimal Gouverneur von New Jersey (1917–1919 und 1944–1947) und US-Senator; Trenton als Hauptstadt war Bühne seiner Amtszeiten. Er gehörte zu den führenden Republikanern des Staates. Die Edge-Familie zählt zur dokumentierten Politikelite.",
+        "aboutEn": "Walter Evans Edge (1873–1956) was twice governor of New Jersey (1917–1919 and 1944–1947) and a U.S. senator; Trenton as capital was the stage of his terms. He ranked among the state’s leading Republicans. The Edge family belongs to the documented political elite.",
         "source": "https://en.wikipedia.org/wiki/Walter_Evans_Edge",
         "sourceLabel": "Wikipedia — Walter Evans Edge"
       },
       {
         "name": "Kean",
-        "originDe": "Kean ist eine New Jersey Politikerfamilie mit Trenton-Amtssitz.",
-        "originEn": "Kean is a New Jersey political family with Trenton as seat.",
-        "aboutDe": "Gouverneursämter trugen Macht. Trenton blieb Wirkungsort.",
-        "aboutEn": "Gubernatorial offices fed power. Trenton remained the stage.",
-        "source": "https://en.wikipedia.org/wiki/Thomas_Kean",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Thomas_Kean"
+        "originDe": "Thomas H. Kean; Gouverneur von New Jersey 1982–1990.",
+        "originEn": "Thomas H. Kean; Governor of New Jersey 1982–1990.",
+        "aboutDe": "Thomas H. Kean war von Januar 1982 bis Januar 1990 der 48. Gouverneur von New Jersey mit Amtssitz in Trenton. Die New Jersey State Archives in Trenton verwahren seine Amtsakten und Executive Orders. Die Kean-Familie zählt zur dokumentierten Politikelite des Staates.",
+        "aboutEn": "Thomas H. Kean was New Jersey’s 48th governor from January 1982 to January 1990, with his seat in Trenton. The New Jersey State Archives in Trenton hold his administration files and executive orders. The Kean family ranks in the state’s documented political elite.",
+        "source": "https://governors.rutgers.edu/governor-thomas-h-kean-biography/",
+        "sourceLabel": "Eagleton — Thomas H. Kean"
       },
       {
         "name": "Whitman",
-        "originDe": "Whitman war New Jersey-Gouverneurin mit Trenton-Amtssitz.",
-        "originEn": "Whitman was New Jersey governor with Trenton as seat.",
-        "aboutDe": "Christine Todd Whitman war 1994–2001 Gouverneurin von New Jersey mit Amtssitz in Trenton; die Whitman-Familie gehört zur dokumentierten Politik- und Verwaltungselite der Hauptstadt.",
-        "aboutEn": "Christine Todd Whitman was governor of New Jersey 1994–2001 with her seat in Trenton; the Whitman family ranks in the capital’s documented political and administrative elite.",
-        "source": "https://en.wikipedia.org/wiki/Christine_Todd_Whitman",
-        "sourceLabel": "Wikipedia — Christine Todd Whitman"
+        "originDe": "Christine Todd Whitman; Gouverneurin von New Jersey.",
+        "originEn": "Christine Todd Whitman; Governor of New Jersey.",
+        "aboutDe": "Christine Todd Whitman war von Januar 1994 bis Januar 2001 die 50. Gouverneurin von New Jersey und die erste Frau in diesem Amt, mit Sitz in Trenton. Anschließend leitete sie bis 2003 die US-Umweltbehörde EPA unter Präsident George W. Bush. Die Whitman-Familie gehört zur dokumentierten Politik- und Verwaltungselite der Hauptstadt.",
+        "aboutEn": "Christine Todd Whitman was New Jersey’s 50th governor and its first woman governor, serving from January 1994 to January 2001 with her seat in Trenton. She then led the U.S. Environmental Protection Agency until 2003 under President George W. Bush. The Whitman family ranks in the capital’s documented political and administrative elite.",
+        "source": "https://governors.rutgers.edu/governor-christine-todd-whitman-biography/",
+        "sourceLabel": "Eagleton — Christine Todd Whitman"
       }
     ],
     "vocab": [

@@ -4156,12 +4156,12 @@
     "powerful": [
       {
         "name": "Колокольниковы · Kolokolnikov",
-        "originDe": "Tjumenер Kaufmannsdynastie; Iwan Petrowitsch Kolokolnikow.",
-        "originEn": "Tyumen merchant dynasty; Ivan Petrovich Kolokolnikov.",
-        "aboutDe": "Iwan Petrowitsch Kolokolnikow (1830–1895) führte ein führendes Tjumener Handelshaus; 1867 heiratete er Maria Dmitrijewna, unter den Kindern Stepan und andere Erben. Die Familie zählt zu den dokumentierten Mäzenen der Stadt. Tjumen bleibt Sitz.",
-        "aboutEn": "Ivan Petrovich Kolokolnikov (1830–1895) ran a leading Tyumen trading house; in 1867 he married Maria Dmitrievna, with Stepan and other heirs among their children. The family ranks among the city’s documented patrons. Tyumen remains the seat.",
-        "source": "https://tm-courier.ru/2000/11/11/kupczy-kolokolnikovy-4/",
-        "sourceLabel": "Тюменский курьер — Колокольниковы"
+        "originDe": "Tjumenер Kaufmann 1. Gilde; Tee- und Zuckerhandel.",
+        "originEn": "Tyumen 1st-guild merchant; tea and sugar trade.",
+        "aboutDe": "Iwan Petrowitsch Kolokolnikow (1830–1895), Kaufmann 1. Gilde, handelte mit Tee und Zucker; nach seinem Tod führten Witwe und Sohn Stepan das „Handelshaus I. P. Kolokolnikow. Erben“ mit Filialen. Der Laden an der Republikstraße 20 in Tjumen ist heute das Museum „Lawka Kolokolnikowych“. Tjumen bleibt klarer Sitz.",
+        "aboutEn": "Ivan Petrovich Kolokolnikov (1830–1895), a 1st-guild merchant, traded tea and sugar; after his death his widow and son Stepan ran “Trading House I. P. Kolokolnikov. Heirs” with branches. The shop at Respubliki 20 in Tyumen is now the Kolokolnikov Store museum. Tyumen remains clearly the seat.",
+        "source": "https://www.culture.ru/institutes/11798/muzei-lavka-kolokolnikovykh",
+        "sourceLabel": "Культура.РФ — Лавка Колокольниковых"
       },
       {
         "name": "Текутьевы · Tekutyev",
@@ -5094,12 +5094,12 @@
       },
       {
         "name": "Дашковы · Dashkov",
-        "originDe": "Adelsfamilie Daschkow; Orenburger Grenzverwaltung.",
-        "originEn": "Dashkov noble family; Orenburg frontier administration.",
-        "aboutDe": "Daschkow-Linien erscheinen in der Verwaltung und Güterhaltung der Orenburger Grenzregion; Amts- und Landmacht banden den Namen an das Gouvernement. Orenburg als Festungs- und Verwaltungssitz bleibt der Bezug.",
-        "aboutEn": "Dashkov lines appear in the administration and estate holding of the Orenburg frontier region; office and land power tied the name to the guberniya. Orenburg as fortress and administrative seat remains the reference.",
-        "source": "https://en.wikipedia.org/wiki/House_of_Dashkov",
-        "sourceLabel": "Wikipedia — House of Dashkov"
+        "originDe": "Fürstin Jekaterina Daschkowa; Ilezker Ostrog im Orenburger Gouvernement.",
+        "originEn": "Princess Yekaterina Dashkova; Iletsk ostrog in Orenburg Governorate.",
+        "aboutDe": "Jekaterina Romanowna Daschkowa (1743–1810) setzte bei Katharina II. die Einrichtung des Ilezker Ostrog (Sol-Ilezk) im Orenburger Gouvernement durch; Pugatschow-Teilnehmer wurden dorthin verbracht. Das Amt und die Gouvernementsbindung verankern den Namen Daschkow in der Region. Orenburg bleibt der Verwaltungsbezug.",
+        "aboutEn": "Yekaterina Romanovna Dashkova (1743–1810) secured from Catherine II the founding of the Iletsk ostrog (Sol-Iletsk) in Orenburg Governorate; Pugachev rebels were sent there. Office and guberniya ties anchor the Dashkov name in the region. Orenburg remains the administrative reference.",
+        "source": "https://ru.wikisource.org/wiki/%D0%A0%D0%91%D0%A1/%D0%92%D0%A2/%D0%94%D0%B0%D1%88%D0%BA%D0%BE%D0%B2%D0%B0,_%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B0_%D0%A0%D0%BE%D0%BC%D0%B0%D0%BD%D0%BE%D0%B2%D0%BD%D0%B0",
+        "sourceLabel": "РБС — Дашкова Екатерина Романовна"
       },
       {
         "name": "Тимашевы · Timashev",
@@ -8225,12 +8225,12 @@
       },
       {
         "name": "Нечаевы · Nechayev",
-        "originDe": "Netschajew erscheint unter Lipetsker Regionalnamen.",
-        "originEn": "Nechayev appears among Lipetsk regional names.",
-        "aboutDe": "Netschajew-Linien erscheinen mit Land und Ämtern im Lipetsker Raum. Land- und Amtsmacht trugen den Status. Lipetsk war Regionalzentrum.",
-        "aboutEn": "Nechayev lines appear with land and offices in the Lipetsk area. Land and office power sustained their standing. Lipetsk was the regional centre.",
-        "source": "https://en.wikipedia.org/wiki/Lipetsk",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Lipetsk"
+        "originDe": "Adelsfamilie Netschajew; Gut Polibino.",
+        "originEn": "Nechayev noble family; Polibino estate.",
+        "aboutDe": "Die Netschajews besaßen das Gut Polibino (heute Oblast Lipezk); die Anlage Netschajew-Malzow ist ein dokumentiertes Herrenhaus der Region. Adelsmatrikel mehrerer Gouvernements führen den Stamm. Lipezk bleibt der regionale Bezug.",
+        "aboutEn": "The Nechayevs held the Polibino estate (today Lipetsk Oblast); the Nechayev–Maltsev manor is a documented country house of the region. Noble registers of several guberniyas list the line. Lipetsk remains the regional reference.",
+        "source": "https://liptravel.ru/usadba-niechaievykh-polibino/",
+        "sourceLabel": "liptravel — Усадьба Нечаевых (Полибино)"
       }
     ],
     "vocab": [
@@ -11526,6 +11526,24 @@
         "aboutEn": "Yesipov boyars appear in Novgorod chronicles and council lists of the republic. Political offices sustained their standing. Veliky Novgorod was the city-state centre.",
         "source": "https://en.wikipedia.org/wiki/Veliky_Novgorod",
         "sourceLabel": "https://en.wikipedia.org/wiki/Veliky_Novgorod"
+      },
+      {
+        "name": "Гюрятиничи-Роговичи · Guryatinichi-Rogovichi",
+        "originDe": "Nowgoroder Posadnik-Dynastie.",
+        "originEn": "Novgorod posadnik dynasty.",
+        "aboutDe": "Die Gjurjatinitschi-Rogowitschi sind eine rekonstruierte Nowgoroder Posadnik-Linie von Gjurjata über Miroslaw, Jakun und Dmitr; Forschungen (u. a. Moltschanow/Gippius) behandeln ihren skandinavischen Spur und die Bojarenwottschina. Weliki Nowgorod bleibt Sitz der Dynastie.",
+        "aboutEn": "The Guryatinichi-Rogovichi are a reconstructed Novgorod posadnik line from Guryata through Miroslav, Yakun and Dmitr; research (including Molchanov/Gippius) treats their Scandinavian trail and boyar votchina. Veliky Novgorod remains the dynasty’s seat.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%93%D1%8E%D1%80%D1%8F%D1%82%D0%B8%D0%BD%D0%B8%D1%87%D0%B8-%D0%A0%D0%BE%D0%B3%D0%BE%D0%B2%D0%B8%D1%87%D0%B8",
+        "sourceLabel": "Wikipedia — Гюрятиничи-Роговичи"
+      },
+      {
+        "name": "Мирославичи · Miroslavichi",
+        "originDe": "Nowgoroder Posadnik-Zweig um Miroslaw Gjurjatinitsch.",
+        "originEn": "Novgorod posadnik branch around Miroslav Gyuryatinich.",
+        "aboutDe": "Miroslaw Gjurjatinitsch erscheint in der Posadnik-Genealogie Nowgorods als Glied der Gjurjatinitschi; die Linie prägte Bojarenämter der Republik. Chroniken und Forschungen Janins behandeln die Posadnik-Dynastien. Weliki Nowgorod bleibt Sitz.",
+        "aboutEn": "Miroslav Gyuryatinich appears in Novgorod’s posadnik genealogy as a link of the Guryatinichi; the line shaped boyar offices of the republic. Chronicles and Yanin’s research treat the posadnik dynasties. Veliky Novgorod remains the seat.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%BE%D0%B2%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D1%81%D0%BA%D0%B8%D1%85_%D0%BF%D0%BE%D1%81%D0%B0%D0%B4%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2",
+        "sourceLabel": "Wikipedia — Список новгородских посадников"
       }
     ],
     "vocab": [
@@ -11545,9 +11563,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "tver": {
     "leadDe": "Für Tver gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -13091,12 +13107,12 @@
       },
       {
         "name": "Алафузовы · Alafuzov",
-        "originDe": "Alafusow-Kaufleute sind in Stawropoler Quellen genannt.",
-        "originEn": "Alafuzov merchants are named in Stavropol sources.",
-        "aboutDe": "Alafusow-Kaufleute erscheinen in Stawropoler Handelsquellen der Gouvernementsstadt. Stadtökonomie trug das Vermögen. Stawropol war Geschäftssitz.",
-        "aboutEn": "Alafuzov merchants appear in Stavropol trade sources of the governorate city. City economy built their fortune. Stavropol was the business seat.",
-        "source": "https://en.wikipedia.org/wiki/Stavropol",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Stavropol"
+        "originDe": "Stawropoler Ehrenbürger; Kaufmannsfamilie Alafusow.",
+        "originEn": "Stavropol honorary citizen; Alafuzov merchant family.",
+        "aboutDe": "Iwan Antonowitsch Alafusow (1813–1888) zählt zu den Ehrenbürgern Stawropols; die Familie baute Handels- und Kunstsammlungen auf, die das Regionale Kunstmuseum behandelt. Stadtpatronage band den Namen an die Gouvernementsstadt. Stawropol bleibt Sitz.",
+        "aboutEn": "Ivan Antonovich Alafuzov (1813–1888) ranks among Stavropol’s honorary citizens; the family built trade and art collections covered by the regional art museum. Civic patronage tied the name to the guberniya city. Stavropol remains the seat.",
+        "source": "https://artmuseum26.ru/about/alafuzovy/",
+        "sourceLabel": "СКМИИ — Алафузовы"
       }
     ],
     "vocab": [

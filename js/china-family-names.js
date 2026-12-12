@@ -1994,8 +1994,8 @@
         "name": "刘铭传 · Liu Mingchuan",
         "originDe": "Hefei/Feixi; Liu Mingchuan und Huai-Armee.",
         "originEn": "Hefei/Feixi; Liu Mingchuan and the Huai Army.",
-        "aboutDe": "Liu Mingchuan (1836–1896), aus Hefeis Westgemeinde (heutiges Feixi), führte das Ming-Bataillon der Huai-Armee und wurde 1885 erster Gouverneur der neuen Provinz Taiwan; Bahn, Kohle, Telegraph und Schulen trugen ihm den Ruf als „Vater der taiwanischen Modernisierung“ ein. Hefei bleibt der Herkunftsort.",
-        "aboutEn": "Liu Mingchuan (1836–1896), from Hefei’s western countryside (today’s Feixi), led the Ming battalion of the Huai Army and in 1885 became first governor of the new province of Taiwan; railways, coal, telegraph and schools earned him the name “father of Taiwan’s modernization.” Hefei remains the place of origin.",
+        "aboutDe": "Liu Mingchuan (1836–1896), aus Hefeis Westgemeinde (heutiges Feixi), führte das Ming-Bataillon der Huai-Armee. 1885 wurde er erster Gouverneur der neuen Provinz Taiwan und trieb Bahn, Kohle, Telegraph und Schulen voran – daher der Ruf als „Vater der taiwanischen Modernisierung“. Hefei bleibt der Herkunftsort.",
+        "aboutEn": "Liu Mingchuan (1836–1896), from Hefei’s western countryside (today’s Feixi), led the Ming battalion of the Huai Army. In 1885 he became first governor of the new province of Taiwan and pushed railways, coal, telegraph and schools—hence the name “father of Taiwan’s modernization.” Hefei remains the place of origin.",
         "source": "https://en.wikipedia.org/wiki/Liu_Mingchuan",
         "sourceLabel": "Wikipedia — Liu Mingchuan"
       },
