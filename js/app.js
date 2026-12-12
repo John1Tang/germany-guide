@@ -86,7 +86,7 @@
       hintHtml: '🌐 <span lang="de"><strong>Ziehen</strong> zum Drehen · <strong>Mausrad/+−</strong> zum Zoomen · <strong>Klick</strong> auf ein hervorgehobenes Land.</span><br><span class="en"><strong>Drag</strong> to rotate · <strong>wheel/+−</strong> to zoom · <strong>click</strong> a highlighted country.</span>',
       legendCity: 'Hervorgehoben · Highlighted',
       mapHeadingHtml: '3D-Weltkugel <span class="muted">· 3D world globe</span>',
-      legendBoxHtml: '<p class="legend-title"><span lang="de">Sechs Lernländer</span> · Six learning countries</p><ul class="world-legend-swatches"><li><span class="swatch" style="background:#e85d04"></span> Deutschland · Germany</li><li><span class="swatch" style="background:#d00000"></span> China · China</li><li><span class="swatch" style="background:#3a86ff"></span> USA · United States</li><li><span class="swatch" style="background:#ffba08"></span> Spanien · Spain</li><li><span class="swatch" style="background:#2a9d8f"></span> Italien · Italy</li><li><span class="swatch" style="background:#9b5de5"></span> Russland · Russia</li></ul><p class="legend-body"><span lang="de">Ziehen zum Drehen · Mausrad oder +/− zum Zoomen · Klick öffnet die Landkarte. Alle Länder mit Grenzen; sechs Lernländer hervorgehoben. Längen- und Breitengrade beschriftet.</span><br><span class="en">Drag to rotate · mouse wheel or +/− to zoom · click opens that country map. All countries have borders; six learning countries highlighted. Longitude and latitude labeled.</span></p><p class="legend-title"><span lang="de">Daten</span> · Data</p><p class="legend-body">Natural Earth 1:110m Admin 0 (gemeinfrei · public domain), lokal eingebettet · embedded offline</p>',
+      legendBoxHtml: '<p class="legend-title"><span lang="de">Sechs Lernländer</span> · Six learning countries</p><ul class="world-legend-swatches"><li><span class="swatch" style="background:#a8734c"></span> Deutschland · Germany</li><li><span class="swatch" style="background:#a05f5f"></span> China · China</li><li><span class="swatch" style="background:#5b82a6"></span> USA · United States</li><li><span class="swatch" style="background:#b8974a"></span> Spanien · Spain</li><li><span class="swatch" style="background:#4a8576"></span> Italien · Italy</li><li><span class="swatch" style="background:#756890"></span> Russland · Russia</li></ul><p class="legend-body"><span lang="de">Ziehen zum Drehen · Mausrad oder +/− zum Zoomen · Klick öffnet die Landkarte. Alle Länder mit Grenzen; sechs Lernländer hervorgehoben. Längen- und Breitengrade beschriftet.</span><br><span class="en">Drag to rotate · mouse wheel or +/− to zoom · click opens that country map. All countries have borders; six learning countries highlighted. Longitude and latitude labeled.</span></p><p class="legend-title"><span lang="de">Daten</span> · Data</p><p class="legend-body">Natural Earth 1:110m Admin 0 (gemeinfrei · public domain), lokal eingebettet · embedded offline</p>',
       regionWordDe: 'Land', regionWordEn: 'country',
       stateOrder: [],
       dataKey: 'GG_WORLD_DATA', lifeKey: 'GG_WORLD_CITY_LIFE', famousKey: 'GG_WORLD_FAMOUS_PEOPLE'
@@ -957,14 +957,14 @@
       panel.innerHTML =
         '<span class="panel-kicker">Willkommen · Welcome</span>' +
         '<h2 id="panel-title"><span lang="de">Die Welt drehen, ein Land wählen</span> <span class="en">· Spin the world, pick a country</span></h2>' +
-        '<p class="lead" lang="de">Ziehen Sie die <strong>3D-Weltkugel</strong>, zoomen Sie mit Mausrad oder +/−, und klicken Sie auf eines der fünf hervorgehobenen Länder.</p>' +
-        '<p class="lead lead-en">Drag the <strong>3D globe</strong>, zoom with the mouse wheel or +/−, and click one of the five highlighted countries.</p>' +
+        '<p class="lead" lang="de">Ziehen Sie die <strong>3D-Weltkugel</strong>, zoomen Sie mit Mausrad oder +/−, und klicken Sie auf eines der sechs hervorgehobenen Länder.</p>' +
+        '<p class="lead lead-en">Drag the <strong>3D globe</strong>, zoom with the mouse wheel or +/−, and click one of the six highlighted countries.</p>' +
         '<ul class="welcome-steps">' +
         '<li>🌐 <strong lang="de">Ziehen</strong> <span class="en">· Drag</span> — dreht die Kugel · rotates the globe</li>' +
         '<li>🔎 <strong lang="de">Zoomen</strong> <span class="en">· Zoom</span> — Mausrad oder +/− · mouse wheel or +/−</li>' +
         '<li>👆 <strong lang="de">Klicken</strong> <span class="en">· Click</span> — springt zum Land-Tag · jumps to that country tag</li>' +
         '<li>🧭 <span lang="de">Längen- und Breitengrade</span> <span class="en">· Longitude &amp; latitude</span> beschriftet · labeled</li>' +
-        '<li>🇩🇪🇨🇳🇺🇸🇪🇸🇮🇹 <span lang="de">Hervorgehoben</span> <span class="en">· Highlighted</span>: Deutschland, China, USA, Spanien, Italien</li>' +
+        '<li>🇩🇪🇨🇳🇺🇸🇪🇸🇮🇹🇷🇺 <span lang="de">Hervorgehoben</span> <span class="en">· Highlighted</span>: Deutschland, China, USA, Spanien, Italien, Russland</li>' +
         '</ul>' +
         '<section class="section"><h3>🗺️ Lernländer <span class="en">· Learning countries</span></h3>' +
         '<div class="chips">' +

@@ -3,12 +3,31 @@
   'use strict';
 
   var HIGHLIGHT = {
-    DEU: { country: 'de', de: 'Deutschland', en: 'Germany', color: '#e85d04' },
-    CHN: { country: 'cn', de: 'China', en: 'China', color: '#d00000' },
-    USA: { country: 'us', de: 'USA', en: 'United States', color: '#3a86ff' },
-    ESP: { country: 'es', de: 'Spanien', en: 'Spain', color: '#ffba08' },
-    ITA: { country: 'it', de: 'Italien', en: 'Italy', color: '#2a9d8f' },
-    RUS: { country: 'ru', de: 'Russland', en: 'Russia', color: '#9b5de5' }
+    DEU: { country: 'de', de: 'Deutschland', en: 'Germany', color: '#a8734c' },
+    CHN: { country: 'cn', de: 'China', en: 'China', color: '#a05f5f' },
+    USA: { country: 'us', de: 'USA', en: 'United States', color: '#5b82a6' },
+    ESP: { country: 'es', de: 'Spanien', en: 'Spain', color: '#b8974a' },
+    ITA: { country: 'it', de: 'Italien', en: 'Italy', color: '#4a8576' },
+    RUS: { country: 'ru', de: 'Russland', en: 'Russia', color: '#756890' }
+  };
+
+  /* Visual theme: cream surround + calm ocean, matches site --bg */
+  var THEME = {
+    surround: '#f3eee4',
+    atmosphere0: 'rgba(160, 196, 214, 0.28)',
+    atmosphere1: 'rgba(243, 238, 228, 0)',
+    ocean0: '#b9d6e6',
+    ocean1: '#6fa3bc',
+    ocean2: '#3f738f',
+    oceanHole: '#6fa3bc',
+    rim: 'rgba(45, 70, 90, 0.28)',
+    landStroke: 'rgba(90, 78, 62, 0.45)',
+    hiStroke: 'rgba(40, 32, 24, 0.42)',
+    hiStrokeHover: 'rgba(25, 18, 12, 0.72)',
+    grat: 'rgba(255, 255, 255, 0.32)',
+    shade0: 'rgba(30, 55, 75, 0)',
+    shade1: 'rgba(30, 55, 75, 0.04)',
+    shade2: 'rgba(20, 40, 55, 0.14)'
   };
 
   var DEG = Math.PI / 180;
@@ -307,10 +326,11 @@
   function muteFill(code) {
     var h = 0;
     for (var i = 0; i < code.length; i++) h = (h * 31 + code.charCodeAt(i)) | 0;
-    var t = (Math.abs(h) % 8) / 8;
-    var r = Math.round(204 + t * 14);
-    var g = Math.round(188 + ((h >> 3) % 6) * 3);
-    var b = Math.round(155 + ((h >> 6) % 6) * 4);
+    // Narrow warm-stone range so non-highlight land reads as one calm atlas tone
+    var t = (Math.abs(h) % 5) / 5;
+    var r = Math.round(220 + t * 6);
+    var g = Math.round(210 + ((h >> 2) % 4) * 2);
+    var b = Math.round(192 + ((h >> 5) % 4) * 2);
     return 'rgb(' + r + ',' + g + ',' + b + ')';
   }
 
@@ -363,9 +383,10 @@
       var preferred = {
         CHN: [104, 35],
         USA: [-98, 39],
-        DEU: [10.4, 51.2],
-        ESP: [-3.7, 40.2],
-        ITA: [12.5, 42.5]
+        DEU: [10.4, 52.4],
+        ESP: [-4.2, 39.6],
+        ITA: [12.8, 41.2],
+        RUS: [95, 62]
       };
       otherLabelMeta = [];
       for (var i = 0; i < features.length; i++) {
@@ -378,10 +399,12 @@
           for (var r = 0; r < coords[p].length; r++) rings.push(coords[p][r]);
         }
         featureRings[id] = rings;
-        if (feat.properties.labelLon != null && feat.properties.labelLat != null) {
+        if (preferred[id]) {
+          codeCentroids[id] = preferred[id];
+        } else if (feat.properties.labelLon != null && feat.properties.labelLat != null) {
           codeCentroids[id] = [feat.properties.labelLon, feat.properties.labelLat];
         } else {
-          codeCentroids[id] = preferred[id] || featureCentroid(feat);
+          codeCentroids[id] = featureCentroid(feat);
         }
         if (!HIGHLIGHT[id]) {
           otherLabelMeta.push({
@@ -431,7 +454,8 @@
     }
 
     function baseRadius(w, h) {
-      return Math.min(w, h) * 0.46;
+      // Keep a clear ring of surround around the sphere at default zoom
+      return Math.min(w, h) * 0.405;
     }
 
     function toScreen(p, cx, cy, R) {
@@ -473,8 +497,8 @@
         if (forPick && !hi) continue;
         if (!forPick && hi) continue;
         var fill = forPick ? hi.pick : muteFill(code);
-        var stroke = forPick ? null : 'rgba(55,40,28,0.72)';
-        var lw = 0.85;
+        var stroke = forPick ? null : THEME.landStroke;
+        var lw = 0.7;
         var allRings = featureRings[code] || [];
         var polys = feat.geometry.coordinates;
         for (var p = 0; p < polys.length; p++) {
@@ -484,7 +508,7 @@
           // holes (e.g. Lesotho in South Africa): fill with ocean colour
           if (!forPick && rings.length > 1) {
             for (var hr = 1; hr < rings.length; hr++) {
-              drawClippedRing(targetCtx, rings[hr], allRings, '#2f6f9e', 'rgba(70,55,40,0.45)', 0.6, cx, cy, R);
+              drawClippedRing(targetCtx, rings[hr], allRings, THEME.oceanHole, 'rgba(70,55,40,0.35)', 0.55, cx, cy, R);
             }
           }
         }
@@ -496,8 +520,8 @@
         hi = HIGHLIGHT[code];
         if (!hi) continue;
         fill = forPick ? hi.pick : hi.color;
-        stroke = forPick ? null : (hoverCode === code ? 'rgba(20,15,10,0.85)' : 'rgba(40,30,20,0.55)');
-        lw = forPick ? 0 : (hoverCode === code ? 1.8 : 1.15);
+        stroke = forPick ? null : (hoverCode === code ? THEME.hiStrokeHover : THEME.hiStroke);
+        lw = forPick ? 0 : (hoverCode === code ? 1.7 : 1.05);
         allRings = featureRings[code] || [];
         polys = feat.geometry.coordinates;
         for (p = 0; p < polys.length; p++) {
@@ -543,7 +567,7 @@
         return Math.sqrt(dx * dx + dy * dy) <= R - (pad || 0);
       }
 
-      function tryPlace(label, anchorX, anchorY, color, pinR, fontSpec, padX, padY, bh, requireAnchorOnGlobe) {
+      function tryPlace(label, anchorX, anchorY, color, pinR, fontSpec, padX, padY, bh, requireAnchorOnGlobe, allowOverhang) {
         ctx.font = fontSpec;
         var lines = String(label).split('\n');
         var tw = 0;
@@ -552,9 +576,11 @@
         }
         var bw = tw + padX * 2;
         var offsets = [
-          [0, -14], [18, -8], [-18, -8], [0, 18], [22, 10], [-22, 10],
-          [0, -28], [30, 0], [-30, 0], [16, -22], [-16, -22],
-          [0, 28], [36, -14], [-36, -14], [24, 18], [-24, 18]
+          [0, -18], [0, 22], [0, -32], [0, 34],
+          [20, -12], [-20, -12], [22, 14], [-22, 14],
+          [32, 0], [-32, 0], [16, -26], [-16, -26],
+          [28, 20], [-28, 20], [0, -44], [42, 8], [-42, 8],
+          [36, -18], [-36, -18]
         ];
         for (var oi = 0; oi < offsets.length; oi++) {
           var ox = offsets[oi][0], oy = offsets[oi][1];
@@ -563,29 +589,48 @@
           if (bx < margin || by < margin || bx + bw > w - margin || by + bh > h - margin) continue;
           var box = { x: bx, y: by, w: bw, h: bh };
           if (inForbidden(box)) continue;
-          // Keep label fully on the globe disk (not on dark page outside the sphere)
-          if (!onGlobeDisk(bx, by, 2) || !onGlobeDisk(bx + bw, by, 2) ||
-              !onGlobeDisk(bx, by + bh, 2) || !onGlobeDisk(bx + bw, by + bh, 2)) continue;
+          // Cream surround: allow a little overhang so Europe labels collide less
+          if (allowOverhang) {
+            if (!onGlobeDisk(anchorX, anchorY, -R * 0.02)) continue;
+            var cornersOk = 0;
+            if (onGlobeDisk(bx, by, -6)) cornersOk++;
+            if (onGlobeDisk(bx + bw, by, -6)) cornersOk++;
+            if (onGlobeDisk(bx, by + bh, -6)) cornersOk++;
+            if (onGlobeDisk(bx + bw, by + bh, -6)) cornersOk++;
+            if (cornersOk < 2) continue;
+          } else {
+            if (!onGlobeDisk(bx, by, 2) || !onGlobeDisk(bx + bw, by, 2) ||
+                !onGlobeDisk(bx, by + bh, 2) || !onGlobeDisk(bx + bw, by + bh, 2)) continue;
+          }
           if (requireAnchorOnGlobe && !onGlobeDisk(anchorX, anchorY, R * 0.04)) continue;
           var clash = false;
           for (var p = 0; p < placed.length; p++) {
-            if (boxesOverlap(box, placed[p], 3)) { clash = true; break; }
+            if (boxesOverlap(box, placed[p], 4)) { clash = true; break; }
           }
           if (clash) continue;
           placed.push(box);
-          ctx.fillStyle = 'rgba(20,24,32,0.78)';
-          roundRect(ctx, bx, by, bw, bh, 8);
+          // Frosted cream chip
+          ctx.fillStyle = 'rgba(255, 252, 247, 0.9)';
+          roundRect(ctx, bx, by, bw, bh, 7);
           ctx.fill();
-          ctx.fillStyle = '#fff';
+          ctx.strokeStyle = color ? 'rgba(31, 41, 51, 0.14)' : 'rgba(31, 41, 51, 0.10)';
+          ctx.lineWidth = 1;
+          roundRect(ctx, bx, by, bw, bh, 7);
+          ctx.stroke();
+          if (color) {
+            ctx.fillStyle = color;
+            ctx.fillRect(bx + 1, by + 3, 3, bh - 6);
+          }
+          ctx.fillStyle = '#1f2933';
           ctx.textAlign = 'center';
           ctx.textBaseline = 'middle';
           if (lines.length === 1) {
-            ctx.fillText(lines[0], bx + bw / 2, by + bh / 2);
+            ctx.fillText(lines[0], bx + bw / 2 + (color ? 1 : 0), by + bh / 2);
           } else {
             var lh = 11;
             var startY = by + bh / 2 - ((lines.length - 1) * lh) / 2;
             for (var lj = 0; lj < lines.length; lj++) {
-              ctx.fillText(lines[lj], bx + bw / 2, startY + lj * lh);
+              ctx.fillText(lines[lj], bx + bw / 2 + (color ? 1 : 0), startY + lj * lh);
             }
           }
           if (color) {
@@ -593,8 +638,8 @@
             ctx.fillStyle = color;
             ctx.arc(anchorX, anchorY, pinR, 0, Math.PI * 2);
             ctx.fill();
-            ctx.strokeStyle = '#fff';
-            ctx.lineWidth = 1.2;
+            ctx.strokeStyle = 'rgba(255,252,247,0.95)';
+            ctx.lineWidth = 1.3;
             ctx.stroke();
           }
           return true;
@@ -603,26 +648,31 @@
       }
 
       ctx.save();
-      var codes = Object.keys(HIGHLIGHT);
+      // Place smaller European highlights first so they claim space before Russia/China/USA
+      var codes = ['DEU', 'ITA', 'ESP', 'CHN', 'USA', 'RUS'];
       for (var i = 0; i < codes.length; i++) {
         var code = codes[i];
         var meta = HIGHLIGHT[code];
+        if (!meta) continue;
         var c = codeCentroids[code];
         if (!c) continue;
         var pt = project(c[0], c[1], rotLon, rotLat, cx, cy, R);
         // Hide when on/near limb so labels stay on the visible globe
         if (!pt || pt.z < 0.42) continue;
         var dx = pt.x - cx, dy = pt.y - cy;
-        if (Math.sqrt(dx * dx + dy * dy) > R * 0.82) continue;
-        var label = meta.de + ' · ' + meta.en;
-        tryPlace(label, pt.x, pt.y, meta.color, hoverCode === code ? 5 : 3.5,
-          '600 12px system-ui, -apple-system, Segoe UI, sans-serif', 8, 5, 20, true);
+        if (Math.sqrt(dx * dx + dy * dy) > R * 0.86) continue;
+        // Two-line bilingual chips are narrower — helps Europe
+        var label = meta.de === meta.en ? meta.de : (meta.de + '\n' + meta.en);
+        var two = meta.de !== meta.en;
+        tryPlace(label, pt.x, pt.y, meta.color, hoverCode === code ? 4.5 : 3.2,
+          '600 11px system-ui, -apple-system, Segoe UI, sans-serif',
+          two ? 10 : 9, two ? 4 : 5, two ? 28 : 19, true, true);
       }
 
-      if (zoom >= 1.25) {
-        var rankLimit = zoom >= 2.4 ? 5 : zoom >= 1.8 ? 3 : zoom >= 1.45 ? 2 : 2;
-        var zGate = zoom >= 2.2 ? 0 : zoom >= 1.7 ? 1.5 : 3;
-        var maxOther = zoom >= 2.2 ? 28 : zoom >= 1.7 ? 16 : 10;
+      if (zoom >= 1.45) {
+        var rankLimit = zoom >= 2.5 ? 5 : zoom >= 2.0 ? 3 : zoom >= 1.65 ? 2 : 1;
+        var zGate = zoom >= 2.3 ? 0 : zoom >= 1.85 ? 1.5 : 3;
+        var maxOther = zoom >= 2.3 ? 20 : zoom >= 1.85 ? 10 : 5;
         var placedOther = 0;
         for (var oi = 0; oi < otherLabelMeta.length; oi++) {
           if (placedOther >= maxOther) break;
@@ -650,7 +700,7 @@
             : '500 10px system-ui, -apple-system, Segoe UI, sans-serif';
           var bh = twoLine ? 28 : 16;
           var padY = twoLine ? 4 : 3;
-          if (tryPlace(label, pt.x, pt.y, null, 0, fontSpec, 5, padY, bh, true)) {
+          if (tryPlace(label, pt.x, pt.y, null, 0, fontSpec, 5, padY, bh, true, false)) {
             placedOther++;
           }
         }
@@ -675,8 +725,8 @@
 
     function drawGraticuleLines(R, cx, cy) {
       ctx.save();
-      ctx.strokeStyle = 'rgba(255,255,255,0.16)';
-      ctx.lineWidth = 0.8;
+      ctx.strokeStyle = THEME.grat;
+      ctx.lineWidth = 0.75;
       var latStep = 30, lonStep = 30;
       for (var lat = -60; lat <= 60; lat += latStep) {
         ctx.beginPath();
@@ -711,13 +761,13 @@
         { x: w - ctrlPad - 8, y: h - ctrlPad * 2 - 16, w: ctrlPad + 4, h: ctrlPad * 2 + 12 }
       ];
       ctx.save();
-      ctx.font = '600 10px system-ui, -apple-system, Segoe UI, sans-serif';
+      ctx.font = '600 11px system-ui, -apple-system, Segoe UI, sans-serif';
       ctx.textAlign = 'center';
       ctx.textBaseline = 'middle';
 
       function placeGratLabel(text, x, y) {
         var tw = ctx.measureText(text).width;
-        var bw = tw + 8, bh = 16;
+        var bw = tw + 10, bh = 17;
         var candidates = [[0, 0], [0, -12], [0, 12], [14, 0], [-14, 0], [10, -10], [-10, -10]];
         for (var ci = 0; ci < candidates.length; ci++) {
           var lx = x + candidates[ci][0], ly = y + candidates[ci][1];
@@ -725,11 +775,17 @@
           if (box.x < margin || box.y < margin || box.x + box.w > w - margin || box.y + box.h > h - margin) continue;
           var dx1 = box.x - cx, dy1 = box.y - cy;
           var dx2 = box.x + box.w - cx, dy2 = box.y + box.h - cy;
-          // Require whole label inside globe disk with padding
-          if (Math.sqrt(dx1 * dx1 + dy1 * dy1) > R - 6) continue;
-          if (Math.sqrt(dx2 * dx2 + dy2 * dy2) > R - 6) continue;
-          if (Math.sqrt((box.x - cx) * (box.x - cx) + (box.y + box.h - cy) * (box.y + box.h - cy)) > R - 6) continue;
-          if (Math.sqrt((box.x + box.w - cx) * (box.x + box.w - cx) + (box.y - cy) * (box.y - cy)) > R - 6) continue;
+          // Prefer labels on the globe; allow a little overhang into cream surround
+          var c0 = Math.sqrt(dx1 * dx1 + dy1 * dy1);
+          var c1 = Math.sqrt(dx2 * dx2 + dy2 * dy2);
+          var c2 = Math.sqrt((box.x - cx) * (box.x - cx) + (box.y + box.h - cy) * (box.y + box.h - cy));
+          var c3 = Math.sqrt((box.x + box.w - cx) * (box.x + box.w - cx) + (box.y - cy) * (box.y - cy));
+          var inside = 0;
+          if (c0 <= R + 4) inside++;
+          if (c1 <= R + 4) inside++;
+          if (c2 <= R + 4) inside++;
+          if (c3 <= R + 4) inside++;
+          if (inside < 3) continue;
           var blocked = false;
           for (var fi = 0; fi < forbidden.length; fi++) {
             if (boxesOverlap(box, forbidden[fi], 4)) { blocked = true; break; }
@@ -740,10 +796,14 @@
           }
           if (blocked) continue;
           placed.push(box);
-          ctx.fillStyle = 'rgba(8,18,28,0.62)';
-          roundRect(ctx, box.x, box.y, box.w, box.h, 4);
+          ctx.fillStyle = 'rgba(255, 252, 247, 0.88)';
+          roundRect(ctx, box.x, box.y, box.w, box.h, 5);
           ctx.fill();
-          ctx.fillStyle = 'rgba(240,248,255,0.95)';
+          ctx.strokeStyle = 'rgba(45, 70, 90, 0.16)';
+          ctx.lineWidth = 1;
+          roundRect(ctx, box.x, box.y, box.w, box.h, 5);
+          ctx.stroke();
+          ctx.fillStyle = 'rgba(31, 41, 51, 0.78)';
           ctx.fillText(text, lx, ly);
           return true;
         }
@@ -793,21 +853,27 @@
       var cx = w / 2, cy = h / 2;
       var R = baseRadius(w, h) * zoom;
 
-      ctx.fillStyle = '#0b1c2c';
+      ctx.fillStyle = THEME.surround;
       ctx.fillRect(0, 0, w, h);
 
-      var glow = ctx.createRadialGradient(cx, cy, R * 0.2, cx, cy, R * 1.25);
-      glow.addColorStop(0, 'rgba(90,160,220,0.22)');
-      glow.addColorStop(1, 'rgba(11,28,44,0)');
+      var glow = ctx.createRadialGradient(cx, cy, R * 0.55, cx, cy, R * 1.22);
+      glow.addColorStop(0, THEME.atmosphere0);
+      glow.addColorStop(1, THEME.atmosphere1);
       ctx.fillStyle = glow;
       ctx.beginPath();
-      ctx.arc(cx, cy, Math.max(R * 1.25, 1), 0, Math.PI * 2);
+      ctx.arc(cx, cy, Math.max(R * 1.22, 1), 0, Math.PI * 2);
+      ctx.fill();
+
+      // Soft drop shadow under the sphere
+      ctx.beginPath();
+      ctx.ellipse(cx, cy + R * 0.92, R * 0.62, R * 0.08, 0, 0, Math.PI * 2);
+      ctx.fillStyle = 'rgba(60, 50, 35, 0.10)';
       ctx.fill();
 
       var ocean = ctx.createRadialGradient(cx - R * 0.35, cy - R * 0.4, Math.max(R * 0.1, 1), cx, cy, Math.max(R, 1));
-      ocean.addColorStop(0, '#6eb6e0');
-      ocean.addColorStop(0.55, '#2f6f9e');
-      ocean.addColorStop(1, '#163a58');
+      ocean.addColorStop(0, THEME.ocean0);
+      ocean.addColorStop(0.55, THEME.ocean1);
+      ocean.addColorStop(1, THEME.ocean2);
       ctx.beginPath();
       ctx.arc(cx, cy, Math.max(R, 1), 0, Math.PI * 2);
       ctx.fillStyle = ocean;
@@ -820,18 +886,18 @@
       drawGraticuleLines(R, cx, cy);
       drawCountries(ctx, w, h, R, cx, cy, false);
       var shade = ctx.createRadialGradient(cx - R * 0.25, cy - R * 0.3, Math.max(R * 0.2, 1), cx, cy, Math.max(R, 1));
-      // Soft limb vignette — keep land readable at the horizon (0.38 looked like a land gap)
-      shade.addColorStop(0, 'rgba(0,0,0,0)');
-      shade.addColorStop(0.75, 'rgba(0,0,0,0.04)');
-      shade.addColorStop(1, 'rgba(0,0,0,0.16)');
+      // Soft limb vignette — keep land readable at the horizon
+      shade.addColorStop(0, THEME.shade0);
+      shade.addColorStop(0.72, THEME.shade1);
+      shade.addColorStop(1, THEME.shade2);
       ctx.fillStyle = shade;
       ctx.fillRect(cx - R, cy - R, R * 2, R * 2);
       ctx.restore();
 
       ctx.beginPath();
       ctx.arc(cx, cy, Math.max(R, 1), 0, Math.PI * 2);
-      ctx.strokeStyle = 'rgba(255,255,255,0.35)';
-      ctx.lineWidth = 1.5;
+      ctx.strokeStyle = THEME.rim;
+      ctx.lineWidth = 1.4;
       ctx.stroke();
 
       // Labels after land so they are not painted over; shared collision list
