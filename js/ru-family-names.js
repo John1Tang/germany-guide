@@ -419,7 +419,7 @@
         "name": "Тарасовы · Tarasov",
         "originDe": "Brüder Tarasow; Haus Krasnaja 79; Towarischtschestwo manufaktur.",
         "originEn": "Tarasov brothers; house Krasnaya 79; Partnership of Manufactories.",
-        "aboutDe": "Aslan Torosjan eröffnete 1839 in Armavir eine Lädenwirtschaft; die Familie baute das «Towarischtschestwo manufaktur bratjew Tarasowych» zu einem der größten Handels- und Industrieverbünde am Nordkaukasus aus. Das Wohn- und Kontorhaus der Brüder Tarasow an der Krasnaja 79 (Ende 19. Jh. ) beherbergte u. a. eine Filiale der Wolga-Kama-Bank; ab 1903 saß die Firmenleitung in Moskau.",
+        "aboutDe": "Aslan Torosjan eröffnete 1839 in Armavir eine Lädenwirtschaft; die Familie baute das «Towarischtschestwo manufaktur bratjew Tarasowych» zu einem der größten Handels- und Industrieverbünde am Nordkaukasus aus. Das Wohn- und Kontorhaus der Brüder Tarasow an der Krasnaja 79 (Ende 19. Jh.) beherbergte u. a. eine Filiale der Wolga-Kama-Bank; ab 1903 saß die Firmenleitung in Moskau.",
         "aboutEn": "Aslan Torosyan opened a shop in Armavir in 1839; the family built the “Partnership of Manufactories of the Tarasov Brothers” into one of the North Caucasus’s largest trade-and-industry combines. The Tarasov brothers’ house-and-office at Krasnaya 79 (late 19th century) held shops, offices and a Volga-Kama Bank branch; from 1903 the firm’s board sat in Moscow.",
         "source": "https://oldkrasnodar.ru/blog/krasnaya79/",
         "sourceLabel": "Old Krasnodar — Krasnaya 79 (Tarasov house)"
@@ -2169,6 +2169,15 @@
         "aboutEn": "Brothers Pavel Semyonovich (1844–1909) and Semyon Semyonovich (1842–1917) Mogilevtsev, of a Bryansk merchant line, built sawmills on the Desna from 1864 and in 1885 formed a partnership with 400,000 rubles capital. Both became honorary citizens of Bryansk (1905/1906); uncle Nikolai Vasilyevich was city head from 1856.",
         "source": "https://ru.wikipedia.org/wiki/%D0%91%D1%80%D0%B0%D1%82%D1%8C%D1%8F_%D0%9C%D0%BE%D0%B3%D0%B8%D0%BB%D0%B5%D0%B2%D1%86%D0%B5%D0%B2%D1%8B",
         "sourceLabel": "Wikipedia — Братья Могилевцевы"
+      },
+      {
+        "name": "Вязьмитины · Vyazmitin",
+        "originDe": "Nikolai Alexejewitsch Wjasmithin; Stadthaupt, drei Steinhäuser, Sägewerk.",
+        "originEn": "Nikolai Alexeyevich Vyazmitin; city head, three stone houses, sawmill.",
+        "aboutEn": "Nikolai Alexeyevich Vyazmitin (1805–1879), from a Bryansk timber-trading family, was city head for three terms (1863–1872) and owned three stone houses and a sawmill in Bryansk. As churchwarden he funded the city cathedral on Moskovskaya from 1862, including a marble-mosaic iconostasis by academician Fartusov that cost about 40,000 rubles.",
+        "aboutDe": "Nikolai Alexejewitsch Wjasmithin (1805–1879), aus einer Brjansker Holzhändlerfamilie, war 1863–1872 dreimal Stadthaupt und besaß drei Steinhäuser sowie ein Sägewerk in Brjansk. Als Kirchenältester finanzierte er ab 1862 den Stadtdom an der Moskowskaja einschließlich eines Marmor-Mosaik-Ikonostas von Akademiker Fartusow für etwa 40.000 Rubel.",
+        "source": "https://libryansk.ru/vyazmitin-nikolaj-alekseevich.21929/",
+        "sourceLabel": "Bryansk Oblast Library — N. A. Vyazmitin"
       }
     ],
     "vocab": [
@@ -2188,9 +2197,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "kursk": {
     "leadDe": "Für Kursk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -2667,6 +2674,15 @@
         "aboutEn": "Stepan Lukyanovich Kryazhov (1818/19–1888), wine merchant and city head 1866–1875, ranked among Voronezh's richest citizens: distilleries, Maklok and Uglyanets estates, and a house on today's Karl Marx Street. In 1869 he built the city's first waterworks at his own cost (about 100–150,000 silver rubles) and deeded it to the city; ten percent of the proceeds were to fund public education.",
         "source": "https://visit-voronezh.ru/guide/chto-posetit/monuments/dom-kryazhova.html",
         "sourceLabel": "Visit Voronezh — Kryazhov House"
+      },
+      {
+        "name": "Клочковы · Klochkov",
+        "originDe": "Nikolai Alexejewitsch Klitschkow; Kaufmannsfamilie, Stadthaupt, Augenheilanstalt.",
+        "originEn": "Nikolai Alexeyevich Klochkov; merchant family, city head, eye hospital.",
+        "aboutEn": "The Klochkovs were a leading Voronezh merchant house in food supply and milling; Nikolai Alexeyevich Klochkov (b. 1846) inherited and expanded the family’s estates and business and was elected city head in 1902 and again in 1905. He chaired school boards, published a 1908 plan for city improvement, and at his own cost built an outpatient wing for the Alexandro-Mariinsky eye hospital—today the regional ophthalmology hospital.",
+        "aboutDe": "Die Klitschkow waren ein führendes Woronescher Kaufmannshaus in Nahrungsmittel- und Mühlenhandel; Nikolai Alexejewitsch Klitschkow (geb. 1846) erbte und erweiterte Güter und Geschäft und wurde 1902 sowie 1905 zum Stadthaupt gewählt. Er saß Schulvorständen vor, veröffentlichte 1908 einen Plan zur Stadtverbesserung und baute auf eigene Kosten eine Ambulanz für die Alexandro-Mariinski-Augenheilanstalt – heutige Regionalaugenklinik.",
+        "source": "https://www.okrae.odbvrn.ru/klochkov-nikolai-alekseevich",
+        "sourceLabel": "Voronezh children’s local history — N. A. Klochkov"
       }
     ],
     "vocab": [
@@ -2686,9 +2702,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "rostov-on-don": {
     "leadDe": "Für Rostov On Don gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -2833,6 +2847,15 @@
         "aboutEn": "The Gench-Ogluevs were leading Armenian merchants in Nakhichevan-on-Don and Rostov; they built one of the city’s first multi-storey apartment houses. Trade wealth shaped the twin city.",
         "source": "https://www.armmuseum.ru/news-blog/rostov-on-don-gench-ogluev-house",
         "sourceLabel": "https://www.armmuseum.ru/news-blog/rostov-on-don-gench-ogluev-house"
+      },
+      {
+        "name": "Парамоновы · Paramonov",
+        "originDe": "Jelpidifor Trofimowitsch Paramonow; Getreidekönig, Mühle und Haus in Rostow am Don.",
+        "originEn": "Yelpidifor Trofimovich Paramonov; grain king, mill and house in Rostov-on-Don.",
+        "aboutEn": "Yelpidifor Trofimovich Paramonov (b. 1842), a 1st-guild Rostov grain merchant, bought a steamer and six barges and later a roller mill on the Don embankment; his fortune reached about 4.5 million rubles. The family lived in a two-storey house with offices below at Suvorova 20/22, funded the city hospital and a nautical school, and left large bequests for Rostov schools and scholarships.",
+        "aboutDe": "Jelpidifor Trofimowitsch Paramonow (geb. 1842), Rostower Kaufmann 1. Gilde und Getreidehändler, kaufte Dampfer und sechs Lastkähne sowie später eine Walzenmühle am Don-Ufer; sein Vermögen erreichte etwa 4,5 Millionen Rubel. Die Familie wohnte im zweistöckigen Haus mit Kontor unten an der Suworowa 20/22, stiftete für Stadtkrankenhaus und Seefahrtsschule und hinterließ große Vermächtnisse für Rostower Schulen und Stipendien.",
+        "source": "https://kg-rostov.ru/history/histori_cult_person/nasledstvo-kuptsov-paramonovykh/",
+        "sourceLabel": "Kto Glavny — Paramonov merchant legacy"
       }
     ],
     "vocab": [
@@ -2852,9 +2875,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "ulan-ude": {
     "leadDe": "Für Ulan Ude gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -4010,7 +4031,7 @@
         "name": "Колмаковы · Kolmakov",
         "originDe": "Tjumener Kaufmannsfamilie; Kolmakow-Häuser.",
         "originEn": "Tyumen merchant family; Kolmakov houses.",
-        "aboutDe": "Die Kolmakows hinterließen in Tjumen dokumentierte Kaufmannsbauten: das Haus mit Läden der Kolmakow-Villa an der Republikstraße 44 (Backstein-Eklektizismus, Ende 19. Jh. ) und die Villa A. W. Kolmakow (1894) an der 25-Oktjabrja-Straße 25.",
+        "aboutDe": "Die Kolmakows hinterließen in Tjumen dokumentierte Kaufmannsbauten: das Haus mit Läden der Kolmakow-Villa an der Republikstraße 44 (Backstein-Eklektizismus, Ende 19. Jh.) und die Villa A. W. Kolmakow (1894) an der 25-Oktjabrja-Straße 25.",
         "aboutEn": "The Kolmakovs left documented merchant buildings in Tyumen: the house-with-shops of the Kolmakov estate at Respubliki 44 (brick eclecticism, late 19th century) and A. V. Kolmakov’s 1894 estate at 25 Oktyabrya 25.",
         "source": "https://gorod-t.info/space/arkhitekturnoe-nasledie/746/",
         "sourceLabel": "ГородТ — усадьба купцов Колмаковых"
@@ -4501,6 +4522,15 @@
         "aboutEn": "Ivan Timofeyevich Surikov was one of Novo-Nikolaevsk’s earliest rich merchants and the settlement’s first city starosta. His wooden house of 1897 (re-erected at Bolshevistskaya 5 after a move from the former Gondatti/Uritskogo corner) is a protected regional monument.",
         "source": "https://laksena.ru/2023/04/bolshevistskaya-5/",
         "sourceLabel": "Laksena — Surikov house, Bolshevistskaya 5"
+      },
+      {
+        "name": "Каганы · Kagan",
+        "originDe": "Aron Iossifowitsch Kagan; Getreidekaufmann, Steinhaus an Gudimowskaja/Altaiskaja.",
+        "originEn": "Aron Iosifovich Kagan; grain merchant, stone house at Gudimovskaya/Altayskaya.",
+        "aboutEn": "Aron Iosifovich Kagan, a Novo-Nikolaevsk grain merchant, built in 1908 a large classical stone house with baroque detail on three adjoining lots at Gudimovskaya and Altayskaya (today Uritskogo 2 / Kommunisticheskaya). The house ranked among the town’s early masonry merchant mansions in the central “Jewish” block; after 1920 it became a museum and later Maternity Hospital No. 1, and is a regional architectural monument.",
+        "aboutDe": "Aron Iossifowitsch Kagan, Getreidekaufmann von Nowo-Nikolajewsk, ließ 1908 ein großes klassizistisches Steinhaus mit Barockdetails auf drei angrenzenden Parzellen an Gudimowskaja und Altaiskaja (heute Urizkogo 2 / Kommunistitscheskaja) errichten. Es zählte zu den frühen steinernen Kaufmannshäusern im zentralen «jüdischen» Block; nach 1920 wurde es Museum und später Geburtsklinik Nr. 1 und ist regionales Baudenkmal.",
+        "source": "https://nsk.novosibdom.ru/node/261",
+        "sourceLabel": "Architecture of Novosibirsk — Kagan merchant house"
       }
     ],
     "vocab": [
@@ -4520,9 +4550,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "chelyabinsk": {
     "leadDe": "Für Chelyabinsk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -4667,6 +4695,15 @@
         "aboutEn": "Vasily Mikhailovich Kolbin (1854–1911), from Chelyabinsk fortress Cossacks, rose into the merchant class, worked quarries and in 1901 bought the Pervukhin house. In 1902 he opened an oil mill; in 1905 he built Chelyabinsk’s first electric station on the Siberian Street yard (today Truda 66), and in 1906 the public telephone network. Chelyabinsk owes him early infrastructure.",
         "source": "https://db74.ru/nash_kray/history/pamyatniki-arkhitektury-i-istorii-chelyabinska/dom-pervukhina-kolbina/",
         "sourceLabel": "db74 — Дом Первухина–Колбина"
+      },
+      {
+        "name": "Шиховы · Shikhov",
+        "originDe": "Michail Iwanowitsch Schichow; Kaufmann, Stadthaupt, Läden an der Sobornaja.",
+        "originEn": "Mikhail Ivanovich Shikhov; merchant, city head, shops on Cathedral Square.",
+        "aboutEn": "Mikhail Ivanovich Shikhov, a major Chelyabinsk trader with shops on Cathedral Square, sat for years on the city duma and was city head in 1889–1892; during famine he organized charity canteens and city grain purchases. He led the local railway committee that helped secure the Trans-Siberian route through Chelyabinsk, and built a nine-room wooden estate with wing, coach-house and bath on today’s Tsvillinga Street for his family.",
+        "aboutDe": "Michail Iwanowitsch Schichow, großer Tscheljabinsker Händler mit Läden an der Sobornaja, saß jahrelang in der Stadtduma und war 1889–1892 Stadthaupt; in der Hungersnot organisierte er Wohltätigkeitsküchen und städtischen Getreideankauf. Er führte das örtliche Bahnkomitee, das die Transsib-Trasse über Tscheljabinsk mit sicherte, und baute für die Familie eine neunzimmerige Holzusadba mit Flügel, Remise und Bad an der heutigen Zwillingsstraße.",
+        "source": "https://prousadbi.ru/blog/osobnyaki/dom-mixaila-shixova-chelyabinsk.html",
+        "sourceLabel": "ProUsadbi — Mikhail Shikhov house, Chelyabinsk"
       }
     ],
     "vocab": [
@@ -4686,9 +4723,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "barnaul": {
     "leadDe": "Für Barnaul gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -9093,6 +9128,15 @@
         "aboutEn": "Vasily Vasilyevich Apollonov, an Oryol merchant, built in 1895–1897 at Moskovskaya 26 a neo-Renaissance eclectic house with the city's costliest grocery on the ground floor—modeled on Moscow's Yeliseyev. \"Apollonov tea\" and colonial goods made the house famous; the family lived upstairs with a private music salon.",
         "source": "https://excurs-orel.ru/guidebook/dom-apollonova/",
         "sourceLabel": "Excurs Orel — Apollonov House"
+      },
+      {
+        "name": "Леваковы · Levakov",
+        "originDe": "Iwan Leontjewitsch Lewakow; Kaufmann 1. Gilde, Ziegel- und Farbenwerke, Haus Lenin 16/20.",
+        "originEn": "Ivan Leontyevich Levakov; 1st-guild merchant, brick and paint works, Lenin 16/20 house.",
+        "aboutEn": "Ivan Leontyevich Levakov (1841–?), son of a stove-mason who founded “L. Levakov & Sons,” became an Oryol 1st-guild merchant with a fortune above a million rubles by the 1890s. He owned a brickworks, an oil-paint and varnish factory, a cement-products plant and a shop network, lived in the three-storey mansion on Bolkhovskaya (today Lenin 16/20) with a Merchants’ Club, and kept a large estate with theatre and bowling alleys by the Orlik.",
+        "aboutDe": "Iwan Leontjewitsch Lewakow (1841–?), Sohn eines Ofensetzers, der «L. Lewakow & Söhne» gründete, wurde Orjoler Kaufmann 1. Gilde mit einem Vermögen von über einer Million Rubel in den 1890er Jahren. Ihm gehörten Ziegelwerk, Ölfarben- und Firnisfabrik, Zementwarenwerk und Ladenkette; er wohnte im dreistöckigen Haus an der Bolchowskaja (heute Lenin 16/20) mit Kaufmannsklub und unterhielt ein großes Anwesen mit Theater und Kegelbahnen am Orlik.",
+        "source": "https://vechor.ru/culture/ivan-levakov-samyj-bogatyj-chelovek-orlovskoj-gubernii-xix-veka",
+        "sourceLabel": "Vecherny Oryol — Ivan Levakov"
       }
     ],
     "vocab": [
@@ -9112,9 +9156,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "irkutsk": {
     "leadDe": "Für Irkutsk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -9691,6 +9733,15 @@
         "aboutEn": "Afanasy Abramovich Goncharov (1702–1784), a Kaluga posad merchant, became in 1735 sole owner of the sailcloth and paper factories on the Sukhodrev founded in 1718 with Timofei Karamyshev—Polotnyany Zavod. The sailcloth reached England; in 1742 he received the rank of collegiate assessor and hereditary nobility.",
         "source": "https://belinkaluga.ru/knizhnaya-vystavka-polotnyanyj-zavod-pomeste-goncharovyh/",
         "sourceLabel": "Калужская ОНБ — Полотняный Завод / Гончаровы"
+      },
+      {
+        "name": "Торубаевы · Torubaev",
+        "originDe": "Kaufleute Torubajew; Segeltuchfabrik und Palaty in Kaluga.",
+        "originEn": "Torubaev merchants; sailcloth factory and chambers in Kaluga.",
+        "aboutEn": "In the first half of the eighteenth century the Torubaevs ran intense trade and industry in Kaluga; in 1742 they built a sailcloth factory that worked into the early nineteenth century and came to own more than ten stone houses by the Oka bank. City head I. V. Torubaev, a noted early-nineteenth-century patron, managed Kaluga’s wartime duties in 1812 and corresponded with Kutuzov; the family’s baroque chambers at 2nd Krasnoarmeysky Lane 10 are a federal monument and museum.",
+        "aboutDe": "In der ersten Hälfte des 18. Jahrhunderts betrieben die Torubajews intensiven Handel und Gewerbe in Kaluga; 1742 bauten sie eine Segeltuchfabrik, die bis ins frühe 19. Jahrhundert lief, und besaßen zuletzt über zehn Steinhäuser am Oka-Ufer. Stadthaupt I. W. Torubajew, bekannter Förderer, leitete 1812 die Kriegsleistungen Kalugas und korrespondierte mit Kutusow; die barocken Familienpalaty im 2. Krasnoarmeiski-Gasse 10 sind föderales Denkmal und Museum.",
+        "source": "https://media.kalugahouse.ru/nasledie/palaty_torubaeva_xviii_v/",
+        "sourceLabel": "Kaluga House — Torubaev Chambers"
       }
     ],
     "vocab": [
@@ -9711,8 +9762,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "kostroma": {
     "leadDe": "Für Kostroma gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -10492,6 +10543,15 @@
         "aboutEn": "Dmitry Gennadyevich Burylin funded from his weaving and calico-printing works the Museum of Industry and Art in Ivanovo (building begun 1912, opened 1914). The dynasty ranks among the “calico kings” of Ivanovo-Voznesensk.",
         "source": "https://ru.wikipedia.org/wiki/%D0%91%D1%83%D1%80%D1%8B%D0%BB%D0%B8%D0%BD,_%D0%94%D0%BC%D0%B8%D1%82%D1%80%D0%B8%D0%B9_%D0%93%D0%B5%D0%BD%D0%BD%D0%B0%D0%B4%D1%8C%D0%B5%D0%B2%D0%B8%D1%87",
         "sourceLabel": "Wikipedia — Дмитрий Бурылин"
+      },
+      {
+        "name": "Полушины · Polushin",
+        "originDe": "Abram Filippowitsch Poluschin; Chemiewerk und Kattunfabrik, Haus Dmitrijewskaja.",
+        "originEn": "Abram Filippovich Polushin; chemical works and calico mill, Dmitrievskaya house.",
+        "aboutEn": "Abram Filippovich Polushin, freed from Sheremetev serfdom, became a 2nd-guild Ivanovo merchant and in 1826 started the region’s first chemical plant for vitriol oil; from the 1830s he built a growing calico factory of three three-storey blocks in Dmitrievskaya Sloboda. His house on today’s Rabfakovskaya 2/1 survives as heritage; his father Filipp had begun calico printing on Negorelaya in 1803 and kept the famous “Memorial Book” of Ivanovo prices and fires.",
+        "aboutDe": "Abram Filippowitsch Poluschin, freigekauft von den Scheremetews, wurde Iwanowoer Kaufmann 2. Gilde und begann 1826 das erste Chemiewerk der Gegend für Vitriolöl; ab den 1830ern baute er in der Dmitrijewskaja-Sloboda eine wachsende Kattunfabrik aus drei dreistöckigen Blöcken. Sein Haus an der heutigen Rabfakowskaja 2/1 ist Denkmal; Vater Filipp hatte 1803 auf der Negorelaja mit Kattundruck begonnen und führte das berühmte «Gedenkbuch» Iwanowos über Preise und Brände.",
+        "source": "https://culture37.ru/object/dom-a-f-polushina/",
+        "sourceLabel": "Culture37 — A. F. Polushin house"
       }
     ],
     "vocab": [
@@ -10511,9 +10571,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "nizhny-novgorod": {
     "leadDe": "Für Nizhny Novgorod gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -10658,6 +10716,15 @@
         "aboutEn": "Dmitry Vasilyevich Sirotkin (1865–1953) was an Old Believer, steamboat entrepreneur and city head of Nizhny Novgorod in 1913–1917. Fleet wealth and civic patronage shaped the fair and Volga city.",
         "source": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%D1%80%D0%BE%D1%82%D0%BA%D0%B8%D0%BD,_%D0%94%D0%BC%D0%B8%D1%82%D1%80%D0%B8%D0%B9_%D0%92%D0%B0%D1%81%D0%B8%D0%BB%D1%8C%D0%B5%D0%B2%D0%B8%D1%87",
         "sourceLabel": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%D1%80%D0%BE%D1%82%D0%BA%D0%B8%D0%BD,_%D0%94%D0%BC%D0%B8%D1%82%D1%80%D0%B8%D0%B9_%D0%92%D0%B0%D1%81%D0%B8%D0%BB%D1%8C%D0%B5%D0%B2%D0%B8%D1%87"
+      },
+      {
+        "name": "Блиновы · Blinov",
+        "originDe": "Fjodor Andrejewitsch Blinow; Getreide, Salz, Dampfschiffe, Bank in Nischni Nowgorod.",
+        "originEn": "Fyodor Andreyevich Blinov; grain, salt, steamships, bank in Nizhny Novgorod.",
+        "aboutEn": "The Blinovs, Old Believer grain and salt merchants, moved from Nikolo-Pogost to Nizhny Novgorod in 1840 and bought a block of income houses by Rozhdestvenskaya Street. Fyodor Andreyevich Blinov (1810–1882) ran river steamers, built a horse mill on Sophronovskaya Square, opened the Nikolaevsky City Public Bank in 1864, and with his brothers held six stone houses and five stone shops in the city; he became an honorary citizen in 1878.",
+        "aboutDe": "Die Blinows, altgläubige Getreide- und Salzkaufleute, zogen 1840 von Nikolo-Pogost nach Nischni Nowgorod und kauften einen Block Mietshäuser an der Roschdestwenskaja. Fjodor Andrejewitsch Blinow (1810–1882) führte Dampfschiffe, baute eine Pferdemühle an der Sophronowskaja-Platz, eröffnete 1864 die Nikolajewsker Stadt-Öffentliche Bank und besaß mit den Brüdern sechs steinerne Häuser und fünf steinerne Läden in der Stadt; 1878 wurde er Ehrenbürger.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%91%D0%BB%D0%B8%D0%BD%D0%BE%D0%B2%D1%8B",
+        "sourceLabel": "Wikipedia — Blinovs (Nizhny Novgorod)"
       }
     ],
     "vocab": [
@@ -10677,9 +10744,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "tula": {
     "leadDe": "Für Tula gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -12475,6 +12540,15 @@
         "aboutEn": "Ivan Ivanovich Lyubimov built on the Kama trade of a Perm merchant family and founded the soda industry at Berezniki as well as a shipping business. Ancestors such as Filipp Alexeyevich were already Perm 3rd-guild merchants in cloth retail and freight.",
         "source": "https://museum-berezniki.ru/nauchno-issledovatelskaja-rabota/ii-ljubimov-i-ego-vklad",
         "sourceLabel": "https://museum-berezniki.ru/nauchno-issledovatelskaja-rabota/ii-ljubimov-i-ego-vklad"
+      },
+      {
+        "name": "Кропачевы · Kropachev",
+        "originDe": "Alexander Pawlowitsch Kropatschew; Ziegelwerke, Schiffe, Haus an der Sowetskaja.",
+        "originEn": "Alexander Pavlovich Kropachev; brickworks, ships, house on Sovetskaya.",
+        "aboutEn": "Alexander Pavlovich Kropachev (1824–1906), Perm 1st-guild merchant, hereditary honorary citizen and commerce councillor, owned the city’s largest brickworks—his house on today’s Sovetskaya 6 was built of his own brick—and ran cargo steamships on the Volga–Kama. He traded grain, held estates and timber, sat on railway and industry committees, and in 1881 received the emperor’s thanks for moving an oversized vessel across Russian rivers; a Ufa–Zlatoust railway station was named Kropachevo for him.",
+        "aboutDe": "Alexander Pawlowitsch Kropatschew (1824–1906), Permer Kaufmann 1. Gilde, Erb-Ehrenbürger und Kommerzienrat, besaß die größten Ziegelwerke der Stadt – sein Haus an der heutigen Sowetskaja 6 entstand aus eigenem Ziegel – und betrieb Frachtschiffe auf Wolga und Kama. Er handelte mit Getreide, hielt Güter und Wald, saß in Bahn- und Industriekomitees und erhielt 1881 den Dank des Kaisers für die Führung eines übergroßen Schiffes über russische Flüsse; eine Station der Ufa-Slatouster Bahn heißt Kropatschewo nach ihm.",
+        "source": "https://book.deloros59.ru/glava-1/ch7",
+        "sourceLabel": "Delovaya Rossiya Perm — Kropachev and other merchants"
       }
     ],
     "vocab": [
@@ -12494,9 +12568,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "samara": {
     "leadDe": "Für Samara gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -12819,7 +12891,7 @@
         "name": "Волобуевы · Volobuev",
         "originDe": "Ignat Judowitsch Wolobujew; Stadthaupt 1822; Amtsstuben-Komplex.",
         "originEn": "Ignat Iudovich Volobuev; city head 1822; Presence Offices complex.",
-        "aboutDe": "Ignat Judowitsch Wolobujew (geb. Ende 18. Jh. ), vom Hirten zum Kaufmann 1. Gilde (1829), handelte mit Getreide und Immobilien in Stawropol. 1822 zum Stadthaupt gewählt, als die Stadt Zentrum der Kaukasus-Oblast wurde, stellte er Land an der Komissariatskaja (heute Sowetskaja) und erbaute den Komplex der Amtsstuben (Prisutstwennyje mesta), der bis heute das Stadtbild prägt.",
+        "aboutDe": "Ignat Judowitsch Wolobujew (geb. Ende 18. Jh.), vom Hirten zum Kaufmann 1. Gilde (1829), handelte mit Getreide und Immobilien in Stawropol. 1822 zum Stadthaupt gewählt, als die Stadt Zentrum der Kaukasus-Oblast wurde, stellte er Land an der Komissariatskaja (heute Sowetskaja) und erbaute den Komplex der Amtsstuben (Prisutstwennyje mesta), der bis heute das Stadtbild prägt.",
         "aboutEn": "Ignat Iudovich Volobuev (b. late 18th century), from shepherd to 1st-guild merchant (1829), traded grain and real estate in Stavropol. Elected city head in 1822 as the town became the Caucasus Oblast centre, he gave land on Komissariatskaya (today Sovetskaya) and built the Presence Offices complex that still marks the city centre.",
         "source": "http://stavgubernia.ru/2017/06/07/kak-pastukh-kupcom-stal/",
         "sourceLabel": "Stavropolskie gubernskie vedomosti — I. I. Volobuev"
