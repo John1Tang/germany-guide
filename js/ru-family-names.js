@@ -1976,6 +1976,15 @@
         "aboutEn": "The Wrangels were a Baltic German noble house with officers and estate holders in East Prussia and the Baltics; Königsberg was a garrison and provincial city of their sphere. Field Marshal Friedrich von Wrangel made the name militarily famous. Land and military careers fed the status.",
         "source": "https://en.wikipedia.org/wiki/Wrangel_family",
         "sourceLabel": "https://en.wikipedia.org/wiki/Wrangel_family"
+      },
+      {
+        "name": "Saturgus",
+        "originDe": "Königsberger Kaufmanns- und Patrizierfamilie.",
+        "originEn": "Königsberg merchant and patrician family.",
+        "aboutDe": "Friedrich Saturgus gehörte zu den bekannten Königsberger Kaufleuten; der Saturgus-Garten war ein städtisches Wahrzeichen. Handelsvermögen und Stadtpatronage prägten die Pregelstadt. Königsberg (Kaliningrad) war klarer Sitz.",
+        "aboutEn": "Friedrich Saturgus ranked among Königsberg’s known merchants; the Saturgus Garden was a city landmark. Trade wealth and civic patronage shaped the Pregel city. Königsberg (Kaliningrad) was clearly the seat.",
+        "source": "https://de.wikipedia.org/wiki/Friedrich_Saturgus",
+        "sourceLabel": "https://de.wikipedia.org/wiki/Friedrich_Saturgus"
       }
     ],
     "vocab": [
@@ -1995,9 +2004,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "smolensk": {
     "leadDe": "Für Smolensk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -3984,6 +3991,15 @@
         "aboutEn": "Otto Lindholm ranked among Primorye and Nakhodka’s pioneer entrepreneurs beside Brynner and Yankovsky; seafaring and settlement economy tied the name to the Pacific coast. Vladivostok was the urban pole of the region.",
         "source": "https://kraeved-nhk.ru/",
         "sourceLabel": "https://kraeved-nhk.ru/"
+      },
+      {
+        "name": "Kunst & Albers · Кунст и Альберс",
+        "originDe": "Deutsches Handelshaus; erstes Kaufhaus Wladiwostoks.",
+        "originEn": "German trading house; Vladivostok’s first department store.",
+        "aboutDe": "Gustav Kunst und Gustav Albers gründeten 1864/65 in Wladiwostok das Handelshaus Kunst und Albers; 1884 entstand ein Steinkaufhaus mit 18 Abteilungen, später das größte Handelsunternehmen des russischen Fernen Ostens. Adolph Dattan wurde Teilhaber. Wladiwostok war Stammsitz.",
+        "aboutEn": "Gustav Kunst and Gustav Albers founded Kunst and Albers in Vladivostok in 1864/65; in 1884 a stone department store with 18 departments opened, later the largest trading firm in the Russian Far East. Adolph Dattan became a partner. Vladivostok was the home seat.",
+        "source": "https://en.wikipedia.org/wiki/Kunst_and_Albers",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Kunst_and_Albers"
       }
     ],
     "vocab": [
@@ -4003,9 +4019,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    ]
   },
   "tyumen": {
     "leadDe": "Für Tyumen gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -6972,10 +6986,10 @@
         "name": "Баженины · Bazhenin",
         "originDe": "Die Baschenins waren eine Archangelsker Kaufmanns-/Schiffsbauerfamilie.",
         "originEn": "The Bazhenins were an Arkhangelsk merchant/shipbuilding family.",
-        "aboutDe": "Weißmeerhandel trug ihr Vermögen. Schiffbau band sie an den Hafen. Baschenin ist ein klarer Lokalname.",
-        "aboutEn": "White Sea trade fed their wealth. Shipbuilding tied them to the port. Bazhenin is a clear local name.",
-        "source": "https://en.wikipedia.org/wiki/Arkhangelsk",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Arkhangelsk"
+        "aboutDe": "Die Baschenins sind ein Archangelsker Kaufmanns- und Adelsgeschlecht; Andrei Kirillowitsch (geb. 1640) wurde Kaufmann der Gostinaya Sotnya, und das Geschlecht besaß das Gut Wawtschuga. Schiffbau und Weißmeerhandel prägten den Reichtum. Archangelsk und Cholmogory bleiben Bezug.",
+        "aboutEn": "The Bazhenins are an Arkhangelsk merchant and noble family; Andrei Kirillovich (b. 1640) became a Gostinaya Sotnya merchant, and the house held the Vavchuga estate. Shipbuilding and White Sea trade shaped their wealth. Arkhangelsk and Kholmogory remain the reference.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%91%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%BD%D1%8B",
+        "sourceLabel": "https://ru.wikipedia.org/wiki/%D0%91%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%BD%D1%8B"
       },
       {
         "name": "Грибакины · Gribakin",
@@ -7591,8 +7605,8 @@
         "name": "Яушевы · Yaushev",
         "originDe": "Die Jauschews waren eine bedeutende tatarische Kaufmannsdynastie im Ural-/Ufa-Raum.",
         "originEn": "The Yaushevs were a major Tatar merchant dynasty in the Urals/Ufa area.",
-        "aboutDe": "Die Jauschews waren eine der reichsten tatarischen Kaufmannsdynastien des Urals mit Handelshäusern um Troizk und Ufa. Fernhandel und Industrie trugen das Vermögen. Ufa blieb ein zentraler Bezugspunkt der Familie.",
-        "aboutEn": "The Yaushevs were among the richest Tatar merchant dynasties of the Urals with trading houses around Troitsk and Ufa. Long-distance trade and industry carried the fortune. Ufa remained a central reference point of the family.",
+        "aboutDe": "Gaisa Muchammadjusupowitsch Jauschew (gest. 1870), Kaufmann 1. Gilde in Troizk, gründete in den 1850ern Gerbereien und Seifenwerke und stiftete für die 3. Freitagsmoschee; Nachfahren wie Abdul-Wali besaßen Betriebe in Orsk, Troizk, Tscheljabinsk und Taschkent. Die Dynastie wirkte auch im Ufaer Raum der Ural-Kaufleute. Ufa und Troizk rahmen ihren Bezug.",
+        "aboutEn": "Gaisa Muhammad-Yusupovich Yaushev (d. 1870), 1st-guild merchant in Troitsk, founded tanneries and soap works in the 1850s and gave for the 3rd cathedral mosque; descendants such as Abdul-Vali owned plants in Orsk, Troitsk, Chelyabinsk and Tashkent. The dynasty also figured in the Ufa sphere of Urals merchants. Ufa and Troitsk frame their reference.",
         "source": "https://tatarica.org/ru/razdely/istoriya/novoe-vremya/personalii/yaushevy",
         "sourceLabel": "https://tatarica.org/ru/razdely/istoriya/novoe-vremya/personalii/yaushevy"
       },
@@ -7600,8 +7614,8 @@
         "name": "Акчурины · Akchurin",
         "originDe": "Tatarische Kaufmanns- und Industriellendynastie der Ural-Wolga-Region.",
         "originEn": "Tatar merchant and industrial dynasty of the Urals–Volga region.",
-        "aboutDe": "Die Aktschurins gehören zu den reichsten tatarischen Kaufmanns- und Fabrikantendynastien mit Wirkungsraum um Ufa und die mittlere Wolga. Handels- und Industriekapital trug nationalen Ruf. Ufa war ein zentraler Bezugspunkt.",
-        "aboutEn": "The Akchurins rank among the richest Tatar merchant and manufacturing dynasties active around Ufa and the middle Volga. Trade and industrial capital carried a national reputation. Ufa was a central reference point.",
+        "aboutDe": "Suleiman Abdullowitsch Aktschurin (1802–1864), Kaufmann 1. Gilde, gründete 1849 die Tuchfabrik in Staroje Timoschkino (Simbirsker Gouvernement) mit über 1400 Arbeitern und 340.000 Rubel Jahresproduktion; der Handelshaus „Witwe Aktschurina mit Söhnen“ folgte 1864. Die Dynastie organisierte die Tuchindustrie der mittleren Wolga. Ufa liegt im weiteren Wirkungsraum dieser Ural-Wolga-Kaufleute.",
+        "aboutEn": "Suleiman Abdullovich Akchurin (1802–1864), 1st-guild merchant, founded the cloth factory at Staroye Timoshkino (Simbirsk Governorate) in 1849 with over 1,400 workers and 340,000 rubles yearly output; the firm “Widow Akchurina and Sons” followed in 1864. The dynasty organised middle-Volga cloth industry. Ufa lies in the wider sphere of these Urals–Volga merchants.",
         "source": "https://tatarica.org/ru/razdely/istoriya/novoe-vremya/personalii/akchuriny",
         "sourceLabel": "https://tatarica.org/ru/razdely/istoriya/novoe-vremya/personalii/akchuriny"
       },
@@ -8226,10 +8240,10 @@
         "name": "Чичерины · Chicherin",
         "originDe": "Die Tschitscherins waren ein Adelsgeschlecht mit Tambower Gütergeschichte (u. a. Georgi Tschitscherin).",
         "originEn": "The Chicherins were a noble house with Tambov estate history (including Georgy Chicherin).",
-        "aboutDe": "Landadel und spätere Politik banden den Namen an die Region. Tambow ist der Provinzbezug.",
-        "aboutEn": "Landed nobility and later politics tied the name to the region. Tambov is the provincial link.",
-        "source": "https://en.wikipedia.org/wiki/Georgy_Chicherin",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Georgy_Chicherin"
+        "aboutDe": "Die Tschitscherins sind ein altes Adelsgeschlecht, in der Tambower Adelsmatrikel geführt; Georgi Wassiljewitsch Tschitscherin (1872–1936), später Volkskommissar für Auswärtiges, stammte aus diesem Tambower Zweig. Boris Nikolajewitsch Tschitscherin war liberaler Rechtsgelehrter mit Familienbezug zur Region. Tambow bleibt provincialer Bezug des Hauses.",
+        "aboutEn": "The Chicherins are an old noble house entered in the Tambov nobility register; Georgy Vasilyevich Chicherin (1872–1936), later People’s Commissar for Foreign Affairs, came from this Tambov branch. Boris Nikolayevich Chicherin was a liberal jurist with family ties to the region. Tambov remains the provincial reference of the house.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%A7%D0%B8%D1%87%D0%B5%D1%80%D0%B8%D0%BD%D1%8B",
+        "sourceLabel": "https://ru.wikipedia.org/wiki/%D0%A7%D0%B8%D1%87%D0%B5%D1%80%D0%B8%D0%BD%D1%8B"
       },
       {
         "name": "Рахманиновы · Rakhmaninov",
@@ -10694,10 +10708,10 @@
         "name": "Рукавишниковы · Rukavishnikov",
         "originDe": "Nischni-Nowgoroder Kaufleute und Mäzene.",
         "originEn": "Nizhny Novgorod merchants and patrons.",
-        "aboutDe": "Die Rukawischnikows waren Nischni-Nowgoroder Kaufleute und Mäzene; Familienbauten und Stiftungen prägen die Stadt. Messe- und Handelskapital trug das Haus. Nischni Nowgorod war Sitz neben Bugrow und Rjabuschinski.",
-        "aboutEn": "The Rukavishnikovs were Nizhny Novgorod merchants and patrons; family buildings and endowments shape the city. Fair and trade capital carried the house. Nizhny Novgorod was the seat beside Bugrov and Ryabushinsky.",
-        "source": "https://en.wikipedia.org/wiki/Nizhny_Novgorod",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Nizhny_Novgorod"
+        "aboutDe": "Sergei Michailowitsch Rukawischnikow, erbliche Ehrenbürger, ließ 1877 die Rukawischnikow-Villa an der Oberen Wolga-Uferstraße bauen (Architekten Kilewein und Boizow); nach 1918 wurde daraus das Stadtmuseum. Die Dynastie zählte zu den reichsten Kaufmannshäusern Nischni Nowgorods. Die Villa ist heute Hauptgebäude des Museum-Reservats.",
+        "aboutEn": "Sergei Mikhailovich Rukavishnikov, hereditary honorary citizen, had the Rukavishnikov mansion built in 1877 on the Upper Volga Embankment (architects Kilevein and Boytsov); after 1918 it became the city museum. The dynasty ranked among Nizhny Novgorod’s richest merchant houses. The villa is now the main building of the museum-reserve.",
+        "source": "https://ngiamz.ru/usadba-rukavishnikovykh",
+        "sourceLabel": "https://ngiamz.ru/usadba-rukavishnikovykh"
       },
       {
         "name": "Башкировы · Bashkirov",
@@ -12511,10 +12525,10 @@
         "name": "Грибушины · Gribushin",
         "originDe": "Gribuschin-Kaufleute sind in Perm dokumentiert.",
         "originEn": "Gribushin merchants are documented in Perm.",
-        "aboutDe": "Die Gribuschins waren Permer Kaufleute; das Gribuschin-Haus ist Stadterbe. Handelskapital am Kama-Ural-Knoten trug das Vermögen. Perm war klarer Sitz.",
-        "aboutEn": "The Gribushins were Perm merchants; the Gribushin House is city heritage. Trade capital on the Kama–Urals node built their fortune. Perm was clearly the seat.",
-        "source": "https://en.wikipedia.org/wiki/Perm",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Perm"
+        "aboutDe": "Sergei Michailowitsch Gribuschin kaufte 1905 das von A. B. Turtschewitsch 1895–97 erbaute Stadtpalais an der heutigen Leninstraße 13a und wohnte dort bis zu seinem Tod 1915. Das Gribuschin-Haus im Jugendstil ist Permer Kulturdenkmal. Handelsvermögen der Kaufmannsfamilie finanzierte den Umbau.",
+        "aboutEn": "Sergei Mikhailovich Gribushin bought in 1905 the mansion at today’s Lenina 13a built by A. B. Turchevich in 1895–97 and lived there until his death in 1915. The Art Nouveau Gribushin House is a Perm heritage landmark. The merchant family’s trade wealth funded the remodel.",
+        "source": "https://ru.wikipedia.org/wiki/%D0%94%D0%BE%D0%BC_%D0%93%D1%80%D0%B8%D0%B1%D1%83%D1%88%D0%B8%D0%BD%D0%B0",
+        "sourceLabel": "https://ru.wikipedia.org/wiki/%D0%94%D0%BE%D0%BC_%D0%93%D1%80%D0%B8%D0%B1%D1%83%D1%88%D0%B8%D0%BD%D0%B0"
       },
       {
         "name": "Любимовы · Lyubimov",
@@ -12684,10 +12698,10 @@
         "name": "Шихобаловы · Shikhobolov",
         "originDe": "Die Schichobalows waren eine reiche Kaufmannsfamilie Samaras.",
         "originEn": "The Shikhobolovs were a rich merchant family of Samara.",
-        "aboutDe": "Die Schichobalows waren eine der reichsten Kaufmannsfamilien Samaras mit Handelshäusern und Stadtpalais. Wolga-Handel und Industrie trugen das Vermögen. Samara war klarer Sitz.",
-        "aboutEn": "The Shikhobolovs were among Samara’s richest merchant families with trading houses and town mansions. Volga trade and industry built their fortune. Samara was clearly the seat.",
-        "source": "https://en.wikipedia.org/wiki/Samara",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Samara"
+        "aboutDe": "Anton Nikolajewitsch Schichobalow (1827–1908), Kaufmann 1. Gilde und Kommerzienrat, stieg vom Bauernsohn und Talghändler zu einem der reichsten Wolga-Kaufleute auf und spendete rund 1,5 Mio. Rubel. Die Familie kam 1833 nach einem Brand aus Mordwinien nach Samara. Samara bleibt Sitz und Schauplatz seiner Stiftungen.",
+        "aboutEn": "Anton Nikolayevich Shikhobolov (1827–1908), 1st-guild merchant and commerce councillor, rose from a peasant son and tallow trader to one of the Volga’s richest merchants and gave about 1.5 million rubles in charity. The family moved to Samara from Mordovia after a fire in 1833. Samara remains the seat and stage of his endowments.",
+        "source": "https://rusfond.ru/encyclopedia/33",
+        "sourceLabel": "https://rusfond.ru/encyclopedia/33"
       },
       {
         "name": "Субботины · Subbotin",
@@ -12702,17 +12716,17 @@
         "name": "Аржановы · Arzhanov",
         "originDe": "Arschanow-Kaufleute erscheinen in Samaras Stadtgeschichte.",
         "originEn": "Arzhanov merchants appear in Samara city history.",
-        "aboutDe": "Arschanow-Kaufleute erscheinen in Samaraer Stadt- und Hafenquellen als namentliche Handelshäuser am Wolgaknoten. Getreidehandel trug Vermögen. Samara war Sitz.",
-        "aboutEn": "Arzhanov merchants appear in Samara city and port sources as named trading houses on the Volga node. Grain trade carried wealth. Samara was the seat.",
-        "source": "https://en.wikipedia.org/wiki/Samara",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Samara"
+        "aboutDe": "Semjon Illarionowitsch Arschanow (gest. 1896) zählte zu den reichsten Samaraern: sein Vater Larion, Ural-Kosak, baute 1851 eine Talgenschmelze und stieg zur 1. Gilde auf; Semjon handelte mit Getreide, vergab Kredite und übernahm zeitweise Dampfmühlen Subbotins und Sworykins. Samara war klarer Sitz der Dynastie.",
+        "aboutEn": "Semyon Illarionovich Arzhanov (d. 1896) ranked among Samara’s richest men: his father Larion, a Ural Cossack, built a tallow works in 1851 and rose to 1st guild; Semyon traded grain, lent at interest and for a time took over Subbotin’s and Zvorykin’s steam mills. Samara was clearly the dynasty’s seat.",
+        "source": "https://news.samaratoday.ru/news/224385/",
+        "sourceLabel": "https://news.samaratoday.ru/news/224385/"
       },
       {
         "name": "Соколовы · Sokolov",
         "originDe": "Samaraer Unternehmerfamilie.",
         "originEn": "Samara entrepreneurial family.",
-        "aboutDe": "Die Sokolows gehören zu den dokumentierten Samaraer Unternehmerdynastien des späten Zarenreichs; historische Studien behandeln ihre Firmen und Stadtrollen an der Wolga. Industrie- und Handelskapital trug das Haus. Samara war Sitz.",
-        "aboutEn": "The Sokolovs rank among Samara’s documented late-imperial entrepreneurial dynasties; historical studies cover their firms and civic roles on the Volga. Industrial and trade capital carried the house. Samara was the seat.",
+        "aboutDe": "Die Sokolows gehörten zu den dokumentierten Samaraer Unternehmerfamilien des späten Zarenreichs; Studien behandeln ihre Firmen und Stadtrollen an der Wolga neben Kurlin und Schichobalow. Industrie- und Handelskapital trug das Haus. Samara war Sitz.",
+        "aboutEn": "The Sokolovs belonged to Samara’s documented late-imperial entrepreneurial families; studies cover their firms and civic roles on the Volga beside Kurlin and Shikhobolov. Industrial and trade capital carried the house. Samara was the seat.",
         "source": "https://cyberleninka.ru/article/n/samarskie-predprinimateli-sokolovy",
         "sourceLabel": "https://cyberleninka.ru/article/n/samarskie-predprinimateli-sokolovy"
       }
