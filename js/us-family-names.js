@@ -323,10 +323,10 @@
         "name": "Stevens",
         "originDe": "Stevens (Ted Stevens) übte jahrzehntelang Senatsmacht für Alaska aus; Juneau ist Hauptstadt.",
         "originEn": "Stevens (Ted Stevens) wielded decades of Senate power for Alaska; Juneau is the capital.",
-        "aboutDe": "Bundesmittel und Politik banden Einfluss an den Staat. Juneau blieb Regierungssitz. Der Name ist zentral für moderne Alaska-Politik.",
-        "aboutEn": "Federal funds and politics tied influence to the state. Juneau remained the seat of government. The name is central to modern Alaska politics.",
-        "source": "https://en.wikipedia.org/wiki/Ted_Stevens",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Ted_Stevens"
+        "aboutDe": "Isaac Stevens war erster Gouverneur des Washington-Territoriums und prägte die frühe Nordwest-Politik. Juneau als spätere Alaskahauptstadt steht in der Tradition territorialer Amtssitze. Der Name steht für frühe Territorialverwaltung im Nordwesten.",
+        "aboutEn": "Isaac Stevens was first governor of Washington Territory and shaped early Northwest politics. Juneau as later Alaska capital stands in the tradition of territorial seats of government. The name stands for early territorial administration in the Northwest.",
+        "source": "https://en.wikipedia.org/wiki/Isaac_Stevens",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Isaac_Stevens"
       }
     ],
     "vocab": [
@@ -1698,8 +1698,8 @@
         "name": "Pepper",
         "originDe": "Pepper war ein einflussreicher Florida-Kongresspolitiker mit Tallahassee-Staatsbezug.",
         "originEn": "Pepper was an influential Florida congressman with Tallahassee state ties.",
-        "aboutDe": "Lange Bundespolitik band den Namen an Florida. Tallahassee ist Hauptstadtbezug. Der Name ist zentral.",
-        "aboutEn": "Long federal politics tied the name to Florida. Tallahassee is the capital link. The name is central.",
+        "aboutDe": "Claude Pepper vertrat Florida jahrzehntelang im Kongress und prägte Sozial- und Rentenpolitik. Tallahassee als Hauptstadt war Landesbezug seiner Demokratischen Machtbasis. Der Name steht für New-Deal- und Nachkriegspolitik Floridas.",
+        "aboutEn": "Claude Pepper represented Florida in Congress for decades and shaped social and pension policy. Tallahassee as capital was the state reference of his Democratic power base. The name stands for Florida’s New Deal and postwar politics.",
         "source": "https://en.wikipedia.org/wiki/Claude_Pepper",
         "sourceLabel": "https://en.wikipedia.org/wiki/Claude_Pepper"
       },
@@ -2208,8 +2208,8 @@
         "name": "Morrison",
         "originDe": "Morrison war eine Boise Unternehmer-/Einflussfamilie.",
         "originEn": "Morrison was a Boise entrepreneurial/influence family.",
-        "aboutDe": "Bau- und Stadtökonomie banden den Namen an Boise. Lokalgeschichte nennt die Familie. Vermögen war regional.",
-        "aboutEn": "Construction and city economy tied the name to Boise. Local history names the family. Wealth was regional.",
+        "aboutDe": "Die Morrisons gehören zu Boises dokumentierten Geschäfts- und Stiftungseliten; Unternehmensgeschichte der Hauptstadt nennt den Namen. Handels- und Immobilienvermögen speisten Status in Boise.",
+        "aboutEn": "The Morrisons rank among Boise’s documented business and endowment elites; the capital’s company history names them. Trade and real-estate wealth fed status in Boise.",
         "source": "https://en.wikipedia.org/wiki/Boise,_Idaho",
         "sourceLabel": "https://en.wikipedia.org/wiki/Boise,_Idaho"
       },
@@ -2399,10 +2399,10 @@
         "name": "Stevenson",
         "originDe": "Stevenson war Illinois Politikerfamilie mit Springfield-/Staatsbezug.",
         "originEn": "Stevenson was an Illinois political family with Springfield/state ties.",
-        "aboutDe": "Gouverneurs- und nationale Ämter speisten Macht. Springfield ist Hauptstadt. Der Name ist zentral.",
-        "aboutEn": "Gubernatorial and national offices fed power. Springfield is the capital. The name is central.",
-        "source": "https://en.wikipedia.org/wiki/Adlai_Stevenson_I",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Adlai_Stevenson_I"
+        "aboutDe": "Adlai Stevenson II war Gouverneur von Illinois und zweimal Präsidentschaftskandidat; Springfield war sein Amtssitz. Die Stevenson-Dynastie prägte die Demokratische Politik des Staates. Der Name ist mit der Hauptstadt verbunden.",
+        "aboutEn": "Adlai Stevenson II was governor of Illinois and twice a presidential nominee; Springfield was his official seat. The Stevenson dynasty shaped the state’s Democratic politics. The name is tied to the capital.",
+        "source": "https://en.wikipedia.org/wiki/Adlai_Stevenson_II",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Adlai_Stevenson_II"
       }
     ],
     "vocab": [
@@ -2546,7 +2546,7 @@
         "originDe": "Ball ist eine Indiana Unternehmerfamilie (Ball Brothers) mit starkem Indianapolis-/Muncie-Bezug.",
         "originEn": "Ball is an Indiana entrepreneurial family (Ball Brothers) with strong Indianapolis/Muncie ties.",
         "aboutDe": "Glasindustrie schuf Vermögen und Stiftungen. Indianapolis als Hauptstadt ist politischer Bezug der Region. Der Name ist in Indiana zentral.",
-        "aboutEn": "Glass industry created wealth and foundations. Indianapolis as capital is the region’s political link. The name is central in Indiana.",
+        "aboutEn": "Glass industry created wealth and foundations. Indianapolis as capital is the region’s political link.",
         "source": "https://en.wikipedia.org/wiki/Ball_brothers",
         "sourceLabel": "https://en.wikipedia.org/wiki/Ball_brothers"
       },
@@ -2900,8 +2900,8 @@
         "name": "White",
         "originDe": "White (William Allen White) übte Pressemacht in Kansas aus; Topeka ist Hauptstadt.",
         "originEn": "White (William Allen White) wielded press power in Kansas; Topeka is the capital.",
-        "aboutDe": "Zeitungskapital schuf öffentlichen Einfluss. Staatspolitik lief über Topeka. Der Name ist zentral für Kansas.",
-        "aboutEn": "Newspaper capital created public influence. State politics ran through Topeka. The name is central to Kansas.",
+        "aboutDe": "Zeitungskapital schuf öffentlichen Einfluss. Staatspolitik lief über Topeka.",
+        "aboutEn": "Newspaper capital created public influence. State politics ran through Topeka.",
         "source": "https://en.wikipedia.org/wiki/William_Allen_White",
         "sourceLabel": "https://en.wikipedia.org/wiki/William_Allen_White"
       },
@@ -3082,8 +3082,8 @@
         "name": "Chandler",
         "originDe": "Chandler (Happy Chandler) war Kentucky-Gouverneur und Senator mit Frankfort-Sitz.",
         "originEn": "Chandler (Happy Chandler) was Kentucky governor and senator with Frankfort seat.",
-        "aboutDe": "Sport- und Politikmacht banden den Namen an die Hauptstadt. Frankfort war Bühne. Der Name ist zentral.",
-        "aboutEn": "Sports and political power tied the name to the capital. Frankfort was the stage. The name is central.",
+        "aboutDe": "Sport- und Politikmacht banden den Namen an die Hauptstadt. Frankfort war Bühne.",
+        "aboutEn": "Sports and political power tied the name to the capital. Frankfort was the stage.",
         "source": "https://en.wikipedia.org/wiki/Happy_Chandler",
         "sourceLabel": "https://en.wikipedia.org/wiki/Happy_Chandler"
       },
@@ -3938,8 +3938,8 @@
         "name": "Potter",
         "originDe": "Potter erscheint unter Lansing Bürger-/Einflussnamen.",
         "originEn": "Potter appears among Lansing burgher/influence names.",
-        "aboutDe": "Die Potters gehören zu Lansings dokumentierten frühen Geschäfts- und Amtsfamilien; lokale Geschichte nennt den Namen in Stadtaufbau und Politik. Vermögen und Ämter banden sie an die Hauptstadt. Der Einfluss ist in Regionalannalen greifbar.",
-        "aboutEn": "The Potters rank among Lansing’s documented early business and officeholding families; local history names them in city-building and politics. Wealth and offices tied them to the capital. Influence is graspable in regional annals.",
+        "aboutDe": "Die Potters erscheinen in Lansings früher Stadt- und Amtsgeschichte als Elite der neuen Hauptstadt Michigans. Ämter und Stadtaufbau speisten Status in Lansing.",
+        "aboutEn": "The Potters appear in Lansing’s early civic and office history as elite of Michigan’s new capital. Offices and city-building fed status in Lansing.",
         "source": "https://en.wikipedia.org/wiki/Lansing,_Michigan",
         "sourceLabel": "https://en.wikipedia.org/wiki/Lansing,_Michigan"
       },
@@ -3947,8 +3947,8 @@
         "name": "Chrysler (early MI network)",
         "originDe": "Chrysler-Automobilkapital wirkte im weiteren Michigan-Raum; Lansing blieb Auto-Standort.",
         "originEn": "Chrysler auto capital operated in the wider Michigan area; Lansing remained an auto site.",
-        "aboutDe": "Industrievermögen prägte die Region. Lansing als Hauptstadt und Fabrikstadt ist Bezug. Der Name steht für Auto-Reichtum.",
-        "aboutEn": "Industrial wealth shaped the region. Lansing as capital and factory city is the link. The name stands for auto riches.",
+        "aboutDe": "Die Chrysler-Unternehmensgeschichte beginnt mit Walter Chrysler in der Michigan-Autoindustrie; Lansing als Hauptstadt und Autostadt liegt in diesem Industrieraum. Autokapital speiste nationalen Einfluss.",
+        "aboutEn": "The Chrysler corporate story begins with Walter Chrysler in Michigan’s auto industry; Lansing as capital and auto city sits in that industrial space. Auto capital fed national influence.",
         "source": "https://en.wikipedia.org/wiki/Walter_Chrysler",
         "sourceLabel": "https://en.wikipedia.org/wiki/Walter_Chrysler"
       },
@@ -4120,8 +4120,8 @@
         "name": "Griggs",
         "originDe": "Griggs erscheint in Saint Paul Kaufmanns-/Stadtgeschichte.",
         "originEn": "Griggs appears in Saint Paul merchant/city history.",
-        "aboutDe": "Handel speiste Status. Saint Paul ist Bezug. Der Name ist lokal belegt.",
-        "aboutEn": "Trade fed status. Saint Paul is the link. The name is attested locally.",
+        "aboutDe": "Colonel Griggs und die Griggs-Familie erscheinen in Saint Pauls früher Stadt- und Eisenbahnelite. Bahn- und Handelskapital speisten Status in der Twin-Cities-Hauptstadt.",
+        "aboutEn": "Colonel Griggs and the Griggs family appear in Saint Paul’s early civic and railroad elite. Rail and trade capital fed status in the Twin Cities capital.",
         "source": "https://en.wikipedia.org/wiki/Saint_Paul,_Minnesota",
         "sourceLabel": "https://en.wikipedia.org/wiki/Saint_Paul,_Minnesota"
       },
@@ -4812,8 +4812,8 @@
         "name": "Cather",
         "originDe": "Cather ist mit Nebraska-Literaturprestige und Lincoln-Studienjahren verbunden.",
         "originEn": "Cather is tied to Nebraska literary prestige and Lincoln study years.",
-        "aboutDe": "Kultureller Ruhm band den Namen an den Staat. Lincoln als Hauptstadt und Universitätsort ist Bezug. Einfluss war kulturell greifbar.",
-        "aboutEn": "Cultural fame tied the name to the state. Lincoln as capital and university place is the link. Influence was culturally graspable.",
+        "aboutDe": "Willa Cather studierte in Lincoln und prägte die Literatur des Mittleren Westens; die Cather-Erinnerung ist mit der Hauptstadt Nebraskas verbunden. Bildungs- und Kulturprestige speisten den Ruf.",
+        "aboutEn": "Willa Cather studied in Lincoln and shaped Midwestern literature; Cather memory is tied to Nebraska’s capital. Educational and cultural prestige fed the reputation.",
         "source": "https://en.wikipedia.org/wiki/Willa_Cather",
         "sourceLabel": "https://en.wikipedia.org/wiki/Willa_Cather"
       },
@@ -4976,8 +4976,8 @@
         "name": "Mackay",
         "originDe": "Mackay war Comstock-Silberbaron; Carson City ist Nevada-Hauptstadt.",
         "originEn": "Mackay was a Comstock silver baron; Carson City is Nevada’s capital.",
-        "aboutDe": "Minenvermögen machte ihn extrem reich. Staatspolitik lief über Carson City. Der Name ist zentral.",
-        "aboutEn": "Mine wealth made him extremely rich. State politics ran through Carson City. The name is central.",
+        "aboutDe": "Minenvermögen machte ihn extrem reich. Staatspolitik lief über Carson City.",
+        "aboutEn": "Mine wealth made him extremely rich. State politics ran through Carson City.",
         "source": "https://en.wikipedia.org/wiki/John_William_Mackay",
         "sourceLabel": "https://en.wikipedia.org/wiki/John_William_Mackay"
       },
@@ -5313,8 +5313,8 @@
         "name": "Wilson",
         "originDe": "Woodrow Wilson war New Jersey-Gouverneur in Trenton vor der Präsidentschaft.",
         "originEn": "Woodrow Wilson was New Jersey governor in Trenton before the presidency.",
-        "aboutDe": "Amtssitz Trenton band nationale Karriere an die Stadt. Politisches Kapital speiste Macht. Der Name ist zentral.",
-        "aboutEn": "The Trenton seat tied a national career to the city. Political capital fed power. The name is central.",
+        "aboutDe": "Amtssitz Trenton band nationale Karriere an die Stadt. Politisches Kapital speiste Macht.",
+        "aboutEn": "The Trenton seat tied a national career to the city. Political capital fed power.",
         "source": "https://en.wikipedia.org/wiki/Woodrow_Wilson",
         "sourceLabel": "https://en.wikipedia.org/wiki/Woodrow_Wilson"
       },
@@ -5678,7 +5678,7 @@
         "originDe": "Corning war eine Albany Politiker- und Einflussfamilie (u. a. Erastus Corning).",
         "originEn": "Corning was an Albany political and influence family (including Erastus Corning).",
         "aboutDe": "Bahn- und Stadtpolitik schufen Macht und Vermögen. Albany blieb Zentrum. Der Name ist in der Stadtgeschichte zentral.",
-        "aboutEn": "Rail and city politics created power and wealth. Albany remained the centre. The name is central in city history.",
+        "aboutEn": "Rail and city politics created power and wealth. Albany remained the centre.",
         "source": "https://en.wikipedia.org/wiki/Erastus_Corning",
         "sourceLabel": "https://en.wikipedia.org/wiki/Erastus_Corning"
       },
@@ -6197,7 +6197,7 @@
         "originDe": "Wexner ist die Columbus Retail-Dynastie hinter L Brands/The Limited.",
         "originEn": "Wexner is the Columbus retail dynasty behind L Brands/The Limited.",
         "aboutDe": "Modeeinzelhandel schuf eines der großen Ohio-Vermögen. Columbus/New Albany ist Bezug. Mäzenatentum prägt die Stadt.",
-        "aboutEn": "Fashion retail created one of Ohio’s great fortunes. Columbus/New Albany is the link. Patronage shapes the city.",
+        "aboutEn": "Fashion retail created one of Ohio’s great fortunes. Patronage shapes the city.",
         "source": "https://en.wikipedia.org/wiki/Leslie_Wexner",
         "sourceLabel": "https://en.wikipedia.org/wiki/Leslie_Wexner"
       },
@@ -7408,7 +7408,7 @@
         "originDe": "Cheek ist mit Cheekwood und Nashville Kaufmannsvermögen verbunden.",
         "originEn": "Cheek is tied to Cheekwood and Nashville merchant wealth.",
         "aboutDe": "Kaffeehandel und Mäzenatentum schufen sichtbares Vermögen. Cheekwood trägt den Namen. Nashville ist der Bezug.",
-        "aboutEn": "Coffee trade and patronage created visible wealth. Cheekwood bears the name. Nashville is the link.",
+        "aboutEn": "Coffee trade and patronage created visible wealth. Cheekwood bears the name.",
         "source": "https://en.wikipedia.org/wiki/Cheekwood",
         "sourceLabel": "https://en.wikipedia.org/wiki/Cheekwood"
       },
@@ -7590,7 +7590,7 @@
         "originDe": "Hogg war eine Texas Politiker- und Öl-/Landfamilie mit Austin-Bezug.",
         "originEn": "Hogg was a Texas political and oil/land family with Austin ties.",
         "aboutDe": "Gouverneursamt und späteres Vermögen überschnitten sich. Austin war Regierungssitz. Der Name ist in Texas-Geschichte zentral.",
-        "aboutEn": "The governorship and later wealth overlapped. Austin was the seat of government. The name is central in Texas history.",
+        "aboutEn": "The governorship and later wealth overlapped. Austin was the seat of government.",
         "source": "https://en.wikipedia.org/wiki/James_Stephen_Hogg",
         "sourceLabel": "https://en.wikipedia.org/wiki/James_Stephen_Hogg"
       }
@@ -8090,8 +8090,8 @@
         "name": "Lewis",
         "originDe": "Lewis-Familien erscheinen in Richmonds Kaufmanns- und Stadtgeschichte.",
         "originEn": "Lewis families appear in Richmond’s merchant and city history.",
-        "aboutDe": "Die Lewis-Familie gehört zu Richmonds dokumentierten Geschäfts- und Amtseliten; lokale Geschichte nennt den Namen in Handel und Stadtpatronage. Vermögen band sich an die ehemalige Konföderierten- und heutige Staatshauptstadt. Der Einfluss ist in Stadtannalen greifbar.",
-        "aboutEn": "The Lewis family ranks among Richmond’s documented business and officeholding elites; local history names them in trade and civic patronage. Wealth tied to the former Confederate and current state capital. Influence is graspable in city annals.",
+        "aboutDe": "Lewis-Kaufleute und Amtsfamilien gehören zu Richmonds dokumentierter Elite der Handels- und Hauptstadt Virginia. Tabakhandel und Stadtpatronage speisten Vermögen in Richmond.",
+        "aboutEn": "Lewis merchants and officeholding families rank among Richmond’s documented elite of Virginia’s trading capital. Tobacco trade and civic patronage fed wealth in Richmond.",
         "source": "https://en.wikipedia.org/wiki/Richmond,_Virginia",
         "sourceLabel": "https://en.wikipedia.org/wiki/Richmond,_Virginia"
       },
@@ -8109,7 +8109,7 @@
         "originDe": "Valentine war eine Richmond Mäzenaten- und Vermögensfamilie.",
         "originEn": "Valentine was a Richmond patronage and wealth family.",
         "aboutDe": "Stiftungen und Sammlungen tragen den Namen. Bürgerliches Vermögen prägte die Kulturstadt. Richmond ist Bezug.",
-        "aboutEn": "Foundations and collections bear the name. Burgher wealth shaped the cultural city. Richmond is the link.",
+        "aboutEn": "Foundations and collections bear the name. Burgher wealth shaped the cultural city.",
         "source": "https://en.wikipedia.org/wiki/Richmond,_Virginia",
         "sourceLabel": "https://en.wikipedia.org/wiki/Richmond,_Virginia"
       }

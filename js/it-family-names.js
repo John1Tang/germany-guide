@@ -1851,8 +1851,8 @@
         "name": "Asquer",
         "originDe": "Asquer war eine Cagliari Adelsfamilie.",
         "originEn": "Asquer was a Cagliari noble family.",
-        "aboutDe": "Die Asquer sind ein dokumentiertes sardisches Adels- und Amtsgeschlecht mit Cagliari-Bezug. Titel und Stadtpatronage speisten Status in der Inselhauptstadt. Lokalgeschichte nennt den Namen unter den Eliten Cagliaris.",
-        "aboutEn": "The Asquer are a documented Sardinian noble and officeholding house with Cagliari ties. Titles and civic patronage fed status in the island capital. Local history names them among Cagliari’s elites.",
+        "aboutDe": "Die Asquer sind ein sardisches Adels- und Amtsgeschlecht mit Cagliari-Bezug. Titel und Stadtpatronage speisten Status in der Inselhauptstadt.",
+        "aboutEn": "The Asquer are a Sardinian noble and officeholding house with Cagliari ties. Titles and civic patronage fed status in the island capital.",
         "source": "https://en.wikipedia.org/wiki/Cagliari",
         "sourceLabel": "https://en.wikipedia.org/wiki/Cagliari"
       },
@@ -1869,8 +1869,8 @@
         "name": "Sanjust",
         "originDe": "Sanjust erscheint in der Cagliari Adelsgeschichte.",
         "originEn": "Sanjust appears in Cagliari noble history.",
-        "aboutDe": "Die Sanjust (Sanjust di Teulada) sind ein sardisches Adelsgeschlecht mit Cagliari-Bezug; Amtsträger und Bürgermeister trugen den Namen. Land- und Stadtämter speisten Einfluss. Cagliari blieb urbaner Kern der Familie.",
-        "aboutEn": "The Sanjust (Sanjust di Teulada) are a Sardinian noble house with Cagliari ties; officeholders and mayors bore the name. Land and city offices fed influence. Cagliari remained the family’s urban core.",
+        "aboutDe": "Die Sanjust di Teulada sind ein sardisches Adelsgeschlecht; Bürgermeister und Abgeordnete Cagliaris trugen den Namen. Land- und Stadtämter speisten Einfluss in der Inselhauptstadt. Cagliari war urbaner Kern der Familie.",
+        "aboutEn": "The Sanjust di Teulada are a Sardinian noble house; mayors and deputies of Cagliari bore the name. Land and city offices fed influence in the island capital. Cagliari was the family’s urban core.",
         "source": "https://en.wikipedia.org/wiki/Cagliari",
         "sourceLabel": "https://en.wikipedia.org/wiki/Cagliari"
       },
@@ -2042,8 +2042,8 @@
         "name": "Sartorio",
         "originDe": "Sartorio war eine Triestiner Kaufmanns- und Mäzenatenfamilie.",
         "originEn": "Sartorio was a Trieste merchant and patronage family.",
-        "aboutDe": "Handelskapital und Kunstförderung überschnitten sich. Stadtvillen tragen den Namen. Triest ist Bezug.",
-        "aboutEn": "Trade capital and art patronage overlapped. City villas carry the name. Trieste is the link.",
+        "aboutDe": "Die Sartorio waren eine führende Triester Kaufmanns- und Mäzenatenfamilie; Villen und Stiftungen zeigen Vermögen. Seehandel speiste Status im Habsburger Hafen.",
+        "aboutEn": "The Sartorio were a leading Trieste merchant and patronage family; villas and endowments show wealth. Sea trade fed status in the Habsburg port.",
         "source": "https://en.wikipedia.org/wiki/Trieste",
         "sourceLabel": "https://en.wikipedia.org/wiki/Trieste"
       },
@@ -2197,8 +2197,8 @@
         "name": "Thun",
         "originDe": "Thun war ein Tiroler Adelsgeschlecht mit Trient-Bezügen.",
         "originEn": "Thun was a Tyrolean noble house with Trent ties.",
-        "aboutDe": "Die Thun (Thun-Hohenstein) waren eines der mächtigsten Adelsgeschlechter Tirols mit starkem Trient-Bezug; Schlösser und Domherrenstellen speisten Macht. Als Fürstbistum war Trient ihr kirchlich-politisches Umfeld. Der Name ist zentral für die Regionalelite.",
-        "aboutEn": "The Thun (Thun-Hohenstein) were among Tyrol’s most powerful noble houses with strong Trent ties; castles and cathedral canonries fed power. As a prince-bishopric Trent was their church-political setting. The name is central to the regional elite.",
+        "aboutDe": "Die Thun-Hohenstein waren eines der mächtigsten Adelsgeschlechter Tirols mit Schlössern um Trient. Land- und Domherrenstellen speisten Macht im Fürstbistum Trient.",
+        "aboutEn": "The Thun-Hohenstein were among Tyrol’s most powerful noble houses with castles around Trent. Land and cathedral canonries fed power in the prince-bishopric of Trent.",
         "source": "https://en.wikipedia.org/wiki/Thun_und_Hohenstein",
         "sourceLabel": "https://en.wikipedia.org/wiki/Thun_und_Hohenstein"
       },
@@ -2215,8 +2215,8 @@
         "name": "Firmian",
         "originDe": "Firmian war ein Adelsgeschlecht mit Trient-/Tirol-Bezug.",
         "originEn": "Firmian was a noble house with Trent/Tyrol ties.",
-        "aboutDe": "Kirchen- und Landesämter speisten Einfluss. Trient bleibt Horizont.",
-        "aboutEn": "Church and provincial offices fed influence. Trent remains the horizon.",
+        "aboutDe": "Die Firmian stellten Fürstbischöfe und Amtsträger in Tirol und um Trient; Leopold Ernst von Firmian wurde Erzbischof. Kirchen- und Landmacht speisten Einfluss im Fürstbistum. Trient lag in ihrem kirchlich-politischen Raum.",
+        "aboutEn": "The Firmian supplied prince-bishops and officeholders in Tyrol and around Trent; Leopold Ernst von Firmian became an archbishop. Church and landed power fed influence in the prince-bishopric. Trent lay in their church-political space.",
         "source": "https://en.wikipedia.org/wiki/Trento",
         "sourceLabel": "https://en.wikipedia.org/wiki/Trento"
       },
@@ -2370,8 +2370,8 @@
         "name": "Challant",
         "originDe": "Challant war das große Adelsgeschlecht des Aostatals.",
         "originEn": "Challant was the great noble house of the Aosta Valley.",
-        "aboutDe": "Burgen und Herrschaften speisten Macht. Aosta war Hauptort des Tals. Der Name ist zentral für die Region.",
-        "aboutEn": "Castles and lordships fed power. Aosta was the chief town of the valley. The name is central to the region.",
+        "aboutDe": "Die Challant beherrschten Burgen und Herrschaften im Aostatal; Aosta war Hauptort. Feudalmacht speiste regionalen Einfluss über Jahrhunderte.",
+        "aboutEn": "The Challant ruled castles and lordships in the Aosta Valley; Aosta was the chief town. Feudal power fed regional influence for centuries.",
         "source": "https://en.wikipedia.org/wiki/House_of_Challant",
         "sourceLabel": "https://en.wikipedia.org/wiki/House_of_Challant"
       },
@@ -2388,8 +2388,8 @@
         "name": "Gerbore",
         "originDe": "Gerbore erscheint unter Aosta Familiennamen der regionalen Elite.",
         "originEn": "Gerbore appears among Aosta family names of the regional elite.",
-        "aboutDe": "Tal-Bürgertum und Ämter speisten Status. Aosta ist Bezug.",
-        "aboutEn": "Valley burghers and offices fed status. Aosta is the link.",
+        "aboutDe": "Die Gerbore erscheinen in der Aostatal-Elite mit Bezug zur Hauptstadt Aosta. Land- und Amtsrollen speisten Status im Tal.",
+        "aboutEn": "The Gerbore appear in the Aosta Valley elite with ties to capital Aosta. Land and office roles fed status in the valley.",
         "source": "https://en.wikipedia.org/wiki/Aosta",
         "sourceLabel": "https://en.wikipedia.org/wiki/Aosta"
       },
@@ -2743,8 +2743,8 @@
         "name": "Crispolti",
         "originDe": "Crispolti war eine Perugia Familie mit öffentlichem Einfluss.",
         "originEn": "Crispolti was a Perugia family with public influence.",
-        "aboutDe": "Stadtprestige und Besitz überschnitten sich. Perugia ist Bezug. Der Name erscheint in lokalen Quellen.",
-        "aboutEn": "City prestige and property overlapped. Perugia is the link. The name appears in local sources.",
+        "aboutDe": "Die Crispolti gehören zu Perugias dokumentierten Adels- und Amtsfamilien. Stadtpatronage speiste Status in der umbrischen Hauptstadt.",
+        "aboutEn": "The Crispolti rank among Perugia’s documented noble and officeholding families. Civic patronage fed status in the Umbrian capital.",
         "source": "https://en.wikipedia.org/wiki/Perugia",
         "sourceLabel": "https://en.wikipedia.org/wiki/Perugia"
       }
@@ -2908,7 +2908,7 @@
         "originDe": "Rivera war eine L’Aquila Adels-/Patrizierfamilie.",
         "originEn": "Rivera was an L’Aquila noble/patrician family.",
         "aboutDe": "Stadtpaläste und Landbesitz zeigten Status. L’Aquila ist Bezug. Der Name erscheint in der Elitegeschichte.",
-        "aboutEn": "City palaces and landholding showed status. L’Aquila is the link. The name appears in elite history.",
+        "aboutEn": "City palaces and landholding showed status. The name appears in elite history.",
         "source": "https://en.wikipedia.org/wiki/L%27Aquila",
         "sourceLabel": "https://en.wikipedia.org/wiki/L%27Aquila"
       },
@@ -2916,8 +2916,8 @@
         "name": "Dragonetti",
         "originDe": "Dragonetti war eine L’Aquila Familie mit öffentlichem Einfluss.",
         "originEn": "Dragonetti was an L’Aquila family with public influence.",
-        "aboutDe": "Ämter und Besitz banden sie an die Stadt. Lokalgeschichte nennt den Namen. L’Aquila bleibt Wirkungsort.",
-        "aboutEn": "Offices and property tied them to the city. Local history names them. L’Aquila remains the stage.",
+        "aboutDe": "Die Dragonetti sind eine dokumentierte L’Aquila-Adels-/Amtsfamilie. Land- und Stadtämter speisten Status in der Abruzzen-Hauptstadt.",
+        "aboutEn": "The Dragonetti are a documented L’Aquila noble/officeholding family. Land and city offices fed status in the Abruzzo capital.",
         "source": "https://en.wikipedia.org/wiki/L%27Aquila",
         "sourceLabel": "https://en.wikipedia.org/wiki/L%27Aquila"
       }
@@ -3063,7 +3063,7 @@
         "originDe": "Mazzarotta erscheint unter den dokumentierten Campobasso Familiennamen.",
         "originEn": "Mazzarotta appears among documented Campobasso family names.",
         "aboutDe": "Provinzhauptstadt-Bürgertum band Namen an die Stadt. Lokalquellen sind greifbar. Campobasso ist Bezug.",
-        "aboutEn": "Provincial-capital burghers tied names to the city. Local sources are graspable. Campobasso is the link.",
+        "aboutEn": "Provincial-capital burghers tied names to the city. Local sources are graspable.",
         "source": "https://en.wikipedia.org/wiki/Campobasso",
         "sourceLabel": "https://en.wikipedia.org/wiki/Campobasso"
       },
@@ -3244,8 +3244,8 @@
         "name": "Bonito",
         "originDe": "Bonito erscheint unter Potenza/Basilikata Adelsnamen.",
         "originEn": "Bonito appears among Potenza/Basilicata noble names.",
-        "aboutDe": "Landstatus speiste Einfluss. Potenza ist Bezug.",
-        "aboutEn": "Landed status fed influence. Potenza is the link.",
+        "aboutDe": "Die Bonito erscheinen in der Potenzaer Stadt- und Regionalelite. Bürgerliches Vermögen und Ämter speisten Status in der Basilikata-Hauptstadt.",
+        "aboutEn": "The Bonito appear in Potenza’s civic and regional elite. Burgher wealth and offices fed status in the Basilicata capital.",
         "source": "https://en.wikipedia.org/wiki/Potenza",
         "sourceLabel": "https://en.wikipedia.org/wiki/Potenza"
       },
@@ -3418,7 +3418,7 @@
         "originDe": "Talarico erscheint unter den dokumentierten Catanzaro Familiennamen.",
         "originEn": "Talarico appears among documented Catanzaro family names.",
         "aboutDe": "Stadtbürgertum und Landbesitz überschnitten sich. Lokalquellen nennen den Namen. Catanzaro ist Bezug.",
-        "aboutEn": "City burghers and landholding overlapped. Local sources name them. Catanzaro is the link.",
+        "aboutEn": "City burghers and landholding overlapped. Local sources name them.",
         "source": "https://en.wikipedia.org/wiki/Catanzaro",
         "sourceLabel": "https://en.wikipedia.org/wiki/Catanzaro"
       },

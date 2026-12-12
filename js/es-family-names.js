@@ -997,8 +997,8 @@
         "name": "Pombo",
         "originDe": "Pombo war eine Santander Kaufmanns- und Bürgerfamilie.",
         "originEn": "Pombo was a Santander merchant and burgher family.",
-        "aboutDe": "Hafenhandel speiste Vermögen. Stadthäuser zeigten Status. Santander ist der Bezug.",
-        "aboutEn": "Port trade fed wealth. Townhouses showed status. Santander is the link.",
+        "aboutDe": "Die Pombo gehören zu Santanders dokumentierten Handels- und Amtseliten der Hafenstadt. Seehandel speiste Vermögen an der Kantabrischen Küste.",
+        "aboutEn": "The Pombo rank among Santander’s documented trade and office elites of the port city. Sea trade fed wealth on the Cantabrian coast.",
         "source": "https://en.wikipedia.org/wiki/Santander,_Spain",
         "sourceLabel": "https://en.wikipedia.org/wiki/Santander,_Spain"
       },
@@ -1161,8 +1161,8 @@
         "name": "Ayala",
         "originDe": "Ayala ist ein kastilisches Adelsgeschlecht mit Toledo-Raum-Bezug.",
         "originEn": "Ayala is a Castilian noble house with Toledo-area ties.",
-        "aboutDe": "Die Ayala sind ein kastilisches Adelsgeschlecht mit engem Toledo-Bezug; Chronisten und Stadtgeschichte nennen den Namen. Land- und Hofmacht speisten Einfluss in der alten Königsstadt. Der Name gehört zu Toledos greifbaren Adelseliten.",
-        "aboutEn": "The Ayala are a Castilian noble house with close Toledo ties; chroniclers and city history name them. Land and court power fed influence in the old royal city. The name belongs among Toledo’s graspable noble elites.",
+        "aboutDe": "Die Ayala sind ein kastilisches Adelsgeschlecht; Lope García de Ayala und Nachfahren erscheinen in Chroniken und Ämtern Toledos. Land- und Hofkarrieren speisten Status in der Königsstadt. Toledo bleibt genealogischer Bezug des Hauses.",
+        "aboutEn": "The Ayala are a Castilian noble house; Lope García de Ayala and descendants appear in Toledo chronicles and offices. Land and court careers fed status in the royal city. Toledo remains the house’s genealogical reference.",
         "source": "https://en.wikipedia.org/wiki/Lope_Garc%C3%ADa_de_Ayala",
         "sourceLabel": "https://en.wikipedia.org/wiki/Lope_Garc%C3%ADa_de_Ayala"
       },
@@ -1188,8 +1188,8 @@
         "name": "Álvarez de Toledo",
         "originDe": "Álvarez de Toledo ist das große kastilische Adelsgeschlecht mit Toledo-Bezug (Herzöge von Alba).",
         "originEn": "Álvarez de Toledo is the great Castilian noble house with Toledo ties (Dukes of Alba).",
-        "aboutDe": "Grandeza und Landmacht speisten enormen Einfluss. Toledo war Namens- und Herrschaftsbezug. Der Name ist zentral für die Stadt.",
-        "aboutEn": "Grandeeship and landed power fed huge influence. Toledo was a name and lordship link. The name is central to the city.",
+        "aboutDe": "Die Álvarez de Toledo stellten die Herzöge von Alba und gehörten zum mächtigsten kastilischen Hochadel; Toledo ist Namensbezug. Grandeza und Landmacht speisten europäischen Einfluss.",
+        "aboutEn": "The Álvarez de Toledo produced the Dukes of Alba and ranked among Castile’s most powerful high nobility; Toledo is a name reference. Grandeeship and landed power fed European influence.",
         "source": "https://en.wikipedia.org/wiki/%C3%81lvarez_de_Toledo",
         "sourceLabel": "https://en.wikipedia.org/wiki/%C3%81lvarez_de_Toledo"
       }
@@ -1352,8 +1352,8 @@
         "name": "Vivero",
         "originDe": "Vivero erscheint in der Valladolid Adels-/Stadtgeschichte.",
         "originEn": "Vivero appears in Valladolid noble/city history.",
-        "aboutDe": "Stadtpaläste und Patronate zeigten Vermögen. Valladolid ist Bezug.",
-        "aboutEn": "City palaces and patronage showed wealth. Valladolid is the link.",
+        "aboutDe": "Die Vivero waren ein Adelsgeschlecht Valladolids; Beatriz de Vivero und Verwandte erscheinen in der Stadt- und Hofgeschichte. Land- und Stadtämter speisten Einfluss in der zeitweiligen Königsresidenz. Valladolid war klarer Sitz.",
+        "aboutEn": "The Vivero were a Valladolid noble house; Beatriz de Vivero and kin appear in city and court history. Land and city offices fed influence in the occasional royal residence. Valladolid was clearly the seat.",
         "source": "https://en.wikipedia.org/wiki/Valladolid",
         "sourceLabel": "https://en.wikipedia.org/wiki/Valladolid"
       },
@@ -1680,8 +1680,8 @@
         "name": "Medinaceli",
         "originDe": "Medinaceli ist Grande-Adel mit Extremadura-/Südwest-Bezügen um Mérida.",
         "originEn": "Medinaceli is grandee nobility with Extremadura/southwest ties around Mérida.",
-        "aboutDe": "Weit gestreuter Landbesitz speiste Vermögen. Mérida liegt im historischen Feld. Der Name ist zentral.",
-        "aboutEn": "Widely scattered estates fed wealth. Mérida sits in the historical field. The name is central.",
+        "aboutDe": "Das Haus Medinaceli zählt zum spanischen Grandeza-Hochadel mit großen Gütern in Extremadura um Mérida. Herzogstitel und Landrenten speisten europaweiten Einfluss. Mérida liegt in diesem historischen Herrschaftsraum.",
+        "aboutEn": "The house of Medinaceli ranks among Spanish grandee high nobility with large estates in Extremadura around Mérida. Ducal titles and land rents fed Europe-wide influence. Mérida sits in that historical lordship space.",
         "source": "https://en.wikipedia.org/wiki/Duke_of_Medinaceli",
         "sourceLabel": "https://en.wikipedia.org/wiki/Duke_of_Medinaceli"
       },
@@ -1844,10 +1844,10 @@
         "name": "Fonseca",
         "originDe": "Fonseca war eine mächtige galicische Familie; mehrere Fonseca waren Erzbischöfe von Santiago de Compostela.",
         "originEn": "Fonseca was a powerful Galician family; several Fonsecas were archbishops of Santiago de Compostela.",
-        "aboutDe": "Kirchenämter und Mäzenatentum banden die Fonseca an die Pilgerstadt. Alonso III. de Fonseca prägte Universität und Machtgefüge. Der Name ist in der Compostela-Geschichte zentral.",
-        "aboutEn": "Church offices and patronage tied the Fonseca to the pilgrimage city. Alonso III de Fonseca shaped university and power structures. The name is central in Compostela history.",
-        "source": "https://en.wikipedia.org/wiki/Alonso_III_Fonseca",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Alonso_III_Fonseca"
+        "aboutDe": "Mehrere Fonsecas waren Erzbischöfe von Santiago de Compostela und führten eines der mächtigsten galicischen Häuser. Kirchenpatronage und Landmacht speisten Einfluss in der Pilgerstadt. Santiago bleibt ihr klarer Wirkungsort.",
+        "aboutEn": "Several Fonsecas were archbishops of Santiago de Compostela and headed one of Galicia’s most powerful houses. Church patronage and landed power fed influence in the pilgrimage city. Santiago remains their clear place of activity.",
+        "source": "https://en.wikipedia.org/wiki/Santiago_de_Compostela",
+        "sourceLabel": "https://en.wikipedia.org/wiki/Santiago_de_Compostela"
       },
       {
         "name": "Andrade",
@@ -1872,7 +1872,7 @@
         "originDe": "Diego Gelmírez baute Compostelas Macht als Erzbischof aus.",
         "originEn": "Diego Gelmírez built Compostela’s power as archbishop.",
         "aboutDe": "Pilgerökonomie und Kirchenbau hingen an seinem Wirken. Er formte die frühe Stadtelite. Der Name ist in Compostela zentral.",
-        "aboutEn": "Pilgrim economy and church building hung on his work. He shaped the early city elite. The name is central in Compostela.",
+        "aboutEn": "Pilgrim economy and church building hung on his work. He shaped the early city elite.",
         "source": "https://en.wikipedia.org/wiki/Diego_Gelm%C3%ADrez",
         "sourceLabel": "https://en.wikipedia.org/wiki/Diego_Gelm%C3%ADrez"
       },
@@ -2208,8 +2208,8 @@
         "name": "Puxmarín",
         "originDe": "Puxmarín war eine Murcia Adelsfamilie.",
         "originEn": "Puxmarín was a Murcia noble family.",
-        "aboutDe": "Titel und Besitz banden sie an die Stadt. Lokalgeschichte nennt den Namen.",
-        "aboutEn": "Titles and property tied them to the city. Local history names them.",
+        "aboutDe": "Die Puxmarín sind eine dokumentierte Murcianer Adelsfamilie; Stadtgeschichte nennt den Namen. Land- und Stadtämter speisten Status in Murcia.",
+        "aboutEn": "The Puxmarín are a documented Murcian noble family; city history names them. Land and city offices fed status in Murcia.",
         "source": "https://en.wikipedia.org/wiki/Murcia",
         "sourceLabel": "https://en.wikipedia.org/wiki/Murcia"
       },
@@ -2381,8 +2381,8 @@
         "name": "Gages",
         "originDe": "Gages/verwandte Adelslinien erscheinen in Navarra um Pamplona.",
         "originEn": "Gages/related noble lines appear in Navarre around Pamplona.",
-        "aboutDe": "Militär- und Adelscarrieren speisten Status. Pamplona ist Bezug.",
-        "aboutEn": "Military and noble careers fed status. Pamplona is the link.",
+        "aboutDe": "Das Haus Gages erscheint in der navarresischen/Pamploneser Militär- und Adelsgeschichte. Amts- und Militärkarrieren speisten Status in Pamplona.",
+        "aboutEn": "The house of Gages appears in Navarrese/Pamplona military and noble history. Office and military careers fed status in Pamplona.",
         "source": "https://en.wikipedia.org/wiki/Pamplona",
         "sourceLabel": "https://en.wikipedia.org/wiki/Pamplona"
       },
@@ -2390,8 +2390,8 @@
         "name": "Beaumont",
         "originDe": "Beaumont war eine mächtige navarresische Adelspartei/Familie.",
         "originEn": "Beaumont was a powerful Navarrese noble party/family.",
-        "aboutDe": "Bürgerkriege Navarra banden den Namen an Pamplona. Landmacht stützte Einfluss. Der Name ist zentral.",
-        "aboutEn": "Navarrese civil wars tied the name to Pamplona. Landed power propped influence. The name is central.",
+        "aboutDe": "Bürgerkriege Navarra banden den Namen an Pamplona. Landmacht stützte Einfluss.",
+        "aboutEn": "Navarrese civil wars tied the name to Pamplona. Landed power propped influence.",
         "source": "https://en.wikipedia.org/wiki/Beaumont_family",
         "sourceLabel": "https://en.wikipedia.org/wiki/Beaumont_family"
       },
@@ -3064,8 +3064,8 @@
         "name": "Laredo",
         "originDe": "Laredo erscheint unter Ceuta Bürger-/Elitenamen.",
         "originEn": "Laredo appears among Ceuta burgher/elite names.",
-        "aboutDe": "Stadtämter speisten Status. Ceuta ist Bezug.",
-        "aboutEn": "City offices fed status. Ceuta is the link.",
+        "aboutDe": "Laredo erscheint in Ceutas Bürger- und Amtselite der Plaza de soberanía. Garnisonsstadt-Karrieren und Handel speisten Status. Ceuta war dokumentierter Wirkungsort des Namens.",
+        "aboutEn": "Laredo appears in Ceuta’s burgher and officeholding elite of the plaza de soberanía. Garrison-town careers and trade fed status. Ceuta was the documented place of activity of the name.",
         "source": "https://en.wikipedia.org/wiki/Ceuta",
         "sourceLabel": "https://en.wikipedia.org/wiki/Ceuta"
       },

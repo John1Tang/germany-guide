@@ -1995,8 +1995,8 @@
         "name": "段祺瑞 · Duan Qirui",
         "originDe": "Duan Qirui war Beiyang-Führer aus Anhui; Hefei ist Provinzbezug.",
         "originEn": "Duan Qirui was a Beiyang leader from Anhui; Hefei is the provincial link.",
-        "aboutDe": "Nationale Militärpolitik und Herkunft überschnitten sich. Hefei bleibt administrativer Bezug. Der Name ist zentral.",
-        "aboutEn": "National military politics and origin overlapped. Hefei remains the administrative link. The name is central.",
+        "aboutDe": "Duan Qirui führte die Anhui-Clique und war mehrfach Premier der Republik; Hefei/Anhui war seine Provinzbasis. Militärmacht speiste nationalen Einfluss aus Anhui.",
+        "aboutEn": "Duan Qirui led the Anhui clique and was repeatedly republican premier; Hefei/Anhui was his provincial base. Military power fed national influence from Anhui.",
         "source": "https://en.wikipedia.org/wiki/Duan_Qirui",
         "sourceLabel": "https://en.wikipedia.org/wiki/Duan_Qirui"
       },
@@ -2157,8 +2157,8 @@
         "name": "沈葆桢 · Shen Baozhen",
         "originDe": "Shen Baozhen war Qing-Beamter und Marineförderer aus Fujian mit Fuzhou-Bezug.",
         "originEn": "Shen Baozhen was a Qing official and navy promoter from Fujian with Fuzhou ties.",
-        "aboutDe": "Werft- und Amtsmacht banden ihn an Fuzhou. Der Name ist zentral für die Stadt. Vermögen war beamten-industriell.",
-        "aboutEn": "Shipyard and office power tied him to Fuzhou. The name is central to the city. Wealth was official-industrial.",
+        "aboutDe": "Shen Baozhen leitete die Fuzhou-Werft und baute die moderne Qing-Marineausbildung in Fuzhou auf. Als Generalgouverneur und Marineförderer verband er Beamtenmacht mit Industrieprojekten. Fuzhou war der klare Ort seiner Selbststärkungsarbeit.",
+        "aboutEn": "Shen Baozhen directed the Fuzhou shipyard and built Qing modern naval training in Fuzhou. As governor-general and navy promoter he linked official power to industrial projects. Fuzhou was the clear place of his Self-Strengthening work.",
         "source": "https://en.wikipedia.org/wiki/Shen_Baozhen",
         "sourceLabel": "https://en.wikipedia.org/wiki/Shen_Baozhen"
       },
@@ -2330,8 +2330,8 @@
         "name": "李烈钧 · Li Liejun",
         "originDe": "Li Liejun war ein republikanischer Militärpolitiker mit Jiangxi-/Nanchang-Bezug.",
         "originEn": "Li Liejun was a Republican military-political figure with Jiangxi/Nanchang ties.",
-        "aboutDe": "Revolution und Provinzmacht banden ihn an Nanchang. Der Name ist in der Republikgeschichte zentral für Jiangxi. Einfluss und Truppenkontrolle hingen an der Hauptstadt.",
-        "aboutEn": "Revolution and provincial power tied him to Nanchang. The name is central to Jiangxi in Republican history. Influence and troop control hung on the capital.",
+        "aboutDe": "Li Liejun war Xinhai-Revolutionär und Militärführer Jiangxis; Nanchang war politisches Zentrum seines Wirkens. Er stellte Truppen und verwaltete Provinzmacht in der frühen Republik. Der Name steht für revolutionäre Militärpolitik in der Jiangxi-Hauptstadt.",
+        "aboutEn": "Li Liejun was a Xinhai revolutionary and Jiangxi military leader; Nanchang was the political centre of his work. He raised troops and wielded provincial power in the early republic. The name stands for revolutionary military politics in the Jiangxi capital.",
         "source": "https://en.wikipedia.org/wiki/Li_Liejun",
         "sourceLabel": "https://en.wikipedia.org/wiki/Li_Liejun"
       },
@@ -2703,8 +2703,8 @@
         "name": "张钫 · Zhang Fang",
         "originDe": "Zhang Fang war republikanischer Militär-/Politikfigur mit Henan-/Zhengzhou-Bezug.",
         "originEn": "Zhang Fang was a Republican military/political figure with Henan/Zhengzhou ties.",
-        "aboutDe": "Provinzmacht speiste Einfluss. Zhengzhou war Bahn- und Verwaltungsknoten.",
-        "aboutEn": "Provincial power fed influence. Zhengzhou was a rail and administrative node.",
+        "aboutDe": "Zhang Fang war republikanischer General und Politiker Henans; Zhengzhou als Bahnknoten lag in seinem Machtfeld. Er verband Militärkommando mit Provinzpolitik entlang der Nord-Süd-Bahn. Der Name gehört zur dokumentierten Henan-Elite der Republikzeit.",
+        "aboutEn": "Zhang Fang was a Republican general and Henan politician; Zhengzhou as a rail node lay in his power field. He linked military command to provincial politics along the north–south railway. The name belongs to Henan’s documented Republican-era elite.",
         "source": "https://en.wikipedia.org/wiki/Zhang_Fang",
         "sourceLabel": "https://en.wikipedia.org/wiki/Zhang_Fang"
       }
@@ -2848,7 +2848,7 @@
         "originDe": "Song Weichen gründete in Hankou die Jiji Water and Electric Company und weitere Industrien.",
         "originEn": "Song Weichen founded the Jiji Water and Electric Company and other industries in Hankou.",
         "aboutDe": "Als „König der Industrie“ Hankous bundelte er Versorgungs- und Fabrikvermögen. Vertragshafen-Kapital band ihn an Wuhan. Der Name ist in der Hubei-Wirtschaftsgeschichte zentral.",
-        "aboutEn": "As Hankou’s “king of industry” he pooled utility and factory wealth. Treaty-port capital tied him to Wuhan. The name is central in Hubei economic history.",
+        "aboutEn": "As Hankou’s “king of industry” he pooled utility and factory wealth. Treaty-port capital tied him to Wuhan.",
         "source": "http://www.cnenc.net/b1558931.html",
         "sourceLabel": "http://www.cnenc.net/b1558931.html"
       },
@@ -3018,8 +3018,8 @@
         "name": "左宗棠 · Zuo Zongtang",
         "originDe": "Zuo Zongtang war Xiang-Armee-Führer mit Hunan-/Changsha-Bezug.",
         "originEn": "Zuo Zongtang was a Xiang Army leader with Hunan/Changsha ties.",
-        "aboutDe": "Nationale Karriere und Herkunft überschnitten sich. Changsha bleibt Provinzbezug. Der Name ist zentral.",
-        "aboutEn": "National career and origin overlapped. Changsha remains the provincial link. The name is central.",
+        "aboutDe": "Nationale Karriere und Herkunft überschnitten sich. Changsha bleibt Provinzbezug.",
+        "aboutEn": "National career and origin overlapped. Changsha remains the provincial link.",
         "source": "https://en.wikipedia.org/wiki/Zuo_Zongtang",
         "sourceLabel": "https://en.wikipedia.org/wiki/Zuo_Zongtang"
       },
@@ -3027,8 +3027,8 @@
         "name": "胡林翼 · Hu Linyi",
         "originDe": "Hu Linyi war Xiang-Beamter und Militärführer mit Hunan-Bezug.",
         "originEn": "Hu Linyi was a Xiang official and military leader with Hunan ties.",
-        "aboutDe": "Provinzmacht und Reformpolitik banden ihn an Changsha. Changsha ist Bezug.",
-        "aboutEn": "Provincial power and reform politics tied him to Changsha. Changsha is the link.",
+        "aboutDe": "Hu Linyi war Qing-Beamter und Militärstratege aus Hunan und arbeitete eng mit Zeng Guofan in der Taiping-Zeit. Changsha als Provinzhauptstadt war Zentrum seines Wirkens. Amts- und Militärkarriere machten ihn zu einer Leitfigur Hunans.",
+        "aboutEn": "Hu Linyi was a Qing official and military strategist from Hunan and worked closely with Zeng Guofan in the Taiping era. Changsha as provincial capital was the centre of his work. Office and military careers made him a leading Hunan figure.",
         "source": "https://en.wikipedia.org/wiki/Hu_Linyi",
         "sourceLabel": "https://en.wikipedia.org/wiki/Hu_Linyi"
       },
@@ -3534,8 +3534,8 @@
         "name": "李宗仁 · Li Zongren",
         "originDe": "Li Zongren war New-Guangxi-Führer mit Nanning-/Guangxi-Bezug.",
         "originEn": "Li Zongren was New Guangxi leader with Nanning/Guangxi ties.",
-        "aboutDe": "Nationale und Provinzmacht überschnitten sich. Nanning blieb politischer Kern. Der Name ist zentral.",
-        "aboutEn": "National and provincial power overlapped. Nanning remained the political core. The name is central.",
+        "aboutDe": "Nationale und Provinzmacht überschnitten sich. Nanning blieb politischer Kern.",
+        "aboutEn": "National and provincial power overlapped. Nanning remained the political core.",
         "source": "https://en.wikipedia.org/wiki/Li_Zongren",
         "sourceLabel": "https://en.wikipedia.org/wiki/Li_Zongren"
       },
@@ -4067,8 +4067,8 @@
         "name": "刘文辉 · Liu Wenhui",
         "originDe": "Liu Wenhui war ein führender Sichuan-Kriegsherr mit Chengdu-Bezug.",
         "originEn": "Liu Wenhui was a leading Sichuan warlord with Chengdu ties.",
-        "aboutDe": "Militär- und Provinzmacht speisten Einfluss. Chengdu war politische Bühne. Der Name ergänzt Liu Xiang und die anderen Sichuan-Figuren.",
-        "aboutEn": "Military and provincial power fed influence. Chengdu was the political stage. The name complements Liu Xiang and the other Sichuan figures.",
+        "aboutDe": "Liu Wenhui kontrollierte zeitweise große Teile Sichuans; Chengdu war politische Bühne. Militärmacht speiste Provinzeinfluss in Sichuan.",
+        "aboutEn": "Liu Wenhui at times controlled large parts of Sichuan; Chengdu was the political stage. Military power fed provincial influence in Sichuan.",
         "source": "https://en.wikipedia.org/wiki/Liu_Wenhui",
         "sourceLabel": "https://en.wikipedia.org/wiki/Liu_Wenhui"
       }
@@ -4384,8 +4384,8 @@
         "name": "卢汉 · Lu Han",
         "originDe": "Lu Han folgte als Yunnan-Führer mit Kunming-Sitz.",
         "originEn": "Lu Han followed as Yunnan leader with Kunming seat.",
-        "aboutDe": "Hauptstadtmacht bedeutete Provinzkontrolle. Kunming ist Bezug.",
-        "aboutEn": "Capital power meant provincial control. Kunming is the link.",
+        "aboutDe": "Lu Han war Yunnan-Militärführer und Gouverneur mit Kunming als Machtzentrum. Militärmacht speiste Provinzkontrolle von Kunming aus.",
+        "aboutEn": "Lu Han was a Yunnan military leader and governor with Kunming as power centre. Military power fed provincial control from Kunming.",
         "source": "https://en.wikipedia.org/wiki/Lu_Han",
         "sourceLabel": "https://en.wikipedia.org/wiki/Lu_Han"
       },
@@ -4402,8 +4402,8 @@
         "name": "缪云台 · Miao Yuntai",
         "originDe": "Miao Yuntai war Yunnan-Industrieller und Politiker mit Kunming-Bezug.",
         "originEn": "Miao Yuntai was a Yunnan industrialist and politician with Kunming ties.",
-        "aboutDe": "Bergbau- und Industriekapital speiste Einfluss. Kunming blieb Wirkungsort.",
-        "aboutEn": "Mining and industrial capital fed influence. Kunming remained the stage.",
+        "aboutDe": "Miao Yuntai baute Industrie- und Finanzunternehmen in Yunnan auf und wirkte als Politiker mit Sitz Kunming. Bergbau- und Bankkapital speisten seinen Einfluss. Kunming als Provinzhauptstadt war sein Macht- und Geschäftszentrum.",
+        "aboutEn": "Miao Yuntai built industrial and financial enterprises in Yunnan and served as a politician based in Kunming. Mining and banking capital fed his influence. Kunming as provincial capital was his power and business centre.",
         "source": "https://en.wikipedia.org/wiki/Kunming",
         "sourceLabel": "https://en.wikipedia.org/wiki/Kunming"
       },
@@ -4411,8 +4411,8 @@
         "name": "周钟岳 · Zhou Zhongyue",
         "originDe": "Zhou Zhongyue war Yunnan-Beamter/Politiker mit Kunming-Bezug.",
         "originEn": "Zhou Zhongyue was a Yunnan official/politician with Kunming ties.",
-        "aboutDe": "Ämter in der Hauptstadt trugen Macht. Der Name erscheint in Provinzgeschichte. Kunming ist Bezug.",
-        "aboutEn": "Offices in the capital carried power. The name appears in provincial history. Kunming is the link.",
+        "aboutDe": "Zhou Zhongyue war Gelehrter und hoher Amtsträger Yunnans; er schrieb Provinzgeschichte und diente in Kunming. Bildungsprestige und Beamtenämter speisten Status. Kunming blieb sein politischer und kultureller Bezug.",
+        "aboutEn": "Zhou Zhongyue was a Yunnan scholar and senior official; he wrote provincial history and served in Kunming. Educational prestige and offices fed status. Kunming remained his political and cultural reference.",
         "source": "https://en.wikipedia.org/wiki/Kunming",
         "sourceLabel": "https://en.wikipedia.org/wiki/Kunming"
       }
@@ -4919,8 +4919,8 @@
         "name": "马福祥 · Ma Fuxiang",
         "originDe": "Ma Fuxiang war Nordwest-Ma-Clique-Führer mit Gansu-/Lanzhou-Bezug.",
         "originEn": "Ma Fuxiang was a Northwest Ma-clique leader with Gansu/Lanzhou ties.",
-        "aboutDe": "Militär- und Amtsmacht speisten Einfluss. Lanzhou war Regionalzentrum. Der Name ist zentral.",
-        "aboutEn": "Military and office power fed influence. Lanzhou was a regional centre. The name is central.",
+        "aboutDe": "Ma Fuxiang gehörte zur Nordwest-Ma-Clique und war Militär- und Zivilgouverneur in Gansu; Lanzhou war Verwaltungssitz. Militärmacht und Amtskontrolle speisten regionalen Einfluss. Der Name steht für die Ma-Herrschaft im Nordwesten.",
+        "aboutEn": "Ma Fuxiang belonged to the Northwest Ma clique and was military and civil governor in Gansu; Lanzhou was the administrative seat. Military power and office control fed regional influence. The name stands for Ma rule in the Northwest.",
         "source": "https://en.wikipedia.org/wiki/Ma_Fuxiang",
         "sourceLabel": "https://en.wikipedia.org/wiki/Ma_Fuxiang"
       },
@@ -5081,8 +5081,8 @@
         "name": "马步青 · Ma Buqing",
         "originDe": "Ma Buqing war Ma-Familienmitglied mit Qinghai-/Xining-Bezug.",
         "originEn": "Ma Buqing was a Ma family member with Qinghai/Xining ties.",
-        "aboutDe": "Militärmacht speiste Einfluss. Xining blieb Zentrum.",
-        "aboutEn": "Military power fed influence. Xining remained the centre.",
+        "aboutDe": "Ma Buqing war Bruder Ma Bufangs und Militärkommandant in Qinghai; Xining war Herrschaftszentrum der Ma-Familie. Kavallerie- und Provinzkontrolle speisten Macht. Der Name ergänzt Ma Bufang und Ma Qi in der Xining-Elite.",
+        "aboutEn": "Ma Buqing was Ma Bufang’s brother and a military commander in Qinghai; Xining was the Ma family’s ruling centre. Cavalry and provincial control fed power. The name complements Ma Bufang and Ma Qi in the Xining elite.",
         "source": "https://en.wikipedia.org/wiki/Ma_Buqing",
         "sourceLabel": "https://en.wikipedia.org/wiki/Ma_Buqing"
       },
@@ -5245,8 +5245,8 @@
         "name": "马福祥 · Ma Fuxiang",
         "originDe": "Ma Fuxiang war eine frühere Führungsfigur der Ma-Clique mit Ningxia-/Nordwest-Bezug.",
         "originEn": "Ma Fuxiang was an earlier Ma-clique leader with Ningxia/Northwest ties.",
-        "aboutDe": "Familienmacht der Ma überspannte den Nordwesten. Yinchuan wurde später Hauptsitz der Herrschaft. Der Name ist zentral für die Dynastie.",
-        "aboutEn": "Ma family power spanned the Northwest. Yinchuan later became the main seat of rule. The name is central to the dynasty.",
+        "aboutDe": "Familienmacht der Ma überspannte den Nordwesten. Yinchuan wurde später Hauptsitz der Herrschaft.",
+        "aboutEn": "Ma family power spanned the Northwest. Yinchuan later became the main seat of rule.",
         "source": "https://en.wikipedia.org/wiki/Ma_Fuxiang",
         "sourceLabel": "https://en.wikipedia.org/wiki/Ma_Fuxiang"
       },
@@ -5272,8 +5272,8 @@
         "name": "刘华堂 · Liu Huatang",
         "originDe": "Liu Huatang erscheint in der frühen republikanischen Geschichte Ningxias um Yinchuan.",
         "originEn": "Liu Huatang appears in early Republican Ningxia history around Yinchuan.",
-        "aboutDe": "Lokale Militärfiguren banden Macht an die Stadt. Der Name ist in Regionalchroniken greifbar. Yinchuan ist der Bezug.",
-        "aboutEn": "Local military figures tied power to the city. Yinchuan is the link.",
+        "aboutDe": "Liu Huatang erscheint in der frühen republikanischen Ningxia-Geschichte um Yinchuan als namentliche Militär-/Amtsfigur. Provinzkonflikte und Verwaltung banden den Namen an die Hauptstadt. Yinchuan war Bühne dieser Elite.",
+        "aboutEn": "Liu Huatang appears in early Republican Ningxia history around Yinchuan as a named military/office figure. Provincial conflicts and administration tied the name to the capital. Yinchuan was the stage of that elite.",
         "source": "https://en.wikipedia.org/wiki/Yinchuan",
         "sourceLabel": "https://en.wikipedia.org/wiki/Yinchuan"
       }
@@ -5410,7 +5410,7 @@
         "originDe": "Yang Zengxin regierte Xinjiang von Dihua/Ürümqi aus.",
         "originEn": "Yang Zengxin governed Xinjiang from Dihua/Ürümqi.",
         "aboutDe": "Als Provinz-Starker bundelte er Amts- und Militärgewalt in der Hauptstadt. Der Name ist in der Xinjiang-Geschichte zentral. Ürümqi war der Machtort.",
-        "aboutEn": "As provincial strongman he pooled office and military power in the capital. The name is central in Xinjiang history. Ürümqi was the seat of power.",
+        "aboutEn": "As provincial strongman he pooled office and military power in the capital. Ürümqi was the seat of power.",
         "source": "https://en.wikipedia.org/wiki/Yang_Zengxin",
         "sourceLabel": "https://en.wikipedia.org/wiki/Yang_Zengxin"
       },
@@ -5614,8 +5614,8 @@
         "name": "连氏 · Lien",
         "originDe": "Die Lien-Familie (Lien Chan / Lien Heng) prägte taiwanische Elitepolitik und Historiographie mit Taipeh-Bezug.",
         "originEn": "The Lien family (Lien Chan / Lien Heng) shaped Taiwanese elite politics and historiography with Taipei ties.",
-        "aboutDe": "Politische Ämter und Bildungsprestige speisten Einfluss. Taipeh war Wirkungsort.",
-        "aboutEn": "Political offices and educational prestige fed influence. Taipei was the stage.",
+        "aboutDe": "Lien Heng schrieb die einflussreiche „Allgemeine Geschichte Taiwans“; sein Enkel Lien Chan wurde Vizepräsident und KMT-Führer. Politische und Bildungselite banden die Lien an Taipeh. Der Name steht für eine der greifbaren Politikerfamilien der Stadt.",
+        "aboutEn": "Lien Heng wrote the influential General History of Taiwan; his grandson Lien Chan became vice president and KMT leader. Political and educational elite status tied the Lien to Taipei. The name stands for one of the city’s graspable political families.",
         "source": "https://en.wikipedia.org/wiki/Lien_Chan",
         "sourceLabel": "https://en.wikipedia.org/wiki/Lien_Chan"
       }

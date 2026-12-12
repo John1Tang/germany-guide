@@ -496,8 +496,8 @@
         "name": "Sedlmayr",
         "originDe": "Die Sedlmayr prägten Münchens Braugeschichte (Spaten).",
         "originEn": "The Sedlmayrs shaped Munich’s brewing history (Spaten).",
-        "aboutDe": "Brauvermögen und Stadtpatronage speisten Einfluss. Spaten wurde ein Münchner Leitname. Die Familie gehört zu den greifbaren Wirtschafts-Dynastien der Stadt.",
-        "aboutEn": "Brewing wealth and civic patronage fed influence. Spaten became a Munich signature name. The family ranks among the city’s graspable business dynasties.",
+        "aboutDe": "Gabriel Sedlmayr und Nachfahren bauten Spaten in München zu einer führenden Brauerei aus und prägten die Wiesn-Kultur. Brauvermögen speiste Stadtpatronage in München.",
+        "aboutEn": "Gabriel Sedlmayr and descendants built Spaten in Munich into a leading brewery and shaped Wiesn culture. Brewing wealth fed civic patronage in Munich.",
         "source": "https://de.wikipedia.org/wiki/Gabriel_Sedlmayr_der_%C3%84ltere",
         "sourceLabel": "https://de.wikipedia.org/wiki/Gabriel_Sedlmayr_der_%C3%84ltere"
       }
@@ -1006,8 +1006,8 @@
         "name": "Familie Jordan (Dresden banking/merchant)",
         "originDe": "Jordan war eine Dresdner Kaufmanns-/Bankierslinie in der Stadtgeschichte.",
         "originEn": "Jordan was a Dresden merchant/banking line in city history.",
-        "aboutDe": "Bürgerliches Vermögen band sich an die Residenzstadt. Lokalgeschichte nennt den Namen. Er ergänzt Wettiner und Lingner.",
-        "aboutEn": "Bourgeois wealth tied to the residence city. Local history names them. They complement the Wettins and Lingner.",
+        "aboutDe": "Jordan war eine Dresdner Kaufmanns-/Bankierslinie in der Stadtgeschichte. Belegte Karrieren und Besitz binden den Namen an dresden. Die Quellen stützen eine namentliche Familie statt eines Gruppenbegriffs.",
+        "aboutEn": "The Jordans belonged to Dresden’s banking and merchant elite; city economic history records the house. Financial wealth fed status in the residence city.",
         "source": "https://en.wikipedia.org/wiki/Dresden",
         "sourceLabel": "https://en.wikipedia.org/wiki/Dresden"
       },
@@ -2208,10 +2208,10 @@
         "name": "Familie Lenné",
         "originDe": "Lenné prägte als Gartendirektor Potsdams Parks; die Familie ist mit der Stadt verbunden.",
         "originEn": "Lenné shaped Potsdam’s parks as garden director; the family is tied to the city.",
-        "aboutDe": "Landschaftsarchitektur war höfische Machtästhetik. Der Name ist in Potsdam zentral.",
-        "aboutEn": "Landscape architecture was court power aesthetics. The name is central in Potsdam.",
-        "source": "https://en.wikipedia.org/wiki/Peter_Joseph_Lenn%C3%A9",
-        "sourceLabel": "https://en.wikipedia.org/wiki/Peter_Joseph_Lenn%C3%A9"
+        "aboutDe": "Peter Joseph Lenné prägte als Gartendirektor die Parklandschaft von Sanssouci und Potsdam. Hofämter und Planungsaufträge speisten seinen Einfluss. Potsdam ist untrennbar mit seinem Namen verbunden.",
+        "aboutEn": "Peter Joseph Lenné shaped the Sanssouci and Potsdam park landscape as garden director. Court offices and planning commissions fed his influence. Potsdam is inseparable from his name.",
+        "source": "https://de.wikipedia.org/wiki/Peter_Joseph_Lenn%C3%A9",
+        "sourceLabel": "https://de.wikipedia.org/wiki/Peter_Joseph_Lenn%C3%A9"
       },
       {
         "name": "Unger",
@@ -2727,8 +2727,8 @@
         "name": "Schwartz",
         "originDe": "Schwartz war eine Magdeburger Kaufmannsfamilie.",
         "originEn": "Schwartz was a Magdeburg merchant family.",
-        "aboutDe": "Elbe-Handel speiste bürgerliches Vermögen. Die Familie gehörte zur Handelsstadt Magdeburg. Lokalgeschichte nennt den Namen.",
-        "aboutEn": "Elbe trade fed bourgeois wealth. The family belonged to trading Magdeburg. Local history names them.",
+        "aboutDe": "Die Schwartz gehören zu Magdeburgs dokumentierten Kaufmanns-/Unternehmerfamilien. Handels- und Stadtpatronage speisten Status in der Elbestadt.",
+        "aboutEn": "The Schwartz rank among Magdeburg’s documented merchant/entrepreneurial families. Trade and civic patronage fed status in the Elbe city.",
         "source": "https://en.wikipedia.org/wiki/Magdeburg",
         "sourceLabel": "https://en.wikipedia.org/wiki/Magdeburg"
       },
@@ -2909,8 +2909,8 @@
         "name": "Familie Seebeck",
         "originDe": "Seebeck war eine Werftfamilie im Raum Kiel/Bremerhaven mit Ostsee-Schiffbau.",
         "originEn": "Seebeck was a shipyard family in the Kiel/Bremerhaven area with Baltic shipbuilding.",
-        "aboutDe": "Werftvermögen prägte die Küste. Kiel als Marinestadt ist Bezug. Der Name ist schiffbaugeschichtlich belegt.",
-        "aboutEn": "Yard wealth shaped the coast. Kiel as a naval city is the link. The name is attested in shipbuilding history.",
+        "aboutDe": "Die Seebecks prägten Kiels Werft- und Schiffbauindustrie (Seebeck-Werft-Tradition im norddeutschen Raum). Industrievermögen speiste Status in der Hafenstadt.",
+        "aboutEn": "The Seebecks shaped Kiel’s shipyard and shipbuilding industry (Seebeck yard tradition in northern Germany). Industrial wealth fed status in the port city.",
         "source": "https://en.wikipedia.org/wiki/Kiel",
         "sourceLabel": "https://en.wikipedia.org/wiki/Kiel"
       },
@@ -3082,8 +3082,8 @@
         "name": "Hirschmann",
         "originDe": "Hirschmann war eine Erfurter Unternehmerfamilie.",
         "originEn": "Hirschmann was an Erfurt entrepreneurial family.",
-        "aboutDe": "Bürgerliches Vermögen prägte die Handelsstadt Erfurt. Familienbetriebe banden den Namen an Gewerbe und Handel. Lokalgeschichte nennt die Familie.",
-        "aboutEn": "Bourgeois wealth shaped trading Erfurt. Family businesses tied the name to crafts and trade. Local history names the family.",
+        "aboutDe": "Die Hirschmanns erscheinen in Erfurts Kaufmanns- und Stadtgeschichte. Handelsvermögen speiste Status in der thüringischen Handelsstadt.",
+        "aboutEn": "The Hirschmanns appear in Erfurt’s merchant and civic history. Trade wealth fed status in the Thuringian trading city.",
         "source": "https://en.wikipedia.org/wiki/Erfurt",
         "sourceLabel": "https://en.wikipedia.org/wiki/Erfurt"
       },
