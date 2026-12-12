@@ -4423,7 +4423,7 @@
         "de": "die Dynastie",
         "en": "dynasty"
       }
-    ],,
+    ],
   },
   "omsk": {
     "leadDe": "Für Omsk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
