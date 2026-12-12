@@ -3571,6 +3571,15 @@
         "aboutEn": "Vladislav Tovarishchayovich Khovalyg, born in 1967 in the village of Teeli in Tuva, studied law at Krasnoyarsk State University and in 1994–2004 headed the territorial office of the Federal Service for Financial Recovery and Bankruptcy in Tuva; in 2007–2008 he was the republic’s minister of land and property relations. On 17 July 2008 the Kyzyl city khural elected him mayor of Kyzyl, and on 12 November 2013 19 of 23 deputies confirmed him for a second term. He remained mayor of Kyzyl until November 2018, about ten years, then became general director of Tyvaenergosbyt; later he became head of the Republic of Tuva.",
         "source": "https://pprt.rtyva.ru/?p=1855",
         "sourceLabel": "Полномочное представительство Республики Тыва в Москве — Ховалыг Владислав Товарищтайович; Newslab, 13.11.2013 (https://newslab.ru/news/552616)"
+      },
+      {
+        "name": "Тинмеи · Tinmei",
+        "originDe": "Dosur-ool Laisapowitsch Tinmei (1939–2014); Vorsitzender des Kysyler Gorispolkoms März 1985–Juni 1990; Ehrenbürger von Kysyl (2003).",
+        "originEn": "Dozur-ool Laizapovich Tinmei (1939–2014); chairman of the Kyzyl city executive committee March 1985–June 1990; honorary citizen of Kyzyl (2003).",
+        "aboutDe": "Dosur-ool Laisapowitsch Tinmei, geboren 1939 im Pii-Chem-Koschuun, Absolvent des Plechanow-Instituts in Moskau und Kandidat der Wirtschaftswissenschaften, leitete von März 1985 bis Juni 1990 den Kysyler Gorispolkom. In diesen Jahren wurden 14 Straßen kapital saniert, drei neue öffentliche Parks (Skvere) angelegt, 18.300 Bäume gepflanzt und drei Hektar Rasen angelegt; 1988 erhielt Kysyl unter 50 mittelgroßen Städten Russlands die Bewertung „Gut“. Er schrieb unter anderem die Bücher „Kysyl: Errungenschaften und Verluste“ und „Mein Kysyl“; am 17. September 2003 wurde er Ehrenbürger von Kysyl.",
+        "aboutEn": "Dozur-ool Laizapovich Tinmei, born in 1939 in Piy-Khem kozhuun, a graduate of the Plekhanov Institute in Moscow and a candidate of economic sciences, headed the Kyzyl city executive committee from March 1985 to June 1990. In those years 14 streets were capital-repaired, three new public squares were laid out, 18,300 trees were planted and three hectares of lawn were laid; in 1988 Kyzyl received a “Good” rating among 50 medium-sized Russian cities. He wrote, among other books, “Kyzyl: Achievements and Losses” and “My Kyzyl”; on 17 September 2003 he was named an honorary citizen of Kyzyl.",
+        "source": "https://www.kntuva.ru/peoples/417",
+        "sourceLabel": "КН Тувы — Тинмей Дозур-оол Лайзапович; Нацархив РТ (https://gosarhivrt.ru/?p=14956); Tuva.Asia (https://www.tuva.asia/news/tuva/410-tinmey.html)"
       }
     ],
     "vocab": [
@@ -3591,8 +3600,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "chita": {
     "leadDe": "Für Chita gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -7172,6 +7181,15 @@
         "aboutEn": "Vladimir Deomidovich Arteev taught at the Salekhard teacher-training college from 1961 and later headed it for nine years, and on 3 December 1991 he became the first head of the Salekhard city administration. On his initiative a council of old residents was created, rules for protecting the historic part of Salekhard were drawn up and the boundaries of the old town were defined; he died on 26 June 1993, and the former Rabochaya Street in Salekhard was named after him and received a bronze bust in 1997. His younger brother Valery Deomidovich Arteev, previously first secretary of the Salekhard city committee of the Communist Party, headed the city from 16 September 1993 to 10 August 1994; under him the Ice Palace was built in the okrug capital.",
         "source": "https://sever-press.ru/narrative/obschestvo/jubilejnaja-istorija-vse-rukovoditeli-saleharda-s-1938-goda/",
         "sourceLabel": "Север-Пресс — Юбилейная история: все руководители Салехарда с 1938 года (2025)"
+      },
+      {
+        "name": "Сандаловы · Sandalov",
+        "originDe": "Nikolai Iwanowitsch Sandalow (1918–?); Vorsitzender des Salecharder Gorispolkoms 1955–1958 und 1961–1968, insgesamt etwa zwölf Jahre; 2004 wurde die Straße „Bolnitschny gorodok“ nach ihm benannt.",
+        "originEn": "Nikolai Ivanovich Sandalov (b. 1918); chairman of the Salekhard city executive committee 1955–1958 and 1961–1968, about twelve years in all; in 2004 Bolnichny gorodok Street was renamed after him.",
+        "aboutDe": "Nikolai Iwanowitsch Sandalow, geboren 1918 in Tscherdyn im Gouvernement Perm, arbeitete nach dem Militärdienst und einer schweren Verwundung in Partei- und Sowjetorganen Jamals und Salechards. Als Vorsitzender des Gorispolkoms ließ er die erste Bohlenstraße an der Republik-Straße bauen – im Volksmund „Sandalow-Prospekt“ – und danach Fahrbahnen und Holzgehwege an den Straßen Lenin, Swerdlow, Karl Marx und Gawrjuschin. Am 7. November 1957 wurde unter seiner Leitung die erste Eisbahn Salechards eröffnet; später folgten eine Sportschule, eine Musikschule und eine Autobase mit zwei Buslinien, und Schulen, Kindergärten und Wohnbauten wurden auf Wasserheizung umgestellt. 2004 benannte die Stadtduma die Straße Bolnitschny gorodok in Sandalow-Straße um.",
+        "aboutEn": "Nikolai Ivanovich Sandalov, born in 1918 in Cherdyn in Perm Governorate, worked after military service and a severe wound in Yamal and Salekhard party and soviet bodies. As chairman of the city executive committee he had the first plank road built on Respubliki Street — popularly “Sandalov Avenue” — and then roadways and wooden sidewalks on Lenin, Sverdlov, Karl Marx and Gavryushin Streets. On 7 November 1957 the city’s first ice rink opened under his lead; a sports school, a music school and a motor depot with two bus routes followed, and schools, kindergartens and housing were switched to water heating. In 2004 the city duma renamed Bolnichny gorodok Street Sandalov Street.",
+        "source": "https://ks-yanao.ru/narrative/obschestvo/dorogi-pervyj-katok-muzykalnaja-shkola-chem-zapomnilsja-nikolaj-sandalov-za-gody-raboty-gradonachalnikom-saleharda",
+        "sourceLabel": "Красный Север — Дороги, первый каток, музыкальная школа… Николай Сандалов (04.07.2023)"
       }
     ],
     "vocab": [
@@ -7192,8 +7210,6 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenetiketten aufzufüllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "naryan-mar": {
     "leadDe": "Für Naryan Mar gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -7320,6 +7336,15 @@
         "aboutEn": "Tatyana Vasilyevna Fyodorova, a civil engineer, worked from 1983 in Amderma in Nenets Autonomous Okrug, where she chaired the settlement council and then headed the settlement administration for 15 years. From 2006 she was deputy head of the Naryan-Mar urban okrug administration for property relations and security; in the 2008 election she came third with 18.26 percent. On 4 March 2012 she was elected head of the Naryan-Mar urban okrug with 39.61 percent and took office on 15 March 2012 as the first woman in the post, which she held until 14 March 2017; during this time she also represented Naryan-Mar at international municipal summits.",
         "source": "https://ru.wikipedia.org/wiki/%D0%A4%D1%91%D0%B4%D0%BE%D1%80%D0%BE%D0%B2%D0%B0,_%D0%A2%D0%B0%D1%82%D1%8C%D1%8F%D0%BD%D0%B0_%D0%92%D0%B0%D1%81%D0%B8%D0%BB%D1%8C%D0%B5%D0%B2%D0%BD%D0%B0",
         "sourceLabel": "Wikipedia — Фёдорова, Татьяна Васильевна"
+      },
+      {
+        "name": "Савальские · Savalsky",
+        "originDe": "Alexander Sergejewitsch Sawalski (geb. 1942); Generaldirektor von „Narjan-Marstroi“ ab 1981; Verdienter Bauarbeiter der RF; Ehrenbürger von Narjan-Mar (1995).",
+        "originEn": "Alexander Sergeevich Savalsky (b. 1942); general director of Naryan-Marstroy from 1981; Honoured Builder of the Russian Federation; honorary citizen of Naryan-Mar (1995).",
+        "aboutDe": "Alexander Sergejewitsch Sawalski, geboren in Ordschonikidse (Nordossetien), Absolvent des Gorkier Ingenieurbauinstituts, arbeitete rund 35 Jahre im Nenezischen Autonomen Kreis und war ab 1981 Generaldirektor von „Narjan-Marstroi“, nachdem er vier Jahre Hauptingenieur gewesen war. Damals war Narjan-Mar zu etwa 90 Prozent aus Holz gebaut; Sawalski organisierte den Übergang zum Platten- und Ziegelwohnungsbau, und „Narjan-Marstroi“ errichtete etwa zwei Drittel der heute bestehenden Wohn-, Produktions- und Sozialbauten der Stadt. 1995 wurde ihm für den Wohnungsbau und kulturelle und wirtschaftliche Objekte der Titel Ehrenbürger von Narjan-Mar verliehen.",
+        "aboutEn": "Alexander Sergeevich Savalsky, born in Ordzhonikidze (North Ossetia), a graduate of the Gorky Civil Engineering Institute, worked about 35 years in the Nenets Autonomous Okrug and from 1981 was general director of Naryan-Marstroy after four years as chief engineer. At that time Naryan-Mar was about 90 percent wooden; Savalsky organised the shift to panel and brick housing, and Naryan-Marstroy built about two-thirds of the city’s existing residential, production and social buildings. In 1995 he was named an honorary citizen of Naryan-Mar for housing construction and cultural and economic facilities.",
+        "source": "https://adm-nmar.ru/news/detail/15829/",
+        "sourceLabel": "Администрация Нарьян-Мара — Почетный гражданин… Александр Савальский (11.01.2025)"
       }
     ],
     "vocab": [
@@ -7340,8 +7365,8 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 2 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 2 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
+    "powerfulNoteDe": "Nur 3 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
+    "powerfulNoteEn": "Only 3 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "yakutsk": {
     "leadDe": "Für Yakutsk gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
@@ -10047,6 +10072,15 @@
         "aboutEn": "Dmitry Viktorovich Anisimov, born in 1983 in Kemerovo, a 2005 graduate of Kuzbass State Technical University in industrial and civil construction, from 2011 directed the city capital-construction office (GorUKS), from 2016 was a deputy city head and from May 2018 first deputy head. On 10 November 2022 the city-council deputies unanimously elected him head of Kemerovo; he took office on 15 November. In his 2024 report he cited among other results the opening of the north-western bypass that sharply cut truck traffic on the city bridges, the purchase of 62 new “Admiral” trolleybuses, construction of the school on Antipova Street and the reclamation of the landfill in the Kirovsky district with 11,000 newly planted trees.",
         "source": "https://ru.wikipedia.org/wiki/%D0%90%D0%BD%D0%B8%D1%81%D0%B8%D0%BC%D0%BE%D0%B2,_%D0%94%D0%BC%D0%B8%D1%82%D1%80%D0%B8%D0%B9_%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%BE%D0%B2%D0%B8%D1%87",
         "sourceLabel": "Wikipedia — Анисимов, Дмитрий Викторович; НГС42, 27.12.2024 (https://ngs42.ru/text/gorod/2024/12/27/74931407/)"
+      },
+      {
+        "name": "Вдовины · Vdovin",
+        "originDe": "Nikolai Michailowitsch Wdowin (1918–1999); Hauptingenieur und 1963–1966 Direktor des Nowokemerowoer Chemiekombinats (später PO „Asot“); Held der sozialistischen Arbeit; Ehrenbürger von Kemerowo (1988).",
+        "originEn": "Nikolai Mikhailovich Vdovin (1918–1999); chief engineer and in 1963–1966 director of the Novokemerovo chemical works (later the Azot association); Hero of Socialist Labour; honorary citizen of Kemerovo (1988).",
+        "aboutDe": "Nikolai Michailowitsch Wdowin, geboren 1918 im Dorf Usmanka (heute Oblast Kemerowo), Absolvent des Kemerowoer Kokschemotechnikums und später des Allunions-Fernpolytechnikums, wurde ab 1960 Produktionsleiter für Ammoniak und Methanol und dann Hauptingenieur des Nowokemerowoer Chemiekombinats in Kemerowo; 1963–1966 war er dessen Direktor und kehrte danach bis 1981 als Hauptingenieur zurück, als das Werk 1975 zur PO „Asot“ wurde. Er hielt 24 Erfindungen und erhielt 1976 den Titel Held der sozialistischen Arbeit; am 29. April 1988 wurde er Ehrenbürger von Kemerowo, und an seinem Wohnhaus erinnert eine Gedenktafel.",
+        "aboutEn": "Nikolai Mikhailovich Vdovin, born in 1918 in the village of Usmanka (today Kemerovo Oblast), a graduate of the Kemerovo coke-chemical technical school and later of the All-Union Correspondence Polytechnic Institute, from 1960 headed ammonia and methanol production and then was chief engineer of the Novokemerovo chemical works in Kemerovo; in 1963–1966 he was its director and then returned as chief engineer until 1981, the works becoming the Azot association in 1975. He held 24 inventions and in 1976 was named a Hero of Socialist Labour; on 29 April 1988 he was made an honorary citizen of Kemerovo, and a memorial plaque marks his former home.",
+        "source": "https://warheroes.ru/hero/hero.asp?Hero_id=34502",
+        "sourceLabel": "Герои страны — Вдовин Николай Михайлович"
       }
     ],
         "vocab": [
@@ -10067,8 +10101,6 @@
         "en": "dynasty"
       }
     ],
-    "powerfulNoteDe": "Nur 4 besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbezeichnungen aufzufüllen.",
-    "powerfulNoteEn": "Only 4 especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels."
   },
   "oryol": {
     "leadDe": "Für Oryol gibt es keinen einheitlichen Rosstat-Stadt-Top-10. Gezeigt wird die landesweit häufig zitierte Reihenfolge; einflussreiche Häuser erscheinen nur bei belegtem Stadt-/Regionsbezug.",
