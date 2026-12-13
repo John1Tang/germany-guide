@@ -470,6 +470,24 @@
         "aboutEn": "On 26 December 1926 the ten members of the Shimen self-government assembly elected Zhou Weixin mayor of the municipal office; on 29 April 1927 the ceremony founding the municipal office and marking his inauguration was held at the Tongle theatre in Shimen. As the first mayor of the Shimen municipal office he served from 29 April 1927 to 1928, until the National Government abolished the municipal self-government offices nationwide. The municipal office at first conducted its business with the seal of the Shimen chamber of commerce and only received approval to use its own seal on 17 April 1928.",
         "source": "http://www.yingangqu.cn/1090/32348.html",
         "sourceLabel": "河北引岗渠 — 石家庄首次建市的来龙去脉; zh.wikipedia.org — 石家庄市市长列表"
+      },
+      {
+        "name": "申希礼 · Shen Xili",
+        "originDe": "Shen Xili (1915–1985) war Kaufmann in Shijiazhuang und wurde 1955 stellvertretender Bürgermeister der Stadt.",
+        "originEn": "Shen Xili (1915–1985) was a merchant in Shijiazhuang and became deputy mayor of the city in 1955.",
+        "aboutDe": "Shen Xili wurde 1915 im Dorf Ximayan im Kreis Pingding in Shanxi geboren und trieb schon mit 15 Jahren in Huolu und Shijiazhuang Handel. 1946 eröffnete er zusammen mit Cao Mengyun in Shijiazhuang den Gemischtwarenladen Xinji und war dessen Geschäftsführer; nach der Befreiung Shijiazhuangs 1947 gründete er die elektrischen Mühlen Yihe und Heda, die er selbst leitete, und war zugleich Aufsichtsrat der Färberei und Druckerei Yihe Xin sowie an der Ziegelei Hesheng Gong beteiligt. 1952 wurde er zum Vorsitzenden des städtischen Industrie- und Handelsverbands gewählt, und 1955 wurde er stellvertretender Bürgermeister von Shijiazhuang.",
+        "aboutEn": "Shen Xili was born in 1915 in Ximayan village in Pingding county, Shanxi, and was already trading in Huolu and Shijiazhuang at the age of 15. In 1946 he opened the Xinji grocery store in Shijiazhuang together with Cao Mengyun and served as its manager; after Shijiazhuang was liberated in 1947 he founded the Yihe and Heda electric mills, which he ran himself, and at the same time he was supervisor of the Yihe Xin dyeing and printing works and involved in the Hesheng Gong brickworks. In 1952 he was elected chairman of the city federation of industry and commerce, and in 1955 he was elected deputy mayor of Shijiazhuang.",
+        "source": "https://m1.rw.ttdm.cn/history/7/shenxili.html",
+        "sourceLabel": "平定县当代人物专题 — 申希礼; zh.wikipedia.org — 申希礼"
+      },
+      {
+        "name": "尹文堂 · Yin Wentang",
+        "originDe": "Yin Wentang war von 1946 bis 1947 Bürgermeister der von der Nationalregierung eingesetzten Stadtregierung von Shimen.",
+        "originEn": "Yin Wentang was mayor of the Shimen city government under the National Government from 1946 to 1947.",
+        "aboutDe": "1946 beschloss die Provinzregierung von Hebei, die Stadt Shimen einzurichten, und bestimmte Yin Wentang, den leitenden Sekretär des Geheimkabinetts der 11. Kriegszone und Vertrauten von Sun Lianzhong, zum Bürgermeister. Am 19. April 1946 traf er in Shijiazhuang ein, übernahm die Verwaltungsstelle der Stadt Shimen und begann am 1. Mai 1946 mit dem Aufbau der Stadtregierung; als Bürgermeister amtierte er bis zur Einnahme der Stadt am 12. November 1947. Als das Innenministerium der Nationalregierung vorschlug, den Stadtnamen zu ändern, etwa in „Shizhuang“, beschloss die Stadtregierung unter Yin Wentang nach eingehender Beratung, die Bezeichnung Shimen beizubehalten.",
+        "aboutEn": "In 1946 the Hebei provincial government decided to establish the city of Shimen and chose Yin Wentang, chief secretary of the confidential office of the 11th War Zone and a confidant of Sun Lianzhong, as mayor. He arrived in Shijiazhuang on 19 April 1946, took over the Shimen municipal administration office and began setting up the city government on 1 May 1946; he served as mayor until the city was taken on 12 November 1947. When the National Government’s Ministry of the Interior suggested changing the city’s name, for example to “Shizhuang”, the city government under Yin Wentang decided after careful consideration to keep the name Shimen.",
+        "source": "http://www.yingangqu.cn/1090/32358.html",
+        "sourceLabel": "河北引岗渠 — 抗战胜利后南京国民政府曾要求更改市名; zh.wikipedia.org — 石家庄市市长列表"
       }
     ],
     "vocab": [
