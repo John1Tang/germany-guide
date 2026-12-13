@@ -2385,6 +2385,15 @@
         "aboutEn": "Nazario Carriquiri Ibarnegaray (1805–1884) was born in Pamplona; his father Pedro dealt in bills of exchange, and in 1830 father and son formed a trading company that later also acted as a military supplier. In 1834 he began his political career on Pamplona city council, and in 1836 he became a supplier to the Isabeline army. His financial dealings included the construction of the Palacio de los Baleztena in Pamplona, and between 1843 and 1879 he was elected deputy for Navarre eleven times.",
         "source": "https://es.wikipedia.org/wiki/Nazario_Carriquiri",
         "sourceLabel": "es.wikipedia.org/wiki/Nazario_Carriquiri"
+      },
+      {
+        "name": "Pinaquy",
+        "originDe": "Salvador Pinaquy Ducasse gründete 1850 eine Gießerei in Pamplona und stellte 1874 die Wasserversorgung der Stadt wieder her.",
+        "originEn": "Salvador Pinaquy Ducasse founded a foundry in Pamplona in 1850 and restored the city’s water supply in 1874.",
+        "aboutDe": "Salvador Pinaquy Ducasse (1817–1890), geboren in Bayonne und von Beruf Maschinist, kam 1848 nach Pamplona und gründete am 11. März 1850 mit seinem Landsmann José Sarvy die Gesellschaft „Salvador Pinaquy y Compañía“, die die Mühle von Caparroso am Arga in eine Gießerei und Maschinenwerkstatt für Landmaschinen umwandelte; dort nahm er auch seinen Wohnsitz. Als die Stadt während der Belagerung durch die Karlisten 1874 ohne Wasser war, fand er eine Quelle beim Molino de Caparroso und richtete ein Pumpsystem ein, das die Wasserversorgung am 6. November 1874 wiederherstellte; dafür erhielt er eine Medaille mit der Inschrift „Dio de beber al sediento“. Er erwarb Grundstücke in der Calle Mayor 40 und verlegte die Gießerei 1885 dorthin; am 17. Dezember 1890 starb er im Alter von 73 Jahren in seinem Haus in der Calle Mayor, und sein Schwager Martín Sancena führte den Betrieb weiter.",
+        "aboutEn": "Salvador Pinaquy Ducasse (1817–1890), born in Bayonne and a mechanic by profession, came to Pamplona in 1848 and on 11 March 1850 founded the company “Salvador Pinaquy y Compañía” with his fellow countryman José Sarvy, turning the Caparroso mill on the Arga into a foundry and machine workshop for agricultural machinery; he also took up residence there. When the city was left without water during the Carlist siege of 1874, he found a spring by the Caparroso mill and set up a pumping system that restored the water supply on 6 November 1874, for which he received a medal inscribed “Dio de beber al sediento”. He bought plots at Calle Mayor 40 and moved the foundry there in 1885; on 17 December 1890 he died aged 73 in his house on Calle Mayor, and his brother-in-law Martín Sancena carried on the business.",
+        "source": "https://www.pamplona.es/pamplona2100/personajes/salvador-pinaquy-ducasse",
+        "sourceLabel": "Ayuntamiento de Pamplona — Salvador Pinaquy Ducasse; ondaregia.com — De Pinaquy a Sancena"
       }
     ],
     "vocab": [
@@ -2722,6 +2731,15 @@
         "aboutEn": "Andrés Isidro Bretón Martínez (1822–1868), born in Treguajantes in La Rioja, inherited in 1856 the London trading house of his uncle Sebastián González Martínez, which imported Jerez and port wines, and became one of the richest Spaniards in England. In the 1860s he moved his capital to Spain, bought land on the edge of Logroño and had his residence, the so-called Casa del Inglés, built there between 1864 and 1867 to designs by Martín Antonio de Jaúregui. The house was inaugurated in October 1867, and he died in that mansion on 18 October 1868; it is now the seat of the Government of La Rioja.",
         "source": "https://es.wikipedia.org/wiki/Andr%C3%A9s_Isidro_Bret%C3%B3n_Mart%C3%ADnez",
         "sourceLabel": "es.wikipedia.org/wiki/Andrés_Isidro_Bretón_Martínez"
+      },
+      {
+        "name": "Ulargui",
+        "originDe": "Saturnino Ulargui Ochoa war Kaufmann, Bankier und Provinzialabgeordneter in Logroño; seine Söhne führten das Bankhaus weiter.",
+        "originEn": "Saturnino Ulargui Ochoa was a merchant, banker and provincial deputy in Logroño; his sons carried on the banking house.",
+        "aboutDe": "Saturnino Ulargui Ochoa (1836–1910), geboren in Viana in Navarra, zog schon als junger Mann nach Logroño und heiratete die Tochter eines reichen Logroñeser Kaufmanns aus der Familie Giménez. 1864 gründete er sein erstes Handelshaus, zunächst für Posamenten und Kurzwaren; später übernahm er öffentliche Bauaufträge und die Versorgung der Kasernen, betrieb mit seinen Söhnen die Bodega de San Blas, aus der Wein erzeugt und exportiert wurde, und führte ein Bankhaus, und zu Beginn des 20. Jahrhunderts gehörte er zu den bedeutendsten Industriellen und Kaufleuten der Stadt. Er und sein Sohn Mauricio Ulargui Jiménez waren als Republikaner Provinzialabgeordnete für den Bezirk Logroño, Mauricio zudem Senator für die Provinz; Anfang 1911 gründeten die Nachkommen die Gesellschaft „Hijos de Saturnino Ulargui“, die in der ersten Hälfte des 20. Jahrhunderts einen großen Teil des Finanzgeschäfts der Stadt abwickelte. Saturnino starb am 9. Oktober 1910 in Logroño.",
+        "aboutEn": "Saturnino Ulargui Ochoa (1836–1910), born in Viana in Navarre, moved to Logroño as a young man and married the daughter of a wealthy Logroño merchant of the Giménez family. In 1864 he founded his first trading house, at first dealing in passementerie and hardware; later he took on public works contracts and the supply of the barracks, ran the Bodega de San Blas with his sons, which made and exported wine, and operated a banking house, and by the early 20th century he was among the city’s most important industrialists and merchants. He and his son Mauricio Ulargui Jiménez were Republican provincial deputies for the Logroño district, and Mauricio was also a senator for the province; in early 1911 his descendants founded the company “Hijos de Saturnino Ulargui”, which handled a large share of the city’s financial business in the first half of the 20th century. Saturnino died in Logroño on 9 October 1910.",
+        "source": "https://www.bermemar.com/republica/ulargui.htm",
+        "sourceLabel": "bermemar.com — Saturnino Ulargui: banca en La Rioja"
       }
     ],
     "vocab": [
@@ -3032,6 +3050,15 @@
         "aboutEn": "Antonio López Sánchez-Prado (1888–1936) arrived in Ceuta in March 1923 and became doctor of the Red Cross obstetrics and gynaecology clinic and in 1924 municipal health inspector. In 1931 he obtained the post of municipal obstetrician for poor relief. As a communist politician he became mayor of Ceuta; shortly after the Civil War began he was shot in Ceuta on 5 September 1936.",
         "source": "https://es.wikipedia.org/wiki/Antonio_L%C3%B3pez_S%C3%A1nchez-Prado",
         "sourceLabel": "es.wikipedia.org/wiki/Antonio_López_Sánchez-Prado"
+      },
+      {
+        "name": "Alfón",
+        "originDe": "José Alfón Benoliel war Kaufmann und Grundbesitzer in Ceuta sowie Stadtrat und erster stellvertretender Bürgermeister.",
+        "originEn": "José Alfón Benoliel was a merchant and property owner in Ceuta and a city councillor and first deputy mayor.",
+        "aboutDe": "José Alfón Benoliel war Kaufmann und Grundbesitzer und Mitglied der israelitischen Gemeinde von Ceuta. Während der Regierungszeit Alfons’ XIII. war er Stadtrat und erster stellvertretender Bürgermeister (primer teniente de alcalde) von Ceuta. In den Jahren 1921–1924 war er stellvertretender Bürgermeister und amtierender Bürgermeister; 2008 benannte die Stadt eine Straße nach ihm.",
+        "aboutEn": "José Alfón Benoliel was a merchant and property owner and a member of the Israelite community of Ceuta. During the reign of Alfonso XIII he was a city councillor and first deputy mayor (primer teniente de alcalde) of Ceuta. In 1921–1924 he was deputy mayor and acting mayor; in 2008 the city named a street after him.",
+        "source": "https://www.radiosefarad.com/wp-content/uploads/2022/02/Presencia_y_vida_de_los_judios_en_la_Ceu.pdf",
+        "sourceLabel": "José Luis Gómez Barceló, Presencia y vida de los judíos en la Ceuta de los S. XV al XX (Instituto de Estudios Ceutíes, 2014)"
       }
     ],
     "vocab": [
@@ -3196,6 +3223,15 @@
         "aboutEn": "From 1881 Jewish families from Morocco came to Melilla and first lived in wooden houses in the Mantelete quarter. In 1891 the Sephardic merchant Joseph Levy, with Francisco García, Alonso Díaz and José Coret, built a stone neighbourhood that took in most of the Hebrew traders from the wooden houses. Levy is counted among the founders of the Barrio hebreo, the community’s economic and social centre.",
         "source": "https://es.wikipedia.org/wiki/Historia_de_Melilla",
         "sourceLabel": "es.wikipedia.org/wiki/Historia_de_Melilla"
+      },
+      {
+        "name": "Carcaño",
+        "originDe": "Francisco Carcaño y Samper war Kaufmann und Industrieller in Melilla und Präsident der Hafenbauführung von Melilla.",
+        "originEn": "Francisco Carcaño y Samper was a merchant and industrialist in Melilla and president of the Melilla Port Board.",
+        "aboutDe": "Francisco Carcaño y Samper (geboren 1857 in Torrevieja) stammte aus einer Kaufmannsfamilie, die mit Torrevieja verbunden war und sich später in Melilla niederließ; nach den biografischen Unterlagen zu seinem Sohn ließ sich die Familie in den 1880er Jahren endgültig in Melilla nieder. Er kam schon als junger Mann nach Melilla und war dort als Kaufmann und Industrieller tätig; die Familie hatte ein Handelsgeschäft im Mantelete, einem der wichtigsten Handelsviertel der Stadt. Von 1906 bis 1908 war er Präsident der Junta del Puerto de Melilla, der Hafenbauführung der Stadt.",
+        "aboutEn": "Francisco Carcaño y Samper (born 1857 in Torrevieja) came from a merchant family linked to Torrevieja and later established in Melilla; according to the biographical records on his son, the family settled permanently in Melilla in the 1880s. He came to Melilla as a young man and worked there as a merchant and industrialist; the family had a commercial establishment in the Mantelete, one of the city’s main commercial areas. From 1906 to 1908 he was president of the Junta del Puerto de Melilla, the city’s port board.",
+        "source": "https://es.melillapedia.org/wiki/Francisco_Carca%C3%B1o_y_Samper",
+        "sourceLabel": "es.melillapedia.org/wiki/Francisco_Carcaño_y_Samper"
       }
     ],
     "vocab": [

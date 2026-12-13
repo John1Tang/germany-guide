@@ -2388,12 +2388,12 @@
       },
       {
         "name": "Roncas",
-        "originDe": "Pierre-Léonard Roncas ließ den Palazzo Roncas im Zentrum von Aosta errichten.",
-        "originEn": "Pierre-Léonard Roncas commissioned the Palazzo Roncas in the centre of Aosta.",
-        "aboutDe": "Die Roncas waren eine Adelsfamilie des Aostatals; Pierre-Léonard de Roncas (1564–1639), Baron von Châtel-Argent, war erster Staatssekretär des Herzogs Karl Emanuel I. von Savoyen. 1606 begann in seinem Auftrag der Bau des Palazzo Roncas im Zentrum von Aosta, den seine Erben 1698 an den Grafen Buschetti, Gouverneur des Herzogtums Aosta, verkauften. Der Palast diente später der savoyischen Verwaltung; ein Platz vor dem Regionalen Archäologischen Museum in Aosta trägt Pierre-Léonards Namen.",
-        "aboutEn": "The Roncas were a noble family of the Aosta Valley; Pierre-Léonard de Roncas (1564–1639), baron of Châtel-Argent, was first secretary of state to Duke Charles Emmanuel I of Savoy. In 1606 construction of the Palazzo Roncas in the centre of Aosta began on his commission, and in 1698 his heirs sold it to Count Buschetti, governor of the Duchy of Aosta. The palace later housed the Savoyard administration, and a square in front of the Regional Archaeological Museum in Aosta is named after Pierre-Léonard.",
-        "source": "https://it.wikipedia.org/wiki/Palazzo_Roncas",
-        "sourceLabel": "it.wikipedia.org/wiki/Palazzo_Roncas"
+        "originDe": "Pierre-Léonard Roncas, erster Staatssekretär des Herzogs von Savoyen, richtete seinen Wohnsitz in Aosta im Palazzo Roncas ein.",
+        "originEn": "Pierre-Léonard Roncas, first secretary of state to the Duke of Savoy, established his Aosta residence in the Palazzo Roncas.",
+        "aboutDe": "Die Roncas waren eine Adelsfamilie des Aostatals; Pierre-Léonard de Roncas (1564–1639), Baron von Châtel-Argent, war erster Staatssekretär des Herzogs Karl Emanuel I. von Savoyen. Er ließ in Aosta nahe der Porta della Riva den Palazzo Roncas errichten, in dem er seinen Wohnsitz in Aosta einrichtete, und war der erste Bewohner des Palastes, der etwa ein Jahrhundert lang das Aostaer Haus der Familie blieb. Ein herzogliches Patent von 1599 legte seinen Rang in den öffentlichen Versammlungen und Generalräten in der Stadt Aosta fest, und sein Vater Pierre Roncas, Arzt des Herzogtums Aosta, war 1565 Syndikus der Stadt Aosta.",
+        "aboutEn": "The Roncas were a noble family of the Aosta Valley; Pierre-Léonard de Roncas (1564–1639), baron of Châtel-Argent, was first secretary of state to Duke Charles Emmanuel I of Savoy. He had the Palazzo Roncas built in Aosta near the Porta della Riva, where he established his Aosta residence, and he was the first inhabitant of the palace, which remained the family’s Aosta home for about a century. A ducal patent of 1599 fixed his rank in the public assemblies and General Councils in the city of Aosta, and his father Pierre Roncas, physician of the Duchy of Aosta, was syndic of the city of Aosta in 1565.",
+        "source": "https://www.regione.vda.it/allegato.aspx?pk=51292",
+        "sourceLabel": "Regione autonoma Valle d’Aosta — Archivio Roncas (catalogue of the Roncas family archive)"
       }
     ],
     "vocab": [
@@ -3232,6 +3232,33 @@
         "aboutEn": "In 1604 Alfonso de Guevara, the sixth count of Potenza, married his daughter Beatrice to Enrico Loffredo, marquess of Sant’Agata and Trevico; as her dowry the city passed to the Loffredo, who held it for 202 years until feudalism was finally abolished. In 1612 Countess Beatrice and her son Carlo Loffredo gave the old town castle to the Capuchin friars for the care of the sick, forming the first nucleus of the later San Carlo hospital. Especially under Count Francesco, the Loffredo firmly opposed moving the royal provincial court of Basilicata to Potenza, because its presence would have limited their power over the city.",
         "source": "https://it.wikipedia.org/wiki/Storia_di_Potenza",
         "sourceLabel": "it.wikipedia.org"
+      },
+      {
+        "name": "Addone",
+        "originDe": "Basileo Giovanni Pasquale Addone war Anwalt und 1806, 1808 und 1819 Bürgermeister von Potenza.",
+        "originEn": "Basileo Giovanni Pasquale Addone was a lawyer and mayor of Potenza in 1806, 1808 and 1819.",
+        "aboutDe": "Basileo Giovanni Pasquale Addone (1772–1845) wurde in Potenza geboren und starb dort; wie sein Vater Gaetano promovierte er in Neapel zum Doktor beider Rechte. Im Februar 1799 gehörte er der republikanischen Munizipalität von Potenza an; nach deren Sturz beteiligte er sich an einem Aufstand und übernahm das Kommando der Bürgergarde, woraufhin die sanfedistischen Truppen das Vermögen der Familie Addone beschlagnahmten und zerstörten. Unter den napoleonischen Regierungen erhielt er Landkonzessionen im Tavoliere delle Puglie und war 1806, 1808 und 1819 Bürgermeister von Potenza; 1809 ernannte ihn Gioacchino Murat zum Ritter mit erblichem Titel.",
+        "aboutEn": "Basileo Giovanni Pasquale Addone (1772–1845) was born and died in Potenza; like his father Gaetano, he took a doctorate in both laws at Naples. In February 1799 he was a member of the republican municipality of Potenza; after it was dissolved he took part in an uprising and took command of the civic guard, after which the Sanfedist forces confiscated and destroyed the Addone family’s property. Under the Napoleonic governments he received land grants in the Tavoliere delle Puglie and was mayor of Potenza in 1806, 1808 and 1819; in 1809 Gioacchino Murat made him a knight with a hereditary title.",
+        "source": "https://it.wikipedia.org/wiki/Basileo_Giovanni_Pasquale_Addone",
+        "sourceLabel": "it.wikipedia.org/wiki/Basileo_Giovanni_Pasquale_Addone"
+      },
+      {
+        "name": "Biscotti",
+        "originDe": "Die Biscotti waren eine Honoratiorenfamilie von Potenza; Domenico Biscotti war 1870–1875 Bürgermeister der Stadt.",
+        "originEn": "The Biscotti were a gentry family of Potenza; Domenico Biscotti was mayor of the city from 1870 to 1875.",
+        "aboutDe": "Die Biscotti waren eine Honoratiorenfamilie von Potenza, die im 17. Jahrhundert zur landbesitzenden Bürgerschaft gehörte; der Palazzo Biscotti an der Via Pretoria war jahrhundertelang ihr Wohnsitz und trug einst das Familienwappen über dem Portal. Domenico Biscotti führte von Juli 1870 bis Dezember 1872 als amtierender Bürgermeister die Stadtverwaltung von Potenza und war von Dezember 1872 bis Mai 1875 Bürgermeister.",
+        "aboutEn": "The Biscotti were a gentry family of Potenza belonging to the landowning bourgeoisie of the 17th century; Palazzo Biscotti on Via Pretoria was their residence for centuries and once bore the family coat of arms above its portal. Domenico Biscotti ran the city administration of Potenza as acting mayor from July 1870 to December 1872 and was mayor from December 1872 to May 1875.",
+        "source": "https://www.potenzacultura.it/cittanarrante/luoghi/30-palazzo-biscotti-it.html",
+        "sourceLabel": "Comune di Potenza, Città Narrante — Palazzo Biscotti; it.wikipedia.org/wiki/Sindaci_di_Potenza"
+      },
+      {
+        "name": "Viggiani",
+        "originDe": "Emanuele Viggiani war Grundbesitzer, Bürgermeister von Potenza und Senator des Königreichs Italien.",
+        "originEn": "Emanuele Viggiani was a landowner, mayor of Potenza and senator of the Kingdom of Italy.",
+        "aboutDe": "Emanuele Viggiani (1808–1869) wurde in Potenza geboren und starb dort; er war Grundbesitzer (possidente) und Politiker. Er war 1833 und erneut 1848 Bürgermeister von Potenza. Vom 4. Dezember 1865 bis zu seinem Tod 1869 gehörte er als Senator dem Königreich Italien an.",
+        "aboutEn": "Emanuele Viggiani (1808–1869) was born and died in Potenza; he was a landowner (possidente) and politician. He was mayor of Potenza in 1833 and again in 1848. From 4 December 1865 until his death in 1869 he was a senator of the Kingdom of Italy.",
+        "source": "https://it.wikipedia.org/wiki/Emanuele_Viggiani",
+        "sourceLabel": "it.wikipedia.org/wiki/Emanuele_Viggiani; it.wikipedia.org/wiki/Sindaci_di_Potenza"
       }
     ],
     "vocab": [

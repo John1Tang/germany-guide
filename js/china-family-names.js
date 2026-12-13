@@ -443,7 +443,17 @@
         }
       ]
     },
-    "powerful": [],
+    "powerful": [
+      {
+        "name": "姚梦梅 · Yao Mengmei",
+        "originDe": "Yao Mengmei war ein einflussreicher Honoratior des Dorfes Shijiazhuang und Mitinitiator des ersten Elektrizitätswerks der Stadt.",
+        "originEn": "Yao Mengmei was an influential local notable of Shijiazhuang village and a co-initiator of the city’s first electric-light company.",
+        "aboutDe": "Yao Mengmei, ein Honoratior (乡绅) des Dorfes Shijiazhuang, gehörte zusammen mit dem Dorfvorsteher Yao Mengrong und dem stellvertretenden Dorfvorsteher Yin Qingyun zu den Initiatoren der ersten Elektrizitätsgesellschaft von Shijiazhuang; gemeinsam mit Mitarbeitern der Elektrizitätsgesellschaft von Hanyang brachten sie ein Stammkapital von 50 000 Yuan auf. 1919 wurde daraufhin die erste Elektrizitäts-Aktiengesellschaft in der Daqiao-Straße eröffnet, die vor allem Fabriken und Geschäfte westlich der Brücke sowie einen Teil der Bürger mit Licht versorgte. 1925 berief Yao Mengmei die örtlichen Honoratioren und größeren Kaufleute des Dorfes Shijiazhuang, der Stadt Xiumen und der beiden Li-Dörfer zu einer Versammlung ein, um eine eigene Handelskammer für Shijiazhuang zu gründen; nach Vermittlung des Kreisvorstehers von Huolu entstand daraus die Handelskammer von Shimen.",
+        "aboutEn": "Yao Mengmei, a local notable (xiangshen) of Shijiazhuang village, was one of the initiators of Shijiazhuang’s first electric-light company, together with the village head Yao Mengrong and the deputy village head Yin Qingyun; with staff of the Hanyang electric-light company they raised share capital of 50,000 yuan. In 1919 this led to the opening of the city’s first electric-light joint-stock company on Daqiao Street, which mainly supplied factories and shops west of the bridge and some residents with lighting. In 1925 Yao Mengmei convened the local notables and larger merchants of Shijiazhuang village, Xiumen town and the two Li villages to discuss setting up a separate chamber of commerce for Shijiazhuang; after mediation by the Huolu county magistrate, this resulted in the Shimen chamber of commerce.",
+        "source": "http://www.sjzdag.cn/columns/3737f715-b104-43d7-94ce-cd4c2a64302a/202302/10/83d570ad-b283-42ab-b2a6-50dd36b0dd02.html",
+        "sourceLabel": "Shijiazhuang Municipal Archives — 石家庄市名漫谈; Guangming Daily series, read01.com “带来新动力、新光源的电灯公司”"
+      }
+    ],
     "vocab": [
       {
         "de": "der Familienname",
@@ -5240,6 +5250,24 @@
         "aboutEn": "Ma Shilong (1594–1634) of the Ningxia garrison, today’s Yinchuan, was a late-Ming military officer who, among other commands, led the troops at Shanhai Pass. When Mongol forces under Ligdan Khan attacked Ningxia in 1633 and the commander He Huchen was killed, Ma was made acting commander of Ningxia; within half a year he defeated the invaders in several battles around the Helan Mountains and at Yuquanying and Zaoyuanbao. He died in 1634 and was posthumously made Grand Tutor of the Heir Apparent; his great-grandsons Ma Huibo, Ma Jibo, Ma Jianbo and Ma Dibo served as Qing officers.",
         "source": "https://zh.wikipedia.org/wiki/马世龙",
         "sourceLabel": "zh.wikipedia.org"
+      },
+      {
+        "name": "合盛恒荆氏 · Jing family of Heshengheng",
+        "originDe": "Die Familie Jing aus Linjin in Shanxi gründete das Handelshaus Heshengheng in der Altstadt von Yinchuan.",
+        "originEn": "The Jing family of Linjin in Shanxi founded the Heshengheng trading house in the old city of Yinchuan.",
+        "aboutDe": "Das Handelshaus Heshengheng wurde von der Familie Jing aus dem Kreis Linjin in Shanxi gegründet und zog Ende der Tongzhi-Zeit in die Stadt Ningxia, das heutige Yinchuan. Es handelte vor allem mit Waren des täglichen Bedarfs und wurde zu einem reichen Haus mit einem Gesellschaftskapital von 12 000 Tael Silber und Jahreseinnahmen von 120 000 Tael; es hatte drei Ladenfronten, beschäftigte über 30 Angestellte und unterhielt Filialen in Zhongwei und in Huangquqiao im Kreis Pingluo. Gesellschafter und letzter Geschäftsführer war Jing Ziming; der frühere Standort lag an der heutigen Jiefang-Weststraße westlich des Restaurants „Wuyi“.",
+        "aboutEn": "The Heshengheng trading house was founded by the Jing family of Linjin county in Shanxi and moved to Ningxia city, today’s Yinchuan, at the end of the Tongzhi reign. It mainly dealt in everyday goods and grew into a wealthy house with share capital of 12,000 taels of silver and annual income of 120,000 taels; it had three shop fronts, employed more than 30 staff and kept branches in Zhongwei and at Huangquqiao in Pingluo county. Its shareholder and last manager was Jing Ziming; its former site is on today’s Jiefang West Street, west of the “Wuyi” restaurant.",
+        "source": "https://dag.yinchuan.gov.cn/fzdahc/lzh/201912/t20191213_1885150.html",
+        "sourceLabel": "Yinchuan Municipal Archives — 宁夏八大商号"
+      },
+      {
+        "name": "百川汇雷氏 · Lei family of Baichuanhui",
+        "originDe": "Lei Zelin aus Pingyao gründete 1911 das Handelshaus Baichuanhui in Yinchuan.",
+        "originEn": "Lei Zelin of Pingyao founded the Baichuanhui trading house in Yinchuan in 1911.",
+        "aboutDe": "Baichuanhui wurde im dritten Jahr der Xuantong-Ära (1911) von Lei Zelin aus Pingyao in Shanxi gegründet und begann mit einem Kapital von 3000 Tael Silber als kleiner Gemischtwarenladen. Nach Gründung der Republik blühte das Geschäft auf: Das Kapital stieg auf über 300 000 Silberdollar, mehr als 30 Angestellte arbeiteten dort, und das Haus betrieb den Einzelhandelszweig Wanyuanhui sowie die Brennerei Huiyuanyong und hielt in der Inneren Mongolei eine Weide mit rund 30 eigenen Kamelen. Der letzte Geschäftsführer war Zhang Zizhen; 1937 verkleinerte das Haus sein Geschäft und wurde später in Defenglong umbenannt, sein früherer Standort lag an der Stelle des Restaurants „Wuyi“ an der Jiefang-Weststraße in Yinchuan.",
+        "aboutEn": "Baichuanhui was founded in the third year of the Xuantong reign (1911) by Lei Zelin of Pingyao in Shanxi, starting as a small general store with capital of 3,000 taels of silver. After the founding of the Republic the business flourished: capital grew to more than 300,000 silver dollars, more than 30 staff worked there, and the house ran the retail branch Wanyuanhui and the Huiyuanyong distillery and kept a pasture in Inner Mongolia with about 30 camels of its own. Its last manager was Zhang Zizhen; in 1937 the house reduced its business and was later renamed Defenglong, and its former site was at the “Wuyi” restaurant on Jiefang West Street in Yinchuan.",
+        "source": "https://dag.yinchuan.gov.cn/fzdahc/lzh/201912/t20191213_1885150.html",
+        "sourceLabel": "Yinchuan Municipal Archives — 宁夏八大商号"
       }
     ],
     "vocab": [
