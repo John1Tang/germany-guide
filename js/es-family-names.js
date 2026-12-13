@@ -2394,6 +2394,15 @@
         "aboutEn": "Salvador Pinaquy Ducasse (1817–1890), born in Bayonne and a mechanic by profession, came to Pamplona in 1848 and on 11 March 1850 founded the company “Salvador Pinaquy y Compañía” with his fellow countryman José Sarvy, turning the Caparroso mill on the Arga into a foundry and machine workshop for agricultural machinery; he also took up residence there. When the city was left without water during the Carlist siege of 1874, he found a spring by the Caparroso mill and set up a pumping system that restored the water supply on 6 November 1874, for which he received a medal inscribed “Dio de beber al sediento”. He bought plots at Calle Mayor 40 and moved the foundry there in 1885; on 17 December 1890 he died aged 73 in his house on Calle Mayor, and his brother-in-law Martín Sancena carried on the business.",
         "source": "https://www.pamplona.es/pamplona2100/personajes/salvador-pinaquy-ducasse",
         "sourceLabel": "Ayuntamiento de Pamplona — Salvador Pinaquy Ducasse; ondaregia.com — De Pinaquy a Sancena"
+      },
+      {
+        "name": "Alzugaray",
+        "originDe": "Die Alzugaray waren eine Pamploneser Kaufmannsfamilie; Gregorio Alzugaray führte die Mehlfabrik La Pamplonesa und gründete 1863 die Banco de Pamplona.",
+        "originEn": "The Alzugaray were a Pamplona merchant family; Gregorio Alzugaray ran the La Pamplonesa flour mill and led the founding of the Banco de Pamplona in 1863.",
+        "aboutDe": "Die Alzugaray gehörten zu den Kaufmannsfamilien von Pamplona; Lorenzo Alzugaray Zabalegui folgte 1829 seinem Vater Antonio im Handel mit Kolonialwaren und war 1844 einer der Gründer der „Empresa Harinera La Pamplonesa“, deren mechanische Mehlfabrik in der ehemaligen Papierfabrik vor den Toren Pamplonas eingerichtet wurde. Sein Sohn Gregorio übernahm nach Lorenzos Tod 1854 die Führung der Familie, kaufte 1858 mit seiner Mutter weitere Anteile an der Mehlfabrik und baute das Geschäft mit Mühlen, einer Nudel- und einer Stärkefabrik in Pamplona und dem Export von Mehl aus; 1848 war er bereits Hauptlieferant des Heeres in Navarra. 1863 betrieb Gregorio die Gründung der Banco de Pamplona, deren Gründungsausschuss in seinem Kontor tagte und die ihn zu ihrem Präsidenten wählte; er wurde später Senator und starb 1877.",
+        "aboutEn": "The Alzugaray were one of the merchant families of Pamplona; Lorenzo Alzugaray Zabalegui succeeded his father Antonio in the trade in colonial goods in 1829 and in 1844 was one of the founders of the “Empresa Harinera La Pamplonesa”, whose mechanical flour mill was set up in the former paper mill outside Pamplona. His son Gregorio took over the leadership of the family after Lorenzo’s death in 1854, bought further shares in the flour mill with his mother in 1858 and expanded the business with mills, a pasta factory and a starch factory in Pamplona and the export of flour; by 1848 he was already the main supplier of provisions to the army in Navarre. In 1863 Gregorio led the founding of the Banco de Pamplona, whose organising committee met in his office and which elected him its president; he later became a senator and died in 1877.",
+        "source": "https://academica-e.unavarra.es/server/api/core/bitstreams/427e4dfa-3be8-4558-ba4b-a11e86066e0a/content",
+        "sourceLabel": "Joseba de la Torre, Orígenes, expansión y crisis de la empresa harinera Alzugaray y Compañía, 1840–1888 (Universidad Pública de Navarra)"
       }
     ],
     "vocab": [
@@ -3059,6 +3068,33 @@
         "aboutEn": "José Alfón Benoliel was a merchant and property owner and a member of the Israelite community of Ceuta. During the reign of Alfonso XIII he was a city councillor and first deputy mayor (primer teniente de alcalde) of Ceuta. In 1921–1924 he was deputy mayor and acting mayor; in 2008 the city named a street after him.",
         "source": "https://www.radiosefarad.com/wp-content/uploads/2022/02/Presencia_y_vida_de_los_judios_en_la_Ceu.pdf",
         "sourceLabel": "José Luis Gómez Barceló, Presencia y vida de los judíos en la Ceuta de los S. XV al XX (Instituto de Estudios Ceutíes, 2014)"
+      },
+      {
+        "name": "Benhamú",
+        "originDe": "Die Benhamú waren eine Bankiersfamilie in Ceuta; Salomón Benhamú führte dort von 1917 bis 1943 ein Bankhaus.",
+        "originEn": "The Benhamú were a banking family in Ceuta; Salomón Benhamú ran a banking house there from 1917 to 1943.",
+        "aboutDe": "Salomón Benhamú ist von 1917 bis 1943 als Bankier in Ceuta verzeichnet, mit Sitz in der Gómez Pulido Nr. 26, später als „Banca Benhamú“; 1921 war er Korrespondent der Banca Marsans in Barcelona und 1922 unter anderem des Crédit Lyonnais, der Société Générale und der Bank of British West Africa. Ebenfalls 1917 wird Samuel Benhamú als Bankier an derselben Adresse genannt, und 1934 führte José Benhamú Benzaquén die Banca Benhamú in der Calle Libertad 26. Im April 1943 wurden die Bankgeschäfte der Einzelfirma Banca Benhamú in Liquidation an den Banco Internacional de Industria y Comercio übertragen.",
+        "aboutEn": "Salomón Benhamú is recorded as a banker in Ceuta from 1917 to 1943, based at No. 26 Gómez Pulido and later as “Banca Benhamú”; in 1921 he was a correspondent of the Banca Marsans of Barcelona and in 1922 of, among others, the Crédit Lyonnais, the Société Générale and the Bank of British West Africa. Samuel Benhamú is also listed as a banker at the same address in 1917, and in 1934 José Benhamú Benzaquén ran the Banca Benhamú at Calle Libertad 26. In April 1943 the banking business of the sole-trader firm Banca Benhamú, in liquidation, was transferred to the Banco Internacional de Industria y Comercio.",
+        "source": "https://bancaandalucia.blogspot.com/2017/02/ceuta.html",
+        "sourceLabel": "Aportes para una Historia de la Banca en Andalucía — Ceuta"
+      },
+      {
+        "name": "Benasayag",
+        "originDe": "Die Benasayag waren Bankiers in Ceuta; Jacob A. Benasayag war zudem Verwaltungsrat des Elektrizitätsunternehmens der Stadt.",
+        "originEn": "The Benasayag were bankers in Ceuta; Jacob A. Benasayag was also a board member of the city’s electric lighting company.",
+        "aboutDe": "Samuel Benasayag ist 1900 und 1917 als Bankier in Ceuta verzeichnet und war 1912 Korrespondent des Banco Hispano Americano. Jacob A. Benasayag ist von 1906 bis 1935 als Bankier belegt, mit Sitz in der José Luis Torres Nr. 5 und der Soberanía Nacional Nr. 19; 1919 war er Verwaltungsrat der Empresa de Alumbrado Eléctrico de Ceuta, des Elektrizitätsunternehmens der Stadt.",
+        "aboutEn": "Samuel Benasayag is recorded as a banker in Ceuta in 1900 and 1917 and was a correspondent of the Banco Hispano Americano in 1912. Jacob A. Benasayag is documented as a banker from 1906 to 1935, based at No. 5 José Luis Torres and No. 19 Soberanía Nacional; in 1919 he was a board member of the Empresa de Alumbrado Eléctrico de Ceuta, the city’s electric lighting company.",
+        "source": "https://bancaandalucia.blogspot.com/2017/02/ceuta.html",
+        "sourceLabel": "Aportes para una Historia de la Banca en Andalucía — Ceuta"
+      },
+      {
+        "name": "Coriat",
+        "originDe": "Die Coriat waren eine Kaufmanns- und Bankiersfamilie in Ceuta; das Bankhaus A. Coriat Hermanos und die Familiensynagoge zeugen von ihrer Stellung.",
+        "originEn": "The Coriat were a merchant and banking family in Ceuta; the banking house A. Coriat Hermanos and the family synagogue reflect their standing.",
+        "aboutDe": "Das Bankhaus A. Coriat Hermanos ist 1904 und 1923 als Bankier in Ceuta verzeichnet, mit Sitz in der Gómez Pulido Nr. 29 und an der Plaza de Ruiz Nr. 10; 1913 war es Korrespondent der Bank García Calamarte für den Banco de Cartagena und 1919 Korrespondent des Crédit Lyonnais. 1919 war Moisés Coriat Verwaltungsrat der Empresa de Alumbrado Eléctrico de Ceuta, und schon 1904 gehörte er bei der Gründung der Partido Liberal Democrático von Ceuta zu deren Mitgliedern. Nach der Erinnerung der ältesten Familien gründete die Familie Coriat die erste private Synagoge der Stadt im sogenannten Callejón de la Cigarra und richtete später ihre Synagoge in der Calle Millán Astray Nr. 9 ein.",
+        "aboutEn": "The banking house A. Coriat Hermanos is recorded as a banker in Ceuta in 1904 and 1923, based at No. 29 Gómez Pulido and No. 10 Plaza de Ruiz; in 1913 it was a correspondent of the García Calamarte bank on behalf of the Banco de Cartagena, and in 1919 a correspondent of the Crédit Lyonnais. In 1919 Moisés Coriat was a board member of the Empresa de Alumbrado Eléctrico de Ceuta, and as early as 1904 he appeared among the members when the Partido Liberal Democrático of Ceuta was founded. In the memory of the oldest families, the Coriat family founded the city’s first private synagogue in the so-called Callejón de la Cigarra and later set up its synagogue at No. 9 Calle Millán Astray.",
+        "source": "https://bancaandalucia.blogspot.com/2017/02/ceuta.html",
+        "sourceLabel": "Aportes para una Historia de la Banca en Andalucía — Ceuta; José Luis Gómez Barceló, Presencia y vida de los judíos en la Ceuta de los S. XV al XX (Instituto de Estudios Ceutíes, 2014)"
       }
     ],
     "vocab": [

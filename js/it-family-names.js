@@ -2394,6 +2394,15 @@
         "aboutEn": "The Roncas were a noble family of the Aosta Valley; Pierre-Léonard de Roncas (1564–1639), baron of Châtel-Argent, was first secretary of state to Duke Charles Emmanuel I of Savoy. He had the Palazzo Roncas built in Aosta near the Porta della Riva, where he established his Aosta residence, and he was the first inhabitant of the palace, which remained the family’s Aosta home for about a century. A ducal patent of 1599 fixed his rank in the public assemblies and General Councils in the city of Aosta, and his father Pierre Roncas, physician of the Duchy of Aosta, was syndic of the city of Aosta in 1565.",
         "source": "https://www.regione.vda.it/allegato.aspx?pk=51292",
         "sourceLabel": "Regione autonoma Valle d’Aosta — Archivio Roncas (catalogue of the Roncas family archive)"
+      },
+      {
+        "name": "Vaudan",
+        "originDe": "Die Vaudan waren eine Adelsfamilie mit führender Stellung in Aosta; mehrere Familienmitglieder waren Syndici der Stadt.",
+        "originEn": "The Vaudan were a noble family with a leading position in Aosta; several family members were syndics of the city.",
+        "aboutDe": "Die ursprünglich aus La Salle stammenden Vaudan nahmen in Aosta eine herausragende Stellung ein; mit der Belehnung von Claude Vaudan mit dem „Bicheriarum Civitatis Augustae“, dem auf Befehl Amadeus’ VIII. errichteten Schlachthaus, erhielt die Familie die Wohn- und Wirtschaftsgebäude an den beiden Bastionen des römischen Tores, darunter Wohnhaus, Mühle und Schlachthaus. Die Familie kontrollierte die Metzgereien bis 1784; am 2. Juli 1784 kaufte der Stadtrat von Aosta das Schlachthaus des Lehens Saint-Étienne von Amédée, dem Sohn von Philibert Vaudan, womit die Schlachtung von privater in öffentliche Verwaltung überging. Mitglieder der Familie waren mehrfach Syndici von Aosta, darunter Claude Vaudan 1436, Jean-François Vaudan 1537, Antoine Vaudan 1540 und 1544, Pantaléon Vaudan 1554 und Bonaventure Vaudan 1560–1561.",
+        "aboutEn": "The Vaudan, originally from La Salle, held an eminent position in Aosta; when Claude Vaudan was enfeoffed with the “Bicheriarum Civitatis Augustae”, the slaughterhouse built on the orders of Amadeus VIII, the family gained the residential and working buildings around the two bastions of the Roman gate, including a house, a mill and the slaughterhouse. The family controlled the butchers’ shops until 1784; on 2 July 1784 the city council of Aosta bought the slaughterhouse of the Saint-Étienne fief from Amédée, son of Philibert Vaudan, which moved slaughtering from private to public management. Members of the family were syndics of Aosta several times, including Claude Vaudan in 1436, Jean-François Vaudan in 1537, Antoine Vaudan in 1540 and 1544, Pantaléon Vaudan in 1554 and Bonaventure Vaudan in 1560–1561.",
+        "source": "https://www.lavalleenotizie.it/dal-giornale/uno-studio-di-raul-dal-tio-ricostruisce-la-genealogia-della-famiglia-vaudan/",
+        "sourceLabel": "La Vallée Notizie — genealogia della famiglia Vaudan (2019); fr.wikipedia.org — Liste des syndics d’Aoste"
       }
     ],
     "vocab": [
