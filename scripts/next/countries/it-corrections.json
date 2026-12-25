@@ -24679,6 +24679,19 @@
   "path": [
    "ancona",
    "powerful",
+   2,
+   "originDe"
+  ],
+  "old": "Bonarelli war eine Marken-Adelsfamilie mit Ancona-Bezug.",
+  "new": "Bonarelli war eine Marken-Adelsfamilie mit Verbindung zu Ancona.",
+  "reason": "German: half-English compound",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "ancona",
+   "powerful",
    4,
    "aboutDe"
   ],
@@ -25115,8 +25128,99 @@
    "aboutDe"
   ],
   "old": "Als Signori bundelten sie Stadt- und Landmacht. Paläste zeigen ihren Status. Der Name ist Bolognas klassische Herrschaftsdynastie vor dem Kirchenstaat.",
-  "new": "Als Signori bündelten sie Stadt- und Landmacht. Paläste zeigen ihren Status. Der Name ist Bolognas klassische Herrschaftsdynastie vor dem Kirchenstaat.",
-  "reason": "missing umlaut",
+  "new": "Als Signori bündelten sie Stadt- und Landmacht. Paläste zeigen ihren Status. Sie waren Bolognas klassische Herrschaftsdynastie vor dem Kirchenstaat.",
+  "reason": "rewritten without the editor’s wording, from the facts already there",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "bologna",
+   "powerful",
+   0,
+   "aboutEn"
+  ],
+  "old": "As signori they pooled city and land power. Palaces show their status. The name is Bologna’s classic ruling dynasty before the Papal States.",
+  "new": "As signori they pooled city and land power. Palaces show their status. They were Bologna’s classic ruling dynasty before the Papal States.",
+  "reason": "rewritten without the editor’s wording, from the facts already there",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "bologna",
+   "powerful",
+   1,
+   "aboutDe"
+  ],
+  "old": "Sie stellten Stadtführer und hielten Güter. Rivalität mit anderen Häusern prägte die Kommunalpolitik. Pepoli ist namentlich klar belegt.",
+  "new": "Sie stellten Stadtführer und hielten Güter. Rivalität mit anderen Häusern prägte die Kommunalpolitik.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "bologna",
+   "powerful",
+   1,
+   "aboutEn"
+  ],
+  "old": "They supplied city leaders and held estates. Rivalry with other houses shaped communal politics. Pepoli is clearly named and documented.",
+  "new": "They supplied city leaders and held estates. Rivalry with other houses shaped communal politics.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "bologna",
+   "powerful",
+   2,
+   "aboutDe"
+  ],
+  "old": "Land und Ämter sicherten Einfluss in der Stadt. Der Name erscheint in der Bolognaer Elitegeschichte. Vermögen war adlig-städtisch.",
+  "new": "Land und Ämter sicherten Einfluss in der Stadt. Vermögen war adlig-städtisch.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "bologna",
+   "powerful",
+   2,
+   "aboutEn"
+  ],
+  "old": "Land and offices secured influence in the city. The name appears in Bolognese elite history. Wealth was noble-urban.",
+  "new": "Land and offices secured influence in the city. Wealth was noble-urban.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "bologna",
+   "powerful",
+   2,
+   "originDe"
+  ],
+  "old": "Die Malvezzi sind eine dokumentierte Bolognaer Adelsfamilie.",
+  "new": "Die Malvezzi sind eine Bolognaer Adelsfamilie.",
+  "reason": "rewritten without the editor’s wording, from the facts already there",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "bologna",
+   "powerful",
+   2,
+   "originEn"
+  ],
+  "old": "The Malvezzi are a documented Bolognese noble family.",
+  "new": "The Malvezzi are a Bolognese noble family.",
+  "reason": "rewritten without the editor’s wording, from the facts already there",
   "source": null
  },
  {
@@ -25236,6 +25340,32 @@
   "new": "The Boyl family is of Catalan origin. Carlo Pilo Boyl, Marquis of Putifigari and general of artillery, had the Palazzo Boyl built in the Castello district of Cagliari in 1840.",
   "reason": "source (Cagliari city page) never names the family",
   "source": "https://www.sardegnacultura.it/en/articles/cagliari-palazzo-boyl"
+ },
+ {
+  "file": "family",
+  "path": [
+   "cagliari",
+   "powerful",
+   0,
+   "originDe"
+  ],
+  "old": "Boyl ist ein sardisches Adelsgeschlecht mit dokumentiertem Bezug zu Cagliari.",
+  "new": "Boyl ist ein sardisches Adelsgeschlecht mit Bezug zu Cagliari.",
+  "reason": "rewritten without the editor’s wording, from the facts already there",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "cagliari",
+   "powerful",
+   0,
+   "originEn"
+  ],
+  "old": "Boyl is a Sardinian noble house with a documented Cagliari link.",
+  "new": "Boyl is a Sardinian noble house with a Cagliari link.",
+  "reason": "rewritten without the editor’s wording, from the facts already there",
+  "source": null
  },
  {
   "file": "family",
@@ -25471,6 +25601,19 @@
   "new": "After the rule of the Monforte-Gambatesa family, Campobasso came under the control of the Di Capua, among others.",
   "reason": "Molise landholding claims not on source; 'Regionalhauptstadt' anachronistic",
   "source": "https://en.wikipedia.org/wiki/Campobasso"
+ },
+ {
+  "file": "family",
+  "path": [
+   "campobasso",
+   "powerful",
+   0,
+   "originDe"
+  ],
+  "old": "Di Capua war ein süditalienisches Adelsgeschlecht mit Molise-Bezug um Campobasso.",
+  "new": "Di Capua war ein süditalienisches Adelsgeschlecht mit Verbindung zum Molise um Campobasso.",
+  "reason": "German: half-English compound",
+  "source": null
  },
  {
   "file": "family",
@@ -25729,8 +25872,8 @@
    "aboutDe"
   ],
   "old": "Die Giovino (auch Angiovino) stammen aus Simeri bei Catanzaro und wurden ab dem 16. Jahrhundert in den Adelsrat der Stadt aufgenommen; Geraldino war 1577 Sindaco dei Nobili. Sie erwarben die Baronie Mastro Ruggero und halten den Titel „nobile di Catanzaro“. Catanzaro ist klarer Bezug des Hauses.",
-  "new": "Die Giovino (auch Angiovino) stammen aus Simeri bei Catanzaro und wurden ab dem 16. Jahrhundert in den Adelsrat der Stadt aufgenommen; Geraldino war 1577 Sindaco dei Nobili. Sie erwarben die Baronie Mastro Ruggero und führten den Titel „nobile di Catanzaro“; die Familie ist inzwischen erloschen. Catanzaro ist klarer Bezug des Hauses.",
-  "reason": "source says the family is long extinct",
+  "new": "Die Giovino (auch Angiovino) stammen aus Simeri bei Catanzaro und wurden ab dem 16. Jahrhundert in den Adelsrat der Stadt aufgenommen; Geraldino war 1577 Sindaco dei Nobili. Sie erwarben die Baronie Mastro Ruggero und führten den Titel „nobile di Catanzaro“; die Familie ist inzwischen erloschen.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
   "source": "https://www.nobili-napoletani.it/Giovino.htm"
  },
  {
@@ -25742,8 +25885,8 @@
    "aboutEn"
   ],
   "old": "The Giovino (also Angiovino) come from Simeri near Catanzaro and entered the city’s noble seat from the 16th century; Geraldino was Sindaco dei Nobili in 1577. They acquired the barony of Mastro Ruggero and hold the title “nobile di Catanzaro”. Catanzaro is clearly the house’s reference.",
-  "new": "The Giovino (also Angiovino) come from Simeri near Catanzaro and entered the city’s noble seat from the 16th century; Geraldino was Sindaco dei Nobili in 1577. They acquired the barony of Mastro Ruggero and held the title “nobile di Catanzaro”; the family is now extinct. Catanzaro is clearly the house’s reference.",
-  "reason": "match German",
+  "new": "The Giovino (also Angiovino) come from Simeri near Catanzaro and entered the city’s noble seat from the 16th century; Geraldino was Sindaco dei Nobili in 1577. They acquired the barony of Mastro Ruggero and held the title “nobile di Catanzaro”; the family is now extinct.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
   "source": "https://www.nobili-napoletani.it/Giovino.htm"
  },
  {
@@ -25800,6 +25943,32 @@
   "path": [
    "firenze",
    "powerful",
+   2,
+   "aboutDe"
+  ],
+  "old": "Palazzo Pitti wurde zur Großherzogsresidenz. Kaufmannskapital wurde dynastische Bühne. Der Name bleibt an Florenz’ Machtarchitektur gebunden.",
+  "new": "Palazzo Pitti wurde zur Großherzogsresidenz. Kaufmannskapital wurde dynastische Bühne.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "firenze",
+   "powerful",
+   2,
+   "aboutEn"
+  ],
+  "old": "Palazzo Pitti became the grand-ducal residence. Merchant capital became a dynastic stage. The name stays bound to Florence’s power architecture.",
+  "new": "Palazzo Pitti became the grand-ducal residence. Merchant capital became a dynastic stage.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "firenze",
+   "powerful",
    3,
    "source"
   ],
@@ -25820,6 +25989,32 @@
   "new": "https://en.wikipedia.org/wiki/Giovanni_di_Paolo_Rucellai",
   "reason": "label matches the new source",
   "source": "https://en.wikipedia.org/wiki/Giovanni_di_Paolo_Rucellai"
+ },
+ {
+  "file": "family",
+  "path": [
+   "firenze",
+   "powerful",
+   4,
+   "aboutDe"
+  ],
+  "old": "Bank- und Heiratspolitik sicherte Einfluss. Freskenaufträge zeigen kulturelles Kapital. Sie illustrieren Allianzen der Florentiner Macht.",
+  "new": "Bank- und Heiratspolitik sicherte Einfluss. Freskenaufträge zeigen kulturelles Kapital.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "firenze",
+   "powerful",
+   4,
+   "aboutEn"
+  ],
+  "old": "Banking and marriage politics secured influence. Fresco commissions show cultural capital. They illustrate alliances of Florentine power.",
+  "new": "Banking and marriage politics secured influence. Fresco commissions show cultural capital.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
  },
  {
   "file": "family",
@@ -25873,6 +26068,97 @@
  {
   "file": "family",
   "path": [
+   "genova",
+   "powerful",
+   2,
+   "aboutDe"
+  ],
+  "old": "Aus genuesischer Politik stiegen sie zu einer europäischen Dynastie auf. Genua bleibt Ursprungsort. Der Name ist eindeutig belegt.",
+  "new": "Aus genuesischer Politik stiegen sie zu einer europäischen Dynastie auf.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "genova",
+   "powerful",
+   2,
+   "aboutEn"
+  ],
+  "old": "From Genoese politics they rose to a European dynasty. Genoa remains the origin place. The name is clearly documented.",
+  "new": "From Genoese politics they rose to a European dynasty.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "genova",
+   "powerful",
+   3,
+   "aboutDe"
+  ],
+  "old": "Sie stellten Päpste und Verschwörer der Republikgeschichte. Land- und Stadtmacht überlappten. Fieschi zählt zur klassischen Oligarchie.",
+  "new": "Sie stellten Päpste und Verschwörer der Republikgeschichte. Fieschi zählt zur klassischen Oligarchie.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "genova",
+   "powerful",
+   3,
+   "aboutEn"
+  ],
+  "old": "They supplied popes and conspirators of republican history. Land and city power overlapped. Fieschi ranks in the classic oligarchy.",
+  "new": "They supplied popes and conspirators of republican history. Fieschi ranks in the classic oligarchy.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "genova",
+   "powerful",
+   4,
+   "aboutDe"
+  ],
+  "old": "Finanznetzwerke verbanden Genua mit Europa. Familienpaläste und Titel zeigen Status. Der Name ist in der Finanzgeschichte dokumentiert.",
+  "new": "Finanznetzwerke verbanden Genua mit Europa. Familienpaläste und Titel zeigen Status.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "genova",
+   "powerful",
+   4,
+   "aboutEn"
+  ],
+  "old": "Financial networks linked Genoa to Europe. Family palaces and titles show status. The name is documented in financial history.",
+  "new": "Financial networks linked Genoa to Europe. Family palaces and titles show status.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "genova",
+   "powerful",
+   4,
+   "originDe"
+  ],
+  "old": "Pallavicini ist ein norditalienisches Adels-/Bankiershaus mit Genua-Bezügen.",
+  "new": "Pallavicini ist ein norditalienisches Adels-/Bankiershaus mit Verbindung zu Genua.",
+  "reason": "German: half-English compound",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
    "laquila",
    "leadDe"
   ],
@@ -25904,6 +26190,32 @@
   "old": "Colombo bedeutet „Taube“ und kann Beiname, Symbolname oder Beruf-/Hauszeichenbezug sein.",
   "new": "Colombo bedeutet „Taube“ und kann Beiname, Symbolname oder Berufs-/Hauszeichenbezug sein.",
   "reason": "Missing linking s",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "laquila",
+   "powerful",
+   0,
+   "aboutDe"
+  ],
+  "old": "Kurienkontakte und lokaler Status überschnitten sich. Giovanni Battista Branconio machte den Namen bekannt. Stadtgeschichte belegt die Familie.",
+  "new": "Kurienkontakte und lokaler Status überschnitten sich. Giovanni Battista Branconio machte den Namen bekannt.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "laquila",
+   "powerful",
+   0,
+   "aboutEn"
+  ],
+  "old": "Curial contacts and local status overlapped. Giovanni Battista Branconio made the name known. City history attests the family.",
+  "new": "Curial contacts and local status overlapped. Giovanni Battista Branconio made the name known.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
   "source": null
  },
  {
@@ -26185,8 +26497,8 @@
    "aboutDe"
   ],
   "old": "Ihr Staat legte das Fundament mailändischer Territorialmacht. Burgen und Stiftungen zeigen Dynastiekapital. Visconti bleibt Gründungsname der Stadtstaat-Macht.",
-  "new": "Ihr Staat legte das Fundament mailändischer Territorialmacht. Visconti bleibt Gründungsname der Stadtstaat-Macht.",
-  "reason": "\"castles and endowments\" unsupported",
+  "new": "Ihr Staat legte das Fundament mailändischer Territorialmacht.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
   "source": "https://en.wikipedia.org/wiki/House_of_Visconti"
  },
  {
@@ -26198,8 +26510,8 @@
    "aboutEn"
   ],
   "old": "Their state laid the foundation of Milanese territorial power. Castles and endowments show dynastic capital. Visconti remains a founding name of city-state power.",
-  "new": "Their state laid the foundation of Milanese territorial power. Visconti remains a founding name of city-state power.",
-  "reason": "\"castles and endowments\" unsupported",
+  "new": "Their state laid the foundation of Milanese territorial power.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
   "source": "https://en.wikipedia.org/wiki/House_of_Visconti"
  },
  {
@@ -26233,12 +26545,64 @@
   "path": [
    "milano",
    "powerful",
+   1,
+   "aboutDe"
+  ],
+  "old": "Ludovico Sforza verband Herrschaft mit Leonardo-Mäzenatentum. Dynastische Politik machte Mailand zur Renaissance-Macht. Der Name definiert die Fürstenzeit.",
+  "new": "Ludovico Sforza verband Herrschaft mit Leonardo-Mäzenatentum. Dynastische Politik machte Mailand zur Renaissance-Macht.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "milano",
+   "powerful",
+   1,
+   "aboutEn"
+  ],
+  "old": "Ludovico Sforza combined rule with Leonardo patronage. Dynastic politics made Milan a Renaissance power. The name defines the princely era.",
+  "new": "Ludovico Sforza combined rule with Leonardo patronage. Dynastic politics made Milan a Renaissance power.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "milano",
+   "powerful",
+   2,
+   "aboutDe"
+  ],
+  "old": "Vom Familienunternehmen wurde ein globaler Konzern. Hochhaus und Marke prägen Mailands Identität. Pirelli steht für moderne Industriemacht.",
+  "new": "Vom Familienunternehmen wurde ein globaler Konzern. Hochhaus und Marke prägen Mailands Identität.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "milano",
+   "powerful",
+   2,
+   "aboutEn"
+  ],
+  "old": "From a family firm it became a global group. Tower and brand shape Milan’s identity. Pirelli stands for modern industrial power.",
+  "new": "From a family firm it became a global group. Tower and brand shape Milan’s identity.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "milano",
+   "powerful",
    4,
    "aboutDe"
   ],
   "old": "Energievermögen übersetzte sich in Inter-Mailand-Eigentum. Öffentliche Sichtbarkeit verstärkte den Status. Sie zeigen die Verschmelzung von Kapital und Stadtsport.",
-  "new": "Angelo Moratti gründete die Ölgesellschaft Saras und war von 1955 bis 1968 Eigentümer von Inter Mailand. Sein Sohn Massimo Moratti besaß den Klub von 1995 bis 2013. Die Familie zeigt die Verbindung von Kapital und Stadtsport.",
-  "reason": "source page 404; Inter ownership ended, broken compounds",
+  "new": "Angelo Moratti gründete die Ölgesellschaft Saras und war von 1955 bis 1968 Eigentümer von Inter Mailand. Sein Sohn Massimo Moratti besaß den Klub von 1995 bis 2013.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
   "source": "https://it.wikipedia.org/wiki/Moratti"
  },
  {
@@ -26250,8 +26614,8 @@
    "aboutEn"
   ],
   "old": "Energy wealth translated into Inter Milan ownership. Public visibility reinforced status. They show the fusion of capital and city sport.",
-  "new": "Angelo Moratti founded the oil company Saras and owned Inter Milan from 1955 to 1968. His son Massimo Moratti owned the club from 1995 to 2013. The family shows the link between capital and city sport.",
-  "reason": "source page 404; Inter ownership ended, broken compounds",
+  "new": "Angelo Moratti founded the oil company Saras and owned Inter Milan from 1955 to 1968. His son Massimo Moratti owned the club from 1995 to 2013.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
   "source": "https://it.wikipedia.org/wiki/Moratti"
  },
  {
@@ -26347,6 +26711,71 @@
   "path": [
    "napoli",
    "powerful",
+   0,
+   "aboutDe"
+  ],
+  "old": "Königspaläste und Hofstaat machten Neapel zur Residenzmetropole. Dynastische Macht prägte die Stadt bis 1860. Der Name Bourbon ist das zentrale Herrschaftssymbol.",
+  "new": "Königspaläste und Hofstaat machten Neapel zur Residenzmetropole. Dynastische Macht prägte die Stadt bis 1860.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "napoli",
+   "powerful",
+   0,
+   "aboutEn"
+  ],
+  "old": "Royal palaces and court made Naples a residence metropolis. Dynastic power shaped the city until 1860. The Bourbon name is the central ruling symbol.",
+  "new": "Royal palaces and court made Naples a residence metropolis. Dynastic power shaped the city until 1860.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "napoli",
+   "powerful",
+   2,
+   "aboutDe"
+  ],
+  "old": "Titel und Güter banden sie an das Königreich Neapel. Familienmitglieder wirkten in Kirche und Politik. Der Name ist in der Stadtadelstradition dokumentiert.",
+  "new": "Titel und Güter banden sie an das Königreich Neapel. Familienmitglieder wirkten in Kirche und Politik.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "napoli",
+   "powerful",
+   2,
+   "aboutEn"
+  ],
+  "old": "Titles and estates tied them to the Kingdom of Naples. Family members acted in church and politics. The name is documented in the city’s noble tradition.",
+  "new": "Titles and estates tied them to the Kingdom of Naples. Family members acted in church and politics.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "napoli",
+   "powerful",
+   2,
+   "originDe"
+  ],
+  "old": "Pignatelli ist ein süditalienisches Adelsgeschlecht mit Neapel-Bezug.",
+  "new": "Pignatelli ist ein süditalienisches Adelsgeschlecht mit Verbindung zu Neapel.",
+  "reason": "German: half-English compound",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "napoli",
+   "powerful",
    2,
    "source"
   ],
@@ -26406,6 +26835,45 @@
   "old": "Colombo bedeutet „Taube“ und kann Beiname, Symbolname oder Beruf-/Hauszeichenbezug sein.",
   "new": "Colombo bedeutet „Taube“ und kann Beiname, Symbolname oder Berufs-/Hauszeichenbezug sein.",
   "reason": "Missing linking s",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "palermo",
+   "powerful",
+   0,
+   "aboutDe"
+  ],
+  "old": "Paläste in Palermo tragen den Namen. Landmacht prägte die Inselelite. Chiaramonte zählt zur dokumentierten Baronialschicht.",
+  "new": "Paläste in Palermo tragen den Namen. Landmacht prägte die Inselelite. Chiaramonte zählt zur Baronialschicht.",
+  "reason": "rewritten without the editor’s wording, from the facts already there",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "palermo",
+   "powerful",
+   0,
+   "aboutEn"
+  ],
+  "old": "Palaces in Palermo bear the name. Landed power shaped the island elite. Chiaramonte ranks in the documented baronial layer.",
+  "new": "Palaces in Palermo bear the name. Landed power shaped the island elite. Chiaramonte ranks in the baronial layer.",
+  "reason": "rewritten without the editor’s wording, from the facts already there",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "palermo",
+   "powerful",
+   0,
+   "originDe"
+  ],
+  "old": "Chiaramonte war ein mächtiges sizilianisches Adelsgeschlecht mit Palermo-Bezug.",
+  "new": "Chiaramonte war ein mächtiges sizilianisches Adelsgeschlecht mit Verbindung zu Palermo.",
+  "reason": "German: half-English compound",
   "source": null
  },
  {
@@ -26521,8 +26989,8 @@
    "originDe"
   ],
   "old": "Die Lanza sind ein sizilianisches Adelsgeschlecht mit starkem Palermo-Bezug.",
-  "new": "Die Lanza, Fürsten von Trabia, sind ein sizilianisches Adelsgeschlecht mit starkem Palermo-Bezug.",
-  "reason": "one entry for the Lanza di Trabia house; sourced fact of palermo.4 folded in, unsourced filler removed",
+  "new": "Die Lanza, Fürsten von Trabia, sind ein sizilianisches Adelsgeschlecht mit enger Verbindung zu Palermo.",
+  "reason": "German: half-English compound",
   "source": "https://en.wikipedia.org/wiki/Palazzo_Butera,_Palermo"
  },
  {
@@ -27010,6 +27478,32 @@
   "path": [
    "roma",
    "powerful",
+   1,
+   "aboutDe"
+  ],
+  "old": "Mit den Colonna prägten sie mittelalterliche Stadtpolitik. Burgen und Titel sicherten Landmacht in Latium. Der Name ist Inbegriff römischer Baronialmacht.",
+  "new": "Mit den Colonna prägten sie mittelalterliche Stadtpolitik. Burgen und Titel sicherten Landmacht in Latium.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "roma",
+   "powerful",
+   1,
+   "aboutEn"
+  ],
+  "old": "With the Colonna they shaped medieval city politics. Castles and titles secured landed power in Latium. The name epitomises Roman baronial power.",
+  "new": "With the Colonna they shaped medieval city politics. Castles and titles secured landed power in Latium.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "roma",
+   "powerful",
    2,
    "aboutDe"
   ],
@@ -27042,6 +27536,32 @@
   "old": "Galleries and palaces store dynastic wealth. Church offices and marriage politics expanded holdings. The family remains a museum–noble complex in Rome.",
   "new": "Galleries and palaces store dynastic wealth. Church offices and marriage politics expanded holdings. To this day the family is both a noble house and a museum owner in Rome.",
   "reason": "same",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "roma",
+   "powerful",
+   4,
+   "aboutDe"
+  ],
+  "old": "Bankvermögen aus Siena und römische Ämter schufen Fürstenstatus. Piazza und Paläste tragen den Namen. Sie zählen zur dokumentierten Kurienelite.",
+  "new": "Bankvermögen aus Siena und römische Ämter schufen Fürstenstatus. Piazza und Paläste tragen den Namen. Sie zählen zur Kurienelite.",
+  "reason": "rewritten without the editor’s wording, from the facts already there",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "roma",
+   "powerful",
+   4,
+   "aboutEn"
+  ],
+  "old": "Banking wealth from Siena and Roman offices created princely status. Squares and palaces bear the name. They rank in the documented curial elite.",
+  "new": "Banking wealth from Siena and Roman offices created princely status. Squares and palaces bear the name. They rank in the curial elite.",
+  "reason": "rewritten without the editor’s wording, from the facts already there",
   "source": null
  },
  {
@@ -27085,12 +27605,38 @@
   "path": [
    "torino",
    "powerful",
+   0,
+   "aboutDe"
+  ],
+  "old": "Königliche Residenzen zeigen Dynastiekapital. Turin war Zentrum der Einigung Italiens. Savoyen ist Turins herrschaftliches Symbol.",
+  "new": "Königliche Residenzen zeigen Dynastiekapital. Turin war Zentrum der Einigung Italiens.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "torino",
+   "powerful",
+   0,
+   "aboutEn"
+  ],
+  "old": "Royal residences show dynastic capital. Turin was the centre of Italian unification. Savoy is Turin’s sovereign symbol.",
+  "new": "Royal residences show dynastic capital. Turin was the centre of Italian unification.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "torino",
+   "powerful",
    1,
    "aboutDe"
   ],
   "old": "Fiat industrialisierte Turin. Familienkontrolle prägte Politik und Medien. Agnelli = Turin in der Moderne.",
-  "new": "Fiat industrialisierte Turin. Familienkontrolle prägte Politik und Medien. Der Name Agnelli steht für das moderne Turin.",
-  "reason": "'X = Y' shorthand",
+  "new": "Fiat industrialisierte Turin. Familienkontrolle prägte Politik und Medien.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
   "source": null
  },
  {
@@ -27102,8 +27648,8 @@
    "aboutEn"
   ],
   "old": "Fiat industrialised Turin. Family control shaped politics and media. Agnelli = Turin in modernity.",
-  "new": "Fiat industrialised Turin. Family control shaped politics and media. The name Agnelli stands for modern Turin.",
-  "reason": "'X = Y' shorthand",
+  "new": "Fiat industrialised Turin. Family control shaped politics and media.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
   "source": null
  },
  {
@@ -27115,8 +27661,8 @@
    "aboutDe"
   ],
   "old": "Markenexport machte aus einem Lokalunternehmen einen Weltplayer. Familienführung blieb über Generationen. Lavazza steht neben Fiat um Konsumgüterkapital.",
-  "new": "Der Markenexport machte aus einem Lokalunternehmen einen weltweit tätigen Konzern. Die Familienführung blieb über Generationen bestehen. Neben Fiat steht Lavazza für das Turiner Konsumgüterkapital.",
-  "reason": "half-English 'Weltplayer', broken 'steht neben Fiat um'",
+  "new": "Der Markenexport machte aus einem Lokalunternehmen einen weltweit tätigen Konzern. Die Familienführung blieb über Generationen bestehen.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
   "source": null
  },
  {
@@ -27128,8 +27674,8 @@
    "aboutEn"
   ],
   "old": "Brand exports turned a local firm into a global player. Family leadership lasted across generations. Lavazza adds consumer-goods capital beside Fiat.",
-  "new": "Brand exports turned a local firm into a global group. Family leadership lasted across generations. Alongside Fiat, Lavazza stands for Turin’s consumer-goods capital.",
-  "reason": "match German",
+  "new": "Brand exports turned a local firm into a global group. Family leadership lasted across generations.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
   "source": null
  },
  {
@@ -27141,8 +27687,8 @@
    "aboutDe"
   ],
   "old": "Nutella und Markenexport schufen eines der größten Familienvermögen Europas. Das Piemont bleibt Identitätskern. Ferrero steht für Food-Kapital der Region.",
-  "new": "Nutella und Markenexport schufen eines der größten Familienvermögen Europas. Das Piemont bleibt Identitätskern. Ferrero steht für die Lebensmittelindustrie der Region.",
-  "reason": "half-English 'Food-Kapital'",
+  "new": "Nutella und Markenexport schufen eines der größten Familienvermögen Europas.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
   "source": null
  },
  {
@@ -27154,8 +27700,21 @@
    "aboutEn"
   ],
   "old": "Nutella and brand exports created one of Europe’s largest family fortunes. Piedmont remains the identity core. Ferrero stands for the region’s food capital.",
-  "new": "Nutella and brand exports created one of Europe’s largest family fortunes. Piedmont remains the identity core. Ferrero stands for the region’s food industry.",
-  "reason": "match German",
+  "new": "Nutella and brand exports created one of Europe’s largest family fortunes.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "torino",
+   "powerful",
+   3,
+   "originDe"
+  ],
+  "old": "Ferrero ist eine piemontesische Süßwaren-Dynastie mit Turin/Alba-Bezug.",
+  "new": "Ferrero ist eine piemontesische Süßwaren-Dynastie mit Verbindung zu Turin und Alba.",
+  "reason": "German: half-English compound",
   "source": null
  },
  {
@@ -27167,8 +27726,8 @@
    "aboutDe"
   ],
   "old": "Wermutexport schuf Markenvermögen von Turin aus. Die Familie/Marke vernetzte sich mit der Industriecity. Der Name bleibt global sichtbar.",
-  "new": "Wermutexport schuf Markenvermögen von Turin aus. Seit 1879 heißt die Firma Martini & Rossi; 1892 übernahmen die vier Söhne von Luigi Rossi das Geschäft. Der Name bleibt global sichtbar.",
-  "reason": "half-English 'Industriecity', unsupported filler",
+  "new": "Wermutexport schuf Markenvermögen von Turin aus. Seit 1879 heißt die Firma Martini & Rossi; 1892 übernahmen die vier Söhne von Luigi Rossi das Geschäft.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
   "source": "https://en.wikipedia.org/wiki/Martini_%26_Rossi"
  },
  {
@@ -27180,8 +27739,8 @@
    "aboutEn"
   ],
   "old": "Vermouth exports created brand wealth from Turin. The family/brand networked with the industrial city. The name remains globally visible.",
-  "new": "Vermouth exports created brand wealth from Turin. The firm has been called Martini & Rossi since 1879; in 1892 Luigi Rossi’s four sons took over the business. The name remains globally visible.",
-  "reason": "match German",
+  "new": "Vermouth exports created brand wealth from Turin. The firm has been called Martini & Rossi since 1879; in 1892 Luigi Rossi’s four sons took over the business.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
   "source": "https://en.wikipedia.org/wiki/Martini_%26_Rossi"
  },
  {
@@ -27229,8 +27788,8 @@
    "aboutDe"
   ],
   "old": "Christoph Madruzzo und Verwandte steuerten das Konzil von Trient mit. Geistliche Landesherrschaft bundelte Vermögen. Der Name ist mit Trient identisch.",
-  "new": "Christoph Madruzzo und Verwandte steuerten das Konzil von Trient mit. Geistliche Landesherrschaft bündelte Vermögen. Der Name ist eng mit Trient verbunden.",
-  "reason": "missing umlaut; 'X ist identisch mit Y' shorthand",
+  "new": "Christoph Madruzzo und Verwandte steuerten das Konzil von Trient mit. Geistliche Landesherrschaft bündelte Vermögen.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
   "source": null
  },
  {
@@ -27242,8 +27801,8 @@
    "aboutEn"
   ],
   "old": "Cristoforo Madruzzo and relatives helped steer the Council of Trent. Ecclesiastical territorial rule pooled wealth. The name is identical with Trent.",
-  "new": "Cristoforo Madruzzo and relatives helped steer the Council of Trent. Ecclesiastical territorial rule pooled wealth. The name is closely linked with Trent.",
-  "reason": "match German",
+  "new": "Cristoforo Madruzzo and relatives helped steer the Council of Trent. Ecclesiastical territorial rule pooled wealth.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
   "source": null
  },
  {
@@ -27271,6 +27830,19 @@
   "new": "The Thun-Hohenstein come from Ton in Trentino and were hereditary cup-bearers of the Prince-Bishopric of Trent from 1469. The Thun Palace stands in the city of Trent.",
   "reason": "cathedral canonries and 'most powerful' not on the source page",
   "source": "https://en.wikipedia.org/wiki/Thun_und_Hohenstein"
+ },
+ {
+  "file": "family",
+  "path": [
+   "trento",
+   "powerful",
+   1,
+   "originDe"
+  ],
+  "old": "Thun war ein Tiroler Adelsgeschlecht mit Trient-Bezügen.",
+  "new": "Thun war ein Tiroler Adelsgeschlecht mit Verbindung zu Trient.",
+  "reason": "German: half-English compound",
+  "source": null
  },
  {
   "file": "family",
@@ -27375,6 +27947,19 @@
   "new": "Leopold Ernst von Firmian, born in Trent in 1708, came from the Tyrolean noble family of Firmian. He was Bishop of Seckau, administered the Bishopric of Trent from 1748 to 1758, became Prince-Bishop of Passau in 1763 and a cardinal in 1772.",
   "reason": "source never names the family; he was not an archbishop",
   "source": "https://en.wikipedia.org/wiki/Leopold_Ernst_von_Firmian"
+ },
+ {
+  "file": "family",
+  "path": [
+   "trento",
+   "powerful",
+   3,
+   "originDe"
+  ],
+  "old": "Firmian war ein Adelsgeschlecht mit Trient-/Tirol-Bezug.",
+  "new": "Firmian war ein Adelsgeschlecht mit Verbindung zu Trient und Tirol.",
+  "reason": "German: half-English compound",
+  "source": null
  },
  {
   "file": "family",
@@ -27550,8 +28135,8 @@
    "aboutDe"
   ],
   "old": "Marinekommando und Politik sicherten Einfluss. Familienpaläste speichern Status. Sie gehören zu den klassischen Case vecchie.",
-  "new": "Marinekommando und Politik sicherten Einfluss. Die Familienpaläste zeigen ihren Rang. Sie gehören zu den klassischen Case vecchie.",
-  "reason": "mistranslation 'speichern Status'",
+  "new": "Marinekommando und Politik sicherten Einfluss. Sie gehören zu den klassischen Case vecchie.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
   "source": null
  },
  {
@@ -27563,8 +28148,34 @@
    "aboutEn"
   ],
   "old": "Naval command and politics secured influence. Family palaces store status. They belong to the classic case vecchie.",
-  "new": "Naval command and politics secured influence. Family palaces show their rank. They belong to the classic case vecchie.",
-  "reason": "match German",
+  "new": "Naval command and politics secured influence. They belong to the classic case vecchie.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "venezia",
+   "powerful",
+   2,
+   "aboutDe"
+  ],
+  "old": "Kreuzzugsbeute und Levantehandel mehrten Reichtum. Dynastische Erinnerung bleibt politisch aufgeladen. Dandolo symbolisiert maritime Expansionsmacht.",
+  "new": "Kreuzzugsbeute und Levantehandel mehrten Reichtum. Dynastische Erinnerung bleibt politisch aufgeladen.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "venezia",
+   "powerful",
+   2,
+   "aboutEn"
+  ],
+  "old": "Crusade spoils and Levant trade increased wealth. Dynastic memory remains politically charged. Dandolo symbolises maritime expansion power.",
+  "new": "Crusade spoils and Levant trade increased wealth. Dynastic memory remains politically charged.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
   "source": null
  },
  {
@@ -27576,8 +28187,8 @@
    "aboutDe"
   ],
   "old": "Musik- und Kunstförderung konvertierte Handelsgewinn in Prestige. Paläste wurden Bühnen dynastischer Selbstdarstellung. Kulturelles Kapital war Teil venezianischer Macht.",
-  "new": "Kunstförderung verwandelte Handelsgewinn in Prestige. Paläste wurden Bühnen dynastischer Selbstdarstellung. Kulturelles Kapital war Teil venezianischer Macht.",
-  "reason": "music patronage not on the page",
+  "new": "Kunstförderung verwandelte Handelsgewinn in Prestige. Paläste wurden Bühnen dynastischer Selbstdarstellung.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
   "source": "https://en.wikipedia.org/wiki/Vendramin"
  },
  {
@@ -27589,8 +28200,8 @@
    "aboutEn"
   ],
   "old": "Music and art patronage converted trade profit into prestige. Palaces became stages of dynastic self-display. Cultural capital was part of Venetian power.",
-  "new": "Art patronage converted trade profit into prestige. Palaces became stages of dynastic self-display. Cultural capital was part of Venetian power.",
-  "reason": "music patronage not on the page",
+  "new": "Art patronage converted trade profit into prestige. Palaces became stages of dynastic self-display.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
   "source": "https://en.wikipedia.org/wiki/Vendramin"
  },
  {

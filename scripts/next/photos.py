@@ -1,6 +1,6 @@
 """Make small WebP copies of every photo one country uses, into next/img/<cc>/.
 
-Usage: python scripts/next/photos.py <de|cn|us|es|it|ru> [--part i/n]
+Usage: python scripts/next/photos.py <de|cn|us|es|it|ru|uk> [--part i/n]
 
 Widths: street view 480 and 800, city-life 800, sights and food 480, famous
 portraits 240; a photo in two roles gets both. Never upscaled (a narrower source
@@ -43,7 +43,8 @@ COUNTRIES = {
     cc: (prefix, f"{g}DATA", f"{g}CITY_LIFE", f"{g}FAMOUS_PEOPLE")
     for cc, prefix, g in (
         ("de", "", "GG_"), ("cn", "china-", "GG_CN_"), ("us", "us-", "GG_US_"),
-        ("es", "es-", "GG_ES_"), ("it", "it-", "GG_IT_"), ("ru", "ru-", "RU_"))
+        ("es", "es-", "GG_ES_"), ("it", "it-", "GG_IT_"), ("ru", "ru-", "GG_RU_"),
+        ("uk", "uk-", "GG_UK_"))
 }
 ROLE_WIDTHS = {"street": (480, 800), "life": (800,), "item": (480,), "portrait": (240,)}
 
@@ -189,21 +190,35 @@ def attribution_rows():
     return rows
 
 
+def table_row(path, title, page, licence, url, author, changes="none"):
+    cell = lambda text: str(text).replace("|", "/").replace("[", "(").replace("]", ")")
+    return "| `{}` | [{}]({}) | [{}]({}){} | {} |".format(
+        path, cell(title), page.replace("(", "%28").replace(")", "%29"), cell(licence), url or page,
+        "" if changes == "none" else "; " + changes, cell(author))
+
+
+def supplement_rows(cc):
+    """{image path: table row} from scripts/next/countries/<cc>-attribution.json, which completes
+    rows that images/ATTRIBUTION.md leaves without an author or a link."""
+    extra = ROOT / "scripts" / "next" / "countries" / f"{cc}-attribution.json"
+    if not extra.is_file():
+        return {}
+    return {path: table_row(path, c["title"], c["page"], c["licence"], c["licenceUrl"], c["author"])
+            for path, c in json.loads(extra.read_text(encoding="utf-8")).items()}
+
+
 def replacement_rows(cc):
     """{image path: table row} for the replacement photos in next/photos/<cc>/."""
     credits = ROOT / "next" / "photos" / cc / "credits.json"
     if not credits.is_file():
         return {}
-    cell = lambda text: str(text).replace("|", "/").replace("[", "(").replace("]", ")")
-    return {c["file"]: "| `{}` | [{}]({}) | [{}]({}){} | {} |".format(
-        c["file"], cell(c["title"]), c["page"].replace("(", "%28").replace(")", "%29"),
-        cell(c["licence"]), c["licenceUrl"] or c["page"],
-        "" if c["changes"] == "none" else "; " + c["changes"], cell(c["author"]))
-        for c in json.loads(credits.read_text(encoding="utf-8"))}
+    return {c["file"]: table_row(c["file"], c["title"], c["page"], c["licence"], c["licenceUrl"],
+                                 c["author"], c["changes"])
+            for c in json.loads(credits.read_text(encoding="utf-8"))}
 
 
 def write_attribution(cc, photos):
-    rows = {**attribution_rows(), **replacement_rows(cc)}
+    rows = {**attribution_rows(), **supplement_rows(cc), **replacement_rows(cc)}
     found = [rows[src] for src in photos if src in rows]
     missing = [src for src in photos if src not in rows]
     # "| file | source | license | author |": an empty cell is a gap, not a credit
@@ -215,7 +230,9 @@ def write_attribution(cc, photos):
         f"replacement photos in `next/photos/{cc}/` (named `new-<name>-<width>.webp`). No other",
         "editing was done beyond rotating by EXIF orientation and converting to sRGB.",
         "Each copy keeps the source, author and license of its original, copied below from",
-        "`images/ATTRIBUTION.md` or `next/photos/<cc>/credits.json`. A copy of `images/a/b.jpg` is named `a-b-<width>.webp`",
+        "`images/ATTRIBUTION.md` or `next/photos/<cc>/credits.json`"
+        + (f" (completed from `scripts/next/countries/{cc}-attribution.json`)" if supplement_rows(cc) else "")
+        + ". A copy of `images/a/b.jpg` is named `a-b-<width>.webp`",
         "(without the country folder for photos under `images/<country>/`). Byte-identical",
         "originals share one copy, named after the first of them in alphabetical order.", "",
         "| File | Source | License | Author |", "| --- | --- | --- | --- |", *found,

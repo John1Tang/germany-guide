@@ -10,6 +10,9 @@ Usage:
   python scripts/next/find-photos.py publish               write next/photos/<cc>/, credits and overlays
   python scripts/next/find-photos.py report                write scripts/next/replacement-photos.md
 
+--cc XX limits find, fetch and publish to one country.
+"file:File:…" sources are Commons files already picked by hand (see UK_PICKS).
+
 State lives in replacement-photos.json, API answers in the system temp folder, so a rerun continues.
 Requests run one at a time with a generic User-Agent and honour maxlag / Retry-After.
 """
@@ -36,7 +39,8 @@ STATE = HERE / "replacement-photos.json"
 REPORT = HERE / "replacement-photos.md"
 TMP = Path(tempfile.gettempdir()) / "photo-list-cache"
 UA = "photo-list-script/1.0"
-NAMES = {"de": "Germany", "cn": "China", "us": "USA", "es": "Spain", "it": "Italy", "ru": "Russia"}
+NAMES = {"de": "Germany", "cn": "China", "us": "USA", "es": "Spain", "it": "Italy", "ru": "Russia",
+         "uk": "United Kingdom"}
 
 
 class Budget(Exception):
@@ -56,7 +60,7 @@ def check_time():
 SLOTS_JS = r"""
 const fs=require('fs'),vm=require('vm');
 const L=require('./scripts/next/lib/data.js');
-const RAW={de:['','GG_'],cn:['china-','GG_CN_'],us:['us-','GG_US_'],es:['es-','GG_ES_'],it:['it-','GG_IT_'],ru:['ru-','RU_']};
+const RAW={de:['','GG_'],cn:['china-','GG_CN_'],us:['us-','GG_US_'],es:['es-','GG_ES_'],it:['it-','GG_IT_'],ru:['ru-','GG_RU_'],uk:['uk-','GG_UK_']};
 function raw(cc){const [pre,g]=RAW[cc],w={};
   for(const f of ['data','city-life','famous-people'])vm.runInNewContext(fs.readFileSync('js/'+pre+f+'.js','utf8'),{window:w});
   return {DATA:w[g+'DATA'],LIFE:w[g+'CITY_LIFE'],FAMOUS:w[g+'FAMOUS_PEOPLE']};}
@@ -83,7 +87,11 @@ for(const cc of Object.keys(RAW)){
     fs.accessSync('scripts/next/countries/'+cc+'.js');
     const p=raw(cc),pack={data:p.DATA,life:p.LIFE,famous:p.FAMOUS};
     for(const k in pack)pack[k]=JSON.parse(JSON.stringify(pack[k]));
-    if(fs.existsSync(fixes))L.applyCorrections(pack,JSON.parse(fs.readFileSync(fixes,'utf8').replace(/^\uFEFF/,'')).filter(e=>e.file!=='family'),cc);
+    if(fs.existsSync(fixes)){ // "family" entries have no photo slot; a returned function removes dropped items
+      const list=JSON.parse(fs.readFileSync(fixes,'utf8').replace(/^\uFEFF/,'')).filter(e=>e.file!=='family');
+      const drop=L.applyCorrections(pack,list,cc);
+      if(typeof drop==='function')drop();
+    }
     c=slots({DATA:pack.data,LIFE:pack.life,FAMOUS:pack.famous});
   }catch(e){if(e.code!=='ENOENT')throw e;config=false;}
   res[cc]={raw:r,now:c,config};
@@ -315,6 +323,9 @@ def build_targets(only_hidden):
                     "itemEn": s.get("itemEn", ""), "sid": s.get("sid", ""), "kind": "states" if s["path"][0] == "states" else "cities",
                     "place": s["place"], "placeDe": s["placeDe"], "pid": s["pid"], "item": s["item"], "years": s.get("years", "")}
 
+        if cc == "uk":  # only the hand-picked list: nothing else is searched for
+            uk_picks(now, use, add)
+            continue
         # nulled by a correction, or an item a correction added without a photo
         hidden = {id(s) for s in now if not s["img"] and (
             raw[who(s)]["img"] if who(s) in raw else s["role"] in ("sights", "food", "portrait"))}
@@ -383,6 +394,102 @@ def build_targets(only_hidden):
         if key in targets:
             targets[key]["sources"] = src.split("|")
     return targets
+
+
+# UK: files picked by hand from Commons metadata. where | what is wrong now | Commons file (without "File:")
+# where: life/<city>/<section>, an image stem like FLAGGED's, or famous/<slug>=<name on the page>
+UK_PICKS = """
+life/london/politics|the street photo again|Palace of Westminster as seen from Westminster Bridge.jpg
+life/london/culture|the street photo again|The National Theatre, South Bank, London - geograph.org.uk - 1861458.jpg
+life/london/education|the street photo again|Wilkins Building 1, UCL, London - Diliff.jpg
+life/london/housing|the street photo again|Early victorian Terrace with 38 bus,N1 - Flickr - sludgegulper.jpg
+life/birmingham/politics|the street photo again|Council House, Victoria Square, Birmingham - July 2022.jpg
+life/birmingham/culture|the street photo again|Birmingham Hippodrome.jpg
+life/birmingham/education|the street photo again|Aston Webb buildings in snow, The University of Birmingham, Dec 2009.jpg
+life/birmingham/housing|the street photo again|Terraced housing on Coldbath Lane - geograph.org.uk - 5798357.jpg
+life/manchester/politics|the street photo again|2016 Manchester (29573729432).jpg
+life/manchester/culture|the street photo again|Palace Theatre, Manchester, September 2017.jpg
+life/manchester/education|the street photo again|Old Quadrangle, Manchester 1.jpg
+life/manchester/housing|the street photo again|Platt Lane in Rusholme.jpg
+life/liverpool/politics|the street photo again|Liverpool Townhall (7684898060).jpg
+life/liverpool/culture|the street photo again|Empire Theatre, Liverpool 2018.jpg
+life/liverpool/education|the street photo again|Victoria Gallery and Museum University of Liverpool.jpg
+life/liverpool/housing|the street photo again|Bromley Avenue, Greenbank Road, Liverpool - geograph.org.uk - 6191421.jpg
+life/liverpool/people|the street photo again|Church Street - geograph.org.uk - 5858710.jpg
+life/leeds/politics|the street photo again|Civic Hall, Leeds - geograph.org.uk - 4474866.jpg
+life/leeds/culture|the street photo again|Leeds - Grand Theater.jpg
+life/leeds/education|the street photo again|Parkinson Leeds Uni 3 27 August 2017.jpg
+life/leeds/housing|the street photo again|Florence Street, Leeds - geograph.org.uk - 7011094.jpg
+life/leeds/people|the street photo again|Leeds - Briggate - 1.jpg
+life/newcastle/politics|the street photo again|Newcastle Civic Centre.JPG
+life/newcastle/culture|the street photo again|Theatre Royal, Newcastle.jpg
+life/newcastle/education|the street photo again|Newcastle University campus.jpg
+life/newcastle/housing|the street photo again|Cheltenham Terrace, Heaton, Newcastle - geograph.org.uk - 7601988.jpg
+life/newcastle/people|the street photo again|Northumberland Street, Newcastle.jpg
+life/nottingham/politics|the street photo again|Nottingham City Council - geograph.org.uk - 3266780.jpg
+life/nottingham/culture|the street photo again|Theatre Royal, Nottingham - geograph.org.uk - 7313941.jpg
+life/nottingham/education|the street photo again|0130 - England, Nottingham, Trent Building HDR -HQ-.jpg
+life/nottingham/people|the street photo again|Across Old Market Square - geograph.org.uk - 6972860.jpg
+life/cambridge/politics|the street photo again|Cambridge Guildhall.jpg
+life/cambridge/culture|the street photo again|Cambridge Arts Theatre, St Edward's Passage 2.JPG
+life/cambridge/education|the street photo again|Cambridge University Senate House.jpg
+life/cambridge/housing|the street photo again|Terraced houses on Northampton Street, Cambridge - geograph.org.uk - 6828559.jpg
+life/cambridge/people|the street photo again|CambridgeMarketSquare.jpg
+life/brighton/politics|the street photo again|Hove Town Hall, Norton Road-Tisbury Road-Church Road, Hove (December 2016) (2).JPG
+life/brighton/culture|the street photo again|Theatre Royal, New Road, Brighton (NHLE Code 1380103) (May 2020) (3).JPG
+life/brighton/education|the street photo again|Falmer House, University of Sussex, Falmer (NHLE Code 1381044) (April 2013) (1).JPG
+life/brighton/housing|the street photo again|11–14 Richmond Terrace, Brighton (NHLE Code 1380823) (January 2012).jpg
+life/bristol/politics|the street photo again|Brandon, Bristol, UK - panoramio.jpg
+life/bristol/culture|the street photo again|Bristol Old Vic old and new exterior.jpg
+life/bristol/education|the street photo again|University of bristol tower after cleaning arp.jpg
+life/bristol/housing|the street photo again|Totterdown houses, from Albert Road railway bridge.jpg
+life/edinburgh/politics|the street photo again|Holyrood Parliament Edinburgh (6096619764).jpg
+life/edinburgh/culture|the street photo again|Usher Hall, Edinburgh.jpg
+life/edinburgh/education|the street photo again|Old College, University of Edinburgh (24923171570).jpg
+life/edinburgh/housing|the street photo again|Warrender Park Road, Edinburgh.JPG
+life/glasgow/politics|the street photo again|Glasgow City Chambers Exterior.jpg
+life/glasgow/culture|the street photo again|Theatre Royal, Hope Street, Glasgow.jpg
+life/glasgow/education|the street photo again|University of Glasgow Gilbert Scott Building - Feb 2008.jpg
+life/glasgow/housing|the street photo again|Glasgow Tenements (25639105040).jpg
+life/glasgow/people|the street photo again|A Sunday stroll in Glasgow (50006991056).jpg
+life/cardiff/politics|the street photo again|Senedd, Welsh parliament, Cardiff Bay.jpg
+life/cardiff/culture|the street photo again|New Theatre Cardiff.jpg
+life/cardiff/education|the street photo again|Cardiff University - geograph.org.uk - 2101364.jpg
+life/cardiff/housing|the street photo again|Cottages in Westbury Terrace, Llandaff - geograph.org.uk - 5080186.jpg
+life/cardiff/people|the street photo again|The Hayes South in Cardiff.JPG
+life/belfast/politics|the street photo again|StormontGeneral.jpg
+life/belfast/culture|the street photo again|The Grand Opera House Belfast.jpg
+life/belfast/education|the street photo again|Main lanyon building Queen's University Belfast.jpg
+life/belfast/housing|the street photo again|Annadale Terrace, Belfast - geograph.org.uk - 1756758.jpg
+food/cheddar-cheese|a tasting table with several cheeses|Somerset-Cheddar.jpg
+food/pan-haggerty|a bowl of dark stew|-2021-11-25 A dish of Pan haggerty, Trimingham, Norfolk (2).JPG
+food/cromer-crab|a small live crab on gravel|Cancer pagurus.jpg
+food/gypsy-tart|a dark tart|Kentish Gypsy tart.jpg
+food/colchester-oysters|oysters in a US supermarket|FMIB 48318 Colchester Pyefleet Oysters--Three Views.jpeg
+sights/pontcysyllte-aqueduct|a wooded river valley, no aqueduct|Pontcysyllte aqueduct arp.jpg
+famous/van-morrison=Van Morrison|no photo|Van Morrison at Notodden Blues Festival.JPG
+sights/nottingham-castle|a paving mosaic|Nottingham Castle and Gardens 03.jpg
+"""
+
+
+def uk_picks(now, use, add):
+    for line in UK_PICKS.strip().splitlines():
+        where, shows, title = line.split("|")
+        if where.startswith("life/"):
+            _, pid, section = where.split("/")
+            uses = [s for s in now if s["role"] == "life" and s["pid"] == pid and s["item"] == section]
+            status = "repeated"
+        elif "=" in where:
+            where, name = where.split("=")
+            uses = [s for s in now if s["role"] == "portrait" and s["item"] == name]
+            status = "missing"
+        else:
+            uses = [s for s in now if s["img"] and s["img"].rsplit(".", 1)[0] == "images/uk/" + where]
+            status = "flagged"
+        if not uses:
+            raise SystemExit(f"UK_PICKS: no slot for {where}")
+        # "old" is what the slot holds now: dropped items can move an item away from its raw index
+        add(f"uk:{where}", "uk", status, shows, ["file:File:" + title], [dict(use(s), old=s["img"]) for s in uses])
 
 
 # exact article / category titles for items whose German or guessed name matched no page
@@ -601,7 +708,7 @@ def resolve_articles(targets):
     for t in targets:
         for s in t["sources"]:
             lang, _, title = s.partition(":")
-            if lang not in ("cat", "q"):
+            if lang not in ("cat", "q", "file"):
                 wanted.setdefault(lang, set()).add(title)
     arts, qids = {}, {}
     for lang, titles in wanted.items():
@@ -663,7 +770,9 @@ def file_titles(t, arts, coords, deep, shallow=False, search=True):
             continue
         if lang in ("cat", "q") and not deep and any(row[2] for row in out):
             continue
-        if lang == "cat":
+        if lang == "file":
+            out.append((title, "picked by hand from Commons", True, []))
+        elif lang == "cat":
             cats.append((title, "file in the Commons category “%s”" % title, []))
         elif lang == "q":
             data = api("commons.wikimedia.org", action="query", list="search", srsearch=title + " filetype:bitmap",
@@ -798,8 +907,10 @@ def pick(state, entry):
 def cmd_find(args):
     state = load_state()
     targets = build_targets(args.only_hidden)
+    if args.cc:
+        targets = {k: t for k, t in targets.items() if t["cc"] == args.cc}
     if not args.only_hidden:
-        gone = [k for k in state["entries"] if k not in targets]
+        gone = [k for k, e in state["entries"].items() if k not in targets and (not args.cc or e["cc"] == args.cc)]
         for k in gone:
             del state["entries"][k]
         if gone:
@@ -829,7 +940,8 @@ def cmd_find(args):
             portrait = t["uses"][0]["role"] == "portrait"
             cands, refused = [], {}
             for title, how, high, doubts in lists[t["key"]][:24]:
-                c, why = judge(title, info.get(title, {"missing": True}), portrait, taken)
+                # a hand-picked file may be one the site already has (checked by eye)
+                c, why = judge(title, info.get(title, {"missing": True}), portrait, set() if how.startswith("picked") else taken)
                 if not c:
                     refused[why] = refused.get(why, 0) + 1
                     continue
@@ -850,7 +962,7 @@ def cmd_find(args):
         print(f"  searched {sum(1 for k in targets if k in state['entries'])}/{len(targets)}", flush=True)
     # thumbnail sizes for what would be taken
     for n, e in enumerate(state["entries"].values()):
-        c = pick(state, e)
+        c = None if args.cc and e["cc"] != args.cc else pick(state, e)
         if c and "thumbBytes" not in c and c["confidence"] != "high":
             headers, _ = request(c["thumb"], "HEAD")
             c["thumbBytes"] = int(headers.get("Content-Length") or 0)
@@ -877,6 +989,8 @@ def cmd_fetch(args):
     wanted = []
     for key, e in state["entries"].items():
         c = pick(state, e)
+        if args.cc and e["cc"] != args.cc:
+            continue
         if not c or c["confidence"] != "high" or state["review"].get(key, {}).get("ok") == c["title"]:
             continue
         wanted.append((key, e, c))
@@ -979,11 +1093,21 @@ def atomic_json(path, data):
     os.replace(tmp, path)
 
 
+# Commons "author" fields that are a sentence, a link or a mail note: the name to print instead
+AUTHORS = {
+    "File:-2021-11-25 A dish of Pan haggerty, Trimingham, Norfolk (2).JPG": "Kolforn",
+    "File:Cambridge Arts Theatre, St Edward's Passage 2.JPG": "SlimVirgin (uploader)",
+    "File:StormontGeneral.jpg": "robertpaulyoung (Flickr)",
+    "File:The Hayes South in Cardiff.JPG": "Welshleprechaun",
+    "File:Newcastle Civic Centre.JPG": "Bob Castle at English Wikipedia",
+}
+
+
 def cmd_publish(args):
     from PIL import Image, ImageOps
     state = load_state()
     build_now = build_targets(False)  # overlays follow today's corrections, never stored indices
-    for cc in NAMES:
+    for cc in [args.cc] if args.cc else NAMES:
         folder = ROOT / "next" / "photos" / cc
         overlay_file = HERE / "countries" / f"{cc}-photos.json"
         credits, overlay, names = [], [], set()
@@ -1021,7 +1145,8 @@ def cmd_publish(args):
                 print("missing download, run fetch again:", key)
                 continue
             rel = f"next/photos/{cc}/{name}.jpg"
-            credits.append({"file": rel, "page": c["page"], "title": c["title"], "author": c["author"],
+            author = AUTHORS.get(c["title"], c["author"]).translate(str.maketrans("[]|", "()/"))  # as the credit table writes it
+            credits.append({"file": rel, "page": c["page"], "title": c["title"], "author": author,
                             "licence": c["licence"], "licenceUrl": c["licenceUrl"], "changes": changes})
             for u in build_now[key]["uses"]:
                 overlay.append({"file": u["file"], "path": u["path"], "old": u["old"], "new": rel})
@@ -1121,6 +1246,7 @@ def main():
     p = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     p.add_argument("command", choices=["find", "fetch", "review", "publish", "report"])
     p.add_argument("file", nargs="?")
+    p.add_argument("--cc", choices=NAMES, help="only this country (find, fetch, publish)")
     p.add_argument("--only-hidden", action="store_true")
     p.add_argument("--no-search", action="store_true", help="no free-text searches (they only give suggestions, and the search server is often busy)")
     p.add_argument("--shallow", action="store_true", help="article images only (few requests); run before a full find")

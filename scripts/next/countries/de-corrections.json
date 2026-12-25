@@ -27165,8 +27165,21 @@
    "aboutDe"
   ],
   "old": "Ernst Schering gründete in Berlin ein Chemikalien- und späheres Pharmaunternehmen von Weltrang. Die Werke in Wedding wurden zu einem Symbol der Berliner Chemieindustrie. Die Familie steht für den Aufstieg wissenschaftsnaher Konzerne in der Hauptstadt.",
-  "new": "Ernst Schering gründete in Berlin ein Chemikalien- und späteres Pharmaunternehmen von Weltrang. Die Werke in Wedding wurden zu einem Symbol der Berliner Chemieindustrie. Die Familie steht für den Aufstieg wissenschaftsnaher Konzerne in der Hauptstadt.",
-  "reason": "Typo.",
+  "new": "Ernst Schering gründete in Berlin ein Chemikalien- und späteres Pharmaunternehmen von Weltrang. Die Werke in Wedding wurden zu einem Symbol der Berliner Chemieindustrie.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "berlin",
+   "powerful",
+   3,
+   "aboutEn"
+  ],
+  "old": "Ernst Schering founded a chemicals and later world-class pharma company in Berlin. The works in Wedding became a symbol of Berlin’s chemical industry. The family stands for the rise of science-based corporations in the capital.",
+  "new": "Ernst Schering founded a chemicals and later world-class pharma company in Berlin. The works in Wedding became a symbol of Berlin’s chemical industry.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
   "source": null
  },
  {
@@ -27178,8 +27191,8 @@
    "aboutDe"
   ],
   "old": "Werner von Siemens gründete in Berlin ein Elektroimperium. Familien- und Stiftungsvermögen prägten Wissenschaft und Stadt.",
-  "new": "Werner von Siemens gründete in Berlin ein Elektroimperium. Familien- und Stiftungsvermögen prägten Wissenschaft und Stadt. Der Name steht bis heute für Berlins Industriegeschichte.",
-  "reason": "German lacked the third English sentence.",
+  "new": "Werner von Siemens gründete in Berlin ein Elektroimperium. Familien- und Stiftungsvermögen prägten Wissenschaft und Stadt.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
   "source": "https://en.wikipedia.org/wiki/Siemens_family"
  },
  {
@@ -27191,8 +27204,8 @@
    "aboutEn"
   ],
   "old": "Werner von Siemens built an electrical empire in Berlin. Family and foundation wealth shaped science and the city. The name ranks among Berlin’s clearest industrial houses.",
-  "new": "Werner von Siemens built an electrical empire in Berlin. Family and foundation wealth shaped science and the city. The name still stands for Berlin’s industrial history.",
-  "reason": "\"clearest\" is wrong; match the German.",
+  "new": "Werner von Siemens built an electrical empire in Berlin. Family and foundation wealth shaped science and the city.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
   "source": "https://en.wikipedia.org/wiki/Siemens_family"
  },
  {
@@ -27246,6 +27259,19 @@
   "old": "Weber ist der Berufsname des Tuchwebenden (mittelhochdeutsch wëber).",
   "new": "Weber ist der Berufsname des Tuchwebers (mittelhochdeutsch wëber).",
   "reason": "Wrong word form",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "bremen",
+   "powerful",
+   4,
+   "originDe"
+  ],
+  "old": "Jacobs ist die Kaffee-Unternehmerfamilie mit starken Bremen-Bezügen (Jacobs Kaffee).",
+  "new": "Jacobs ist die Kaffee-Unternehmerfamilie mit enger Verbindung zu Bremen (Jacobs Kaffee).",
+  "reason": "rewritten without the editor’s wording, from the facts already there",
   "source": null
  },
  {
@@ -27358,6 +27384,84 @@
   "path": [
    "cologne",
    "powerful",
+   1,
+   "aboutDe"
+  ],
+  "old": "Franz Stollwerck und seine Söhne bauten einen der größten Schokoladenkonzerne Europas in Köln auf. Automaten und Marken machten den Namen populär. Die Familie steht für Kölns Industrie- und Markengeschichte.",
+  "new": "Franz Stollwerck und seine Söhne bauten einen der größten Schokoladenkonzerne Europas in Köln auf. Automaten und Marken machten den Namen populär.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "cologne",
+   "powerful",
+   1,
+   "aboutEn"
+  ],
+  "old": "Franz Stollwerck and his sons built one of Europe’s largest chocolate groups in Cologne. Vending machines and brands made the name popular. The family stands for Cologne’s industrial and brand history.",
+  "new": "Franz Stollwerck and his sons built one of Europe’s largest chocolate groups in Cologne. Vending machines and brands made the name popular.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "cologne",
+   "powerful",
+   2,
+   "aboutDe"
+  ],
+  "old": "Das Bankhaus Sal. Oppenheim gehörte lange zu den großen Privatbanken Europas mit Sitz in Köln. Die Familie finanzierte Industrie und Infrastruktur im Rheinland. Ihr Name ist eng mit Kölns Finanzgeschichte verbunden.",
+  "new": "Das Bankhaus Sal. Oppenheim gehörte lange zu den großen Privatbanken Europas mit Sitz in Köln. Die Familie finanzierte Industrie und Infrastruktur im Rheinland.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "cologne",
+   "powerful",
+   2,
+   "aboutEn"
+  ],
+  "old": "Sal. Oppenheim long ranked among Europe’s great private banks, based in Cologne. The family financed Rhineland industry and infrastructure. Their name is closely tied to Cologne’s financial history.",
+  "new": "Sal. Oppenheim long ranked among Europe’s great private banks, based in Cologne. The family financed Rhineland industry and infrastructure.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "cologne",
+   "powerful",
+   3,
+   "aboutDe"
+  ],
+  "old": "Über Generationen steuerten die Neven DuMonts Zeitungen und Druck in Köln. Der Kölner Stadt-Anzeiger und weitere Titel formten die regionale Öffentlichkeit. Die Familie verkörpert rheinische Presse-Macht.",
+  "new": "Über Generationen steuerten die Neven DuMonts Zeitungen und Druck in Köln. Der Kölner Stadt-Anzeiger und weitere Titel formten die regionale Öffentlichkeit.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "cologne",
+   "powerful",
+   3,
+   "aboutEn"
+  ],
+  "old": "For generations the Neven DuMonts ran newspapers and printing in Cologne. The Kölner Stadt-Anzeiger and other titles shaped regional public life. The family embodies Rhenish press power.",
+  "new": "For generations the Neven DuMonts ran newspapers and printing in Cologne. The Kölner Stadt-Anzeiger and other titles shaped regional public life.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "cologne",
+   "powerful",
    3,
    "source"
   ],
@@ -27454,8 +27558,8 @@
    "aboutDe"
   ],
   "old": "Karl August Lingner baute in Dresden Hygiene- und Markenprodukte von europäischem Erfolg auf. Stiftungen und das Deutsche Hygiene-Museum hängen mit seinem Vermögen zusammen. Die Familie steht für Dresdens Marken- und Wissenschaftskapital.",
-  "new": "Karl August Lingner baute in Dresden Hygiene- und Markenprodukte von europäischem Erfolg auf. Stiftungen und das Deutsche Hygiene-Museum hängen mit seinem Vermögen zusammen. Sein Name steht für Dresdens Marken- und Wissenschaftskapital.",
-  "reason": "Lingner was one man, not a business family.",
+  "new": "Karl August Lingner baute in Dresden Hygiene- und Markenprodukte von europäischem Erfolg auf. Stiftungen und das Deutsche Hygiene-Museum hängen mit seinem Vermögen zusammen.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
   "source": null
  },
  {
@@ -27467,8 +27571,34 @@
    "aboutEn"
   ],
   "old": "Karl August Lingner built hygiene and brand products of European success in Dresden. Foundations and the German Hygiene Museum connect to his wealth. The family stands for Dresden brand and science capital.",
-  "new": "Karl August Lingner built hygiene and brand products of European success in Dresden. Foundations and the German Hygiene Museum connect to his wealth. His name stands for Dresden brand and science capital.",
-  "reason": "Match the German.",
+  "new": "Karl August Lingner built hygiene and brand products of European success in Dresden. Foundations and the German Hygiene Museum connect to his wealth.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "dresden",
+   "powerful",
+   2,
+   "aboutDe"
+  ],
+  "old": "Heinrich Ernemann gründete in Dresden eine der führenden Kamerafabriken Deutschlands; Ernemann-Werke wurden später Teil von Zeiss Ikon. Fotoindustrievermögen prägte Dresdens Feinmechanik. Der Name ist mit der Dresdner Kamerageschichte verbunden.",
+  "new": "Heinrich Ernemann gründete in Dresden eine der führenden Kamerafabriken Deutschlands; Ernemann-Werke wurden später Teil von Zeiss Ikon. Fotoindustrievermögen prägte Dresdens Feinmechanik.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "dresden",
+   "powerful",
+   2,
+   "aboutEn"
+  ],
+  "old": "Heinrich Ernemann founded one of Germany’s leading camera factories in Dresden; Ernemann works later became part of Zeiss Ikon. Photo-industry wealth shaped Dresden precision engineering. The name is tied to Dresden’s camera history.",
+  "new": "Heinrich Ernemann founded one of Germany’s leading camera factories in Dresden; Ernemann works later became part of Zeiss Ikon. Photo-industry wealth shaped Dresden precision engineering.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
   "source": null
  },
  {
@@ -27933,6 +28063,32 @@
    "frankfurt",
    "powerful",
    2,
+   "aboutDe"
+  ],
+  "old": "Seit 1674 ist Metzler mit Frankfurt verbunden und überstand Kriege und Währungsreformen. Die Familie bleibt Eigentümerin und Symbol langfristigen Bankkapitals. Ihr Sitz unterstreicht Frankfurts Rolle als Finanzplatz.",
+  "new": "Seit 1674 ist Metzler mit Frankfurt verbunden und überstand Kriege und Währungsreformen. Die Familie ist bis heute Eigentümerin. Ihr Sitz unterstreicht Frankfurts Rolle als Finanzplatz.",
+  "reason": "rewritten without the editor’s wording, from the facts already there",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "frankfurt",
+   "powerful",
+   2,
+   "aboutEn"
+  ],
+  "old": "Since 1674 Metzler has been tied to Frankfurt and survived wars and currency reforms. The family remains owner and a symbol of long-horizon bank capital. Their seat underlines Frankfurt’s role as a financial centre.",
+  "new": "Since 1674 Metzler has been tied to Frankfurt and survived wars and currency reforms. The family remains the owner. Their seat underlines Frankfurt’s role as a financial centre.",
+  "reason": "rewritten without the editor’s wording, from the facts already there",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "frankfurt",
+   "powerful",
+   2,
    "originDe"
   ],
   "old": "Metzler bezeichnet das älteste deutsche Privatbankhaus in Familienhand, gegründet in Frankfurt.",
@@ -27962,8 +28118,8 @@
    "aboutDe"
   ],
   "old": "Die Gontards gehörten zur wohlhabenden Oberschicht der Reichsstadt und pflegten Handelsnetze über den Rhein. Sie stehen für das hugenottische Kapital, das Frankfurt modernisierte. Literarische und unternehmerische Spuren der Familie sind dokumentiert.",
-  "new": "Die Gontards gehörten zur wohlhabenden Oberschicht der Reichsstadt. Sie stehen für das hugenottische Kapital, das Frankfurt modernisierte. Literarische und unternehmerische Spuren der Familie sind dokumentiert.",
-  "reason": "trade networks along the Rhine not confirmed",
+  "new": "Die Gontards gehörten zur wohlhabenden Oberschicht der Reichsstadt. Sie stehen für das hugenottische Kapital, das Frankfurt modernisierte.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
   "source": "https://de.wikipedia.org/wiki/Gontard_(Familie)"
  },
  {
@@ -27975,8 +28131,8 @@
    "aboutEn"
   ],
   "old": "The Gontards belonged to the Free Imperial City’s wealthy upper class and kept trade networks along the Rhine. They stand for Huguenot capital that modernised Frankfurt. Literary and business traces of the family are documented.",
-  "new": "The Gontards belonged to the Free Imperial City’s wealthy upper class. They stand for Huguenot capital that modernised Frankfurt. Literary and business traces of the family are documented.",
-  "reason": "trade networks along the Rhine not confirmed",
+  "new": "The Gontards belonged to the Free Imperial City’s wealthy upper class. They stand for Huguenot capital that modernised Frankfurt.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
   "source": "https://de.wikipedia.org/wiki/Gontard_(Familie)"
  },
  {
@@ -28335,6 +28491,32 @@
  {
   "file": "family",
   "path": [
+   "hanover",
+   "powerful",
+   0,
+   "aboutDe"
+  ],
+  "old": "Als Kurfürsten und Könige von Hannover prägten die Welfen Residenz und britische Personalunion. Herrenhäuser Gärten und Schlösser erzählen ihre Herrschaft. Die Dynastie ist Hannovers historisches Macht-Symbol.",
+  "new": "Als Kurfürsten und Könige von Hannover prägten die Welfen Residenz und britische Personalunion. Herrenhäuser Gärten und Schlösser erzählen ihre Herrschaft.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "hanover",
+   "powerful",
+   0,
+   "aboutEn"
+  ],
+  "old": "As electors and kings of Hanover, the Guelphs shaped the residence and the British personal union. Herrenhausen Gardens and palaces tell their rule. The dynasty is Hanover’s historic power symbol.",
+  "new": "As electors and kings of Hanover, the Guelphs shaped the residence and the British personal union. Herrenhausen Gardens and palaces tell their rule.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
    "kiel",
    "leadDe"
   ],
@@ -28394,8 +28576,8 @@
    "aboutDe"
   ],
   "old": "August Howaldt begründete Werften, aus denen große Kieler Schiffbauunternehmen hervorgingen. Familienkapital industrialisierte den Fördehafen. Howaldt steht für Kiels Werftvermögen.",
-  "new": "August Howaldt gründete 1838 mit Johann Schweffel in Kiel eine Maschinenbauanstalt. Sein Sohn Georg Howaldt gründete 1876 an der Kieler Förde eine Werft; 1889 wurden beide Betriebe zu den Howaldtswerken vereinigt. Howaldt steht für Kiels Werftvermögen.",
-  "reason": "August founded a machine works; his son Georg founded the shipyard.",
+  "new": "August Howaldt gründete 1838 mit Johann Schweffel in Kiel eine Maschinenbauanstalt. Sein Sohn Georg Howaldt gründete 1876 an der Kieler Förde eine Werft; 1889 wurden beide Betriebe zu den Howaldtswerken vereinigt.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
   "source": "https://de.wikipedia.org/wiki/August_Howaldt"
  },
  {
@@ -28407,9 +28589,35 @@
    "aboutEn"
   ],
   "old": "August Howaldt founded yards that grew into major Kiel shipbuilding firms. Family capital industrialised the firth harbour. Howaldt stands for Kiel’s yard wealth.",
-  "new": "In 1838 August Howaldt and Johann Schweffel founded an engineering works in Kiel. His son Georg Howaldt founded a shipyard on the Kiel Fjord in 1876; in 1889 the two firms were merged into the Howaldtswerke. Howaldt stands for Kiel’s yard wealth.",
-  "reason": "Same facts in English.",
+  "new": "In 1838 August Howaldt and Johann Schweffel founded an engineering works in Kiel. His son Georg Howaldt founded a shipyard on the Kiel Fjord in 1876; in 1889 the two firms were merged into the Howaldtswerke.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
   "source": "https://de.wikipedia.org/wiki/August_Howaldt"
+ },
+ {
+  "file": "family",
+  "path": [
+   "kiel",
+   "powerful",
+   1,
+   "aboutDe"
+  ],
+  "old": "Unter Krupp wurde Kiel zum Kriegs- und Handelsschiffbau-Zentrum. Die Industriellendynastie steuerte lokal Tausende Arbeitsplätze. Der Name Krupp ist Teil von Kiels Marine-Industriegeschichte.",
+  "new": "Unter Krupp wurde Kiel zum Kriegs- und Handelsschiffbau-Zentrum. Die Industriellendynastie steuerte lokal Tausende Arbeitsplätze.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "kiel",
+   "powerful",
+   1,
+   "aboutEn"
+  ],
+  "old": "Under Krupp, Kiel became a war and merchant shipbuilding centre. The industrial dynasty locally steered thousands of jobs. The Krupp name is part of Kiel’s naval-industrial history.",
+  "new": "Under Krupp, Kiel became a war and merchant shipbuilding centre. The industrial dynasty locally steered thousands of jobs.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
  },
  {
   "file": "family",
@@ -28735,8 +28943,8 @@
    "aboutDe"
   ],
   "old": "Als Kurfürsten steuerten sie Politik und Einkünfte der Stadt und des Erzstifts. Dom und Residenz zeigen geistliche Herrschaftsarchitektur. Ohne diese Dynastie kirchlicher Fürsten fehlt Mainz’ mittelalterliche Machtgeschichte.",
-  "new": "Als Kurfürsten steuerten sie Politik und Einkünfte der Stadt und des Erzstifts. Dom und Residenz zeigen geistliche Herrschaftsarchitektur. Ohne diese Reihe geistlicher Fürsten fehlt Mainz’ mittelalterliche Machtgeschichte.",
-  "reason": "Archbishops are not a dynasty.",
+  "new": "Als Kurfürsten steuerten sie Politik und Einkünfte der Stadt und des Erzstifts. Dom und Residenz zeigen geistliche Herrschaftsarchitektur.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
   "source": null
  },
  {
@@ -28748,8 +28956,8 @@
    "aboutEn"
   ],
   "old": "As electors they steered politics and revenues of the city and archbishopric. Cathedral and residence show ecclesiastical ruling architecture. Without this dynasty of prince-bishops Mainz’s medieval power history is missing.",
-  "new": "As electors they steered politics and revenues of the city and archbishopric. Cathedral and residence show ecclesiastical ruling architecture. Without this line of prince-archbishops Mainz’s medieval power history is missing.",
-  "reason": "Match the German.",
+  "new": "As electors they steered politics and revenues of the city and archbishopric. Cathedral and residence show ecclesiastical ruling architecture.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
   "source": null
  },
  {
@@ -28983,8 +29191,8 @@
    "aboutDe"
   ],
   "old": "Die Wittelsbacher machten München zur Residenz und barocken Hauptstadt. Schlösser wie die Residenz und Nymphenburg erzählen ihre Herrschaft. Bis heute ist der Dynastiename mit Bayerns Hauptstadt identisch.",
-  "new": "Die Wittelsbacher machten München zur Residenz und barocken Hauptstadt. Schlösser wie die Residenz und Nymphenburg erzählen ihre Herrschaft. Bis heute ist der Dynastiename eng mit Bayerns Hauptstadt verbunden.",
-  "reason": "A dynasty name cannot be \"identical\" with a city.",
+  "new": "Die Wittelsbacher machten München zur Residenz und barocken Hauptstadt. Schlösser wie die Residenz und Nymphenburg erzählen ihre Herrschaft.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
   "source": null
  },
  {
@@ -28996,8 +29204,8 @@
    "aboutEn"
   ],
   "old": "The Wittelsbachs made Munich a residence and baroque capital. Palaces such as the Residenz and Nymphenburg tell their rule. The dynastic name is still identical with Bavaria’s capital.",
-  "new": "The Wittelsbachs made Munich a residence and baroque capital. Palaces such as the Residenz and Nymphenburg tell their rule. The dynastic name is still closely tied to Bavaria’s capital.",
-  "reason": "Match the German.",
+  "new": "The Wittelsbachs made Munich a residence and baroque capital. Palaces such as the Residenz and Nymphenburg tell their rule.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
   "source": null
  },
  {
@@ -29009,8 +29217,8 @@
    "aboutDe"
   ],
   "old": "Obwohl die Gründung in Berlin lag, verlagerte Siemens den Konzernsitz nach München und prägte die Stadt als Hightech-Standort. Die Familie steht für Elektrotechnikvermögen von europäischem Rang. Stiftungen und Standorte verbinden den Namen fest mit München.",
-  "new": "Obwohl die Gründung in Berlin lag, verlagerte Siemens den Konzernsitz nach München und prägte die Stadt als Hightech-Standort. Die Familie steht für Elektrotechnikvermögen von europäischem Rang. Standorte verbinden den Namen fest mit München.",
-  "reason": "foundations in Munich not looked up or confirmed",
+  "new": "Obwohl die Gründung in Berlin lag, verlagerte Siemens den Konzernsitz nach München und prägte die Stadt als Hightech-Standort.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
   "source": "https://de.wikipedia.org/wiki/Siemens"
  },
  {
@@ -29022,8 +29230,8 @@
    "aboutEn"
   ],
   "old": "Though founded in Berlin, Siemens moved its group seat to Munich and shaped the city as a high-tech hub. The family stands for electrical-engineering wealth of European rank. Foundations and sites bind the name firmly to Munich.",
-  "new": "Though founded in Berlin, Siemens moved its group seat to Munich and shaped the city as a high-tech hub. The family stands for electrical-engineering wealth of European rank. Sites bind the name firmly to Munich.",
-  "reason": "foundations in Munich not looked up or confirmed",
+  "new": "Though founded in Berlin, Siemens moved its group seat to Munich and shaped the city as a high-tech hub.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
   "source": "https://de.wikipedia.org/wiki/Siemens"
  },
  {
@@ -29061,8 +29269,8 @@
    "aboutDe"
   ],
   "old": "Herbert Quandt rettete BMW 1959 vor der Übernahme durch Daimler und baute den Münchner Autokonzern aus; die Familie hält bis heute einen großen BMW-Aktienanteil. Früheres Industrievermögen der Quandts (u. a. Günther Quandt) und später Altana verstärkten den Reichtum. München als BMW-Sitz ist der wirtschaftliche Bezug.",
-  "new": "Nachdem Kleinaktionäre und Händler 1959 eine Übernahme durch Daimler-Benz verhindert hatten, sanierte Herbert Quandt BMW ab 1960 und baute den Münchner Autokonzern aus; die Familie hält bis heute einen großen BMW-Aktienanteil. Früheres Industrievermögen der Quandts (u. a. Günther Quandt) und später Altana verstärkten den Reichtum. München als BMW-Sitz ist der wirtschaftliche Bezug.",
-  "reason": "The 1959 takeover was blocked by small shareholders and dealers; Quandt’s restructuring followed.",
+  "new": "Nachdem Kleinaktionäre und Händler 1959 eine Übernahme durch Daimler-Benz verhindert hatten, sanierte Herbert Quandt BMW ab 1960 und baute den Münchner Autokonzern aus; die Familie hält bis heute einen großen BMW-Aktienanteil. Früheres Industrievermögen der Quandts (u. a. Günther Quandt) und später Altana verstärkten den Reichtum. BMW hat seinen Sitz in München.",
+  "reason": "rewritten without the editor’s wording, from the facts already there",
   "source": "https://de.wikipedia.org/wiki/Herbert_Quandt"
  },
  {
@@ -29074,8 +29282,8 @@
    "aboutEn"
   ],
   "old": "Herbert Quandt rescued BMW from a Daimler takeover in 1959 and built up the Munich carmaker; the family still holds a large BMW stake. Earlier Quandt industrial wealth (including Günther Quandt) and later Altana added to the fortune. Munich as BMW’s seat is the economic reference.",
-  "new": "After small shareholders and dealers had blocked a Daimler-Benz takeover in 1959, Herbert Quandt restructured BMW from 1960 and built up the Munich carmaker; the family still holds a large BMW stake. Earlier Quandt industrial wealth (including Günther Quandt) and later Altana added to the fortune. Munich as BMW’s seat is the economic reference.",
-  "reason": "Same fact in English.",
+  "new": "After small shareholders and dealers had blocked a Daimler-Benz takeover in 1959, Herbert Quandt restructured BMW from 1960 and built up the Munich carmaker; the family still holds a large BMW stake. Earlier Quandt industrial wealth (including Günther Quandt) and later Altana added to the fortune. BMW is headquartered in Munich.",
+  "reason": "rewritten without the editor’s wording, from the facts already there",
   "source": "https://de.wikipedia.org/wiki/Herbert_Quandt"
  },
  {
@@ -29215,6 +29423,58 @@
   "path": [
    "potsdam",
    "powerful",
+   1,
+   "aboutDe"
+  ],
+  "old": "Ludwig Persius und Verwandte prägten Schloss- und Villenbauten. Hofaufträge schufen Status und Einkommen. Potsdam ist untrennbar mit dem Namen verbunden.",
+  "new": "Ludwig Persius und Verwandte prägten Schloss- und Villenbauten. Hofaufträge schufen Status und Einkommen.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "potsdam",
+   "powerful",
+   1,
+   "aboutEn"
+  ],
+  "old": "Ludwig Persius and relatives shaped palace and villa buildings. Court commissions created status and income. Potsdam is inseparable from the name.",
+  "new": "Ludwig Persius and relatives shaped palace and villa buildings. Court commissions created status and income.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "potsdam",
+   "powerful",
+   2,
+   "aboutDe"
+  ],
+  "old": "Peter Joseph Lenné prägte als Gartendirektor die Parklandschaft von Sanssouci und Potsdam. Hofämter und Planungsaufträge trugen seinen Einfluss. Potsdam ist untrennbar mit seinem Namen verbunden.",
+  "new": "Peter Joseph Lenné prägte als Gartendirektor die Parklandschaft von Sanssouci und Potsdam. Hofämter und Planungsaufträge trugen seinen Einfluss.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "potsdam",
+   "powerful",
+   2,
+   "aboutEn"
+  ],
+  "old": "Peter Joseph Lenné shaped the Sanssouci and Potsdam park landscape as garden director. Court offices and planning commissions fed his influence. Potsdam is inseparable from his name.",
+  "new": "Peter Joseph Lenné shaped the Sanssouci and Potsdam park landscape as garden director. Court offices and planning commissions fed his influence.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "potsdam",
+   "powerful",
    3,
    "aboutEn"
   ],
@@ -29309,8 +29569,8 @@
    "aboutDe"
   ],
   "old": "Schloss und barocke Stadtagenda gehen auf die Fürsten von Nassau-Saarbrücken zurück. Sie formten die Residenz am Saarufer. Die Dynastie ist das historische Macht-Symbol der Stadt.",
-  "new": "Schloss und Stadtgestaltung gehen auf die Fürsten von Nassau-Saarbrücken zurück. Sie formten die Residenz am Saarufer. Die Dynastie ist das historische Macht-Symbol der Stadt.",
-  "reason": "baroque townscape not confirmed",
+  "new": "Schloss und Stadtgestaltung gehen auf die Fürsten von Nassau-Saarbrücken zurück. Sie formten die Residenz am Saarufer.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
   "source": "https://de.wikipedia.org/wiki/Nassau-Saarbr%C3%BCcken"
  },
  {
@@ -29322,8 +29582,8 @@
    "aboutEn"
   ],
   "old": "The palace and baroque urban agenda go back to the princes of Nassau-Saarbrücken. They shaped the residence on the Saar. The dynasty is the city’s historic power symbol.",
-  "new": "The palace and townscape go back to the princes of Nassau-Saarbrücken. They shaped the residence on the Saar. The dynasty is the city’s historic power symbol.",
-  "reason": "baroque townscape not confirmed",
+  "new": "The palace and townscape go back to the princes of Nassau-Saarbrücken. They shaped the residence on the Saar.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
   "source": "https://de.wikipedia.org/wiki/Nassau-Saarbr%C3%BCcken"
  },
  {
@@ -29335,8 +29595,8 @@
    "aboutDe"
   ],
   "old": "Die Stumms bauten Hütten- und Kohlevermögen im Saarrevier auf und wirkten politisch. Saarbrücken als Regionalzentrum lag in ihrem Einflussraum. Die Familie steht für Montanmacht an der Saar.",
-  "new": "Die Stumms bauten ein Hüttenvermögen im Saarrevier auf und wirkten politisch. Saarbrücken als Regionalzentrum lag in ihrem Einflussraum. Die Familie steht für Montanmacht an der Saar.",
-  "reason": "coal holdings not confirmed",
+  "new": "Die Stumms bauten ein Hüttenvermögen im Saarrevier auf und wirkten politisch. Saarbrücken als Regionalzentrum lag in ihrem Einflussraum.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
   "source": "https://de.wikipedia.org/wiki/Carl_Friedrich_Stumm"
  },
  {
@@ -29348,8 +29608,8 @@
    "aboutEn"
   ],
   "old": "The Stumms built iron and coal wealth in the Saar district and acted politically. Saarbrücken as regional centre lay in their sphere. The family stands for heavy-industry power on the Saar.",
-  "new": "The Stumms built iron wealth in the Saar district and acted politically. Saarbrücken as regional centre lay in their sphere. The family stands for heavy-industry power on the Saar.",
-  "reason": "coal holdings not confirmed",
+  "new": "The Stumms built iron wealth in the Saar district and acted politically. Saarbrücken as regional centre lay in their sphere.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
   "source": "https://de.wikipedia.org/wiki/Carl_Friedrich_Stumm"
  },
  {
@@ -29377,6 +29637,32 @@
   "new": "https://de.wikipedia.org/wiki/Carl_Friedrich_Stumm",
   "reason": "Label follows the new source.",
   "source": "https://de.wikipedia.org/wiki/Carl_Friedrich_Stumm"
+ },
+ {
+  "file": "family",
+  "path": [
+   "saarbruecken",
+   "powerful",
+   2,
+   "aboutDe"
+  ],
+  "old": "Röchling-Werke prägten Kohle-und-Stahl-Kapital der Region um Saarbrücken. Die Familie gehörte zu den großen Montanakteuren Südwest-Deutschlands. Ihr Name bleibt mit der Schwerindustrie der Saar verknüpft.",
+  "new": "Röchling-Werke prägten Kohle-und-Stahl-Kapital der Region um Saarbrücken. Die Familie gehörte zu den großen Montanakteuren Südwest-Deutschlands.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "saarbruecken",
+   "powerful",
+   2,
+   "aboutEn"
+  ],
+  "old": "Röchling works shaped coal-and-steel capital in the Saarbrücken region. The family ranked among Southwest Germany’s great heavy-industry actors. Their name stays tied to Saar heavy industry.",
+  "new": "Röchling works shaped coal-and-steel capital in the Saarbrücken region. The family ranked among Southwest Germany’s great heavy-industry actors.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
  },
  {
   "file": "family",
@@ -29592,6 +29878,32 @@
   "path": [
    "schwerin",
    "powerful",
+   0,
+   "aboutDe"
+  ],
+  "old": "Das Schweriner Schloss ist dynastische Machtarchitektur der Mecklenburger. Hofstaat und Verwaltung machten die Stadt zur Residenz. Ohne diese Familie fehlt Schwerins historisches Zentrum.",
+  "new": "Das Schweriner Schloss ist dynastische Machtarchitektur der Mecklenburger. Hofstaat und Verwaltung machten die Stadt zur Residenz.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "schwerin",
+   "powerful",
+   0,
+   "aboutEn"
+  ],
+  "old": "Schwerin Palace is dynastic power architecture of the Mecklenburgs. Court and administration made the city a residence. Without this family Schwerin’s historic centre is missing.",
+  "new": "Schwerin Palace is dynastic power architecture of the Mecklenburgs. Court and administration made the city a residence.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "schwerin",
+   "powerful",
    2,
    "aboutDe"
   ],
@@ -29736,12 +30048,38 @@
   "path": [
    "stuttgart",
    "powerful",
+   0,
+   "aboutDe"
+  ],
+  "old": "Herzöge und Könige von Württemberg bauten Schlossplatz und Residenzkultur in Stuttgart aus. Die Dynastie verband den Südwesten mit europäischen Höfen. Ohne sie fehlt Stuttgarts monarchischer Kern.",
+  "new": "Herzöge und Könige von Württemberg bauten Schlossplatz und Residenzkultur in Stuttgart aus. Die Dynastie verband den Südwesten mit europäischen Höfen.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "stuttgart",
+   "powerful",
+   0,
+   "aboutEn"
+  ],
+  "old": "Dukes and kings of Württemberg expanded the palace square and residence culture in Stuttgart. The dynasty linked the Southwest to European courts. Without them Stuttgart’s monarchical core is missing.",
+  "new": "Dukes and kings of Württemberg expanded the palace square and residence culture in Stuttgart. The dynasty linked the Southwest to European courts.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "stuttgart",
+   "powerful",
    1,
    "aboutDe"
   ],
   "old": "Robert Bosch gründete in Stuttgart ein Weltunternehmen der Elektrotechnik und Kfz-Technik. Stiftungen der Familie prägen Bildung und Gesellschaft in der Region. Der Name Bosch ist mit Stuttgarts Industrieidentität identisch.",
-  "new": "Robert Bosch gründete in Stuttgart ein Weltunternehmen der Elektrotechnik und Kfz-Technik. Stiftungen der Familie prägen Bildung und Gesellschaft in der Region. Der Name Bosch ist eng mit Stuttgarts Industrieidentität verbunden.",
-  "reason": "\"identisch\" is wrong here.",
+  "new": "Robert Bosch gründete in Stuttgart ein Weltunternehmen der Elektrotechnik und Kfz-Technik. Stiftungen der Familie prägen Bildung und Gesellschaft in der Region.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
   "source": null
  },
  {
@@ -29753,8 +30091,34 @@
    "aboutEn"
   ],
   "old": "Robert Bosch founded a global electrical and automotive-tech company in Stuttgart. Family foundations shape education and civic life in the region. The Bosch name is identical with Stuttgart’s industrial identity.",
-  "new": "Robert Bosch founded a global electrical and automotive-tech company in Stuttgart. Family foundations shape education and civic life in the region. The Bosch name is closely tied to Stuttgart’s industrial identity.",
-  "reason": "Match the German.",
+  "new": "Robert Bosch founded a global electrical and automotive-tech company in Stuttgart. Family foundations shape education and civic life in the region.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "stuttgart",
+   "powerful",
+   2,
+   "aboutDe"
+  ],
+  "old": "Das Unternehmen Porsche und die Eigentümerfamilie Piëch/Porsche verknüpfen Stuttgart mit Sportwagenvermögen. Werke und Museen in Zuffenhausen machen den Namen sichtbar. Die Dynastie gehört zu den einflussreichsten Industriefamilien der Region.",
+  "new": "Das Unternehmen Porsche und die Eigentümerfamilie Piëch/Porsche verknüpfen Stuttgart mit Sportwagenvermögen. In Zuffenhausen befinden sich Werke und Museen. Die Dynastie gehört zu den einflussreichsten Industriefamilien der Region.",
+  "reason": "rewritten without the editor’s wording, from the facts already there",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "stuttgart",
+   "powerful",
+   2,
+   "aboutEn"
+  ],
+  "old": "Porsche AG and the Piëch/Porsche owning family link Stuttgart to sports-car wealth. Plants and museums in Zuffenhausen make the name visible. The dynasty ranks among the region’s most influential industrial families.",
+  "new": "Porsche AG and the Piëch/Porsche owning family link Stuttgart to sports-car wealth. Plants and museums are in Zuffenhausen. The dynasty ranks among the region’s most influential industrial families.",
+  "reason": "rewritten without the editor’s wording, from the facts already there",
   "source": null
  },
  {
