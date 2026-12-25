@@ -1,8 +1,9 @@
 #!/usr/bin/env node
 // Real headless Chrome over file://, network off. Usage:
-//   node scripts/next/browser-check.mjs <cc|world> [--port N] [--pages a,b|all] [--dir <next folder>]
+//   node scripts/next/browser-check.mjs <cc|world> [--port N] [--pages a,b|all] [--dir <next folder>] [--keep-shots]
 // `world` runs only the World page test; `de` runs it too.
 // Default sample: home, 3 cities (first, longest name, last on the route), 2 states. Exit 1 on any failure.
+// The work folder in the temp folder is removed at the end; screenshots stay after a failure or with --keep-shots.
 import { spawn } from 'node:child_process';
 import { createRequire } from 'node:module';
 import { cpSync, copyFileSync, existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, renameSync, rmdirSync, statSync, symlinkSync, writeFileSync } from 'node:fs';
@@ -15,12 +16,14 @@ const SCRIPTS = dirname(fileURLToPath(import.meta.url));
 const REPO = resolve(SCRIPTS, '..', '..');
 const argv = process.argv.slice(2);
 const opt = (name) => { const i = argv.indexOf(name); return i >= 0 ? argv.splice(i, 2)[1] : undefined; };
+const keepShots = argv.includes('--keep-shots');
+if (keepShots) argv.splice(argv.indexOf('--keep-shots'), 1);
 const port = Number(opt('--port') || 0); // 0: Chrome picks a free one, so parallel runs never collide
 const pagesArg = opt('--pages');
 const NEXT = resolve(opt('--dir') || join(REPO, 'next'));
 const cc = argv[0];
 if (!/^(de|cn|us|es|it|ru|uk|world)$/.test(cc || '')) {
-  console.log('usage: node scripts/next/browser-check.mjs <de|cn|us|es|it|ru|uk|world> [--port N] [--pages a,b|all] [--dir <next folder>]');
+  console.log('usage: node scripts/next/browser-check.mjs <de|cn|us|es|it|ru|uk|world> [--port N] [--pages a,b|all] [--dir <next folder>] [--keep-shots]');
   process.exit(1);
 }
 const sub = cc === 'de' ? '' : `${cc}/`;
@@ -36,6 +39,8 @@ const SHOTS = join(WORK, 'shots');
 mkdirSync(SHOTS);
 console.log(`screenshots: ${SHOTS}`);
 const links = []; // junctions into the repo, removed by name before the temp folder is deleted
+let chrome = null;
+let dead = null; // why Chrome is not running any more
 const link = (from, to) => { symlinkSync(from, to, 'junction'); links.push(to); };
 
 // A copy of the site under a temp root, with photos linked in. Only the named pages are copied.
@@ -91,6 +96,39 @@ function takeSlot() {
 }
 const freeSlot = () => { if (slot && holder(slot) === process.pid) rmSync(slot, { recursive: true, force: true }); slot = null; };
 process.on('exit', freeSlot);
+
+/* ---------- the work folder ---------- */
+// WORK holds junctions into the repo, so it is never deleted recursively: the links go first, by name,
+// then the known sub-folders, then WORK itself with a plain rmdir, which fails on anything unexpected.
+function removeWork(work, links, keepShots) {
+  for (const l of links) { try { rmdirSync(l); } catch { /* left in place rather than followed */ } }
+  if (!links.every((l) => !existsSync(l))) { console.log(`a link into the project could not be removed, so nothing was deleted in: ${work}`); return; }
+  const until = Date.now() + 3000; // Chrome's child processes may hold the profile a moment longer
+  for (const name of ['site', 'modes', 'profile', ...(keepShots ? [] : ['shots'])]) {
+    const dir = join(work, name);
+    for (;;) {
+      try { rmSync(dir, { recursive: true, force: true }); } catch { /* a file is still held */ }
+      if (!existsSync(dir) || Date.now() > until) break;
+      Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, 100); // an exit handler cannot await
+    }
+  }
+  const shots = join(work, 'shots');
+  try { rmdirSync(shots); } catch { /* gone already, or it has screenshots */ }
+  const kept = keepShots && existsSync(shots);
+  if (!kept) { try { rmdirSync(work); } catch { /* reported below */ } }
+  const left = existsSync(work) ? readdirSync(work).filter((n) => !(kept && n === 'shots')) : [];
+  if (left.length || (!kept && existsSync(work))) console.log(`could not remove ${left.join(', ') || 'the folder'} from: ${work}`);
+  if (kept) console.log(`screenshots kept: ${shots}`);
+}
+let removed = false;
+function cleanUp(failed) {
+  if (removed) return;
+  removed = true;
+  try { removeWork(WORK, links, keepShots || failed); } catch (e) { console.log(`could not clean up ${WORK}: ${e.message}`); }
+}
+// covers the watchdog, Ctrl+C, an uncaught error and the early exits; a process killed from outside
+// (taskkill /F, process.kill) runs none of it and leaves the folder, links included
+process.on('exit', (code) => { if (chrome && !dead) chrome.kill(); cleanUp(code !== 0); });
 for (const sig of ['SIGINT', 'SIGTERM', 'SIGHUP']) process.on(sig, () => process.exit(1)); // runs the line above
 {
   const asked = Date.now();
@@ -109,13 +147,11 @@ const answers = (p) => fetch(`http://127.0.0.1:${p}/json/version`, { signal: Abo
 if (port && await answers(port)) { console.log(`FAIL port ${port} is already in use; leave --port out to get a free one`); process.exit(1); }
 // no file-access flags: the pages must work as a double-clicked file does
 const launched = Date.now();
-const chrome = spawn(CHROME, ['--headless=new', '--disable-gpu', '--no-first-run',
+chrome = spawn(CHROME, ['--headless=new', '--disable-gpu', '--no-first-run',
   '--disable-background-timer-throttling', '--disable-renderer-backgrounding', '--disable-backgrounding-occluded-windows',
   `--remote-debugging-port=${port}`, `--user-data-dir=${profile}`, 'about:blank'], { stdio: 'ignore' });
-let dead = null; // why Chrome is not running any more
 chrome.on('error', (e) => { dead = e.message; });
 chrome.on('exit', (code, signal) => { dead = `exit code ${code ?? signal}`; });
-process.on('exit', () => { if (!dead) chrome.kill(); });
 
 function connect(url) {
   return new Promise((done, bad) => {
@@ -557,10 +593,7 @@ finally {
     chrome.kill();
     await Promise.race([gone, sleep(5000)]);
   }
-  for (const l of links) { try { rmdirSync(l); } catch { /* left in place rather than followed */ } }
-  if (links.every((l) => !existsSync(l))) {
-    for (const d of ['site', 'modes', 'profile']) { try { rmSync(join(WORK, d), { recursive: true, force: true }); } catch { /* Chrome may still hold a file */ } }
-  }
+  cleanUp(fails.length > 0);
 }
 console.log(`${cc}: ${passes} passed, ${fails.length} failed in ${((Date.now() - t0) / 1000).toFixed(1)} s`);
 process.exit(fails.length ? 1 : 0);
