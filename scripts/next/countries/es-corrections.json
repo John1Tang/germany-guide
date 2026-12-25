@@ -23835,19 +23835,6 @@
   "path": [
    "santiago",
    "powerful",
-   3,
-   "aboutEn"
-  ],
-  "old": "Pilgrim economy and church building hung on his work. He shaped the early city elite.",
-  "new": "Pilgrim economy and church building hung on his work. He shaped the early city elite.",
-  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
-  "source": null
- },
- {
-  "file": "family",
-  "path": [
-   "santiago",
-   "powerful",
    4,
    "originDe"
   ],

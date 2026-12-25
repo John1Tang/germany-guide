@@ -13298,19 +13298,6 @@
    "liverpool",
    "powerful",
    0,
-   "aboutDe"
-  ],
-  "old": "Booth Steamship Company verband die Stadt mit Südamerika. Familienkapital hing an Frachtraten und Überseelinien.",
-  "new": "Booth Steamship Company verband die Stadt mit Südamerika. Familienkapital hing an Frachtraten und Überseelinien.",
-  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
-  "source": null
- },
- {
-  "file": "family",
-  "path": [
-   "liverpool",
-   "powerful",
-   0,
    "aboutEn"
   ],
   "old": "Booth Steamship Company linked the city to South America. Family capital hung on freight rates and overseas lines. The name belongs to the Mersey’s documented shipowning elite.",

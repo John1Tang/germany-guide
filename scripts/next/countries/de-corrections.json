@@ -27188,19 +27188,6 @@
    "berlin",
    "powerful",
    4,
-   "aboutDe"
-  ],
-  "old": "Werner von Siemens gründete in Berlin ein Elektroimperium. Familien- und Stiftungsvermögen prägten Wissenschaft und Stadt.",
-  "new": "Werner von Siemens gründete in Berlin ein Elektroimperium. Familien- und Stiftungsvermögen prägten Wissenschaft und Stadt.",
-  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
-  "source": "https://en.wikipedia.org/wiki/Siemens_family"
- },
- {
-  "file": "family",
-  "path": [
-   "berlin",
-   "powerful",
-   4,
    "aboutEn"
   ],
   "old": "Werner von Siemens built an electrical empire in Berlin. Family and foundation wealth shaped science and the city. The name ranks among Berlin’s clearest industrial houses.",

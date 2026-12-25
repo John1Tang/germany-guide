@@ -87980,19 +87980,6 @@
    "austin",
    "powerful",
    4,
-   "aboutEn"
-  ],
-  "old": "The governorship and later wealth overlapped. Austin was the seat of government.",
-  "new": "The governorship and later wealth overlapped. Austin was the seat of government.",
-  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
-  "source": null
- },
- {
-  "file": "family",
-  "path": [
-   "austin",
-   "powerful",
-   4,
    "originDe"
   ],
   "old": "Hogg war eine Texas Politiker- und Öl-/Landfamilie mit Austin-Bezug.",
@@ -94190,19 +94177,6 @@
   ],
   "old": "Kaffeehandel und Mäzenatentum schufen sichtbares Vermögen. Cheekwood trägt den Namen. Nashville ist der Bezug.",
   "new": "Kaffeehandel und Mäzenatentum schufen sichtbares Vermögen. Cheekwood trägt den Namen.",
-  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
-  "source": null
- },
- {
-  "file": "family",
-  "path": [
-   "nashville",
-   "powerful",
-   3,
-   "aboutEn"
-  ],
-  "old": "Coffee trade and patronage created visible wealth. Cheekwood bears the name.",
-  "new": "Coffee trade and patronage created visible wealth. Cheekwood bears the name.",
   "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
   "source": null
  },
