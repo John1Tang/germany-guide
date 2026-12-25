@@ -819,17 +819,48 @@ function checkDialogueRepeats(C) {
   console.log(`${C.cc} repeated lines: ${repeated}/${total} (${((100 * repeated) / (total || 1)).toFixed(1)} %) of ${main.length} main cities' lines are also in other cities; own dialogues: ${each.join(', ') || 'none'}`);
 }
 
+// The drops of a corrections file, worked out from the raw data: names are checked there, each item is found
+// again in the replayed pack (by its index, or by name if a correction rewrote the whole list), paths are moved
+// past the dropped items, and the items removed (highest index first).
+function replayDrops(original, pack, drops, fixes) {
+  const found = drops.flatMap((d) => {
+    const name = (d.old || {}).name;
+    if ((at(original[d.file], d.path) || {}).name !== name) fail(d.w, '"old.name" does not match the data');
+    if (!d.reason) fail(d.w, '"reason" is missing');
+    const listPath = d.path.slice(0, -1);
+    const rewritten = fixes.some((c) => c.file === d.file && c.path.length <= listPath.length && c.path.every((k, i) => listPath[i] === k));
+    const i = rewritten ? array(at(pack[d.file], listPath)).findIndex((x) => x.name === name) : d.path[d.path.length - 1];
+    if (i < 0) { fail(d.w, `"${name}" is not in the rewritten list`); return []; }
+    return [{ ...d, path: listPath.concat(i) }];
+  });
+  const last = (d) => d.path[d.path.length - 1];
+  const inList = (d, file, p) => d.file === file && p.length >= d.path.length && d.path.slice(0, -1).every((k, i) => p[i] === k);
+  return {
+    moved(file, p) {
+      if (found.some((d) => inList(d, file, p) && p[d.path.length - 1] === last(d))) return null;
+      return p.map((k, i) => (typeof k === 'number' ? k - found.filter((d) => d.path.length === i + 1 && inList(d, file, p) && last(d) < k).length : k));
+    },
+    apply() {
+      const lists = found.map((d) => [d, at(pack[d.file], d.path.slice(0, -1))]);
+      return lists.sort((a, b) => last(b[0]) - last(a[0])).flatMap(([d, list]) => list.splice(last(d), 1));
+    },
+  };
+}
+
 // Corrections, then the photo overlay, replayed on the raw data and compared with what the loader gives.
 function checkCorrections(C, loaded) {
   const fixes = readList(`${C.cc}-corrections.json`).map((c, i) => ({ ...c, w: `${C.cc}-corrections.json [${i}] ${c.path.join('.')}` }));
   const photos = readList(`${C.cc}-photos.json`).map((c, i) => ({ ...c, photo: true, w: `${C.cc}-photos.json [${i}] ${c.path.join('.')}` }));
-  const list = fixes.concat(photos);
+  const drops = fixes.filter((c) => c.drop);
+  const list = fixes.filter((c) => !c.drop).concat(photos);
   const pack = { data: loaded.DATA, life: loaded.LIFE, famous: loaded.FAMOUS, family: loaded.FAMILY };
   const current = JSON.stringify(pack);
   const own = ownDialogues(C.cc);
   const replaced = []; // long lines of the dialogues the own ones replace
-  if (list.length || own.length) {
+  const removed = []; // what the drops took out
+  if (list.length || drops.length || own.length) {
     const now = rawPack(loaded.config);
+    const applied = []; // value entries to find in what the loader gave
     // an own dialogue replaces whatever a correction did to that conversation
     const overridden = (c) => c.file === 'data' && c.path[0] === 'cities' && c.path[2] === 'conversations' && own.some((x) => x.city === c.path[1] && x.level === c.path[3]);
     const key = (c) => `${c.file}\n${c.path.join('\n')}\n`;
@@ -840,8 +871,25 @@ function checkCorrections(C, loaded) {
       c.path.slice(0, -1).forEach((k) => { node = node[k]; });
       node[c.path[c.path.length - 1]] = c.new;
       const later = list.slice(i + 1).some((d) => key(d).startsWith(key(c)));
-      if (!later && !overridden(c) && JSON.stringify(at(pack[c.file], c.path)) !== JSON.stringify(c.new)) fail(c.w, 'entry is not applied by the loader');
+      if (!later && !overridden(c)) applied.push(c);
     });
+    const dropped = replayDrops(rawPack(loaded.config), now, drops, list);
+    removed.push(...dropped.apply());
+    // after the drops, `now` is what the loader must have at every corrected path
+    for (const c of applied) {
+      const to = dropped.moved(c.file, c.path); // null: a drop took the item
+      if (to && JSON.stringify(at(pack[c.file], to)) !== JSON.stringify(at(now[c.file], to))) fail(c.w, 'entry is not applied by the loader');
+    }
+    for (const d of drops) {
+      const list_ = dropped.moved(d.file, d.path.slice(0, -1));
+      if (JSON.stringify(at(pack[d.file], list_)) !== JSON.stringify(at(now[d.file], list_))) fail(d.w, 'drop is not applied by the loader');
+      if (d.file === 'famous') {
+        const f = object(pack.famous[d.path[0]]);
+        for (const [field, n] of Object.entries(object(f.fieldCounts))) {
+          if (array(f.spans).flatMap((s) => s.people).filter((p) => p.field === field).length !== n) fail(d.w, `fieldCounts.${field} is not recounted`);
+        }
+      }
+    }
     for (const { city, level } of own) {
       for (const l of array(object(at(now.data, ['cities', city, 'conversations', level])).lines)) {
         if (l.de.length >= 30 && !current.includes(JSON.stringify(l.de).slice(1, -1))) replaced.push(norm(l.de));
@@ -850,8 +898,13 @@ function checkCorrections(C, loaded) {
   }
   // long replaced sentences and replaced or hidden photos must be gone from every page
   const gone = list.filter((c) => typeof c.old === 'string' && !current.includes(JSON.stringify(c.old).slice(1, -1)));
-  C.gone = gone.filter((c) => !isImage(c.old) && c.old.length >= 30).map((c) => norm(c.old)).concat(replaced);
-  C.goneImages = new Map(gone.filter((c) => isImage(c.old)).map((c) => [path.resolve(REPO, c.old), c.old]));
+  // dropped items: their long texts and photos must be gone too, unless something else still has them
+  const strings = (v) => (typeof v === 'string' ? [v] : v && typeof v === 'object' ? Object.values(v).flatMap(strings) : []);
+  const lost = removed.flatMap(strings).filter((s) => !current.includes(JSON.stringify(s).slice(1, -1)));
+  C.gone = gone.filter((c) => !isImage(c.old) && c.old.length >= 30).map((c) => norm(c.old)).concat(replaced,
+    lost.filter((s) => !isImage(s) && !/^https?:/.test(s) && s.length >= 30).map(norm));
+  C.goneImages = new Map(gone.filter((c) => isImage(c.old)).map((c) => c.old).concat(lost.filter(isImage))
+    .map((v) => [path.resolve(REPO, v), v]));
   C.replaced = new Set(photos.map((c) => path.resolve(REPO, String(c.new))));
   if (photos.length) checkCredits(C, photos);
 }

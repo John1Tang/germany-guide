@@ -61,30 +61,19 @@ const marked = text => String(text).split(' · ').map(part => {
 
 /* ---------- city page ---------- */
 const NO_SECTION = ['Für diese Stadt ist noch kein Familiennamen-Abschnitt hinterlegt.', 'No family-name section is stored for this city yet.'];
-const NO_FAMILIES = ['Keine ausreichend belegten einflussreichen oder vermögenden Familien mit klarem Stadtbezug sind hier hinterlegt.',
-  'No sufficiently documented powerful or wealthy families with a clear city link are stored here.'];
-function fewNote(n) {
-  return n === 1
-    ? ['Nur eine besonders gut belegte, namentlich genannte Familie ist hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.',
-      'Only one especially well-documented, named family is stored here; remaining slots stay empty rather than padding with group labels.']
-    : ['Nur ' + n + ' besonders gut belegte, namentlich genannte Familien sind hier hinterlegt; die übrigen Plätze bleiben leer, statt sie mit Gruppenbegriffen zu füllen.',
-      'Only ' + n + ' especially well-documented, named families are stored here; remaining slots stay empty rather than padding with group labels.'];
-}
+const NO_FAMILIES = ['Für diese Stadt haben wir noch keine Familie mit guter Quelle gefunden.',
+  'We have not yet found a well-sourced family for this city.'];
 
-// link: { href, de, en } of the country's list for this city
+// link: { href, de, en } of the country's list for this city. The data's leads are not shown: they are one
+// template per country with the city's name filled in.
 function cityTopic(fam, link) {
   if (!fam) return pair(...NO_SECTION);
   const shown = (fam.powerful || []).filter(sourced);
+  const more = link ? '<p class="family-link"><a href="' + esc(link.href) + '">' + bi(link.de, link.en) + '</a></p>' : '';
+  if (!shown.length) return pair(fam.powerfulUnavailableDe || NO_FAMILIES[0], fam.powerfulUnavailableEn || NO_FAMILIES[1]) + more;
   const cards = shown.map(p => '<article class="family"><h3>' + marked(p.name) + '</h3>' +
     pair(p.originDe, p.originEn) + pair(p.aboutDe, p.aboutEn) + sourceLine(p) + '</article>').join('\n');
-  let html = pair(fam.leadDe, fam.leadEn);
-  if (!shown.length) html += pair(fam.powerfulUnavailableDe || NO_FAMILIES[0], fam.powerfulUnavailableEn || NO_FAMILIES[1]);
-  else {
-    html += cards;
-    if (shown.length < 5) html += pair(fam.powerfulNoteDe || fewNote(shown.length)[0], fam.powerfulNoteEn || fewNote(shown.length)[1]);
-  }
-  return html + topicVocab(fam.vocab) +
-    (link ? '<p class="family-link"><a href="' + esc(link.href) + '">' + bi(link.de, link.en) + '</a></p>' : '');
+  return cards + (shown.length < 5 ? pair(fam.powerfulNoteDe, fam.powerfulNoteEn) : '') + topicVocab(fam.vocab) + more;
 }
 
 /* ---------- common names ---------- */

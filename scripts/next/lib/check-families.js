@@ -37,9 +37,10 @@ function checkCityFamilies(h, C, where, doc, slug, tvocab) {
   const has = (str) => { if (str && !h.visible(topic).includes(h.norm(str))) h.fail(w, `missing text: "${str.slice(0, 80)}"`); };
   const say = (el, de, en) => { h.speakIn(w, el, 'de', de); h.speakIn(w, el, 'en', en); };
   if (!fam) return has('Für diese Stadt ist noch kein Familiennamen-Abschnitt hinterlegt.');
-  say(topic, fam.leadDe, fam.leadEn);
-  tvocab('family', fam.vocab);
   const want = (fam.powerful || []).filter((p) => /^https?:\/\/\S+$/.test(p.source || ''));
+  // the leads are a per-country template and are not shown; without a family there is only one sentence
+  for (const lead of [fam.leadDe, fam.leadEn]) if (lead && h.visible(topic).includes(h.norm(lead))) h.fail(w, `template lead is shown: "${lead.slice(0, 60)}"`);
+  tvocab('family', want.length ? fam.vocab : []);
   const cards = h.all(topic, 'article.family');
   if (cards.length !== want.length) h.fail(w, `${cards.length} family cards, data has ${want.length} families with a source`);
   want.forEach((p, i) => {
@@ -49,8 +50,14 @@ function checkCityFamilies(h, C, where, doc, slug, tvocab) {
     say(card, p.aboutDe, p.aboutEn);
     if (linksOf(h, h.one(card, 'p.family-source'))[0] !== p.source) h.fail(w, `${p.name}: source link missing or not first: ${p.source.slice(0, 100)}`);
   });
-  if (!want.length) has(fam.powerfulUnavailableDe || 'Keine ausreichend belegten einflussreichen oder vermögenden Familien');
-  else if (want.length < 5) has(fam.powerfulNoteDe || (want.length === 1 ? 'Nur eine besonders gut belegte' : `Nur ${want.length} besonders gut belegte`));
+  if (!want.length) say(topic, fam.powerfulUnavailableDe || 'Für diese Stadt haben wir noch keine Familie mit guter Quelle gefunden.',
+    fam.powerfulUnavailableEn || 'We have not yet found a well-sourced family for this city.');
+  else if (want.length < 5) say(topic, fam.powerfulNoteDe, fam.powerfulNoteEn);
+  // nothing else: two texts per family's origin and description, plus the sentence or the data's note
+  const texts = want.reduce((n, p) => n + [p.originDe, p.originEn, p.aboutDe, p.aboutEn].filter(Boolean).length, 0) +
+    (!want.length ? 2 : want.length < 5 ? [fam.powerfulNoteDe, fam.powerfulNoteEn].filter(Boolean).length : 0);
+  const shown = h.all(topic, 'p.speak-text').length;
+  if (shown !== texts) h.fail(w, `${shown} texts, want ${texts}`);
   const list = lists(C).find((l) => l.cities.includes(slug));
   const href = linksOf(h, h.one(topic, 'p.family-link'));
   if (href.join() !== `index.html#${list.anchor}`) h.fail(w, `link to the common names is [${href}], want index.html#${list.anchor}`);

@@ -4,6 +4,7 @@
 //
 //   loadCountry(cc, opts?) -> { config, DATA, LIFE, FAMOUS, FAMILY }   fresh copies on every call
 // countries/<cc>-photos.json (replacement photos) is applied after the corrections.
+// A correction with "drop": true removes an item; drops run after everything else (see applyCorrections).
 // countries/<cc>-dialogues.json (a city's own dialogues) comes last and replaces DATA.cities[id].conversations[level].
 //
 //   speakerTable()           -> { role: English gloss }          every speaker a dialogue may use
@@ -65,10 +66,78 @@ function isLanguageFix(entry) {
 const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
 const has = (o, k) => Object.prototype.hasOwnProperty.call(o, k);
 
+const entryLabel = (label, i, entry) => label + ' [' + i + ']' + (entry && Array.isArray(entry.path) ? ' ' + entry.path.join('.') : '');
+
+/* ---------- drops ---------- */
+// { "file", "path", "drop": true, "old": { "name" }, "reason" } removes a notable family, a famous person, a
+// sight or a food. Paths and names are those of the original data.
+const DROP_PATHS = {
+  family: p => p.length === 3 && p[1] === 'powerful',
+  famous: p => p.length === 5 && p[1] === 'spans' && Number.isInteger(p[2]) && p[3] === 'people',
+  data: p => p.length === 4 && (p[0] === 'cities' || p[0] === 'states') && (p[2] === 'sights' || p[2] === 'food')
+};
+const step = (node, key) => (node && typeof node === 'object' && has(node, key) ? node[key] : undefined);
+
+function findDrop(pack, entry, at) {
+  const fail = why => { throw new Error(at + ': ' + why); };
+  if (entry.drop !== true) fail('"drop" must be true');
+  if (!has(pack, entry.file) || !has(DROP_PATHS, entry.file)) fail('only "data", "famous" and "family" entries can be dropped');
+  const p = entry.path;
+  if (!Array.isArray(p) || !Number.isInteger(p[p.length - 1]) || !DROP_PATHS[entry.file](p)) {
+    fail('a drop needs the path of a family, a famous person, a sight or a food');
+  }
+  if (!entry.reason) fail('"reason" is required');
+  if (has(entry, 'new')) fail('a drop has no "new"');
+  if (entry.source != null && !/^https?:\/\/\S+$/.test(entry.source)) fail('"source" must be an http(s) URL or null');
+  if (!entry.old || typeof entry.old.name !== 'string' || !entry.old.name) fail('"old.name" is required');
+  const items = p.slice(0, -1).reduce(step, pack[entry.file]);
+  const index = p[p.length - 1];
+  const item = Array.isArray(items) && index >= 0 ? items[index] : undefined;
+  if (!item) fail('unknown path');
+  if (item.name !== entry.old.name) fail('"old.name" does not match the name in the data, ' + JSON.stringify(item.name));
+  return { entry, at, items, item, index };
+}
+
+function removeDrops(pack, drops) {
+  // highest index first, so that the other indices of the same list still hold
+  for (const d of drops.slice().sort((a, b) => b.index - a.index)) {
+    const items = d.entry.path.slice(0, -1).reduce(step, pack[d.entry.file]);
+    const list = Array.isArray(items) ? items : [];
+    // In the untouched list it is the same object, or a correction rewrote it in its place. A list that a
+    // correction rewrote as a whole is searched by name.
+    let at = list.indexOf(d.item);
+    if (at < 0 && items === d.items) at = d.index;
+    else if (at < 0) {
+      const named = list.flatMap((x, i) => (x && x.name === d.entry.old.name ? [i] : []));
+      if (named.length !== 1) throw new Error(d.at + ': a correction rewrote the list, which now has ' + named.length + ' items of this name');
+      at = named[0];
+    }
+    list.splice(at, 1);
+  }
+  for (const city of new Set(drops.filter(d => d.entry.file === 'famous').map(d => d.entry.path[0]))) {
+    const f = pack.famous[city];
+    const people = f.spans.flatMap(s => s.people);
+    f.fieldCounts = f.fieldCounts || {};
+    for (const field of new Set(Object.keys(f.fieldCounts).concat(people.map(x => x.field)))) {
+      f.fieldCounts[field] = people.filter(x => x.field === field).length;
+    }
+  }
+}
+
+// Applies the value corrections and returns a function that applies the drops. The caller runs it last,
+// because other overlays (photos) also count in the original data's indices.
 function applyCorrections(pack, list, label) {
   if (!Array.isArray(list)) throw new Error(label + ': expected a JSON list');
+  const drops = [];
   list.forEach((entry, i) => {
-    const at = label + ' [' + i + ']' + (entry && Array.isArray(entry.path) ? ' ' + entry.path.join('.') : '');
+    if (!entry || !has(entry, 'drop')) return;
+    const d = findDrop(pack, entry, entryLabel(label, i, entry));
+    if (drops.some(x => x.item === d.item)) throw new Error(d.at + ': dropped twice');
+    drops.push(d);
+  });
+  list.forEach((entry, i) => {
+    if (entry && has(entry, 'drop')) return;
+    const at = entryLabel(label, i, entry);
     const fail = why => { throw new Error(at + ': ' + why); };
     if (!entry || !has(pack, entry.file)) fail('"file" must be data, life, famous or family');
     if (!Array.isArray(entry.path) || !entry.path.length) fail('"path" must be a non-empty list');
@@ -89,6 +158,7 @@ function applyCorrections(pack, list, label) {
       node[key] = JSON.parse(JSON.stringify(entry.new));
     });
   });
+  return () => removeDrops(pack, drops);
 }
 
 /* ---------- replacement photos ---------- */
@@ -188,13 +258,15 @@ function loadCountry(cc, opts) {
     family: loadGlobal(...familySource(cc, config))
   };
   const fixes = path.join(countriesDir(opts), cc + '-corrections.json');
+  let drop = () => {};
   if (fs.existsSync(fixes)) {
-    applyCorrections(pack, JSON.parse(fs.readFileSync(fixes, 'utf8').replace(/^﻿/, '')), cc + '-corrections.json');
+    drop = applyCorrections(pack, JSON.parse(fs.readFileSync(fixes, 'utf8').replace(/^﻿/, '')), cc + '-corrections.json');
   }
   const photos = path.join(countriesDir(opts), cc + '-photos.json');
   if (fs.existsSync(photos)) applyPhotos(pack, readJson(photos), cc + '-photos.json', cc, ROOT);
   const dialogues = path.join(countriesDir(opts), cc + '-dialogues.json');
   if (fs.existsSync(dialogues)) applyDialogues(pack.data, readJson(dialogues), cc + '-dialogues.json');
+  drop();
   return { config, DATA: pack.data, LIFE: pack.life, FAMOUS: pack.famous, FAMILY: pack.family };
 }
 

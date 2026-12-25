@@ -83,7 +83,7 @@ for(const cc of Object.keys(RAW)){
     fs.accessSync('scripts/next/countries/'+cc+'.js');
     const p=raw(cc),pack={data:p.DATA,life:p.LIFE,famous:p.FAMOUS};
     for(const k in pack)pack[k]=JSON.parse(JSON.stringify(pack[k]));
-    if(fs.existsSync(fixes))L.applyCorrections(pack,JSON.parse(fs.readFileSync(fixes,'utf8').replace(/^\uFEFF/,'')),cc);
+    if(fs.existsSync(fixes))L.applyCorrections(pack,JSON.parse(fs.readFileSync(fixes,'utf8').replace(/^\uFEFF/,'')).filter(e=>e.file!=='family'),cc);
     c=slots({DATA:pack.data,LIFE:pack.life,FAMOUS:pack.famous});
   }catch(e){if(e.code!=='ENOENT')throw e;config=false;}
   res[cc]={raw:r,now:c,config};
