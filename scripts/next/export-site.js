@@ -4,6 +4,7 @@
 'use strict';
 const fs = require('fs');
 const path = require('path');
+const crypto = require('crypto');
 
 const REPO = path.resolve(__dirname, '../..');
 const SRC = path.join(REPO, 'next');
@@ -221,16 +222,37 @@ function check() {
   return { files, bytes, checked, errors };
 }
 
+/* The host reads the copy over a slow mount, one round trip per folder level, so every photo sits at the
+   package root: img/cn/foo-800.webp -> cn-foo-800.webp. Identical files are written once. */
+const flat = new Map(); // source path -> file name in the package
+const flatNames = new Map(); // lower-cased flat name -> source path
+const written = new Map(); // content hash -> file name
+let savedBytes = 0;
+function flatImage(source) {
+  if (flat.has(source)) return flat.get(source);
+  if (!source.startsWith('img/') || !source.endsWith('.webp')) fail('unexpected image file: ' + source);
+  const name = source.slice(4).replace(/\//g, '-');
+  const other = flatNames.get(name.toLowerCase());
+  if (other) fail('two images need the same file name ' + name + ': ' + other + ' and ' + source);
+  flatNames.set(name.toLowerCase(), source);
+  const data = fs.readFileSync(path.join(SRC, source));
+  const hash = crypto.createHash('sha256').update(data).digest('hex');
+  if (written.has(hash)) savedBytes += data.length;
+  else { written.set(hash, name); write(name, data); }
+  flat.set(source, written.get(hash));
+  return written.get(hash);
+}
+
 function build() {
   const sources = listFiles(SRC).filter((f) => !f.startsWith('photos/'));
-  const images = new Set();
   for (const rel of sources) {
     if (rel.endsWith('.html')) {
-      const html = rewritePage(rel, fs.readFileSync(path.join(SRC, rel), 'utf8'));
-      for (const [tag] of html.matchAll(TAG)) {
-        if (/^<img\s/i.test(tag)) images.add(path.posix.join(path.posix.dirname(rel), attributes(tag).src));
-      }
-      write(rel, html);
+      const toRoot = '../'.repeat(rel.split('/').length - 1);
+      write(rel, rewritePage(rel, fs.readFileSync(path.join(SRC, rel), 'utf8')).replace(TAG, (tag) => {
+        if (!/^<img\s/i.test(tag)) return tag;
+        const name = flatImage(path.posix.join(path.posix.dirname(rel), attributes(tag).src));
+        return tag.replace(/(\ssrc=")[^"]*"/, (m, start) => start + toRoot + name + '"');
+      }));
     } else if (/\.(css|js)$/.test(rel)) copy(path.join(SRC, rel), rel);
     else if (/(^|\/)ATTRIBUTION\.md$/.test(rel)) {
       const markdown = fs.readFileSync(path.join(SRC, rel), 'utf8');
@@ -239,10 +261,6 @@ function build() {
       const inSource = markdown.split('](').length - 1;
       if (links - before < inSource) fail(rel + ': ' + inSource + ' links in the source, ' + (links - before) + ' in the page');
     }
-  }
-  for (const rel of images) {
-    if (rel.startsWith('..') || !rel.endsWith('.webp')) fail('unexpected image file: ' + rel);
-    copy(path.join(SRC, rel), rel);
   }
   copy(path.join(REPO, 'js/world-geojson.js'), 'js/world-geojson.js');
   write(MARKER, 'Written by scripts/next/export-site.js. The whole folder is replaced on the next export.\n');
@@ -270,6 +288,8 @@ console.log('files: ' + result.files.length + ' ' + JSON.stringify(byType) + ' (
 console.log('size: ' + result.bytes + ' bytes = ' + (result.bytes / 1048576).toFixed(2) + ' MiB; space left: '
   + (MAX_BYTES - result.bytes) + ' bytes = ' + ((MAX_BYTES - result.bytes) / 1048576).toFixed(2) + ' MiB');
 console.log('local references checked: ' + result.checked);
+console.log('photos: ' + flat.size + ' used, ' + written.size + ' files written; identical files merged: '
+  + (flat.size - written.size) + ' (' + savedBytes + ' bytes saved)');
 console.log('removed "previous version" footer links to today\'s site: ' + notes.removedLinks);
 console.log('e-mail addresses in credits: ' + (notes.emails.join('; ') || 'none'));
 console.log('credit rows without an author in the source: ' + notes.noAuthor.length);
