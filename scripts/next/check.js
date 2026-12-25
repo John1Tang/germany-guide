@@ -901,7 +901,8 @@ function checkCorrections(C, loaded) {
   // dropped items: their long texts and photos must be gone too, unless something else still has them
   const strings = (v) => (typeof v === 'string' ? [v] : v && typeof v === 'object' ? Object.values(v).flatMap(strings) : []);
   const lost = removed.flatMap(strings).filter((s) => !current.includes(JSON.stringify(s).slice(1, -1)));
-  C.gone = gone.filter((c) => !isImage(c.old) && c.old.length >= 30).map((c) => norm(c.old)).concat(replaced,
+  // a fix that norm() cannot see (a stray soft hyphen) leaves the "old" text readable
+  C.gone = gone.filter((c) => !isImage(c.old) && c.old.length >= 30 && norm(c.old) !== norm(c.new)).map((c) => norm(c.old)).concat(replaced,
     lost.filter((s) => !isImage(s) && !/^https?:/.test(s) && s.length >= 30).map(norm));
   C.goneImages = new Map(gone.filter((c) => isImage(c.old)).map((c) => c.old).concat(lost.filter(isImage))
     .map((v) => [path.resolve(REPO, v), v]));

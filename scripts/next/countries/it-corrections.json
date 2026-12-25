@@ -24555,5 +24555,3068 @@
   "new": "Housing costs in Potenza vary by location. Here is the sourced average asking rent (€/m²/month) and purchase price 1,299 €/m².",
   "reason": "English thousands separator",
   "source": "https://www.immobiliare.it/mercato-immobiliare/"
+ },
+ {
+  "file": "family",
+  "path": [
+   "ancona",
+   "popular",
+   "names",
+   6,
+   "originDe"
+  ],
+  "old": "Colombo bedeutet „Taube“ und kann Beiname, Symbolname oder Beruf-/Hauszeichenbezug sein.",
+  "new": "Colombo bedeutet „Taube“ und kann Beiname, Symbolname oder Berufs-/Hauszeichenbezug sein.",
+  "reason": "Missing linking s",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "ancona",
+   "powerful",
+   0,
+   "aboutDe"
+  ],
+  "old": "Die Ferretti sind ein Adelsgeschlecht aus dem Ancona-Raum; Papst Pius IX. (Giovanni Maria Mastai-Ferretti) machte den Namen weltbekannt. Land- und Kirchenkarrieren trugen Einfluss. Ancona blieb regionaler Bezug.",
+  "new": "Die Ferretti sind eine Adelsfamilie aus Ancona. Ihr Stadtpalast, der Palazzo Ferretti, ist ein großer Renaissancebau, den Vanvitelli weiter verschönerte; heute ist er Sitz des Archäologischen Nationalmuseums der Marken.",
+  "reason": "Pius IX page is about a Senigallia-born pope, not the Ancona house",
+  "source": "https://cultura.gov.it/evento/dopo-importante-intervento-di-restauro-lo-stemma-della-famiglia-ferretti-ritorna-nel-palazzo-di-ancona-sede-del-museo-archeologico-nazionale-delle-marche-man-marche"
+ },
+ {
+  "file": "family",
+  "path": [
+   "ancona",
+   "powerful",
+   0,
+   "aboutEn"
+  ],
+  "old": "The Ferretti are a noble family from the Ancona area; Pope Pius IX (Giovanni Maria Mastai-Ferretti) made the name world-famous. Land and church careers carried influence. Ancona remained the regional reference.",
+  "new": "The Ferretti are a noble family of Ancona. Their town house, the Palazzo Ferretti, is a large Renaissance building further embellished by Vanvitelli; today it houses the National Archaeological Museum of the Marche.",
+  "reason": "Pius IX page is about a Senigallia-born pope, not the Ancona house",
+  "source": "https://cultura.gov.it/evento/dopo-importante-intervento-di-restauro-lo-stemma-della-famiglia-ferretti-ritorna-nel-palazzo-di-ancona-sede-del-museo-archeologico-nazionale-delle-marche-man-marche"
+ },
+ {
+  "file": "family",
+  "path": [
+   "ancona",
+   "powerful",
+   0,
+   "source"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Pope_Pius_IX",
+  "new": "https://cultura.gov.it/evento/dopo-importante-intervento-di-restauro-lo-stemma-della-famiglia-ferretti-ritorna-nel-palazzo-di-ancona-sede-del-museo-archeologico-nazionale-delle-marche-man-marche",
+  "reason": "old source is dead or does not support the entry",
+  "source": "https://cultura.gov.it/evento/dopo-importante-intervento-di-restauro-lo-stemma-della-famiglia-ferretti-ritorna-nel-palazzo-di-ancona-sede-del-museo-archeologico-nazionale-delle-marche-man-marche"
+ },
+ {
+  "file": "family",
+  "path": [
+   "ancona",
+   "powerful",
+   0,
+   "sourceLabel"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Pope_Pius_IX",
+  "new": "Ministero della cultura — stemma della famiglia Ferretti, Palazzo Ferretti",
+  "reason": "label matches the new source",
+  "source": "https://cultura.gov.it/evento/dopo-importante-intervento-di-restauro-lo-stemma-della-famiglia-ferretti-ritorna-nel-palazzo-di-ancona-sede-del-museo-archeologico-nazionale-delle-marche-man-marche"
+ },
+ {
+  "file": "family",
+  "path": [
+   "ancona",
+   "powerful",
+   1,
+   "aboutDe"
+  ],
+  "old": "Die Scalamonti (auch Scalamonti-Acquabona) gehören zum historischen Adel der Marken um Ancona; Genealogien und Adelsverzeichnisse der Seerepublik nennen das Haus. Land- und Stadtämter trugen den Stand. Ancona als Küstenhauptstadt war Bezug.",
+  "new": "Die Scalamonti sind eine Adelsfamilie aus Ancona. Aus ihr stammten Giovanni, 1354 Bischof von Vercelli, und Marcantonio, Senator von Rom. Das amtliche italienische Adelsverzeichnis von 1922 führt die Familie mit dem Titel eines Patriziers von Ancona.",
+  "reason": "'noble rolls of the maritime republic' filler not in source; city name as adjective",
+  "source": "https://www.iagiforum.info/viewtopic.php?t=15222"
+ },
+ {
+  "file": "family",
+  "path": [
+   "ancona",
+   "powerful",
+   1,
+   "aboutEn"
+  ],
+  "old": "The Scalamonti (also Scalamonti-Acquabona) belong to the historic Marche nobility around Ancona; genealogies and noble rolls of the maritime republic name the house. Land and civic offices carried standing. Ancona as coastal capital was the reference.",
+  "new": "The Scalamonti are a noble family of Ancona. Its members included Giovanni, bishop of Vercelli in 1354, and Marcantonio, senator of Rome. The official Italian nobility register of 1922 lists the family with the title of patrician of Ancona.",
+  "reason": "'noble rolls of the maritime republic' filler not in source; city name as adjective",
+  "source": "https://www.iagiforum.info/viewtopic.php?t=15222"
+ },
+ {
+  "file": "family",
+  "path": [
+   "ancona",
+   "powerful",
+   1,
+   "originDe"
+  ],
+  "old": "Scalamonti erscheint in der mittelalterlichen Ancona Elitegeschichte.",
+  "new": "Die Scalamonti erscheinen in der Geschichte der mittelalterlichen Elite Anconas.",
+  "reason": "'noble rolls of the maritime republic' filler not in source; city name as adjective",
+  "source": "https://www.iagiforum.info/viewtopic.php?t=15222"
+ },
+ {
+  "file": "family",
+  "path": [
+   "ancona",
+   "powerful",
+   1,
+   "originEn"
+  ],
+  "old": "Scalamonti appears in medieval Ancona elite history.",
+  "new": "The Scalamonti appear in the history of Ancona’s medieval elite.",
+  "reason": "'noble rolls of the maritime republic' filler not in source; city name as adjective",
+  "source": "https://www.iagiforum.info/viewtopic.php?t=15222"
+ },
+ {
+  "file": "family",
+  "path": [
+   "ancona",
+   "powerful",
+   4,
+   "aboutDe"
+  ],
+  "old": "Die Trionfi gehören zu den dokumentierten Adels- und Kaufmannshäusern Anconas; Francesco Trionfi erscheint in der Biographik der Marken. Handel und Stadtämter der Seestadt trugen den Stand. Ancona bleibt klarer Sitz.",
+  "new": "Der 1706 in Ancona geborene Kaufmann Francesco Trionfi führte mit der Firma Trionfi & C. ein weit verzweigtes Handelshaus. 1757 erhielt er die Investitur als Marchese di Rocca Priora.",
+  "reason": "'Biographik der Marken' is wrong (national dictionary) and unclear",
+  "source": "https://www.treccani.it/enciclopedia/francesco-trionfi_(Dizionario-Biografico)/"
+ },
+ {
+  "file": "family",
+  "path": [
+   "ancona",
+   "powerful",
+   4,
+   "aboutEn"
+  ],
+  "old": "The Trionfi rank among Ancona’s documented noble and merchant houses; Francesco Trionfi appears in Marche biography. Trade and civic offices of the port city carried standing. Ancona remains the clear seat.",
+  "new": "The merchant Francesco Trionfi, born in Ancona in 1706, ran a far-reaching trading house with the firm Trionfi & C. In 1757 he was invested as Marchese di Rocca Priora.",
+  "reason": "'Biographik der Marken' is wrong (national dictionary) and unclear",
+  "source": "https://www.treccani.it/enciclopedia/francesco-trionfi_(Dizionario-Biografico)/"
+ },
+ {
+  "file": "family",
+  "path": [
+   "aosta",
+   "popular",
+   "names",
+   6,
+   "originDe"
+  ],
+  "old": "Colombo bedeutet „Taube“ und kann Beiname, Symbolname oder Beruf-/Hauszeichenbezug sein.",
+  "new": "Colombo bedeutet „Taube“ und kann Beiname, Symbolname oder Berufs-/Hauszeichenbezug sein.",
+  "reason": "Missing linking s",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "aosta",
+   "powerful",
+   0,
+   "aboutDe"
+  ],
+  "old": "Die Familie Challant erscheint ab dem 11. Jahrhundert in Aosta; Bosone I. wird 1100 als Vizegraf von Aosta genannt, also als Verwalter der Grafschaft für die Savoyer. Bosone II. erhielt von den Savoyern die Herrschaft Challant in der Val d’Ayas und führte erstmals den Namen Challant. Die Familie regierte über Jahrhunderte große Teile des Aostatals und nutzte unter anderem den Torre Bramafam in Aosta.",
+  "new": "Die Familie Challant erscheint ab dem 11. Jahrhundert in Aosta; Bosone I. wird 1100 als Vizegraf von Aosta genannt, also als Verwalter der Grafschaft für die Savoyer. Bosone II. erhielt von den Savoyern die Herrschaft Challant in der Val d’Ayas und führte erstmals den Namen Challant. Die Familie regierte über Jahrhunderte große Teile des Aostatals.",
+  "reason": "Torre Bramafam not on an opened page",
+  "source": "https://it.wikipedia.org/wiki/Challant_(famiglia)"
+ },
+ {
+  "file": "family",
+  "path": [
+   "aosta",
+   "powerful",
+   0,
+   "aboutEn"
+  ],
+  "old": "The Challant family appears in Aosta from the eleventh century; Bosone I is named viscount of Aosta in 1100, that is, administrator of the county for the House of Savoy. Bosone II received from the Savoy the lordship of Challant in the Val d’Ayas and was the first to use the name Challant. For centuries the family governed much of the Aosta Valley and among other seats used the Torre Bramafam in Aosta.",
+  "new": "The Challant family appears in Aosta from the eleventh century; Bosone I is named viscount of Aosta in 1100, that is, administrator of the county for the House of Savoy. Bosone II received from the Savoy the lordship of Challant in the Val d’Ayas and was the first to use the name Challant. For centuries the family governed much of the Aosta Valley.",
+  "reason": "Torre Bramafam not on an opened page",
+  "source": "https://it.wikipedia.org/wiki/Challant_(famiglia)"
+ },
+ {
+  "file": "family",
+  "path": [
+   "bari",
+   "popular",
+   "names",
+   6,
+   "originDe"
+  ],
+  "old": "Colombo bedeutet „Taube“ und kann Beiname, Symbolname oder Beruf-/Hauszeichenbezug sein.",
+  "new": "Colombo bedeutet „Taube“ und kann Beiname, Symbolname oder Berufs-/Hauszeichenbezug sein.",
+  "reason": "Missing linking s",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "bari",
+   "powerful",
+   0,
+   "aboutDe"
+  ],
+  "old": "Die Tanzarella gehören zu Baris dokumentierten Bürger- und Amtseliten; lokale Annalen nennen den Namen in Stadtverwaltung und Patronage. Vermögen und Ämter banden sie an die Apulien-Hauptstadt.",
+  "new": "Die Brüder Onofrio und Antonio Petruzzelli legten der Stadt Bari den Theaterentwurf ihres Schwagers, des Ingenieurs Angelo Cicciomessere (später Messeni), vor und ließen das Haus bauen. Das Teatro Petruzzelli wurde 1903 eröffnet und ist das größte Theater der Stadt.",
+  "reason": "Tanzarella unsupported; replaced by the Petruzzelli family",
+  "source": "https://en.wikipedia.org/wiki/Teatro_Petruzzelli"
+ },
+ {
+  "file": "family",
+  "path": [
+   "bari",
+   "powerful",
+   0,
+   "aboutEn"
+  ],
+  "old": "The Tanzarella rank among Bari’s documented burgher and officeholding elites; local annals name them in civic administration and patronage. Wealth and offices tied them to the Apulian capital.",
+  "new": "The brothers Onofrio and Antonio Petruzzelli presented the city of Bari with a theatre design by their brother-in-law, the engineer Angelo Cicciomessere (later Messeni), and had the house built. The Teatro Petruzzelli opened in 1903 and is the largest theatre in the city.",
+  "reason": "Tanzarella unsupported; replaced by the Petruzzelli family",
+  "source": "https://en.wikipedia.org/wiki/Teatro_Petruzzelli"
+ },
+ {
+  "file": "family",
+  "path": [
+   "bari",
+   "powerful",
+   0,
+   "name"
+  ],
+  "old": "Tanzarella",
+  "new": "Petruzzelli",
+  "reason": "Tanzarella unsupported; replaced by the Petruzzelli family",
+  "source": "https://en.wikipedia.org/wiki/Teatro_Petruzzelli"
+ },
+ {
+  "file": "family",
+  "path": [
+   "bari",
+   "powerful",
+   0,
+   "originDe"
+  ],
+  "old": "Tanzarella war eine Bari Kaufmannsfamilie.",
+  "new": "Die Brüder Onofrio und Antonio Petruzzelli waren Kaufleute und Reeder in Bari.",
+  "reason": "Tanzarella unsupported; replaced by the Petruzzelli family",
+  "source": "https://en.wikipedia.org/wiki/Teatro_Petruzzelli"
+ },
+ {
+  "file": "family",
+  "path": [
+   "bari",
+   "powerful",
+   0,
+   "originEn"
+  ],
+  "old": "Tanzarella was a Bari merchant family.",
+  "new": "The brothers Onofrio and Antonio Petruzzelli were merchants and shipowners in Bari.",
+  "reason": "Tanzarella unsupported; replaced by the Petruzzelli family",
+  "source": "https://en.wikipedia.org/wiki/Teatro_Petruzzelli"
+ },
+ {
+  "file": "family",
+  "path": [
+   "bari",
+   "powerful",
+   0,
+   "source"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Bari",
+  "new": "https://en.wikipedia.org/wiki/Teatro_Petruzzelli",
+  "reason": "Tanzarella unsupported; replaced by the Petruzzelli family",
+  "source": "https://en.wikipedia.org/wiki/Teatro_Petruzzelli"
+ },
+ {
+  "file": "family",
+  "path": [
+   "bari",
+   "powerful",
+   0,
+   "sourceLabel"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Bari",
+  "new": "Wikipedia – Teatro Petruzzelli",
+  "reason": "Tanzarella unsupported; replaced by the Petruzzelli family",
+  "source": "https://en.wikipedia.org/wiki/Teatro_Petruzzelli"
+ },
+ {
+  "file": "family",
+  "path": [
+   "bari",
+   "powerful",
+   1,
+   "aboutDe"
+  ],
+  "old": "Stadtgewerbe und Handel banden sie an Bari. Der Name erscheint in lokalen Quellen. Vermögen war bürgerlich-hafenstädtisch.",
+  "new": "Giovanni Laterza gründete am 10. Mai 1901 mit seinen Brüdern in Bari den Verlag Gius. Laterza & figli, benannt nach dem Vater Giuseppe. Der Verlag, eng mit dem Philosophen Benedetto Croce verbunden, wird bis heute von der Familie geführt.",
+  "reason": "Pedone unsupported; replaced by the Laterza publishing family",
+  "source": "https://it.wikipedia.org/wiki/Casa_editrice_Giuseppe_Laterza_%26_figli"
+ },
+ {
+  "file": "family",
+  "path": [
+   "bari",
+   "powerful",
+   1,
+   "aboutEn"
+  ],
+  "old": "City crafts and trade tied them to Bari. The name appears in local sources. Wealth was burgher-port based.",
+  "new": "On 10 May 1901 Giovanni Laterza and his brothers founded the publishing house Gius. Laterza & figli in Bari, named after their father Giuseppe. The house, closely linked to the philosopher Benedetto Croce, is still run by the family today.",
+  "reason": "Pedone unsupported; replaced by the Laterza publishing family",
+  "source": "https://it.wikipedia.org/wiki/Casa_editrice_Giuseppe_Laterza_%26_figli"
+ },
+ {
+  "file": "family",
+  "path": [
+   "bari",
+   "powerful",
+   1,
+   "name"
+  ],
+  "old": "Pedone",
+  "new": "Laterza",
+  "reason": "Pedone unsupported; replaced by the Laterza publishing family",
+  "source": "https://it.wikipedia.org/wiki/Casa_editrice_Giuseppe_Laterza_%26_figli"
+ },
+ {
+  "file": "family",
+  "path": [
+   "bari",
+   "powerful",
+   1,
+   "originDe"
+  ],
+  "old": "Pedone war eine Bari Bürger-/Kaufmannsfamilie.",
+  "new": "Die Laterza sind eine Verlegerfamilie in Bari.",
+  "reason": "Pedone unsupported; replaced by the Laterza publishing family",
+  "source": "https://it.wikipedia.org/wiki/Casa_editrice_Giuseppe_Laterza_%26_figli"
+ },
+ {
+  "file": "family",
+  "path": [
+   "bari",
+   "powerful",
+   1,
+   "originEn"
+  ],
+  "old": "Pedone was a Bari burgher/merchant family.",
+  "new": "The Laterza are a publishing family in Bari.",
+  "reason": "Pedone unsupported; replaced by the Laterza publishing family",
+  "source": "https://it.wikipedia.org/wiki/Casa_editrice_Giuseppe_Laterza_%26_figli"
+ },
+ {
+  "file": "family",
+  "path": [
+   "bari",
+   "powerful",
+   1,
+   "source"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Bari",
+  "new": "https://it.wikipedia.org/wiki/Casa_editrice_Giuseppe_Laterza_%26_figli",
+  "reason": "Pedone unsupported; replaced by the Laterza publishing family",
+  "source": "https://it.wikipedia.org/wiki/Casa_editrice_Giuseppe_Laterza_%26_figli"
+ },
+ {
+  "file": "family",
+  "path": [
+   "bari",
+   "powerful",
+   1,
+   "sourceLabel"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Bari",
+  "new": "it.wikipedia – Editori Laterza",
+  "reason": "Pedone unsupported; replaced by the Laterza publishing family",
+  "source": "https://it.wikipedia.org/wiki/Casa_editrice_Giuseppe_Laterza_%26_figli"
+ },
+ {
+  "file": "family",
+  "path": [
+   "bari",
+   "powerful",
+   2,
+   "aboutDe"
+  ],
+  "old": "Die De Nicolò sind eine dokumentierte Bari-Familie mit Amts- und Kirchenkarrieren; hohe Geistliche trugen den Namen über die Stadt hinaus. Bari blieb familiärer und kirchlicher Bezug.",
+  "new": "Um die Mitte des 19. Jahrhunderts kam der preußische Maschinenbauingenieur Wilhelm Friedrich Lindemann nach Bari. Mit den Gießereien Lindemann wurde aus der handwerklichen Metallverarbeitung der Stadt Fabrikproduktion; 1883 warb dort die Firma Guglielmo Lindemann.",
+  "reason": "De Nicolò unsupported; replaced by the Lindemann foundry family",
+  "source": "https://static.francoangeli.it/fa-contenuti/area_pdfdemo/1501.171_demo.pdf"
+ },
+ {
+  "file": "family",
+  "path": [
+   "bari",
+   "powerful",
+   2,
+   "aboutEn"
+  ],
+  "old": "The De Nicolò are a documented Bari family with office and church careers; senior clergy carried the name beyond the city. Bari remained the family and church reference.",
+  "new": "Around the middle of the nineteenth century the Prussian mechanical engineer Wilhelm Friedrich Lindemann came to Bari. With the Lindemann foundries the city’s craft-based metalworking became factory production; in 1883 the firm Guglielmo Lindemann advertised there.",
+  "reason": "De Nicolò unsupported; replaced by the Lindemann foundry family",
+  "source": "https://static.francoangeli.it/fa-contenuti/area_pdfdemo/1501.171_demo.pdf"
+ },
+ {
+  "file": "family",
+  "path": [
+   "bari",
+   "powerful",
+   2,
+   "name"
+  ],
+  "old": "De Nicolò",
+  "new": "Lindemann",
+  "reason": "De Nicolò unsupported; replaced by the Lindemann foundry family",
+  "source": "https://static.francoangeli.it/fa-contenuti/area_pdfdemo/1501.171_demo.pdf"
+ },
+ {
+  "file": "family",
+  "path": [
+   "bari",
+   "powerful",
+   2,
+   "originDe"
+  ],
+  "old": "De Nicolò gehört zu den dokumentierten Bari Familiennamen der städtischen Elite.",
+  "new": "Die Lindemann waren deutschstämmige Industrielle in Bari.",
+  "reason": "De Nicolò unsupported; replaced by the Lindemann foundry family",
+  "source": "https://static.francoangeli.it/fa-contenuti/area_pdfdemo/1501.171_demo.pdf"
+ },
+ {
+  "file": "family",
+  "path": [
+   "bari",
+   "powerful",
+   2,
+   "originEn"
+  ],
+  "old": "De Nicolò belongs to documented Bari family names of the urban elite.",
+  "new": "The Lindemanns were industrialists of German origin in Bari.",
+  "reason": "De Nicolò unsupported; replaced by the Lindemann foundry family",
+  "source": "https://static.francoangeli.it/fa-contenuti/area_pdfdemo/1501.171_demo.pdf"
+ },
+ {
+  "file": "family",
+  "path": [
+   "bari",
+   "powerful",
+   2,
+   "source"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Bari",
+  "new": "https://static.francoangeli.it/fa-contenuti/area_pdfdemo/1501.171_demo.pdf",
+  "reason": "De Nicolò unsupported; replaced by the Lindemann foundry family",
+  "source": "https://static.francoangeli.it/fa-contenuti/area_pdfdemo/1501.171_demo.pdf"
+ },
+ {
+  "file": "family",
+  "path": [
+   "bari",
+   "powerful",
+   2,
+   "sourceLabel"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Bari",
+  "new": "FrancoAngeli – Studie zur Metallindustrie in Apulien (Leseprobe)",
+  "reason": "De Nicolò unsupported; replaced by the Lindemann foundry family",
+  "source": "https://static.francoangeli.it/fa-contenuti/area_pdfdemo/1501.171_demo.pdf"
+ },
+ {
+  "file": "family",
+  "path": [
+   "bari",
+   "powerful",
+   3
+  ],
+  "drop": true,
+  "old": {
+   "name": "Cassano"
+  },
+  "reason": "source never names the family; no Bari house Cassano found"
+ },
+ {
+  "file": "family",
+  "path": [
+   "bari",
+   "powerful",
+   4,
+   "aboutDe"
+  ],
+  "old": "Süditalienischer Hochadel vernetzte Neapel und die Provinzen. Bari lag in diesem Machtfeld. Der Name ist weit dokumentiert.",
+  "new": "Ein Zweig der Caracciolo trug seit 1639 den Titel Marchesi di Santeramo und besaß Güter in Apulien; Santeramo in Colle liegt in der Provinz Bari. Das Familienarchiv wird heute im Staatsarchiv Bari aufbewahrt.",
+  "reason": "family page shows no Bari link; state archive inventory does",
+  "source": "https://archiviodistatodibari.cultura.gov.it/fileadmin/user_upload/inv_207_2_Caracciolo_Santeramo.pdf"
+ },
+ {
+  "file": "family",
+  "path": [
+   "bari",
+   "powerful",
+   4,
+   "aboutEn"
+  ],
+  "old": "Southern Italian high nobility networked Naples and the provinces. Bari lay in that power field. The name is widely documented.",
+  "new": "A branch of the Caracciolo held the title of Marquises of Santeramo from 1639 and owned property in Apulia; Santeramo in Colle is in the province of Bari. The family archive is now kept in the State Archive of Bari.",
+  "reason": "family page shows no Bari link; state archive inventory does",
+  "source": "https://archiviodistatodibari.cultura.gov.it/fileadmin/user_upload/inv_207_2_Caracciolo_Santeramo.pdf"
+ },
+ {
+  "file": "family",
+  "path": [
+   "bari",
+   "powerful",
+   4,
+   "source"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Caracciolo_family",
+  "new": "https://archiviodistatodibari.cultura.gov.it/fileadmin/user_upload/inv_207_2_Caracciolo_Santeramo.pdf",
+  "reason": "old source is dead or does not support the entry",
+  "source": "https://archiviodistatodibari.cultura.gov.it/fileadmin/user_upload/inv_207_2_Caracciolo_Santeramo.pdf"
+ },
+ {
+  "file": "family",
+  "path": [
+   "bari",
+   "powerful",
+   4,
+   "sourceLabel"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Caracciolo_family",
+  "new": "Archivio di Stato di Bari — Archivio Caracciolo Carafa di Santeramo (inventory)",
+  "reason": "label matches the new source",
+  "source": "https://archiviodistatodibari.cultura.gov.it/fileadmin/user_upload/inv_207_2_Caracciolo_Santeramo.pdf"
+ },
+ {
+  "file": "family",
+  "path": [
+   "bologna",
+   "popular",
+   "names",
+   6,
+   "originDe"
+  ],
+  "old": "Colombo bedeutet „Taube“ und kann Beiname, Symbolname oder Beruf-/Hauszeichenbezug sein.",
+  "new": "Colombo bedeutet „Taube“ und kann Beiname, Symbolname oder Berufs-/Hauszeichenbezug sein.",
+  "reason": "Missing linking s",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "bologna",
+   "powerful",
+   0,
+   "aboutDe"
+  ],
+  "old": "Als Signori bundelten sie Stadt- und Landmacht. Paläste zeigen ihren Status. Der Name ist Bolognas klassische Herrschaftsdynastie vor dem Kirchenstaat.",
+  "new": "Als Signori bündelten sie Stadt- und Landmacht. Paläste zeigen ihren Status. Der Name ist Bolognas klassische Herrschaftsdynastie vor dem Kirchenstaat.",
+  "reason": "missing umlaut",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "bologna",
+   "powerful",
+   3,
+   "aboutDe"
+  ],
+  "old": "Die Isolani waren ein Bologneser Adelsgeschlecht mit Palais und Ämtern in der Stadt. Land- und Stadtpatronage trugen Status. Bologna war klarer Sitz.",
+  "new": "Die Isolani waren eine Bologneser Senatorenfamilie, die ursprünglich aus Zypern stammte. Sie erwarb den Palazzo Isolani an der Via Santo Stefano, der sich noch im Besitz ihrer Nachkommen befindet.",
+  "reason": "source (city page Bologna) never names the family",
+  "source": "https://en.wikipedia.org/wiki/Palazzo_Isolani,_Bologna"
+ },
+ {
+  "file": "family",
+  "path": [
+   "bologna",
+   "powerful",
+   3,
+   "aboutEn"
+  ],
+  "old": "The Isolani were a Bolognese noble family with mansions and offices in the city. Land and civic patronage carried status. Bologna was clearly the seat.",
+  "new": "The Isolani were a senatorial family of Bologna, originally from Cyprus. They acquired the Palazzo Isolani on Via Santo Stefano, which is still in the hands of their descendants.",
+  "reason": "source (city page Bologna) never names the family",
+  "source": "https://en.wikipedia.org/wiki/Palazzo_Isolani,_Bologna"
+ },
+ {
+  "file": "family",
+  "path": [
+   "bologna",
+   "powerful",
+   3,
+   "source"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Bologna",
+  "new": "https://en.wikipedia.org/wiki/Palazzo_Isolani,_Bologna",
+  "reason": "old source is dead or does not support the entry",
+  "source": "https://en.wikipedia.org/wiki/Palazzo_Isolani,_Bologna"
+ },
+ {
+  "file": "family",
+  "path": [
+   "bologna",
+   "powerful",
+   3,
+   "sourceLabel"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Bologna",
+  "new": "https://en.wikipedia.org/wiki/Palazzo_Isolani,_Bologna",
+  "reason": "label matches the new source",
+  "source": "https://en.wikipedia.org/wiki/Palazzo_Isolani,_Bologna"
+ },
+ {
+  "file": "family",
+  "path": [
+   "bologna",
+   "powerful",
+   4,
+   "aboutDe"
+  ],
+  "old": "Die Zambeccari waren eine Bologneser Adelsfamilie; Francesco Zambeccari wurde als Luftfahrtpionier bekannt. Stadtpalais und Lokalgeschichte nennen den Namen. Land- und Amtsprestige banden das Haus an Bologna.",
+  "new": "Graf Francesco Zambeccari (1752–1812), Sohn des Senators Giacomo Zambeccari, wurde in Bologna geboren und als Pionier der Luftfahrt bekannt. Er kam bei einem Ballonunfall ums Leben.",
+  "reason": "nonsense filler 'mansions name them', duplicated first sentence",
+  "source": "https://en.wikipedia.org/wiki/Francesco_Zambeccari"
+ },
+ {
+  "file": "family",
+  "path": [
+   "bologna",
+   "powerful",
+   4,
+   "aboutEn"
+  ],
+  "old": "The Zambeccari were a Bolognese noble family; Francesco Zambeccari became known as an aviation pioneer. Town mansions and local history name them. Land and office prestige tied the house to Bologna.",
+  "new": "Count Francesco Zambeccari (1752–1812), son of Senator Giacomo Zambeccari, was born in Bologna and became known as an aviation pioneer. He was killed in a ballooning accident.",
+  "reason": "nonsense filler 'mansions name them', duplicated first sentence",
+  "source": "https://en.wikipedia.org/wiki/Francesco_Zambeccari"
+ },
+ {
+  "file": "family",
+  "path": [
+   "cagliari",
+   "popular",
+   "names",
+   6,
+   "originDe"
+  ],
+  "old": "Colombo bedeutet „Taube“ und kann Beiname, Symbolname oder Beruf-/Hauszeichenbezug sein.",
+  "new": "Colombo bedeutet „Taube“ und kann Beiname, Symbolname oder Berufs-/Hauszeichenbezug sein.",
+  "reason": "Missing linking s",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "cagliari",
+   "powerful",
+   0,
+   "aboutDe"
+  ],
+  "old": "Die Boyl sind ein sardisches Adelsgeschlecht mit dokumentiertem Cagliari-Bezug; Palais und Ämter halten den Namen sichtbar. Landmacht trug Status in der Inselhauptstadt.",
+  "new": "Die Familie Boyl ist katalanischer Herkunft. Carlo Pilo Boyl, Marchese di Putifigari und General der Artillerie, ließ 1840 den Palazzo Boyl im Castello-Viertel von Cagliari errichten.",
+  "reason": "source (Cagliari city page) never names the family",
+  "source": "https://www.sardegnacultura.it/en/articles/cagliari-palazzo-boyl"
+ },
+ {
+  "file": "family",
+  "path": [
+   "cagliari",
+   "powerful",
+   0,
+   "aboutEn"
+  ],
+  "old": "The Boyl are a Sardinian noble house with a documented Cagliari link; mansions and offices keep the name visible. Landed power carried status in the island capital.",
+  "new": "The Boyl family is of Catalan origin. Carlo Pilo Boyl, Marquis of Putifigari and general of artillery, had the Palazzo Boyl built in the Castello district of Cagliari in 1840.",
+  "reason": "source (Cagliari city page) never names the family",
+  "source": "https://www.sardegnacultura.it/en/articles/cagliari-palazzo-boyl"
+ },
+ {
+  "file": "family",
+  "path": [
+   "cagliari",
+   "powerful",
+   0,
+   "source"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Cagliari",
+  "new": "https://www.sardegnacultura.it/en/articles/cagliari-palazzo-boyl",
+  "reason": "old source is dead or does not support the entry",
+  "source": "https://www.sardegnacultura.it/en/articles/cagliari-palazzo-boyl"
+ },
+ {
+  "file": "family",
+  "path": [
+   "cagliari",
+   "powerful",
+   0,
+   "sourceLabel"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Cagliari",
+  "new": "Sardegna Cultura — Cagliari, Palazzo Boyl",
+  "reason": "label matches the new source",
+  "source": "https://www.sardegnacultura.it/en/articles/cagliari-palazzo-boyl"
+ },
+ {
+  "file": "family",
+  "path": [
+   "cagliari",
+   "powerful",
+   1
+  ],
+  "drop": true,
+  "old": {
+   "name": "Asquer"
+  },
+  "reason": "source never names the family; no source for a Cagliari noble house"
+ },
+ {
+  "file": "family",
+  "path": [
+   "cagliari",
+   "powerful",
+   3,
+   "aboutDe"
+  ],
+  "old": "Die Sanjust di Teulada sind ein sardisches Adelsgeschlecht; Bürgermeister und Abgeordnete Cagliaris trugen den Namen. Land- und Stadtämter trugen Einfluss in der Inselhauptstadt. Cagliari war urbaner Kern der Familie.",
+  "new": "Die Sanjust di Teulada sind ein sardisches Adelsgeschlecht katalanischer Herkunft. Edmondo Sanjust di Teulada (1858–1936), in Cagliari geboren, war Ingenieur, Stadtrat in Cagliari und Senator des Königreichs Italien.",
+  "reason": "source never names the family; mayors claim unsupported",
+  "source": "https://en.wikipedia.org/wiki/Edmondo_Sanjust_di_Teulada"
+ },
+ {
+  "file": "family",
+  "path": [
+   "cagliari",
+   "powerful",
+   3,
+   "aboutEn"
+  ],
+  "old": "The Sanjust di Teulada are a Sardinian noble house; mayors and deputies of Cagliari bore the name. Land and city offices built standing in the island capital. Cagliari was the family’s urban core.",
+  "new": "The Sanjust di Teulada are a Sardinian noble house of Catalan origin. Edmondo Sanjust di Teulada (1858–1936), born in Cagliari, was an engineer, a city councillor in Cagliari and a senator of the Kingdom of Italy.",
+  "reason": "source never names the family; mayors claim unsupported",
+  "source": "https://en.wikipedia.org/wiki/Edmondo_Sanjust_di_Teulada"
+ },
+ {
+  "file": "family",
+  "path": [
+   "cagliari",
+   "powerful",
+   3,
+   "originDe"
+  ],
+  "old": "Sanjust erscheint in der Cagliari Adelsgeschichte.",
+  "new": "Die Sanjust erscheinen in der Adelsgeschichte Cagliaris.",
+  "reason": "source never names the family; mayors claim unsupported",
+  "source": "https://en.wikipedia.org/wiki/Edmondo_Sanjust_di_Teulada"
+ },
+ {
+  "file": "family",
+  "path": [
+   "cagliari",
+   "powerful",
+   3,
+   "originEn"
+  ],
+  "old": "Sanjust appears in Cagliari noble history.",
+  "new": "The Sanjust appear in the noble history of Cagliari.",
+  "reason": "source never names the family; mayors claim unsupported",
+  "source": "https://en.wikipedia.org/wiki/Edmondo_Sanjust_di_Teulada"
+ },
+ {
+  "file": "family",
+  "path": [
+   "cagliari",
+   "powerful",
+   3,
+   "source"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Cagliari",
+  "new": "https://en.wikipedia.org/wiki/Edmondo_Sanjust_di_Teulada",
+  "reason": "old source is dead or does not support the entry",
+  "source": "https://en.wikipedia.org/wiki/Edmondo_Sanjust_di_Teulada"
+ },
+ {
+  "file": "family",
+  "path": [
+   "cagliari",
+   "powerful",
+   3,
+   "sourceLabel"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Cagliari",
+  "new": "en.wikipedia — Edmondo Sanjust di Teulada",
+  "reason": "label matches the new source",
+  "source": "https://en.wikipedia.org/wiki/Edmondo_Sanjust_di_Teulada"
+ },
+ {
+  "file": "family",
+  "path": [
+   "cagliari",
+   "powerful",
+   4,
+   "aboutDe"
+  ],
+  "old": "Die Zapata waren ein Adelsgeschlecht spanischen Ursprungs mit Besitz und Ämtern in Cagliari unter der spanischen Herrschaft Sardiniens. Hof- und Stadtmacht trugen den Status. Der Name erscheint in der aristokratischen Topographie der Stadt.",
+  "new": "Die Zapata stammten aus Spanien. Açor II. Zapata, erster Baron von Las Plassas, war Alcalde (Burgvogt) des Castello von Cagliari; auch seine Nachfolger bekleideten dieses Amt. Die Familie lebte bis zu ihrem Erlöschen in der Mitte des 20. Jahrhunderts auf Sardinien.",
+  "reason": "source mentions only a theatre named Zapata",
+  "source": "https://it.wikipedia.org/wiki/Zapata_(famiglia)"
+ },
+ {
+  "file": "family",
+  "path": [
+   "cagliari",
+   "powerful",
+   4,
+   "aboutEn"
+  ],
+  "old": "The Zapata were a noble house of Spanish origin with holdings and offices in Cagliari under Spanish rule in Sardinia. Court and city power sustained their standing. The name appears in the city’s aristocratic topography.",
+  "new": "The Zapata came from Spain. Açor II Zapata, first baron of Las Plassas, was alcalde (castellan) of the Castello of Cagliari, and his successors also held this office. The family lived in Sardinia until it died out in the mid-20th century.",
+  "reason": "source mentions only a theatre named Zapata",
+  "source": "https://it.wikipedia.org/wiki/Zapata_(famiglia)"
+ },
+ {
+  "file": "family",
+  "path": [
+   "cagliari",
+   "powerful",
+   4,
+   "originDe"
+  ],
+  "old": "Zapata war eine Cagliari/sardische Adelsfamilie.",
+  "new": "Die Zapata waren eine sardische Adelsfamilie spanischer Herkunft mit Sitz in Cagliari.",
+  "reason": "source mentions only a theatre named Zapata",
+  "source": "https://it.wikipedia.org/wiki/Zapata_(famiglia)"
+ },
+ {
+  "file": "family",
+  "path": [
+   "cagliari",
+   "powerful",
+   4,
+   "originEn"
+  ],
+  "old": "Zapata was a Cagliari/Sardinian noble family.",
+  "new": "The Zapata were a Sardinian noble family of Spanish origin based in Cagliari.",
+  "reason": "source mentions only a theatre named Zapata",
+  "source": "https://it.wikipedia.org/wiki/Zapata_(famiglia)"
+ },
+ {
+  "file": "family",
+  "path": [
+   "cagliari",
+   "powerful",
+   4,
+   "source"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Cagliari",
+  "new": "https://it.wikipedia.org/wiki/Zapata_(famiglia)",
+  "reason": "old source is dead or does not support the entry",
+  "source": "https://it.wikipedia.org/wiki/Zapata_(famiglia)"
+ },
+ {
+  "file": "family",
+  "path": [
+   "cagliari",
+   "powerful",
+   4,
+   "sourceLabel"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Cagliari",
+  "new": "https://it.wikipedia.org/wiki/Zapata_(famiglia)",
+  "reason": "label matches the new source",
+  "source": "https://it.wikipedia.org/wiki/Zapata_(famiglia)"
+ },
+ {
+  "file": "family",
+  "path": [
+   "campobasso",
+   "popular",
+   "names",
+   6,
+   "originDe"
+  ],
+  "old": "Colombo bedeutet „Taube“ und kann Beiname, Symbolname oder Beruf-/Hauszeichenbezug sein.",
+  "new": "Colombo bedeutet „Taube“ und kann Beiname, Symbolname oder Berufs-/Hauszeichenbezug sein.",
+  "reason": "Missing linking s",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "campobasso",
+   "powerful",
+   0,
+   "aboutDe"
+  ],
+  "old": "Die Di Capua sind ein süditalienisches Adelsgeschlecht mit Landbesitz im Molise-Hinterland um Campobasso. Feudale Renten und Titel trugen den Stand. Campobasso als Regionalhauptstadt war urbaner Bezug.",
+  "new": "Nach der Herrschaft der Monforte-Gambatesa stand Campobasso unter anderem unter der Herrschaft der Di Capua.",
+  "reason": "Molise landholding claims not on source; 'Regionalhauptstadt' anachronistic",
+  "source": "https://en.wikipedia.org/wiki/Campobasso"
+ },
+ {
+  "file": "family",
+  "path": [
+   "campobasso",
+   "powerful",
+   0,
+   "aboutEn"
+  ],
+  "old": "The Di Capua are a southern Italian noble house with landholdings in the Molise hinterland around Campobasso. Feudal rents and titles carried standing. Campobasso as regional capital was the urban reference.",
+  "new": "After the rule of the Monforte-Gambatesa family, Campobasso came under the control of the Di Capua, among others.",
+  "reason": "Molise landholding claims not on source; 'Regionalhauptstadt' anachronistic",
+  "source": "https://en.wikipedia.org/wiki/Campobasso"
+ },
+ {
+  "file": "family",
+  "path": [
+   "campobasso",
+   "powerful",
+   2
+  ],
+  "drop": true,
+  "old": {
+   "name": "Santoro"
+  },
+  "reason": "source never names the family"
+ },
+ {
+  "file": "family",
+  "path": [
+   "campobasso",
+   "powerful",
+   3
+  ],
+  "drop": true,
+  "old": {
+   "name": "Magliano"
+  },
+  "reason": "no source for a Campobasso city family"
+ },
+ {
+  "file": "family",
+  "path": [
+   "campobasso",
+   "powerful",
+   4
+  ],
+  "drop": true,
+  "old": {
+   "name": "Pietracupa"
+  },
+  "reason": "source names only the town Pietracupa"
+ },
+ {
+  "file": "family",
+  "path": [
+   "catanzaro",
+   "popular",
+   "names",
+   6,
+   "originDe"
+  ],
+  "old": "Colombo bedeutet „Taube“ und kann Beiname, Symbolname oder Beruf-/Hauszeichenbezug sein.",
+  "new": "Colombo bedeutet „Taube“ und kann Beiname, Symbolname oder Berufs-/Hauszeichenbezug sein.",
+  "reason": "Missing linking s",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "catanzaro",
+   "powerful",
+   0
+  ],
+  "drop": true,
+  "old": {
+   "name": "Cicala"
+  },
+  "reason": "source names only the town Cicala"
+ },
+ {
+  "file": "family",
+  "path": [
+   "catanzaro",
+   "powerful",
+   1,
+   "aboutDe"
+  ],
+  "old": "Neapolitanischer Hochadel vernetzte die Provinzen. Catanzaro war Regionalzentrum. Der Name ist weit dokumentiert.",
+  "new": "Galeotto Carafa erwarb 1481 von König Ferdinand I. das Gebiet von Tiriolo bei Catanzaro. Der Ort Caraffa di Catanzaro ist nach dem Haus Carafa benannt.",
+  "reason": "family page shows no Catanzaro link",
+  "source": "https://it.wikipedia.org/wiki/Caraffa_di_Catanzaro"
+ },
+ {
+  "file": "family",
+  "path": [
+   "catanzaro",
+   "powerful",
+   1,
+   "aboutEn"
+  ],
+  "old": "Neapolitan high nobility networked the provinces. Catanzaro was a regional centre. The name is widely documented.",
+  "new": "In 1481 Galeotto Carafa acquired the territory of Tiriolo near Catanzaro from King Ferdinand I. The village of Caraffa di Catanzaro is named after the house of Carafa.",
+  "reason": "family page shows no Catanzaro link",
+  "source": "https://it.wikipedia.org/wiki/Caraffa_di_Catanzaro"
+ },
+ {
+  "file": "family",
+  "path": [
+   "catanzaro",
+   "powerful",
+   1,
+   "source"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Carafa_family",
+  "new": "https://it.wikipedia.org/wiki/Caraffa_di_Catanzaro",
+  "reason": "old source is dead or does not support the entry",
+  "source": "https://it.wikipedia.org/wiki/Caraffa_di_Catanzaro"
+ },
+ {
+  "file": "family",
+  "path": [
+   "catanzaro",
+   "powerful",
+   1,
+   "sourceLabel"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Carafa_family",
+  "new": "https://it.wikipedia.org/wiki/Caraffa_di_Catanzaro",
+  "reason": "label matches the new source",
+  "source": "https://it.wikipedia.org/wiki/Caraffa_di_Catanzaro"
+ },
+ {
+  "file": "family",
+  "path": [
+   "catanzaro",
+   "powerful",
+   2,
+   "aboutDe"
+  ],
+  "old": "Adelsstatus trug sich aus Landrechten. Die Provinzhauptstadt war politischer Horizont.",
+  "new": "Die Marincola gehörten zum Adel Catanzaros. Carlo Marincola ließ 1779 als Bürgermeister des Adels (Sindaco dei Nobili) einen verlorenen alten Brunnen wiederherstellen.",
+  "reason": "city page never names the family",
+  "source": "https://sigecweb.beniculturali.it/sigec/item/print/ICCD3534615"
+ },
+ {
+  "file": "family",
+  "path": [
+   "catanzaro",
+   "powerful",
+   2,
+   "aboutEn"
+  ],
+  "old": "Noble status drew on land rights. The provincial capital was the political horizon.",
+  "new": "The Marincola belonged to the nobility of Catanzaro. In 1779 Carlo Marincola, as mayor of the nobles (Sindaco dei Nobili), had a lost old fountain restored.",
+  "reason": "city page never names the family",
+  "source": "https://sigecweb.beniculturali.it/sigec/item/print/ICCD3534615"
+ },
+ {
+  "file": "family",
+  "path": [
+   "catanzaro",
+   "powerful",
+   2,
+   "originDe"
+  ],
+  "old": "Marincola war eine kalabrische Adelsfamilie mit Catanzaro-Raum-Bezug.",
+  "new": "Die Marincola waren eine kalabrische Adelsfamilie aus Catanzaro.",
+  "reason": "city page never names the family",
+  "source": "https://sigecweb.beniculturali.it/sigec/item/print/ICCD3534615"
+ },
+ {
+  "file": "family",
+  "path": [
+   "catanzaro",
+   "powerful",
+   2,
+   "originEn"
+  ],
+  "old": "Marincola was a Calabrian noble family with Catanzaro-area ties.",
+  "new": "The Marincola were a Calabrian noble family of Catanzaro.",
+  "reason": "city page never names the family",
+  "source": "https://sigecweb.beniculturali.it/sigec/item/print/ICCD3534615"
+ },
+ {
+  "file": "family",
+  "path": [
+   "catanzaro",
+   "powerful",
+   2,
+   "source"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Catanzaro",
+  "new": "https://sigecweb.beniculturali.it/sigec/item/print/ICCD3534615",
+  "reason": "old source is dead or does not support the entry",
+  "source": "https://sigecweb.beniculturali.it/sigec/item/print/ICCD3534615"
+ },
+ {
+  "file": "family",
+  "path": [
+   "catanzaro",
+   "powerful",
+   2,
+   "sourceLabel"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Catanzaro",
+  "new": "Catalogo generale dei beni culturali (SIGEC) — epigrafe Carlo Marincola, 1779",
+  "reason": "label matches the new source",
+  "source": "https://sigecweb.beniculturali.it/sigec/item/print/ICCD3534615"
+ },
+ {
+  "file": "family",
+  "path": [
+   "catanzaro",
+   "powerful",
+   3,
+   "aboutDe"
+  ],
+  "old": "Fürstentitel und Landmacht prägten den Süden. Catanzaro liegt in diesem historischen Feld. Der Name ist klassisch dokumentiert.",
+  "new": "Für die erfolgreiche Belagerung von Catanzaro erhielt Niccolò Sanseverino 1445 von König Alfons I. das Lehen Marcellinara. Die Barone von Marcellinara sind heute der einzige noch bestehende Zweig des Hauses.",
+  "reason": "source is a bare surname list with no Catanzaro link",
+  "source": "https://it.wikipedia.org/wiki/Sanseverino_(famiglia)"
+ },
+ {
+  "file": "family",
+  "path": [
+   "catanzaro",
+   "powerful",
+   3,
+   "aboutEn"
+  ],
+  "old": "Princely titles and landed power shaped the south. Catanzaro lies in that historical field. The name is classically documented.",
+  "new": "For the successful siege of Catanzaro, King Alfonso I granted Niccolò Sanseverino the fief of Marcellinara in 1445. The barons of Marcellinara are today the only surviving branch of the house.",
+  "reason": "source is a bare surname list with no Catanzaro link",
+  "source": "https://it.wikipedia.org/wiki/Sanseverino_(famiglia)"
+ },
+ {
+  "file": "family",
+  "path": [
+   "catanzaro",
+   "powerful",
+   3,
+   "source"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Sanseverino",
+  "new": "https://it.wikipedia.org/wiki/Sanseverino_(famiglia)",
+  "reason": "old source is dead or does not support the entry",
+  "source": "https://it.wikipedia.org/wiki/Sanseverino_(famiglia)"
+ },
+ {
+  "file": "family",
+  "path": [
+   "catanzaro",
+   "powerful",
+   3,
+   "sourceLabel"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Sanseverino",
+  "new": "https://it.wikipedia.org/wiki/Sanseverino_(famiglia)",
+  "reason": "label matches the new source",
+  "source": "https://it.wikipedia.org/wiki/Sanseverino_(famiglia)"
+ },
+ {
+  "file": "family",
+  "path": [
+   "catanzaro",
+   "powerful",
+   4,
+   "aboutDe"
+  ],
+  "old": "Die Giovino (auch Angiovino) stammen aus Simeri bei Catanzaro und wurden ab dem 16. Jahrhundert in den Adelsrat der Stadt aufgenommen; Geraldino war 1577 Sindaco dei Nobili. Sie erwarben die Baronie Mastro Ruggero und halten den Titel „nobile di Catanzaro“. Catanzaro ist klarer Bezug des Hauses.",
+  "new": "Die Giovino (auch Angiovino) stammen aus Simeri bei Catanzaro und wurden ab dem 16. Jahrhundert in den Adelsrat der Stadt aufgenommen; Geraldino war 1577 Sindaco dei Nobili. Sie erwarben die Baronie Mastro Ruggero und führten den Titel „nobile di Catanzaro“; die Familie ist inzwischen erloschen. Catanzaro ist klarer Bezug des Hauses.",
+  "reason": "source says the family is long extinct",
+  "source": "https://www.nobili-napoletani.it/Giovino.htm"
+ },
+ {
+  "file": "family",
+  "path": [
+   "catanzaro",
+   "powerful",
+   4,
+   "aboutEn"
+  ],
+  "old": "The Giovino (also Angiovino) come from Simeri near Catanzaro and entered the city’s noble seat from the 16th century; Geraldino was Sindaco dei Nobili in 1577. They acquired the barony of Mastro Ruggero and hold the title “nobile di Catanzaro”. Catanzaro is clearly the house’s reference.",
+  "new": "The Giovino (also Angiovino) come from Simeri near Catanzaro and entered the city’s noble seat from the 16th century; Geraldino was Sindaco dei Nobili in 1577. They acquired the barony of Mastro Ruggero and held the title “nobile di Catanzaro”; the family is now extinct. Catanzaro is clearly the house’s reference.",
+  "reason": "match German",
+  "source": "https://www.nobili-napoletani.it/Giovino.htm"
+ },
+ {
+  "file": "family",
+  "path": [
+   "firenze",
+   "leadDe"
+  ],
+  "old": "Für Firenze liegt die landesweite Cognomix-Häufigkeitsliste vor (klar als Nicht-Stadtzensus gekennzeichnet), ergänzt um dokumentierte einflussreiche Familien der Stadt/Region.",
+  "new": "Für Florenz liegt die landesweite Cognomix-Häufigkeitsliste vor (klar als Nicht-Stadtzensus gekennzeichnet), ergänzt um dokumentierte einflussreiche Familien der Stadt/Region.",
+  "reason": "city name in the sentence's language",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "firenze",
+   "leadEn"
+  ],
+  "old": "For Firenze the nationwide Cognomix frequency list is shown (clearly labelled as not a city census), plus documented influential families of the city/region.",
+  "new": "For Florence the nationwide Cognomix frequency list is shown (clearly labelled as not a city census), plus documented influential families of the city/region.",
+  "reason": "city name in the sentence's language",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "firenze",
+   "popular",
+   "names",
+   6,
+   "originDe"
+  ],
+  "old": "Colombo bedeutet „Taube“ und kann Beiname, Symbolname oder Beruf-/Hauszeichenbezug sein.",
+  "new": "Colombo bedeutet „Taube“ und kann Beiname, Symbolname oder Berufs-/Hauszeichenbezug sein.",
+  "reason": "Missing linking s",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "firenze",
+   "powerful",
+   0,
+   "aboutDe"
+  ],
+  "old": "Bankvermögen finanzierte Renaissance-Kunst und politische Kontrolle. Cosimo und Lorenzo verkörpern Florentiner Macht. Ohne Medici ist Florenz’ Weltruf nicht denkbar.",
+  "new": "Bankvermögen finanzierte Renaissance-Kunst und politische Kontrolle. Cosimo und Lorenzo verkörpern Florentiner Macht. Ohne die Medici ist Florenz’ Weltruf nicht denkbar.",
+  "reason": "missing article",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "firenze",
+   "powerful",
+   3,
+   "source"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Rucellai_family",
+  "new": "https://en.wikipedia.org/wiki/Giovanni_di_Paolo_Rucellai",
+  "reason": "old source is dead or does not support the entry",
+  "source": "https://en.wikipedia.org/wiki/Giovanni_di_Paolo_Rucellai"
+ },
+ {
+  "file": "family",
+  "path": [
+   "firenze",
+   "powerful",
+   3,
+   "sourceLabel"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Rucellai_family",
+  "new": "https://en.wikipedia.org/wiki/Giovanni_di_Paolo_Rucellai",
+  "reason": "label matches the new source",
+  "source": "https://en.wikipedia.org/wiki/Giovanni_di_Paolo_Rucellai"
+ },
+ {
+  "file": "family",
+  "path": [
+   "genova",
+   "leadDe"
+  ],
+  "old": "Für Genova liegt die landesweite Cognomix-Häufigkeitsliste vor (klar als Nicht-Stadtzensus gekennzeichnet), ergänzt um dokumentierte einflussreiche Familien der Stadt/Region.",
+  "new": "Für Genua liegt die landesweite Cognomix-Häufigkeitsliste vor (klar als Nicht-Stadtzensus gekennzeichnet), ergänzt um dokumentierte einflussreiche Familien der Stadt/Region.",
+  "reason": "city name in the sentence's language",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "genova",
+   "leadEn"
+  ],
+  "old": "For Genova the nationwide Cognomix frequency list is shown (clearly labelled as not a city census), plus documented influential families of the city/region.",
+  "new": "For Genoa the nationwide Cognomix frequency list is shown (clearly labelled as not a city census), plus documented influential families of the city/region.",
+  "reason": "city name in the sentence's language",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "genova",
+   "popular",
+   "names",
+   6,
+   "originDe"
+  ],
+  "old": "Colombo bedeutet „Taube“ und kann Beiname, Symbolname oder Beruf-/Hauszeichenbezug sein.",
+  "new": "Colombo bedeutet „Taube“ und kann Beiname, Symbolname oder Berufs-/Hauszeichenbezug sein.",
+  "reason": "Missing linking s",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "genova",
+   "powerful",
+   1,
+   "aboutEn"
+  ],
+  "old": "Banking and seatrade fed their wealth. Family members led armies and diplomacy. The name belongs to Genoa’s documented elite.",
+  "new": "Banking and seatrade fed their wealth. Family members led armies and diplomacy.",
+  "reason": "sentence has no German counterpart",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "laquila",
+   "leadDe"
+  ],
+  "old": "Für Laquila liegt die landesweite Cognomix-Häufigkeitsliste vor (klar als Nicht-Stadtzensus gekennzeichnet), ergänzt um dokumentierte einflussreiche Familien der Stadt/Region.",
+  "new": "Für L’Aquila liegt die landesweite Cognomix-Häufigkeitsliste vor (klar als Nicht-Stadtzensus gekennzeichnet), ergänzt um dokumentierte einflussreiche Familien der Stadt/Region.",
+  "reason": "city name in the sentence's language",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "laquila",
+   "leadEn"
+  ],
+  "old": "For Laquila the nationwide Cognomix frequency list is shown (clearly labelled as not a city census), plus documented influential families of the city/region.",
+  "new": "For L’Aquila the nationwide Cognomix frequency list is shown (clearly labelled as not a city census), plus documented influential families of the city/region.",
+  "reason": "city name in the sentence's language",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "laquila",
+   "popular",
+   "names",
+   6,
+   "originDe"
+  ],
+  "old": "Colombo bedeutet „Taube“ und kann Beiname, Symbolname oder Beruf-/Hauszeichenbezug sein.",
+  "new": "Colombo bedeutet „Taube“ und kann Beiname, Symbolname oder Berufs-/Hauszeichenbezug sein.",
+  "reason": "Missing linking s",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "laquila",
+   "powerful",
+   1,
+   "aboutDe"
+  ],
+  "old": "Kirchenämter bedeuteten Einfluss und Einkommen. Die Stadt war regionales Zentrum.",
+  "new": "In der zweiten Hälfte des 16. Jahrhunderts gehörten die Antonelli zu den angesehensten Familien der Stadt. Sie waren die ersten Besitzer des Palazzo, der später an die De Torres und die Dragonetti überging.",
+  "reason": "city page never names the family",
+  "source": "https://sigecweb.beniculturali.it/sigec/item/print/ICCD14314822"
+ },
+ {
+  "file": "family",
+  "path": [
+   "laquila",
+   "powerful",
+   1,
+   "aboutEn"
+  ],
+  "old": "Church offices meant influence and income. The city was a regional centre.",
+  "new": "In the second half of the 16th century the Antonelli were among the most prominent families of the city. They were the first owners of the palace that later passed to the De Torres and the Dragonetti.",
+  "reason": "city page never names the family",
+  "source": "https://sigecweb.beniculturali.it/sigec/item/print/ICCD14314822"
+ },
+ {
+  "file": "family",
+  "path": [
+   "laquila",
+   "powerful",
+   1,
+   "originDe"
+  ],
+  "old": "Antonelli ist ein Abruzzen-Familienname mit L’Aquila-Bezug (u. a. Kirchenkarrieren).",
+  "new": "Die Antonelli waren eine angesehene Familie in L’Aquila.",
+  "reason": "city page never names the family",
+  "source": "https://sigecweb.beniculturali.it/sigec/item/print/ICCD14314822"
+ },
+ {
+  "file": "family",
+  "path": [
+   "laquila",
+   "powerful",
+   1,
+   "originEn"
+  ],
+  "old": "Antonelli is an Abruzzo family name with L’Aquila ties (including church careers).",
+  "new": "The Antonelli were a prominent family in L’Aquila.",
+  "reason": "city page never names the family",
+  "source": "https://sigecweb.beniculturali.it/sigec/item/print/ICCD14314822"
+ },
+ {
+  "file": "family",
+  "path": [
+   "laquila",
+   "powerful",
+   1,
+   "source"
+  ],
+  "old": "https://en.wikipedia.org/wiki/L%27Aquila",
+  "new": "https://sigecweb.beniculturali.it/sigec/item/print/ICCD14314822",
+  "reason": "old source is dead or does not support the entry",
+  "source": "https://sigecweb.beniculturali.it/sigec/item/print/ICCD14314822"
+ },
+ {
+  "file": "family",
+  "path": [
+   "laquila",
+   "powerful",
+   1,
+   "sourceLabel"
+  ],
+  "old": "https://en.wikipedia.org/wiki/L%27Aquila",
+  "new": "Catalogo generale dei beni culturali (SIGEC) — Palazzo Antonelli Dragonetti De Torres",
+  "reason": "label matches the new source",
+  "source": "https://sigecweb.beniculturali.it/sigec/item/print/ICCD14314822"
+ },
+ {
+  "file": "family",
+  "path": [
+   "laquila",
+   "powerful",
+   2,
+   "aboutDe"
+  ],
+  "old": "Stadtpaläste und Landbesitz zeigten Status. L’Aquila ist Bezug. Der Name erscheint in der Elitegeschichte.",
+  "new": "In der zweiten Hälfte des 16. Jahrhunderts gehörten die Rivera zu den angesehensten Familien der Stadt. Ihr Palazzo ist bereits auf dem Stadtplan von 1600 zu erkennen.",
+  "reason": "city page never names the family; DE/EN differed",
+  "source": "https://sigecweb.beniculturali.it/sigec/item/print/ICCD14314822"
+ },
+ {
+  "file": "family",
+  "path": [
+   "laquila",
+   "powerful",
+   2,
+   "aboutEn"
+  ],
+  "old": "City palaces and landholding showed status. The name appears in elite history.",
+  "new": "In the second half of the 16th century the Rivera were among the most prominent families of the city. Their palace can already be seen on the city map of 1600.",
+  "reason": "city page never names the family; DE/EN differed",
+  "source": "https://sigecweb.beniculturali.it/sigec/item/print/ICCD14314822"
+ },
+ {
+  "file": "family",
+  "path": [
+   "laquila",
+   "powerful",
+   2,
+   "originDe"
+  ],
+  "old": "Rivera war eine L’Aquila Adels-/Patrizierfamilie.",
+  "new": "Die Rivera waren eine Adels- und Patrizierfamilie aus L’Aquila.",
+  "reason": "city page never names the family; DE/EN differed",
+  "source": "https://sigecweb.beniculturali.it/sigec/item/print/ICCD14314822"
+ },
+ {
+  "file": "family",
+  "path": [
+   "laquila",
+   "powerful",
+   2,
+   "originEn"
+  ],
+  "old": "Rivera was an L’Aquila noble/patrician family.",
+  "new": "The Rivera were a noble and patrician family of L’Aquila.",
+  "reason": "city page never names the family; DE/EN differed",
+  "source": "https://sigecweb.beniculturali.it/sigec/item/print/ICCD14314822"
+ },
+ {
+  "file": "family",
+  "path": [
+   "laquila",
+   "powerful",
+   2,
+   "source"
+  ],
+  "old": "https://en.wikipedia.org/wiki/L%27Aquila",
+  "new": "https://sigecweb.beniculturali.it/sigec/item/print/ICCD14314822",
+  "reason": "old source is dead or does not support the entry",
+  "source": "https://sigecweb.beniculturali.it/sigec/item/print/ICCD14314822"
+ },
+ {
+  "file": "family",
+  "path": [
+   "laquila",
+   "powerful",
+   2,
+   "sourceLabel"
+  ],
+  "old": "https://en.wikipedia.org/wiki/L%27Aquila",
+  "new": "Catalogo generale dei beni culturali (SIGEC) — Palazzo Antonelli Dragonetti De Torres",
+  "reason": "label matches the new source",
+  "source": "https://sigecweb.beniculturali.it/sigec/item/print/ICCD14314822"
+ },
+ {
+  "file": "family",
+  "path": [
+   "laquila",
+   "powerful",
+   3,
+   "aboutDe"
+  ],
+  "old": "Die Dragonetti sind eine dokumentierte L’Aquila-Adels-/Amtsfamilie. Land- und Stadtämter trugen den Status in der Abruzzen-Hauptstadt.",
+  "new": "Die Dragonetti erhielten den Palazzo der De Torres mit der Auflage, deren Namen dem eigenen hinzuzufügen. So entstand der Name Dragonetti de Torres.",
+  "reason": "city page only mentions a palace collection",
+  "source": "https://sigecweb.beniculturali.it/sigec/item/print/ICCD14314822"
+ },
+ {
+  "file": "family",
+  "path": [
+   "laquila",
+   "powerful",
+   3,
+   "aboutEn"
+  ],
+  "old": "The Dragonetti are a documented L’Aquila noble/officeholding family. Land and city offices sustained their standing in the Abruzzo capital.",
+  "new": "The Dragonetti received the De Torres palace on condition that they add that name to their own. This gave rise to the name Dragonetti de Torres.",
+  "reason": "city page only mentions a palace collection",
+  "source": "https://sigecweb.beniculturali.it/sigec/item/print/ICCD14314822"
+ },
+ {
+  "file": "family",
+  "path": [
+   "laquila",
+   "powerful",
+   3,
+   "originDe"
+  ],
+  "old": "Dragonetti war eine L’Aquila Familie mit öffentlichem Einfluss.",
+  "new": "Die Dragonetti waren eine Familie aus L’Aquila mit öffentlichem Einfluss.",
+  "reason": "city page only mentions a palace collection",
+  "source": "https://sigecweb.beniculturali.it/sigec/item/print/ICCD14314822"
+ },
+ {
+  "file": "family",
+  "path": [
+   "laquila",
+   "powerful",
+   3,
+   "originEn"
+  ],
+  "old": "Dragonetti was an L’Aquila family with public influence.",
+  "new": "The Dragonetti were a family from L’Aquila with public influence.",
+  "reason": "city page only mentions a palace collection",
+  "source": "https://sigecweb.beniculturali.it/sigec/item/print/ICCD14314822"
+ },
+ {
+  "file": "family",
+  "path": [
+   "laquila",
+   "powerful",
+   3,
+   "source"
+  ],
+  "old": "https://en.wikipedia.org/wiki/L%27Aquila",
+  "new": "https://sigecweb.beniculturali.it/sigec/item/print/ICCD14314822",
+  "reason": "old source is dead or does not support the entry",
+  "source": "https://sigecweb.beniculturali.it/sigec/item/print/ICCD14314822"
+ },
+ {
+  "file": "family",
+  "path": [
+   "laquila",
+   "powerful",
+   3,
+   "sourceLabel"
+  ],
+  "old": "https://en.wikipedia.org/wiki/L%27Aquila",
+  "new": "Catalogo generale dei beni culturali (SIGEC) — Palazzo Antonelli Dragonetti De Torres",
+  "reason": "label matches the new source",
+  "source": "https://sigecweb.beniculturali.it/sigec/item/print/ICCD14314822"
+ },
+ {
+  "file": "family",
+  "path": [
+   "milano",
+   "leadDe"
+  ],
+  "old": "Für Milano liegt die landesweite Cognomix-Häufigkeitsliste vor (klar als Nicht-Stadtzensus gekennzeichnet), ergänzt um dokumentierte einflussreiche Familien der Stadt/Region.",
+  "new": "Für Mailand liegt die landesweite Cognomix-Häufigkeitsliste vor (klar als Nicht-Stadtzensus gekennzeichnet), ergänzt um dokumentierte einflussreiche Familien der Stadt/Region.",
+  "reason": "city name in the sentence's language",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "milano",
+   "leadEn"
+  ],
+  "old": "For Milano the nationwide Cognomix frequency list is shown (clearly labelled as not a city census), plus documented influential families of the city/region.",
+  "new": "For Milan the nationwide Cognomix frequency list is shown (clearly labelled as not a city census), plus documented influential families of the city/region.",
+  "reason": "city name in the sentence's language",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "milano",
+   "popular",
+   "names",
+   6,
+   "originDe"
+  ],
+  "old": "Colombo bedeutet „Taube“ und kann Beiname, Symbolname oder Beruf-/Hauszeichenbezug sein.",
+  "new": "Colombo bedeutet „Taube“ und kann Beiname, Symbolname oder Berufs-/Hauszeichenbezug sein.",
+  "reason": "Missing linking s",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "milano",
+   "powerful",
+   0,
+   "aboutDe"
+  ],
+  "old": "Ihr Staat legte das Fundament mailändischer Territorialmacht. Burgen und Stiftungen zeigen Dynastiekapital. Visconti bleibt Gründungsname der Stadtstaat-Macht.",
+  "new": "Ihr Staat legte das Fundament mailändischer Territorialmacht. Visconti bleibt Gründungsname der Stadtstaat-Macht.",
+  "reason": "\"castles and endowments\" unsupported",
+  "source": "https://en.wikipedia.org/wiki/House_of_Visconti"
+ },
+ {
+  "file": "family",
+  "path": [
+   "milano",
+   "powerful",
+   0,
+   "aboutEn"
+  ],
+  "old": "Their state laid the foundation of Milanese territorial power. Castles and endowments show dynastic capital. Visconti remains a founding name of city-state power.",
+  "new": "Their state laid the foundation of Milanese territorial power. Visconti remains a founding name of city-state power.",
+  "reason": "\"castles and endowments\" unsupported",
+  "source": "https://en.wikipedia.org/wiki/House_of_Visconti"
+ },
+ {
+  "file": "family",
+  "path": [
+   "milano",
+   "powerful",
+   0,
+   "originDe"
+  ],
+  "old": "Die Visconti herrschten als Herzöge über Mailand.",
+  "new": "Die Visconti herrschten von 1277 bis 1447 über Mailand, zuletzt als Herzöge.",
+  "reason": "they were lords first; dukes only later",
+  "source": "https://en.wikipedia.org/wiki/House_of_Visconti"
+ },
+ {
+  "file": "family",
+  "path": [
+   "milano",
+   "powerful",
+   0,
+   "originEn"
+  ],
+  "old": "The Visconti ruled Milan as dukes.",
+  "new": "The Visconti ruled Milan from 1277 to 1447, latterly as dukes.",
+  "reason": "they were lords first; dukes only later",
+  "source": "https://en.wikipedia.org/wiki/House_of_Visconti"
+ },
+ {
+  "file": "family",
+  "path": [
+   "milano",
+   "powerful",
+   4,
+   "aboutDe"
+  ],
+  "old": "Energievermögen übersetzte sich in Inter-Mailand-Eigentum. Öffentliche Sichtbarkeit verstärkte den Status. Sie zeigen die Verschmelzung von Kapital und Stadtsport.",
+  "new": "Angelo Moratti gründete die Ölgesellschaft Saras und war von 1955 bis 1968 Eigentümer von Inter Mailand. Sein Sohn Massimo Moratti besaß den Klub von 1995 bis 2013. Die Familie zeigt die Verbindung von Kapital und Stadtsport.",
+  "reason": "source page 404; Inter ownership ended, broken compounds",
+  "source": "https://it.wikipedia.org/wiki/Moratti"
+ },
+ {
+  "file": "family",
+  "path": [
+   "milano",
+   "powerful",
+   4,
+   "aboutEn"
+  ],
+  "old": "Energy wealth translated into Inter Milan ownership. Public visibility reinforced status. They show the fusion of capital and city sport.",
+  "new": "Angelo Moratti founded the oil company Saras and owned Inter Milan from 1955 to 1968. His son Massimo Moratti owned the club from 1995 to 2013. The family shows the link between capital and city sport.",
+  "reason": "source page 404; Inter ownership ended, broken compounds",
+  "source": "https://it.wikipedia.org/wiki/Moratti"
+ },
+ {
+  "file": "family",
+  "path": [
+   "milano",
+   "powerful",
+   4,
+   "originDe"
+  ],
+  "old": "Die Moratti sind eine Mailänder Unternehmer- und Fußball-Eigentümerfamilie.",
+  "new": "Die Moratti sind eine Mailänder Unternehmerfamilie, der zweimal der Fußballklub Inter Mailand gehörte.",
+  "reason": "source page 404; Inter ownership ended, broken compounds",
+  "source": "https://it.wikipedia.org/wiki/Moratti"
+ },
+ {
+  "file": "family",
+  "path": [
+   "milano",
+   "powerful",
+   4,
+   "originEn"
+  ],
+  "old": "The Moratti are a Milanese entrepreneurial and football-owning family.",
+  "new": "The Moratti are a Milanese business family that twice owned the football club Inter Milan.",
+  "reason": "source page 404; Inter ownership ended, broken compounds",
+  "source": "https://it.wikipedia.org/wiki/Moratti"
+ },
+ {
+  "file": "family",
+  "path": [
+   "milano",
+   "powerful",
+   4,
+   "source"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Moratti_family",
+  "new": "https://it.wikipedia.org/wiki/Moratti",
+  "reason": "old source is dead or does not support the entry",
+  "source": "https://it.wikipedia.org/wiki/Moratti"
+ },
+ {
+  "file": "family",
+  "path": [
+   "milano",
+   "powerful",
+   4,
+   "sourceLabel"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Moratti_family",
+  "new": "https://it.wikipedia.org/wiki/Moratti",
+  "reason": "label matches the new source",
+  "source": "https://it.wikipedia.org/wiki/Moratti"
+ },
+ {
+  "file": "family",
+  "path": [
+   "napoli",
+   "leadDe"
+  ],
+  "old": "Für Napoli liegt die landesweite Cognomix-Häufigkeitsliste vor (klar als Nicht-Stadtzensus gekennzeichnet), ergänzt um dokumentierte einflussreiche Familien der Stadt/Region.",
+  "new": "Für Neapel liegt die landesweite Cognomix-Häufigkeitsliste vor (klar als Nicht-Stadtzensus gekennzeichnet), ergänzt um dokumentierte einflussreiche Familien der Stadt/Region.",
+  "reason": "city name in the sentence's language",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "napoli",
+   "leadEn"
+  ],
+  "old": "For Napoli the nationwide Cognomix frequency list is shown (clearly labelled as not a city census), plus documented influential families of the city/region.",
+  "new": "For Naples the nationwide Cognomix frequency list is shown (clearly labelled as not a city census), plus documented influential families of the city/region.",
+  "reason": "city name in the sentence's language",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "napoli",
+   "popular",
+   "names",
+   6,
+   "originDe"
+  ],
+  "old": "Colombo bedeutet „Taube“ und kann Beiname, Symbolname oder Beruf-/Hauszeichenbezug sein.",
+  "new": "Colombo bedeutet „Taube“ und kann Beiname, Symbolname oder Berufs-/Hauszeichenbezug sein.",
+  "reason": "Missing linking s",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "napoli",
+   "powerful",
+   2,
+   "source"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Pignatelli",
+  "new": "https://it.wikipedia.org/wiki/Pignatelli_(famiglia)",
+  "reason": "old source is dead or does not support the entry",
+  "source": "https://it.wikipedia.org/wiki/Pignatelli_(famiglia)"
+ },
+ {
+  "file": "family",
+  "path": [
+   "napoli",
+   "powerful",
+   2,
+   "sourceLabel"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Pignatelli",
+  "new": "https://it.wikipedia.org/wiki/Pignatelli_(famiglia)",
+  "reason": "label matches the new source",
+  "source": "https://it.wikipedia.org/wiki/Pignatelli_(famiglia)"
+ },
+ {
+  "file": "family",
+  "path": [
+   "napoli",
+   "powerful",
+   3,
+   "aboutDe"
+  ],
+  "old": "Die Filangieri waren ein einflussreiches neapolitanisches Juristen- und Adelsgeschlecht; Gaetano Filangieri wurde als Aufklärungsjurist berühmt. Land- und Amtsmacht trugen Status im Königreich Neapel. Neapel war Wirkungsort.",
+  "new": "Die Filangieri waren ein einflussreiches neapolitanisches Juristen- und Adelsgeschlecht; Gaetano Filangieri wurde als Aufklärungsjurist berühmt. Land- und Amtsmacht trugen Status im Königreich Neapel. Neapel war ihr Wirkungsort.",
+  "reason": "fragment-like sentence",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "napoli",
+   "powerful",
+   3,
+   "aboutEn"
+  ],
+  "old": "The Filangieri were an influential Neapolitan jurist and noble family; Gaetano Filangieri became famous as an Enlightenment jurist. Land and office power carried status in the Kingdom of Naples. Naples was the place of activity.",
+  "new": "The Filangieri were an influential Neapolitan jurist and noble family; Gaetano Filangieri became famous as an Enlightenment jurist. Land and office power carried status in the Kingdom of Naples. Naples was where they were active.",
+  "reason": "unidiomatic",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "palermo",
+   "popular",
+   "names",
+   6,
+   "originDe"
+  ],
+  "old": "Colombo bedeutet „Taube“ und kann Beiname, Symbolname oder Beruf-/Hauszeichenbezug sein.",
+  "new": "Colombo bedeutet „Taube“ und kann Beiname, Symbolname oder Berufs-/Hauszeichenbezug sein.",
+  "reason": "Missing linking s",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "palermo",
+   "powerful",
+   1,
+   "originDe"
+  ],
+  "old": "Florio war eine Palermo Unternehmerdynastie des 19. Jahrhunderts.",
+  "new": "Florio war eine Palermitaner Unternehmerdynastie des 19. Jahrhunderts.",
+  "reason": "city name used as adjective",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "palermo",
+   "powerful",
+   2,
+   "originDe"
+  ],
+  "old": "Die Whitaker waren eine englischstämmige Unternehmerfamilie in Palermo, oft neben den Florio genannt.",
+  "new": "Die Whitaker waren eine englischstämmige Unternehmerfamilie in Palermo.",
+  "reason": "\"often named beside the Florio\" not on the source page",
+  "source": "https://en.wikipedia.org/wiki/Whitaker_family"
+ },
+ {
+  "file": "family",
+  "path": [
+   "palermo",
+   "powerful",
+   2,
+   "originEn"
+  ],
+  "old": "The Whitaker were an English-origin entrepreneurial family in Palermo, often named beside the Florio.",
+  "new": "The Whitaker were an English-origin entrepreneurial family in Palermo.",
+  "reason": "\"often named beside the Florio\" not on the source page",
+  "source": "https://en.wikipedia.org/wiki/Whitaker_family"
+ },
+ {
+  "file": "family",
+  "path": [
+   "palermo",
+   "powerful",
+   2,
+   "source"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Whitaker_Museum",
+  "new": "https://en.wikipedia.org/wiki/Whitaker_family",
+  "reason": "old source is dead or does not support the entry",
+  "source": "https://en.wikipedia.org/wiki/Whitaker_family"
+ },
+ {
+  "file": "family",
+  "path": [
+   "palermo",
+   "powerful",
+   2,
+   "sourceLabel"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Whitaker_Museum",
+  "new": "https://en.wikipedia.org/wiki/Whitaker_family",
+  "reason": "label matches the new source",
+  "source": "https://en.wikipedia.org/wiki/Whitaker_family"
+ },
+ {
+  "file": "family",
+  "path": [
+   "palermo",
+   "powerful",
+   3,
+   "aboutDe"
+  ],
+  "old": "Titel und Landbesitz sicherten Macht auf der Insel. Stadtpaläste banden sie an Palermo.",
+  "new": "Nach dem Tod von Stefania Branciforte, der letzten Fürstin von Butera, gingen deren Titel an die Familie Lanza, die Fürsten von Trabia, über. Noch im Zweiten Weltkrieg wohnten Pietro Lanza und seine Frau Giulia Florio im Palazzo Butera in Palermo.",
+  "reason": "one entry for the Lanza di Trabia house; sourced fact of palermo.4 folded in, unsourced filler removed",
+  "source": "https://en.wikipedia.org/wiki/Palazzo_Butera,_Palermo"
+ },
+ {
+  "file": "family",
+  "path": [
+   "palermo",
+   "powerful",
+   3,
+   "aboutEn"
+  ],
+  "old": "Titles and landholding secured power on the island. City palaces tied them to Palermo. The name belongs to Sicily’s high nobility.",
+  "new": "On the death of Stefania Branciforte, the last princess of Butera, her titles passed to the Lanza family, princes of Trabia. Pietro Lanza and his wife Giulia Florio were still living in the Palazzo Butera in Palermo during the Second World War.",
+  "reason": "one entry for the Lanza di Trabia house; sourced fact of palermo.4 folded in, unsourced filler removed",
+  "source": "https://en.wikipedia.org/wiki/Palazzo_Butera,_Palermo"
+ },
+ {
+  "file": "family",
+  "path": [
+   "palermo",
+   "powerful",
+   3,
+   "name"
+  ],
+  "old": "Lanza",
+  "new": "Lanza di Trabia",
+  "reason": "one entry for the Lanza di Trabia house; sourced fact of palermo.4 folded in, unsourced filler removed",
+  "source": "https://en.wikipedia.org/wiki/Palazzo_Butera,_Palermo"
+ },
+ {
+  "file": "family",
+  "path": [
+   "palermo",
+   "powerful",
+   3,
+   "originDe"
+  ],
+  "old": "Die Lanza sind ein sizilianisches Adelsgeschlecht mit starkem Palermo-Bezug.",
+  "new": "Die Lanza, Fürsten von Trabia, sind ein sizilianisches Adelsgeschlecht mit starkem Palermo-Bezug.",
+  "reason": "one entry for the Lanza di Trabia house; sourced fact of palermo.4 folded in, unsourced filler removed",
+  "source": "https://en.wikipedia.org/wiki/Palazzo_Butera,_Palermo"
+ },
+ {
+  "file": "family",
+  "path": [
+   "palermo",
+   "powerful",
+   3,
+   "originEn"
+  ],
+  "old": "The Lanza are a Sicilian noble house with strong Palermo ties.",
+  "new": "The Lanza, princes of Trabia, are a Sicilian noble house with strong Palermo ties.",
+  "reason": "one entry for the Lanza di Trabia house; sourced fact of palermo.4 folded in, unsourced filler removed",
+  "source": "https://en.wikipedia.org/wiki/Palazzo_Butera,_Palermo"
+ },
+ {
+  "file": "family",
+  "path": [
+   "palermo",
+   "powerful",
+   3,
+   "source"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Lanza_family",
+  "new": "https://en.wikipedia.org/wiki/Palazzo_Butera,_Palermo",
+  "reason": "one entry for the Lanza di Trabia house; sourced fact of palermo.4 folded in, unsourced filler removed",
+  "source": "https://en.wikipedia.org/wiki/Palazzo_Butera,_Palermo"
+ },
+ {
+  "file": "family",
+  "path": [
+   "palermo",
+   "powerful",
+   3,
+   "sourceLabel"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Lanza_family",
+  "new": "https://en.wikipedia.org/wiki/Palazzo_Butera,_Palermo",
+  "reason": "one entry for the Lanza di Trabia house; sourced fact of palermo.4 folded in, unsourced filler removed",
+  "source": "https://en.wikipedia.org/wiki/Palazzo_Butera,_Palermo"
+ },
+ {
+  "file": "family",
+  "path": [
+   "palermo",
+   "powerful",
+   4
+  ],
+  "drop": true,
+  "old": {
+   "name": "Trabia"
+  },
+  "reason": "same house as palermo.powerful.3 (Lanza di Trabia); sourced fact folded in there"
+ },
+ {
+  "file": "family",
+  "path": [
+   "palermo",
+   "powerful",
+   4,
+   "aboutDe"
+  ],
+  "old": "Adelsvermögen und Stadtsitze banden sie an Palermo. Der Name erscheint in der Insel-Elitegeschichte. Status war land- und titelgestützt.",
+  "new": "Nach dem Tod von Stefania Branciforte, der letzten Fürstin von Butera, gingen deren Titel an die Familie Lanza, die Fürsten von Trabia, über. Noch im Zweiten Weltkrieg wohnten Pietro Lanza und seine Frau Giulia Florio im Palazzo Butera in Palermo.",
+  "reason": "source (city page Palermo) does not support the family",
+  "source": "https://en.wikipedia.org/wiki/Palazzo_Butera,_Palermo"
+ },
+ {
+  "file": "family",
+  "path": [
+   "palermo",
+   "powerful",
+   4,
+   "aboutEn"
+  ],
+  "old": "Noble wealth and city seats tied them to Palermo. The name appears in island elite history. Status was land- and title-based.",
+  "new": "On the death of Stefania Branciforte, the last princess of Butera, her titles passed to the Lanza family, princes of Trabia. Pietro Lanza and his wife Giulia Florio were still living in the Palazzo Butera in Palermo during the Second World War.",
+  "reason": "source (city page Palermo) does not support the family",
+  "source": "https://en.wikipedia.org/wiki/Palazzo_Butera,_Palermo"
+ },
+ {
+  "file": "family",
+  "path": [
+   "palermo",
+   "powerful",
+   4,
+   "source"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Palermo",
+  "new": "https://en.wikipedia.org/wiki/Palazzo_Butera,_Palermo",
+  "reason": "old source is dead or does not support the entry",
+  "source": "https://en.wikipedia.org/wiki/Palazzo_Butera,_Palermo"
+ },
+ {
+  "file": "family",
+  "path": [
+   "palermo",
+   "powerful",
+   4,
+   "sourceLabel"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Palermo",
+  "new": "https://en.wikipedia.org/wiki/Palazzo_Butera,_Palermo",
+  "reason": "label matches the new source",
+  "source": "https://en.wikipedia.org/wiki/Palazzo_Butera,_Palermo"
+ },
+ {
+  "file": "family",
+  "path": [
+   "perugia",
+   "popular",
+   "names",
+   6,
+   "originDe"
+  ],
+  "old": "Colombo bedeutet „Taube“ und kann Beiname, Symbolname oder Beruf-/Hauszeichenbezug sein.",
+  "new": "Colombo bedeutet „Taube“ und kann Beiname, Symbolname oder Berufs-/Hauszeichenbezug sein.",
+  "reason": "Missing linking s",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "perugia",
+   "powerful",
+   1,
+   "aboutDe"
+  ],
+  "old": "Pastamarken schufen modernes Industrievermögen. Der Name bleibt mit Perugia verbunden. Buitoni steht neben den Adel um Wirtschaftsdynastie.",
+  "new": "Die Buitoni begannen 1827 in Sansepolcro mit der Herstellung von Pasta. 1907 gründete Francesco Buitoni mit Luisa Spagnoli und weiteren Partnern in Perugia die Süßwarenfirma Perugina.",
+  "reason": "the Buitoni firm was founded in Sansepolcro, not Perugia; 'steht neben den Adel um' broken",
+  "source": "https://it.wikipedia.org/wiki/Buitoni"
+ },
+ {
+  "file": "family",
+  "path": [
+   "perugia",
+   "powerful",
+   1,
+   "aboutEn"
+  ],
+  "old": "Pasta brands created modern industrial wealth. The name remains tied to Perugia. Buitoni adds a business dynasty beside the nobility.",
+  "new": "The Buitoni began making pasta in Sansepolcro in 1827. In 1907 Francesco Buitoni, with Luisa Spagnoli and other partners, founded the confectionery firm Perugina in Perugia.",
+  "reason": "the Buitoni firm was founded in Sansepolcro, not Perugia; 'steht neben den Adel um' broken",
+  "source": "https://it.wikipedia.org/wiki/Buitoni"
+ },
+ {
+  "file": "family",
+  "path": [
+   "perugia",
+   "powerful",
+   1,
+   "originDe"
+  ],
+  "old": "Buitoni ist eine Peruginer Lebensmittel-Unternehmerfamilie.",
+  "new": "Die Buitoni sind eine Unternehmerfamilie aus Sansepolcro, die auch in Perugia wirkte.",
+  "reason": "the Buitoni firm was founded in Sansepolcro, not Perugia; 'steht neben den Adel um' broken",
+  "source": "https://it.wikipedia.org/wiki/Buitoni"
+ },
+ {
+  "file": "family",
+  "path": [
+   "perugia",
+   "powerful",
+   1,
+   "originEn"
+  ],
+  "old": "Buitoni is a Perugia food entrepreneurial family.",
+  "new": "The Buitoni are a business family from Sansepolcro that was also active in Perugia.",
+  "reason": "the Buitoni firm was founded in Sansepolcro, not Perugia; 'steht neben den Adel um' broken",
+  "source": "https://it.wikipedia.org/wiki/Buitoni"
+ },
+ {
+  "file": "family",
+  "path": [
+   "perugia",
+   "powerful",
+   1,
+   "source"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Buitoni",
+  "new": "https://it.wikipedia.org/wiki/Buitoni",
+  "reason": "old source is dead or does not support the entry",
+  "source": "https://it.wikipedia.org/wiki/Buitoni"
+ },
+ {
+  "file": "family",
+  "path": [
+   "perugia",
+   "powerful",
+   1,
+   "sourceLabel"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Buitoni",
+  "new": "https://it.wikipedia.org/wiki/Buitoni",
+  "reason": "label matches the new source",
+  "source": "https://it.wikipedia.org/wiki/Buitoni"
+ },
+ {
+  "file": "family",
+  "path": [
+   "perugia",
+   "powerful",
+   2,
+   "aboutDe"
+  ],
+  "old": "Patrizierpolitik trug Macht und Vermögen. Stadtgeschichte nennt den Namen zentral.",
+  "new": "Im Machtkampf mit den Baglioni unterlagen die Oddi, und die Macht lag schließlich bei den Baglioni. Raffael malte in Perugia 1502–1504 den berühmten Oddi-Altar.",
+  "reason": "calque 'nennt den Namen zentral'; city name as adjective",
+  "source": "https://en.wikipedia.org/wiki/Perugia"
+ },
+ {
+  "file": "family",
+  "path": [
+   "perugia",
+   "powerful",
+   2,
+   "aboutEn"
+  ],
+  "old": "Patrician politics fed power and wealth. City history names them centrally.",
+  "new": "In the power struggle with the Baglioni the Oddi lost out, and power finally rested with the Baglioni. Raphael painted the famous Oddi Altar in Perugia in 1502–1504.",
+  "reason": "calque 'nennt den Namen zentral'; city name as adjective",
+  "source": "https://en.wikipedia.org/wiki/Perugia"
+ },
+ {
+  "file": "family",
+  "path": [
+   "perugia",
+   "powerful",
+   2,
+   "originDe"
+  ],
+  "old": "Die Oddi waren eine Perugia Adelsfamilie und Rivalen der Baglioni.",
+  "new": "Die Oddi waren eine Adelsfamilie aus Perugia und Rivalen der Baglioni.",
+  "reason": "calque 'nennt den Namen zentral'; city name as adjective",
+  "source": "https://en.wikipedia.org/wiki/Perugia"
+ },
+ {
+  "file": "family",
+  "path": [
+   "perugia",
+   "powerful",
+   2,
+   "originEn"
+  ],
+  "old": "The Oddi were a Perugia noble family and rivals of the Baglioni.",
+  "new": "The Oddi were a noble family of Perugia and rivals of the Baglioni.",
+  "reason": "calque 'nennt den Namen zentral'; city name as adjective",
+  "source": "https://en.wikipedia.org/wiki/Perugia"
+ },
+ {
+  "file": "family",
+  "path": [
+   "perugia",
+   "powerful",
+   3
+  ],
+  "drop": true,
+  "old": {
+   "name": "Montemellino"
+  },
+  "reason": "source never names the family"
+ },
+ {
+  "file": "family",
+  "path": [
+   "perugia",
+   "powerful",
+   4,
+   "aboutDe"
+  ],
+  "old": "Die Crispolti gehören zu Perugias dokumentierten Adels- und Amtsfamilien. Stadtpatronage trug den Status in der umbrischen Hauptstadt.",
+  "new": "Aus der Familie stammte Cesare Crispolti (1563–1608), Gelehrter, Schriftsteller und Jurist, der in Perugia geboren wurde und dort starb.",
+  "reason": "source never names the family",
+  "source": "https://en.wikipedia.org/wiki/Cesare_Crispolti"
+ },
+ {
+  "file": "family",
+  "path": [
+   "perugia",
+   "powerful",
+   4,
+   "aboutEn"
+  ],
+  "old": "The Crispolti rank among Perugia’s documented noble and officeholding families. Civic patronage sustained their standing in the Umbrian capital.",
+  "new": "The family produced Cesare Crispolti (1563–1608), a scholar, writer and jurist who was born and died in Perugia.",
+  "reason": "source never names the family",
+  "source": "https://en.wikipedia.org/wiki/Cesare_Crispolti"
+ },
+ {
+  "file": "family",
+  "path": [
+   "perugia",
+   "powerful",
+   4,
+   "originDe"
+  ],
+  "old": "Crispolti war eine Perugia Familie mit öffentlichem Einfluss.",
+  "new": "Die Crispolti waren eine Familie aus Perugia mit öffentlichem Einfluss.",
+  "reason": "source never names the family",
+  "source": "https://en.wikipedia.org/wiki/Cesare_Crispolti"
+ },
+ {
+  "file": "family",
+  "path": [
+   "perugia",
+   "powerful",
+   4,
+   "originEn"
+  ],
+  "old": "Crispolti was a Perugia family with public influence.",
+  "new": "The Crispolti were a Perugia family with public influence.",
+  "reason": "source never names the family",
+  "source": "https://en.wikipedia.org/wiki/Cesare_Crispolti"
+ },
+ {
+  "file": "family",
+  "path": [
+   "perugia",
+   "powerful",
+   4,
+   "source"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Perugia",
+  "new": "https://en.wikipedia.org/wiki/Cesare_Crispolti",
+  "reason": "old source is dead or does not support the entry",
+  "source": "https://en.wikipedia.org/wiki/Cesare_Crispolti"
+ },
+ {
+  "file": "family",
+  "path": [
+   "perugia",
+   "powerful",
+   4,
+   "sourceLabel"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Perugia",
+  "new": "https://en.wikipedia.org/wiki/Cesare_Crispolti",
+  "reason": "label matches the new source",
+  "source": "https://en.wikipedia.org/wiki/Cesare_Crispolti"
+ },
+ {
+  "file": "family",
+  "path": [
+   "potenza",
+   "popular",
+   "names",
+   6,
+   "originDe"
+  ],
+  "old": "Colombo bedeutet „Taube“ und kann Beiname, Symbolname oder Beruf-/Hauszeichenbezug sein.",
+  "new": "Colombo bedeutet „Taube“ und kann Beiname, Symbolname oder Berufs-/Hauszeichenbezug sein.",
+  "reason": "Missing linking s",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "potenza",
+   "powerful",
+   0,
+   "aboutDe"
+  ],
+  "old": "Innico de Guevara wurde 1435 zum Grafen von Potenza ernannt; die Familie herrschte 160 Jahre lang ununterbrochen über die Stadt, stellte sechs Grafen von Potenza und machte sie zu ihrem eigenen Sitz. Die Guevara ließen zahlreiche städtische Bauten errichten, darunter den Grafenpalast, den heutigen Palazzo Loffredo, und 1453 auf Wunsch von Innigos Frau eine neue Wasserleitung. Ihnen folgte Innigos Sohn Antonio, der kurzzeitig auch Vizekönig des Königreichs Neapel war, und danach dessen Sohn Giovanni, der auf aragonesischer Seite gegen Karl VIII. und Ludwig XII. kämpfte.",
+  "new": "Innico de Guevara wurde 1435 zum Grafen von Potenza ernannt; die Familie herrschte 160 Jahre lang ununterbrochen über die Stadt, stellte sechs Grafen von Potenza und machte sie zu ihrem eigenen Sitz. Die Guevara ließen zahlreiche städtische Bauten errichten, darunter den Grafenpalast, den heutigen Palazzo Loffredo, und 1453 auf Wunsch von Innicos Frau eine neue Wasserleitung. Ihnen folgte Innicos Sohn Antonio, der kurzzeitig auch Vizekönig des Königreichs Neapel war, und danach dessen Sohn Giovanni, der auf aragonesischer Seite gegen Karl VIII. und Ludwig XII. kämpfte.",
+  "reason": "name spelled two ways (Innico / Innigos)",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "potenza",
+   "powerful",
+   2,
+   "aboutDe"
+  ],
+  "old": "Basileo Giovanni Pasquale Addone (1772–1845) wurde in Potenza geboren und starb dort; wie sein Vater Gaetano promovierte er in Neapel zum Doktor beider Rechte. Im Februar 1799 gehörte er der republikanischen Munizipalität von Potenza an; nach deren Sturz beteiligte er sich an einem Aufstand und übernahm das Kommando der Bürgergarde, woraufhin die sanfedistischen Truppen das Vermögen der Familie Addone beschlagnahmten und zerstörten. Unter den napoleonischen Regierungen erhielt er Landkonzessionen im Tavoliere delle Puglie und war 1806, 1808 und 1819 Bürgermeister von Potenza; 1809 ernannte ihn Gioacchino Murat zum Ritter mit erblichem Titel.",
+  "new": "Basileo Giovanni Pasquale Addone (1772–1845) wurde in Potenza geboren und starb dort; wie sein Vater Gaetano promovierte er in Neapel zum Doktor beider Rechte. Im Februar 1799 gehörte er der republikanischen Munizipalität von Potenza an; nach deren Sturz beteiligte er sich an einem Aufstand und übernahm das Kommando der Bürgergarde, woraufhin die sanfedistischen Truppen das Vermögen der Familie Addone beschlagnahmten und zerstörten. Unter den napoleonischen Regierungen erhielt er Landkonzessionen im Tavoliere delle Puglie und war 1808 und 1819 Bürgermeister von Potenza; 1809 ernannte ihn Gioacchino Murat zum Ritter mit erblichem Titel.",
+  "reason": "it.wikipedia Sindaci di Potenza names another mayor for 1806",
+  "source": "https://it.wikipedia.org/wiki/Sindaci_di_Potenza"
+ },
+ {
+  "file": "family",
+  "path": [
+   "potenza",
+   "powerful",
+   2,
+   "aboutEn"
+  ],
+  "old": "Basileo Giovanni Pasquale Addone (1772–1845) was born and died in Potenza; like his father Gaetano, he took a doctorate in both laws at Naples. In February 1799 he was a member of the republican municipality of Potenza; after it was dissolved he took part in an uprising and took command of the civic guard, after which the Sanfedist forces confiscated and destroyed the Addone family’s property. Under the Napoleonic governments he received land grants in the Tavoliere delle Puglie and was mayor of Potenza in 1806, 1808 and 1819; in 1809 Gioacchino Murat made him a knight with a hereditary title.",
+  "new": "Basileo Giovanni Pasquale Addone (1772–1845) was born and died in Potenza; like his father Gaetano, he took a doctorate in both laws at Naples. In February 1799 he was a member of the republican municipality of Potenza; after it was dissolved he took part in an uprising and took command of the civic guard, after which the Sanfedist forces confiscated and destroyed the Addone family’s property. Under the Napoleonic governments he received land grants in the Tavoliere delle Puglie and was mayor of Potenza in 1808 and 1819; in 1809 Gioacchino Murat made him a knight with a hereditary title.",
+  "reason": "it.wikipedia Sindaci di Potenza names another mayor for 1806",
+  "source": "https://it.wikipedia.org/wiki/Sindaci_di_Potenza"
+ },
+ {
+  "file": "family",
+  "path": [
+   "potenza",
+   "powerful",
+   2,
+   "originDe"
+  ],
+  "old": "Basileo Giovanni Pasquale Addone war Anwalt und 1806, 1808 und 1819 Bürgermeister von Potenza.",
+  "new": "Basileo Giovanni Pasquale Addone war Anwalt und 1808 und 1819 Bürgermeister von Potenza.",
+  "reason": "it.wikipedia Sindaci di Potenza names another mayor for 1806",
+  "source": "https://it.wikipedia.org/wiki/Sindaci_di_Potenza"
+ },
+ {
+  "file": "family",
+  "path": [
+   "potenza",
+   "powerful",
+   2,
+   "originEn"
+  ],
+  "old": "Basileo Giovanni Pasquale Addone was a lawyer and mayor of Potenza in 1806, 1808 and 1819.",
+  "new": "Basileo Giovanni Pasquale Addone was a lawyer and mayor of Potenza in 1808 and 1819.",
+  "reason": "it.wikipedia Sindaci di Potenza names another mayor for 1806",
+  "source": "https://it.wikipedia.org/wiki/Sindaci_di_Potenza"
+ },
+ {
+  "file": "family",
+  "path": [
+   "roma",
+   "leadDe"
+  ],
+  "old": "Für Roma liegt die landesweite Cognomix-Häufigkeitsliste vor (klar als Nicht-Stadtzensus gekennzeichnet), ergänzt um dokumentierte einflussreiche Familien der Stadt/Region.",
+  "new": "Für Rom liegt die landesweite Cognomix-Häufigkeitsliste vor (klar als Nicht-Stadtzensus gekennzeichnet), ergänzt um dokumentierte einflussreiche Familien der Stadt/Region.",
+  "reason": "city name in the sentence's language",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "roma",
+   "leadEn"
+  ],
+  "old": "For Roma the nationwide Cognomix frequency list is shown (clearly labelled as not a city census), plus documented influential families of the city/region.",
+  "new": "For Rome the nationwide Cognomix frequency list is shown (clearly labelled as not a city census), plus documented influential families of the city/region.",
+  "reason": "city name in the sentence's language",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "roma",
+   "popular",
+   "names",
+   6,
+   "originDe"
+  ],
+  "old": "Colombo bedeutet „Taube“ und kann Beiname, Symbolname oder Beruf-/Hauszeichenbezug sein.",
+  "new": "Colombo bedeutet „Taube“ und kann Beiname, Symbolname oder Berufs-/Hauszeichenbezug sein.",
+  "reason": "Missing linking s",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "roma",
+   "powerful",
+   0,
+   "aboutDe"
+  ],
+  "old": "Über Jahrhunderte stellten sie Kardinäle und Stadtmachthaber. Paläste nahe der Piazza Colonna zeigen ihren Status. Sie gehören zum Kern der römischen Baronialelite.",
+  "new": "Über Jahrhunderte stellten sie Kardinäle und Stadtmachthaber. Der Palazzo Colonna in Rom ist ihr Familiensitz. Sie gehören zum Kern der römischen Baronialelite.",
+  "reason": "Piazza Colonna is named after the Column of Marcus Aurelius, not the family seat area; source names Palazzo Colonna as seat",
+  "source": "https://en.wikipedia.org/wiki/Colonna_family"
+ },
+ {
+  "file": "family",
+  "path": [
+   "roma",
+   "powerful",
+   0,
+   "aboutEn"
+  ],
+  "old": "For centuries they supplied cardinals and city power-brokers. Palaces near Piazza Colonna show their status. They belong to the core of Rome’s baronial elite.",
+  "new": "For centuries they supplied cardinals and city power-brokers. The Palazzo Colonna in Rome is their family seat. They belong to the core of Rome’s baronial elite.",
+  "reason": "same",
+  "source": "https://en.wikipedia.org/wiki/Colonna_family"
+ },
+ {
+  "file": "family",
+  "path": [
+   "roma",
+   "powerful",
+   2,
+   "aboutDe"
+  ],
+  "old": "Villa Borghese und Sammlungen zeigen konvertiertes Vermögen. Papst Paul V. katalysierte den Aufstieg. Sie verkörpern päpstlich-nepotistische Elite Roms.",
+  "new": "Die Villa Borghese und die Sammlungen zeigen, wie Vermögen in Kunst umgesetzt wurde. Papst Paul V. katalysierte den Aufstieg. Sie verkörpern die päpstlich-nepotistische Elite Roms.",
+  "reason": "mistranslation 'konvertiertes Vermögen', missing article",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "roma",
+   "powerful",
+   3,
+   "aboutDe"
+  ],
+  "old": "Galerien und Paläste speichern dynastischen Reichtum. Kirchenämter und Heiratspolitik erweiterten Besitz. Die Familie bleibt ein Museum-Adels-Komplex in Rom.",
+  "new": "Galerien und Paläste bewahren den Reichtum der Dynastie. Kirchenämter und Heiratspolitik erweiterten Besitz. Die Familie ist in Rom bis heute zugleich Adelshaus und Museumsträger.",
+  "reason": "broken compound 'Museum-Adels-Komplex'",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "roma",
+   "powerful",
+   3,
+   "aboutEn"
+  ],
+  "old": "Galleries and palaces store dynastic wealth. Church offices and marriage politics expanded holdings. The family remains a museum–noble complex in Rome.",
+  "new": "Galleries and palaces store dynastic wealth. Church offices and marriage politics expanded holdings. To this day the family is both a noble house and a museum owner in Rome.",
+  "reason": "same",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "torino",
+   "leadDe"
+  ],
+  "old": "Für Torino liegt die landesweite Cognomix-Häufigkeitsliste vor (klar als Nicht-Stadtzensus gekennzeichnet), ergänzt um dokumentierte einflussreiche Familien der Stadt/Region.",
+  "new": "Für Turin liegt die landesweite Cognomix-Häufigkeitsliste vor (klar als Nicht-Stadtzensus gekennzeichnet), ergänzt um dokumentierte einflussreiche Familien der Stadt/Region.",
+  "reason": "city name in the sentence's language",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "torino",
+   "leadEn"
+  ],
+  "old": "For Torino the nationwide Cognomix frequency list is shown (clearly labelled as not a city census), plus documented influential families of the city/region.",
+  "new": "For Turin the nationwide Cognomix frequency list is shown (clearly labelled as not a city census), plus documented influential families of the city/region.",
+  "reason": "city name in the sentence's language",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "torino",
+   "popular",
+   "names",
+   6,
+   "originDe"
+  ],
+  "old": "Colombo bedeutet „Taube“ und kann Beiname, Symbolname oder Beruf-/Hauszeichenbezug sein.",
+  "new": "Colombo bedeutet „Taube“ und kann Beiname, Symbolname oder Berufs-/Hauszeichenbezug sein.",
+  "reason": "Missing linking s",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "torino",
+   "powerful",
+   1,
+   "aboutDe"
+  ],
+  "old": "Fiat industrialisierte Turin. Familienkontrolle prägte Politik und Medien. Agnelli = Turin in der Moderne.",
+  "new": "Fiat industrialisierte Turin. Familienkontrolle prägte Politik und Medien. Der Name Agnelli steht für das moderne Turin.",
+  "reason": "'X = Y' shorthand",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "torino",
+   "powerful",
+   1,
+   "aboutEn"
+  ],
+  "old": "Fiat industrialised Turin. Family control shaped politics and media. Agnelli = Turin in modernity.",
+  "new": "Fiat industrialised Turin. Family control shaped politics and media. The name Agnelli stands for modern Turin.",
+  "reason": "'X = Y' shorthand",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "torino",
+   "powerful",
+   2,
+   "aboutDe"
+  ],
+  "old": "Markenexport machte aus einem Lokalunternehmen einen Weltplayer. Familienführung blieb über Generationen. Lavazza steht neben Fiat um Konsumgüterkapital.",
+  "new": "Der Markenexport machte aus einem Lokalunternehmen einen weltweit tätigen Konzern. Die Familienführung blieb über Generationen bestehen. Neben Fiat steht Lavazza für das Turiner Konsumgüterkapital.",
+  "reason": "half-English 'Weltplayer', broken 'steht neben Fiat um'",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "torino",
+   "powerful",
+   2,
+   "aboutEn"
+  ],
+  "old": "Brand exports turned a local firm into a global player. Family leadership lasted across generations. Lavazza adds consumer-goods capital beside Fiat.",
+  "new": "Brand exports turned a local firm into a global group. Family leadership lasted across generations. Alongside Fiat, Lavazza stands for Turin’s consumer-goods capital.",
+  "reason": "match German",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "torino",
+   "powerful",
+   3,
+   "aboutDe"
+  ],
+  "old": "Nutella und Markenexport schufen eines der größten Familienvermögen Europas. Das Piemont bleibt Identitätskern. Ferrero steht für Food-Kapital der Region.",
+  "new": "Nutella und Markenexport schufen eines der größten Familienvermögen Europas. Das Piemont bleibt Identitätskern. Ferrero steht für die Lebensmittelindustrie der Region.",
+  "reason": "half-English 'Food-Kapital'",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "torino",
+   "powerful",
+   3,
+   "aboutEn"
+  ],
+  "old": "Nutella and brand exports created one of Europe’s largest family fortunes. Piedmont remains the identity core. Ferrero stands for the region’s food capital.",
+  "new": "Nutella and brand exports created one of Europe’s largest family fortunes. Piedmont remains the identity core. Ferrero stands for the region’s food industry.",
+  "reason": "match German",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "torino",
+   "powerful",
+   4,
+   "aboutDe"
+  ],
+  "old": "Wermutexport schuf Markenvermögen von Turin aus. Die Familie/Marke vernetzte sich mit der Industriecity. Der Name bleibt global sichtbar.",
+  "new": "Wermutexport schuf Markenvermögen von Turin aus. Seit 1879 heißt die Firma Martini & Rossi; 1892 übernahmen die vier Söhne von Luigi Rossi das Geschäft. Der Name bleibt global sichtbar.",
+  "reason": "half-English 'Industriecity', unsupported filler",
+  "source": "https://en.wikipedia.org/wiki/Martini_%26_Rossi"
+ },
+ {
+  "file": "family",
+  "path": [
+   "torino",
+   "powerful",
+   4,
+   "aboutEn"
+  ],
+  "old": "Vermouth exports created brand wealth from Turin. The family/brand networked with the industrial city. The name remains globally visible.",
+  "new": "Vermouth exports created brand wealth from Turin. The firm has been called Martini & Rossi since 1879; in 1892 Luigi Rossi’s four sons took over the business. The name remains globally visible.",
+  "reason": "match German",
+  "source": "https://en.wikipedia.org/wiki/Martini_%26_Rossi"
+ },
+ {
+  "file": "family",
+  "path": [
+   "trento",
+   "leadDe"
+  ],
+  "old": "Für Trento liegt die landesweite Cognomix-Häufigkeitsliste vor (klar als Nicht-Stadtzensus gekennzeichnet), ergänzt um dokumentierte einflussreiche Familien der Stadt/Region.",
+  "new": "Für Trient liegt die landesweite Cognomix-Häufigkeitsliste vor (klar als Nicht-Stadtzensus gekennzeichnet), ergänzt um dokumentierte einflussreiche Familien der Stadt/Region.",
+  "reason": "city name in the sentence's language",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "trento",
+   "leadEn"
+  ],
+  "old": "For Trento the nationwide Cognomix frequency list is shown (clearly labelled as not a city census), plus documented influential families of the city/region.",
+  "new": "For Trent the nationwide Cognomix frequency list is shown (clearly labelled as not a city census), plus documented influential families of the city/region.",
+  "reason": "city name in the sentence's language",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "trento",
+   "popular",
+   "names",
+   6,
+   "originDe"
+  ],
+  "old": "Colombo bedeutet „Taube“ und kann Beiname, Symbolname oder Beruf-/Hauszeichenbezug sein.",
+  "new": "Colombo bedeutet „Taube“ und kann Beiname, Symbolname oder Berufs-/Hauszeichenbezug sein.",
+  "reason": "Missing linking s",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "trento",
+   "powerful",
+   0,
+   "aboutDe"
+  ],
+  "old": "Christoph Madruzzo und Verwandte steuerten das Konzil von Trient mit. Geistliche Landesherrschaft bundelte Vermögen. Der Name ist mit Trient identisch.",
+  "new": "Christoph Madruzzo und Verwandte steuerten das Konzil von Trient mit. Geistliche Landesherrschaft bündelte Vermögen. Der Name ist eng mit Trient verbunden.",
+  "reason": "missing umlaut; 'X ist identisch mit Y' shorthand",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "trento",
+   "powerful",
+   0,
+   "aboutEn"
+  ],
+  "old": "Cristoforo Madruzzo and relatives helped steer the Council of Trent. Ecclesiastical territorial rule pooled wealth. The name is identical with Trent.",
+  "new": "Cristoforo Madruzzo and relatives helped steer the Council of Trent. Ecclesiastical territorial rule pooled wealth. The name is closely linked with Trent.",
+  "reason": "match German",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "trento",
+   "powerful",
+   1,
+   "aboutDe"
+  ],
+  "old": "Die Thun-Hohenstein waren eines der mächtigsten Adelsgeschlechter Tirols mit Schlössern um Trient. Land- und Domherrenstellen trugen Macht im Fürstbistum Trient.",
+  "new": "Die Thun-Hohenstein stammen aus Ton im Trentino und waren seit 1469 Erbmundschenken des Fürstbistums Trient. In der Stadt Trient steht der Palazzo Thun.",
+  "reason": "cathedral canonries and 'most powerful' not on the source page",
+  "source": "https://en.wikipedia.org/wiki/Thun_und_Hohenstein"
+ },
+ {
+  "file": "family",
+  "path": [
+   "trento",
+   "powerful",
+   1,
+   "aboutEn"
+  ],
+  "old": "The Thun-Hohenstein were among Tyrol’s most powerful noble houses with castles around Trent. Land and cathedral canonries fed power in the prince-bishopric of Trent.",
+  "new": "The Thun-Hohenstein come from Ton in Trentino and were hereditary cup-bearers of the Prince-Bishopric of Trent from 1469. The Thun Palace stands in the city of Trent.",
+  "reason": "cathedral canonries and 'most powerful' not on the source page",
+  "source": "https://en.wikipedia.org/wiki/Thun_und_Hohenstein"
+ },
+ {
+  "file": "family",
+  "path": [
+   "trento",
+   "powerful",
+   2,
+   "aboutDe"
+  ],
+  "old": "Burgen und Landrechte trugen Macht. Trient ist regionaler Bezug.",
+  "new": "Antonio Domenico (Anton Dominik) von Wolkenstein-Trostburg wurde 1662 in Trient geboren, war Domherr der Kathedrale und von 1726 bis 1730 Bischof von Trient.",
+  "reason": "source (Trento city page) never names the family",
+  "source": "https://it.wikipedia.org/wiki/Antonio_Domenico_Wolkenstein"
+ },
+ {
+  "file": "family",
+  "path": [
+   "trento",
+   "powerful",
+   2,
+   "aboutEn"
+  ],
+  "old": "Castles and land rights carried power. Trent is the regional link.",
+  "new": "Antonio Domenico (Anton Dominik) von Wolkenstein-Trostburg was born in Trent in 1662, became a canon of the cathedral and was Bishop of Trent from 1726 to 1730.",
+  "reason": "source (Trento city page) never names the family",
+  "source": "https://it.wikipedia.org/wiki/Antonio_Domenico_Wolkenstein"
+ },
+ {
+  "file": "family",
+  "path": [
+   "trento",
+   "powerful",
+   2,
+   "originDe"
+  ],
+  "old": "Wolkenstein erscheint im Tiroler/Trientner Adel.",
+  "new": "Die Wolkenstein erscheinen im Tiroler und Trienter Adel.",
+  "reason": "source (Trento city page) never names the family",
+  "source": "https://it.wikipedia.org/wiki/Antonio_Domenico_Wolkenstein"
+ },
+ {
+  "file": "family",
+  "path": [
+   "trento",
+   "powerful",
+   2,
+   "originEn"
+  ],
+  "old": "Wolkenstein appears in Tyrolean/Trentine nobility.",
+  "new": "The Wolkenstein appear in Tyrolean and Trentine nobility.",
+  "reason": "source (Trento city page) never names the family",
+  "source": "https://it.wikipedia.org/wiki/Antonio_Domenico_Wolkenstein"
+ },
+ {
+  "file": "family",
+  "path": [
+   "trento",
+   "powerful",
+   2,
+   "source"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Trento",
+  "new": "https://it.wikipedia.org/wiki/Antonio_Domenico_Wolkenstein",
+  "reason": "old source is dead or does not support the entry",
+  "source": "https://it.wikipedia.org/wiki/Antonio_Domenico_Wolkenstein"
+ },
+ {
+  "file": "family",
+  "path": [
+   "trento",
+   "powerful",
+   2,
+   "sourceLabel"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Trento",
+  "new": "https://it.wikipedia.org/wiki/Antonio_Domenico_Wolkenstein",
+  "reason": "label matches the new source",
+  "source": "https://it.wikipedia.org/wiki/Antonio_Domenico_Wolkenstein"
+ },
+ {
+  "file": "family",
+  "path": [
+   "trento",
+   "powerful",
+   3,
+   "aboutDe"
+  ],
+  "old": "Die Firmian stellten Fürstbischöfe und Amtsträger in Tirol und um Trient; Leopold Ernst von Firmian wurde Erzbischof. Kirchen- und Landmacht trugen Einfluss im Fürstbistum. Trient lag in ihrem kirchlich-politischen Raum.",
+  "new": "Leopold Ernst von Firmian, 1708 in Trient geboren, stammte aus der Tiroler Adelsfamilie Firmian. Er war Bischof von Seckau, verwaltete von 1748 bis 1758 das Bistum Trient, wurde 1763 Fürstbischof von Passau und 1772 Kardinal.",
+  "reason": "source never names the family; he was not an archbishop",
+  "source": "https://en.wikipedia.org/wiki/Leopold_Ernst_von_Firmian"
+ },
+ {
+  "file": "family",
+  "path": [
+   "trento",
+   "powerful",
+   3,
+   "aboutEn"
+  ],
+  "old": "The Firmian supplied prince-bishops and officeholders in Tyrol and around Trent; Leopold Ernst von Firmian became an archbishop. Church and landed power built standing in the prince-bishopric. Trent lay in their church-political space.",
+  "new": "Leopold Ernst von Firmian, born in Trent in 1708, came from the Tyrolean noble family of Firmian. He was Bishop of Seckau, administered the Bishopric of Trent from 1748 to 1758, became Prince-Bishop of Passau in 1763 and a cardinal in 1772.",
+  "reason": "source never names the family; he was not an archbishop",
+  "source": "https://en.wikipedia.org/wiki/Leopold_Ernst_von_Firmian"
+ },
+ {
+  "file": "family",
+  "path": [
+   "trento",
+   "powerful",
+   3,
+   "source"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Trento",
+  "new": "https://en.wikipedia.org/wiki/Leopold_Ernst_von_Firmian",
+  "reason": "old source is dead or does not support the entry",
+  "source": "https://en.wikipedia.org/wiki/Leopold_Ernst_von_Firmian"
+ },
+ {
+  "file": "family",
+  "path": [
+   "trento",
+   "powerful",
+   3,
+   "sourceLabel"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Trento",
+  "new": "https://en.wikipedia.org/wiki/Leopold_Ernst_von_Firmian",
+  "reason": "label matches the new source",
+  "source": "https://en.wikipedia.org/wiki/Leopold_Ernst_von_Firmian"
+ },
+ {
+  "file": "family",
+  "path": [
+   "trento",
+   "powerful",
+   4,
+   "aboutDe"
+  ],
+  "old": "Stadt- und Landbesitz banden sie an Trient. Der Name erscheint in der Stadtgeschichte.",
+  "new": "Die a Prato kamen aus der Lombardei und gelangten im 15. Jahrhundert in Trient durch Handel und Gewerbe zu Grundbesitz. Seit der ersten Hälfte des 16. Jahrhunderts waren sie Herren von Segonzano, 1637 wurden sie zu Baronen erhoben.",
+  "reason": "source never names the family; 'Trient' used as adjective",
+  "source": "https://www.cultura.trentino.it/archivistorici/soggettiproduttori/stampa/318711"
+ },
+ {
+  "file": "family",
+  "path": [
+   "trento",
+   "powerful",
+   4,
+   "aboutEn"
+  ],
+  "old": "City and landholding tied them to Trent. The name appears in city history.",
+  "new": "The a Prato came from Lombardy and in the 15th century acquired landed property in Trent through trade and business. From the first half of the 16th century they were lords of Segonzano, and in 1637 they were made barons.",
+  "reason": "source never names the family; 'Trient' used as adjective",
+  "source": "https://www.cultura.trentino.it/archivistorici/soggettiproduttori/stampa/318711"
+ },
+ {
+  "file": "family",
+  "path": [
+   "trento",
+   "powerful",
+   4,
+   "originDe"
+  ],
+  "old": "a Prato war eine Trient Patrizier-/Adelsfamilie.",
+  "new": "Die a Prato waren eine Trienter Patrizier- und Adelsfamilie.",
+  "reason": "source never names the family; 'Trient' used as adjective",
+  "source": "https://www.cultura.trentino.it/archivistorici/soggettiproduttori/stampa/318711"
+ },
+ {
+  "file": "family",
+  "path": [
+   "trento",
+   "powerful",
+   4,
+   "originEn"
+  ],
+  "old": "a Prato was a Trent patrician/noble family.",
+  "new": "The a Prato were a patrician and noble family of Trent.",
+  "reason": "source never names the family; 'Trient' used as adjective",
+  "source": "https://www.cultura.trentino.it/archivistorici/soggettiproduttori/stampa/318711"
+ },
+ {
+  "file": "family",
+  "path": [
+   "trento",
+   "powerful",
+   4,
+   "source"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Trento",
+  "new": "https://www.cultura.trentino.it/archivistorici/soggettiproduttori/stampa/318711",
+  "reason": "old source is dead or does not support the entry",
+  "source": "https://www.cultura.trentino.it/archivistorici/soggettiproduttori/stampa/318711"
+ },
+ {
+  "file": "family",
+  "path": [
+   "trento",
+   "powerful",
+   4,
+   "sourceLabel"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Trento",
+  "new": "Trentino Cultura, Archivi storici — Famiglia a Prato, baroni di Segonzano",
+  "reason": "label matches the new source",
+  "source": "https://www.cultura.trentino.it/archivistorici/soggettiproduttori/stampa/318711"
+ },
+ {
+  "file": "family",
+  "path": [
+   "trieste",
+   "leadDe"
+  ],
+  "old": "Für Trieste liegt die landesweite Cognomix-Häufigkeitsliste vor (klar als Nicht-Stadtzensus gekennzeichnet), ergänzt um dokumentierte einflussreiche Familien der Stadt/Region.",
+  "new": "Für Triest liegt die landesweite Cognomix-Häufigkeitsliste vor (klar als Nicht-Stadtzensus gekennzeichnet), ergänzt um dokumentierte einflussreiche Familien der Stadt/Region.",
+  "reason": "city name in the sentence's language",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "trieste",
+   "popular",
+   "names",
+   6,
+   "originDe"
+  ],
+  "old": "Colombo bedeutet „Taube“ und kann Beiname, Symbolname oder Beruf-/Hauszeichenbezug sein.",
+  "new": "Colombo bedeutet „Taube“ und kann Beiname, Symbolname oder Berufs-/Hauszeichenbezug sein.",
+  "reason": "Missing linking s",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "venezia",
+   "leadDe"
+  ],
+  "old": "Für Venezia liegt die landesweite Cognomix-Häufigkeitsliste vor (klar als Nicht-Stadtzensus gekennzeichnet), ergänzt um dokumentierte einflussreiche Familien der Stadt/Region.",
+  "new": "Für Venedig liegt die landesweite Cognomix-Häufigkeitsliste vor (klar als Nicht-Stadtzensus gekennzeichnet), ergänzt um dokumentierte einflussreiche Familien der Stadt/Region.",
+  "reason": "city name in the sentence's language",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "venezia",
+   "leadEn"
+  ],
+  "old": "For Venezia the nationwide Cognomix frequency list is shown (clearly labelled as not a city census), plus documented influential families of the city/region.",
+  "new": "For Venice the nationwide Cognomix frequency list is shown (clearly labelled as not a city census), plus documented influential families of the city/region.",
+  "reason": "city name in the sentence's language",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "venezia",
+   "popular",
+   "names",
+   6,
+   "originDe"
+  ],
+  "old": "Colombo bedeutet „Taube“ und kann Beiname, Symbolname oder Beruf-/Hauszeichenbezug sein.",
+  "new": "Colombo bedeutet „Taube“ und kann Beiname, Symbolname oder Berufs-/Hauszeichenbezug sein.",
+  "reason": "Missing linking s",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "venezia",
+   "powerful",
+   1,
+   "aboutDe"
+  ],
+  "old": "Marinekommando und Politik sicherten Einfluss. Familienpaläste speichern Status. Sie gehören zu den klassischen Case vecchie.",
+  "new": "Marinekommando und Politik sicherten Einfluss. Die Familienpaläste zeigen ihren Rang. Sie gehören zu den klassischen Case vecchie.",
+  "reason": "mistranslation 'speichern Status'",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "venezia",
+   "powerful",
+   1,
+   "aboutEn"
+  ],
+  "old": "Naval command and politics secured influence. Family palaces store status. They belong to the classic case vecchie.",
+  "new": "Naval command and politics secured influence. Family palaces show their rank. They belong to the classic case vecchie.",
+  "reason": "match German",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "venezia",
+   "powerful",
+   4,
+   "aboutDe"
+  ],
+  "old": "Musik- und Kunstförderung konvertierte Handelsgewinn in Prestige. Paläste wurden Bühnen dynastischer Selbstdarstellung. Kulturelles Kapital war Teil venezianischer Macht.",
+  "new": "Kunstförderung verwandelte Handelsgewinn in Prestige. Paläste wurden Bühnen dynastischer Selbstdarstellung. Kulturelles Kapital war Teil venezianischer Macht.",
+  "reason": "music patronage not on the page",
+  "source": "https://en.wikipedia.org/wiki/Vendramin"
+ },
+ {
+  "file": "family",
+  "path": [
+   "venezia",
+   "powerful",
+   4,
+   "aboutEn"
+  ],
+  "old": "Music and art patronage converted trade profit into prestige. Palaces became stages of dynastic self-display. Cultural capital was part of Venetian power.",
+  "new": "Art patronage converted trade profit into prestige. Palaces became stages of dynastic self-display. Cultural capital was part of Venetian power.",
+  "reason": "music patronage not on the page",
+  "source": "https://en.wikipedia.org/wiki/Vendramin"
+ },
+ {
+  "file": "family",
+  "path": [
+   "venezia",
+   "powerful",
+   4,
+   "originDe"
+  ],
+  "old": "Vendramin verbanden Handel mit Kunstmäzenatentum.",
+  "new": "Die Vendramin verbanden Handel mit Kunstmäzenatentum.",
+  "reason": "missing article",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "venezia",
+   "powerful",
+   4,
+   "originEn"
+  ],
+  "old": "Vendramin linked trade to art patronage.",
+  "new": "The Vendramin linked trade to art patronage.",
+  "reason": "missing article",
+  "source": null
  }
 ]

@@ -27076,5 +27076,2750 @@
   "new": "counterbalance",
   "reason": "gloss as in the dialogue",
   "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "berlin",
+   "leadDe"
+  ],
+  "old": "In Berlin — wie in ganz Deutschland — dominieren in belegten bundesweiten Listen berufsständische Namen wie Müller oder Schmidt. Eine amtliche Top-10 nur für diese Stadt liegt hier nicht vor; gezeigt wird die nationale Häufigkeit, ergänzt um einflussreiche Familien mit klarem Stadtbezug.",
+  "new": "In Berlin — wie in ganz Deutschland — dominieren in belegten bundesweiten Listen Berufsnamen wie Müller oder Schmidt. Eine amtliche Top-10 nur für diese Stadt liegt hier nicht vor; gezeigt wird die nationale Häufigkeit, ergänzt um einflussreiche Familien mit klarem Stadtbezug.",
+  "reason": "\"berufsständisch\" means relating to professional estates, not \"occupational\"; also German city name where the English one stood.",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "berlin",
+   "popular",
+   "names",
+   1,
+   "noteDe"
+  ],
+  "old": "Schmiede waren in Siedlungen unverzichtbar, daher verbreitete sich der Name flächendeckend. Schreibvarianten wie Schmitt, Schmid und Schmitz sind regional üblich. In den DFD-Daten steht Schmidt knapp hinter Müller.",
+  "new": "Schmiede waren in Siedlungen unverzichtbar, daher verbreitete sich der Name flächendeckend. Schreibvarianten wie Schmitt, Schmid und Schmitz sind regional üblich. In den DFD-Daten steht Schmidt auf Platz 2, mit deutlichem Abstand hinter Müller.",
+  "reason": "190,584 against 256,003 entries is not \"just behind\"",
+  "source": "https://www.t-online.de/leben/familie/familie-und-beruf/id_84968818/das-sind-die-zehn-haeufigsten-nachnamen-in-deutschland.html"
+ },
+ {
+  "file": "family",
+  "path": [
+   "berlin",
+   "popular",
+   "names",
+   1,
+   "noteEn"
+  ],
+  "old": "Smiths were essential in settlements, so the name spread widely. Spellings such as Schmitt, Schmid and Schmitz are regional variants. In the DFD data Schmidt ranks just behind Müller.",
+  "new": "Smiths were essential in settlements, so the name spread widely. Spellings such as Schmitt, Schmid and Schmitz are regional variants. In the DFD data Schmidt ranks second, well behind Müller.",
+  "reason": "Same",
+  "source": "https://www.t-online.de/leben/familie/familie-und-beruf/id_84968818/das-sind-die-zehn-haeufigsten-nachnamen-in-deutschland.html"
+ },
+ {
+  "file": "family",
+  "path": [
+   "berlin",
+   "popular",
+   "names",
+   4,
+   "originDe"
+  ],
+  "old": "Weber ist der Berufsname des Tuchwebenden (mittelhochdeutsch wëber).",
+  "new": "Weber ist der Berufsname des Tuchwebers (mittelhochdeutsch wëber).",
+  "reason": "Wrong word form",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "berlin",
+   "powerful",
+   2,
+   "aboutDe"
+  ],
+  "old": "August Borsig baute in Moabit eine der größten Lokomotivfabriken Europas auf. Die Familie verkörperte Berlins Aufstieg zur Maschinenbau-Metropole im 19. Jahrhundert. Villen und Werksgeschichte sind bis heute Teil der Stadtidentität.",
+  "new": "August Borsig baute an der Chausseestraße vor dem Oranienburger Tor eine große Lokomotivfabrik auf; später kam ein Eisenwerk in Moabit hinzu. Die Familie verkörperte Berlins Aufstieg zur Maschinenbau-Metropole im 19. Jahrhundert. Villen und Werksgeschichte sind bis heute Teil der Stadtidentität.",
+  "reason": "\"one of the largest in Europe\" not found",
+  "source": "https://de.wikipedia.org/wiki/August_Borsig"
+ },
+ {
+  "file": "family",
+  "path": [
+   "berlin",
+   "powerful",
+   2,
+   "aboutEn"
+  ],
+  "old": "August Borsig built one of Europe’s largest locomotive factories in Moabit. The family embodied Berlin’s rise as a 19th-century engineering metropolis. Villas and works history remain part of the city’s identity.",
+  "new": "August Borsig built a large locomotive factory on Chausseestraße outside the Oranienburg Gate; an ironworks in Moabit followed later. The family embodied Berlin’s rise as a 19th-century engineering metropolis. Villas and works history remain part of the city’s identity.",
+  "reason": "\"one of the largest in Europe\" not found",
+  "source": "https://de.wikipedia.org/wiki/August_Borsig"
+ },
+ {
+  "file": "family",
+  "path": [
+   "berlin",
+   "powerful",
+   3,
+   "aboutDe"
+  ],
+  "old": "Ernst Schering gründete in Berlin ein Chemikalien- und späheres Pharmaunternehmen von Weltrang. Die Werke in Wedding wurden zu einem Symbol der Berliner Chemieindustrie. Die Familie steht für den Aufstieg wissenschaftsnaher Konzerne in der Hauptstadt.",
+  "new": "Ernst Schering gründete in Berlin ein Chemikalien- und späteres Pharmaunternehmen von Weltrang. Die Werke in Wedding wurden zu einem Symbol der Berliner Chemieindustrie. Die Familie steht für den Aufstieg wissenschaftsnaher Konzerne in der Hauptstadt.",
+  "reason": "Typo.",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "berlin",
+   "powerful",
+   4,
+   "aboutDe"
+  ],
+  "old": "Werner von Siemens gründete in Berlin ein Elektroimperium. Familien- und Stiftungsvermögen prägten Wissenschaft und Stadt.",
+  "new": "Werner von Siemens gründete in Berlin ein Elektroimperium. Familien- und Stiftungsvermögen prägten Wissenschaft und Stadt. Der Name steht bis heute für Berlins Industriegeschichte.",
+  "reason": "German lacked the third English sentence.",
+  "source": "https://en.wikipedia.org/wiki/Siemens_family"
+ },
+ {
+  "file": "family",
+  "path": [
+   "berlin",
+   "powerful",
+   4,
+   "aboutEn"
+  ],
+  "old": "Werner von Siemens built an electrical empire in Berlin. Family and foundation wealth shaped science and the city. The name ranks among Berlin’s clearest industrial houses.",
+  "new": "Werner von Siemens built an electrical empire in Berlin. Family and foundation wealth shaped science and the city. The name still stands for Berlin’s industrial history.",
+  "reason": "\"clearest\" is wrong; match the German.",
+  "source": "https://en.wikipedia.org/wiki/Siemens_family"
+ },
+ {
+  "file": "family",
+  "path": [
+   "bremen",
+   "leadDe"
+  ],
+  "old": "In Bremen — wie in ganz Deutschland — dominieren in belegten bundesweiten Listen berufsständische Namen wie Müller oder Schmidt. Eine amtliche Top-10 nur für diese Stadt liegt hier nicht vor; gezeigt wird die nationale Häufigkeit, ergänzt um einflussreiche Familien mit klarem Stadtbezug.",
+  "new": "In Bremen — wie in ganz Deutschland — dominieren in belegten bundesweiten Listen Berufsnamen wie Müller oder Schmidt. Eine amtliche Top-10 nur für diese Stadt liegt hier nicht vor; gezeigt wird die nationale Häufigkeit, ergänzt um einflussreiche Familien mit klarem Stadtbezug.",
+  "reason": "\"berufsständisch\" means relating to professional estates, not \"occupational\"; also German city name where the English one stood.",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "bremen",
+   "popular",
+   "names",
+   1,
+   "noteDe"
+  ],
+  "old": "Schmiede waren in Siedlungen unverzichtbar, daher verbreitete sich der Name flächendeckend. Schreibvarianten wie Schmitt, Schmid und Schmitz sind regional üblich. In den DFD-Daten steht Schmidt knapp hinter Müller.",
+  "new": "Schmiede waren in Siedlungen unverzichtbar, daher verbreitete sich der Name flächendeckend. Schreibvarianten wie Schmitt, Schmid und Schmitz sind regional üblich. In den DFD-Daten steht Schmidt auf Platz 2, mit deutlichem Abstand hinter Müller.",
+  "reason": "190,584 against 256,003 entries is not \"just behind\"",
+  "source": "https://www.t-online.de/leben/familie/familie-und-beruf/id_84968818/das-sind-die-zehn-haeufigsten-nachnamen-in-deutschland.html"
+ },
+ {
+  "file": "family",
+  "path": [
+   "bremen",
+   "popular",
+   "names",
+   1,
+   "noteEn"
+  ],
+  "old": "Smiths were essential in settlements, so the name spread widely. Spellings such as Schmitt, Schmid and Schmitz are regional variants. In the DFD data Schmidt ranks just behind Müller.",
+  "new": "Smiths were essential in settlements, so the name spread widely. Spellings such as Schmitt, Schmid and Schmitz are regional variants. In the DFD data Schmidt ranks second, well behind Müller.",
+  "reason": "Same",
+  "source": "https://www.t-online.de/leben/familie/familie-und-beruf/id_84968818/das-sind-die-zehn-haeufigsten-nachnamen-in-deutschland.html"
+ },
+ {
+  "file": "family",
+  "path": [
+   "bremen",
+   "popular",
+   "names",
+   4,
+   "originDe"
+  ],
+  "old": "Weber ist der Berufsname des Tuchwebenden (mittelhochdeutsch wëber).",
+  "new": "Weber ist der Berufsname des Tuchwebers (mittelhochdeutsch wëber).",
+  "reason": "Wrong word form",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "bremen",
+   "powerful",
+   4,
+   "source"
+  ],
+  "old": "https://de.wikipedia.org/wiki/Johann_Jacobs",
+  "new": "https://de.wikipedia.org/wiki/Johann_Jacobs_(Unternehmer)",
+  "reason": "Cited page is a name list.",
+  "source": "https://de.wikipedia.org/wiki/Johann_Jacobs_(Unternehmer)"
+ },
+ {
+  "file": "family",
+  "path": [
+   "bremen",
+   "powerful",
+   4,
+   "sourceLabel"
+  ],
+  "old": "https://de.wikipedia.org/wiki/Johann_Jacobs",
+  "new": "https://de.wikipedia.org/wiki/Johann_Jacobs_(Unternehmer)",
+  "reason": "Label follows the new source.",
+  "source": "https://de.wikipedia.org/wiki/Johann_Jacobs_(Unternehmer)"
+ },
+ {
+  "file": "family",
+  "path": [
+   "cologne",
+   "leadDe"
+  ],
+  "old": "In Cologne — wie in ganz Deutschland — dominieren in belegten bundesweiten Listen berufsständische Namen wie Müller oder Schmidt. Eine amtliche Top-10 nur für diese Stadt liegt hier nicht vor; gezeigt wird die nationale Häufigkeit, ergänzt um einflussreiche Familien mit klarem Stadtbezug.",
+  "new": "In Köln — wie in ganz Deutschland — dominieren in belegten bundesweiten Listen Berufsnamen wie Müller oder Schmidt. Eine amtliche Top-10 nur für diese Stadt liegt hier nicht vor; gezeigt wird die nationale Häufigkeit, ergänzt um einflussreiche Familien mit klarem Stadtbezug.",
+  "reason": "\"berufsständisch\" means relating to professional estates, not \"occupational\"; also German city name where the English one stood.",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "cologne",
+   "popular",
+   "names",
+   1,
+   "noteDe"
+  ],
+  "old": "Schmiede waren in Siedlungen unverzichtbar, daher verbreitete sich der Name flächendeckend. Schreibvarianten wie Schmitt, Schmid und Schmitz sind regional üblich. In den DFD-Daten steht Schmidt knapp hinter Müller.",
+  "new": "Schmiede waren in Siedlungen unverzichtbar, daher verbreitete sich der Name flächendeckend. Schreibvarianten wie Schmitt, Schmid und Schmitz sind regional üblich. In den DFD-Daten steht Schmidt auf Platz 2, mit deutlichem Abstand hinter Müller.",
+  "reason": "190,584 against 256,003 entries is not \"just behind\"",
+  "source": "https://www.t-online.de/leben/familie/familie-und-beruf/id_84968818/das-sind-die-zehn-haeufigsten-nachnamen-in-deutschland.html"
+ },
+ {
+  "file": "family",
+  "path": [
+   "cologne",
+   "popular",
+   "names",
+   1,
+   "noteEn"
+  ],
+  "old": "Smiths were essential in settlements, so the name spread widely. Spellings such as Schmitt, Schmid and Schmitz are regional variants. In the DFD data Schmidt ranks just behind Müller.",
+  "new": "Smiths were essential in settlements, so the name spread widely. Spellings such as Schmitt, Schmid and Schmitz are regional variants. In the DFD data Schmidt ranks second, well behind Müller.",
+  "reason": "Same",
+  "source": "https://www.t-online.de/leben/familie/familie-und-beruf/id_84968818/das-sind-die-zehn-haeufigsten-nachnamen-in-deutschland.html"
+ },
+ {
+  "file": "family",
+  "path": [
+   "cologne",
+   "popular",
+   "names",
+   4,
+   "originDe"
+  ],
+  "old": "Weber ist der Berufsname des Tuchwebenden (mittelhochdeutsch wëber).",
+  "new": "Weber ist der Berufsname des Tuchwebers (mittelhochdeutsch wëber).",
+  "reason": "Wrong word form",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "cologne",
+   "powerful",
+   0,
+   "aboutDe"
+  ],
+  "old": "Giovanni Maria Farina ließ sich in Köln nieder und machte die Stadt weltberühmt für Duftwasser. Das Haus Farina gegenüber dem Rathaus ist bis heute ein Firmenmuseum. Die Familie verbindet italienische Herkunft mit kölscher Handelsgeschichte.",
+  "new": "Giovanni Maria Farina ließ sich in Köln nieder und machte die Stadt weltberühmt für Duftwasser. Das Haus Farina ist bis heute ein Firmenmuseum. Die Familie verbindet italienische Herkunft mit kölscher Handelsgeschichte.",
+  "reason": "\"opposite the town hall\" not on the source page",
+  "source": "https://de.wikipedia.org/wiki/Johann_Maria_Farina_gegen%C3%BCber_dem_J%C3%BClichs-Platz"
+ },
+ {
+  "file": "family",
+  "path": [
+   "cologne",
+   "powerful",
+   0,
+   "aboutEn"
+  ],
+  "old": "Giovanni Maria Farina settled in Cologne and made the city world-famous for toilet water. Farina House opposite the town hall is still a company museum. The family links Italian origins with Cologne trading history.",
+  "new": "Giovanni Maria Farina settled in Cologne and made the city world-famous for toilet water. Farina House is still a company museum. The family links Italian origins with Cologne trading history.",
+  "reason": "\"opposite the town hall\" not on the source page",
+  "source": "https://de.wikipedia.org/wiki/Johann_Maria_Farina_gegen%C3%BCber_dem_J%C3%BClichs-Platz"
+ },
+ {
+  "file": "family",
+  "path": [
+   "cologne",
+   "powerful",
+   3,
+   "source"
+  ],
+  "old": "https://de.wikipedia.org/wiki/Neven_DuMont",
+  "new": "https://de.wikipedia.org/wiki/DuMont_Mediengruppe",
+  "reason": "Cited page is a name list.",
+  "source": "https://de.wikipedia.org/wiki/DuMont_Mediengruppe"
+ },
+ {
+  "file": "family",
+  "path": [
+   "cologne",
+   "powerful",
+   3,
+   "sourceLabel"
+  ],
+  "old": "https://de.wikipedia.org/wiki/Neven_DuMont",
+  "new": "https://de.wikipedia.org/wiki/DuMont_Mediengruppe",
+  "reason": "Label follows the new source.",
+  "source": "https://de.wikipedia.org/wiki/DuMont_Mediengruppe"
+ },
+ {
+  "file": "family",
+  "path": [
+   "cologne",
+   "powerful",
+   4
+  ],
+  "drop": true,
+  "old": {
+   "name": "Familie Deichmann"
+  },
+  "reason": "Essen firm; source never mentions Cologne"
+ },
+ {
+  "file": "family",
+  "path": [
+   "dresden",
+   "leadDe"
+  ],
+  "old": "In Dresden — wie in ganz Deutschland — dominieren in belegten bundesweiten Listen berufsständische Namen wie Müller oder Schmidt. Eine amtliche Top-10 nur für diese Stadt liegt hier nicht vor; gezeigt wird die nationale Häufigkeit, ergänzt um einflussreiche Familien mit klarem Stadtbezug.",
+  "new": "In Dresden — wie in ganz Deutschland — dominieren in belegten bundesweiten Listen Berufsnamen wie Müller oder Schmidt. Eine amtliche Top-10 nur für diese Stadt liegt hier nicht vor; gezeigt wird die nationale Häufigkeit, ergänzt um einflussreiche Familien mit klarem Stadtbezug.",
+  "reason": "\"berufsständisch\" means relating to professional estates, not \"occupational\"; also German city name where the English one stood.",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "dresden",
+   "popular",
+   "names",
+   1,
+   "noteDe"
+  ],
+  "old": "Schmiede waren in Siedlungen unverzichtbar, daher verbreitete sich der Name flächendeckend. Schreibvarianten wie Schmitt, Schmid und Schmitz sind regional üblich. In den DFD-Daten steht Schmidt knapp hinter Müller.",
+  "new": "Schmiede waren in Siedlungen unverzichtbar, daher verbreitete sich der Name flächendeckend. Schreibvarianten wie Schmitt, Schmid und Schmitz sind regional üblich. In den DFD-Daten steht Schmidt auf Platz 2, mit deutlichem Abstand hinter Müller.",
+  "reason": "190,584 against 256,003 entries is not \"just behind\"",
+  "source": "https://www.t-online.de/leben/familie/familie-und-beruf/id_84968818/das-sind-die-zehn-haeufigsten-nachnamen-in-deutschland.html"
+ },
+ {
+  "file": "family",
+  "path": [
+   "dresden",
+   "popular",
+   "names",
+   1,
+   "noteEn"
+  ],
+  "old": "Smiths were essential in settlements, so the name spread widely. Spellings such as Schmitt, Schmid and Schmitz are regional variants. In the DFD data Schmidt ranks just behind Müller.",
+  "new": "Smiths were essential in settlements, so the name spread widely. Spellings such as Schmitt, Schmid and Schmitz are regional variants. In the DFD data Schmidt ranks second, well behind Müller.",
+  "reason": "Same",
+  "source": "https://www.t-online.de/leben/familie/familie-und-beruf/id_84968818/das-sind-die-zehn-haeufigsten-nachnamen-in-deutschland.html"
+ },
+ {
+  "file": "family",
+  "path": [
+   "dresden",
+   "popular",
+   "names",
+   4,
+   "originDe"
+  ],
+  "old": "Weber ist der Berufsname des Tuchwebenden (mittelhochdeutsch wëber).",
+  "new": "Weber ist der Berufsname des Tuchwebers (mittelhochdeutsch wëber).",
+  "reason": "Wrong word form",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "dresden",
+   "powerful",
+   1,
+   "aboutDe"
+  ],
+  "old": "Karl August Lingner baute in Dresden Hygiene- und Markenprodukte von europäischem Erfolg auf. Stiftungen und das Deutsche Hygiene-Museum hängen mit seinem Vermögen zusammen. Die Familie steht für Dresdens Marken- und Wissenschaftskapital.",
+  "new": "Karl August Lingner baute in Dresden Hygiene- und Markenprodukte von europäischem Erfolg auf. Stiftungen und das Deutsche Hygiene-Museum hängen mit seinem Vermögen zusammen. Sein Name steht für Dresdens Marken- und Wissenschaftskapital.",
+  "reason": "Lingner was one man, not a business family.",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "dresden",
+   "powerful",
+   1,
+   "aboutEn"
+  ],
+  "old": "Karl August Lingner built hygiene and brand products of European success in Dresden. Foundations and the German Hygiene Museum connect to his wealth. The family stands for Dresden brand and science capital.",
+  "new": "Karl August Lingner built hygiene and brand products of European success in Dresden. Foundations and the German Hygiene Museum connect to his wealth. His name stands for Dresden brand and science capital.",
+  "reason": "Match the German.",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "dresden",
+   "powerful",
+   3,
+   "aboutDe"
+  ],
+  "old": "Jordan war eine Dresdner Kaufmanns-/Bankierslinie in der Stadtgeschichte. Belegte Karrieren und Besitz binden den Namen an dresden. Die Quellen stützen eine namentliche Familie statt eines Gruppenbegriffs.",
+  "new": "Gottfried Jordan und August Friedrich Timaeus gründeten 1823 in Dresden die Firma Jordan & Timaeus. Sie stellte Zichorienkaffee, Nudeln und Schokolade her und entwickelte 1839 eine frühe Milchschokolade. Nach dem Tod der Gründer gehörte Ernst Jordan zu den Inhabern.",
+  "reason": "Replaces unsourced filler with sourced facts.",
+  "source": "https://de.wikipedia.org/wiki/Jordan_%26_Timaeus"
+ },
+ {
+  "file": "family",
+  "path": [
+   "dresden",
+   "powerful",
+   3,
+   "aboutEn"
+  ],
+  "old": "The Jordans belonged to Dresden’s banking and merchant elite; city economic history records the house. Financial wealth sustained their standing in the residence city.",
+  "new": "Gottfried Jordan and August Friedrich Timaeus founded the firm Jordan & Timaeus in Dresden in 1823. It made chicory coffee, noodles and chocolate and developed an early milk chocolate in 1839. After the founders’ deaths, Ernst Jordan was among the owners.",
+  "reason": "Same facts in English.",
+  "source": "https://de.wikipedia.org/wiki/Jordan_%26_Timaeus"
+ },
+ {
+  "file": "family",
+  "path": [
+   "dresden",
+   "powerful",
+   3,
+   "name"
+  ],
+  "old": "Familie Jordan (Dresden banking/merchant)",
+  "new": "Familie Jordan",
+  "reason": "Half-English name; no Dresden banking family Jordan was found.",
+  "source": "https://de.wikipedia.org/wiki/Jordan_%26_Timaeus"
+ },
+ {
+  "file": "family",
+  "path": [
+   "dresden",
+   "powerful",
+   3,
+   "originDe"
+  ],
+  "old": "Jordan war eine Dresdner Kaufmanns-/Bankierslinie in der Stadtgeschichte.",
+  "new": "Jordan ist ein Name hinter der Dresdner Schokoladenfabrik Jordan & Timaeus.",
+  "reason": "No source for a banking line; the documented Dresden firm made chocolate.",
+  "source": "https://de.wikipedia.org/wiki/Jordan_%26_Timaeus"
+ },
+ {
+  "file": "family",
+  "path": [
+   "dresden",
+   "powerful",
+   3,
+   "originEn"
+  ],
+  "old": "Jordan was a Dresden merchant/banking line in city history.",
+  "new": "Jordan is one of the names behind the Dresden chocolate factory Jordan & Timaeus.",
+  "reason": "Same fact in English.",
+  "source": "https://de.wikipedia.org/wiki/Jordan_%26_Timaeus"
+ },
+ {
+  "file": "family",
+  "path": [
+   "dresden",
+   "powerful",
+   3,
+   "source"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Dresden",
+  "new": "https://de.wikipedia.org/wiki/Jordan_%26_Timaeus",
+  "reason": "The city article does not mention the family.",
+  "source": "https://de.wikipedia.org/wiki/Jordan_%26_Timaeus"
+ },
+ {
+  "file": "family",
+  "path": [
+   "dresden",
+   "powerful",
+   3,
+   "sourceLabel"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Dresden",
+  "new": "https://de.wikipedia.org/wiki/Jordan_%26_Timaeus",
+  "reason": "Label follows the new source.",
+  "source": "https://de.wikipedia.org/wiki/Jordan_%26_Timaeus"
+ },
+ {
+  "file": "family",
+  "path": [
+   "dresden",
+   "powerful",
+   4,
+   "aboutDe"
+  ],
+  "old": "Markenindustrie der Region trägt den Namen. Dresden/Hellerau-Umfeld ist Bezug. Der Eintrag ist namentlich.",
+  "new": "Die Brüder Pfund führten die Dresdner Molkerei Gebrüder Pfund und eröffneten 1892 ihren Milchladen, der für seine handbemalten Fliesen bekannt ist. Paul Pfund stellte als Erster in Deutschland Kondensmilch her.",
+  "reason": "Replaces unsourced filler (incl. Hellerau).",
+  "source": "https://de.wikipedia.org/wiki/Pfunds_Molkerei"
+ },
+ {
+  "file": "family",
+  "path": [
+   "dresden",
+   "powerful",
+   4,
+   "aboutEn"
+  ],
+  "old": "Regional brand industry carries the name. Dresden/Hellerau environs are the link. The entry is named.",
+  "new": "The Pfund brothers ran the Dresden dairy Gebrüder Pfund and in 1892 opened their milk shop, famous for its hand-painted tiles. Paul Pfund was the first in Germany to make condensed milk.",
+  "reason": "Same facts in English.",
+  "source": "https://de.wikipedia.org/wiki/Pfunds_Molkerei"
+ },
+ {
+  "file": "family",
+  "path": [
+   "dresden",
+   "powerful",
+   4,
+   "originDe"
+  ],
+  "old": "Pfund war eine Dresdner Unternehmerfamilie der Lebensmittelbranche (Pfund-Werke).",
+  "new": "Pfund ist der Name der Dresdner Molkereiunternehmer Paul und Friedrich Pfund.",
+  "reason": "The firm was a dairy (Gebrüder Pfund), not \"Pfund-Werke\".",
+  "source": "https://de.wikipedia.org/wiki/Pfunds_Molkerei"
+ },
+ {
+  "file": "family",
+  "path": [
+   "dresden",
+   "powerful",
+   4,
+   "originEn"
+  ],
+  "old": "Pfund was a Dresden entrepreneurial family in the food industry (Pfund works).",
+  "new": "Pfund is the name of the Dresden dairy entrepreneurs Paul and Friedrich Pfund.",
+  "reason": "Same fact in English.",
+  "source": "https://de.wikipedia.org/wiki/Pfunds_Molkerei"
+ },
+ {
+  "file": "family",
+  "path": [
+   "dresden",
+   "powerful",
+   4,
+   "source"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Dresden",
+  "new": "https://de.wikipedia.org/wiki/Pfunds_Molkerei",
+  "reason": "The city article does not mention the family.",
+  "source": "https://de.wikipedia.org/wiki/Pfunds_Molkerei"
+ },
+ {
+  "file": "family",
+  "path": [
+   "dresden",
+   "powerful",
+   4,
+   "sourceLabel"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Dresden",
+  "new": "https://de.wikipedia.org/wiki/Pfunds_Molkerei",
+  "reason": "Label follows the new source.",
+  "source": "https://de.wikipedia.org/wiki/Pfunds_Molkerei"
+ },
+ {
+  "file": "family",
+  "path": [
+   "duesseldorf",
+   "leadDe"
+  ],
+  "old": "In Duesseldorf — wie in ganz Deutschland — dominieren in belegten bundesweiten Listen berufsständische Namen wie Müller oder Schmidt. Eine amtliche Top-10 nur für diese Stadt liegt hier nicht vor; gezeigt wird die nationale Häufigkeit, ergänzt um einflussreiche Familien mit klarem Stadtbezug.",
+  "new": "In Düsseldorf — wie in ganz Deutschland — dominieren in belegten bundesweiten Listen Berufsnamen wie Müller oder Schmidt. Eine amtliche Top-10 nur für diese Stadt liegt hier nicht vor; gezeigt wird die nationale Häufigkeit, ergänzt um einflussreiche Familien mit klarem Stadtbezug.",
+  "reason": "\"berufsständisch\" means relating to professional estates, not \"occupational\"; also German city name where the English one stood.",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "duesseldorf",
+   "leadEn"
+  ],
+  "old": "In Duesseldorf — as across Germany — sourced nationwide lists are dominated by occupational names such as Müller or Schmidt. An official top-10 for this city alone is not available here; we show national frequencies plus influential families with a clear city link.",
+  "new": "In Düsseldorf — as across Germany — sourced nationwide lists are dominated by occupational names such as Müller or Schmidt. An official top-10 for this city alone is not available here; we show national frequencies plus influential families with a clear city link.",
+  "reason": "City spelled with umlaut as elsewhere.",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "duesseldorf",
+   "popular",
+   "names",
+   1,
+   "noteDe"
+  ],
+  "old": "Schmiede waren in Siedlungen unverzichtbar, daher verbreitete sich der Name flächendeckend. Schreibvarianten wie Schmitt, Schmid und Schmitz sind regional üblich. In den DFD-Daten steht Schmidt knapp hinter Müller.",
+  "new": "Schmiede waren in Siedlungen unverzichtbar, daher verbreitete sich der Name flächendeckend. Schreibvarianten wie Schmitt, Schmid und Schmitz sind regional üblich. In den DFD-Daten steht Schmidt auf Platz 2, mit deutlichem Abstand hinter Müller.",
+  "reason": "190,584 against 256,003 entries is not \"just behind\"",
+  "source": "https://www.t-online.de/leben/familie/familie-und-beruf/id_84968818/das-sind-die-zehn-haeufigsten-nachnamen-in-deutschland.html"
+ },
+ {
+  "file": "family",
+  "path": [
+   "duesseldorf",
+   "popular",
+   "names",
+   1,
+   "noteEn"
+  ],
+  "old": "Smiths were essential in settlements, so the name spread widely. Spellings such as Schmitt, Schmid and Schmitz are regional variants. In the DFD data Schmidt ranks just behind Müller.",
+  "new": "Smiths were essential in settlements, so the name spread widely. Spellings such as Schmitt, Schmid and Schmitz are regional variants. In the DFD data Schmidt ranks second, well behind Müller.",
+  "reason": "Same",
+  "source": "https://www.t-online.de/leben/familie/familie-und-beruf/id_84968818/das-sind-die-zehn-haeufigsten-nachnamen-in-deutschland.html"
+ },
+ {
+  "file": "family",
+  "path": [
+   "duesseldorf",
+   "popular",
+   "names",
+   4,
+   "originDe"
+  ],
+  "old": "Weber ist der Berufsname des Tuchwebenden (mittelhochdeutsch wëber).",
+  "new": "Weber ist der Berufsname des Tuchwebers (mittelhochdeutsch wëber).",
+  "reason": "Wrong word form",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "duesseldorf",
+   "powerful",
+   0,
+   "aboutEn"
+  ],
+  "old": "Friedrich “Fritz” Karl Henkel founded the detergent firm Henkel & Cie in Aachen in 1876, first making a silicate-based Universalwaschmittel. In 1878 he moved the firm to Düsseldorf for better transport and sales; that same year Henkel’s Bleich-Soda became its first brand success. In 1907 Persil was launched as “the world’s first self-acting detergent”; sons Fritz and Hugo became personally liable partners.",
+  "new": "Friedrich “Fritz” Karl Henkel founded the detergent firm Henkel & Cie in Aachen in 1876, first making a water-glass-based all-purpose detergent. In 1878 he moved the firm to Düsseldorf for better transport and sales; that same year Henkel’s Bleich-Soda became its first brand success. In 1907 Persil was launched as “the world’s first self-acting detergent”; sons Fritz and Hugo became personally liable partners.",
+  "reason": "German word left in English.",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "duesseldorf",
+   "powerful",
+   1,
+   "aboutDe"
+  ],
+  "old": "Ludwig Haniel, sein Neffe Franz Haniel junior und Heinrich Lueg gründeten am 1. Januar 1873 in Düsseldorf die Offene Handelsgesellschaft Haniel & Lueg. Am 12. Februar 1874 nahm die Firma mit 225 Beschäftigten auf dem Gelände der früheren Zisterzienserabtei Düsseltal den Betrieb auf; sie baute Maschinen für Bergbau, Hütten und später den Schiffbau und brachte Senk- und Bohrschächte nieder. Ende des 19. Jahrhunderts beschäftigte das Werk rund 1 400 Menschen.",
+  "new": "Ludwig Haniel, sein Neffe Franz Haniel junior und Heinrich Lueg gründeten am 1. Januar 1873 in Düsseldorf die Offene Handelsgesellschaft Haniel & Lueg. Am 12. Februar 1874 nahm die Firma mit 225 Beschäftigten auf dem Gelände der früheren Zisterzienserabtei Düsseltal den Betrieb auf; sie baute Maschinen für Bergbau, Hütten und später den Schiffbau und brachte Senk- und Bohrschächte nieder.",
+  "reason": "about 1,400 staff not confirmed",
+  "source": "https://de.wikipedia.org/wiki/Haniel_%26_Lueg"
+ },
+ {
+  "file": "family",
+  "path": [
+   "duesseldorf",
+   "powerful",
+   1,
+   "aboutEn"
+  ],
+  "old": "Ludwig Haniel, his nephew Franz Haniel junior and Heinrich Lueg founded the partnership Haniel & Lueg in Düsseldorf on 1 January 1873. On 12 February 1874 the firm began work with 225 employees on the site of the former Cistercian abbey of Düsseltal; it built machines for mining, ironworks and later shipbuilding and sank shafts for civil engineering. By the end of the nineteenth century the works employed about 1,400 people.",
+  "new": "Ludwig Haniel, his nephew Franz Haniel junior and Heinrich Lueg founded the partnership Haniel & Lueg in Düsseldorf on 1 January 1873. On 12 February 1874 the firm began work with 225 employees on the site of the former Cistercian abbey of Düsseltal; it built machines for mining, ironworks and later shipbuilding and sank shafts for civil engineering.",
+  "reason": "about 1,400 staff not confirmed",
+  "source": "https://de.wikipedia.org/wiki/Haniel_%26_Lueg"
+ },
+ {
+  "file": "family",
+  "path": [
+   "erfurt",
+   "leadDe"
+  ],
+  "old": "In Erfurt — wie in ganz Deutschland — dominieren in belegten bundesweiten Listen berufsständische Namen wie Müller oder Schmidt. Eine amtliche Top-10 nur für diese Stadt liegt hier nicht vor; gezeigt wird die nationale Häufigkeit, ergänzt um einflussreiche Familien mit klarem Stadtbezug.",
+  "new": "In Erfurt — wie in ganz Deutschland — dominieren in belegten bundesweiten Listen Berufsnamen wie Müller oder Schmidt. Eine amtliche Top-10 nur für diese Stadt liegt hier nicht vor; gezeigt wird die nationale Häufigkeit, ergänzt um einflussreiche Familien mit klarem Stadtbezug.",
+  "reason": "\"berufsständisch\" means relating to professional estates, not \"occupational\"; also German city name where the English one stood.",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "erfurt",
+   "popular",
+   "names",
+   1,
+   "noteDe"
+  ],
+  "old": "Schmiede waren in Siedlungen unverzichtbar, daher verbreitete sich der Name flächendeckend. Schreibvarianten wie Schmitt, Schmid und Schmitz sind regional üblich. In den DFD-Daten steht Schmidt knapp hinter Müller.",
+  "new": "Schmiede waren in Siedlungen unverzichtbar, daher verbreitete sich der Name flächendeckend. Schreibvarianten wie Schmitt, Schmid und Schmitz sind regional üblich. In den DFD-Daten steht Schmidt auf Platz 2, mit deutlichem Abstand hinter Müller.",
+  "reason": "190,584 against 256,003 entries is not \"just behind\"",
+  "source": "https://www.t-online.de/leben/familie/familie-und-beruf/id_84968818/das-sind-die-zehn-haeufigsten-nachnamen-in-deutschland.html"
+ },
+ {
+  "file": "family",
+  "path": [
+   "erfurt",
+   "popular",
+   "names",
+   1,
+   "noteEn"
+  ],
+  "old": "Smiths were essential in settlements, so the name spread widely. Spellings such as Schmitt, Schmid and Schmitz are regional variants. In the DFD data Schmidt ranks just behind Müller.",
+  "new": "Smiths were essential in settlements, so the name spread widely. Spellings such as Schmitt, Schmid and Schmitz are regional variants. In the DFD data Schmidt ranks second, well behind Müller.",
+  "reason": "Same",
+  "source": "https://www.t-online.de/leben/familie/familie-und-beruf/id_84968818/das-sind-die-zehn-haeufigsten-nachnamen-in-deutschland.html"
+ },
+ {
+  "file": "family",
+  "path": [
+   "erfurt",
+   "popular",
+   "names",
+   4,
+   "originDe"
+  ],
+  "old": "Weber ist der Berufsname des Tuchwebenden (mittelhochdeutsch wëber).",
+  "new": "Weber ist der Berufsname des Tuchwebers (mittelhochdeutsch wëber).",
+  "reason": "Wrong word form",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "erfurt",
+   "powerful",
+   2,
+   "aboutDe"
+  ],
+  "old": "Ernst Samuel Benary (1819–1893) gründete 1843 in Erfurt eine Gärtnerei und baute sie zur führenden Samenzuchtfirma der „Blumenstadt“ aus; Söhne Friedrich und John führten sie weiter. Testamentarisch stiftete er den Benaryplatz. Erfurt bleibt klarer Sitz der Dynastie.",
+  "new": "Ernst Samuel Benary (1819–1893) gründete 1843 in Erfurt eine Gärtnerei und baute sie zur führenden Samenzuchtfirma der „Blumenstadt“ aus; nach seinem Tod führten Söhne und Enkel sie weiter. Der Stadt Erfurt vermachte er Grundstücke; der Benaryplatz ist nach ihm benannt. 1946 verließ sein Urenkel Friedrich Ernst Benary Erfurt und baute die Firma in Hann. Münden neu auf.",
+  "reason": "He left plots to the city (not the square); the firm left Erfurt; sons’ names unsupported.",
+  "source": "https://de.wikipedia.org/wiki/Ernst_Benary"
+ },
+ {
+  "file": "family",
+  "path": [
+   "erfurt",
+   "powerful",
+   2,
+   "aboutEn"
+  ],
+  "old": "Ernst Samuel Benary (1819–1893) founded a nursery in Erfurt in 1843 and built it into the leading seed firm of the “flower city”; sons Friedrich and John continued it. He endowed Benaryplatz by will. Erfurt remains the clear seat of the dynasty.",
+  "new": "Ernst Samuel Benary (1819–1893) founded a nursery in Erfurt in 1843 and built it into the leading seed firm of the “flower city”; after his death sons and grandsons continued it. He left plots of land to the city of Erfurt, and Benaryplatz is named after him. In 1946 his great-grandson Friedrich Ernst Benary left Erfurt and rebuilt the firm in Hann. Münden.",
+  "reason": "Same facts in English.",
+  "source": "https://de.wikipedia.org/wiki/Ernst_Benary"
+ },
+ {
+  "file": "family",
+  "path": [
+   "erfurt",
+   "powerful",
+   3,
+   "source"
+  ],
+  "old": "https://www.kakteen-haage.de/Friedrich-Adolph-Haage/",
+  "new": "https://de.wikipedia.org/wiki/Kakteen-Haage",
+  "reason": "Cited site refuses automated access (403).",
+  "source": "https://de.wikipedia.org/wiki/Kakteen-Haage"
+ },
+ {
+  "file": "family",
+  "path": [
+   "erfurt",
+   "powerful",
+   3,
+   "sourceLabel"
+  ],
+  "old": "https://www.kakteen-haage.de/Friedrich-Adolph-Haage/",
+  "new": "https://de.wikipedia.org/wiki/Kakteen-Haage",
+  "reason": "Label follows the new source.",
+  "source": "https://de.wikipedia.org/wiki/Kakteen-Haage"
+ },
+ {
+  "file": "family",
+  "path": [
+   "frankfurt",
+   "leadDe"
+  ],
+  "old": "In Frankfurt — wie in ganz Deutschland — dominieren in belegten bundesweiten Listen berufsständische Namen wie Müller oder Schmidt. Eine amtliche Top-10 nur für diese Stadt liegt hier nicht vor; gezeigt wird die nationale Häufigkeit, ergänzt um einflussreiche Familien mit klarem Stadtbezug.",
+  "new": "In Frankfurt — wie in ganz Deutschland — dominieren in belegten bundesweiten Listen Berufsnamen wie Müller oder Schmidt. Eine amtliche Top-10 nur für diese Stadt liegt hier nicht vor; gezeigt wird die nationale Häufigkeit, ergänzt um einflussreiche Familien mit klarem Stadtbezug.",
+  "reason": "\"berufsständisch\" means relating to professional estates, not \"occupational\"; also German city name where the English one stood.",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "frankfurt",
+   "popular",
+   "names",
+   1,
+   "noteDe"
+  ],
+  "old": "Schmiede waren in Siedlungen unverzichtbar, daher verbreitete sich der Name flächendeckend. Schreibvarianten wie Schmitt, Schmid und Schmitz sind regional üblich. In den DFD-Daten steht Schmidt knapp hinter Müller.",
+  "new": "Schmiede waren in Siedlungen unverzichtbar, daher verbreitete sich der Name flächendeckend. Schreibvarianten wie Schmitt, Schmid und Schmitz sind regional üblich. In den DFD-Daten steht Schmidt auf Platz 2, mit deutlichem Abstand hinter Müller.",
+  "reason": "190,584 against 256,003 entries is not \"just behind\"",
+  "source": "https://www.t-online.de/leben/familie/familie-und-beruf/id_84968818/das-sind-die-zehn-haeufigsten-nachnamen-in-deutschland.html"
+ },
+ {
+  "file": "family",
+  "path": [
+   "frankfurt",
+   "popular",
+   "names",
+   1,
+   "noteEn"
+  ],
+  "old": "Smiths were essential in settlements, so the name spread widely. Spellings such as Schmitt, Schmid and Schmitz are regional variants. In the DFD data Schmidt ranks just behind Müller.",
+  "new": "Smiths were essential in settlements, so the name spread widely. Spellings such as Schmitt, Schmid and Schmitz are regional variants. In the DFD data Schmidt ranks second, well behind Müller.",
+  "reason": "Same",
+  "source": "https://www.t-online.de/leben/familie/familie-und-beruf/id_84968818/das-sind-die-zehn-haeufigsten-nachnamen-in-deutschland.html"
+ },
+ {
+  "file": "family",
+  "path": [
+   "frankfurt",
+   "popular",
+   "names",
+   4,
+   "originDe"
+  ],
+  "old": "Weber ist der Berufsname des Tuchwebenden (mittelhochdeutsch wëber).",
+  "new": "Weber ist der Berufsname des Tuchwebers (mittelhochdeutsch wëber).",
+  "reason": "Wrong word form",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "frankfurt",
+   "powerful",
+   1,
+   "originDe"
+  ],
+  "old": "Bethmann ist eine Frankfurter Bankiersfamilie hugenottischer Herkunft.",
+  "new": "Bethmann ist eine aus Goslar stammende Frankfurter Bankiersfamilie.",
+  "reason": "The family came from Goslar; it was not Huguenot.",
+  "source": "https://de.wikipedia.org/wiki/Bethmann_(Familie)"
+ },
+ {
+  "file": "family",
+  "path": [
+   "frankfurt",
+   "powerful",
+   1,
+   "originEn"
+  ],
+  "old": "Bethmann is a Frankfurt banking family of Huguenot origin.",
+  "new": "Bethmann is a Frankfurt banking family originally from Goslar.",
+  "reason": "Same fact in English.",
+  "source": "https://de.wikipedia.org/wiki/Bethmann_(Familie)"
+ },
+ {
+  "file": "family",
+  "path": [
+   "frankfurt",
+   "powerful",
+   2,
+   "originDe"
+  ],
+  "old": "Metzler bezeichnet das älteste deutsche Privatbankhaus in Familienhand, gegründet in Frankfurt.",
+  "new": "Metzler bezeichnet ein seit 1674 bestehendes Frankfurter Privatbankhaus in Familienhand.",
+  "reason": "source says family-owned since 1674, not \"oldest\"",
+  "source": "https://de.wikipedia.org/wiki/Bankhaus_Metzler"
+ },
+ {
+  "file": "family",
+  "path": [
+   "frankfurt",
+   "powerful",
+   2,
+   "originEn"
+  ],
+  "old": "Metzler names Germany’s oldest private bank still in family hands, founded in Frankfurt.",
+  "new": "Metzler names a Frankfurt private bank, family-owned since 1674.",
+  "reason": "source says family-owned since 1674, not \"oldest\"",
+  "source": "https://de.wikipedia.org/wiki/Bankhaus_Metzler"
+ },
+ {
+  "file": "family",
+  "path": [
+   "frankfurt",
+   "powerful",
+   3,
+   "aboutDe"
+  ],
+  "old": "Die Gontards gehörten zur wohlhabenden Oberschicht der Reichsstadt und pflegten Handelsnetze über den Rhein. Sie stehen für das hugenottische Kapital, das Frankfurt modernisierte. Literarische und unternehmerische Spuren der Familie sind dokumentiert.",
+  "new": "Die Gontards gehörten zur wohlhabenden Oberschicht der Reichsstadt. Sie stehen für das hugenottische Kapital, das Frankfurt modernisierte. Literarische und unternehmerische Spuren der Familie sind dokumentiert.",
+  "reason": "trade networks along the Rhine not confirmed",
+  "source": "https://de.wikipedia.org/wiki/Gontard_(Familie)"
+ },
+ {
+  "file": "family",
+  "path": [
+   "frankfurt",
+   "powerful",
+   3,
+   "aboutEn"
+  ],
+  "old": "The Gontards belonged to the Free Imperial City’s wealthy upper class and kept trade networks along the Rhine. They stand for Huguenot capital that modernised Frankfurt. Literary and business traces of the family are documented.",
+  "new": "The Gontards belonged to the Free Imperial City’s wealthy upper class. They stand for Huguenot capital that modernised Frankfurt. Literary and business traces of the family are documented.",
+  "reason": "trade networks along the Rhine not confirmed",
+  "source": "https://de.wikipedia.org/wiki/Gontard_(Familie)"
+ },
+ {
+  "file": "family",
+  "path": [
+   "frankfurt",
+   "powerful",
+   3,
+   "source"
+  ],
+  "old": "https://de.wikipedia.org/wiki/Gontard",
+  "new": "https://de.wikipedia.org/wiki/Gontard_(Familie)",
+  "reason": "Cited page is a name list.",
+  "source": "https://de.wikipedia.org/wiki/Gontard_(Familie)"
+ },
+ {
+  "file": "family",
+  "path": [
+   "frankfurt",
+   "powerful",
+   3,
+   "sourceLabel"
+  ],
+  "old": "https://de.wikipedia.org/wiki/Gontard",
+  "new": "https://de.wikipedia.org/wiki/Gontard_(Familie)",
+  "reason": "Label follows the new source.",
+  "source": "https://de.wikipedia.org/wiki/Gontard_(Familie)"
+ },
+ {
+  "file": "family",
+  "path": [
+   "frankfurt",
+   "powerful",
+   4
+  ],
+  "drop": true,
+  "old": {
+   "name": "Familie Oppenheim"
+  },
+  "reason": "a Cologne family (already cologne.powerful.2); only a 1968 bank takeover links Frankfurt"
+ },
+ {
+  "file": "family",
+  "path": [
+   "hamburg",
+   "leadDe"
+  ],
+  "old": "In Hamburg — wie in ganz Deutschland — dominieren in belegten bundesweiten Listen berufsständische Namen wie Müller oder Schmidt. Eine amtliche Top-10 nur für diese Stadt liegt hier nicht vor; gezeigt wird die nationale Häufigkeit, ergänzt um einflussreiche Familien mit klarem Stadtbezug.",
+  "new": "In Hamburg — wie in ganz Deutschland — dominieren in belegten bundesweiten Listen Berufsnamen wie Müller oder Schmidt. Eine amtliche Top-10 nur für diese Stadt liegt hier nicht vor; gezeigt wird die nationale Häufigkeit, ergänzt um einflussreiche Familien mit klarem Stadtbezug.",
+  "reason": "\"berufsständisch\" means relating to professional estates, not \"occupational\"; also German city name where the English one stood.",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "hamburg",
+   "popular",
+   "names",
+   1,
+   "noteDe"
+  ],
+  "old": "Schmiede waren in Siedlungen unverzichtbar, daher verbreitete sich der Name flächendeckend. Schreibvarianten wie Schmitt, Schmid und Schmitz sind regional üblich. In den DFD-Daten steht Schmidt knapp hinter Müller.",
+  "new": "Schmiede waren in Siedlungen unverzichtbar, daher verbreitete sich der Name flächendeckend. Schreibvarianten wie Schmitt, Schmid und Schmitz sind regional üblich. In den DFD-Daten steht Schmidt auf Platz 2, mit deutlichem Abstand hinter Müller.",
+  "reason": "190,584 against 256,003 entries is not \"just behind\"",
+  "source": "https://www.t-online.de/leben/familie/familie-und-beruf/id_84968818/das-sind-die-zehn-haeufigsten-nachnamen-in-deutschland.html"
+ },
+ {
+  "file": "family",
+  "path": [
+   "hamburg",
+   "popular",
+   "names",
+   1,
+   "noteEn"
+  ],
+  "old": "Smiths were essential in settlements, so the name spread widely. Spellings such as Schmitt, Schmid and Schmitz are regional variants. In the DFD data Schmidt ranks just behind Müller.",
+  "new": "Smiths were essential in settlements, so the name spread widely. Spellings such as Schmitt, Schmid and Schmitz are regional variants. In the DFD data Schmidt ranks second, well behind Müller.",
+  "reason": "Same",
+  "source": "https://www.t-online.de/leben/familie/familie-und-beruf/id_84968818/das-sind-die-zehn-haeufigsten-nachnamen-in-deutschland.html"
+ },
+ {
+  "file": "family",
+  "path": [
+   "hamburg",
+   "popular",
+   "names",
+   4,
+   "originDe"
+  ],
+  "old": "Weber ist der Berufsname des Tuchwebenden (mittelhochdeutsch wëber).",
+  "new": "Weber ist der Berufsname des Tuchwebers (mittelhochdeutsch wëber).",
+  "reason": "Wrong word form",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "hamburg",
+   "powerful",
+   0,
+   "aboutDe"
+  ],
+  "old": "Die Berenbergs gehören zu den ältesten erhaltenen Bankhäusern der Welt und prägten Hamburgs Handel. Über Jahrhunderte finanzierten sie Übersee- und Hansegeschäfte. Die Familie steht sinnbildlich für das hanseatische Kaufmannskapital.",
+  "new": "Die Bank der Berenbergs gehört zu den ältesten bestehenden Banken der Welt; die Familie prägte Hamburgs Handel. Über Jahrhunderte finanzierten sie Übersee- und Hansegeschäfte. Die Familie steht sinnbildlich für das hanseatische Kaufmannskapital.",
+  "reason": "A family cannot \"be\" a banking house.",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "hamburg",
+   "powerful",
+   0,
+   "aboutEn"
+  ],
+  "old": "The Berenbergs run one of the world’s oldest surviving banks and shaped Hamburg’s trade. For centuries they financed overseas and Hanseatic business. The family epitomises Hanseatic merchant capital.",
+  "new": "The Berenbergs’ bank is one of the world’s oldest surviving banks; the family shaped Hamburg’s trade. For centuries they financed overseas and Hanseatic business. The family epitomises Hanseatic merchant capital.",
+  "reason": "Match the German.",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "hamburg",
+   "powerful",
+   0,
+   "originDe"
+  ],
+  "old": "Berenberg ist der Name einer niederländischstämmigen Kaufmannsfamilie, die 1590 die Berenberg Bank in Hamburg gründete.",
+  "new": "Berenberg ist der Name einer niederländischstämmigen Kaufmannsfamilie, deren um 1590 in Hamburg begonnenes Handelsgeschäft zur Berenberg Bank wurde.",
+  "reason": "The firm began around 1590 as a trading company, not as a bank.",
+  "source": "https://de.wikipedia.org/wiki/Berenberg_Bank"
+ },
+ {
+  "file": "family",
+  "path": [
+   "hamburg",
+   "powerful",
+   0,
+   "originEn"
+  ],
+  "old": "Berenberg is the name of a Dutch-origin merchant family that founded Berenberg Bank in Hamburg in 1590.",
+  "new": "Berenberg is the name of a Dutch-origin merchant family whose trading business, started in Hamburg around 1590, became Berenberg Bank.",
+  "reason": "Same fact in English.",
+  "source": "https://de.wikipedia.org/wiki/Berenberg_Bank"
+ },
+ {
+  "file": "family",
+  "path": [
+   "hamburg",
+   "powerful",
+   1,
+   "originDe"
+  ],
+  "old": "Warburg verweist auf die hessische Stadt Warburg; die Hamburger Bankierslinie wurde international berühmt.",
+  "new": "Warburg verweist auf die westfälische Stadt Warburg; die Hamburger Bankierslinie wurde international berühmt.",
+  "reason": "Warburg is in Westphalia (Kreis Höxter), not Hesse.",
+  "source": "https://de.wikipedia.org/wiki/Warburg"
+ },
+ {
+  "file": "family",
+  "path": [
+   "hamburg",
+   "powerful",
+   1,
+   "originEn"
+  ],
+  "old": "Warburg refers to the Hessian town of Warburg; the Hamburg banking line became internationally famous.",
+  "new": "Warburg refers to the Westphalian town of Warburg; the Hamburg banking line became internationally famous.",
+  "reason": "Same fact in English.",
+  "source": "https://de.wikipedia.org/wiki/Warburg"
+ },
+ {
+  "file": "family",
+  "path": [
+   "hamburg",
+   "powerful",
+   1,
+   "source"
+  ],
+  "old": "https://de.wikipedia.org/wiki/Warburg_(Familie)",
+  "new": "https://de.wikipedia.org/wiki/Warburg_(Unternehmerfamilie)",
+  "reason": "Cited page does not exist.",
+  "source": "https://de.wikipedia.org/wiki/Warburg_(Unternehmerfamilie)"
+ },
+ {
+  "file": "family",
+  "path": [
+   "hamburg",
+   "powerful",
+   1,
+   "sourceLabel"
+  ],
+  "old": "https://de.wikipedia.org/wiki/Warburg_(Familie)",
+  "new": "https://de.wikipedia.org/wiki/Warburg_(Unternehmerfamilie)",
+  "reason": "Label follows the new source.",
+  "source": "https://de.wikipedia.org/wiki/Warburg_(Unternehmerfamilie)"
+ },
+ {
+  "file": "family",
+  "path": [
+   "hamburg",
+   "powerful",
+   2,
+   "source"
+  ],
+  "old": "https://de.wikipedia.org/wiki/Godeffroy",
+  "new": "https://de.wikipedia.org/wiki/Joh._Ces._Godeffroy_%26_Sohn",
+  "reason": "Cited page is a disambiguation list.",
+  "source": "https://de.wikipedia.org/wiki/Joh._Ces._Godeffroy_%26_Sohn"
+ },
+ {
+  "file": "family",
+  "path": [
+   "hamburg",
+   "powerful",
+   2,
+   "sourceLabel"
+  ],
+  "old": "https://de.wikipedia.org/wiki/Godeffroy",
+  "new": "https://de.wikipedia.org/wiki/Joh._Ces._Godeffroy_%26_Sohn",
+  "reason": "Label follows the new source.",
+  "source": "https://de.wikipedia.org/wiki/Joh._Ces._Godeffroy_%26_Sohn"
+ },
+ {
+  "file": "family",
+  "path": [
+   "hamburg",
+   "powerful",
+   3,
+   "aboutDe"
+  ],
+  "old": "William Henry O'Swald und Nachfahren bauten Ostafrika- und Überseehandel von der Elbe aus auf. Die Familie stellte Senatoren und prägte die Kaufmannsrepublik. Ihr Name steht für Hamburgs koloniale Handelsverflechtung.",
+  "new": "William O’Swald gründete 1831 in Hamburg die Firma Wm. O’Swald & Co.; seine Söhne bauten den Ostafrikahandel aus. William Henry O’Swald war Senator und Zweiter Bürgermeister und prägte die Kaufmannsrepublik. Der Name der Familie steht für Hamburgs koloniale Handelsverflechtung.",
+  "reason": "The father founded the firm; one senator is documented, not several.",
+  "source": "https://de.wikipedia.org/wiki/William_Henry_O%E2%80%99Swald"
+ },
+ {
+  "file": "family",
+  "path": [
+   "hamburg",
+   "powerful",
+   3,
+   "aboutEn"
+  ],
+  "old": "William Henry O'Swald and descendants built East African and overseas trade from the Elbe. The family supplied senators and shaped the merchant republic. Their name stands for Hamburg’s colonial trade ties.",
+  "new": "William O’Swald founded the firm Wm. O’Swald & Co. in Hamburg in 1831; his sons expanded its East African trade. William Henry O’Swald was a senator and second mayor and helped shape the merchant republic. The family’s name stands for Hamburg’s colonial trade ties.",
+  "reason": "Same facts in English.",
+  "source": "https://de.wikipedia.org/wiki/William_Henry_O%E2%80%99Swald"
+ },
+ {
+  "file": "family",
+  "path": [
+   "hamburg",
+   "powerful",
+   3,
+   "originDe"
+  ],
+  "old": "O'Swald ist eine Hamburger Kaufmannsfamilie irisch-schottischer Herkunft im Überseehandel.",
+  "new": "O’Swald ist eine Hamburger Kaufmannsfamilie im Überseehandel; ihr Begründer William O’Swald wurde 1798 als Wilhelm Oswald in Berlin geboren.",
+  "reason": "No Irish-Scottish origin: the founder was born Oswald in Berlin.",
+  "source": "https://de.wikipedia.org/wiki/William_O%E2%80%99Swald"
+ },
+ {
+  "file": "family",
+  "path": [
+   "hamburg",
+   "powerful",
+   3,
+   "originEn"
+  ],
+  "old": "O'Swald is a Hamburg merchant family of Irish-Scottish origin in overseas trade.",
+  "new": "O’Swald is a Hamburg merchant family in overseas trade; its founder William O’Swald was born Wilhelm Oswald in Berlin in 1798.",
+  "reason": "Same fact in English.",
+  "source": "https://de.wikipedia.org/wiki/William_O%E2%80%99Swald"
+ },
+ {
+  "file": "family",
+  "path": [
+   "hamburg",
+   "powerful",
+   3,
+   "source"
+  ],
+  "old": "https://de.wikipedia.org/wiki/O%E2%80%99Swald",
+  "new": "https://de.wikipedia.org/wiki/William_Henry_O%E2%80%99Swald",
+  "reason": "Cited page is a name list.",
+  "source": "https://de.wikipedia.org/wiki/William_Henry_O%E2%80%99Swald"
+ },
+ {
+  "file": "family",
+  "path": [
+   "hamburg",
+   "powerful",
+   3,
+   "sourceLabel"
+  ],
+  "old": "https://de.wikipedia.org/wiki/O%E2%80%99Swald",
+  "new": "https://de.wikipedia.org/wiki/William_Henry_O%E2%80%99Swald",
+  "reason": "Label follows the new source.",
+  "source": "https://de.wikipedia.org/wiki/William_Henry_O%E2%80%99Swald"
+ },
+ {
+  "file": "family",
+  "path": [
+   "hanover",
+   "leadDe"
+  ],
+  "old": "In Hanover — wie in ganz Deutschland — dominieren in belegten bundesweiten Listen berufsständische Namen wie Müller oder Schmidt. Eine amtliche Top-10 nur für diese Stadt liegt hier nicht vor; gezeigt wird die nationale Häufigkeit, ergänzt um einflussreiche Familien mit klarem Stadtbezug.",
+  "new": "In Hannover — wie in ganz Deutschland — dominieren in belegten bundesweiten Listen Berufsnamen wie Müller oder Schmidt. Eine amtliche Top-10 nur für diese Stadt liegt hier nicht vor; gezeigt wird die nationale Häufigkeit, ergänzt um einflussreiche Familien mit klarem Stadtbezug.",
+  "reason": "\"berufsständisch\" means relating to professional estates, not \"occupational\"; also German city name where the English one stood.",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "hanover",
+   "popular",
+   "names",
+   1,
+   "noteDe"
+  ],
+  "old": "Schmiede waren in Siedlungen unverzichtbar, daher verbreitete sich der Name flächendeckend. Schreibvarianten wie Schmitt, Schmid und Schmitz sind regional üblich. In den DFD-Daten steht Schmidt knapp hinter Müller.",
+  "new": "Schmiede waren in Siedlungen unverzichtbar, daher verbreitete sich der Name flächendeckend. Schreibvarianten wie Schmitt, Schmid und Schmitz sind regional üblich. In den DFD-Daten steht Schmidt auf Platz 2, mit deutlichem Abstand hinter Müller.",
+  "reason": "190,584 against 256,003 entries is not \"just behind\"",
+  "source": "https://www.t-online.de/leben/familie/familie-und-beruf/id_84968818/das-sind-die-zehn-haeufigsten-nachnamen-in-deutschland.html"
+ },
+ {
+  "file": "family",
+  "path": [
+   "hanover",
+   "popular",
+   "names",
+   1,
+   "noteEn"
+  ],
+  "old": "Smiths were essential in settlements, so the name spread widely. Spellings such as Schmitt, Schmid and Schmitz are regional variants. In the DFD data Schmidt ranks just behind Müller.",
+  "new": "Smiths were essential in settlements, so the name spread widely. Spellings such as Schmitt, Schmid and Schmitz are regional variants. In the DFD data Schmidt ranks second, well behind Müller.",
+  "reason": "Same",
+  "source": "https://www.t-online.de/leben/familie/familie-und-beruf/id_84968818/das-sind-die-zehn-haeufigsten-nachnamen-in-deutschland.html"
+ },
+ {
+  "file": "family",
+  "path": [
+   "hanover",
+   "popular",
+   "names",
+   4,
+   "originDe"
+  ],
+  "old": "Weber ist der Berufsname des Tuchwebenden (mittelhochdeutsch wëber).",
+  "new": "Weber ist der Berufsname des Tuchwebers (mittelhochdeutsch wëber).",
+  "reason": "Wrong word form",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "kiel",
+   "leadDe"
+  ],
+  "old": "In Kiel — wie in ganz Deutschland — dominieren in belegten bundesweiten Listen berufsständische Namen wie Müller oder Schmidt. Eine amtliche Top-10 nur für diese Stadt liegt hier nicht vor; gezeigt wird die nationale Häufigkeit, ergänzt um einflussreiche Familien mit klarem Stadtbezug.",
+  "new": "In Kiel — wie in ganz Deutschland — dominieren in belegten bundesweiten Listen Berufsnamen wie Müller oder Schmidt. Eine amtliche Top-10 nur für diese Stadt liegt hier nicht vor; gezeigt wird die nationale Häufigkeit, ergänzt um einflussreiche Familien mit klarem Stadtbezug.",
+  "reason": "\"berufsständisch\" means relating to professional estates, not \"occupational\"; also German city name where the English one stood.",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "kiel",
+   "popular",
+   "names",
+   1,
+   "noteDe"
+  ],
+  "old": "Schmiede waren in Siedlungen unverzichtbar, daher verbreitete sich der Name flächendeckend. Schreibvarianten wie Schmitt, Schmid und Schmitz sind regional üblich. In den DFD-Daten steht Schmidt knapp hinter Müller.",
+  "new": "Schmiede waren in Siedlungen unverzichtbar, daher verbreitete sich der Name flächendeckend. Schreibvarianten wie Schmitt, Schmid und Schmitz sind regional üblich. In den DFD-Daten steht Schmidt auf Platz 2, mit deutlichem Abstand hinter Müller.",
+  "reason": "190,584 against 256,003 entries is not \"just behind\"",
+  "source": "https://www.t-online.de/leben/familie/familie-und-beruf/id_84968818/das-sind-die-zehn-haeufigsten-nachnamen-in-deutschland.html"
+ },
+ {
+  "file": "family",
+  "path": [
+   "kiel",
+   "popular",
+   "names",
+   1,
+   "noteEn"
+  ],
+  "old": "Smiths were essential in settlements, so the name spread widely. Spellings such as Schmitt, Schmid and Schmitz are regional variants. In the DFD data Schmidt ranks just behind Müller.",
+  "new": "Smiths were essential in settlements, so the name spread widely. Spellings such as Schmitt, Schmid and Schmitz are regional variants. In the DFD data Schmidt ranks second, well behind Müller.",
+  "reason": "Same",
+  "source": "https://www.t-online.de/leben/familie/familie-und-beruf/id_84968818/das-sind-die-zehn-haeufigsten-nachnamen-in-deutschland.html"
+ },
+ {
+  "file": "family",
+  "path": [
+   "kiel",
+   "popular",
+   "names",
+   4,
+   "originDe"
+  ],
+  "old": "Weber ist der Berufsname des Tuchwebenden (mittelhochdeutsch wëber).",
+  "new": "Weber ist der Berufsname des Tuchwebers (mittelhochdeutsch wëber).",
+  "reason": "Wrong word form",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "kiel",
+   "powerful",
+   0,
+   "aboutDe"
+  ],
+  "old": "August Howaldt begründete Werften, aus denen große Kieler Schiffbauunternehmen hervorgingen. Familienkapital industrialisierte den Fördehafen. Howaldt steht für Kiels Werftvermögen.",
+  "new": "August Howaldt gründete 1838 mit Johann Schweffel in Kiel eine Maschinenbauanstalt. Sein Sohn Georg Howaldt gründete 1876 an der Kieler Förde eine Werft; 1889 wurden beide Betriebe zu den Howaldtswerken vereinigt. Howaldt steht für Kiels Werftvermögen.",
+  "reason": "August founded a machine works; his son Georg founded the shipyard.",
+  "source": "https://de.wikipedia.org/wiki/August_Howaldt"
+ },
+ {
+  "file": "family",
+  "path": [
+   "kiel",
+   "powerful",
+   0,
+   "aboutEn"
+  ],
+  "old": "August Howaldt founded yards that grew into major Kiel shipbuilding firms. Family capital industrialised the firth harbour. Howaldt stands for Kiel’s yard wealth.",
+  "new": "In 1838 August Howaldt and Johann Schweffel founded an engineering works in Kiel. His son Georg Howaldt founded a shipyard on the Kiel Fjord in 1876; in 1889 the two firms were merged into the Howaldtswerke. Howaldt stands for Kiel’s yard wealth.",
+  "reason": "Same facts in English.",
+  "source": "https://de.wikipedia.org/wiki/August_Howaldt"
+ },
+ {
+  "file": "family",
+  "path": [
+   "leipzig",
+   "leadDe"
+  ],
+  "old": "In Leipzig — wie in ganz Deutschland — dominieren in belegten bundesweiten Listen berufsständische Namen wie Müller oder Schmidt. Eine amtliche Top-10 nur für diese Stadt liegt hier nicht vor; gezeigt wird die nationale Häufigkeit, ergänzt um einflussreiche Familien mit klarem Stadtbezug.",
+  "new": "In Leipzig — wie in ganz Deutschland — dominieren in belegten bundesweiten Listen Berufsnamen wie Müller oder Schmidt. Eine amtliche Top-10 nur für diese Stadt liegt hier nicht vor; gezeigt wird die nationale Häufigkeit, ergänzt um einflussreiche Familien mit klarem Stadtbezug.",
+  "reason": "\"berufsständisch\" means relating to professional estates, not \"occupational\"; also German city name where the English one stood.",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "leipzig",
+   "popular",
+   "names",
+   1,
+   "noteDe"
+  ],
+  "old": "Schmiede waren in Siedlungen unverzichtbar, daher verbreitete sich der Name flächendeckend. Schreibvarianten wie Schmitt, Schmid und Schmitz sind regional üblich. In den DFD-Daten steht Schmidt knapp hinter Müller.",
+  "new": "Schmiede waren in Siedlungen unverzichtbar, daher verbreitete sich der Name flächendeckend. Schreibvarianten wie Schmitt, Schmid und Schmitz sind regional üblich. In den DFD-Daten steht Schmidt auf Platz 2, mit deutlichem Abstand hinter Müller.",
+  "reason": "190,584 against 256,003 entries is not \"just behind\"",
+  "source": "https://www.t-online.de/leben/familie/familie-und-beruf/id_84968818/das-sind-die-zehn-haeufigsten-nachnamen-in-deutschland.html"
+ },
+ {
+  "file": "family",
+  "path": [
+   "leipzig",
+   "popular",
+   "names",
+   1,
+   "noteEn"
+  ],
+  "old": "Smiths were essential in settlements, so the name spread widely. Spellings such as Schmitt, Schmid and Schmitz are regional variants. In the DFD data Schmidt ranks just behind Müller.",
+  "new": "Smiths were essential in settlements, so the name spread widely. Spellings such as Schmitt, Schmid and Schmitz are regional variants. In the DFD data Schmidt ranks second, well behind Müller.",
+  "reason": "Same",
+  "source": "https://www.t-online.de/leben/familie/familie-und-beruf/id_84968818/das-sind-die-zehn-haeufigsten-nachnamen-in-deutschland.html"
+ },
+ {
+  "file": "family",
+  "path": [
+   "leipzig",
+   "popular",
+   "names",
+   4,
+   "originDe"
+  ],
+  "old": "Weber ist der Berufsname des Tuchwebenden (mittelhochdeutsch wëber).",
+  "new": "Weber ist der Berufsname des Tuchwebers (mittelhochdeutsch wëber).",
+  "reason": "Wrong word form",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "leipzig",
+   "powerful",
+   3,
+   "source"
+  ],
+  "old": "https://de.wikipedia.org/wiki/Speck_von_Sternburg",
+  "new": "https://de.wikipedia.org/wiki/Maximilian_Speck_von_Sternburg",
+  "reason": "Cited page is a name list.",
+  "source": "https://de.wikipedia.org/wiki/Maximilian_Speck_von_Sternburg"
+ },
+ {
+  "file": "family",
+  "path": [
+   "leipzig",
+   "powerful",
+   3,
+   "sourceLabel"
+  ],
+  "old": "https://de.wikipedia.org/wiki/Speck_von_Sternburg",
+  "new": "https://de.wikipedia.org/wiki/Maximilian_Speck_von_Sternburg",
+  "reason": "Label follows the new source.",
+  "source": "https://de.wikipedia.org/wiki/Maximilian_Speck_von_Sternburg"
+ },
+ {
+  "file": "family",
+  "path": [
+   "leipzig",
+   "powerful",
+   4,
+   "aboutDe"
+  ],
+  "old": "Karl Baedeker (1801–1859) begründete die bekannten Baedeker-Reiseführer und führte den Verlag in Koblenz. Sein jüngster Sohn Fritz Baedeker (1844–1925) wurde 1869 neben seinem Bruder Karl Teilhaber; 1872 verlegten die beiden Brüder den Sitz des Verlags nach Leipzig und erweiterten das Angebot an Reiseführern. Nachdem Karl 1878 aus gesundheitlichen Gründen ausgeschieden war, leitete Fritz den Verlag allein bis zu seinem Tod; der Firmensitz lag in der Nürnberger Straße in Leipzig, und die Villa Baedeker im Bachviertel gehörte der Familie rund siebzig Jahre.",
+  "new": "Karl Baedeker (1801–1859) begründete die bekannten Baedeker-Reiseführer und führte den Verlag in Koblenz. Sein jüngster Sohn Fritz Baedeker (1844–1925) wurde 1869 neben seinem Bruder Karl Teilhaber; 1872 verlegten die beiden Brüder den Sitz des Verlags nach Leipzig und erweiterten das Angebot an Reiseführern. Nachdem Karl 1878 aus gesundheitlichen Gründen ausgeschieden war, leitete Fritz den Verlag allein bis zu seinem Tod; der Firmensitz lag in der Nürnberger Straße in Leipzig, und die Villa Baedeker im Bachviertel gehörte der Familie.",
+  "reason": "\"about seventy years\" not confirmed",
+  "source": "https://de.wikipedia.org/wiki/Fritz_Baedeker"
+ },
+ {
+  "file": "family",
+  "path": [
+   "leipzig",
+   "powerful",
+   4,
+   "aboutEn"
+  ],
+  "old": "Karl Baedeker (1801–1859) created the well-known Baedeker guidebooks and ran the publishing house in Koblenz. His youngest son Fritz Baedeker (1844–1925) became a partner alongside his brother Karl in 1869, and in 1872 the two brothers moved the firm’s headquarters to Leipzig and expanded the range of guidebooks. After Karl left for health reasons in 1878, Fritz ran the firm alone until his death; the publishing house was located on Nürnberger Straße in Leipzig, and the Villa Baedeker in the Bachviertel belonged to the family for about seventy years.",
+  "new": "Karl Baedeker (1801–1859) created the well-known Baedeker guidebooks and ran the publishing house in Koblenz. His youngest son Fritz Baedeker (1844–1925) became a partner alongside his brother Karl in 1869, and in 1872 the two brothers moved the firm’s headquarters to Leipzig and expanded the range of guidebooks. After Karl left for health reasons in 1878, Fritz ran the firm alone until his death; the publishing house was located on Nürnberger Straße in Leipzig, and the Villa Baedeker in the Bachviertel belonged to the family.",
+  "reason": "\"about seventy years\" not confirmed",
+  "source": "https://de.wikipedia.org/wiki/Fritz_Baedeker"
+ },
+ {
+  "file": "family",
+  "path": [
+   "magdeburg",
+   "leadDe"
+  ],
+  "old": "In Magdeburg — wie in ganz Deutschland — dominieren in belegten bundesweiten Listen berufsständische Namen wie Müller oder Schmidt. Eine amtliche Top-10 nur für diese Stadt liegt hier nicht vor; gezeigt wird die nationale Häufigkeit, ergänzt um einflussreiche Familien mit klarem Stadtbezug.",
+  "new": "In Magdeburg — wie in ganz Deutschland — dominieren in belegten bundesweiten Listen Berufsnamen wie Müller oder Schmidt. Eine amtliche Top-10 nur für diese Stadt liegt hier nicht vor; gezeigt wird die nationale Häufigkeit, ergänzt um einflussreiche Familien mit klarem Stadtbezug.",
+  "reason": "\"berufsständisch\" means relating to professional estates, not \"occupational\"; also German city name where the English one stood.",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "magdeburg",
+   "popular",
+   "names",
+   1,
+   "noteDe"
+  ],
+  "old": "Schmiede waren in Siedlungen unverzichtbar, daher verbreitete sich der Name flächendeckend. Schreibvarianten wie Schmitt, Schmid und Schmitz sind regional üblich. In den DFD-Daten steht Schmidt knapp hinter Müller.",
+  "new": "Schmiede waren in Siedlungen unverzichtbar, daher verbreitete sich der Name flächendeckend. Schreibvarianten wie Schmitt, Schmid und Schmitz sind regional üblich. In den DFD-Daten steht Schmidt auf Platz 2, mit deutlichem Abstand hinter Müller.",
+  "reason": "190,584 against 256,003 entries is not \"just behind\"",
+  "source": "https://www.t-online.de/leben/familie/familie-und-beruf/id_84968818/das-sind-die-zehn-haeufigsten-nachnamen-in-deutschland.html"
+ },
+ {
+  "file": "family",
+  "path": [
+   "magdeburg",
+   "popular",
+   "names",
+   1,
+   "noteEn"
+  ],
+  "old": "Smiths were essential in settlements, so the name spread widely. Spellings such as Schmitt, Schmid and Schmitz are regional variants. In the DFD data Schmidt ranks just behind Müller.",
+  "new": "Smiths were essential in settlements, so the name spread widely. Spellings such as Schmitt, Schmid and Schmitz are regional variants. In the DFD data Schmidt ranks second, well behind Müller.",
+  "reason": "Same",
+  "source": "https://www.t-online.de/leben/familie/familie-und-beruf/id_84968818/das-sind-die-zehn-haeufigsten-nachnamen-in-deutschland.html"
+ },
+ {
+  "file": "family",
+  "path": [
+   "magdeburg",
+   "popular",
+   "names",
+   4,
+   "originDe"
+  ],
+  "old": "Weber ist der Berufsname des Tuchwebenden (mittelhochdeutsch wëber).",
+  "new": "Weber ist der Berufsname des Tuchwebers (mittelhochdeutsch wëber).",
+  "reason": "Wrong word form",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "magdeburg",
+   "powerful",
+   0,
+   "aboutDe"
+  ],
+  "old": "Hermann Gruson (1821–1895) wurde in der Magdeburger Zitadelle geboren und arbeitete fünf Jahre in der Maschinenfabrik von August Borsig in Berlin. 1854 wurde er technischer Direktor der Vereinigten Hamburg-Magdeburger Dampfschiffahrtsgesellschaft und gründete am 1. Juni 1855 in Buckau bei Magdeburg die Maschinen-Fabrik und Schiffsbauwerkstatt H. Gruson mit einer Eisengießerei; Buckau war damals eine eigene Stadt (Stadtrechte 1859) und wurde am 1. April 1887 nach Magdeburg eingemeindet. Er verbesserte die Festigkeit von Gusseisen so, dass Hartguss-Produkte des Grusonwerks zu einem Markenprodukt wurden.",
+  "new": "Hermann Gruson (1821–1895) wurde in der Magdeburger Zitadelle geboren und arbeitete fünf Jahre in der Maschinenfabrik von August Borsig in Berlin. 1854 wurde er technischer Direktor der Vereinigten Hamburg-Magdeburger Dampfschiffahrtsgesellschaft und gründete am 1. Juni 1855 in Buckau bei Magdeburg die Maschinen-Fabrik und Schiffsbauwerkstatt H. Gruson mit einer Eisengießerei; Buckau war damals noch selbstständig, erhielt 1859 das Stadtrecht und wurde am 1. April 1887 nach Magdeburg eingemeindet. Er verbesserte die Festigkeit von Gusseisen so, dass Hartguss-Produkte des Grusonwerks zu einem Markenprodukt wurden.",
+  "reason": "Buckau was not yet a town in 1855.",
+  "source": "https://de.wikipedia.org/wiki/Buckau_(Magdeburg)"
+ },
+ {
+  "file": "family",
+  "path": [
+   "magdeburg",
+   "powerful",
+   0,
+   "aboutEn"
+  ],
+  "old": "Hermann Gruson (1821–1895) was born in the Magdeburg citadel and worked for five years at August Borsig’s machine works in Berlin. In 1854 he became technical director of the Vereinigte Hamburg-Magdeburger Dampfschiffahrtsgesellschaft, and on 1 June 1855 he founded the Maschinen-Fabrik und Schiffsbauwerkstatt H. Gruson, with an iron foundry, in Buckau near Magdeburg; Buckau was then a separate town (town rights 1859) and was incorporated into Magdeburg on 1 April 1887. He improved the strength of cast iron so that the Gruson works’ chilled-cast products became a branded product.",
+  "new": "Hermann Gruson (1821–1895) was born in the Magdeburg citadel and worked for five years at August Borsig’s machine works in Berlin. In 1854 he became technical director of the Vereinigte Hamburg-Magdeburger Dampfschiffahrtsgesellschaft, and on 1 June 1855 he founded the Maschinen-Fabrik und Schiffsbauwerkstatt H. Gruson, with an iron foundry, in Buckau near Magdeburg; Buckau was then still independent, received town rights in 1859 and was incorporated into Magdeburg on 1 April 1887. He improved the strength of cast iron so that the Gruson works’ chilled-cast products became a branded product.",
+  "reason": "Same fact in English.",
+  "source": "https://de.wikipedia.org/wiki/Buckau_(Magdeburg)"
+ },
+ {
+  "file": "family",
+  "path": [
+   "magdeburg",
+   "powerful",
+   1,
+   "aboutDe"
+  ],
+  "old": "Otto von Guericke (1602–1686) war der Sohn des Ratskämmerers und späteren Schultheißen Hans Gericke und wurde 1626 selbst in den Rat seiner Heimatstadt Magdeburg gewählt, wo er als Bauherr und im Verteidigungsfall als Schutzherr wirkte. 1646 wurde er nach diplomatischen Erfolgen, darunter die Teilnahme an den Verhandlungen zum Westfälischen Frieden, zu einem der vier Bürgermeister der Stadt gewählt. Berühmt wurde er durch seine Versuche zum Luftdruck; 1654 führte er auf dem Reichstag in Regensburg vor Kaiser Ferdinand III. Experimente vor, und 1657 ließ er zwei große Halbkugeln aus Kupfer fertigen, die als Magdeburger Halbkugeln bekannt wurden.",
+  "new": "Otto von Guericke (1602–1686) war der Sohn des Ratskämmerers und späteren Schultheißen Hans Gericke und wurde 1626 selbst in den Rat seiner Heimatstadt Magdeburg gewählt, wo er als Bauherr und im Verteidigungsfall als Schutzherr wirkte. 1646 wurde er nach diplomatischen Erfolgen, darunter die Teilnahme an den Verhandlungen zum Westfälischen Frieden, zu einem der vier Bürgermeister der Stadt gewählt. Berühmt wurde er durch seine Versuche zum Luftdruck; 1654 führte er auf dem Reichstag in Regensburg vor Kaiser Ferdinand III. Experimente vor, und ab 1656 ließ er in Magdeburg Versuche mit zwei großen Halbkugeln aus Kupfer durchführen, die als Magdeburger Halbkugeln bekannt wurden.",
+  "reason": "Trials date from 1656; 1657 is not the year of manufacture.",
+  "source": "https://de.wikipedia.org/wiki/Magdeburger_Halbkugeln"
+ },
+ {
+  "file": "family",
+  "path": [
+   "magdeburg",
+   "powerful",
+   1,
+   "aboutEn"
+  ],
+  "old": "Otto von Guericke (1602–1686) was the son of Hans Gericke, chamberlain and later Schultheiß of the Magdeburg council, and in 1626 was himself elected to the council of his home city, where he acted as building master and, in case of attack, as defence master. In 1646, after diplomatic successes including taking part in the negotiations for the Peace of Westphalia, he was elected one of the city’s four mayors. He became famous for his experiments on air pressure; in 1654 he demonstrated them before Emperor Ferdinand III at the Imperial Diet in Regensburg, and in 1657 he had two large copper hemispheres made, known as the Magdeburg hemispheres.",
+  "new": "Otto von Guericke (1602–1686) was the son of Hans Gericke, chamberlain and later Schultheiß of the Magdeburg council, and in 1626 was himself elected to the council of his home city, where he acted as building master and, in case of attack, as defence master. In 1646, after diplomatic successes including taking part in the negotiations for the Peace of Westphalia, he was elected one of the city’s four mayors. He became famous for his experiments on air pressure; in 1654 he demonstrated them before Emperor Ferdinand III at the Imperial Diet in Regensburg, and from 1656 he had experiments carried out in Magdeburg with two large copper hemispheres, known as the Magdeburg hemispheres.",
+  "reason": "Same fact in English.",
+  "source": "https://de.wikipedia.org/wiki/Magdeburger_Halbkugeln"
+ },
+ {
+  "file": "family",
+  "path": [
+   "magdeburg",
+   "powerful",
+   2,
+   "aboutDe"
+  ],
+  "old": "Rudolf Ernst Wolf eröffnete 1862 in Buckau eine Maschinenfabrik, die vor allem Dampfmaschinen und Lokomobilen baute; 1928 fusionierte sie zur Maschinenfabrik Buckau R. Wolf. Buckau war damals eine eigene Stadt und wurde am 1. April 1887 nach Magdeburg eingemeindet. Neben der Armaturenfabrik Polte gehörte das Werk zu den führenden Munitionsfabriken der Stadt.",
+  "new": "Rudolf Ernst Wolf eröffnete 1862 in Buckau eine Maschinenfabrik, die vor allem Dampfmaschinen und Lokomobilen baute; 1928 fusionierte sie zur Maschinenfabrik Buckau R. Wolf. Buckau war damals eine eigene Stadt und wurde am 1. April 1887 nach Magdeburg eingemeindet.",
+  "reason": "Munitions ranking and Polte are not supported.",
+  "source": "https://de.wikipedia.org/wiki/Maschinenfabrik_Buckau_R._Wolf"
+ },
+ {
+  "file": "family",
+  "path": [
+   "magdeburg",
+   "powerful",
+   2,
+   "aboutEn"
+  ],
+  "old": "Rudolf Ernst Wolf opened a machine works in Buckau in 1862, building mainly steam engines and portable engines; in 1928 it merged to form Maschinenfabrik Buckau R. Wolf. Buckau was then a separate town and was incorporated into Magdeburg on 1 April 1887. Alongside the Polte fittings factory, the works was one of the city’s leading munitions plants.",
+  "new": "Rudolf Ernst Wolf opened a machine works in Buckau in 1862, building mainly steam engines and portable engines; in 1928 it merged to form Maschinenfabrik Buckau R. Wolf. Buckau was then a separate town and was incorporated into Magdeburg on 1 April 1887.",
+  "reason": "Same removal in English.",
+  "source": "https://de.wikipedia.org/wiki/Maschinenfabrik_Buckau_R._Wolf"
+ },
+ {
+  "file": "family",
+  "path": [
+   "magdeburg",
+   "powerful",
+   2,
+   "source"
+  ],
+  "old": "https://de.wikipedia.org/wiki/Maschinenfabrik_R._Wolf",
+  "new": "https://de.wikipedia.org/wiki/Maschinenfabrik_Buckau_R._Wolf",
+  "reason": "Cited page does not exist.",
+  "source": "https://de.wikipedia.org/wiki/Maschinenfabrik_Buckau_R._Wolf"
+ },
+ {
+  "file": "family",
+  "path": [
+   "magdeburg",
+   "powerful",
+   2,
+   "sourceLabel"
+  ],
+  "old": "de.wikipedia.org/wiki/Maschinenfabrik_R._Wolf",
+  "new": "https://de.wikipedia.org/wiki/Maschinenfabrik_Buckau_R._Wolf",
+  "reason": "Label follows the new source.",
+  "source": "https://de.wikipedia.org/wiki/Maschinenfabrik_Buckau_R._Wolf"
+ },
+ {
+  "file": "family",
+  "path": [
+   "mainz",
+   "leadDe"
+  ],
+  "old": "In Mainz — wie in ganz Deutschland — dominieren in belegten bundesweiten Listen berufsständische Namen wie Müller oder Schmidt. Eine amtliche Top-10 nur für diese Stadt liegt hier nicht vor; gezeigt wird die nationale Häufigkeit, ergänzt um einflussreiche Familien mit klarem Stadtbezug.",
+  "new": "In Mainz — wie in ganz Deutschland — dominieren in belegten bundesweiten Listen Berufsnamen wie Müller oder Schmidt. Eine amtliche Top-10 nur für diese Stadt liegt hier nicht vor; gezeigt wird die nationale Häufigkeit, ergänzt um einflussreiche Familien mit klarem Stadtbezug.",
+  "reason": "\"berufsständisch\" means relating to professional estates, not \"occupational\"; also German city name where the English one stood.",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "mainz",
+   "popular",
+   "names",
+   1,
+   "noteDe"
+  ],
+  "old": "Schmiede waren in Siedlungen unverzichtbar, daher verbreitete sich der Name flächendeckend. Schreibvarianten wie Schmitt, Schmid und Schmitz sind regional üblich. In den DFD-Daten steht Schmidt knapp hinter Müller.",
+  "new": "Schmiede waren in Siedlungen unverzichtbar, daher verbreitete sich der Name flächendeckend. Schreibvarianten wie Schmitt, Schmid und Schmitz sind regional üblich. In den DFD-Daten steht Schmidt auf Platz 2, mit deutlichem Abstand hinter Müller.",
+  "reason": "190,584 against 256,003 entries is not \"just behind\"",
+  "source": "https://www.t-online.de/leben/familie/familie-und-beruf/id_84968818/das-sind-die-zehn-haeufigsten-nachnamen-in-deutschland.html"
+ },
+ {
+  "file": "family",
+  "path": [
+   "mainz",
+   "popular",
+   "names",
+   1,
+   "noteEn"
+  ],
+  "old": "Smiths were essential in settlements, so the name spread widely. Spellings such as Schmitt, Schmid and Schmitz are regional variants. In the DFD data Schmidt ranks just behind Müller.",
+  "new": "Smiths were essential in settlements, so the name spread widely. Spellings such as Schmitt, Schmid and Schmitz are regional variants. In the DFD data Schmidt ranks second, well behind Müller.",
+  "reason": "Same",
+  "source": "https://www.t-online.de/leben/familie/familie-und-beruf/id_84968818/das-sind-die-zehn-haeufigsten-nachnamen-in-deutschland.html"
+ },
+ {
+  "file": "family",
+  "path": [
+   "mainz",
+   "popular",
+   "names",
+   4,
+   "originDe"
+  ],
+  "old": "Weber ist der Berufsname des Tuchwebenden (mittelhochdeutsch wëber).",
+  "new": "Weber ist der Berufsname des Tuchwebers (mittelhochdeutsch wëber).",
+  "reason": "Wrong word form",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "mainz",
+   "powerful",
+   0,
+   "aboutDe"
+  ],
+  "old": "Als Kurfürsten steuerten sie Politik und Einkünfte der Stadt und des Erzstifts. Dom und Residenz zeigen geistliche Herrschaftsarchitektur. Ohne diese Dynastie kirchlicher Fürsten fehlt Mainz’ mittelalterliche Machtgeschichte.",
+  "new": "Als Kurfürsten steuerten sie Politik und Einkünfte der Stadt und des Erzstifts. Dom und Residenz zeigen geistliche Herrschaftsarchitektur. Ohne diese Reihe geistlicher Fürsten fehlt Mainz’ mittelalterliche Machtgeschichte.",
+  "reason": "Archbishops are not a dynasty.",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "mainz",
+   "powerful",
+   0,
+   "aboutEn"
+  ],
+  "old": "As electors they steered politics and revenues of the city and archbishopric. Cathedral and residence show ecclesiastical ruling architecture. Without this dynasty of prince-bishops Mainz’s medieval power history is missing.",
+  "new": "As electors they steered politics and revenues of the city and archbishopric. Cathedral and residence show ecclesiastical ruling architecture. Without this line of prince-archbishops Mainz’s medieval power history is missing.",
+  "reason": "Match the German.",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "mainz",
+   "powerful",
+   0,
+   "source"
+  ],
+  "old": "https://de.wikipedia.org/wiki/Mainzer_Erzbisch%C3%B6fe",
+  "new": "https://de.wikipedia.org/wiki/Kurmainz",
+  "reason": "Cited page does not exist.",
+  "source": "https://de.wikipedia.org/wiki/Kurmainz"
+ },
+ {
+  "file": "family",
+  "path": [
+   "mainz",
+   "powerful",
+   0,
+   "sourceLabel"
+  ],
+  "old": "https://de.wikipedia.org/wiki/Mainzer_Erzbisch%C3%B6fe",
+  "new": "https://de.wikipedia.org/wiki/Kurmainz",
+  "reason": "Label follows the new source.",
+  "source": "https://de.wikipedia.org/wiki/Kurmainz"
+ },
+ {
+  "file": "family",
+  "path": [
+   "mainz",
+   "powerful",
+   1,
+   "aboutDe"
+  ],
+  "old": "Otto Schott und Partner begründeten in Mainz/Jena-Kreisen Spezialglas von Weltrang; Mainz blieb Produktions- und Verwaltungssitz. Das Familien- und Stiftungskapital prägt die Stadt bis heute. Schott steht für Mainzer Hightech-Industrie.",
+  "new": "Otto Schott gründete 1884 in Jena mit Ernst Abbe, Carl Zeiss und Roderich Zeiss ein Glaslabor, aus dem die Schott AG hervorging. 1919 übertrug er seine Anteile an die Carl-Zeiss-Stiftung. Nach dem Zweiten Weltkrieg wurde Mainz der neue Sitz; 1952 ließ Erich Schott hier die heutige Zentrale errichten.",
+  "reason": "Founded in Jena, foundation-owned since 1919, in Mainz only after the war.",
+  "source": "https://de.wikipedia.org/wiki/Schott_AG"
+ },
+ {
+  "file": "family",
+  "path": [
+   "mainz",
+   "powerful",
+   1,
+   "aboutEn"
+  ],
+  "old": "Otto Schott and partners created world-class speciality glass in Mainz/Jena circles; Mainz remained a production and admin seat. Family and foundation capital still shape the city. Schott stands for Mainz high-tech industry.",
+  "new": "In 1884 Otto Schott founded a glass laboratory in Jena with Ernst Abbe, Carl Zeiss and Roderich Zeiss; it became Schott AG. In 1919 he transferred his shares to the Carl Zeiss Foundation. After the Second World War Mainz became the new seat, where Erich Schott had today’s headquarters built in 1952.",
+  "reason": "Same facts in English.",
+  "source": "https://de.wikipedia.org/wiki/Schott_AG"
+ },
+ {
+  "file": "family",
+  "path": [
+   "mainz",
+   "powerful",
+   1,
+   "originDe"
+  ],
+  "old": "Schott ist die Mainzer Glas- und Industrie-Dynastie.",
+  "new": "Schott ist der Name des Glaschemikers Otto Schott, dessen in Jena gegründetes Glaswerk heute seinen Sitz in Mainz hat.",
+  "reason": "No Mainz family dynasty: the firm began in Jena and belongs to a foundation.",
+  "source": "https://de.wikipedia.org/wiki/Schott_AG"
+ },
+ {
+  "file": "family",
+  "path": [
+   "mainz",
+   "powerful",
+   1,
+   "originEn"
+  ],
+  "old": "Schott is the Mainz glass and industry dynasty.",
+  "new": "Schott is the name of the glass chemist Otto Schott, whose glassworks, founded in Jena, is now based in Mainz.",
+  "reason": "Same fact in English.",
+  "source": "https://de.wikipedia.org/wiki/Schott_AG"
+ },
+ {
+  "file": "family",
+  "path": [
+   "mainz",
+   "powerful",
+   2,
+   "originDe"
+  ],
+  "old": "Werner & Mertz ist ein Mainzer Familienunternehmen für Reinigungs- und Frosch-Marken.",
+  "new": "Werner & Mertz ist ein Mainzer Familienunternehmen für Reinigungsmittel, bekannt durch die Marke Frosch.",
+  "reason": "\"Reinigungs- und Frosch-Marken\" is broken German.",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "mainz",
+   "powerful",
+   2,
+   "originEn"
+  ],
+  "old": "Werner & Mertz is a Mainz family firm behind cleaning and Frosch brands.",
+  "new": "Werner & Mertz is a Mainz family firm making cleaning products, known for the Frosch brand.",
+  "reason": "Match the German.",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "mainz",
+   "powerful",
+   3
+  ],
+  "drop": true,
+  "old": {
+   "name": "Humbert"
+  },
+  "reason": "city article never names the family; no other source found"
+ },
+ {
+  "file": "family",
+  "path": [
+   "mainz",
+   "powerful",
+   4,
+   "aboutDe"
+  ],
+  "old": "Die Kupferbergs gründeten 1850 in Mainz die Sektkellerei Kupferberg und bauten sie zu einer führenden deutschen Sektmarke aus. Das Kupferbergterrasse-Areal macht den Namen in der Stadt sichtbar. Wein- und Sektvermögen band die Familie an Mainz.",
+  "new": "Christian Adalbert Kupferberg gründete 1850 in Mainz die Sektkellerei Kupferberg; die Familie baute sie zu einer führenden deutschen Sektmarke aus. Das Kupferbergterrasse-Areal macht den Namen in der Stadt sichtbar. Wein- und Sektvermögen band die Familie an Mainz.",
+  "reason": "One founder, not \"the Kupferbergs\".",
+  "source": "https://de.wikipedia.org/wiki/Sektkellerei_Kupferberg"
+ },
+ {
+  "file": "family",
+  "path": [
+   "mainz",
+   "powerful",
+   4,
+   "aboutEn"
+  ],
+  "old": "The Kupferbergs founded the Kupferberg sparkling-wine cellar in Mainz in 1850 and built it into a leading German Sekt brand. The Kupferbergterrasse site keeps the name visible in the city. Wine and Sekt wealth tied the family to Mainz.",
+  "new": "Christian Adalbert Kupferberg founded the Kupferberg sparkling-wine cellar in Mainz in 1850; the family built it into a leading German Sekt brand. The Kupferbergterrasse site keeps the name visible in the city. Wine and Sekt wealth tied the family to Mainz.",
+  "reason": "Same fact in English.",
+  "source": "https://de.wikipedia.org/wiki/Sektkellerei_Kupferberg"
+ },
+ {
+  "file": "family",
+  "path": [
+   "mainz",
+   "powerful",
+   4,
+   "source"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Mainz",
+  "new": "https://de.wikipedia.org/wiki/Sektkellerei_Kupferberg",
+  "reason": "The city article does not support the claims.",
+  "source": "https://de.wikipedia.org/wiki/Sektkellerei_Kupferberg"
+ },
+ {
+  "file": "family",
+  "path": [
+   "mainz",
+   "powerful",
+   4,
+   "sourceLabel"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Mainz",
+  "new": "https://de.wikipedia.org/wiki/Sektkellerei_Kupferberg",
+  "reason": "Label follows the new source.",
+  "source": "https://de.wikipedia.org/wiki/Sektkellerei_Kupferberg"
+ },
+ {
+  "file": "family",
+  "path": [
+   "munich",
+   "leadDe"
+  ],
+  "old": "In Munich — wie in ganz Deutschland — dominieren in belegten bundesweiten Listen berufsständische Namen wie Müller oder Schmidt. Eine amtliche Top-10 nur für diese Stadt liegt hier nicht vor; gezeigt wird die nationale Häufigkeit, ergänzt um einflussreiche Familien mit klarem Stadtbezug.",
+  "new": "In München — wie in ganz Deutschland — dominieren in belegten bundesweiten Listen Berufsnamen wie Müller oder Schmidt. Eine amtliche Top-10 nur für diese Stadt liegt hier nicht vor; gezeigt wird die nationale Häufigkeit, ergänzt um einflussreiche Familien mit klarem Stadtbezug.",
+  "reason": "\"berufsständisch\" means relating to professional estates, not \"occupational\"; also German city name where the English one stood.",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "munich",
+   "popular",
+   "names",
+   1,
+   "noteDe"
+  ],
+  "old": "Schmiede waren in Siedlungen unverzichtbar, daher verbreitete sich der Name flächendeckend. Schreibvarianten wie Schmitt, Schmid und Schmitz sind regional üblich. In den DFD-Daten steht Schmidt knapp hinter Müller.",
+  "new": "Schmiede waren in Siedlungen unverzichtbar, daher verbreitete sich der Name flächendeckend. Schreibvarianten wie Schmitt, Schmid und Schmitz sind regional üblich. In den DFD-Daten steht Schmidt auf Platz 2, mit deutlichem Abstand hinter Müller.",
+  "reason": "190,584 against 256,003 entries is not \"just behind\"",
+  "source": "https://www.t-online.de/leben/familie/familie-und-beruf/id_84968818/das-sind-die-zehn-haeufigsten-nachnamen-in-deutschland.html"
+ },
+ {
+  "file": "family",
+  "path": [
+   "munich",
+   "popular",
+   "names",
+   1,
+   "noteEn"
+  ],
+  "old": "Smiths were essential in settlements, so the name spread widely. Spellings such as Schmitt, Schmid and Schmitz are regional variants. In the DFD data Schmidt ranks just behind Müller.",
+  "new": "Smiths were essential in settlements, so the name spread widely. Spellings such as Schmitt, Schmid and Schmitz are regional variants. In the DFD data Schmidt ranks second, well behind Müller.",
+  "reason": "Same",
+  "source": "https://www.t-online.de/leben/familie/familie-und-beruf/id_84968818/das-sind-die-zehn-haeufigsten-nachnamen-in-deutschland.html"
+ },
+ {
+  "file": "family",
+  "path": [
+   "munich",
+   "popular",
+   "names",
+   4,
+   "originDe"
+  ],
+  "old": "Weber ist der Berufsname des Tuchwebenden (mittelhochdeutsch wëber).",
+  "new": "Weber ist der Berufsname des Tuchwebers (mittelhochdeutsch wëber).",
+  "reason": "Wrong word form",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "munich",
+   "powerful",
+   0,
+   "aboutDe"
+  ],
+  "old": "Die Wittelsbacher machten München zur Residenz und barocken Hauptstadt. Schlösser wie die Residenz und Nymphenburg erzählen ihre Herrschaft. Bis heute ist der Dynastiename mit Bayerns Hauptstadt identisch.",
+  "new": "Die Wittelsbacher machten München zur Residenz und barocken Hauptstadt. Schlösser wie die Residenz und Nymphenburg erzählen ihre Herrschaft. Bis heute ist der Dynastiename eng mit Bayerns Hauptstadt verbunden.",
+  "reason": "A dynasty name cannot be \"identical\" with a city.",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "munich",
+   "powerful",
+   0,
+   "aboutEn"
+  ],
+  "old": "The Wittelsbachs made Munich a residence and baroque capital. Palaces such as the Residenz and Nymphenburg tell their rule. The dynastic name is still identical with Bavaria’s capital.",
+  "new": "The Wittelsbachs made Munich a residence and baroque capital. Palaces such as the Residenz and Nymphenburg tell their rule. The dynastic name is still closely tied to Bavaria’s capital.",
+  "reason": "Match the German.",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "munich",
+   "powerful",
+   1,
+   "aboutDe"
+  ],
+  "old": "Obwohl die Gründung in Berlin lag, verlagerte Siemens den Konzernsitz nach München und prägte die Stadt als Hightech-Standort. Die Familie steht für Elektrotechnikvermögen von europäischem Rang. Stiftungen und Standorte verbinden den Namen fest mit München.",
+  "new": "Obwohl die Gründung in Berlin lag, verlagerte Siemens den Konzernsitz nach München und prägte die Stadt als Hightech-Standort. Die Familie steht für Elektrotechnikvermögen von europäischem Rang. Standorte verbinden den Namen fest mit München.",
+  "reason": "foundations in Munich not looked up or confirmed",
+  "source": "https://de.wikipedia.org/wiki/Siemens"
+ },
+ {
+  "file": "family",
+  "path": [
+   "munich",
+   "powerful",
+   1,
+   "aboutEn"
+  ],
+  "old": "Though founded in Berlin, Siemens moved its group seat to Munich and shaped the city as a high-tech hub. The family stands for electrical-engineering wealth of European rank. Foundations and sites bind the name firmly to Munich.",
+  "new": "Though founded in Berlin, Siemens moved its group seat to Munich and shaped the city as a high-tech hub. The family stands for electrical-engineering wealth of European rank. Sites bind the name firmly to Munich.",
+  "reason": "foundations in Munich not looked up or confirmed",
+  "source": "https://de.wikipedia.org/wiki/Siemens"
+ },
+ {
+  "file": "family",
+  "path": [
+   "munich",
+   "powerful",
+   1,
+   "source"
+  ],
+  "old": "https://de.wikipedia.org/wiki/Siemens_(Familie)",
+  "new": "https://de.wikipedia.org/wiki/Siemens",
+  "reason": "Cited family page does not exist; the company article states the move to Munich.",
+  "source": "https://de.wikipedia.org/wiki/Siemens"
+ },
+ {
+  "file": "family",
+  "path": [
+   "munich",
+   "powerful",
+   1,
+   "sourceLabel"
+  ],
+  "old": "https://de.wikipedia.org/wiki/Siemens_(Familie)",
+  "new": "https://de.wikipedia.org/wiki/Siemens",
+  "reason": "Label follows the new source.",
+  "source": "https://de.wikipedia.org/wiki/Siemens"
+ },
+ {
+  "file": "family",
+  "path": [
+   "munich",
+   "powerful",
+   2,
+   "aboutDe"
+  ],
+  "old": "Herbert Quandt rettete BMW 1959 vor der Übernahme durch Daimler und baute den Münchner Autokonzern aus; die Familie hält bis heute einen großen BMW-Aktienanteil. Früheres Industrievermögen der Quandts (u. a. Günther Quandt) und später Altana verstärkten den Reichtum. München als BMW-Sitz ist der wirtschaftliche Bezug.",
+  "new": "Nachdem Kleinaktionäre und Händler 1959 eine Übernahme durch Daimler-Benz verhindert hatten, sanierte Herbert Quandt BMW ab 1960 und baute den Münchner Autokonzern aus; die Familie hält bis heute einen großen BMW-Aktienanteil. Früheres Industrievermögen der Quandts (u. a. Günther Quandt) und später Altana verstärkten den Reichtum. München als BMW-Sitz ist der wirtschaftliche Bezug.",
+  "reason": "The 1959 takeover was blocked by small shareholders and dealers; Quandt’s restructuring followed.",
+  "source": "https://de.wikipedia.org/wiki/Herbert_Quandt"
+ },
+ {
+  "file": "family",
+  "path": [
+   "munich",
+   "powerful",
+   2,
+   "aboutEn"
+  ],
+  "old": "Herbert Quandt rescued BMW from a Daimler takeover in 1959 and built up the Munich carmaker; the family still holds a large BMW stake. Earlier Quandt industrial wealth (including Günther Quandt) and later Altana added to the fortune. Munich as BMW’s seat is the economic reference.",
+  "new": "After small shareholders and dealers had blocked a Daimler-Benz takeover in 1959, Herbert Quandt restructured BMW from 1960 and built up the Munich carmaker; the family still holds a large BMW stake. Earlier Quandt industrial wealth (including Günther Quandt) and later Altana added to the fortune. Munich as BMW’s seat is the economic reference.",
+  "reason": "Same fact in English.",
+  "source": "https://de.wikipedia.org/wiki/Herbert_Quandt"
+ },
+ {
+  "file": "family",
+  "path": [
+   "nuremberg",
+   "leadDe"
+  ],
+  "old": "In Nuremberg — wie in ganz Deutschland — dominieren in belegten bundesweiten Listen berufsständische Namen wie Müller oder Schmidt. Eine amtliche Top-10 nur für diese Stadt liegt hier nicht vor; gezeigt wird die nationale Häufigkeit, ergänzt um einflussreiche Familien mit klarem Stadtbezug.",
+  "new": "In Nürnberg — wie in ganz Deutschland — dominieren in belegten bundesweiten Listen Berufsnamen wie Müller oder Schmidt. Eine amtliche Top-10 nur für diese Stadt liegt hier nicht vor; gezeigt wird die nationale Häufigkeit, ergänzt um einflussreiche Familien mit klarem Stadtbezug.",
+  "reason": "\"berufsständisch\" means relating to professional estates, not \"occupational\"; also German city name where the English one stood.",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "nuremberg",
+   "popular",
+   "names",
+   1,
+   "noteDe"
+  ],
+  "old": "Schmiede waren in Siedlungen unverzichtbar, daher verbreitete sich der Name flächendeckend. Schreibvarianten wie Schmitt, Schmid und Schmitz sind regional üblich. In den DFD-Daten steht Schmidt knapp hinter Müller.",
+  "new": "Schmiede waren in Siedlungen unverzichtbar, daher verbreitete sich der Name flächendeckend. Schreibvarianten wie Schmitt, Schmid und Schmitz sind regional üblich. In den DFD-Daten steht Schmidt auf Platz 2, mit deutlichem Abstand hinter Müller.",
+  "reason": "190,584 against 256,003 entries is not \"just behind\"",
+  "source": "https://www.t-online.de/leben/familie/familie-und-beruf/id_84968818/das-sind-die-zehn-haeufigsten-nachnamen-in-deutschland.html"
+ },
+ {
+  "file": "family",
+  "path": [
+   "nuremberg",
+   "popular",
+   "names",
+   1,
+   "noteEn"
+  ],
+  "old": "Smiths were essential in settlements, so the name spread widely. Spellings such as Schmitt, Schmid and Schmitz are regional variants. In the DFD data Schmidt ranks just behind Müller.",
+  "new": "Smiths were essential in settlements, so the name spread widely. Spellings such as Schmitt, Schmid and Schmitz are regional variants. In the DFD data Schmidt ranks second, well behind Müller.",
+  "reason": "Same",
+  "source": "https://www.t-online.de/leben/familie/familie-und-beruf/id_84968818/das-sind-die-zehn-haeufigsten-nachnamen-in-deutschland.html"
+ },
+ {
+  "file": "family",
+  "path": [
+   "nuremberg",
+   "popular",
+   "names",
+   4,
+   "originDe"
+  ],
+  "old": "Weber ist der Berufsname des Tuchwebenden (mittelhochdeutsch wëber).",
+  "new": "Weber ist der Berufsname des Tuchwebers (mittelhochdeutsch wëber).",
+  "reason": "Wrong word form",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "nuremberg",
+   "powerful",
+   3,
+   "source"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Staedtler",
+  "new": "https://de.wikipedia.org/wiki/Staedtler",
+  "reason": "The German article supports 8 October, 1919 and the pencil claim; the English one does not.",
+  "source": "https://de.wikipedia.org/wiki/Staedtler"
+ },
+ {
+  "file": "family",
+  "path": [
+   "nuremberg",
+   "powerful",
+   3,
+   "sourceLabel"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Staedtler",
+  "new": "https://de.wikipedia.org/wiki/Staedtler",
+  "reason": "Label follows the new source.",
+  "source": "https://de.wikipedia.org/wiki/Staedtler"
+ },
+ {
+  "file": "family",
+  "path": [
+   "potsdam",
+   "leadDe"
+  ],
+  "old": "In Potsdam — wie in ganz Deutschland — dominieren in belegten bundesweiten Listen berufsständische Namen wie Müller oder Schmidt. Eine amtliche Top-10 nur für diese Stadt liegt hier nicht vor; gezeigt wird die nationale Häufigkeit, ergänzt um einflussreiche Familien mit klarem Stadtbezug.",
+  "new": "In Potsdam — wie in ganz Deutschland — dominieren in belegten bundesweiten Listen Berufsnamen wie Müller oder Schmidt. Eine amtliche Top-10 nur für diese Stadt liegt hier nicht vor; gezeigt wird die nationale Häufigkeit, ergänzt um einflussreiche Familien mit klarem Stadtbezug.",
+  "reason": "\"berufsständisch\" means relating to professional estates, not \"occupational\"; also German city name where the English one stood.",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "potsdam",
+   "popular",
+   "names",
+   1,
+   "noteDe"
+  ],
+  "old": "Schmiede waren in Siedlungen unverzichtbar, daher verbreitete sich der Name flächendeckend. Schreibvarianten wie Schmitt, Schmid und Schmitz sind regional üblich. In den DFD-Daten steht Schmidt knapp hinter Müller.",
+  "new": "Schmiede waren in Siedlungen unverzichtbar, daher verbreitete sich der Name flächendeckend. Schreibvarianten wie Schmitt, Schmid und Schmitz sind regional üblich. In den DFD-Daten steht Schmidt auf Platz 2, mit deutlichem Abstand hinter Müller.",
+  "reason": "190,584 against 256,003 entries is not \"just behind\"",
+  "source": "https://www.t-online.de/leben/familie/familie-und-beruf/id_84968818/das-sind-die-zehn-haeufigsten-nachnamen-in-deutschland.html"
+ },
+ {
+  "file": "family",
+  "path": [
+   "potsdam",
+   "popular",
+   "names",
+   1,
+   "noteEn"
+  ],
+  "old": "Smiths were essential in settlements, so the name spread widely. Spellings such as Schmitt, Schmid and Schmitz are regional variants. In the DFD data Schmidt ranks just behind Müller.",
+  "new": "Smiths were essential in settlements, so the name spread widely. Spellings such as Schmitt, Schmid and Schmitz are regional variants. In the DFD data Schmidt ranks second, well behind Müller.",
+  "reason": "Same",
+  "source": "https://www.t-online.de/leben/familie/familie-und-beruf/id_84968818/das-sind-die-zehn-haeufigsten-nachnamen-in-deutschland.html"
+ },
+ {
+  "file": "family",
+  "path": [
+   "potsdam",
+   "popular",
+   "names",
+   4,
+   "originDe"
+  ],
+  "old": "Weber ist der Berufsname des Tuchwebenden (mittelhochdeutsch wëber).",
+  "new": "Weber ist der Berufsname des Tuchwebers (mittelhochdeutsch wëber).",
+  "reason": "Wrong word form",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "potsdam",
+   "powerful",
+   3,
+   "aboutEn"
+  ],
+  "old": "Georg Christian Unger (25 May 1743 – 20 February 1799), born in Bayreuth, studied there under Carl von Gontard and later worked in Potsdam and Berlin as a conductor under Johann Gottfried Büring and as Gontard’s closest collaborator. From his own designs came town houses and public and military buildings in Potsdam; in all he supplied designs for about 260 buildings. In Potsdam he created, among other works, the Hiller-Brandt houses (1769), the field side of the Brandenburg Gate (1770), the Belvedere on the Klausberg (1770–1772), the rebuilding of the Neue Kammern (1771–1775) and the Alte Post (1783–1784). In 1787 he became Oberhofbaurat and in 1788 director of the Immediatbaukommission; he died in Berlin in 1799.",
+  "new": "Georg Christian Unger (25 May 1743 – 20 February 1799), born in Bayreuth, studied there under Carl von Gontard and later worked in Potsdam and Berlin as a Kondukteur (construction supervisor) under Johann Gottfried Büring and as Gontard’s closest collaborator. From his own designs came town houses and public and military buildings in Potsdam; in all he supplied designs for about 260 buildings. In Potsdam he created, among other works, the Hiller-Brandt houses (1769), the field side of the Brandenburg Gate (1770), the Belvedere on the Klausberg (1770–1772), the rebuilding of the Neue Kammern (1771–1775) and the Alte Post (1783–1784). In 1787 he became Oberhofbaurat and in 1788 director of the Immediatbaukommission; he died in Berlin in 1799.",
+  "reason": "\"Conductor\" mistranslates Kondukteur.",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "potsdam",
+   "powerful",
+   4,
+   "aboutDe"
+  ],
+  "old": "Karl Friedrich Schinkel (13. März 1781–9. Oktober 1841), geboren in Neuruppin, war Architekt, Stadtplaner und Maler in Preußen; als Leiter der Oberbaudeputation prüfte seine Bauverwaltung fast alle staatlichen Bauvorhaben, und er war Oberlandesbaudirektor und Architekt des Königs. 1826 begann er die Entwürfe für das Schloss Charlottenhof und die Potsdamer Kirche St. Nikolai; Charlottenhof wurde 1829 einschließlich der erhaltenen Innenarchitektur fertiggestellt, der Grundstein der Nikolaikirche am Alten Markt wurde im September 1830 gelegt. Die Nikolaikirche zählt zu seinen Hauptwerken. Für königliche Schlösser entwarf er auch Innenausstattung und Möbel; im Schloss Charlottenhof sind diese Arbeiten gut erhalten.",
+  "new": "Karl Friedrich Schinkel (13. März 1781–9. Oktober 1841), geboren in Neuruppin, war Architekt, Stadtplaner und Maler in Preußen; als Leiter der Oberbaudeputation unterstand ihm eine Bauverwaltung, die fast alle staatlichen Bauvorhaben prüfte, und er war Oberlandesbaudirektor und Architekt des Königs. 1826 begann er die Entwürfe für das Schloss Charlottenhof und die Potsdamer Kirche St. Nikolai; Charlottenhof wurde 1829 einschließlich der erhaltenen Innenarchitektur fertiggestellt, der Grundstein der Nikolaikirche am Alten Markt wurde im September 1830 gelegt. Die Nikolaikirche zählt zu seinen Hauptwerken. Für königliche Schlösser entwarf er auch Innenausstattung und Möbel; im Schloss Charlottenhof sind diese Arbeiten gut erhalten.",
+  "reason": "Dangling construction.",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "saarbruecken",
+   "leadDe"
+  ],
+  "old": "In Saarbruecken — wie in ganz Deutschland — dominieren in belegten bundesweiten Listen berufsständische Namen wie Müller oder Schmidt. Eine amtliche Top-10 nur für diese Stadt liegt hier nicht vor; gezeigt wird die nationale Häufigkeit, ergänzt um einflussreiche Familien mit klarem Stadtbezug.",
+  "new": "In Saarbrücken — wie in ganz Deutschland — dominieren in belegten bundesweiten Listen Berufsnamen wie Müller oder Schmidt. Eine amtliche Top-10 nur für diese Stadt liegt hier nicht vor; gezeigt wird die nationale Häufigkeit, ergänzt um einflussreiche Familien mit klarem Stadtbezug.",
+  "reason": "\"berufsständisch\" means relating to professional estates, not \"occupational\"; also German city name where the English one stood.",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "saarbruecken",
+   "leadEn"
+  ],
+  "old": "In Saarbruecken — as across Germany — sourced nationwide lists are dominated by occupational names such as Müller or Schmidt. An official top-10 for this city alone is not available here; we show national frequencies plus influential families with a clear city link.",
+  "new": "In Saarbrücken — as across Germany — sourced nationwide lists are dominated by occupational names such as Müller or Schmidt. An official top-10 for this city alone is not available here; we show national frequencies plus influential families with a clear city link.",
+  "reason": "City spelled with umlaut as elsewhere.",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "saarbruecken",
+   "popular",
+   "names",
+   1,
+   "noteDe"
+  ],
+  "old": "Schmiede waren in Siedlungen unverzichtbar, daher verbreitete sich der Name flächendeckend. Schreibvarianten wie Schmitt, Schmid und Schmitz sind regional üblich. In den DFD-Daten steht Schmidt knapp hinter Müller.",
+  "new": "Schmiede waren in Siedlungen unverzichtbar, daher verbreitete sich der Name flächendeckend. Schreibvarianten wie Schmitt, Schmid und Schmitz sind regional üblich. In den DFD-Daten steht Schmidt auf Platz 2, mit deutlichem Abstand hinter Müller.",
+  "reason": "190,584 against 256,003 entries is not \"just behind\"",
+  "source": "https://www.t-online.de/leben/familie/familie-und-beruf/id_84968818/das-sind-die-zehn-haeufigsten-nachnamen-in-deutschland.html"
+ },
+ {
+  "file": "family",
+  "path": [
+   "saarbruecken",
+   "popular",
+   "names",
+   1,
+   "noteEn"
+  ],
+  "old": "Smiths were essential in settlements, so the name spread widely. Spellings such as Schmitt, Schmid and Schmitz are regional variants. In the DFD data Schmidt ranks just behind Müller.",
+  "new": "Smiths were essential in settlements, so the name spread widely. Spellings such as Schmitt, Schmid and Schmitz are regional variants. In the DFD data Schmidt ranks second, well behind Müller.",
+  "reason": "Same",
+  "source": "https://www.t-online.de/leben/familie/familie-und-beruf/id_84968818/das-sind-die-zehn-haeufigsten-nachnamen-in-deutschland.html"
+ },
+ {
+  "file": "family",
+  "path": [
+   "saarbruecken",
+   "popular",
+   "names",
+   4,
+   "originDe"
+  ],
+  "old": "Weber ist der Berufsname des Tuchwebenden (mittelhochdeutsch wëber).",
+  "new": "Weber ist der Berufsname des Tuchwebers (mittelhochdeutsch wëber).",
+  "reason": "Wrong word form",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "saarbruecken",
+   "powerful",
+   0,
+   "aboutDe"
+  ],
+  "old": "Schloss und barocke Stadtagenda gehen auf die Fürsten von Nassau-Saarbrücken zurück. Sie formten die Residenz am Saarufer. Die Dynastie ist das historische Macht-Symbol der Stadt.",
+  "new": "Schloss und Stadtgestaltung gehen auf die Fürsten von Nassau-Saarbrücken zurück. Sie formten die Residenz am Saarufer. Die Dynastie ist das historische Macht-Symbol der Stadt.",
+  "reason": "baroque townscape not confirmed",
+  "source": "https://de.wikipedia.org/wiki/Nassau-Saarbr%C3%BCcken"
+ },
+ {
+  "file": "family",
+  "path": [
+   "saarbruecken",
+   "powerful",
+   0,
+   "aboutEn"
+  ],
+  "old": "The palace and baroque urban agenda go back to the princes of Nassau-Saarbrücken. They shaped the residence on the Saar. The dynasty is the city’s historic power symbol.",
+  "new": "The palace and townscape go back to the princes of Nassau-Saarbrücken. They shaped the residence on the Saar. The dynasty is the city’s historic power symbol.",
+  "reason": "baroque townscape not confirmed",
+  "source": "https://de.wikipedia.org/wiki/Nassau-Saarbr%C3%BCcken"
+ },
+ {
+  "file": "family",
+  "path": [
+   "saarbruecken",
+   "powerful",
+   1,
+   "aboutDe"
+  ],
+  "old": "Die Stumms bauten Hütten- und Kohlevermögen im Saarrevier auf und wirkten politisch. Saarbrücken als Regionalzentrum lag in ihrem Einflussraum. Die Familie steht für Montanmacht an der Saar.",
+  "new": "Die Stumms bauten ein Hüttenvermögen im Saarrevier auf und wirkten politisch. Saarbrücken als Regionalzentrum lag in ihrem Einflussraum. Die Familie steht für Montanmacht an der Saar.",
+  "reason": "coal holdings not confirmed",
+  "source": "https://de.wikipedia.org/wiki/Carl_Friedrich_Stumm"
+ },
+ {
+  "file": "family",
+  "path": [
+   "saarbruecken",
+   "powerful",
+   1,
+   "aboutEn"
+  ],
+  "old": "The Stumms built iron and coal wealth in the Saar district and acted politically. Saarbrücken as regional centre lay in their sphere. The family stands for heavy-industry power on the Saar.",
+  "new": "The Stumms built iron wealth in the Saar district and acted politically. Saarbrücken as regional centre lay in their sphere. The family stands for heavy-industry power on the Saar.",
+  "reason": "coal holdings not confirmed",
+  "source": "https://de.wikipedia.org/wiki/Carl_Friedrich_Stumm"
+ },
+ {
+  "file": "family",
+  "path": [
+   "saarbruecken",
+   "powerful",
+   1,
+   "source"
+  ],
+  "old": "https://de.wikipedia.org/wiki/Stumm_(Unternehmerfamilie)",
+  "new": "https://de.wikipedia.org/wiki/Carl_Friedrich_Stumm",
+  "reason": "Cited page does not exist.",
+  "source": "https://de.wikipedia.org/wiki/Carl_Friedrich_Stumm"
+ },
+ {
+  "file": "family",
+  "path": [
+   "saarbruecken",
+   "powerful",
+   1,
+   "sourceLabel"
+  ],
+  "old": "https://de.wikipedia.org/wiki/Stumm_(Unternehmerfamilie)",
+  "new": "https://de.wikipedia.org/wiki/Carl_Friedrich_Stumm",
+  "reason": "Label follows the new source.",
+  "source": "https://de.wikipedia.org/wiki/Carl_Friedrich_Stumm"
+ },
+ {
+  "file": "family",
+  "path": [
+   "saarbruecken",
+   "powerful",
+   2,
+   "source"
+  ],
+  "old": "https://de.wikipedia.org/wiki/R%C3%B6chling_(Unternehmerfamilie)",
+  "new": "https://de.wikipedia.org/wiki/V%C3%B6lklinger_H%C3%BCtte",
+  "reason": "Cited page does not exist.",
+  "source": "https://de.wikipedia.org/wiki/V%C3%B6lklinger_H%C3%BCtte"
+ },
+ {
+  "file": "family",
+  "path": [
+   "saarbruecken",
+   "powerful",
+   2,
+   "sourceLabel"
+  ],
+  "old": "https://de.wikipedia.org/wiki/R%C3%B6chling_(Unternehmerfamilie)",
+  "new": "https://de.wikipedia.org/wiki/V%C3%B6lklinger_H%C3%BCtte",
+  "reason": "Label follows the new source.",
+  "source": "https://de.wikipedia.org/wiki/V%C3%B6lklinger_H%C3%BCtte"
+ },
+ {
+  "file": "family",
+  "path": [
+   "saarbruecken",
+   "powerful",
+   3,
+   "aboutDe"
+  ],
+  "old": "Glashüttenkapital der Vopelius’ gehörte zur frühen Industrialisierung an der Saar. Unternehmenssitze und Netzwerke berührten Saarbrücken als Verwaltungszentrum. Die Familie steht neben das Montanbild um Glasindustrie.",
+  "new": "Die Familie Vopelius betrieb Glashütten in Sulzbach bei Saarbrücken. Richard Vopelius (1843–1911) war ab 1876 Mitinhaber der Eduard Vopelius’schen Glashütten und ein führender Vertreter der deutschen Glasindustrie.",
+  "reason": "Broken German and an unsupported Saarbrücken claim replaced.",
+  "source": "https://de.wikipedia.org/wiki/Richard_Vopelius"
+ },
+ {
+  "file": "family",
+  "path": [
+   "saarbruecken",
+   "powerful",
+   3,
+   "aboutEn"
+  ],
+  "old": "Vopelius glassworks capital belonged to early Saar industrialisation. Firm seats and networks touched Saarbrücken as an admin centre. The family adds glass industry to the heavy-industry picture.",
+  "new": "The Vopelius family ran glassworks in Sulzbach near Saarbrücken. From 1876 Richard Vopelius (1843–1911) was co-owner of the Eduard Vopelius glassworks and a leading representative of the German glass industry.",
+  "reason": "Same facts in English.",
+  "source": "https://de.wikipedia.org/wiki/Richard_Vopelius"
+ },
+ {
+  "file": "family",
+  "path": [
+   "saarbruecken",
+   "powerful",
+   3,
+   "source"
+  ],
+  "old": "https://de.wikipedia.org/wiki/Vopelius",
+  "new": "https://de.wikipedia.org/wiki/Richard_Vopelius",
+  "reason": "Cited page is a name list.",
+  "source": "https://de.wikipedia.org/wiki/Richard_Vopelius"
+ },
+ {
+  "file": "family",
+  "path": [
+   "saarbruecken",
+   "powerful",
+   3,
+   "sourceLabel"
+  ],
+  "old": "https://de.wikipedia.org/wiki/Vopelius",
+  "new": "https://de.wikipedia.org/wiki/Richard_Vopelius",
+  "reason": "Label follows the new source.",
+  "source": "https://de.wikipedia.org/wiki/Richard_Vopelius"
+ },
+ {
+  "file": "family",
+  "path": [
+   "saarbruecken",
+   "powerful",
+   4,
+   "aboutDe"
+  ],
+  "old": "Die Haldys gehörten zu den führenden Saarbrücker Unternehmer- und Honoratiorenfamilien der Bergbau- und Handelsstadt. Bergbau- und Handelsvermögen prägte die Region an der Saar. Saarbrücken als Residenz- und Industriezentrum war ihr städtischer Bezug.",
+  "new": "Friedrich Jakob Haldy (1788–1844) stammte aus einer alten Saarbrücker Kaufmannsfamilie. Er war Kohlen- und Holzgroßhändler sowie Bankier und wurde 1841 kommissarischer Bürgermeister von Saarbrücken.",
+  "reason": "Replaces unsupported text.",
+  "source": "https://de.wikipedia.org/wiki/Friedrich_Jakob_Haldy"
+ },
+ {
+  "file": "family",
+  "path": [
+   "saarbruecken",
+   "powerful",
+   4,
+   "aboutEn"
+  ],
+  "old": "The Haldys ranked among Saarbrücken’s leading entrepreneurial and notable families in the mining and trading city. Mining and trade wealth shaped the Saar region. Saarbrücken as residence and industrial centre was their urban reference.",
+  "new": "Friedrich Jakob Haldy (1788–1844) came from an old Saarbrücken merchant family. He was a coal and timber wholesaler and banker, and in 1841 became acting mayor of Saarbrücken.",
+  "reason": "Same facts in English.",
+  "source": "https://de.wikipedia.org/wiki/Friedrich_Jakob_Haldy"
+ },
+ {
+  "file": "family",
+  "path": [
+   "saarbruecken",
+   "powerful",
+   4,
+   "originDe"
+  ],
+  "old": "Haldy war eine Saarbrücker Kaufmanns- und Bergwerksfamilie.",
+  "new": "Haldy war eine alte Saarbrücker Kaufmannsfamilie.",
+  "reason": "No source for a mining family.",
+  "source": "https://de.wikipedia.org/wiki/Friedrich_Jakob_Haldy"
+ },
+ {
+  "file": "family",
+  "path": [
+   "saarbruecken",
+   "powerful",
+   4,
+   "originEn"
+  ],
+  "old": "Haldy was a Saarbrücken merchant and mining family.",
+  "new": "Haldy was an old Saarbrücken merchant family.",
+  "reason": "Same fact in English.",
+  "source": "https://de.wikipedia.org/wiki/Friedrich_Jakob_Haldy"
+ },
+ {
+  "file": "family",
+  "path": [
+   "saarbruecken",
+   "powerful",
+   4,
+   "source"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Saarbr%C3%BCcken",
+  "new": "https://de.wikipedia.org/wiki/Friedrich_Jakob_Haldy",
+  "reason": "The city article does not mention the family.",
+  "source": "https://de.wikipedia.org/wiki/Friedrich_Jakob_Haldy"
+ },
+ {
+  "file": "family",
+  "path": [
+   "saarbruecken",
+   "powerful",
+   4,
+   "sourceLabel"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Saarbr%C3%BCcken",
+  "new": "https://de.wikipedia.org/wiki/Friedrich_Jakob_Haldy",
+  "reason": "Label follows the new source.",
+  "source": "https://de.wikipedia.org/wiki/Friedrich_Jakob_Haldy"
+ },
+ {
+  "file": "family",
+  "path": [
+   "schwerin",
+   "leadDe"
+  ],
+  "old": "In Schwerin — wie in ganz Deutschland — dominieren in belegten bundesweiten Listen berufsständische Namen wie Müller oder Schmidt. Eine amtliche Top-10 nur für diese Stadt liegt hier nicht vor; gezeigt wird die nationale Häufigkeit, ergänzt um einflussreiche Familien mit klarem Stadtbezug.",
+  "new": "In Schwerin — wie in ganz Deutschland — dominieren in belegten bundesweiten Listen Berufsnamen wie Müller oder Schmidt. Eine amtliche Top-10 nur für diese Stadt liegt hier nicht vor; gezeigt wird die nationale Häufigkeit, ergänzt um einflussreiche Familien mit klarem Stadtbezug.",
+  "reason": "\"berufsständisch\" means relating to professional estates, not \"occupational\"; also German city name where the English one stood.",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "schwerin",
+   "popular",
+   "names",
+   1,
+   "noteDe"
+  ],
+  "old": "Schmiede waren in Siedlungen unverzichtbar, daher verbreitete sich der Name flächendeckend. Schreibvarianten wie Schmitt, Schmid und Schmitz sind regional üblich. In den DFD-Daten steht Schmidt knapp hinter Müller.",
+  "new": "Schmiede waren in Siedlungen unverzichtbar, daher verbreitete sich der Name flächendeckend. Schreibvarianten wie Schmitt, Schmid und Schmitz sind regional üblich. In den DFD-Daten steht Schmidt auf Platz 2, mit deutlichem Abstand hinter Müller.",
+  "reason": "190,584 against 256,003 entries is not \"just behind\"",
+  "source": "https://www.t-online.de/leben/familie/familie-und-beruf/id_84968818/das-sind-die-zehn-haeufigsten-nachnamen-in-deutschland.html"
+ },
+ {
+  "file": "family",
+  "path": [
+   "schwerin",
+   "popular",
+   "names",
+   1,
+   "noteEn"
+  ],
+  "old": "Smiths were essential in settlements, so the name spread widely. Spellings such as Schmitt, Schmid and Schmitz are regional variants. In the DFD data Schmidt ranks just behind Müller.",
+  "new": "Smiths were essential in settlements, so the name spread widely. Spellings such as Schmitt, Schmid and Schmitz are regional variants. In the DFD data Schmidt ranks second, well behind Müller.",
+  "reason": "Same",
+  "source": "https://www.t-online.de/leben/familie/familie-und-beruf/id_84968818/das-sind-die-zehn-haeufigsten-nachnamen-in-deutschland.html"
+ },
+ {
+  "file": "family",
+  "path": [
+   "schwerin",
+   "popular",
+   "names",
+   4,
+   "originDe"
+  ],
+  "old": "Weber ist der Berufsname des Tuchwebenden (mittelhochdeutsch wëber).",
+  "new": "Weber ist der Berufsname des Tuchwebers (mittelhochdeutsch wëber).",
+  "reason": "Wrong word form",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "schwerin",
+   "powerful",
+   2,
+   "aboutDe"
+  ],
+  "old": "Die Familie stellte Minister und Gutsherren im norddeutschen Raum. Politische Ämter verbanden sie mit Schweriner Hofpolitik. Ihr Name steht für adlige Funktionseliten der Region.",
+  "new": "Die Familie stellte Minister in Hannover und Dänemark und war in Mecklenburg begütert. Andreas Gottlieb von Bernstorff erwarb 1679 das Gut Wedendorf; Graf Arthur von Bernstorff (1808–1897) wurde mecklenburgischer Landrat.",
+  "reason": "Unsupported Schwerin court-politics claim replaced.",
+  "source": "https://de.wikipedia.org/wiki/Bernstorff_(Adelsgeschlecht)"
+ },
+ {
+  "file": "family",
+  "path": [
+   "schwerin",
+   "powerful",
+   2,
+   "aboutEn"
+  ],
+  "old": "The family supplied ministers and landlords in northern Germany. Political offices linked them to Schwerin court politics. Their name stands for the region’s noble functional elites.",
+  "new": "The family supplied ministers in Hanover and Denmark and held estates in Mecklenburg. Andreas Gottlieb von Bernstorff acquired the Wedendorf estate in 1679; Count Arthur von Bernstorff (1808–1897) became a Mecklenburg Landrat.",
+  "reason": "Same facts in English.",
+  "source": "https://de.wikipedia.org/wiki/Bernstorff_(Adelsgeschlecht)"
+ },
+ {
+  "file": "family",
+  "path": [
+   "schwerin",
+   "powerful",
+   2,
+   "originDe"
+  ],
+  "old": "Von Bernstorff ist ein holsteinisch-mecklenburgisches Adels- und Diplomatenhaus mit Residenznähe.",
+  "new": "Von Bernstorff ist ein Adels- und Diplomatenhaus mit Gütern in Mecklenburg.",
+  "reason": "No support for closeness to the Schwerin residence.",
+  "source": "https://de.wikipedia.org/wiki/Bernstorff_(Adelsgeschlecht)"
+ },
+ {
+  "file": "family",
+  "path": [
+   "schwerin",
+   "powerful",
+   2,
+   "originEn"
+  ],
+  "old": "Von Bernstorff is a Holstein–Mecklenburg noble and diplomatic house near the residence.",
+  "new": "Von Bernstorff is a noble and diplomatic house with estates in Mecklenburg.",
+  "reason": "Same fact in English.",
+  "source": "https://de.wikipedia.org/wiki/Bernstorff_(Adelsgeschlecht)"
+ },
+ {
+  "file": "family",
+  "path": [
+   "schwerin",
+   "powerful",
+   3
+  ],
+  "drop": true,
+  "old": {
+   "name": "Poehl"
+  },
+  "reason": "city article never names the family; no other source found"
+ },
+ {
+  "file": "family",
+  "path": [
+   "schwerin",
+   "powerful",
+   4,
+   "aboutDe"
+  ],
+  "old": "Karl Friedrich Wilhelm Prosch (1802–1876) war Regierungsrat und Finanzdirektionschef in Schwerin sowie Reichstagsabgeordneter; Eduard Prosch (1804–1878) Kabinettsrat und Intendant der großherzoglichen Sammlungen. Beide verkörpern die Residenzstadt-Elite Mecklenburgs. Schwerin war Amtssitz.",
+  "new": "Karl Friedrich Wilhelm Prosch (1802–1876) war Regierungsrat und Finanzdirektionschef in Schwerin sowie Abgeordneter im Reichstag des Norddeutschen Bundes; Eduard Prosch (1804–1878) Kabinettsrat und Intendant der großherzoglichen Sammlungen. Beide verkörpern die Residenzstadt-Elite Mecklenburgs. Schwerin war Amtssitz.",
+  "reason": "It was the North German Confederation’s Reichstag.",
+  "source": "https://de.wikipedia.org/wiki/Karl_Prosch"
+ },
+ {
+  "file": "family",
+  "path": [
+   "schwerin",
+   "powerful",
+   4,
+   "aboutEn"
+  ],
+  "old": "Karl Friedrich Wilhelm Prosch (1802–1876) was Regierungsrat and finance-directorate chief in Schwerin and a Reichstag deputy; Eduard Prosch (1804–1878) was cabinet councillor and intendant of the grand-ducal collections. Both embody Mecklenburg’s residence-city elite. Schwerin was their seat of office.",
+  "new": "Karl Friedrich Wilhelm Prosch (1802–1876) was Regierungsrat and finance-directorate chief in Schwerin and a deputy in the Reichstag of the North German Confederation; Eduard Prosch (1804–1878) was cabinet councillor and intendant of the grand-ducal collections. Both embody Mecklenburg’s residence-city elite. Schwerin was their seat of office.",
+  "reason": "Same fact in English.",
+  "source": "https://de.wikipedia.org/wiki/Karl_Prosch"
+ },
+ {
+  "file": "family",
+  "path": [
+   "stuttgart",
+   "leadDe"
+  ],
+  "old": "In Stuttgart — wie in ganz Deutschland — dominieren in belegten bundesweiten Listen berufsständische Namen wie Müller oder Schmidt. Eine amtliche Top-10 nur für diese Stadt liegt hier nicht vor; gezeigt wird die nationale Häufigkeit, ergänzt um einflussreiche Familien mit klarem Stadtbezug.",
+  "new": "In Stuttgart — wie in ganz Deutschland — dominieren in belegten bundesweiten Listen Berufsnamen wie Müller oder Schmidt. Eine amtliche Top-10 nur für diese Stadt liegt hier nicht vor; gezeigt wird die nationale Häufigkeit, ergänzt um einflussreiche Familien mit klarem Stadtbezug.",
+  "reason": "\"berufsständisch\" means relating to professional estates, not \"occupational\"; also German city name where the English one stood.",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "stuttgart",
+   "popular",
+   "names",
+   1,
+   "noteDe"
+  ],
+  "old": "Schmiede waren in Siedlungen unverzichtbar, daher verbreitete sich der Name flächendeckend. Schreibvarianten wie Schmitt, Schmid und Schmitz sind regional üblich. In den DFD-Daten steht Schmidt knapp hinter Müller.",
+  "new": "Schmiede waren in Siedlungen unverzichtbar, daher verbreitete sich der Name flächendeckend. Schreibvarianten wie Schmitt, Schmid und Schmitz sind regional üblich. In den DFD-Daten steht Schmidt auf Platz 2, mit deutlichem Abstand hinter Müller.",
+  "reason": "190,584 against 256,003 entries is not \"just behind\"",
+  "source": "https://www.t-online.de/leben/familie/familie-und-beruf/id_84968818/das-sind-die-zehn-haeufigsten-nachnamen-in-deutschland.html"
+ },
+ {
+  "file": "family",
+  "path": [
+   "stuttgart",
+   "popular",
+   "names",
+   1,
+   "noteEn"
+  ],
+  "old": "Smiths were essential in settlements, so the name spread widely. Spellings such as Schmitt, Schmid and Schmitz are regional variants. In the DFD data Schmidt ranks just behind Müller.",
+  "new": "Smiths were essential in settlements, so the name spread widely. Spellings such as Schmitt, Schmid and Schmitz are regional variants. In the DFD data Schmidt ranks second, well behind Müller.",
+  "reason": "Same",
+  "source": "https://www.t-online.de/leben/familie/familie-und-beruf/id_84968818/das-sind-die-zehn-haeufigsten-nachnamen-in-deutschland.html"
+ },
+ {
+  "file": "family",
+  "path": [
+   "stuttgart",
+   "popular",
+   "names",
+   4,
+   "originDe"
+  ],
+  "old": "Weber ist der Berufsname des Tuchwebenden (mittelhochdeutsch wëber).",
+  "new": "Weber ist der Berufsname des Tuchwebers (mittelhochdeutsch wëber).",
+  "reason": "Wrong word form",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "stuttgart",
+   "powerful",
+   1,
+   "aboutDe"
+  ],
+  "old": "Robert Bosch gründete in Stuttgart ein Weltunternehmen der Elektrotechnik und Kfz-Technik. Stiftungen der Familie prägen Bildung und Gesellschaft in der Region. Der Name Bosch ist mit Stuttgarts Industrieidentität identisch.",
+  "new": "Robert Bosch gründete in Stuttgart ein Weltunternehmen der Elektrotechnik und Kfz-Technik. Stiftungen der Familie prägen Bildung und Gesellschaft in der Region. Der Name Bosch ist eng mit Stuttgarts Industrieidentität verbunden.",
+  "reason": "\"identisch\" is wrong here.",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "stuttgart",
+   "powerful",
+   1,
+   "aboutEn"
+  ],
+  "old": "Robert Bosch founded a global electrical and automotive-tech company in Stuttgart. Family foundations shape education and civic life in the region. The Bosch name is identical with Stuttgart’s industrial identity.",
+  "new": "Robert Bosch founded a global electrical and automotive-tech company in Stuttgart. Family foundations shape education and civic life in the region. The Bosch name is closely tied to Stuttgart’s industrial identity.",
+  "reason": "Match the German.",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "stuttgart",
+   "powerful",
+   3,
+   "aboutDe"
+  ],
+  "old": "Die Gebrüder Mahle bauten von Stuttgart aus einen globalen Zulieferkonzern auf. Stiftungen halten große Anteile und binden Vermögen an gemeinnützige Zwecke. Die Familie stärkt Stuttgarts Ruf als Mobility-Cluster.",
+  "new": "Die Gebrüder Mahle bauten von Stuttgart aus einen globalen Zulieferkonzern auf. Stiftungen halten große Anteile und binden Vermögen an gemeinnützige Zwecke. Die Familie stärkt Stuttgarts Ruf als Standort der Mobilitätsindustrie.",
+  "reason": "Half-English word.",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "stuttgart",
+   "powerful",
+   4,
+   "aboutDe"
+  ],
+  "old": "Industrievermögen der Region Stuttgart trägt den Namen. Die Metropolregion ist der wirtschaftliche Bezug. Trumpf gehört zu den bekannten Familienunternehmen Baden-Württembergs.",
+  "new": "Christian Trumpf kaufte 1923 in Stuttgart eine mechanische Werkstatt; 1972 zog das Unternehmen nach Ditzingen. Die Familien Trumpf und Leibinger machten aus dem Betrieb einen weltweit bekannten Industriekonzern, der heute zu 90 Prozent der Familie Leibinger gehört.",
+  "reason": "Replaces filler; names the owning family.",
+  "source": "https://en.wikipedia.org/wiki/Trumpf"
+ },
+ {
+  "file": "family",
+  "path": [
+   "stuttgart",
+   "powerful",
+   4,
+   "aboutEn"
+  ],
+  "old": "Industrial wealth of the Stuttgart region carries the name. The metro region is the economic link. Trumpf ranks among Baden-Württemberg’s known family firms.",
+  "new": "Christian Trumpf bought a mechanical workshop in Stuttgart in 1923; the company moved to Ditzingen in 1972. The Trumpf and Leibinger families turned it into a globally known industrial group, which is now 90 percent owned by the Leibinger family.",
+  "reason": "Same facts in English.",
+  "source": "https://en.wikipedia.org/wiki/Trumpf"
+ },
+ {
+  "file": "family",
+  "path": [
+   "stuttgart",
+   "powerful",
+   4,
+   "originDe"
+  ],
+  "old": "Trumpf ist eine Familienunternehmens-Dynastie des Maschinenbaus mit Sitz in Ditzingen bei Stuttgart.",
+  "new": "Trumpf ist der Name eines Familienunternehmens des Maschinenbaus mit Sitz in Ditzingen bei Stuttgart.",
+  "reason": "The owners are the Leibinger family; there is no Trumpf dynasty.",
+  "source": "https://en.wikipedia.org/wiki/Trumpf"
+ },
+ {
+  "file": "family",
+  "path": [
+   "stuttgart",
+   "powerful",
+   4,
+   "originEn"
+  ],
+  "old": "Trumpf is a family-business machine-tool dynasty based in Ditzingen near Stuttgart.",
+  "new": "Trumpf is the name of a family-owned machine-tool company based in Ditzingen near Stuttgart.",
+  "reason": "Same fact in English.",
+  "source": "https://en.wikipedia.org/wiki/Trumpf"
  }
 ]

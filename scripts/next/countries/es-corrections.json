@@ -21467,5 +21467,2997 @@
   "new": "Housing costs in Melilla vary by location. Here is the sourced median asking rent (€/m²/month) and purchase price 2,278 €/m².",
   "reason": "English thousands separator",
   "source": "https://www.idealista.com/sala-de-prensa/informes-precio-vivienda/venta/report/"
+ },
+ {
+  "file": "family",
+  "path": [
+   "barcelona",
+   "leadDe"
+  ],
+  "old": "Für Barcelona zeigt dieser Abschnitt die INE-landesweite Häufigkeit der ersten Nachnamen (Einwohner 2025) — keinen Stadtzensus — sowie einflussreiche Häuser mit dokumentiertem Stadt- oder Regionalbezug.",
+  "new": "Für Barcelona zeigt dieser Abschnitt die landesweite INE-Häufigkeit der ersten Nachnamen (Einwohner 2025) — keinen Stadtzensus — sowie einflussreiche Häuser mit dokumentiertem Stadt- oder Regionalbezug.",
+  "reason": "German: broken compound 'INE-landesweite'; city name accents (Mérida, Logroño).",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "barcelona",
+   "popular",
+   "names",
+   2,
+   "originEn"
+  ],
+  "old": "González means “son of Gonzalo” ( -ez patronymic).",
+  "new": "González means “son of Gonzalo” (-ez patronymic).",
+  "reason": "Stray space",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "barcelona",
+   "popular",
+   "names",
+   3,
+   "noteEn"
+  ],
+  "old": "Fernando/Ferdinand was a dynastically and religiously widespread given name. The -ez patronymic became nationwide hereditary. On the INE top 10 Fernández regularly appears near the front.",
+  "new": "Fernando/Ferdinand was a dynastically and religiously widespread given name. The -ez patronymic became hereditary nationwide. On the INE top 10 Fernández regularly appears near the front.",
+  "reason": "Broken English word order",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "barcelona",
+   "popular",
+   "names",
+   6,
+   "noteEn"
+  ],
+  "old": "Sancho was a medieval leading given name in Castile and Navarre. The patronymic became hereditary and nationwide common. INE counts Sánchez among the top 10 first apellidos.",
+  "new": "Sancho was a medieval leading given name in Castile and Navarre. The patronymic became hereditary and common nationwide. INE counts Sánchez among the top 10 first apellidos.",
+  "reason": "Broken English word order",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "barcelona",
+   "powerful",
+   1,
+   "source"
+  ],
+  "old": "https://en.wikipedia.org/wiki/God%C3%B3_family",
+  "new": "https://es.wikipedia.org/wiki/Familia_God%C3%B3",
+  "reason": "Dead page (404).",
+  "source": "https://es.wikipedia.org/wiki/Familia_God%C3%B3"
+ },
+ {
+  "file": "family",
+  "path": [
+   "barcelona",
+   "powerful",
+   3,
+   "source"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Casa_Mil%C0%A0",
+  "new": "https://es.wikipedia.org/wiki/Casa_Mil%C3%A1",
+  "reason": "Dead page (404).",
+  "source": "https://es.wikipedia.org/wiki/Casa_Mil%C3%A1"
+ },
+ {
+  "file": "family",
+  "path": [
+   "barcelona",
+   "powerful",
+   4,
+   "name"
+  ],
+  "old": "López (José Elías / modern Catalan capital",
+  "new": "López (Marqués de Comillas)",
+  "reason": "Broken name with unclosed bracket and editorial note.",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "barcelona",
+   "powerful",
+   4,
+   "source"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Antonio_L%C3%B3pez_y_L%C3%B3pez",
+  "new": "https://es.wikipedia.org/wiki/Antonio_L%C3%B3pez_y_L%C3%B3pez",
+  "reason": "Text cites the Spanish Wikipedia (Palacio Moja etc.) but the link was the English page.",
+  "source": "https://es.wikipedia.org/wiki/Antonio_L%C3%B3pez_y_L%C3%B3pez"
+ },
+ {
+  "file": "family",
+  "path": [
+   "ceuta",
+   "leadDe"
+  ],
+  "old": "Für Ceuta zeigt dieser Abschnitt die INE-landesweite Häufigkeit der ersten Nachnamen (Einwohner 2025) — keinen Stadtzensus — sowie einflussreiche Häuser mit dokumentiertem Stadt- oder Regionalbezug.",
+  "new": "Für Ceuta zeigt dieser Abschnitt die landesweite INE-Häufigkeit der ersten Nachnamen (Einwohner 2025) — keinen Stadtzensus — sowie einflussreiche Häuser mit dokumentiertem Stadt- oder Regionalbezug.",
+  "reason": "German: broken compound 'INE-landesweite'; city name accents (Mérida, Logroño).",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "ceuta",
+   "popular",
+   "names",
+   2,
+   "originEn"
+  ],
+  "old": "González means “son of Gonzalo” ( -ez patronymic).",
+  "new": "González means “son of Gonzalo” (-ez patronymic).",
+  "reason": "Stray space",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "ceuta",
+   "popular",
+   "names",
+   3,
+   "noteEn"
+  ],
+  "old": "Fernando/Ferdinand was a dynastically and religiously widespread given name. The -ez patronymic became nationwide hereditary. On the INE top 10 Fernández regularly appears near the front.",
+  "new": "Fernando/Ferdinand was a dynastically and religiously widespread given name. The -ez patronymic became hereditary nationwide. On the INE top 10 Fernández regularly appears near the front.",
+  "reason": "Broken English word order",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "ceuta",
+   "popular",
+   "names",
+   6,
+   "noteEn"
+  ],
+  "old": "Sancho was a medieval leading given name in Castile and Navarre. The patronymic became hereditary and nationwide common. INE counts Sánchez among the top 10 first apellidos.",
+  "new": "Sancho was a medieval leading given name in Castile and Navarre. The patronymic became hereditary and common nationwide. INE counts Sánchez among the top 10 first apellidos.",
+  "reason": "Broken English word order",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "ceuta",
+   "powerful",
+   0,
+   "aboutDe"
+  ],
+  "old": "Antonio López Sánchez-Prado (1888–1936) kam im März 1923 nach Ceuta und wurde Arzt der Geburtshilfe- und Gynäkologieklinik des Roten Kreuzes sowie 1924 städtischer Gesundheitsinspektor. 1931 erhielt er die Stelle des städtischen Geburtshilfe-Arztes der Armenfürsorge. Als kommunistischer Politiker wurde er Bürgermeister von Ceuta; kurz nach Beginn des Bürgerkriegs wurde er am 5. September 1936 in Ceuta erschossen.",
+  "new": "Antonio López Sánchez-Prado (1888–1936) kam im März 1923 nach Ceuta und wurde Arzt der Geburtshilfe- und Gynäkologieklinik des Roten Kreuzes sowie 1924 städtischer Gesundheitsinspektor. 1931 erhielt er die Stelle des städtischen Geburtshilfe-Arztes der Armenfürsorge. Er wurde 1931 und erneut 1936 Bürgermeister von Ceuta und trat in diesen Jahren der Kommunistischen Partei bei; kurz nach Beginn des Bürgerkriegs wurde er am 5. September 1936 in Ceuta erschossen.",
+  "reason": "He was not a communist when first elected mayor in 1931.",
+  "source": "https://es.wikipedia.org/wiki/Antonio_L%C3%B3pez_S%C3%A1nchez-Prado"
+ },
+ {
+  "file": "family",
+  "path": [
+   "ceuta",
+   "powerful",
+   0,
+   "aboutEn"
+  ],
+  "old": "Antonio López Sánchez-Prado (1888–1936) arrived in Ceuta in March 1923 and became doctor of the Red Cross obstetrics and gynaecology clinic and in 1924 municipal health inspector. In 1931 he obtained the post of municipal obstetrician for poor relief. As a communist politician he became mayor of Ceuta; shortly after the Civil War began he was shot in Ceuta on 5 September 1936.",
+  "new": "Antonio López Sánchez-Prado (1888–1936) arrived in Ceuta in March 1923 and became doctor of the Red Cross obstetrics and gynaecology clinic and in 1924 municipal health inspector. In 1931 he obtained the post of municipal obstetrician for poor relief. He became mayor of Ceuta in 1931 and again in 1936, joining the Communist Party during these years; shortly after the Civil War began he was shot in Ceuta on 5 September 1936.",
+  "reason": "He was not a communist when first elected in 1931.",
+  "source": "https://es.wikipedia.org/wiki/Antonio_L%C3%B3pez_S%C3%A1nchez-Prado"
+ },
+ {
+  "file": "family",
+  "path": [
+   "las-palmas",
+   "leadDe"
+  ],
+  "old": "Für Las Palmas zeigt dieser Abschnitt die INE-landesweite Häufigkeit der ersten Nachnamen (Einwohner 2025) — keinen Stadtzensus — sowie einflussreiche Häuser mit dokumentiertem Stadt- oder Regionalbezug.",
+  "new": "Für Las Palmas zeigt dieser Abschnitt die landesweite INE-Häufigkeit der ersten Nachnamen (Einwohner 2025) — keinen Stadtzensus — sowie einflussreiche Häuser mit dokumentiertem Stadt- oder Regionalbezug.",
+  "reason": "German: broken compound 'INE-landesweite'; city name accents (Mérida, Logroño).",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "las-palmas",
+   "popular",
+   "names",
+   2,
+   "originEn"
+  ],
+  "old": "González means “son of Gonzalo” ( -ez patronymic).",
+  "new": "González means “son of Gonzalo” (-ez patronymic).",
+  "reason": "Stray space",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "las-palmas",
+   "popular",
+   "names",
+   3,
+   "noteEn"
+  ],
+  "old": "Fernando/Ferdinand was a dynastically and religiously widespread given name. The -ez patronymic became nationwide hereditary. On the INE top 10 Fernández regularly appears near the front.",
+  "new": "Fernando/Ferdinand was a dynastically and religiously widespread given name. The -ez patronymic became hereditary nationwide. On the INE top 10 Fernández regularly appears near the front.",
+  "reason": "Broken English word order",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "las-palmas",
+   "popular",
+   "names",
+   6,
+   "noteEn"
+  ],
+  "old": "Sancho was a medieval leading given name in Castile and Navarre. The patronymic became hereditary and nationwide common. INE counts Sánchez among the top 10 first apellidos.",
+  "new": "Sancho was a medieval leading given name in Castile and Navarre. The patronymic became hereditary and common nationwide. INE counts Sánchez among the top 10 first apellidos.",
+  "reason": "Broken English word order",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "las-palmas",
+   "powerful",
+   0,
+   "source"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Fernando_Le%C3%B3n_y_Castillo",
+  "new": "https://es.wikipedia.org/wiki/Fernando_Le%C3%B3n_y_Castillo",
+  "reason": "Old page does not mention the Las Palmas port; Spanish page does.",
+  "source": "https://es.wikipedia.org/wiki/Fernando_Le%C3%B3n_y_Castillo"
+ },
+ {
+  "file": "family",
+  "path": [
+   "las-palmas",
+   "powerful",
+   2,
+   "source"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Guanarteme",
+  "new": "https://es.wikipedia.org/wiki/Guanarteme",
+  "reason": "Dead page (404).",
+  "source": "https://es.wikipedia.org/wiki/Guanarteme"
+ },
+ {
+  "file": "family",
+  "path": [
+   "las-palmas",
+   "powerful",
+   4,
+   "aboutDe"
+  ],
+  "old": "Export von Agrarprodukten schuf Vermögen. Hafennetzwerke banden sie an Las Palmas. Der Name erscheint in Handelsquellen.",
+  "new": "Die britische Firma Swanston and Company erhielt den Auftrag für den Bau des Hafens La Luz (1883–1903); Planung und Bauleitung lagen bei Juan de León y Castillo. Thomas Miller, Gründer von Miller & Co., war 1824 zu seinem Vetter James Swanston auf die Kanaren gekommen, und die beiden handelten zunächst mit Cochenille und anderen Rohstoffen.",
+  "reason": "City page does not name Swanston.",
+  "source": "https://laluzport.es/history"
+ },
+ {
+  "file": "family",
+  "path": [
+   "las-palmas",
+   "powerful",
+   4,
+   "aboutEn"
+  ],
+  "old": "Agricultural exports created wealth. Port networks tied them to Las Palmas. The name appears in trade sources.",
+  "new": "The British firm Swanston and Company was awarded the contract to build the port of La Luz (1883–1903), with Juan de León y Castillo responsible for planning and supervision. Thomas Miller, founder of Miller & Co., had come to the Canaries in 1824 to join his cousin James Swanston, and the two first traded in cochineal and other raw materials.",
+  "reason": "City page does not name Swanston.",
+  "source": "https://laluzport.es/history"
+ },
+ {
+  "file": "family",
+  "path": [
+   "las-palmas",
+   "powerful",
+   4,
+   "originDe"
+  ],
+  "old": "Swanston war eine britische Handelsfamilie auf den Kanaren mit Las Palmas-Bezug.",
+  "new": "Swanston and Company war eine britische Firma, die den Hafen La Luz in Las Palmas baute.",
+  "reason": "City page does not name Swanston; 'agricultural exports' unsupported.",
+  "source": "https://laluzport.es/history"
+ },
+ {
+  "file": "family",
+  "path": [
+   "las-palmas",
+   "powerful",
+   4,
+   "originEn"
+  ],
+  "old": "Swanston was a British trading family in the Canaries with Las Palmas ties.",
+  "new": "Swanston and Company was a British firm that built the port of La Luz in Las Palmas.",
+  "reason": "City page does not name Swanston; 'agricultural exports' unsupported.",
+  "source": "https://laluzport.es/history"
+ },
+ {
+  "file": "family",
+  "path": [
+   "las-palmas",
+   "powerful",
+   4,
+   "source"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Las_Palmas",
+  "new": "https://laluzport.es/history",
+  "reason": "City page does not name Swanston.",
+  "source": "https://laluzport.es/history"
+ },
+ {
+  "file": "family",
+  "path": [
+   "logrono",
+   "leadDe"
+  ],
+  "old": "Für Logrono zeigt dieser Abschnitt die INE-landesweite Häufigkeit der ersten Nachnamen (Einwohner 2025) — keinen Stadtzensus — sowie einflussreiche Häuser mit dokumentiertem Stadt- oder Regionalbezug.",
+  "new": "Für Logroño zeigt dieser Abschnitt die landesweite INE-Häufigkeit der ersten Nachnamen (Einwohner 2025) — keinen Stadtzensus — sowie einflussreiche Häuser mit dokumentiertem Stadt- oder Regionalbezug.",
+  "reason": "German: broken compound 'INE-landesweite'; city name accents (Mérida, Logroño).",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "logrono",
+   "leadEn"
+  ],
+  "old": "For Logrono this section shows INE nationwide first-surname frequencies (residents 2025) — not a city census — plus influential houses with a documented city or regional link.",
+  "new": "For Logroño this section shows INE nationwide first-surname frequencies (residents 2025) — not a city census — plus influential houses with a documented city or regional link.",
+  "reason": "German: broken compound 'INE-landesweite'; city name accents (Mérida, Logroño).",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "logrono",
+   "popular",
+   "names",
+   2,
+   "originEn"
+  ],
+  "old": "González means “son of Gonzalo” ( -ez patronymic).",
+  "new": "González means “son of Gonzalo” (-ez patronymic).",
+  "reason": "Stray space",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "logrono",
+   "popular",
+   "names",
+   3,
+   "noteEn"
+  ],
+  "old": "Fernando/Ferdinand was a dynastically and religiously widespread given name. The -ez patronymic became nationwide hereditary. On the INE top 10 Fernández regularly appears near the front.",
+  "new": "Fernando/Ferdinand was a dynastically and religiously widespread given name. The -ez patronymic became hereditary nationwide. On the INE top 10 Fernández regularly appears near the front.",
+  "reason": "Broken English word order",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "logrono",
+   "popular",
+   "names",
+   6,
+   "noteEn"
+  ],
+  "old": "Sancho was a medieval leading given name in Castile and Navarre. The patronymic became hereditary and nationwide common. INE counts Sánchez among the top 10 first apellidos.",
+  "new": "Sancho was a medieval leading given name in Castile and Navarre. The patronymic became hereditary and common nationwide. INE counts Sánchez among the top 10 first apellidos.",
+  "reason": "Broken English word order",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "madrid",
+   "leadDe"
+  ],
+  "old": "Für Madrid zeigt dieser Abschnitt die INE-landesweite Häufigkeit der ersten Nachnamen (Einwohner 2025) — keinen Stadtzensus — sowie einflussreiche Häuser mit dokumentiertem Stadt- oder Regionalbezug.",
+  "new": "Für Madrid zeigt dieser Abschnitt die landesweite INE-Häufigkeit der ersten Nachnamen (Einwohner 2025) — keinen Stadtzensus — sowie einflussreiche Häuser mit dokumentiertem Stadt- oder Regionalbezug.",
+  "reason": "German: broken compound 'INE-landesweite'; city name accents (Mérida, Logroño).",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "madrid",
+   "popular",
+   "names",
+   2,
+   "originEn"
+  ],
+  "old": "González means “son of Gonzalo” ( -ez patronymic).",
+  "new": "González means “son of Gonzalo” (-ez patronymic).",
+  "reason": "Stray space",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "madrid",
+   "popular",
+   "names",
+   3,
+   "noteEn"
+  ],
+  "old": "Fernando/Ferdinand was a dynastically and religiously widespread given name. The -ez patronymic became nationwide hereditary. On the INE top 10 Fernández regularly appears near the front.",
+  "new": "Fernando/Ferdinand was a dynastically and religiously widespread given name. The -ez patronymic became hereditary nationwide. On the INE top 10 Fernández regularly appears near the front.",
+  "reason": "Broken English word order",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "madrid",
+   "popular",
+   "names",
+   6,
+   "noteEn"
+  ],
+  "old": "Sancho was a medieval leading given name in Castile and Navarre. The patronymic became hereditary and nationwide common. INE counts Sánchez among the top 10 first apellidos.",
+  "new": "Sancho was a medieval leading given name in Castile and Navarre. The patronymic became hereditary and common nationwide. INE counts Sánchez among the top 10 first apellidos.",
+  "reason": "Broken English word order",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "madrid",
+   "powerful",
+   1,
+   "source"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Bot%C3%ADn_family",
+  "new": "https://es.wikipedia.org/wiki/Banco_Santander",
+  "reason": "Dead page (404).",
+  "source": "https://es.wikipedia.org/wiki/Banco_Santander"
+ },
+ {
+  "file": "family",
+  "path": [
+   "melilla",
+   "leadDe"
+  ],
+  "old": "Für Melilla zeigt dieser Abschnitt die INE-landesweite Häufigkeit der ersten Nachnamen (Einwohner 2025) — keinen Stadtzensus — sowie einflussreiche Häuser mit dokumentiertem Stadt- oder Regionalbezug.",
+  "new": "Für Melilla zeigt dieser Abschnitt die landesweite INE-Häufigkeit der ersten Nachnamen (Einwohner 2025) — keinen Stadtzensus — sowie einflussreiche Häuser mit dokumentiertem Stadt- oder Regionalbezug.",
+  "reason": "German: broken compound 'INE-landesweite'; city name accents (Mérida, Logroño).",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "melilla",
+   "popular",
+   "names",
+   2,
+   "originEn"
+  ],
+  "old": "González means “son of Gonzalo” ( -ez patronymic).",
+  "new": "González means “son of Gonzalo” (-ez patronymic).",
+  "reason": "Stray space",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "melilla",
+   "popular",
+   "names",
+   3,
+   "noteEn"
+  ],
+  "old": "Fernando/Ferdinand was a dynastically and religiously widespread given name. The -ez patronymic became nationwide hereditary. On the INE top 10 Fernández regularly appears near the front.",
+  "new": "Fernando/Ferdinand was a dynastically and religiously widespread given name. The -ez patronymic became hereditary nationwide. On the INE top 10 Fernández regularly appears near the front.",
+  "reason": "Broken English word order",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "melilla",
+   "popular",
+   "names",
+   6,
+   "noteEn"
+  ],
+  "old": "Sancho was a medieval leading given name in Castile and Navarre. The patronymic became hereditary and nationwide common. INE counts Sánchez among the top 10 first apellidos.",
+  "new": "Sancho was a medieval leading given name in Castile and Navarre. The patronymic became hereditary and common nationwide. INE counts Sánchez among the top 10 first apellidos.",
+  "reason": "Broken English word order",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "melilla",
+   "powerful",
+   1,
+   "aboutDe"
+  ],
+  "old": "Die Familie Benarroch hatte Handelsinteressen in Tetuán, Melilla und Tanger, und der Kaufmann Isaac Benarroch Benchimol war Vizepräsident der offiziellen Handelskammer von Melilla sowie Mitglied der Junta de Arbitrios und der Junta de Fomento. Sein Neffe Yamín Benarroch Benzaquén (geboren 1882 in Tetuán) zog jung nach Melilla und handelte mit Militärausrüstung und Uniformen; mit Vater und Bruder wurde er offizieller Lieferant der Armee. Von 1924 bis 1930 stand Yamín der Israelitischen Gemeinde von Melilla vor, förderte die spanisch-israelitische Schule und die Synagoge Or Zaruah im Obergeschoss seines Hauses in der Calle López Moreno und wurde 1927 ziviles Mitglied der Junta Municipal von Melilla.",
+  "new": "Yamín Benarroch Benzaquén ließ in der Calle López Moreno nach einem Entwurf des Architekten Enrique Nieto ein Haus im neoarabischen Stil bauen. Im Hauptgeschoss wohnte seine Familie, darüber richtete er zum Gedenken an seinen Vater die Synagoge Or Zaruah ein. Das Gebäude gehört zum geschützten historischen Ensemble von Melilla.",
+  "reason": "melillapedia unreachable; rewritten to what es.wikipedia (Casa de Yamín Benarroch) states",
+  "source": "https://es.wikipedia.org/wiki/Casa_de_Yam%C3%ADn_Benarroch"
+ },
+ {
+  "file": "family",
+  "path": [
+   "melilla",
+   "powerful",
+   1,
+   "aboutEn"
+  ],
+  "old": "The Benarroch family had commercial interests in Tetuán, Melilla and Tangier, and Isaac Benarroch Benchimol, a merchant, was vice-president of Melilla’s official Chamber of Commerce and a member of the Junta de Arbitrios and the Junta de Fomento. His nephew Yamín Benarroch Benzaquén (born 1882 in Tetuán) moved to Melilla as a young man and traded in military equipment and uniforms, becoming, with his father and brother, an official supplier to the army. From 1924 to 1930 Yamín headed the Israelite Community of Melilla, promoted the Hispano-Israeli school and the Or Zaruah synagogue on the upper floor of his house on Calle López Moreno, and in 1927 became a civil member of Melilla’s Junta Municipal.",
+  "new": "Yamín Benarroch Benzaquén had a neo-Arabic house built on Calle López Moreno to a design by the architect Enrique Nieto. His family lived on the main floor, and above it he established the Or Zaruah synagogue in memory of his father. The building is part of Melilla’s protected historic ensemble.",
+  "reason": "melillapedia unreachable; rewritten to what es.wikipedia (Casa de Yamín Benarroch) states",
+  "source": "https://es.wikipedia.org/wiki/Casa_de_Yam%C3%ADn_Benarroch"
+ },
+ {
+  "file": "family",
+  "path": [
+   "melilla",
+   "powerful",
+   1,
+   "originDe"
+  ],
+  "old": "Die Benarroch waren sephardische Kaufleute in Melilla; Yamín war Präsident der Israelitischen Gemeinde.",
+  "new": "Die Benarroch waren eine jüdische Familie in Melilla; Yamín Benarroch Benzaquén stiftete die Synagoge Or Zaruah.",
+  "reason": "melillapedia unreachable; rewritten to what es.wikipedia (Casa de Yamín Benarroch) states",
+  "source": "https://es.wikipedia.org/wiki/Casa_de_Yam%C3%ADn_Benarroch"
+ },
+ {
+  "file": "family",
+  "path": [
+   "melilla",
+   "powerful",
+   1,
+   "originEn"
+  ],
+  "old": "The Benarroch were Sephardic merchants in Melilla; Yamín was president of the Israelite Community.",
+  "new": "The Benarroch were a Jewish family in Melilla; Yamín Benarroch Benzaquén endowed the Or Zaruah synagogue.",
+  "reason": "melillapedia unreachable; rewritten to what es.wikipedia (Casa de Yamín Benarroch) states",
+  "source": "https://es.wikipedia.org/wiki/Casa_de_Yam%C3%ADn_Benarroch"
+ },
+ {
+  "file": "family",
+  "path": [
+   "melilla",
+   "powerful",
+   1,
+   "source"
+  ],
+  "old": "https://es.melillapedia.org/wiki/Yam%C3%ADn_Benarroch_Benzaqu%C3%A9n",
+  "new": "https://es.wikipedia.org/wiki/Casa_de_Yam%C3%ADn_Benarroch",
+  "reason": "melillapedia unreachable; rewritten to what es.wikipedia (Casa de Yamín Benarroch) states",
+  "source": "https://es.wikipedia.org/wiki/Casa_de_Yam%C3%ADn_Benarroch"
+ },
+ {
+  "file": "family",
+  "path": [
+   "melilla",
+   "powerful",
+   1,
+   "sourceLabel"
+  ],
+  "old": "es.melillapedia.org/wiki/Yamín_Benarroch_Benzaquén",
+  "new": "es.wikipedia — Casa de Yamín Benarroch",
+  "reason": "melillapedia unreachable; rewritten to what es.wikipedia (Casa de Yamín Benarroch) states",
+  "source": "https://es.wikipedia.org/wiki/Casa_de_Yam%C3%ADn_Benarroch"
+ },
+ {
+  "file": "family",
+  "path": [
+   "melilla",
+   "powerful",
+   4,
+   "aboutDe"
+  ],
+  "old": "Francisco Carcaño y Samper (geboren 1857 in Torrevieja) stammte aus einer Kaufmannsfamilie, die mit Torrevieja verbunden war und sich später in Melilla niederließ; nach den biografischen Unterlagen zu seinem Sohn ließ sich die Familie in den 1880er Jahren endgültig in Melilla nieder. Er kam schon als junger Mann nach Melilla und war dort als Kaufmann und Industrieller tätig; die Familie hatte ein Handelsgeschäft im Mantelete, einem der wichtigsten Handelsviertel der Stadt. Von 1906 bis 1908 war er Präsident der Junta del Puerto de Melilla, der Hafenbauführung der Stadt.",
+  "new": "Der Kaufmann Francisco Carcaño y Samper gehörte zu den Vertretern der Vereinigung der Kaufleute, Industriellen und Eigentümer in der ersten Hafenbauführung von Melilla. Von 1906 bis 1908 war er Präsident dieser Junta del Puerto.",
+  "reason": "melillapedia unreachable; confirmed core on the Port Authority list of presidents; birth and family details cut",
+  "source": "https://www.puertodemelilla.es/images/informacion/publicaciones/presidentes_directores_autoridad_portuaria_melilla_1903_2014.pdf"
+ },
+ {
+  "file": "family",
+  "path": [
+   "melilla",
+   "powerful",
+   4,
+   "aboutEn"
+  ],
+  "old": "Francisco Carcaño y Samper (born 1857 in Torrevieja) came from a merchant family linked to Torrevieja and later established in Melilla; according to the biographical records on his son, the family settled permanently in Melilla in the 1880s. He came to Melilla as a young man and worked there as a merchant and industrialist; the family had a commercial establishment in the Mantelete, one of the city’s main commercial areas. From 1906 to 1908 he was president of the Junta del Puerto de Melilla, the city’s port board.",
+  "new": "The merchant Francisco Carcaño y Samper was one of the representatives of the association of merchants, industrialists and property owners on Melilla’s first port board. From 1906 to 1908 he was president of that Junta del Puerto.",
+  "reason": "melillapedia unreachable; confirmed core on the Port Authority list of presidents; birth and family details cut",
+  "source": "https://www.puertodemelilla.es/images/informacion/publicaciones/presidentes_directores_autoridad_portuaria_melilla_1903_2014.pdf"
+ },
+ {
+  "file": "family",
+  "path": [
+   "melilla",
+   "powerful",
+   4,
+   "source"
+  ],
+  "old": "https://es.melillapedia.org/wiki/Francisco_Carca%C3%B1o_y_Samper",
+  "new": "https://www.puertodemelilla.es/images/informacion/publicaciones/presidentes_directores_autoridad_portuaria_melilla_1903_2014.pdf",
+  "reason": "melillapedia unreachable; confirmed core on the Port Authority list of presidents; birth and family details cut",
+  "source": "https://www.puertodemelilla.es/images/informacion/publicaciones/presidentes_directores_autoridad_portuaria_melilla_1903_2014.pdf"
+ },
+ {
+  "file": "family",
+  "path": [
+   "melilla",
+   "powerful",
+   4,
+   "sourceLabel"
+  ],
+  "old": "es.melillapedia.org/wiki/Francisco_Carcaño_y_Samper",
+  "new": "Autoridad Portuaria de Melilla — Presidentes y directores 1903–2014",
+  "reason": "melillapedia unreachable; confirmed core on the Port Authority list of presidents; birth and family details cut",
+  "source": "https://www.puertodemelilla.es/images/informacion/publicaciones/presidentes_directores_autoridad_portuaria_melilla_1903_2014.pdf"
+ },
+ {
+  "file": "family",
+  "path": [
+   "merida",
+   "leadDe"
+  ],
+  "old": "Für Merida zeigt dieser Abschnitt die INE-landesweite Häufigkeit der ersten Nachnamen (Einwohner 2025) — keinen Stadtzensus — sowie einflussreiche Häuser mit dokumentiertem Stadt- oder Regionalbezug.",
+  "new": "Für Mérida zeigt dieser Abschnitt die landesweite INE-Häufigkeit der ersten Nachnamen (Einwohner 2025) — keinen Stadtzensus — sowie einflussreiche Häuser mit dokumentiertem Stadt- oder Regionalbezug.",
+  "reason": "German: broken compound 'INE-landesweite'; city name accents (Mérida, Logroño).",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "merida",
+   "leadEn"
+  ],
+  "old": "For Merida this section shows INE nationwide first-surname frequencies (residents 2025) — not a city census — plus influential houses with a documented city or regional link.",
+  "new": "For Mérida this section shows INE nationwide first-surname frequencies (residents 2025) — not a city census — plus influential houses with a documented city or regional link.",
+  "reason": "German: broken compound 'INE-landesweite'; city name accents (Mérida, Logroño).",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "merida",
+   "popular",
+   "names",
+   2,
+   "originEn"
+  ],
+  "old": "González means “son of Gonzalo” ( -ez patronymic).",
+  "new": "González means “son of Gonzalo” (-ez patronymic).",
+  "reason": "Stray space",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "merida",
+   "popular",
+   "names",
+   3,
+   "noteEn"
+  ],
+  "old": "Fernando/Ferdinand was a dynastically and religiously widespread given name. The -ez patronymic became nationwide hereditary. On the INE top 10 Fernández regularly appears near the front.",
+  "new": "Fernando/Ferdinand was a dynastically and religiously widespread given name. The -ez patronymic became hereditary nationwide. On the INE top 10 Fernández regularly appears near the front.",
+  "reason": "Broken English word order",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "merida",
+   "popular",
+   "names",
+   6,
+   "noteEn"
+  ],
+  "old": "Sancho was a medieval leading given name in Castile and Navarre. The patronymic became hereditary and nationwide common. INE counts Sánchez among the top 10 first apellidos.",
+  "new": "Sancho was a medieval leading given name in Castile and Navarre. The patronymic became hereditary and common nationwide. INE counts Sánchez among the top 10 first apellidos.",
+  "reason": "Broken English word order",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "merida",
+   "powerful",
+   0
+  ],
+  "drop": true,
+  "old": {
+   "name": "Osuna"
+  },
+  "reason": "source names neither Extremadura nor Mérida"
+ },
+ {
+  "file": "family",
+  "path": [
+   "merida",
+   "powerful",
+   1
+  ],
+  "drop": true,
+  "old": {
+   "name": "Medinaceli"
+  },
+  "reason": "estates around Mérida unsupported"
+ },
+ {
+  "file": "family",
+  "path": [
+   "merida",
+   "powerful",
+   2,
+   "aboutDe"
+  ],
+  "old": "Herrschaften und Hofämter trugen Status. Mérida ist regionaler Bezug.",
+  "new": "Der Titel verweist auf den Ort Feria in der Provinz Badajoz. Der Palast des Hauses Feria steht in Zafra.",
+  "reason": "City page does not support the claims.",
+  "source": "https://es.wikipedia.org/wiki/Ducado_de_Feria"
+ },
+ {
+  "file": "family",
+  "path": [
+   "merida",
+   "powerful",
+   2,
+   "aboutEn"
+  ],
+  "old": "Lordships and court offices carried status. Mérida is the regional link.",
+  "new": "The title refers to the town of Feria in Badajoz province. The palace of the House of Feria stands in Zafra.",
+  "reason": "City page does not support the claims.",
+  "source": "https://es.wikipedia.org/wiki/Ducado_de_Feria"
+ },
+ {
+  "file": "family",
+  "path": [
+   "merida",
+   "powerful",
+   2,
+   "originDe"
+  ],
+  "old": "Die Herzöge von Feria gehören zum Extremadura Adel.",
+  "new": "Die Herzöge von Feria gehören zum Adel der Extremadura.",
+  "reason": "German: 'Extremadura Adel' ungrammatical.",
+  "source": "https://es.wikipedia.org/wiki/Ducado_de_Feria"
+ },
+ {
+  "file": "family",
+  "path": [
+   "merida",
+   "powerful",
+   2,
+   "originEn"
+  ],
+  "old": "The Dukes of Feria belong to Extremadura nobility.",
+  "new": "The Dukes of Feria belong to the nobility of Extremadura.",
+  "reason": "German: 'Extremadura Adel' ungrammatical.",
+  "source": "https://es.wikipedia.org/wiki/Ducado_de_Feria"
+ },
+ {
+  "file": "family",
+  "path": [
+   "merida",
+   "powerful",
+   2,
+   "source"
+  ],
+  "old": "https://en.wikipedia.org/wiki/M%C3%A9rida,_Spain",
+  "new": "https://es.wikipedia.org/wiki/Ducado_de_Feria",
+  "reason": "City page only lists a municipality called Feria.",
+  "source": "https://es.wikipedia.org/wiki/Ducado_de_Feria"
+ },
+ {
+  "file": "family",
+  "path": [
+   "merida",
+   "powerful",
+   3
+  ],
+  "drop": true,
+  "old": {
+   "name": "Alba"
+  },
+  "reason": "no Mérida link found"
+ },
+ {
+  "file": "family",
+  "path": [
+   "merida",
+   "powerful",
+   4,
+   "aboutDe"
+  ],
+  "old": "Landvermögen trug den Status. Mérida bleibt Regionalbezug.",
+  "new": "Philipp III. verlieh 1599 den Grafentitel an Juan Portocarrero y Manuel, den Herrn von Montijo in der Extremadura. Der namengebende Ort Montijo liegt wie Mérida in der Provinz Badajoz.",
+  "reason": "City page does not support the claims.",
+  "source": "https://es.wikipedia.org/wiki/Condado_de_Montijo"
+ },
+ {
+  "file": "family",
+  "path": [
+   "merida",
+   "powerful",
+   4,
+   "aboutEn"
+  ],
+  "old": "Landed wealth sustained their standing. Mérida remains the regional link.",
+  "new": "In 1599 Philip III granted the title of count to Juan Portocarrero y Manuel, lord of Montijo in Extremadura. The town of Montijo, which gives the title its name, lies in Badajoz province, like Mérida.",
+  "reason": "City page does not support the claims.",
+  "source": "https://es.wikipedia.org/wiki/Condado_de_Montijo"
+ },
+ {
+  "file": "family",
+  "path": [
+   "merida",
+   "powerful",
+   4,
+   "originDe"
+  ],
+  "old": "Montijo ist ein Extremadura Adelshaus.",
+  "new": "Montijo ist ein Adelstitel mit Wurzeln in der Extremadura.",
+  "reason": "German: 'Extremadura Adelshaus' ungrammatical.",
+  "source": "https://es.wikipedia.org/wiki/Condado_de_Montijo"
+ },
+ {
+  "file": "family",
+  "path": [
+   "merida",
+   "powerful",
+   4,
+   "originEn"
+  ],
+  "old": "Montijo is an Extremadura noble house.",
+  "new": "Montijo is a noble title with roots in Extremadura.",
+  "reason": "German: 'Extremadura Adelshaus' ungrammatical.",
+  "source": "https://es.wikipedia.org/wiki/Condado_de_Montijo"
+ },
+ {
+  "file": "family",
+  "path": [
+   "merida",
+   "powerful",
+   4,
+   "source"
+  ],
+  "old": "https://en.wikipedia.org/wiki/M%C3%A9rida,_Spain",
+  "new": "https://es.wikipedia.org/wiki/Condado_de_Montijo",
+  "reason": "City page does not support the family claims.",
+  "source": "https://es.wikipedia.org/wiki/Condado_de_Montijo"
+ },
+ {
+  "file": "family",
+  "path": [
+   "murcia",
+   "leadDe"
+  ],
+  "old": "Für Murcia zeigt dieser Abschnitt die INE-landesweite Häufigkeit der ersten Nachnamen (Einwohner 2025) — keinen Stadtzensus — sowie einflussreiche Häuser mit dokumentiertem Stadt- oder Regionalbezug.",
+  "new": "Für Murcia zeigt dieser Abschnitt die landesweite INE-Häufigkeit der ersten Nachnamen (Einwohner 2025) — keinen Stadtzensus — sowie einflussreiche Häuser mit dokumentiertem Stadt- oder Regionalbezug.",
+  "reason": "German: broken compound 'INE-landesweite'; city name accents (Mérida, Logroño).",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "murcia",
+   "popular",
+   "names",
+   2,
+   "originEn"
+  ],
+  "old": "González means “son of Gonzalo” ( -ez patronymic).",
+  "new": "González means “son of Gonzalo” (-ez patronymic).",
+  "reason": "Stray space",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "murcia",
+   "popular",
+   "names",
+   3,
+   "noteEn"
+  ],
+  "old": "Fernando/Ferdinand was a dynastically and religiously widespread given name. The -ez patronymic became nationwide hereditary. On the INE top 10 Fernández regularly appears near the front.",
+  "new": "Fernando/Ferdinand was a dynastically and religiously widespread given name. The -ez patronymic became hereditary nationwide. On the INE top 10 Fernández regularly appears near the front.",
+  "reason": "Broken English word order",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "murcia",
+   "popular",
+   "names",
+   6,
+   "noteEn"
+  ],
+  "old": "Sancho was a medieval leading given name in Castile and Navarre. The patronymic became hereditary and nationwide common. INE counts Sánchez among the top 10 first apellidos.",
+  "new": "Sancho was a medieval leading given name in Castile and Navarre. The patronymic became hereditary and common nationwide. INE counts Sánchez among the top 10 first apellidos.",
+  "reason": "Broken English word order",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "murcia",
+   "powerful",
+   0
+  ],
+  "drop": true,
+  "old": {
+   "name": "Peñalver"
+  },
+  "reason": "city page never names the family"
+ },
+ {
+  "file": "family",
+  "path": [
+   "murcia",
+   "powerful",
+   2,
+   "aboutDe"
+  ],
+  "old": "Die Puxmarín sind eine dokumentierte Murcianer Adelsfamilie; Stadtgeschichte nennt den Namen. Land- und Stadtämter trugen den Status in Murcia.",
+  "new": "Die Puxmarín saßen als Regidoren (Ratsherren) im Stadtrat von Murcia und gehörten im 15. und 16. Jahrhundert zu den Familien, die das politische Leben der Stadt bestimmten. 1711 erhielt José Rodrigo de Puxmarín y Fajardo von Philipp V. den Titel eines Marqués de Albudeyte.",
+  "reason": "City page does not name Puxmarín. Council/regidor part: the Murcia university article used as the entry source; 1711 title: this page.",
+  "source": "https://es.wikipedia.org/wiki/Marquesado_de_Albudeite"
+ },
+ {
+  "file": "family",
+  "path": [
+   "murcia",
+   "powerful",
+   2,
+   "aboutEn"
+  ],
+  "old": "The Puxmarín are a documented Murcian noble family; city history names them. Land and city offices sustained their standing in Murcia.",
+  "new": "The Puxmarín sat on Murcia's city council as regidores and in the fifteenth and sixteenth centuries were among the families that dominated the city's political life. In 1711 Philip V made José Rodrigo de Puxmarín y Fajardo Marquess of Albudeyte.",
+  "reason": "City page does not name Puxmarín. Council/regidor part: the Murcia university article used as the entry source; 1711 title: this page.",
+  "source": "https://es.wikipedia.org/wiki/Marquesado_de_Albudeite"
+ },
+ {
+  "file": "family",
+  "path": [
+   "murcia",
+   "powerful",
+   2,
+   "originDe"
+  ],
+  "old": "Puxmarín war eine Murcia Adelsfamilie.",
+  "new": "Die Puxmarín waren eine Adelsfamilie aus Murcia.",
+  "reason": "German: 'eine Murcia Adelsfamilie' ungrammatical.",
+  "source": "https://revistas.um.es/mimemur/article/download/j7531/7291/35741"
+ },
+ {
+  "file": "family",
+  "path": [
+   "murcia",
+   "powerful",
+   2,
+   "originEn"
+  ],
+  "old": "Puxmarín was a Murcia noble family.",
+  "new": "The Puxmarín were a noble family from Murcia.",
+  "reason": "German: 'eine Murcia Adelsfamilie' ungrammatical.",
+  "source": "https://revistas.um.es/mimemur/article/download/j7531/7291/35741"
+ },
+ {
+  "file": "family",
+  "path": [
+   "murcia",
+   "powerful",
+   2,
+   "source"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Murcia",
+  "new": "https://revistas.um.es/mimemur/article/download/j7531/7291/35741",
+  "reason": "City page does not name Puxmarín.",
+  "source": "https://revistas.um.es/mimemur/article/download/j7531/7291/35741"
+ },
+ {
+  "file": "family",
+  "path": [
+   "murcia",
+   "powerful",
+   4,
+   "aboutDe"
+  ],
+  "old": "Land- und Stadtämter trugen den Status in Murcia. Lokale Genealogie führt das Haus unter den Eliten der Provinzhauptstadt.",
+  "new": "Macías Fontes y Carrillo de Albornoz, Regidor auf Lebenszeit der Stadt Murcia, erhielt 1692 von Karl II. den Titel eines Marqués de Torre Pacheco. Schon sein Vater Baltasar Fontes de Albornoz war Regidor von Murcia.",
+  "reason": "City page does not name Fontes.",
+  "source": "https://es.wikipedia.org/wiki/Marquesado_de_Torre_Pacheco"
+ },
+ {
+  "file": "family",
+  "path": [
+   "murcia",
+   "powerful",
+   4,
+   "aboutEn"
+  ],
+  "old": "Land and city offices sustained their standing in Murcia. Local genealogy lists the house among the provincial capital’s elites.",
+  "new": "Macías Fontes y Carrillo de Albornoz, perpetual regidor of the city of Murcia, was made Marquess of Torre Pacheco by Charles II in 1692. His father Baltasar Fontes de Albornoz had already been a regidor of Murcia.",
+  "reason": "City page does not name Fontes.",
+  "source": "https://es.wikipedia.org/wiki/Marquesado_de_Torre_Pacheco"
+ },
+ {
+  "file": "family",
+  "path": [
+   "murcia",
+   "powerful",
+   4,
+   "originDe"
+  ],
+  "old": "Die Fontes sind eine dokumentierte Murcianer Adels- und Amtsfamilie; Stadtgeschichte und Paläste nennen den Namen.",
+  "new": "Die Fontes sind eine Adels- und Amtsfamilie aus Murcia.",
+  "reason": "City page does not name Fontes.",
+  "source": "https://es.wikipedia.org/wiki/Marquesado_de_Torre_Pacheco"
+ },
+ {
+  "file": "family",
+  "path": [
+   "murcia",
+   "powerful",
+   4,
+   "originEn"
+  ],
+  "old": "The Fontes are a documented Murcian noble and officeholding family; city history and palaces name them.",
+  "new": "The Fontes are a noble and officeholding family from Murcia.",
+  "reason": "City page does not name Fontes.",
+  "source": "https://es.wikipedia.org/wiki/Marquesado_de_Torre_Pacheco"
+ },
+ {
+  "file": "family",
+  "path": [
+   "murcia",
+   "powerful",
+   4,
+   "source"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Murcia",
+  "new": "https://es.wikipedia.org/wiki/Marquesado_de_Torre_Pacheco",
+  "reason": "City page does not name Fontes.",
+  "source": "https://es.wikipedia.org/wiki/Marquesado_de_Torre_Pacheco"
+ },
+ {
+  "file": "family",
+  "path": [
+   "oviedo",
+   "leadDe"
+  ],
+  "old": "Für Oviedo zeigt dieser Abschnitt die INE-landesweite Häufigkeit der ersten Nachnamen (Einwohner 2025) — keinen Stadtzensus — sowie einflussreiche Häuser mit dokumentiertem Stadt- oder Regionalbezug.",
+  "new": "Für Oviedo zeigt dieser Abschnitt die landesweite INE-Häufigkeit der ersten Nachnamen (Einwohner 2025) — keinen Stadtzensus — sowie einflussreiche Häuser mit dokumentiertem Stadt- oder Regionalbezug.",
+  "reason": "German: broken compound 'INE-landesweite'; city name accents (Mérida, Logroño).",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "oviedo",
+   "popular",
+   "names",
+   2,
+   "originEn"
+  ],
+  "old": "González means “son of Gonzalo” ( -ez patronymic).",
+  "new": "González means “son of Gonzalo” (-ez patronymic).",
+  "reason": "Stray space",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "oviedo",
+   "popular",
+   "names",
+   3,
+   "noteEn"
+  ],
+  "old": "Fernando/Ferdinand was a dynastically and religiously widespread given name. The -ez patronymic became nationwide hereditary. On the INE top 10 Fernández regularly appears near the front.",
+  "new": "Fernando/Ferdinand was a dynastically and religiously widespread given name. The -ez patronymic became hereditary nationwide. On the INE top 10 Fernández regularly appears near the front.",
+  "reason": "Broken English word order",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "oviedo",
+   "popular",
+   "names",
+   6,
+   "noteEn"
+  ],
+  "old": "Sancho was a medieval leading given name in Castile and Navarre. The patronymic became hereditary and nationwide common. INE counts Sánchez among the top 10 first apellidos.",
+  "new": "Sancho was a medieval leading given name in Castile and Navarre. The patronymic became hereditary and common nationwide. INE counts Sánchez among the top 10 first apellidos.",
+  "reason": "Broken English word order",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "oviedo",
+   "powerful",
+   0,
+   "aboutDe"
+  ],
+  "old": "Die Grafen von Revillagigedo sind ein asturisch-spanisches Adelshaus; Juan Vicente de Güemes wurde Vizekönig von Neuspanien. Titel und Kolonialämter trugen den Stand. Oviedo als Hauptstadt Asturiens rahmt die nordspanische Herkunft.",
+  "new": "Juan Francisco de Güemes y Horcasitas, 1. Graf von Revillagigedo, war Vizekönig von Neuspanien, ebenso sein Sohn Juan Vicente. Die 5. Gräfin heiratete Álvaro de Armada y Valdés, der 1817 in Oviedo geboren wurde und dort Regidor (Ratsherr) war.",
+  "reason": "Juan Vicente was born in Havana; 'Oviedo frames the origin' was unsupported.",
+  "source": "https://es.wikipedia.org/wiki/Condado_de_Revillagigedo"
+ },
+ {
+  "file": "family",
+  "path": [
+   "oviedo",
+   "powerful",
+   0,
+   "aboutEn"
+  ],
+  "old": "The Counts of Revillagigedo are an Asturian-Spanish noble house; Juan Vicente de Güemes became viceroy of New Spain. Titles and colonial offices carried standing. Oviedo as Asturias’ capital frames the northern Spanish origin.",
+  "new": "Juan Francisco de Güemes y Horcasitas, 1st Count of Revillagigedo, was viceroy of New Spain, as was his son Juan Vicente. The 5th countess married Álvaro de Armada y Valdés, who was born in Oviedo in 1817 and was a regidor (councillor) there.",
+  "reason": "Juan Vicente was born in Havana; 'Oviedo frames the origin' was unsupported.",
+  "source": "https://es.wikipedia.org/wiki/Condado_de_Revillagigedo"
+ },
+ {
+  "file": "family",
+  "path": [
+   "oviedo",
+   "powerful",
+   0,
+   "originDe"
+  ],
+  "old": "Das Haus Revillagigedo gehört zum asturischen/spanischen Adel mit Nordspanien-Bezug.",
+  "new": "Die Grafen von Revillagigedo sind ein spanisches Adelshaus, dessen Palast in Gijón in Asturien steht.",
+  "reason": "No Oviedo/Asturias support in old source.",
+  "source": "https://es.wikipedia.org/wiki/Condado_de_Revillagigedo"
+ },
+ {
+  "file": "family",
+  "path": [
+   "oviedo",
+   "powerful",
+   0,
+   "originEn"
+  ],
+  "old": "The House of Revillagigedo belongs to Asturian/Spanish nobility with northern Spain ties.",
+  "new": "The Counts of Revillagigedo are a Spanish noble house whose palace stands in Gijón in Asturias.",
+  "reason": "No Oviedo/Asturias support in old source.",
+  "source": "https://es.wikipedia.org/wiki/Condado_de_Revillagigedo"
+ },
+ {
+  "file": "family",
+  "path": [
+   "oviedo",
+   "powerful",
+   0,
+   "source"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Juan_Vicente_de_G%C3%BCemes,_2nd_Count_of_Revillagigedo",
+  "new": "https://es.wikipedia.org/wiki/Condado_de_Revillagigedo",
+  "reason": "Old page has no Oviedo or Asturias link.",
+  "source": "https://es.wikipedia.org/wiki/Condado_de_Revillagigedo"
+ },
+ {
+  "file": "family",
+  "path": [
+   "oviedo",
+   "powerful",
+   1,
+   "aboutDe"
+  ],
+  "old": "Bergland-Herrschaften trugen den Status. Oviedo war administratives Zentrum.",
+  "new": "Gutierre Bernaldo de Quirós, „alguacil mayor“ (oberster Ordnungsbeamter) von Oviedo, erhielt 1661 von Philipp IV. den Titel eines Marqués de Camposagrado. Er besaß mehrere Majorate und Paläste in Asturien.",
+  "reason": "Vague text on a city page; DE/EN also differed.",
+  "source": "https://es.wikipedia.org/wiki/Marquesado_de_Camposagrado"
+ },
+ {
+  "file": "family",
+  "path": [
+   "oviedo",
+   "powerful",
+   1,
+   "aboutEn"
+  ],
+  "old": "Highland lordships sustained their standing. Oviedo was the administrative centre. The name belongs to Asturias’s documented nobility.",
+  "new": "Gutierre Bernaldo de Quirós, alguacil mayor (chief constable) of Oviedo, received the title of Marquess of Camposagrado from Philip IV in 1661. He held several entailed estates and palaces in Asturias.",
+  "reason": "Vague text on a city page; DE/EN also differed.",
+  "source": "https://es.wikipedia.org/wiki/Marquesado_de_Camposagrado"
+ },
+ {
+  "file": "family",
+  "path": [
+   "oviedo",
+   "powerful",
+   1,
+   "originDe"
+  ],
+  "old": "Quirós ist ein asturisches Adelsgeschlecht.",
+  "new": "Die Bernaldo de Quirós sind ein asturisches Adelsgeschlecht.",
+  "reason": "Source did not name the family.",
+  "source": "https://es.wikipedia.org/wiki/Marquesado_de_Camposagrado"
+ },
+ {
+  "file": "family",
+  "path": [
+   "oviedo",
+   "powerful",
+   1,
+   "originEn"
+  ],
+  "old": "Quirós is an Asturian noble house.",
+  "new": "The Bernaldo de Quirós are an Asturian noble house.",
+  "reason": "Source did not name the family.",
+  "source": "https://es.wikipedia.org/wiki/Marquesado_de_Camposagrado"
+ },
+ {
+  "file": "family",
+  "path": [
+   "oviedo",
+   "powerful",
+   1,
+   "source"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Oviedo",
+  "new": "https://es.wikipedia.org/wiki/Marquesado_de_Camposagrado",
+  "reason": "City page only lists a municipality called Quirós.",
+  "source": "https://es.wikipedia.org/wiki/Marquesado_de_Camposagrado"
+ },
+ {
+  "file": "family",
+  "path": [
+   "oviedo",
+   "powerful",
+   2,
+   "aboutDe"
+  ],
+  "old": "Die Valdés stellen eine der dokumentierten Asturien-/Oviedo-Eliten in Amts- und Landmacht. Mehrere Träger des Namens erscheinen in der Regionalgeschichte Oviedos. Land- und Ämterprestige banden die Familie an die Hauptstadt Asturiens.",
+  "new": "Fernando de Valdés y Salas, in Salas in Asturien geboren, war Bischof von Oviedo, später Erzbischof von Sevilla und Großinquisitor. Die Universität Oviedo wurde mit Mitteln aus seinem Testament gegründet.",
+  "reason": "Claims about 'several bearers in Oviedo history' were unsupported.",
+  "source": "https://es.wikipedia.org/wiki/Fernando_de_Vald%C3%A9s_y_Salas"
+ },
+ {
+  "file": "family",
+  "path": [
+   "oviedo",
+   "powerful",
+   2,
+   "aboutEn"
+  ],
+  "old": "The Valdés rank among Asturias/Oviedo’s documented office and landed elites. Several bearers of the name appear in Oviedo regional history. Land and office prestige tied the family to the Asturian capital.",
+  "new": "Fernando de Valdés y Salas, born in Salas in Asturias, was bishop of Oviedo and later archbishop of Seville and Inquisitor General. The University of Oviedo was founded with funds from his will.",
+  "reason": "Claims about 'several bearers in Oviedo history' were unsupported.",
+  "source": "https://es.wikipedia.org/wiki/Fernando_de_Vald%C3%A9s_y_Salas"
+ },
+ {
+  "file": "family",
+  "path": [
+   "oviedo",
+   "powerful",
+   2,
+   "source"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Oviedo",
+  "new": "https://es.wikipedia.org/wiki/Fernando_de_Vald%C3%A9s_y_Salas",
+  "reason": "Page about the person instead of the city page.",
+  "source": "https://es.wikipedia.org/wiki/Fernando_de_Vald%C3%A9s_y_Salas"
+ },
+ {
+  "file": "family",
+  "path": [
+   "oviedo",
+   "powerful",
+   3,
+   "source"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Oviedo",
+  "new": "https://es.wikipedia.org/wiki/Marquesado_de_Camposagrado",
+  "reason": "Page about the family instead of the city page.",
+  "source": "https://es.wikipedia.org/wiki/Marquesado_de_Camposagrado"
+ },
+ {
+  "file": "family",
+  "path": [
+   "oviedo",
+   "powerful",
+   4,
+   "aboutDe"
+  ],
+  "old": "Regionale Elitegeschichte nennt den Namen. Oviedo als Hauptstadt bündelt solche Häuser. Status lief über Land und Ämter.",
+  "new": "Der Palast wurde 1627–1629 von Diego de Miranda errichtet. Ende des 18. Jahrhunderts ließ die Familie Heredia Palast und Innenhof umgestalten und die heutige Südfassade anlegen; die Entwürfe stammten vom Architekten Manuel Reguera González.",
+  "reason": "Old source never names Heredia.",
+  "source": "https://es.wikipedia.org/wiki/Palacio_de_Valdecarzana-Heredia"
+ },
+ {
+  "file": "family",
+  "path": [
+   "oviedo",
+   "powerful",
+   4,
+   "aboutEn"
+  ],
+  "old": "Regional elite history names them. Oviedo as capital pools such houses. Status ran through land and offices.",
+  "new": "Diego de Miranda built the palace in 1627–1629. In the late eighteenth century the Heredia family had the palace and courtyard remodelled and the present south façade built, to designs by the architect Manuel Reguera González.",
+  "reason": "Old source never names Heredia.",
+  "source": "https://es.wikipedia.org/wiki/Palacio_de_Valdecarzana-Heredia"
+ },
+ {
+  "file": "family",
+  "path": [
+   "oviedo",
+   "powerful",
+   4,
+   "originDe"
+  ],
+  "old": "Heredia-Linien gehören zum dokumentierten Adel/Bürgertum Asturiens um Oviedo.",
+  "new": "Die Familie Heredia baute Ende des 18. Jahrhunderts den Palacio de Valdecarzana-Heredia in Oviedo um.",
+  "reason": "Old source never names Heredia.",
+  "source": "https://es.wikipedia.org/wiki/Palacio_de_Valdecarzana-Heredia"
+ },
+ {
+  "file": "family",
+  "path": [
+   "oviedo",
+   "powerful",
+   4,
+   "originEn"
+  ],
+  "old": "Heredia lines belong to documented Asturian nobility/burghers around Oviedo.",
+  "new": "The Heredia family remodelled the Palacio de Valdecarzana-Heredia in Oviedo in the late eighteenth century.",
+  "reason": "Old source never names Heredia.",
+  "source": "https://es.wikipedia.org/wiki/Palacio_de_Valdecarzana-Heredia"
+ },
+ {
+  "file": "family",
+  "path": [
+   "oviedo",
+   "powerful",
+   4,
+   "source"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Oviedo",
+  "new": "https://es.wikipedia.org/wiki/Palacio_de_Valdecarzana-Heredia",
+  "reason": "Old city page never names Heredia.",
+  "source": "https://es.wikipedia.org/wiki/Palacio_de_Valdecarzana-Heredia"
+ },
+ {
+  "file": "family",
+  "path": [
+   "palma",
+   "leadDe"
+  ],
+  "old": "Für Palma zeigt dieser Abschnitt die INE-landesweite Häufigkeit der ersten Nachnamen (Einwohner 2025) — keinen Stadtzensus — sowie einflussreiche Häuser mit dokumentiertem Stadt- oder Regionalbezug.",
+  "new": "Für Palma zeigt dieser Abschnitt die landesweite INE-Häufigkeit der ersten Nachnamen (Einwohner 2025) — keinen Stadtzensus — sowie einflussreiche Häuser mit dokumentiertem Stadt- oder Regionalbezug.",
+  "reason": "German: broken compound 'INE-landesweite'; city name accents (Mérida, Logroño).",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "palma",
+   "popular",
+   "names",
+   2,
+   "originEn"
+  ],
+  "old": "González means “son of Gonzalo” ( -ez patronymic).",
+  "new": "González means “son of Gonzalo” (-ez patronymic).",
+  "reason": "Stray space",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "palma",
+   "popular",
+   "names",
+   3,
+   "noteEn"
+  ],
+  "old": "Fernando/Ferdinand was a dynastically and religiously widespread given name. The -ez patronymic became nationwide hereditary. On the INE top 10 Fernández regularly appears near the front.",
+  "new": "Fernando/Ferdinand was a dynastically and religiously widespread given name. The -ez patronymic became hereditary nationwide. On the INE top 10 Fernández regularly appears near the front.",
+  "reason": "Broken English word order",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "palma",
+   "popular",
+   "names",
+   6,
+   "noteEn"
+  ],
+  "old": "Sancho was a medieval leading given name in Castile and Navarre. The patronymic became hereditary and nationwide common. INE counts Sánchez among the top 10 first apellidos.",
+  "new": "Sancho was a medieval leading given name in Castile and Navarre. The patronymic became hereditary and common nationwide. INE counts Sánchez among the top 10 first apellidos.",
+  "reason": "Broken English word order",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "palma",
+   "powerful",
+   0,
+   "aboutDe"
+  ],
+  "old": "Finanz- und Industrievermögen machte March zu einer der reichsten spanischen Dynastien. Palma/Mallorca ist der Ursprungsraum. Der Name ist klar belegt.",
+  "new": "Finanz- und Industrievermögen machte March zu einer der reichsten spanischen Dynastien. Die Familie stammt aus Mallorca: Juan March wurde in Santa Margalida geboren. Der Name ist klar belegt.",
+  "reason": "Juan March was born in Santa Margalida, not Palma.",
+  "source": "https://en.wikipedia.org/wiki/Juan_March"
+ },
+ {
+  "file": "family",
+  "path": [
+   "palma",
+   "powerful",
+   0,
+   "aboutEn"
+  ],
+  "old": "Financial and industrial wealth made March one of Spain’s richest dynasties. Palma/Mallorca is the origin area. The name is clearly documented.",
+  "new": "Financial and industrial wealth made March one of Spain’s richest dynasties. The family comes from Majorca: Juan March was born in Santa Margalida. The name is clearly documented.",
+  "reason": "Juan March was born in Santa Margalida, not Palma.",
+  "source": "https://en.wikipedia.org/wiki/Juan_March"
+ },
+ {
+  "file": "family",
+  "path": [
+   "palma",
+   "powerful",
+   1,
+   "aboutDe"
+  ],
+  "old": "Die Sureda sind ein mallorquinisches Adels-/Patrizierhaus mit Palais und Ämtern in Palma. Land- und Stadtpatronage trugen Status auf der Insel. Palma war klarer Sitz.",
+  "new": "Joan Sureda y Villalonga unterstützte im Spanischen Erbfolgekrieg Philipp V. und wurde 1717 erster Marqués de Vivot. Er ließ das von der Familie Villalonga geerbte Haus Can Vivot in Palma umbauen.",
+  "reason": "City page does not name Sureda.",
+  "source": "https://www.illesbalears.travel/en/mallorca/courtyard-can-vivot"
+ },
+ {
+  "file": "family",
+  "path": [
+   "palma",
+   "powerful",
+   1,
+   "aboutEn"
+  ],
+  "old": "The Sureda are a Majorcan noble/patrician house with mansions and offices in Palma. Land and civic patronage carried status on the island. Palma was clearly the seat.",
+  "new": "Joan Sureda y Villalonga supported Philip V in the War of the Spanish Succession and became the first Marquess of Vivot in 1717. He had Can Vivot, the house in Palma he had inherited from the Villalonga family, remodelled.",
+  "reason": "City page does not name Sureda.",
+  "source": "https://www.illesbalears.travel/en/mallorca/courtyard-can-vivot"
+ },
+ {
+  "file": "family",
+  "path": [
+   "palma",
+   "powerful",
+   1,
+   "source"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Palma_de_Mallorca",
+  "new": "https://www.illesbalears.travel/en/mallorca/courtyard-can-vivot",
+  "reason": "City page does not name Sureda.",
+  "source": "https://www.illesbalears.travel/en/mallorca/courtyard-can-vivot"
+ },
+ {
+  "file": "family",
+  "path": [
+   "palma",
+   "powerful",
+   2,
+   "source"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Antoni_Despuig_i_Dameto",
+  "new": "https://es.wikipedia.org/wiki/Antonio_Despuig_y_Dameto",
+  "reason": "Dead page (404).",
+  "source": "https://es.wikipedia.org/wiki/Antonio_Despuig_y_Dameto"
+ },
+ {
+  "file": "family",
+  "path": [
+   "palma",
+   "powerful",
+   3,
+   "aboutDe"
+  ],
+  "old": "Die Zaforteza sind eine dokumentierte mallorquinische Adels- und Amtsfamilie mit Sitzbezug Palma. Stadtpalais und Regionalgeschichte nennen den Namen. Land- und Ämtervermögen trugen ihren Status.",
+  "new": "Das katalanische Geschlecht Safortesa ließ sich nach der Eroberung auf Mallorca nieder; Stammvater der mallorquinischen Linie war der Kaufmann Bernat de Safortesa. Die Familie stellte Ratsherren (Jurats), so 1463 Pere de Safortesa i Camporrells.",
+  "reason": "City page does not name the family.",
+  "source": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/safortesa"
+ },
+ {
+  "file": "family",
+  "path": [
+   "palma",
+   "powerful",
+   3,
+   "aboutEn"
+  ],
+  "old": "The Zaforteza are a documented Majorcan noble and officeholding family tied to Palma. Town mansions and regional history name them. Land and office wealth fed their status.",
+  "new": "The Catalan Safortesa family settled on Majorca after the conquest; the founder of the Majorcan line was the merchant Bernat de Safortesa. The family supplied jurats (councillors), for example Pere de Safortesa i Camporrells in 1463.",
+  "reason": "City page does not name the family.",
+  "source": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/safortesa"
+ },
+ {
+  "file": "family",
+  "path": [
+   "palma",
+   "powerful",
+   3,
+   "originDe"
+  ],
+  "old": "Zaforteza ist ein mallorquinisches Patrizierhaus in Palma.",
+  "new": "Zaforteza (Safortesa) ist ein mallorquinisches Adelsgeschlecht.",
+  "reason": "City page does not name the family.",
+  "source": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/safortesa"
+ },
+ {
+  "file": "family",
+  "path": [
+   "palma",
+   "powerful",
+   3,
+   "originEn"
+  ],
+  "old": "Zaforteza is a Majorcan patrician house in Palma.",
+  "new": "Zaforteza (Safortesa) is a Majorcan noble family.",
+  "reason": "City page does not name the family.",
+  "source": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/safortesa"
+ },
+ {
+  "file": "family",
+  "path": [
+   "palma",
+   "powerful",
+   3,
+   "source"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Palma_de_Mallorca",
+  "new": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/safortesa",
+  "reason": "City page does not name the family.",
+  "source": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/safortesa"
+ },
+ {
+  "file": "family",
+  "path": [
+   "pamplona",
+   "leadDe"
+  ],
+  "old": "Für Pamplona zeigt dieser Abschnitt die INE-landesweite Häufigkeit der ersten Nachnamen (Einwohner 2025) — keinen Stadtzensus — sowie einflussreiche Häuser mit dokumentiertem Stadt- oder Regionalbezug.",
+  "new": "Für Pamplona zeigt dieser Abschnitt die landesweite INE-Häufigkeit der ersten Nachnamen (Einwohner 2025) — keinen Stadtzensus — sowie einflussreiche Häuser mit dokumentiertem Stadt- oder Regionalbezug.",
+  "reason": "German: broken compound 'INE-landesweite'; city name accents (Mérida, Logroño).",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "pamplona",
+   "popular",
+   "names",
+   2,
+   "originEn"
+  ],
+  "old": "González means “son of Gonzalo” ( -ez patronymic).",
+  "new": "González means “son of Gonzalo” (-ez patronymic).",
+  "reason": "Stray space",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "pamplona",
+   "popular",
+   "names",
+   3,
+   "noteEn"
+  ],
+  "old": "Fernando/Ferdinand was a dynastically and religiously widespread given name. The -ez patronymic became nationwide hereditary. On the INE top 10 Fernández regularly appears near the front.",
+  "new": "Fernando/Ferdinand was a dynastically and religiously widespread given name. The -ez patronymic became hereditary nationwide. On the INE top 10 Fernández regularly appears near the front.",
+  "reason": "Broken English word order",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "pamplona",
+   "popular",
+   "names",
+   6,
+   "noteEn"
+  ],
+  "old": "Sancho was a medieval leading given name in Castile and Navarre. The patronymic became hereditary and nationwide common. INE counts Sánchez among the top 10 first apellidos.",
+  "new": "Sancho was a medieval leading given name in Castile and Navarre. The patronymic became hereditary and common nationwide. INE counts Sánchez among the top 10 first apellidos.",
+  "reason": "Broken English word order",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "pamplona",
+   "powerful",
+   3,
+   "aboutDe"
+  ],
+  "old": "Salvador Pinaquy Ducasse (1817–1890), geboren in Bayonne und von Beruf Maschinist, kam 1848 nach Pamplona und gründete am 11. März 1850 mit seinem Landsmann José Sarvy die Gesellschaft „Salvador Pinaquy y Compañía“, die die Mühle von Caparroso am Arga in eine Gießerei und Maschinenwerkstatt für Landmaschinen umwandelte; dort nahm er auch seinen Wohnsitz. Als die Stadt während der Belagerung durch die Karlisten 1874 ohne Wasser war, fand er eine Quelle beim Molino de Caparroso und richtete ein Pumpsystem ein, das die Wasserversorgung am 6. November 1874 wiederherstellte; dafür erhielt er eine Medaille mit der Inschrift „Dio de beber al sediento“. Er erwarb Grundstücke in der Calle Mayor 40 und verlegte die Gießerei 1885 dorthin; am 17. Dezember 1890 starb er im Alter von 73 Jahren in seinem Haus in der Calle Mayor, und sein Schwager Martín Sancena führte den Betrieb weiter.",
+  "new": "Salvador Pinaquy Ducasse (1817–1890), in Bayonne geborener Gießer und Maschinist, gründete am 11. März 1850 mit seinem Landsmann José Sarvy am Molino de Caparroso in Pamplona die Firma „Salvador Pinaquy y Compañía“, eine Gießerei mit Maschinenbau. Als die Karlisten 1874 während der Blockade die Wasserzufuhr abschnitten, bot er an, Wasser aus dem Arga in die Stadt zu heben. Später verlegte er Wohnsitz und Gießerei in die Calle Mayor, wo er am 17. Dezember 1890 starb; den Betrieb führte sein Schwager Martín Sancena weiter.",
+  "reason": "pamplona.es unreachable; confirmed on a Universidad Pública de Navarra journal article; medal, exact day and arrival year cut",
+  "source": "https://revista-hsj-historia.unavarra.es/article/download/3265/3761/8544"
+ },
+ {
+  "file": "family",
+  "path": [
+   "pamplona",
+   "powerful",
+   3,
+   "aboutEn"
+  ],
+  "old": "Salvador Pinaquy Ducasse (1817–1890), born in Bayonne and a mechanic by profession, came to Pamplona in 1848 and on 11 March 1850 founded the company “Salvador Pinaquy y Compañía” with his fellow countryman José Sarvy, turning the Caparroso mill on the Arga into a foundry and machine workshop for agricultural machinery; he also took up residence there. When the city was left without water during the Carlist siege of 1874, he found a spring by the Caparroso mill and set up a pumping system that restored the water supply on 6 November 1874, for which he received a medal inscribed “Dio de beber al sediento”. He bought plots at Calle Mayor 40 and moved the foundry there in 1885; on 17 December 1890 he died aged 73 in his house on Calle Mayor, and his brother-in-law Martín Sancena carried on the business.",
+  "new": "Salvador Pinaquy Ducasse (1817–1890), a founder and machinist born in Bayonne, set up the firm “Salvador Pinaquy y Compañía”, a foundry and machine works, with his compatriot José Sarvy at the Caparroso mill in Pamplona on 11 March 1850. When the Carlists cut off the water during the blockade of 1874, he offered to raise water from the Arga into the city. Later he moved home and foundry to Calle Mayor, where he died on 17 December 1890; his brother-in-law Martín Sancena carried on the business.",
+  "reason": "pamplona.es unreachable; confirmed on a Universidad Pública de Navarra journal article; medal, exact day and arrival year cut",
+  "source": "https://revista-hsj-historia.unavarra.es/article/download/3265/3761/8544"
+ },
+ {
+  "file": "family",
+  "path": [
+   "pamplona",
+   "powerful",
+   3,
+   "originDe"
+  ],
+  "old": "Salvador Pinaquy Ducasse gründete 1850 eine Gießerei in Pamplona und stellte 1874 die Wasserversorgung der Stadt wieder her.",
+  "new": "Salvador Pinaquy Ducasse gründete 1850 eine Gießerei in Pamplona und sorgte 1874 für die Wasserversorgung der belagerten Stadt.",
+  "reason": "pamplona.es unreachable; confirmed on a Universidad Pública de Navarra journal article; medal, exact day and arrival year cut",
+  "source": "https://revista-hsj-historia.unavarra.es/article/download/3265/3761/8544"
+ },
+ {
+  "file": "family",
+  "path": [
+   "pamplona",
+   "powerful",
+   3,
+   "originEn"
+  ],
+  "old": "Salvador Pinaquy Ducasse founded a foundry in Pamplona in 1850 and restored the city’s water supply in 1874.",
+  "new": "Salvador Pinaquy Ducasse founded a foundry in Pamplona in 1850 and in 1874 supplied the besieged city with water.",
+  "reason": "pamplona.es unreachable; confirmed on a Universidad Pública de Navarra journal article; medal, exact day and arrival year cut",
+  "source": "https://revista-hsj-historia.unavarra.es/article/download/3265/3761/8544"
+ },
+ {
+  "file": "family",
+  "path": [
+   "pamplona",
+   "powerful",
+   3,
+   "source"
+  ],
+  "old": "https://www.pamplona.es/pamplona2100/personajes/salvador-pinaquy-ducasse",
+  "new": "https://revista-hsj-historia.unavarra.es/article/download/3265/3761/8544",
+  "reason": "pamplona.es unreachable; confirmed on a Universidad Pública de Navarra journal article; medal, exact day and arrival year cut",
+  "source": "https://revista-hsj-historia.unavarra.es/article/download/3265/3761/8544"
+ },
+ {
+  "file": "family",
+  "path": [
+   "pamplona",
+   "powerful",
+   3,
+   "sourceLabel"
+  ],
+  "old": "Ayuntamiento de Pamplona — Salvador Pinaquy Ducasse; ondaregia.com — De Pinaquy a Sancena",
+  "new": "Huarte de San Juan (UPNA) — E. Matute Royo, Casa Sancena",
+  "reason": "pamplona.es unreachable; confirmed on a Universidad Pública de Navarra journal article; medal, exact day and arrival year cut",
+  "source": "https://revista-hsj-historia.unavarra.es/article/download/3265/3761/8544"
+ },
+ {
+  "file": "family",
+  "path": [
+   "santander",
+   "leadDe"
+  ],
+  "old": "Für Santander zeigt dieser Abschnitt die INE-landesweite Häufigkeit der ersten Nachnamen (Einwohner 2025) — keinen Stadtzensus — sowie einflussreiche Häuser mit dokumentiertem Stadt- oder Regionalbezug.",
+  "new": "Für Santander zeigt dieser Abschnitt die landesweite INE-Häufigkeit der ersten Nachnamen (Einwohner 2025) — keinen Stadtzensus — sowie einflussreiche Häuser mit dokumentiertem Stadt- oder Regionalbezug.",
+  "reason": "German: broken compound 'INE-landesweite'; city name accents (Mérida, Logroño).",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "santander",
+   "popular",
+   "names",
+   2,
+   "originEn"
+  ],
+  "old": "González means “son of Gonzalo” ( -ez patronymic).",
+  "new": "González means “son of Gonzalo” (-ez patronymic).",
+  "reason": "Stray space",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "santander",
+   "popular",
+   "names",
+   3,
+   "noteEn"
+  ],
+  "old": "Fernando/Ferdinand was a dynastically and religiously widespread given name. The -ez patronymic became nationwide hereditary. On the INE top 10 Fernández regularly appears near the front.",
+  "new": "Fernando/Ferdinand was a dynastically and religiously widespread given name. The -ez patronymic became hereditary nationwide. On the INE top 10 Fernández regularly appears near the front.",
+  "reason": "Broken English word order",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "santander",
+   "popular",
+   "names",
+   6,
+   "noteEn"
+  ],
+  "old": "Sancho was a medieval leading given name in Castile and Navarre. The patronymic became hereditary and nationwide common. INE counts Sánchez among the top 10 first apellidos.",
+  "new": "Sancho was a medieval leading given name in Castile and Navarre. The patronymic became hereditary and common nationwide. INE counts Sánchez among the top 10 first apellidos.",
+  "reason": "Broken English word order",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "santander",
+   "powerful",
+   2,
+   "aboutDe"
+  ],
+  "old": "Juan Pombo Conejo (1815–1889) aus Villada in Palencia, später 1. Marqués de Casa Pombo, war Kaufmann, Reeder und Bankier in Santander. 1857 war er einer der Gründer der Banco de Santander und erster Präsident ihres Verwaltungsrats; er gehörte zu den Gründern der Eisenbahngesellschaft, die die Strecke Alar–Santander baute, und war 1872 der größte Steuerzahler aus Industrie und Handel in Santander.",
+  "new": "Juan Pombo Conejo (1815–1889) aus Villada in Palencia, später 1. Marqués de Casa Pombo, war Kaufmann, Reeder und Bankier in Santander. 1857 war er einer der Gründer der Banco de Santander und erster Präsident ihres Verwaltungsrats; er saß im Verwaltungsrat der Eisenbahngesellschaft, die die Strecke Alar–Santander förderte und die Konzession dafür hielt, und war 1872 der größte Steuerzahler aus Industrie und Handel in Santander.",
+  "reason": "Source: board member of the concession company, not founder.",
+  "source": "https://es.wikipedia.org/wiki/Juan_Pombo_Conejo"
+ },
+ {
+  "file": "family",
+  "path": [
+   "santander",
+   "powerful",
+   2,
+   "aboutEn"
+  ],
+  "old": "Juan Pombo Conejo (1815–1889) of Villada, Palencia, later 1st Marquess of Casa Pombo, was a merchant, shipowner and banker in Santander. In 1857 he was a founding shareholder of Banco de Santander and first president of its board; he was a founder of the railway company that built the Alar–Santander line, and in 1872 he was Santander’s largest taxpayer in industry and commerce.",
+  "new": "Juan Pombo Conejo (1815–1889) of Villada, Palencia, later 1st Marquess of Casa Pombo, was a merchant, shipowner and banker in Santander. In 1857 he was a founding shareholder of Banco de Santander and first president of its board; he sat on the board of the railway company that promoted and held the concession for the Alar–Santander line, and in 1872 he was Santander’s largest taxpayer in industry and commerce.",
+  "reason": "Source: board member, not founder.",
+  "source": "https://es.wikipedia.org/wiki/Juan_Pombo_Conejo"
+ },
+ {
+  "file": "family",
+  "path": [
+   "santander",
+   "powerful",
+   2,
+   "originDe"
+  ],
+  "old": "Pombo war eine Santander Kaufmanns- und Bürgerfamilie.",
+  "new": "Pombo war eine Kaufmanns- und Bürgerfamilie aus Santander.",
+  "reason": "German: ungrammatical.",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "santander",
+   "powerful",
+   2,
+   "source"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Santander,_Spain",
+  "new": "https://es.wikipedia.org/wiki/Juan_Pombo_Conejo",
+  "reason": "City page does not name Juan Pombo.",
+  "source": "https://es.wikipedia.org/wiki/Juan_Pombo_Conejo"
+ },
+ {
+  "file": "family",
+  "path": [
+   "santiago",
+   "leadDe"
+  ],
+  "old": "Für Santiago zeigt dieser Abschnitt die INE-landesweite Häufigkeit der ersten Nachnamen (Einwohner 2025) — keinen Stadtzensus — sowie einflussreiche Häuser mit dokumentiertem Stadt- oder Regionalbezug.",
+  "new": "Für Santiago zeigt dieser Abschnitt die landesweite INE-Häufigkeit der ersten Nachnamen (Einwohner 2025) — keinen Stadtzensus — sowie einflussreiche Häuser mit dokumentiertem Stadt- oder Regionalbezug.",
+  "reason": "German: broken compound 'INE-landesweite'; city name accents (Mérida, Logroño).",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "santiago",
+   "popular",
+   "names",
+   2,
+   "originEn"
+  ],
+  "old": "González means “son of Gonzalo” ( -ez patronymic).",
+  "new": "González means “son of Gonzalo” (-ez patronymic).",
+  "reason": "Stray space",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "santiago",
+   "popular",
+   "names",
+   3,
+   "noteEn"
+  ],
+  "old": "Fernando/Ferdinand was a dynastically and religiously widespread given name. The -ez patronymic became nationwide hereditary. On the INE top 10 Fernández regularly appears near the front.",
+  "new": "Fernando/Ferdinand was a dynastically and religiously widespread given name. The -ez patronymic became hereditary nationwide. On the INE top 10 Fernández regularly appears near the front.",
+  "reason": "Broken English word order",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "santiago",
+   "popular",
+   "names",
+   6,
+   "noteEn"
+  ],
+  "old": "Sancho was a medieval leading given name in Castile and Navarre. The patronymic became hereditary and nationwide common. INE counts Sánchez among the top 10 first apellidos.",
+  "new": "Sancho was a medieval leading given name in Castile and Navarre. The patronymic became hereditary and common nationwide. INE counts Sánchez among the top 10 first apellidos.",
+  "reason": "Broken English word order",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "santiago",
+   "powerful",
+   0,
+   "aboutDe"
+  ],
+  "old": "Mehrere Fonsecas waren Erzbischöfe von Santiago de Compostela und führten eines der mächtigsten galicischen Häuser. Kirchenpatronage und Landmacht trugen Einfluss in der Pilgerstadt. Santiago bleibt ihr klarer Wirkungsort.",
+  "new": "Alonso de Fonseca y Acevedo war Erzbischof von Santiago de Compostela. Sein Sohn Alonso III. de Fonseca hatte dieses Amt ab 1507 inne und wurde 1523 Erzbischof von Toledo.",
+  "reason": "City page does not name Fonseca.",
+  "source": "https://es.wikipedia.org/wiki/Alonso_III_de_Fonseca"
+ },
+ {
+  "file": "family",
+  "path": [
+   "santiago",
+   "powerful",
+   0,
+   "aboutEn"
+  ],
+  "old": "Several Fonsecas were archbishops of Santiago de Compostela and headed one of Galicia’s most powerful houses. Church patronage and landed power built standing in the pilgrimage city. Santiago remains their clear place of activity.",
+  "new": "Alonso de Fonseca y Acevedo was archbishop of Santiago de Compostela. His son Alonso III de Fonseca held the office from 1507 and became archbishop of Toledo in 1523.",
+  "reason": "City page does not name Fonseca.",
+  "source": "https://es.wikipedia.org/wiki/Alonso_III_de_Fonseca"
+ },
+ {
+  "file": "family",
+  "path": [
+   "santiago",
+   "powerful",
+   0,
+   "originDe"
+  ],
+  "old": "Fonseca war eine mächtige galicische Familie; mehrere Fonseca waren Erzbischöfe von Santiago de Compostela.",
+  "new": "Die Fonseca stellten mehrere Erzbischöfe von Santiago de Compostela.",
+  "reason": "'Powerful Galician family' unsupported.",
+  "source": "https://es.wikipedia.org/wiki/Alonso_III_de_Fonseca"
+ },
+ {
+  "file": "family",
+  "path": [
+   "santiago",
+   "powerful",
+   0,
+   "originEn"
+  ],
+  "old": "Fonseca was a powerful Galician family; several Fonsecas were archbishops of Santiago de Compostela.",
+  "new": "The Fonsecas supplied several archbishops of Santiago de Compostela.",
+  "reason": "'Powerful Galician family' unsupported.",
+  "source": "https://es.wikipedia.org/wiki/Alonso_III_de_Fonseca"
+ },
+ {
+  "file": "family",
+  "path": [
+   "santiago",
+   "powerful",
+   0,
+   "source"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Santiago_de_Compostela",
+  "new": "https://es.wikipedia.org/wiki/Alonso_III_de_Fonseca",
+  "reason": "City page does not name Fonseca.",
+  "source": "https://es.wikipedia.org/wiki/Alonso_III_de_Fonseca"
+ },
+ {
+  "file": "family",
+  "path": [
+   "santiago",
+   "powerful",
+   1,
+   "aboutDe"
+  ],
+  "old": "Das Haus Andrade war eines der mächtigsten galicischen Adelsgeschlechter mit Burgen und Herrschaften im Raum Santiago. Feudalmacht trug regionalen Einfluss. Santiago de Compostela lag in ihrem galicischen Machtfeld.",
+  "new": "Das Haus Andrade war ein galicisches Adelsgeschlecht, das im Spätmittelalter aufstieg. Fernán Pérez de Andrade erhielt von Heinrich II. 1371 die Herrschaften Ferrol und Puentedeume und 1373 Villalba.",
+  "reason": "Castles in the Santiago region unsupported.",
+  "source": "https://es.wikipedia.org/wiki/Casa_de_Andrade"
+ },
+ {
+  "file": "family",
+  "path": [
+   "santiago",
+   "powerful",
+   1,
+   "aboutEn"
+  ],
+  "old": "The House of Andrade was among Galicia’s most powerful noble lineages with castles and lordships in the Santiago region. Feudal power carried regional influence. Santiago de Compostela lay in their Galician power field.",
+  "new": "The House of Andrade was a Galician noble lineage that rose in the late Middle Ages. Henry II granted Fernán Pérez de Andrade the lordships of Ferrol and Puentedeume in 1371 and Villalba in 1373.",
+  "reason": "Castles in the Santiago region unsupported.",
+  "source": "https://es.wikipedia.org/wiki/Casa_de_Andrade"
+ },
+ {
+  "file": "family",
+  "path": [
+   "santiago",
+   "powerful",
+   1,
+   "originDe"
+  ],
+  "old": "Das Haus Andrade war ein führendes galicisches Adelsgeschlecht mit Bezug zum Raum Santiago.",
+  "new": "Das Haus Andrade war ein führendes galicisches Adelsgeschlecht.",
+  "reason": "Santiago-region claim unsupported.",
+  "source": "https://es.wikipedia.org/wiki/Casa_de_Andrade"
+ },
+ {
+  "file": "family",
+  "path": [
+   "santiago",
+   "powerful",
+   1,
+   "originEn"
+  ],
+  "old": "The House of Andrade was a leading Galician noble lineage with ties to the Santiago region.",
+  "new": "The House of Andrade was a leading Galician noble lineage.",
+  "reason": "Santiago-region claim unsupported.",
+  "source": "https://es.wikipedia.org/wiki/Casa_de_Andrade"
+ },
+ {
+  "file": "family",
+  "path": [
+   "santiago",
+   "powerful",
+   1,
+   "source"
+  ],
+  "old": "https://en.wikipedia.org/wiki/House_of_Andrade",
+  "new": "https://es.wikipedia.org/wiki/Casa_de_Andrade",
+  "reason": "Dead page (404).",
+  "source": "https://es.wikipedia.org/wiki/Casa_de_Andrade"
+ },
+ {
+  "file": "family",
+  "path": [
+   "santiago",
+   "powerful",
+   2,
+   "aboutDe"
+  ],
+  "old": "Adelsvermögen und Kirchenpatronate überschnitten sich in der Pilgerstadt. Namentliche Häuser sind in der Regionalgeschichte dokumentiert. Sie ergänzen Fonseca und Andrade.",
+  "new": "Lope Sánchez de Ulloa y Moscoso stritt wiederholt mit dem Erzbischof von Santiago de Compostela, Alonso II de Fonseca, und nannte sich nach seinem Sieg Graf von Altamira. Daraus entstand eine der großen Familien des galicischen Adels.",
+  "reason": "City page does not name Moscoso or the Altamira family.",
+  "source": "https://es.wikipedia.org/wiki/Conde_de_Altamira"
+ },
+ {
+  "file": "family",
+  "path": [
+   "santiago",
+   "powerful",
+   2,
+   "aboutEn"
+  ],
+  "old": "Noble wealth and church patronage overlapped in the pilgrimage city. Named houses are documented in regional history. They complement Fonseca and Andrade.",
+  "new": "Lope Sánchez de Ulloa y Moscoso repeatedly clashed with the archbishop of Santiago de Compostela, Alonso II de Fonseca, and after defeating him styled himself Count of Altamira. This gave rise to one of the great families of the Galician nobility.",
+  "reason": "City page does not name Moscoso or the Altamira family.",
+  "source": "https://es.wikipedia.org/wiki/Conde_de_Altamira"
+ },
+ {
+  "file": "family",
+  "path": [
+   "santiago",
+   "powerful",
+   2,
+   "source"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Santiago_de_Compostela",
+  "new": "https://es.wikipedia.org/wiki/Conde_de_Altamira",
+  "reason": "City page does not name the family.",
+  "source": "https://es.wikipedia.org/wiki/Conde_de_Altamira"
+ },
+ {
+  "file": "family",
+  "path": [
+   "santiago",
+   "powerful",
+   3,
+   "aboutEn"
+  ],
+  "old": "Pilgrim economy and church building hung on his work. He shaped the early city elite.",
+  "new": "Pilgrim economy and church building hung on his work. He shaped the early city elite. The name is central in Compostela.",
+  "reason": "DE sentence missing in EN.",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "santiago",
+   "powerful",
+   4,
+   "originDe"
+  ],
+  "old": "Die Fraga-Familie prägte galicische Politik; Santiago ist politisches Zentrum.",
+  "new": "Manuel Fraga prägte als Präsident der Xunta die galicische Politik; Santiago ist ihr Zentrum.",
+  "reason": "Source is about Manuel Fraga, not a family.",
+  "source": "https://es.wikipedia.org/wiki/Manuel_Fraga_Iribarne"
+ },
+ {
+  "file": "family",
+  "path": [
+   "santiago",
+   "powerful",
+   4,
+   "originEn"
+  ],
+  "old": "The Fraga family shaped Galician politics; Santiago is the political centre.",
+  "new": "As president of the Xunta, Manuel Fraga shaped Galician politics; Santiago is its centre.",
+  "reason": "Source is about Manuel Fraga, not a family.",
+  "source": "https://es.wikipedia.org/wiki/Manuel_Fraga_Iribarne"
+ },
+ {
+  "file": "family",
+  "path": [
+   "santiago",
+   "powerful",
+   4,
+   "source"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Manuel_Fraga",
+  "new": "https://es.wikipedia.org/wiki/Manuel_Fraga_Iribarne",
+  "reason": "Spanish page supports the Camino emphasis; English page does not.",
+  "source": "https://es.wikipedia.org/wiki/Manuel_Fraga_Iribarne"
+ },
+ {
+  "file": "family",
+  "path": [
+   "sevilla",
+   "leadDe"
+  ],
+  "old": "Für Sevilla zeigt dieser Abschnitt die INE-landesweite Häufigkeit der ersten Nachnamen (Einwohner 2025) — keinen Stadtzensus — sowie einflussreiche Häuser mit dokumentiertem Stadt- oder Regionalbezug.",
+  "new": "Für Sevilla zeigt dieser Abschnitt die landesweite INE-Häufigkeit der ersten Nachnamen (Einwohner 2025) — keinen Stadtzensus — sowie einflussreiche Häuser mit dokumentiertem Stadt- oder Regionalbezug.",
+  "reason": "German: broken compound 'INE-landesweite'; city name accents (Mérida, Logroño).",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "sevilla",
+   "popular",
+   "names",
+   2,
+   "originEn"
+  ],
+  "old": "González means “son of Gonzalo” ( -ez patronymic).",
+  "new": "González means “son of Gonzalo” (-ez patronymic).",
+  "reason": "Stray space",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "sevilla",
+   "popular",
+   "names",
+   3,
+   "noteEn"
+  ],
+  "old": "Fernando/Ferdinand was a dynastically and religiously widespread given name. The -ez patronymic became nationwide hereditary. On the INE top 10 Fernández regularly appears near the front.",
+  "new": "Fernando/Ferdinand was a dynastically and religiously widespread given name. The -ez patronymic became hereditary nationwide. On the INE top 10 Fernández regularly appears near the front.",
+  "reason": "Broken English word order",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "sevilla",
+   "popular",
+   "names",
+   6,
+   "noteEn"
+  ],
+  "old": "Sancho was a medieval leading given name in Castile and Navarre. The patronymic became hereditary and nationwide common. INE counts Sánchez among the top 10 first apellidos.",
+  "new": "Sancho was a medieval leading given name in Castile and Navarre. The patronymic became hereditary and common nationwide. INE counts Sánchez among the top 10 first apellidos.",
+  "reason": "Broken English word order",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "sevilla",
+   "powerful",
+   0,
+   "aboutDe"
+  ],
+  "old": "Paläste und Titel sicherten Land- und Hofmacht. Sevilla lag in ihrem Einflussraum des Südens.",
+  "new": "Paläste und Titel sicherten Land- und Hofmacht. Die Casa de Pilatos in Sevilla gehört dem Haus Medinaceli.",
+  "reason": "Source did not show a Seville link; EN had a sentence missing in DE.",
+  "source": "https://es.wikipedia.org/wiki/Casa_de_Pilatos_(Sevilla)"
+ },
+ {
+  "file": "family",
+  "path": [
+   "sevilla",
+   "powerful",
+   0,
+   "aboutEn"
+  ],
+  "old": "Palaces and titles secured landed and court power. Seville lay in their southern sphere. The name belongs to documented grandeeship.",
+  "new": "Palaces and titles secured landed and court power. The Casa de Pilatos in Seville belongs to the House of Medinaceli.",
+  "reason": "Source did not show a Seville link; EN had a sentence missing in DE.",
+  "source": "https://es.wikipedia.org/wiki/Casa_de_Pilatos_(Sevilla)"
+ },
+ {
+  "file": "family",
+  "path": [
+   "sevilla",
+   "powerful",
+   0,
+   "source"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Duke_of_Medinaceli",
+  "new": "https://es.wikipedia.org/wiki/Casa_de_Pilatos_(Sevilla)",
+  "reason": "Old page only mentions a marriage in Seville province; this page shows the family's Seville palace.",
+  "source": "https://es.wikipedia.org/wiki/Casa_de_Pilatos_(Sevilla)"
+ },
+ {
+  "file": "family",
+  "path": [
+   "sevilla",
+   "powerful",
+   1,
+   "source"
+  ],
+  "old": "https://en.wikipedia.org/wiki/House_of_Alba",
+  "new": "https://es.wikipedia.org/wiki/Casa_de_Alba",
+  "reason": "Old page never mentions Seville; this one names the family's Palacio de las Dueñas in Seville.",
+  "source": "https://es.wikipedia.org/wiki/Casa_de_Alba"
+ },
+ {
+  "file": "family",
+  "path": [
+   "sevilla",
+   "powerful",
+   2,
+   "originDe"
+  ],
+  "old": "Ybarra ist eine baskisch-sevilianische Unternehmer-/Schifffahrtsfamilie.",
+  "new": "Ybarra ist eine baskisch-sevillanische Unternehmer-/Schifffahrtsfamilie.",
+  "reason": "Spelling.",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "sevilla",
+   "powerful",
+   2,
+   "source"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Ybarra_family",
+  "new": "https://juntadeandalucia.es/cultura/archivos_html/sites/default/contenidos/archivos/ahpsevilla/documentos/Hoja_informativa_Documes_octubre_2019.pdf",
+  "reason": "Dead page (404). Andalusian state archive: Ybarra shipping company, Seville.",
+  "source": "https://juntadeandalucia.es/cultura/archivos_html/sites/default/contenidos/archivos/ahpsevilla/documentos/Hoja_informativa_Documes_octubre_2019.pdf"
+ },
+ {
+  "file": "family",
+  "path": [
+   "sevilla",
+   "powerful",
+   3,
+   "source"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Duke_of_Medina_Sidonia",
+  "new": "https://es.wikipedia.org/wiki/Ducado_de_Medina_Sidonia",
+  "reason": "Old page never mentions Seville; this one calls the dukes the chief magnates of the kingdom of Seville.",
+  "source": "https://es.wikipedia.org/wiki/Ducado_de_Medina_Sidonia"
+ },
+ {
+  "file": "family",
+  "path": [
+   "sevilla",
+   "powerful",
+   4,
+   "source"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Torcuato_Luca_de_Tena_y_%C3%81lvarez-Ossorio",
+  "new": "https://es.wikipedia.org/wiki/Torcuato_Luca_de_Tena_y_%C3%81lvarez-Ossorio",
+  "reason": "Dead page (404).",
+  "source": "https://es.wikipedia.org/wiki/Torcuato_Luca_de_Tena_y_%C3%81lvarez-Ossorio"
+ },
+ {
+  "file": "family",
+  "path": [
+   "toledo",
+   "leadDe"
+  ],
+  "old": "Für Toledo zeigt dieser Abschnitt die INE-landesweite Häufigkeit der ersten Nachnamen (Einwohner 2025) — keinen Stadtzensus — sowie einflussreiche Häuser mit dokumentiertem Stadt- oder Regionalbezug.",
+  "new": "Für Toledo zeigt dieser Abschnitt die landesweite INE-Häufigkeit der ersten Nachnamen (Einwohner 2025) — keinen Stadtzensus — sowie einflussreiche Häuser mit dokumentiertem Stadt- oder Regionalbezug.",
+  "reason": "German: broken compound 'INE-landesweite'; city name accents (Mérida, Logroño).",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "toledo",
+   "popular",
+   "names",
+   2,
+   "originEn"
+  ],
+  "old": "González means “son of Gonzalo” ( -ez patronymic).",
+  "new": "González means “son of Gonzalo” (-ez patronymic).",
+  "reason": "Stray space",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "toledo",
+   "popular",
+   "names",
+   3,
+   "noteEn"
+  ],
+  "old": "Fernando/Ferdinand was a dynastically and religiously widespread given name. The -ez patronymic became nationwide hereditary. On the INE top 10 Fernández regularly appears near the front.",
+  "new": "Fernando/Ferdinand was a dynastically and religiously widespread given name. The -ez patronymic became hereditary nationwide. On the INE top 10 Fernández regularly appears near the front.",
+  "reason": "Broken English word order",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "toledo",
+   "popular",
+   "names",
+   6,
+   "noteEn"
+  ],
+  "old": "Sancho was a medieval leading given name in Castile and Navarre. The patronymic became hereditary and nationwide common. INE counts Sánchez among the top 10 first apellidos.",
+  "new": "Sancho was a medieval leading given name in Castile and Navarre. The patronymic became hereditary and common nationwide. INE counts Sánchez among the top 10 first apellidos.",
+  "reason": "Broken English word order",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "valencia",
+   "leadDe"
+  ],
+  "old": "Für Valencia zeigt dieser Abschnitt die INE-landesweite Häufigkeit der ersten Nachnamen (Einwohner 2025) — keinen Stadtzensus — sowie einflussreiche Häuser mit dokumentiertem Stadt- oder Regionalbezug.",
+  "new": "Für Valencia zeigt dieser Abschnitt die landesweite INE-Häufigkeit der ersten Nachnamen (Einwohner 2025) — keinen Stadtzensus — sowie einflussreiche Häuser mit dokumentiertem Stadt- oder Regionalbezug.",
+  "reason": "German: broken compound 'INE-landesweite'; city name accents (Mérida, Logroño).",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "valencia",
+   "popular",
+   "names",
+   2,
+   "originEn"
+  ],
+  "old": "González means “son of Gonzalo” ( -ez patronymic).",
+  "new": "González means “son of Gonzalo” (-ez patronymic).",
+  "reason": "Stray space",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "valencia",
+   "popular",
+   "names",
+   3,
+   "noteEn"
+  ],
+  "old": "Fernando/Ferdinand was a dynastically and religiously widespread given name. The -ez patronymic became nationwide hereditary. On the INE top 10 Fernández regularly appears near the front.",
+  "new": "Fernando/Ferdinand was a dynastically and religiously widespread given name. The -ez patronymic became hereditary nationwide. On the INE top 10 Fernández regularly appears near the front.",
+  "reason": "Broken English word order",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "valencia",
+   "popular",
+   "names",
+   6,
+   "noteEn"
+  ],
+  "old": "Sancho was a medieval leading given name in Castile and Navarre. The patronymic became hereditary and nationwide common. INE counts Sánchez among the top 10 first apellidos.",
+  "new": "Sancho was a medieval leading given name in Castile and Navarre. The patronymic became hereditary and common nationwide. INE counts Sánchez among the top 10 first apellidos.",
+  "reason": "Broken English word order",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "valencia",
+   "powerful",
+   0,
+   "source"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Valencia",
+  "new": "https://es.wikipedia.org/wiki/Tr%C3%A9nor",
+  "reason": "City page does not name Trénor.",
+  "source": "https://es.wikipedia.org/wiki/Tr%C3%A9nor"
+ },
+ {
+  "file": "family",
+  "path": [
+   "valencia",
+   "powerful",
+   1,
+   "aboutDe"
+  ],
+  "old": "Kulturelles Kapital und späteres Museumsvermögen binden den Namen an Valencia. Es ist keine klassische Finanzdynastie, aber eine klar benannte einflussreiche Familie der Stadt. Der Stadtbezug ist eindeutig.",
+  "new": "Der Maler Joaquín Sorolla (1863–1923) wurde in Valencia geboren. Es ist keine klassische Finanzdynastie, aber eine klar benannte Familie mit eindeutigem Stadtbezug; das Museo Sorolla befindet sich in seinem früheren Haus in Madrid.",
+  "reason": "'Museum wealth binds the name to Valencia' misleads: the museum is in Madrid.",
+  "source": "https://en.wikipedia.org/wiki/Joaqu%C3%ADn_Sorolla"
+ },
+ {
+  "file": "family",
+  "path": [
+   "valencia",
+   "powerful",
+   1,
+   "aboutEn"
+  ],
+  "old": "Cultural capital and later museum wealth bind the name to Valencia. It is not a classic finance dynasty, but a clearly named influential family of the city. The city link is clear.",
+  "new": "The painter Joaquín Sorolla (1863–1923) was born in Valencia. It is not a classic finance dynasty, but a clearly named family with a clear city link; the Sorolla Museum is in his former house in Madrid.",
+  "reason": "'Museum wealth binds the name to Valencia' misleads: the museum is in Madrid.",
+  "source": "https://en.wikipedia.org/wiki/Joaqu%C3%ADn_Sorolla"
+ },
+ {
+  "file": "family",
+  "path": [
+   "valencia",
+   "powerful",
+   1,
+   "name"
+  ],
+  "old": "Sorolla (kulturell; Vermögen begrenzter)",
+  "new": "Sorolla",
+  "reason": "Editorial German note shown as part of the name.",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "valencia",
+   "powerful",
+   4,
+   "source"
+  ],
+  "old": "https://en.wikipedia.org/wiki/History_of_Valencia",
+  "new": "https://www.boluda.com.es/en/the-corporation/",
+  "reason": "City history page does not name Boluda.",
+  "source": "https://www.boluda.com.es/en/the-corporation/"
+ },
+ {
+  "file": "family",
+  "path": [
+   "valladolid",
+   "leadDe"
+  ],
+  "old": "Für Valladolid zeigt dieser Abschnitt die INE-landesweite Häufigkeit der ersten Nachnamen (Einwohner 2025) — keinen Stadtzensus — sowie einflussreiche Häuser mit dokumentiertem Stadt- oder Regionalbezug.",
+  "new": "Für Valladolid zeigt dieser Abschnitt die landesweite INE-Häufigkeit der ersten Nachnamen (Einwohner 2025) — keinen Stadtzensus — sowie einflussreiche Häuser mit dokumentiertem Stadt- oder Regionalbezug.",
+  "reason": "German: broken compound 'INE-landesweite'; city name accents (Mérida, Logroño).",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "valladolid",
+   "popular",
+   "names",
+   2,
+   "originEn"
+  ],
+  "old": "González means “son of Gonzalo” ( -ez patronymic).",
+  "new": "González means “son of Gonzalo” (-ez patronymic).",
+  "reason": "Stray space",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "valladolid",
+   "popular",
+   "names",
+   3,
+   "noteEn"
+  ],
+  "old": "Fernando/Ferdinand was a dynastically and religiously widespread given name. The -ez patronymic became nationwide hereditary. On the INE top 10 Fernández regularly appears near the front.",
+  "new": "Fernando/Ferdinand was a dynastically and religiously widespread given name. The -ez patronymic became hereditary nationwide. On the INE top 10 Fernández regularly appears near the front.",
+  "reason": "Broken English word order",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "valladolid",
+   "popular",
+   "names",
+   6,
+   "noteEn"
+  ],
+  "old": "Sancho was a medieval leading given name in Castile and Navarre. The patronymic became hereditary and nationwide common. INE counts Sánchez among the top 10 first apellidos.",
+  "new": "Sancho was a medieval leading given name in Castile and Navarre. The patronymic became hereditary and common nationwide. INE counts Sánchez among the top 10 first apellidos.",
+  "reason": "Broken English word order",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "valladolid",
+   "powerful",
+   0,
+   "aboutDe"
+  ],
+  "old": "Francisco de Sandoval y Rojas (1553–1625), 1. Herzog von Lerma und Günstling Philipps III., erwarb in Valladolid den ehemaligen Palast der Grafen von Fuensaldaña als Quartier der Lerma-Alcaldes und prägte die königliche Residenzzeit der Stadt. Hofpatronage und Herzogstitel trugen enormen Einfluss.",
+  "new": "Francisco de Sandoval y Rojas (1553–1625), 1. Herzog von Lerma und Günstling Philipps III., bewog den König, den Hof 1601 von Madrid nach Valladolid zu verlegen, wo er bis 1606 blieb. Lerma starb 1625 in Valladolid.",
+  "reason": "'Palace of Fuensaldaña for the Lerma alcaldes' not in source and garbled.",
+  "source": "https://es.wikipedia.org/wiki/Francisco_de_Sandoval_y_Rojas"
+ },
+ {
+  "file": "family",
+  "path": [
+   "valladolid",
+   "powerful",
+   0,
+   "aboutEn"
+  ],
+  "old": "Francisco de Sandoval y Rojas (1553–1625), 1st Duke of Lerma and favourite of Philip III, acquired in Valladolid the former palace of the Counts of Fuensaldaña as quarters for the Lerma alcaldes and shaped the city’s royal-residence years. Court patronage and the ducal title carried huge influence.",
+  "new": "Francisco de Sandoval y Rojas (1553–1625), 1st Duke of Lerma and favourite of Philip III, persuaded the king to move the court from Madrid to Valladolid in 1601, where it stayed until 1606. Lerma died in Valladolid in 1625.",
+  "reason": "'Palace of Fuensaldaña for the Lerma alcaldes' not in source and garbled.",
+  "source": "https://es.wikipedia.org/wiki/Francisco_de_Sandoval_y_Rojas"
+ },
+ {
+  "file": "family",
+  "path": [
+   "valladolid",
+   "powerful",
+   0,
+   "originDe"
+  ],
+  "old": "Francisco de Sandoval y Rojas, 1. Herzog von Lerma; Valladolid-Paläste.",
+  "new": "Francisco de Sandoval y Rojas, 1. Herzog von Lerma, holte den Königshof nach Valladolid.",
+  "reason": "DE was a fragment; 'Valladolid palaces' vague.",
+  "source": "https://es.wikipedia.org/wiki/Francisco_de_Sandoval_y_Rojas"
+ },
+ {
+  "file": "family",
+  "path": [
+   "valladolid",
+   "powerful",
+   0,
+   "originEn"
+  ],
+  "old": "Francisco de Sandoval y Rojas, 1st Duke of Lerma; Valladolid palaces.",
+  "new": "Francisco de Sandoval y Rojas, 1st Duke of Lerma, brought the royal court to Valladolid.",
+  "reason": "DE was a fragment; 'Valladolid palaces' vague.",
+  "source": "https://es.wikipedia.org/wiki/Francisco_de_Sandoval_y_Rojas"
+ },
+ {
+  "file": "family",
+  "path": [
+   "valladolid",
+   "powerful",
+   0,
+   "source"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Francisco_G%C3%B3mez_de_Sandoval,_1st_Duke_of_Lerma",
+  "new": "https://es.wikipedia.org/wiki/Francisco_de_Sandoval_y_Rojas",
+  "reason": "Supports the court move to Valladolid.",
+  "source": "https://es.wikipedia.org/wiki/Francisco_de_Sandoval_y_Rojas"
+ },
+ {
+  "file": "family",
+  "path": [
+   "valladolid",
+   "powerful",
+   1,
+   "aboutDe"
+  ],
+  "old": "Die Enríquez stellten die erblichen Admirale von Kastilien; Alfonso Enríquez und Juana de Mendoza hielten Besitz an der Calle Piñonería in Valladolid. Fadrique Enríquez de Mendoza, 2. Admiral, starb in Torrelobatón in der Provinz Valladolid. Land- und Seeämter trugen den Stand.",
+  "new": "Die Enríquez stellten die Admirale von Kastilien und hatten Herrschaften in der heutigen Provinz Valladolid, darunter Medina de Rioseco und Torrelobatón. Juana Enríquez, eine Urenkelin des Gründers der Linie, heiratete Johann II. von Aragonien und wurde die Mutter Ferdinands II.",
+  "reason": "Calle Piñonería and death at Torrelobatón are not in the source (Valladolid not named).",
+  "source": "https://en.wikipedia.org/wiki/House_of_Enr%C3%ADquez"
+ },
+ {
+  "file": "family",
+  "path": [
+   "valladolid",
+   "powerful",
+   1,
+   "aboutEn"
+  ],
+  "old": "The Enríquez supplied the hereditary Admirals of Castile; Alfonso Enríquez and Juana de Mendoza held property on Calle Piñonería in Valladolid. Fadrique Enríquez de Mendoza, the second Admiral, died at Torrelobatón in Valladolid province. Land and naval office carried their standing.",
+  "new": "The Enríquez supplied the Admirals of Castile and held lordships in today's Valladolid province, including Medina de Rioseco and Torrelobatón. Juana Enríquez, a great-granddaughter of the founder of the line, married John II of Aragon and was the mother of Ferdinand II.",
+  "reason": "Calle Piñonería and death at Torrelobatón are not in the source (Valladolid not named).",
+  "source": "https://en.wikipedia.org/wiki/House_of_Enr%C3%ADquez"
+ },
+ {
+  "file": "family",
+  "path": [
+   "valladolid",
+   "powerful",
+   1,
+   "originDe"
+  ],
+  "old": "Enríquez, Admirale von Kastilien; Besitz in Valladolid.",
+  "new": "Enríquez, Admirale von Kastilien; Herrschaften in der heutigen Provinz Valladolid.",
+  "reason": "Property in Valladolid city not in source.",
+  "source": "https://en.wikipedia.org/wiki/House_of_Enr%C3%ADquez"
+ },
+ {
+  "file": "family",
+  "path": [
+   "valladolid",
+   "powerful",
+   1,
+   "originEn"
+  ],
+  "old": "Enríquez, Admirals of Castile; property in Valladolid.",
+  "new": "Enríquez, Admirals of Castile; lordships in today's Valladolid province.",
+  "reason": "Property in Valladolid city not in source.",
+  "source": "https://en.wikipedia.org/wiki/House_of_Enr%C3%ADquez"
+ },
+ {
+  "file": "family",
+  "path": [
+   "valladolid",
+   "powerful",
+   3,
+   "aboutDe"
+  ],
+  "old": "Die Grafen von Benavente aus dem Haus Pimentel gehörten zu den großen kastilischen Adelshäusern und ließen ab 1515 in Valladolid den Palacio de los Condes de Benavente an der Plaza de la Trinidad errichten. Der Palast diente als Hofschauplatz und Residenz Philipps II. (1559) und Philipps III. (1601); hier wurden die spätere französische Königin Anna und 1603 die Infantin María geboren. Unter Juan Francisco Alonso Pimentel beherbergte er die beste private Kunstsammlung, die es in Valladolid gab.",
+  "new": "Die Grafen von Benavente aus dem Haus Pimentel gehörten zu den großen kastilischen Adelshäusern und ließen ab 1515 in Valladolid ihren Palast an der Plaza de la Trinidad errichten. Der Palast diente häufig als königliche Residenz, so 1559 Philipp II. und später Philipp III. Er beherbergte außerdem eine der bedeutendsten Gemälde- und Skulpturensammlungen mit Werken von Bosch, Tizian, El Greco, Caravaggio und Rubens.",
+  "reason": "Wrong: source says the infantas were born in the Cobos palace (royal palace), not here; collection not tied to Juan Francisco.",
+  "source": "https://www.elnortedecastilla.es/valladolid/el-cronista/palacio-siglo-sede-20201103213216-nt.html"
+ },
+ {
+  "file": "family",
+  "path": [
+   "valladolid",
+   "powerful",
+   3,
+   "aboutEn"
+  ],
+  "old": "The Counts of Benavente of the House of Pimentel were one of the great noble houses of Castile and from 1515 built the Palacio de los Condes de Benavente on the Plaza de la Trinidad in Valladolid. The palace was a court setting and residence of Philip II (1559) and Philip III (1601); Anne, later queen of France, and in 1603 the Infanta María were born there. Under Juan Francisco Alonso Pimentel it housed the finest private art collection Valladolid ever had.",
+  "new": "The Counts of Benavente of the House of Pimentel were one of the great noble houses of Castile and from 1515 built their palace on the Plaza de la Trinidad in Valladolid. The palace often served as a royal residence, for Philip II in 1559 and later for Philip III. It also housed one of the most important collections of painting and sculpture, with works by Bosch, Titian, El Greco, Caravaggio and Rubens.",
+  "reason": "Wrong: source says the infantas were born in the Cobos palace (royal palace), not here; collection not tied to Juan Francisco.",
+  "source": "https://www.elnortedecastilla.es/valladolid/el-cronista/palacio-siglo-sede-20201103213216-nt.html"
+ },
+ {
+  "file": "family",
+  "path": [
+   "valladolid",
+   "powerful",
+   4,
+   "aboutDe"
+  ],
+  "old": "Fabio Nelli de Espinosa (1533–1611) wurde in Valladolid geboren und stammte väterlicherseits aus einer sienischen Finanzfamilie. Er baute in Valladolid den Palacio de Fabio Nelli, das bedeutendste klassizistische Renaissancepalais der Stadt, mit Pedro de Mazuecos el Mozo als Architekt. 1595 gründete er ein Majorat zugunsten seiner Tochter Damiana; der Palast beherbergt heute das Museo de Valladolid.",
+  "new": "Fabio Nelli de Espinosa (1533–1611) wurde in Valladolid geboren und stammte väterlicherseits aus einer sienischen Finanzfamilie. Er baute in Valladolid den Palacio de Fabio Nelli, das bedeutendste klassizistische Renaissancepalais der Stadt, an dem unter anderem Pedro de Mazuecos el Mozo als Architekt mitwirkte. 1595 gründete er ein Majorat zugunsten seiner Tochter Damiana; der Palast beherbergt heute das Museo de Valladolid.",
+  "reason": "Several architects.",
+  "source": "https://es.wikipedia.org/wiki/Palacio_de_Fabio_Nelli"
+ },
+ {
+  "file": "family",
+  "path": [
+   "valladolid",
+   "powerful",
+   4,
+   "aboutEn"
+  ],
+  "old": "Fabio Nelli de Espinosa (1533–1611) was born in Valladolid; on his father’s side he came from a Sienese banking family. He had the Palacio de Fabio Nelli built in Valladolid, the city’s leading classicising Renaissance palace, with Pedro de Mazuecos el Mozo as architect. In 1595 he founded an entailed estate for his daughter Damiana; the palace now houses the Museo de Valladolid.",
+  "new": "Fabio Nelli de Espinosa (1533–1611) was born in Valladolid; on his father’s side he came from a Sienese banking family. He had the Palacio de Fabio Nelli built in Valladolid, the city’s leading classicising Renaissance palace, with Pedro de Mazuecos el Mozo among its architects. In 1595 he founded an entailed estate for his daughter Damiana; the palace now houses the Museo de Valladolid.",
+  "reason": "Several architects.",
+  "source": "https://es.wikipedia.org/wiki/Palacio_de_Fabio_Nelli"
+ },
+ {
+  "file": "family",
+  "path": [
+   "vitoria",
+   "leadDe"
+  ],
+  "old": "Für Vitoria zeigt dieser Abschnitt die INE-landesweite Häufigkeit der ersten Nachnamen (Einwohner 2025) — keinen Stadtzensus — sowie einflussreiche Häuser mit dokumentiertem Stadt- oder Regionalbezug.",
+  "new": "Für Vitoria zeigt dieser Abschnitt die landesweite INE-Häufigkeit der ersten Nachnamen (Einwohner 2025) — keinen Stadtzensus — sowie einflussreiche Häuser mit dokumentiertem Stadt- oder Regionalbezug.",
+  "reason": "German: broken compound 'INE-landesweite'; city name accents (Mérida, Logroño).",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "vitoria",
+   "popular",
+   "names",
+   2,
+   "originEn"
+  ],
+  "old": "González means “son of Gonzalo” ( -ez patronymic).",
+  "new": "González means “son of Gonzalo” (-ez patronymic).",
+  "reason": "Stray space",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "vitoria",
+   "popular",
+   "names",
+   3,
+   "noteEn"
+  ],
+  "old": "Fernando/Ferdinand was a dynastically and religiously widespread given name. The -ez patronymic became nationwide hereditary. On the INE top 10 Fernández regularly appears near the front.",
+  "new": "Fernando/Ferdinand was a dynastically and religiously widespread given name. The -ez patronymic became hereditary nationwide. On the INE top 10 Fernández regularly appears near the front.",
+  "reason": "Broken English word order",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "vitoria",
+   "popular",
+   "names",
+   6,
+   "noteEn"
+  ],
+  "old": "Sancho was a medieval leading given name in Castile and Navarre. The patronymic became hereditary and nationwide common. INE counts Sánchez among the top 10 first apellidos.",
+  "new": "Sancho was a medieval leading given name in Castile and Navarre. The patronymic became hereditary and common nationwide. INE counts Sánchez among the top 10 first apellidos.",
+  "reason": "Broken English word order",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "vitoria",
+   "powerful",
+   0,
+   "source"
+  ],
+  "old": "https://tourism.euskadi.eus/en/cultural-heritage/mendoza-tower/webtur00-contrec/en/",
+  "new": "https://en.wikipedia.org/wiki/Tower_of_Mendoza",
+  "reason": "Dead page (404).",
+  "source": "https://en.wikipedia.org/wiki/Tower_of_Mendoza"
+ },
+ {
+  "file": "family",
+  "path": [
+   "vitoria",
+   "powerful",
+   1,
+   "aboutDe"
+  ],
+  "old": "Die Urquijo bauten ein führendes baskisches Bank- und Unternehmensvermögen auf und hatten starke Álava-/Vitoria-Bezüge. Finanzkapital trug nationalen Einfluss. Vitoria-Gasteiz war Regionalbezug.",
+  "new": "Estanislao de Urquijo y Landaluce, 1816 in Murga in Álava geboren, erwarb in Madrid als Bankier und Unternehmer ein großes Vermögen und wurde 1871 Marqués de Urquijo. Von 1871 bis 1873 war er Diputado General (Präsident der Provinzvertretung) von Álava.",
+  "reason": "City page does not name Urquijo.",
+  "source": "https://es.wikipedia.org/wiki/Estanislao_de_Urquijo_y_Landaluce"
+ },
+ {
+  "file": "family",
+  "path": [
+   "vitoria",
+   "powerful",
+   1,
+   "aboutEn"
+  ],
+  "old": "The Urquijo built a leading Basque banking and business fortune with strong Álava/Vitoria ties. Financial capital carried national influence. Vitoria-Gasteiz was the regional reference.",
+  "new": "Estanislao de Urquijo y Landaluce, born in Murga in Álava in 1816, made a large fortune in Madrid as a banker and businessman and became Marquess of Urquijo in 1871. From 1871 to 1873 he was diputado general (head of the provincial government) of Álava.",
+  "reason": "City page does not name Urquijo.",
+  "source": "https://es.wikipedia.org/wiki/Estanislao_de_Urquijo_y_Landaluce"
+ },
+ {
+  "file": "family",
+  "path": [
+   "vitoria",
+   "powerful",
+   1,
+   "originDe"
+  ],
+  "old": "Die Urquijo waren eine einflussreiche baskische Bankiers- und Unternehmerfamilie mit Álava-Bezug.",
+  "new": "Die Urquijo waren eine Bankiers- und Unternehmerfamilie mit Wurzeln in Álava.",
+  "reason": "City page does not name Urquijo.",
+  "source": "https://es.wikipedia.org/wiki/Estanislao_de_Urquijo_y_Landaluce"
+ },
+ {
+  "file": "family",
+  "path": [
+   "vitoria",
+   "powerful",
+   1,
+   "originEn"
+  ],
+  "old": "The Urquijo were an influential Basque banking and business family with Álava ties.",
+  "new": "The Urquijo were a banking and business family with roots in Álava.",
+  "reason": "City page does not name Urquijo.",
+  "source": "https://es.wikipedia.org/wiki/Estanislao_de_Urquijo_y_Landaluce"
+ },
+ {
+  "file": "family",
+  "path": [
+   "vitoria",
+   "powerful",
+   1,
+   "source"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Vitoria-Gasteiz",
+  "new": "https://es.wikipedia.org/wiki/Estanislao_de_Urquijo_y_Landaluce",
+  "reason": "City page does not name Urquijo.",
+  "source": "https://es.wikipedia.org/wiki/Estanislao_de_Urquijo_y_Landaluce"
+ },
+ {
+  "file": "family",
+  "path": [
+   "vitoria",
+   "powerful",
+   2,
+   "aboutDe"
+  ],
+  "old": "Provinzname und Familienname überschneiden sich in der Regionalgeschichte. Land- und Amtsrechte trugen Status. Der Bezug zur Stadt ist der Hauptstadtsitz.",
+  "new": "Miguel Ricardo de Álava y Esquível (1772–1843), in Vitoria als Sohn einer Adelsfamilie geboren, war Militär, Politiker und Diplomat und ist als General Álava bekannt.",
+  "reason": "City page does not support the claims.",
+  "source": "https://es.wikipedia.org/wiki/Miguel_Ricardo_de_%C3%81lava"
+ },
+ {
+  "file": "family",
+  "path": [
+   "vitoria",
+   "powerful",
+   2,
+   "aboutEn"
+  ],
+  "old": "Province name and family name overlap in regional history. Land and office rights carried status. The city link is the capital seat.",
+  "new": "Miguel Ricardo de Álava y Esquível (1772–1843), born in Vitoria into a noble family, was a soldier, politician and diplomat and is known as General Álava.",
+  "reason": "City page does not support the claims.",
+  "source": "https://es.wikipedia.org/wiki/Miguel_Ricardo_de_%C3%81lava"
+ },
+ {
+  "file": "family",
+  "path": [
+   "vitoria",
+   "powerful",
+   2,
+   "name"
+  ],
+  "old": "Álava / Casa de Álava lineages",
+  "new": "Álava",
+  "reason": "Half-English editorial name ('Álava / Casa de Álava lineages').",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "vitoria",
+   "powerful",
+   2,
+   "source"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Vitoria-Gasteiz",
+  "new": "https://es.wikipedia.org/wiki/Miguel_Ricardo_de_%C3%81lava",
+  "reason": "City page does not name the family.",
+  "source": "https://es.wikipedia.org/wiki/Miguel_Ricardo_de_%C3%81lava"
+ },
+ {
+  "file": "family",
+  "path": [
+   "vitoria",
+   "powerful",
+   3,
+   "originDe"
+  ],
+  "old": "Ajuria Enea, der Amtssitz des lehendakari in Vitoria, trägt einen Familien-/Hausnamen der lokalen Elitegeschichte.",
+  "new": "Ajuria Enea, der Amtssitz des Lehendakari in Vitoria, trägt einen Familien-/Hausnamen der lokalen Elitegeschichte.",
+  "reason": "German capitalisation.",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "zaragoza",
+   "leadDe"
+  ],
+  "old": "Für Zaragoza zeigt dieser Abschnitt die INE-landesweite Häufigkeit der ersten Nachnamen (Einwohner 2025) — keinen Stadtzensus — sowie einflussreiche Häuser mit dokumentiertem Stadt- oder Regionalbezug.",
+  "new": "Für Zaragoza zeigt dieser Abschnitt die landesweite INE-Häufigkeit der ersten Nachnamen (Einwohner 2025) — keinen Stadtzensus — sowie einflussreiche Häuser mit dokumentiertem Stadt- oder Regionalbezug.",
+  "reason": "German: broken compound 'INE-landesweite'; city name accents (Mérida, Logroño).",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "zaragoza",
+   "popular",
+   "names",
+   2,
+   "originEn"
+  ],
+  "old": "González means “son of Gonzalo” ( -ez patronymic).",
+  "new": "González means “son of Gonzalo” (-ez patronymic).",
+  "reason": "Stray space",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "zaragoza",
+   "popular",
+   "names",
+   3,
+   "noteEn"
+  ],
+  "old": "Fernando/Ferdinand was a dynastically and religiously widespread given name. The -ez patronymic became nationwide hereditary. On the INE top 10 Fernández regularly appears near the front.",
+  "new": "Fernando/Ferdinand was a dynastically and religiously widespread given name. The -ez patronymic became hereditary nationwide. On the INE top 10 Fernández regularly appears near the front.",
+  "reason": "Broken English word order",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "zaragoza",
+   "popular",
+   "names",
+   6,
+   "noteEn"
+  ],
+  "old": "Sancho was a medieval leading given name in Castile and Navarre. The patronymic became hereditary and nationwide common. INE counts Sánchez among the top 10 first apellidos.",
+  "new": "Sancho was a medieval leading given name in Castile and Navarre. The patronymic became hereditary and common nationwide. INE counts Sánchez among the top 10 first apellidos.",
+  "reason": "Broken English word order",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "zaragoza",
+   "powerful",
+   0,
+   "source"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Duke_of_H%C3%ADjar",
+  "new": "https://es.wikipedia.org/wiki/Ducado_de_H%C3%ADjar",
+  "reason": "Old page names neither Zaragoza nor Aragon; this one gives creation by Ferdinand II of Aragon and the ducal archive in Zaragoza.",
+  "source": "https://es.wikipedia.org/wiki/Ducado_de_H%C3%ADjar"
+ },
+ {
+  "file": "family",
+  "path": [
+   "zaragoza",
+   "powerful",
+   2,
+   "aboutDe"
+  ],
+  "old": "Mittelalterliche und frühneuzeitliche Macht band sie an Zaragoza und Aragon. Land und Ämter sicherten Status.",
+  "new": "Mittelalterliche und frühneuzeitliche Macht band sie an Zaragoza und Aragonien. Land und Ämter sicherten Status.",
+  "reason": "German name of Aragon.",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "zaragoza",
+   "powerful",
+   2,
+   "aboutEn"
+  ],
+  "old": "Medieval and early-modern power tied them to Zaragoza and Aragon. Land and offices secured status. The name ranks among the region’s clearest houses.",
+  "new": "Medieval and early-modern power tied them to Zaragoza and Aragon. Land and offices secured status.",
+  "reason": "EN sentence has no DE counterpart.",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "zaragoza",
+   "powerful",
+   2,
+   "source"
+  ],
+  "old": "https://en.wikipedia.org/wiki/House_of_Luna",
+  "new": "https://es.wikipedia.org/wiki/Casa_de_Luna",
+  "reason": "Dead page (404).",
+  "source": "https://es.wikipedia.org/wiki/Casa_de_Luna"
+ },
+ {
+  "file": "family",
+  "path": [
+   "zaragoza",
+   "powerful",
+   3,
+   "aboutDe"
+  ],
+  "old": "Die Herren von Albarracín prägten den aragonesischen Grenzadel; die Stadt Albarracín und der Raum um Saragossa gehörten zu ihrem Herrschaftsfeld. Feudalmacht trug regionalen Status. Saragossa blieb politischer Bezug Aragoniens.",
+  "new": "Die Herren von Albarracín aus dem Haus Azagra prägten den aragonesischen Grenzadel. 1284 eroberte Peter III. von Aragonien die Herrschaft und setzte das Haus Azagra ab.",
+  "reason": "Source does not support that the Zaragoza area belonged to the lordship.",
+  "source": "https://en.wikipedia.org/wiki/Albarrac%C3%ADn"
+ },
+ {
+  "file": "family",
+  "path": [
+   "zaragoza",
+   "powerful",
+   3,
+   "aboutEn"
+  ],
+  "old": "The lords of Albarracín shaped Aragonese frontier nobility; the town of Albarracín and the Zaragoza area belonged to their lordship field. Feudal power carried regional status. Zaragoza remained Aragon’s political reference.",
+  "new": "The lords of Albarracín from the House of Azagra shaped Aragonese frontier nobility. In 1284 Peter III of Aragon conquered the lordship and deposed the House of Azagra.",
+  "reason": "Source does not support that the Zaragoza area belonged to the lordship.",
+  "source": "https://en.wikipedia.org/wiki/Albarrac%C3%ADn"
+ },
+ {
+  "file": "family",
+  "path": [
+   "zaragoza",
+   "powerful",
+   4,
+   "aboutDe"
+  ],
+  "old": "Adelstitel und Landrenten trugen das Vermögen. Die Hauptstadt Aragoniens war ihr politischer Horizont. Der Name erscheint in Adelsregistern.",
+  "new": "Die Grafen von Sástago ließen 1570–1574 ihren Palast am Coso in Saragossa errichten; Auftraggeber war Artal de Alagón, Graf von Sástago und Vizekönig von Aragonien. Der Palast gehört heute der Provinzverwaltung (Diputación Provincial).",
+  "reason": "Source was only the city page; replaced with facts about the family.",
+  "source": "https://es.wikipedia.org/wiki/Palacio_de_S%C3%A1stago"
+ },
+ {
+  "file": "family",
+  "path": [
+   "zaragoza",
+   "powerful",
+   4,
+   "aboutEn"
+  ],
+  "old": "Noble titles and land rents built their fortune. Aragon’s capital was their political horizon. The name appears in noble registers.",
+  "new": "The Counts of Sástago had their palace on the Coso in Zaragoza built in 1570–1574, commissioned by Artal de Alagón, Count of Sástago and viceroy of Aragon. Today the palace belongs to the provincial government (Diputación Provincial).",
+  "reason": "Source was only the city page; replaced with facts about the family.",
+  "source": "https://es.wikipedia.org/wiki/Palacio_de_S%C3%A1stago"
+ },
+ {
+  "file": "family",
+  "path": [
+   "zaragoza",
+   "powerful",
+   4,
+   "source"
+  ],
+  "old": "https://en.wikipedia.org/wiki/Zaragoza",
+  "new": "https://es.wikipedia.org/wiki/Palacio_de_S%C3%A1stago",
+  "reason": "City page does not support the family claims.",
+  "source": "https://es.wikipedia.org/wiki/Palacio_de_S%C3%A1stago"
  }
 ]
