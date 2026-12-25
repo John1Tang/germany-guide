@@ -1,6 +1,7 @@
 """Make small WebP copies of every photo one country uses, into next/img/<cc>/.
 
 Usage: python scripts/next/photos.py <de|cn|us|es|it|ru|uk> [--part i/n]
+       python scripts/next/photos.py --encode|--verify [--workers n] < list.json
 
 Widths: street view 480 and 800, city-life 800, sights and food 480, famous
 portraits 240; a photo in two roles gets both. Never upscaled (a narrower source
@@ -15,6 +16,12 @@ without a config in scripts/next/countries/ is read from its raw data files.
 Byte-identical originals share one set of copies, in the union of their widths.
 Unchanged photos are skipped (cache in the system temp folder, safe to delete).
 --part i/n only encodes slice i of n; a later run without it writes the manifest.
+
+--encode and --verify serve export-site.js (JSON on stdin and stdout). --encode takes
+[[original, width, quality], ...], makes each WebP from its original with the same
+steps as above, keeps it in a second cache beside the first (keyed by content, width,
+quality and encoder settings) and says where it is. --verify takes
+[[file, original, width, cache file], ...] and says what is wrong with each file.
 """
 import argparse
 import hashlib
@@ -22,21 +29,24 @@ import io
 import json
 import os
 import subprocess
+import sys
 import tempfile
 import time
 from concurrent.futures import ProcessPoolExecutor, as_completed
 from pathlib import Path
 
 import PIL
-from PIL import Image, ImageCms, ImageOps
+from PIL import Image, ImageCms, ImageOps, features
 
 ROOT = Path(__file__).resolve().parents[2]
 IMG = ROOT / "next" / "img"
 CACHE = Path(tempfile.gettempdir()) / "germany-guide-photos" / hashlib.sha256(
     str(ROOT).encode("utf-8")).hexdigest()[:12]
+EXPORT_CACHE = CACHE.parent / "export"  # keyed by content, so every checkout shares it
 QUALITY, METHOD = 75, 6
 VERSION = 1  # bump when the encoding steps change
 WORKERS = 6
+EXPORT_WORKERS = 3
 
 # cc: (data file prefix, global names for data, city life, famous people)
 COUNTRIES = {
@@ -109,12 +119,18 @@ def stem_for(cc, src):
     return "-".join(parts)
 
 
+def upright_size(opened):
+    """(width, height) of an opened image once its EXIF orientation is applied."""
+    width, height = opened.size
+    if opened.getexif().get(0x0112, 1) in (5, 6, 7, 8):
+        width, height = height, width
+    return width, height
+
+
 def load(path, largest):
     """(upright sRGB image, maybe decoded at reduced size; upright source size)."""
     with Image.open(path) as opened:
-        width, height = opened.size
-        if opened.getexif().get(0x0112, 1) in (5, 6, 7, 8):
-            width, height = height, width
+        width, height = upright_size(opened)
         # JPEG shortcut: decode smaller, but keep at least twice the largest target
         opened.draft(None, (2 * largest, 2 * largest))
         icc = opened.info.get("icc_profile")
@@ -141,6 +157,18 @@ def write_atomic(path, data):
     os.replace(tmp, path)
 
 
+def height_for(w, width, height):
+    return max(1, round(height * w / width))
+
+
+def encode(im, w, h, quality):
+    """WebP bytes of a loaded image at w x h."""
+    buf = io.BytesIO()
+    resized = im if (w, h) == im.size else im.resize((w, h), Image.LANCZOS)
+    resized.save(buf, "WEBP", quality=quality, method=METHOD)
+    return buf.getvalue()
+
+
 def convert(cc, src, widths, stem, cache_file):
     """Worker: make one photo's copies unless the cache says they are current."""
     Image.MAX_IMAGE_PIXELS = None  # local, trusted originals
@@ -160,11 +188,8 @@ def convert(cc, src, widths, stem, cache_file):
     im, (width, height) = load(path, max(widths))
     variants, skipped = [], []
     for w in sorted({min(t, width) for t in widths}):
-        h = max(1, round(height * w / width))
-        buf = io.BytesIO()
-        resized = im if (w, h) == im.size else im.resize((w, h), Image.LANCZOS)
-        resized.save(buf, "WEBP", quality=QUALITY, method=METHOD)
-        data = buf.getvalue()
+        h = height_for(w, width, height)
+        data = encode(im, w, h, QUALITY)
         if len(data) >= len(raw):
             skipped.append(f"{src} @ {w} ({len(data)} >= {len(raw)} bytes)")
             continue
@@ -174,6 +199,103 @@ def convert(cc, src, widths, stem, cache_file):
     entry = {"key": key, "bytes": len(raw), "variants": variants, "skipped": skipped}
     write_atomic(cache_file, json.dumps(entry).encode("utf-8"))
     return {**entry, "src": src, "encoded": True}
+
+
+def cached(path, size):
+    """The bytes of an export cache file, or None if it is missing, damaged or does not decode."""
+    try:
+        data = path.read_bytes()
+        if sha(data) != path.with_suffix(".sha256").read_text(encoding="ascii"):
+            return None
+        with Image.open(io.BytesIO(data)) as im:
+            im.load()
+            return data if im.format == "WEBP" and im.size == size else None
+    except Exception:  # anything unreadable counts as absent
+        return None
+
+
+def export_one(job):
+    """Worker: the cache file for one (original, width, quality), made if it is not there."""
+    src, w, quality = job
+    Image.MAX_IMAGE_PIXELS = None  # local, trusted originals
+    path = ROOT / src
+    if not path.is_file():
+        raise FileNotFoundError(f"original photo is missing: {src}")
+    try:
+        raw = path.read_bytes()
+        with Image.open(io.BytesIO(raw)) as opened:
+            width, height = upright_size(opened)
+        h = height_for(w, width, height)
+        settings = sha(f"{VERSION} {METHOD} {PIL.__version__} {features.version('webp')}".encode())
+        target = EXPORT_CACHE / f"{sha(raw)[:32]}-{w}-q{quality}-{settings[:8]}.webp"
+        data = cached(target, (w, h))
+        made = data is None
+        if made:
+            data = encode(load(path, w)[0], w, h, quality)
+            try:
+                write_atomic(target, data)
+                write_atomic(target.with_suffix(".sha256"), sha(data).encode("ascii"))
+            except PermissionError:  # Windows: another worker or export is reading this very file
+                if cached(target, (w, h)) != data:
+                    raise
+    except Exception as error:
+        raise RuntimeError(f"cannot encode {src}: {error}") from None
+    return {"file": str(target), "sha": sha(data), "w": w, "h": h, "encoded": made}
+
+
+def verify_one(job):
+    """Worker: what is wrong with one photo of the exported copy (None: nothing)."""
+    file, src, w, cache_file = job
+    Image.MAX_IMAGE_PIXELS = None
+    try:
+        data = Path(file).read_bytes()
+        with Image.open(io.BytesIO(data)) as im:
+            im.load()
+            got = im.size
+        with Image.open(ROOT / src) as original:
+            width, height = upright_size(original)
+        if got[0] != w:
+            return f"{file}: {got[0]} px wide, wanted {w}"
+        if abs(got[1] - height * w / width) > 1:
+            return f"{file}: {got[0]}x{got[1]} is not the shape of {src} ({width}x{height})"
+        if data != Path(cache_file).read_bytes():
+            return f"{file}: differs from its cache file {cache_file}"
+    except Exception as error:
+        return f"{file} (from {src}): {error}"
+
+
+def below_normal_priority():
+    """Pool initializer: the export must not slow down whatever else this computer runs."""
+    if os.name != "nt":
+        os.nice(5)
+        return
+    import ctypes
+    from ctypes import wintypes
+    kernel = ctypes.WinDLL("kernel32", use_last_error=True)
+    kernel.GetCurrentProcess.restype = wintypes.HANDLE
+    kernel.SetPriorityClass.argtypes = (wintypes.HANDLE, wintypes.DWORD)
+    if not kernel.SetPriorityClass(kernel.GetCurrentProcess(), 0x4000):  # BELOW_NORMAL
+        raise ctypes.WinError(ctypes.get_last_error())
+
+
+def serve(worker, workers):
+    """--encode / --verify: a JSON list on stdin, the worker's results on stdout in the same order."""
+    jobs = [tuple(job) for job in json.load(sys.stdin)]
+    EXPORT_CACHE.mkdir(parents=True, exist_ok=True)
+    unique = list(dict.fromkeys(jobs))  # two workers must not write one cache file
+    start, results = time.monotonic(), []
+    with ProcessPoolExecutor(max_workers=workers, initializer=below_normal_priority) as pool:
+        try:
+            for result in pool.map(worker, unique, chunksize=8):
+                results.append(result)
+                if len(results) % 500 == 0 or len(results) == len(unique):
+                    print(f"photos: {len(results)}/{len(unique)}, {time.monotonic() - start:.0f} s",
+                          file=sys.stderr, flush=True)
+        except (FileNotFoundError, RuntimeError) as error:
+            pool.shutdown(wait=True, cancel_futures=True)
+            raise SystemExit(str(error))
+    by_job = dict(zip(unique, results))
+    json.dump([by_job[job] for job in jobs], sys.stdout)
 
 
 def attribution_rows():
@@ -245,9 +367,21 @@ def write_attribution(cc, photos):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    parser.add_argument("cc", choices=COUNTRIES)
+    parser.add_argument("cc", nargs="?", choices=COUNTRIES)
     parser.add_argument("--part", metavar="i/n", help="only encode slice i of n")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--encode", action="store_true", help="for export-site.js, see above")
+    mode.add_argument("--verify", action="store_true", help="for export-site.js, see above")
+    parser.add_argument("--workers", type=int, default=EXPORT_WORKERS,
+                        help="worker processes of --encode and --verify")
     args = parser.parse_args()
+    if args.encode or args.verify:
+        if args.cc or args.part or args.workers < 1:
+            parser.error("--encode and --verify take no country and no --part; --workers is at least 1")
+        serve(export_one if args.encode else verify_one, args.workers)
+        return
+    if not args.cc:
+        parser.error("name a country")
     cc, start = args.cc, time.monotonic()
     out, cache = IMG / cc, CACHE / cc
     out.mkdir(parents=True, exist_ok=True)
