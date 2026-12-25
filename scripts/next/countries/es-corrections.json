@@ -21540,6 +21540,32 @@
    "barcelona",
    "powerful",
    3,
+   "aboutDe"
+  ],
+  "old": "Immobilien und Statusbauten zeigten Familienkapital. Modernisme-Häuser waren soziale Machtzeichen. Sie stehen für Barcelonas Grundstücksreichtum.",
+  "new": "Immobilien und Statusbauten zeigten Familienkapital in Barcelona. Modernisme-Häuser waren soziale Machtzeichen.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label; corrected after the second check",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "barcelona",
+   "powerful",
+   3,
+   "aboutEn"
+  ],
+  "old": "Property and status buildings showed family capital. Modernisme houses were social power signs. They stand for Barcelona real-estate wealth.",
+  "new": "Property and status buildings showed family capital in Barcelona. Modernisme houses were social power signs.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label; corrected after the second check",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "barcelona",
+   "powerful",
+   3,
    "source"
   ],
   "old": "https://en.wikipedia.org/wiki/Casa_Mil%C0%A0",
@@ -21558,6 +21584,19 @@
   "old": "López (José Elías / modern Catalan capital",
   "new": "López (Marqués de Comillas)",
   "reason": "Broken name with unclosed bracket and editorial note.",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "barcelona",
+   "powerful",
+   4,
+   "originDe"
+  ],
+  "old": "Antonio López y López (Marqués de Comillas) war ein katalanischer Schifffahrts- und Kolonialunternehmer mit Barcelona-Bezug.",
+  "new": "Antonio López y López (Marqués de Comillas) war ein katalanischer Schifffahrts- und Kolonialunternehmer mit Verbindung zu Barcelona.",
+  "reason": "German: half-English compound",
   "source": null
  },
  {
@@ -21711,12 +21750,64 @@
    "las-palmas",
    "powerful",
    0,
+   "aboutDe"
+  ],
+  "old": "Fernando León y Castillo (1842–1918) aus Telde war spanischer Minister und Botschafter in Frankreich und förderte den Hafen von Las Palmas. Politische Ämter und kanarische Herkunft überschnitten sich. Las Palmas rahmt seinen Inselbezug.",
+  "new": "Fernando León y Castillo (1842–1918) aus Telde war spanischer Minister und Botschafter in Frankreich und förderte den Hafen von Las Palmas. Politische Ämter und kanarische Herkunft überschnitten sich.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "las-palmas",
+   "powerful",
+   0,
+   "aboutEn"
+  ],
+  "old": "Fernando León y Castillo (1842–1918) from Telde was a Spanish minister and ambassador to France and promoted the port of Las Palmas. Political office and Canarian origin overlapped. Las Palmas frames his island link.",
+  "new": "Fernando León y Castillo (1842–1918) from Telde was a Spanish minister and ambassador to France and promoted the port of Las Palmas. Political office and Canarian origin overlapped.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "las-palmas",
+   "powerful",
+   0,
    "source"
   ],
   "old": "https://en.wikipedia.org/wiki/Fernando_Le%C3%B3n_y_Castillo",
   "new": "https://es.wikipedia.org/wiki/Fernando_Le%C3%B3n_y_Castillo",
   "reason": "Old page does not mention the Las Palmas port; Spanish page does.",
   "source": "https://es.wikipedia.org/wiki/Fernando_Le%C3%B3n_y_Castillo"
+ },
+ {
+  "file": "family",
+  "path": [
+   "las-palmas",
+   "powerful",
+   2,
+   "aboutDe"
+  ],
+  "old": "Guanarteme war der Titel der vorkolonialen Herrscher von Gran Canaria; Tenesor Semidán (Fernando Guanarteme) verhandelte mit den Kastiliern. Vorkoloniale Herrschaft ist die früheste namentliche Macht der Insel. Las Palmas erbt den urbanen Raum dieser Geschichte.",
+  "new": "Guanarteme war der Titel der vorkolonialen Herrscher von Gran Canaria; Tenesor Semidán (Fernando Guanarteme) verhandelte mit den Kastiliern.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "las-palmas",
+   "powerful",
+   2,
+   "aboutEn"
+  ],
+  "old": "Guanarteme was the title of pre-colonial rulers of Gran Canaria; Tenesor Semidán (Fernando Guanarteme) negotiated with Castile. Pre-colonial rule is the island’s earliest named power. Las Palmas inherits the urban space of that history.",
+  "new": "Guanarteme was the title of pre-colonial rulers of Gran Canaria; Tenesor Semidán (Fernando Guanarteme) negotiated with Castile.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
  },
  {
   "file": "family",
@@ -21918,6 +22009,45 @@
   "path": [
    "madrid",
    "powerful",
+   0,
+   "aboutDe"
+  ],
+  "old": "Kunstsammlungen und Landbesitz zeigen ihren Reichtum. Hofämter sicherten Einfluss über Jahrhunderte. Alba bleibt Spaniens bekanntestes Adels-Macht-Symbol in der Hauptstadt.",
+  "new": "Kunstsammlungen und Landbesitz zeigen ihren Reichtum. Hofämter sicherten Einfluss über Jahrhunderte. Alba bleibt Spaniens bekanntestes Symbol der Adelsmacht in der Hauptstadt.",
+  "reason": "German: half-English compound",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "madrid",
+   "powerful",
+   1,
+   "aboutDe"
+  ],
+  "old": "Bankvermögen und Aufsichtsratsmacht machen sie zu einer modernen Dynastie. Madrid als Finanzplatz ist ihr Parkett. Sie verkörpern spanisches Finanzkapital nach Franco.",
+  "new": "Bankvermögen und Aufsichtsratsmacht machen sie zu einer modernen Dynastie. Sie verkörpern spanisches Finanzkapital nach Franco.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "madrid",
+   "powerful",
+   1,
+   "aboutEn"
+  ],
+  "old": "Bank wealth and board power make them a modern dynasty. Madrid as financial centre is their stage. They embody Spanish financial capital after Franco.",
+  "new": "Bank wealth and board power make them a modern dynasty. They embody Spanish financial capital after Franco.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "madrid",
+   "powerful",
    1,
    "source"
   ],
@@ -21925,6 +22055,58 @@
   "new": "https://es.wikipedia.org/wiki/Banco_Santander",
   "reason": "Dead page (404).",
   "source": "https://es.wikipedia.org/wiki/Banco_Santander"
+ },
+ {
+  "file": "family",
+  "path": [
+   "madrid",
+   "powerful",
+   2,
+   "aboutDe"
+  ],
+  "old": "Modeexport schuf eines der größten Privatvermögen Europas. Investitionen und Stiftungen berühren Madrid. Die Familie steht für spanisches Markenkapital.",
+  "new": "Modeexport schuf eines der größten Privatvermögen Europas. Investitionen und Stiftungen berühren Madrid.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "madrid",
+   "powerful",
+   2,
+   "aboutEn"
+  ],
+  "old": "Fashion exports created one of Europe’s largest private fortunes. Investments and foundations touch Madrid. The family stands for Spanish brand capital.",
+  "new": "Fashion exports created one of Europe’s largest private fortunes. Investments and foundations touch Madrid.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "madrid",
+   "powerful",
+   4,
+   "aboutDe"
+  ],
+  "old": "Palacio Real und Zarzuela markieren dynastische Architektur. Die verfassungsmäßige Monarchie wandelt Herrschaft in symbolisches Kapital. Die Dynastie bleibt zentrales Machtzeichen der Hauptstadt.",
+  "new": "Palacio Real und Zarzuela markieren dynastische Architektur. Die verfassungsmäßige Monarchie wandelt Herrschaft in symbolisches Kapital.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "madrid",
+   "powerful",
+   4,
+   "aboutEn"
+  ],
+  "old": "The Royal Palace and Zarzuela mark dynastic architecture. Constitutional monarchy turns rule into symbolic capital. The dynasty remains a central power sign of the capital.",
+  "new": "The Royal Palace and Zarzuela mark dynastic architecture. Constitutional monarchy turns rule into symbolic capital.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
  },
  {
   "file": "family",
@@ -22413,6 +22595,58 @@
   "path": [
    "murcia",
    "powerful",
+   1,
+   "aboutDe"
+  ],
+  "old": "Als Staatsmann bundelte er nationale Ämter. Murcia ehrt den Namen. Einfluss war politisch belegt.",
+  "new": "Als Staatsmann bündelte er nationale Ämter. Murcia ehrt den Namen.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label; rewritten without the editor’s wording, from the facts already there",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "murcia",
+   "powerful",
+   1,
+   "aboutEn"
+  ],
+  "old": "As statesman he pooled national offices. Murcia honours the name. Influence was politically documented.",
+  "new": "As statesman he pooled national offices. Murcia honours the name.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label; rewritten without the editor’s wording, from the facts already there",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "murcia",
+   "powerful",
+   1,
+   "originDe"
+  ],
+  "old": "Floridablanca (José Moñino) steht für murcianische Amtsmacht mit Stadtbezug.",
+  "new": "Floridablanca (José Moñino) war ein Staatsmann aus Murcia.",
+  "reason": "rewritten without the editor’s wording, from the facts already there",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "murcia",
+   "powerful",
+   1,
+   "originEn"
+  ],
+  "old": "Floridablanca (José Moñino) stands for Murcian office power with city ties.",
+  "new": "Floridablanca (José Moñino) was a statesman from Murcia.",
+  "reason": "rewritten without the editor’s wording, from the facts already there",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "murcia",
+   "powerful",
    2,
    "aboutDe"
   ],
@@ -22472,6 +22706,32 @@
   "new": "https://revistas.um.es/mimemur/article/download/j7531/7291/35741",
   "reason": "City page does not name Puxmarín.",
   "source": "https://revistas.um.es/mimemur/article/download/j7531/7291/35741"
+ },
+ {
+  "file": "family",
+  "path": [
+   "murcia",
+   "powerful",
+   3,
+   "aboutDe"
+  ],
+  "old": "Seine politischen Schriften und Gesandtschaften machten den Namen europaweit bekannt. Murcia bleibt Geburts- und Erinnerungsort. Der Name steht für frühneuzeitliche Amts- und Bildungsmacht der Stadt.",
+  "new": "Seine politischen Schriften und Gesandtschaften machten den Namen europaweit bekannt. Murcia bleibt Geburts- und Erinnerungsort.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "murcia",
+   "powerful",
+   3,
+   "aboutEn"
+  ],
+  "old": "His political writings and embassies made the name known across Europe. Murcia remains the birth and memory place. The name stands for the city’s early-modern office and educational power.",
+  "new": "His political writings and embassies made the name known across Europe. Murcia remains the birth and memory place.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
  },
  {
   "file": "family",
@@ -22766,6 +23026,45 @@
    "oviedo",
    "powerful",
    3,
+   "aboutDe"
+  ],
+  "old": "Das Haus Campo Sagrado gehört zum asturischen Adel mit Bezug zur Hauptstadt Oviedo. Titel und Landbesitz trugen den Status in der Region. Oviedo blieb urbaner Bezug des Namens.",
+  "new": "Das Haus Campo Sagrado gehört zum asturischen Adel mit Bezug zur Hauptstadt Oviedo. Titel und Landbesitz trugen den Status in der Region.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "oviedo",
+   "powerful",
+   3,
+   "aboutEn"
+  ],
+  "old": "The house of Campo Sagrado belongs to the Asturian nobility tied to capital Oviedo. Titles and landholding sustained their standing in the region. Oviedo remained the name’s urban reference.",
+  "new": "The house of Campo Sagrado belongs to the Asturian nobility tied to the capital, Oviedo. Titles and landholding sustained their standing in the region.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label; broken wording \"with/on capital X\"",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "oviedo",
+   "powerful",
+   3,
+   "originDe"
+  ],
+  "old": "Campo Sagrado war ein asturisches Adelshaus mit Oviedo-Bezügen.",
+  "new": "Campo Sagrado war ein asturisches Adelshaus mit Verbindung zu Oviedo.",
+  "reason": "German: half-English compound",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "oviedo",
+   "powerful",
+   3,
    "source"
   ],
   "old": "https://en.wikipedia.org/wiki/Oviedo",
@@ -22900,8 +23199,8 @@
    "aboutDe"
   ],
   "old": "Finanz- und Industrievermögen machte March zu einer der reichsten spanischen Dynastien. Palma/Mallorca ist der Ursprungsraum. Der Name ist klar belegt.",
-  "new": "Finanz- und Industrievermögen machte March zu einer der reichsten spanischen Dynastien. Die Familie stammt aus Mallorca: Juan March wurde in Santa Margalida geboren. Der Name ist klar belegt.",
-  "reason": "Juan March was born in Santa Margalida, not Palma.",
+  "new": "Finanz- und Industrievermögen machte March zu einer der reichsten spanischen Dynastien. Die Familie stammt aus Mallorca: Juan March wurde in Santa Margalida geboren.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
   "source": "https://en.wikipedia.org/wiki/Juan_March"
  },
  {
@@ -22913,8 +23212,8 @@
    "aboutEn"
   ],
   "old": "Financial and industrial wealth made March one of Spain’s richest dynasties. Palma/Mallorca is the origin area. The name is clearly documented.",
-  "new": "Financial and industrial wealth made March one of Spain’s richest dynasties. The family comes from Majorca: Juan March was born in Santa Margalida. The name is clearly documented.",
-  "reason": "Juan March was born in Santa Margalida, not Palma.",
+  "new": "Financial and industrial wealth made March one of Spain’s richest dynasties. The family comes from Majorca: Juan March was born in Santa Margalida.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
   "source": "https://en.wikipedia.org/wiki/Juan_March"
  },
  {
@@ -22942,6 +23241,19 @@
   "new": "Joan Sureda y Villalonga supported Philip V in the War of the Spanish Succession and became the first Marquess of Vivot in 1717. He had Can Vivot, the house in Palma he had inherited from the Villalonga family, remodelled.",
   "reason": "City page does not name Sureda.",
   "source": "https://www.illesbalears.travel/en/mallorca/courtyard-can-vivot"
+ },
+ {
+  "file": "family",
+  "path": [
+   "palma",
+   "powerful",
+   1,
+   "originDe"
+  ],
+  "old": "Sureda ist ein mallorquinisches Adels-/Patrizierhaus mit Palma-Bezug.",
+  "new": "Sureda ist ein mallorquinisches Adels-/Patrizierhaus mit Verbindung zu Palma.",
+  "reason": "German: half-English compound",
+  "source": null
  },
  {
   "file": "family",
@@ -23485,6 +23797,19 @@
    "santiago",
    "powerful",
    2,
+   "originDe"
+  ],
+  "old": "Moscoso/Altamira-Linien gehörten zum galicischen Hochadel mit Compostela-Bezügen.",
+  "new": "Moscoso/Altamira-Linien gehörten zum galicischen Hochadel mit Verbindung zu Compostela.",
+  "reason": "German: half-English compound",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "santiago",
+   "powerful",
+   2,
    "source"
   ],
   "old": "https://en.wikipedia.org/wiki/Santiago_de_Compostela",
@@ -23498,11 +23823,11 @@
    "santiago",
    "powerful",
    3,
-   "aboutEn"
+   "aboutDe"
   ],
-  "old": "Pilgrim economy and church building hung on his work. He shaped the early city elite.",
-  "new": "Pilgrim economy and church building hung on his work. He shaped the early city elite. The name is central in Compostela.",
-  "reason": "DE sentence missing in EN.",
+  "old": "Pilgerökonomie und Kirchenbau hingen an seinem Wirken. Er formte die frühe Stadtelite. Der Name ist in Compostela zentral.",
+  "new": "Pilgerökonomie und Kirchenbau hingen an seinem Wirken. Er formte die frühe Stadtelite.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
   "source": null
  },
  {
@@ -23642,12 +23967,64 @@
    "sevilla",
    "powerful",
    1,
+   "aboutDe"
+  ],
+  "old": "Landmacht im Süden trug den Adelssitz. Sevilla als Metropole Andalusiens rahmt diesen Einfluss. Alba ist namentlich klar belegt.",
+  "new": "Landmacht im Süden trug den Adelssitz.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "sevilla",
+   "powerful",
+   1,
+   "aboutEn"
+  ],
+  "old": "Landed power in the south fed the noble seat. Seville as Andalusia’s metropolis frames this influence. Alba is clearly named and documented.",
+  "new": "Landed power in the south fed the noble seat.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "sevilla",
+   "powerful",
+   1,
    "source"
   ],
   "old": "https://en.wikipedia.org/wiki/House_of_Alba",
   "new": "https://es.wikipedia.org/wiki/Casa_de_Alba",
   "reason": "Old page never mentions Seville; this one names the family's Palacio de las Dueñas in Seville.",
   "source": "https://es.wikipedia.org/wiki/Casa_de_Alba"
+ },
+ {
+  "file": "family",
+  "path": [
+   "sevilla",
+   "powerful",
+   2,
+   "aboutDe"
+  ],
+  "old": "Schifffahrt und Industrie banden Ybarra an Sevilla. Familienunternehmen prägten den Hafenhandel. Der Name zählt zu den dokumentierten Wirtschaftsdynastien der Stadt.",
+  "new": "Schifffahrt und Industrie banden Ybarra an Sevilla. Familienunternehmen prägten den Hafenhandel.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "sevilla",
+   "powerful",
+   2,
+   "aboutEn"
+  ],
+  "old": "Shipping and industry tied Ybarra to Seville. Family firms shaped port trade. The name ranks among the city’s documented business dynasties.",
+  "new": "Shipping and industry tied Ybarra to Seville. Family firms shaped port trade.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
  },
  {
   "file": "family",
@@ -23681,12 +24058,77 @@
    "sevilla",
    "powerful",
    3,
+   "aboutDe"
+  ],
+  "old": "Adelsmacht und Atlantikinteressen überschnitten sich in Andalusien. Sevilla war Handels- und Amtsbühne.",
+  "new": "Adelsmacht und Atlantikinteressen überschnitten sich in Andalusien.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "sevilla",
+   "powerful",
+   3,
+   "aboutEn"
+  ],
+  "old": "Noble power and Atlantic interests overlapped in Andalusia. Seville was a trade and office stage.",
+  "new": "Noble power and Atlantic interests overlapped in Andalusia.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "sevilla",
+   "powerful",
+   3,
+   "originDe"
+  ],
+  "old": "Das Haus Medina Sidonia ist ein andalusisches Grande-Geschlecht mit Sevillabezug.",
+  "new": "Das Haus Medina Sidonia ist ein andalusisches Grande-Geschlecht mit Verbindung zu Sevilla.",
+  "reason": "German: half-English compound",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "sevilla",
+   "powerful",
+   3,
    "source"
   ],
   "old": "https://en.wikipedia.org/wiki/Duke_of_Medina_Sidonia",
   "new": "https://es.wikipedia.org/wiki/Ducado_de_Medina_Sidonia",
   "reason": "Old page never mentions Seville; this one calls the dukes the chief magnates of the kingdom of Seville.",
   "source": "https://es.wikipedia.org/wiki/Ducado_de_Medina_Sidonia"
+ },
+ {
+  "file": "family",
+  "path": [
+   "sevilla",
+   "powerful",
+   4,
+   "aboutDe"
+  ],
+  "old": "Pressevermögen schuf öffentliche Macht. Der Name ist mit ABC und Sevilla verbunden. Sevilla ist Heimat und Wirkungsort.",
+  "new": "Pressevermögen schuf öffentliche Macht. Der Name ist mit ABC und Sevilla verbunden.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "sevilla",
+   "powerful",
+   4,
+   "aboutEn"
+  ],
+  "old": "Press wealth created public power. The name is tied to ABC and Seville. Seville is home and stage.",
+  "new": "Press wealth created public power. The name is tied to ABC and Seville.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
  },
  {
   "file": "family",
@@ -23829,8 +24271,8 @@
    "aboutDe"
   ],
   "old": "Kulturelles Kapital und späteres Museumsvermögen binden den Namen an Valencia. Es ist keine klassische Finanzdynastie, aber eine klar benannte einflussreiche Familie der Stadt. Der Stadtbezug ist eindeutig.",
-  "new": "Der Maler Joaquín Sorolla (1863–1923) wurde in Valencia geboren. Es ist keine klassische Finanzdynastie, aber eine klar benannte Familie mit eindeutigem Stadtbezug; das Museo Sorolla befindet sich in seinem früheren Haus in Madrid.",
-  "reason": "'Museum wealth binds the name to Valencia' misleads: the museum is in Madrid.",
+  "new": "Der Maler Joaquín Sorolla (1863–1923) wurde in Valencia geboren. Die Familie ist keine klassische Finanzdynastie; das Museo Sorolla befindet sich im früheren Haus des Malers in Madrid.",
+  "reason": "rewritten without the editor’s wording, from the facts already there; corrected after the second check",
   "source": "https://en.wikipedia.org/wiki/Joaqu%C3%ADn_Sorolla"
  },
  {
@@ -23842,8 +24284,8 @@
    "aboutEn"
   ],
   "old": "Cultural capital and later museum wealth bind the name to Valencia. It is not a classic finance dynasty, but a clearly named influential family of the city. The city link is clear.",
-  "new": "The painter Joaquín Sorolla (1863–1923) was born in Valencia. It is not a classic finance dynasty, but a clearly named family with a clear city link; the Sorolla Museum is in his former house in Madrid.",
-  "reason": "'Museum wealth binds the name to Valencia' misleads: the museum is in Madrid.",
+  "new": "The painter Joaquín Sorolla (1863–1923) was born in Valencia. The family is not a classic finance dynasty; the Sorolla Museum is in the painter’s former house in Madrid.",
+  "reason": "rewritten without the editor’s wording, from the facts already there; corrected after the second check",
   "source": "https://en.wikipedia.org/wiki/Joaqu%C3%ADn_Sorolla"
  },
  {
@@ -23857,6 +24299,97 @@
   "old": "Sorolla (kulturell; Vermögen begrenzter)",
   "new": "Sorolla",
   "reason": "Editorial German note shown as part of the name.",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "valencia",
+   "powerful",
+   1,
+   "originDe"
+  ],
+  "old": "Sorolla ist der Name des Malers Joaquín Sorolla; die Familie ist valencianisch verankert.",
+  "new": "Sorolla ist der Name des Malers Joaquín Sorolla; die Familie ist in Valencia verwurzelt.",
+  "reason": "rewritten without the editor’s wording, from the facts already there; corrected after the second check",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "valencia",
+   "powerful",
+   2,
+   "aboutDe"
+  ],
+  "old": "Valencianische Wurzeln und italienische Ämter überschnitten sich. Der Name ist eines der berühmtesten Häuser der Region. Valencia bleibt der Herkunftsbezug.",
+  "new": "Valencianische Wurzeln und italienische Ämter überschnitten sich. Der Name ist eines der berühmtesten Häuser der Region.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "valencia",
+   "powerful",
+   2,
+   "aboutEn"
+  ],
+  "old": "Valencian roots and Italian offices overlapped. The name is among the region’s most famous houses. Valencia remains the origin link.",
+  "new": "Valencian roots and Italian offices overlapped. The name is among the region’s most famous houses.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "valencia",
+   "powerful",
+   3,
+   "aboutDe"
+  ],
+  "old": "Markenexport schuf modernes Vermögen um Valencia. Der Familienname ist weltweit mit der Region verbunden. Er steht neben Trénor.",
+  "new": "Markenexport schuf modernes Vermögen um Valencia. Die Familie steht neben den Trénor.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label; corrected after the second check",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "valencia",
+   "powerful",
+   3,
+   "aboutEn"
+  ],
+  "old": "Brand exports created modern wealth around Valencia. The family name is globally tied to the region. It stands beside Trénor.",
+  "new": "Brand exports created modern wealth around Valencia. The family stands beside the Trénor family.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label; corrected after the second check",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "valencia",
+   "powerful",
+   4,
+   "aboutDe"
+  ],
+  "old": "Schifffahrtskapital band sie an den Hafen Valencia. Unternehmenswachstum machte den Namen wirtschaftlich sichtbar. Der Stadtbezug ist der Hafen.",
+  "new": "Schifffahrtskapital band sie an den Hafen Valencia.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "valencia",
+   "powerful",
+   4,
+   "aboutEn"
+  ],
+  "old": "Shipping capital tied them to Valencia’s port. Corporate growth made the name economically visible. The city link is the harbour.",
+  "new": "Shipping capital tied them to Valencia’s port.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
   "source": null
  },
  {
@@ -24153,6 +24686,32 @@
    "vitoria",
    "powerful",
    0,
+   "aboutDe"
+  ],
+  "old": "Befestigte Adelssitze prägten Álavas Landschaft. Der Familienname gehört zu den mächtigsten Spaniens. Vitoria-Gasteiz liegt im historischen Umfeld dieses Hauses.",
+  "new": "Befestigte Adelssitze prägten Álavas Landschaft. Der Familienname gehört zu den mächtigsten Spaniens.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "vitoria",
+   "powerful",
+   0,
+   "aboutEn"
+  ],
+  "old": "Fortified noble seats shaped Álava’s landscape. The family name ranks among Spain’s most powerful. Vitoria-Gasteiz sits in this house’s historical setting.",
+  "new": "Fortified noble seats shaped Álava’s landscape. The family name ranks among Spain’s most powerful.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "vitoria",
+   "powerful",
+   0,
    "source"
   ],
   "old": "https://tourism.euskadi.eus/en/cultural-heritage/mendoza-tower/webtur00-contrec/en/",
@@ -24283,11 +24842,89 @@
    "vitoria",
    "powerful",
    3,
+   "aboutDe"
+  ],
+  "old": "Das Palais zeigt bürgerlich-unternehmerisches Vermögen, das zur politischen Bühne wurde. Der Name Ajuria ist am Gebäude festgemacht. Vitoria bleibt der Ort.",
+  "new": "Das Palais zeigt bürgerlich-unternehmerisches Vermögen, das zur politischen Bühne wurde.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "vitoria",
+   "powerful",
+   3,
+   "aboutEn"
+  ],
+  "old": "The palace shows bourgeois-entrepreneurial wealth that became a political stage. The Ajuria name is fixed to the building. Vitoria remains the place.",
+  "new": "The palace shows bourgeois-entrepreneurial wealth that became a political stage.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "vitoria",
+   "powerful",
+   3,
    "originDe"
   ],
   "old": "Ajuria Enea, der Amtssitz des lehendakari in Vitoria, trägt einen Familien-/Hausnamen der lokalen Elitegeschichte.",
   "new": "Ajuria Enea, der Amtssitz des Lehendakari in Vitoria, trägt einen Familien-/Hausnamen der lokalen Elitegeschichte.",
   "reason": "German capitalisation.",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "vitoria",
+   "powerful",
+   4,
+   "aboutDe"
+  ],
+  "old": "Lokale Biographien nennen den Namen in Adel und Beamtenwesen. Einfluss band sich an die Provinzhauptstadt. Land und Ämter trugen Status.",
+  "new": "Die Familie gehörte zu Adel und Beamtenschaft. Ihr Einfluss war an die Provinzhauptstadt gebunden. Land und Ämter verliehen Status.",
+  "reason": "rewritten without the editor’s wording, from the facts already there; corrected after the second check",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "vitoria",
+   "powerful",
+   4,
+   "aboutEn"
+  ],
+  "old": "Local biographies name the family in nobility and office. Influence tied to the provincial capital. Land and offices carried status.",
+  "new": "The family belonged to the nobility and officialdom. Its influence was tied to the provincial capital. Land and offices conferred status.",
+  "reason": "rewritten without the editor’s wording, from the facts already there; corrected after the second check",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "vitoria",
+   "powerful",
+   4,
+   "originDe"
+  ],
+  "old": "Ortiz de Zárate ist dokumentierte Familie aus Álava/Vitoria.",
+  "new": "Ortiz de Zárate ist eine Familie aus Álava/Vitoria.",
+  "reason": "rewritten without the editor’s wording, from the facts already there",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "vitoria",
+   "powerful",
+   4,
+   "originEn"
+  ],
+  "old": "Ortiz de Zárate is a documented family from Álava/Vitoria.",
+  "new": "Ortiz de Zárate is a family from Álava/Vitoria.",
+  "reason": "rewritten without the editor’s wording, from the facts already there",
   "source": null
  },
  {
@@ -24349,12 +24986,77 @@
    "zaragoza",
    "powerful",
    0,
+   "aboutDe"
+  ],
+  "old": "Die Herzöge von Híjar gehören zum aragonesischen Hochadel mit der Herrschaft Híjar südlich von Saragossa. Herzogstitel und Landrenten trugen europaweiten Stand. Saragossa als Hauptstadt Aragoniens rahmt dieses Haus.",
+  "new": "Die Herzöge von Híjar gehören zum aragonesischen Hochadel mit der Herrschaft Híjar südlich von Saragossa. Herzogstitel und Landrenten trugen europaweiten Stand.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "zaragoza",
+   "powerful",
+   0,
+   "aboutEn"
+  ],
+  "old": "The Dukes of Híjar belong to Aragonese high nobility with the lordship of Híjar south of Zaragoza. Ducal titles and land rents carried Europe-wide standing. Zaragoza as Aragon’s capital frames this house.",
+  "new": "The Dukes of Híjar belong to Aragonese high nobility with the lordship of Híjar south of Zaragoza. Ducal titles and land rents carried Europe-wide standing.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "zaragoza",
+   "powerful",
+   0,
+   "originDe"
+  ],
+  "old": "Das Haus Híjar gehört zum aragonesischen Hochadel mit Zaragoza-Bezug.",
+  "new": "Das Haus Híjar gehört zum aragonesischen Hochadel mit Verbindung zu Zaragoza.",
+  "reason": "German: half-English compound",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "zaragoza",
+   "powerful",
+   0,
    "source"
   ],
   "old": "https://en.wikipedia.org/wiki/Duke_of_H%C3%ADjar",
   "new": "https://es.wikipedia.org/wiki/Ducado_de_H%C3%ADjar",
   "reason": "Old page names neither Zaragoza nor Aragon; this one gives creation by Ferdinand II of Aragon and the ducal archive in Zaragoza.",
   "source": "https://es.wikipedia.org/wiki/Ducado_de_H%C3%ADjar"
+ },
+ {
+  "file": "family",
+  "path": [
+   "zaragoza",
+   "powerful",
+   1,
+   "aboutDe"
+  ],
+  "old": "Die Herzöge von Villahermosa gehören zum aragonesischen Grandeza-Hochadel mit Gütern um Saragossa. Herzogstitel und Landrenten trugen europaweiten Status. Saragossa war urbaner Bezug des Hauses.",
+  "new": "Die Herzöge von Villahermosa gehören zum aragonesischen Grandeza-Hochadel mit Gütern um Saragossa. Herzogstitel und Landrenten trugen europaweiten Status.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "zaragoza",
+   "powerful",
+   1,
+   "aboutEn"
+  ],
+  "old": "The Dukes of Villahermosa rank among Aragonese grandee high nobility with estates around Zaragoza. Ducal titles and land rents carried Europe-wide status. Zaragoza was the house’s urban reference.",
+  "new": "The Dukes of Villahermosa rank among Aragonese grandee high nobility with estates around Zaragoza. Ducal titles and land rents carried Europe-wide status.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
  },
  {
   "file": "family",

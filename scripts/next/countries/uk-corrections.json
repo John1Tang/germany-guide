@@ -10570,6 +10570,32 @@
    "birmingham",
    "powerful",
    1,
+   "aboutDe"
+  ],
+  "old": "Joseph Chamberlain prägte als Bürgermeister und Minister Stadt und Empire-Politik. Familienunternehmen und lokaler Einfluss schufen Status. Die Dynastie verbindet Birmingham mit britischer Machtpolitik.",
+  "new": "Joseph Chamberlain prägte als Bürgermeister und Minister Stadt und Empire-Politik. Familienunternehmen und lokaler Einfluss schufen Status.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "birmingham",
+   "powerful",
+   1,
+   "aboutEn"
+  ],
+  "old": "Joseph Chamberlain shaped the city and Empire politics as mayor and minister. Family firms and local influence created status. The dynasty links Birmingham to British power politics.",
+  "new": "Joseph Chamberlain shaped the city and Empire politics as mayor and minister. Family firms and local influence created status.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "birmingham",
+   "powerful",
+   1,
    "source"
   ],
   "old": "https://en.wikipedia.org/wiki/Chamberlain_(surname)",
@@ -10596,11 +10622,63 @@
    "birmingham",
    "powerful",
    2,
+   "aboutDe"
+  ],
+  "old": "Aus lokalen Bankhäusern wuchs eine der großen britischen Banken. Kaufmannskapital der Midlands trug das Kreditgeschäft. Der Name verbindet Birmingham mit nationaler Finanzgeschichte.",
+  "new": "Aus lokalen Bankhäusern wuchs eine der großen britischen Banken. Kaufmannskapital der Midlands trug das Kreditgeschäft.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "birmingham",
+   "powerful",
+   2,
+   "aboutEn"
+  ],
+  "old": "From local banks grew one of Britain’s major banks. Midlands merchant capital fed the lending business. The name links Birmingham to national financial history.",
+  "new": "From local banks grew one of Britain’s major banks. Midlands merchant capital fed the lending business.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "birmingham",
+   "powerful",
+   2,
    "name"
   ],
   "old": "Familie Lloyds (banking roots)",
   "new": "Familie Lloyd",
   "reason": "family is Lloyd; half-English label in a shared name",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "birmingham",
+   "powerful",
+   3,
+   "aboutDe"
+  ],
+  "old": "Ihre Werke lieferten Hydraulik und Maschinen für das Empire. Familienunternehmen stärkten den Black-Country-/Birmingham-Cluster. Sie gehören zu den dokumentierten Industriehäusern der Stadt.",
+  "new": "Ihre Werke lieferten Hydraulik und Maschinen für das Empire. Familienunternehmen stärkten den Black-Country-/Birmingham-Cluster.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "birmingham",
+   "powerful",
+   3,
+   "aboutEn"
+  ],
+  "old": "Their works supplied hydraulics and machinery for the Empire. Family firms strengthened the Black Country/Birmingham cluster. They belong to the city’s documented industrial houses.",
+  "new": "Their works supplied hydraulics and machinery for the Empire. Family firms strengthened the Black Country/Birmingham cluster.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
   "source": null
  },
  {
@@ -10905,8 +10983,21 @@
    "aboutDe"
   ],
   "old": "J. S. Fry & Sons zählt zu den frühesten Schokoladenindustrien Britains. Familienkapital und Reformethik prägten die Stadt. Fry steht für westenglisches Markenvermögen der Schokoladenindustrie.",
-  "new": "J. S. Fry & Sons zählt zu den frühesten Schokoladenindustrien Großbritanniens. Familienkapital und Reformethik prägten die Stadt. Fry steht für westenglisches Markenvermögen der Schokoladenindustrie.",
-  "reason": "half-English",
+  "new": "J. S. Fry & Sons zählt zu den frühesten Schokoladenindustrien Großbritanniens. Familienkapital und Reformethik prägten die Stadt.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "bristol",
+   "powerful",
+   1,
+   "aboutEn"
+  ],
+  "old": "J. S. Fry & Sons ranks among Britain’s earliest chocolate industries. Family capital and reform ethics shaped the city. Fry stands for West Country chocolate-industry brand wealth.",
+  "new": "J. S. Fry & Sons ranks among Britain’s earliest chocolate industries. Family capital and reform ethics shaped the city.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
   "source": null
  },
  {
@@ -10918,8 +11009,8 @@
    "aboutDe"
   ],
   "old": "Briefe und Konten der Pinneys dokumentieren Wohlstand aus dem Karibikhandel. Hafenkapital finanzierte Stadthäuser und Einfluss. Sie stehen für die dokumentierte Handelselite Bristols im 18. Jahrhundert.",
-  "new": "Die Pinneys wurden durch Plantagen in der Karibik reich. Hafenkapital finanzierte Stadthäuser und Einfluss. Sie stehen für die dokumentierte Handelselite Bristols im 18. Jahrhundert.",
-  "reason": "page shows plantation wealth, not the archive",
+  "new": "Die Pinneys wurden durch Plantagen in der Karibik reich. Hafenkapital finanzierte Stadthäuser und Einfluss. Sie gehörten zur Handelselite Bristols im 18. Jahrhundert.",
+  "reason": "rewritten without the editor’s wording, from the facts already there",
   "source": "https://en.wikipedia.org/wiki/John_Pinney"
  },
  {
@@ -10931,8 +11022,8 @@
    "aboutEn"
   ],
   "old": "Pinney letters and accounts document wealth from Caribbean trade. Port capital funded townhouses and influence. They stand for Bristol’s documented eighteenth-century trading elite.",
-  "new": "The Pinneys grew rich from Caribbean plantations. Port capital funded townhouses and influence. They stand for Bristol’s documented eighteenth-century trading elite.",
-  "reason": "page shows plantation wealth, not the archive",
+  "new": "The Pinneys grew rich from Caribbean plantations. Port capital funded townhouses and influence. They belonged to Bristol’s eighteenth-century trading elite.",
+  "reason": "rewritten without the editor’s wording, from the facts already there",
   "source": "https://en.wikipedia.org/wiki/John_Pinney"
  },
  {
@@ -11132,12 +11223,64 @@
   "path": [
    "cambridge",
    "powerful",
+   1,
+   "aboutDe"
+  ],
+  "old": "Mehrere Darwins wirkten an der Universität Cambridge. Familienkapital verband Wissenschaft und öffentliches Leben. Der Name ist eines der bekanntesten Cambridge-verbundenen Häuser.",
+  "new": "Mehrere Darwins wirkten an der Universität Cambridge. Familienkapital verband Wissenschaft und öffentliches Leben. Die Familie ist eines der bekanntesten mit Cambridge verbundenen Häuser.",
+  "reason": "rewritten without the editor’s wording, from the facts already there",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "cambridge",
+   "powerful",
+   1,
+   "aboutEn"
+  ],
+  "old": "Several Darwins worked at the University of Cambridge. Family capital linked science and public life. The name is among the best-known Cambridge-linked houses.",
+  "new": "Several Darwins worked at the University of Cambridge. Family capital linked science and public life. The family is among the best-known Cambridge-linked houses.",
+  "reason": "rewritten without the editor’s wording, from the facts already there",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "cambridge",
+   "powerful",
+   1,
+   "originDe"
+  ],
+  "old": "Darwin ist die Gelehrten- und Industriellenfamilie mit starken Cambridge-Bezügen (u. a. Charles Darwin und Nachfahren).",
+  "new": "Darwin ist die Gelehrten- und Industriellenfamilie mit enger Verbindung zu Cambridge (u. a. Charles Darwin und Nachfahren).",
+  "reason": "rewritten without the editor’s wording, from the facts already there",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "cambridge",
+   "powerful",
    2,
    "aboutDe"
   ],
   "old": "Die Familie war eng mit Cambridge University Life verbunden. Intellektuelles und finanzielles Kapital überschnitten sich. Keynes steht für akademische Macht in der Stadt.",
-  "new": "Die Familie war eng mit dem Leben der Universität Cambridge verbunden. Intellektuelles und finanzielles Kapital überschnitten sich. Keynes steht für akademische Macht in der Stadt.",
-  "reason": "half-English",
+  "new": "Die Familie war eng mit dem Leben der Universität Cambridge verbunden. Intellektuelles und finanzielles Kapital überschnitten sich.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "cambridge",
+   "powerful",
+   2,
+   "aboutEn"
+  ],
+  "old": "The family was closely tied to Cambridge University life. Intellectual and financial capital overlapped. Keynes stands for academic power in the city.",
+  "new": "The family was closely tied to Cambridge University life. Intellectual and financial capital overlapped.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
   "source": null
  },
  {
@@ -11152,6 +11295,32 @@
    "name": "Rothschild"
   },
   "reason": "no source found for patronage that benefited Cambridge"
+ },
+ {
+  "file": "family",
+  "path": [
+   "cambridge",
+   "powerful",
+   4,
+   "aboutDe"
+  ],
+  "old": "Viscount Fitzwilliams Vermächtnis gründete das Fitzwilliam Museum. Adelsvermögen wurde so in der Universitätsstadt sichtbar. Der Name ist institutionell in Cambridge verankert.",
+  "new": "Viscount Fitzwilliams Vermächtnis gründete das Fitzwilliam Museum.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "cambridge",
+   "powerful",
+   4,
+   "aboutEn"
+  ],
+  "old": "Viscount Fitzwilliam’s bequest founded the Fitzwilliam Museum. Noble wealth thus became visible in the university city. The name is institutionally anchored in Cambridge.",
+  "new": "Viscount Fitzwilliam’s bequest founded the Fitzwilliam Museum.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
  },
  {
   "file": "family",
@@ -11364,6 +11533,45 @@
   "path": [
    "cardiff",
    "powerful",
+   0,
+   "aboutDe"
+  ],
+  "old": "John Crichton-Stuart, 2nd Marquess of Bute, machte Cardiff zum Kohlehafen. Familienvermögen aus Dockgebühren und Land formte die Stadt. Bute ist das zentrale Macht-Symbol von Cardiff.",
+  "new": "John Crichton-Stuart, 2nd Marquess of Bute, machte Cardiff zum Kohlehafen. Familienvermögen aus Dockgebühren und Land formte die Stadt. Bute ist das zentrale Machtsymbol von Cardiff.",
+  "reason": "German: half-English compound",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "cardiff",
+   "powerful",
+   1,
+   "aboutDe"
+  ],
+  "old": "Cory Brothers exportierten Kohle und betrieben Schiffe von Cardiff aus. Familienvermögen prägte die Dockwirtschaft. Sie gehören zu den dokumentierten Unternehmerdynastien der Stadt.",
+  "new": "Cory Brothers exportierten Kohle und betrieben Schiffe von Cardiff aus. Familienvermögen prägte die Dockwirtschaft.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "cardiff",
+   "powerful",
+   1,
+   "aboutEn"
+  ],
+  "old": "Cory Brothers exported coal and ran ships from Cardiff. Family wealth shaped the dock economy. They belong to the city’s documented entrepreneurial dynasties.",
+  "new": "Cory Brothers exported coal and ran ships from Cardiff. Family wealth shaped the dock economy.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "cardiff",
+   "powerful",
    1,
    "source"
   ],
@@ -11472,8 +11680,21 @@
    "aboutDe"
   ],
   "old": "George und James Harvey Insole bauten Bergwerksvermögen im Raum Cardiff auf. Das Anwesen in Llandaff zeigt den Familienstatus. Die Dictionary of Welsh Biography belegt die Dynastie namentlich.",
-  "new": "George und James Harvey Insole bauten Bergwerksvermögen im Raum Cardiff auf. Das Anwesen in Llandaff zeigt den Familienstatus. Das Dictionary of Welsh Biography belegt die Dynastie namentlich.",
-  "reason": "gender: das Dictionary (Wörterbuch)",
+  "new": "George und James Harvey Insole bauten Bergwerksvermögen im Raum Cardiff auf. Das Anwesen in Llandaff zeigt den Familienstatus.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "cardiff",
+   "powerful",
+   3,
+   "aboutEn"
+  ],
+  "old": "George and James Harvey Insole built mining wealth around Cardiff. The Llandaff estate shows family status. The Dictionary of Welsh Biography documents the dynasty by name.",
+  "new": "George and James Harvey Insole built mining wealth around Cardiff. The Llandaff estate shows family status.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
   "source": null
  },
  {
@@ -11498,8 +11719,21 @@
    "aboutDe"
   ],
   "old": "Die Guests von Dowlais gehörten zu den großen Eisenmeistern Süd-Wales. Kohle und Eisen liefen über Cardiff als Exportknoten. Der Familienname ist in der Dictionary of Welsh Biography fest verankert.",
-  "new": "Die Guests von Dowlais gehörten zu den großen Eisenmeistern Südwales. Kohle und Eisen liefen über Cardiff als Exportknoten. Der Familienname ist in der Dictionary of Welsh Biography fest verankert.",
-  "reason": "spelling",
+  "new": "Die Guests von Dowlais gehörten zu den großen Eisenmeistern Südwales. Kohle und Eisen liefen über Cardiff als Exportknoten.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "cardiff",
+   "powerful",
+   4,
+   "aboutEn"
+  ],
+  "old": "The Guests of Dowlais ranked among South Wales’s great ironmasters. Coal and iron moved through Cardiff as the export node. The family name is firmly anchored in the Dictionary of Welsh Biography.",
+  "new": "The Guests of Dowlais ranked among South Wales’s great ironmasters. Coal and iron moved through Cardiff as the export node.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
   "source": null
  },
  {
@@ -11912,6 +12146,19 @@
    "edinburgh",
    "powerful",
    1,
+   "originDe"
+  ],
+  "old": "Die Dukes of Buccleuch aus dem Haus Scott halten großen Landbesitz und Edinburgh-Bezüge.",
+  "new": "Die Dukes of Buccleuch aus dem Haus Scott halten großen Landbesitz und haben Verbindungen nach Edinburgh.",
+  "reason": "rewritten without the editor’s wording, from the facts already there",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "edinburgh",
+   "powerful",
+   1,
    "source"
   ],
   "old": "https://en.wikipedia.org/wiki/Duke_of_Buccleuch",
@@ -11931,6 +12178,32 @@
   "new": "https://en.wikipedia.org/wiki/Granton,_Edinburgh",
   "reason": "label follows the source",
   "source": "https://en.wikipedia.org/wiki/Granton,_Edinburgh"
+ },
+ {
+  "file": "family",
+  "path": [
+   "edinburgh",
+   "powerful",
+   2,
+   "aboutDe"
+  ],
+  "old": "Destilleriekapital und Markenexport schufen Vermögen. Familienmitglieder bewegten sich in Militär- und Wirtschaftseliten. Der Name verbindet Spirituosenreichtum mit der Hauptstadt.",
+  "new": "Destilleriekapital und Markenexport schufen Vermögen. Familienmitglieder bewegten sich in Militär- und Wirtschaftseliten.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "edinburgh",
+   "powerful",
+   2,
+   "aboutEn"
+  ],
+  "old": "Distillery capital and brand exports created wealth. Family members moved in military and business elites. The name links spirits wealth to the capital.",
+  "new": "Distillery capital and brand exports created wealth. Family members moved in military and business elites.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
  },
  {
   "file": "family",
@@ -11993,8 +12266,8 @@
    "aboutDe"
   ],
   "old": "Mehrere Hope-Linien stellten Richter, Advokaten und Finanzleute in der schottischen Hauptstadt. Familienhäuser und Ämter banden sie an die Old Town und später an die New Town. Der Name ist in der Edinburgher Elitegeschichte fest belegt.",
-  "new": "Mehrere Hope-Linien stellten Richter, Advokaten und Kaufleute in der schottischen Hauptstadt. Der Name ist in der Edinburgher Elitegeschichte fest belegt.",
-  "reason": "Old Town / New Town family houses unsourced",
+  "new": "Mehrere Hope-Linien stellten Richter, Advokaten und Kaufleute in der schottischen Hauptstadt.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
   "source": "https://www.ajbhope.net/3-edinburgh-hopes/"
  },
  {
@@ -12006,8 +12279,8 @@
    "aboutEn"
   ],
   "old": "Several Hope lines supplied judges, advocates and financiers in Scotland’s capital. Family houses and offices tied them to the Old Town and later the New Town. The name is firmly attested in Edinburgh elite history.",
-  "new": "Several Hope lines supplied judges, advocates and merchants in Scotland’s capital. The name is firmly attested in Edinburgh elite history.",
-  "reason": "Old Town / New Town family houses unsourced",
+  "new": "Several Hope lines supplied judges, advocates and merchants in Scotland’s capital.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
   "source": "https://www.ajbhope.net/3-edinburgh-hopes/"
  },
  {
@@ -12420,11 +12693,37 @@
    "glasgow",
    "powerful",
    0,
+   "aboutDe"
+  ],
+  "old": "Thomas Lipton begann in Glasgow und baute eine globale Teemarke auf. Einzelhandelsvermögen machte ihn zu einem der bekanntesten schottischen Unternehmer. Der Name verbindet Glasgow mit Markenexport.",
+  "new": "Thomas Lipton begann in Glasgow und baute eine globale Teemarke auf. Einzelhandelsvermögen machte ihn zu einem der bekanntesten schottischen Unternehmer.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "glasgow",
+   "powerful",
+   0,
+   "aboutEn"
+  ],
+  "old": "Thomas Lipton began in Glasgow and built a global tea brand. Retail wealth made him one of Scotland’s best-known entrepreneurs. The name links Glasgow to brand exports.",
+  "new": "Thomas Lipton began in Glasgow and built a global tea brand. Retail wealth made him one of Scotland’s best-known entrepreneurs.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "glasgow",
+   "powerful",
+   0,
    "originDe"
   ],
   "old": "Lipton ist die Tee- und Handelsdynastie mit Glasgow-Wurzeln.",
-  "new": "Lipton steht für den Tee- und Handelsunternehmer Thomas Lipton mit Glasgower Wurzeln.",
-  "reason": "Lipton never married and founded no dynasty",
+  "new": "Lipton ist der Name des Tee- und Handelsunternehmers Thomas Lipton mit Glasgower Wurzeln.",
+  "reason": "rewritten without the editor’s wording, from the facts already there",
   "source": "https://en.wikipedia.org/wiki/Thomas_Lipton"
  },
  {
@@ -12436,9 +12735,35 @@
    "originEn"
   ],
   "old": "Lipton is the tea and trading dynasty with Glasgow roots.",
-  "new": "Lipton stands for the tea and grocery entrepreneur Thomas Lipton, with Glasgow roots.",
-  "reason": "Lipton never married and founded no dynasty",
+  "new": "Lipton is the name of the tea and grocery entrepreneur Thomas Lipton, with Glasgow roots.",
+  "reason": "rewritten without the editor’s wording, from the facts already there",
   "source": "https://en.wikipedia.org/wiki/Thomas_Lipton"
+ },
+ {
+  "file": "family",
+  "path": [
+   "glasgow",
+   "powerful",
+   1,
+   "aboutDe"
+  ],
+  "old": "John Elder & Co. und spätere Fairfield-Zusammenhänge lieferten Dampftechnik und Ozeanriesen. Werftvermögen industrialisierte Govan. Die Familie steht für die Clyde-Industrieelite.",
+  "new": "John Elder & Co. und spätere Fairfield-Zusammenhänge lieferten Dampftechnik und Ozeanriesen. Werftvermögen industrialisierte Govan.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "glasgow",
+   "powerful",
+   1,
+   "aboutEn"
+  ],
+  "old": "John Elder & Co. and later Fairfield links delivered steam technology and ocean liners. Yard wealth industrialised Govan. The family stands for the Clyde industrial elite.",
+  "new": "John Elder & Co. and later Fairfield links delivered steam technology and ocean liners. Yard wealth industrialised Govan.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
  },
  {
   "file": "family",
@@ -12488,8 +12813,8 @@
    "aboutDe"
   ],
   "old": "Das Unternehmen wurde zu einem der größten Garnhersteller der Welt. Familienvermögen und Stiftungen prägten die Region um Glasgow. Coats ist ein klar namentliches Industriellenhaus.",
-  "new": "Das Unternehmen wurde zu einem bedeutenden Garnhersteller. Familienvermögen und Stiftungen prägten die Region um Glasgow. Coats ist ein klar namentliches Industriellenhaus.",
-  "reason": "\"one of the largest in the world\" not on an opened page",
+  "new": "Das Unternehmen wurde zu einem bedeutenden Garnhersteller. Familienvermögen und Stiftungen prägten die Region um Glasgow.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
   "source": "https://en.wikipedia.org/wiki/Thomas_Coats"
  },
  {
@@ -12501,8 +12826,8 @@
    "aboutEn"
   ],
   "old": "The firm became one of the world’s largest thread makers. Family wealth and philanthropy shaped the Glasgow region. Coats is a clearly named industrial house.",
-  "new": "The firm became a major thread maker. Family wealth and philanthropy shaped the Glasgow region. Coats is a clearly named industrial house.",
-  "reason": "\"one of the largest in the world\" not on an opened page",
+  "new": "The firm became a major thread maker. Family wealth and philanthropy shaped the Glasgow region.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
   "source": "https://en.wikipedia.org/wiki/Thomas_Coats"
  },
  {
@@ -12540,8 +12865,21 @@
    "aboutDe"
   ],
   "old": "John Glassford gehörte zu Glasgows Tobacco Lords des 18. Jahrhunderts; Tabakhandel mit Virginia schuf enormes Vermögen. Glasgows West India und Tobacco-Elite prägte die Stadt. Der Name steht für diese Kaufmannsmacht.",
-  "new": "John Glassford gehörte zu Glasgows Tobacco Lords des 18. Jahrhunderts; Tabakhandel mit Virginia schuf enormes Vermögen. Glasgows Westindien- und Tabakelite prägte die Stadt. Der Name steht für diese Kaufmannsmacht.",
-  "reason": "half-English and broken compound",
+  "new": "John Glassford gehörte zu Glasgows Tobacco Lords des 18. Jahrhunderts; Tabakhandel mit Virginia schuf enormes Vermögen. Glasgows Westindien- und Tabakelite prägte die Stadt.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "glasgow",
+   "powerful",
+   4,
+   "aboutEn"
+  ],
+  "old": "John Glassford ranked among Glasgow’s eighteenth-century Tobacco Lords; tobacco trade with Virginia created huge wealth. Glasgow’s West India and tobacco elite shaped the city. The name stands for that merchant power.",
+  "new": "John Glassford ranked among Glasgow’s eighteenth-century Tobacco Lords; tobacco trade with Virginia created huge wealth. Glasgow’s West India and tobacco elite shaped the city.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
   "source": null
  },
  {
@@ -12641,8 +12979,8 @@
    "aboutDe"
   ],
   "old": "Benjamin Gott baute Bean Ing zu einer der größten Wollfabriken Europas aus. Familienkapital industrialisierte das Aire-Tal. Die Gotts stehen für Leedser Textilreichtum.",
-  "new": "Benjamin Gott machte Armley Mills zur damals größten Wollfabrik der Welt. Familienkapital industrialisierte das Aire-Tal. Die Gotts stehen für Leedser Textilreichtum.",
-  "reason": "source gives the superlative to Armley Mills, not Bean Ing",
+  "new": "Benjamin Gott machte Armley Mills zur damals größten Wollfabrik der Welt. Familienkapital industrialisierte das Aire-Tal.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
   "source": "https://en.wikipedia.org/wiki/Benjamin_Gott"
  },
  {
@@ -12654,8 +12992,8 @@
    "aboutEn"
   ],
   "old": "Benjamin Gott expanded Bean Ing into one of Europe’s largest woollen mills. Family capital industrialised the Aire valley. The Gotts stand for Leeds textile wealth.",
-  "new": "Benjamin Gott made Armley Mills what was then the world’s largest woollen mill. Family capital industrialised the Aire valley. The Gotts stand for Leeds textile wealth.",
-  "reason": "source gives the superlative to Armley Mills, not Bean Ing",
+  "new": "Benjamin Gott made Armley Mills what was then the world’s largest woollen mill. Family capital industrialised the Aire valley.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
   "source": "https://en.wikipedia.org/wiki/Benjamin_Gott"
  },
  {
@@ -12960,11 +13298,11 @@
    "liverpool",
    "powerful",
    0,
-   "aboutDe"
+   "aboutEn"
   ],
-  "old": "Booth Steamship Company verband die Stadt mit Südamerika. Familienkapital hing an Frachtraten und Überseelinien.",
-  "new": "Booth Steamship Company verband die Stadt mit Südamerika. Familienkapital hing an Frachtraten und Überseelinien. Der Name gehört zur belegten Reeder-Elite am Mersey.",
-  "reason": "third English sentence was missing in German",
+  "old": "Booth Steamship Company linked the city to South America. Family capital hung on freight rates and overseas lines. The name belongs to the Mersey’s documented shipowning elite.",
+  "new": "Booth Steamship Company linked the city to South America. Family capital hung on freight rates and overseas lines.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
   "source": null
  },
  {
@@ -13037,12 +13375,77 @@
   "path": [
    "liverpool",
    "powerful",
+   2,
+   "originDe"
+  ],
+  "old": "Tate verbindet Zuckerindustrie und Kunstmäzenatentum mit Liverpool-Bezügen.",
+  "new": "Tate verbindet Zuckerindustrie und Kunstmäzenatentum und hat Verbindungen nach Liverpool.",
+  "reason": "rewritten without the editor’s wording, from the facts already there",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "liverpool",
+   "powerful",
+   3,
+   "aboutDe"
+  ],
+  "old": "Familienvermögen entstand im Liverpooler Handel. Politische Karriere und Hafenstadt hingen zusammen. Der Name verbindet Liverpool mit nationaler Macht.",
+  "new": "Familienvermögen entstand im Liverpooler Handel. Politische Karriere und Hafenstadt hingen zusammen.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "liverpool",
+   "powerful",
+   3,
+   "aboutEn"
+  ],
+  "old": "Family wealth arose in Liverpool trade. Political career and the port city were linked. The name connects Liverpool to national power.",
+  "new": "Family wealth arose in Liverpool trade. Political career and the port city were linked.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "liverpool",
+   "powerful",
    3,
    "originDe"
   ],
   "old": "Gladstone war eine Liverpool Kaufmannsfamilie; William Ewart Gladstone wurde Premierminister.",
   "new": "Gladstone war eine Liverpooler Kaufmannsfamilie; William Ewart Gladstone wurde Premierminister.",
   "reason": "English-style adjective",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "liverpool",
+   "powerful",
+   4,
+   "aboutDe"
+  ],
+  "old": "Handel und soziale Reform prägten ihr Wirken in der Stadt. Familienmitglieder förderten Bildung und Wohlfahrt. Der Name ist in Liverpools Bürgergeschichte fest belegt.",
+  "new": "Handel und soziale Reform prägten ihr Wirken in der Stadt. Familienmitglieder förderten Bildung und Wohlfahrt.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "liverpool",
+   "powerful",
+   4,
+   "aboutEn"
+  ],
+  "old": "Trade and social reform marked their work in the city. Family members backed education and welfare. The name is firmly attested in Liverpool civic history.",
+  "new": "Trade and social reform marked their work in the city. Family members backed education and welfare.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
   "source": null
  },
  {
@@ -13181,8 +13584,34 @@
    "aboutDe"
   ],
   "old": "John James Sainsbury eröffnete den ersten Laden in London; die Familie wurde zur Einzelhandelsdynastie. Stiftungen und Kunstmäzenatentum (u. a. British museums) zeigen ihr kulturelles Kapital. Der Name bleibt mit londoner Geschäfts- und Philanthropiegeschichte verknüpft.",
-  "new": "John James Sainsbury eröffnete den ersten Laden in London; die Familie wurde zur Einzelhandelsdynastie. Stiftungen und Kunstmäzenatentum (u. a. für britische Museen) zeigen ihr kulturelles Kapital. Der Name bleibt mit Londoner Geschäfts- und Philanthropiegeschichte verknüpft.",
-  "reason": "half-English; capitalisation",
+  "new": "John James Sainsbury eröffnete den ersten Laden in London; die Familie wurde zur Einzelhandelsdynastie. Stiftungen und Kunstmäzenatentum (u. a. für britische Museen) zeigen ihr kulturelles Kapital.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "london",
+   "powerful",
+   3,
+   "aboutEn"
+  ],
+  "old": "John James Sainsbury opened the first shop in London; the family became a retail dynasty. Foundations and arts patronage (including British museums) show their cultural capital. The name stays tied to London business and philanthropy history.",
+  "new": "John James Sainsbury opened the first shop in London; the family became a retail dynasty. Foundations and arts patronage (including British museums) show their cultural capital.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "london",
+   "powerful",
+   3,
+   "originDe"
+  ],
+  "old": "Sainsbury ist die Gründerfamilie der Supermarktkette mit starkem London-Bezug.",
+  "new": "Sainsbury ist die Gründerfamilie der Supermarktkette mit enger Verbindung zu London.",
+  "reason": "German: half-English compound",
   "source": null
  },
  {
@@ -13194,8 +13623,8 @@
    "aboutDe"
   ],
   "old": "Barclays wurde zu einer der großen britischen Banken mit Sitz in der City/Canary Wharf-Welt. Frühe Familienpartner prägten das Kreditgeschäft Londons. Der Name symbolisiert institutionalisiertes Bankvermögen der Hauptstadt.",
-  "new": "Barclays wurde zu einer der großen britischen Banken mit Sitz in London (früher in der City, heute in Canary Wharf). Frühe Familienpartner prägten das Kreditgeschäft Londons. Der Name symbolisiert institutionalisiertes Bankvermögen der Hauptstadt.",
-  "reason": "broken compound",
+  "new": "Barclays wurde zu einer der großen britischen Banken mit Sitz in London (früher in der City, heute in Canary Wharf). Frühe Familienpartner prägten das Kreditgeschäft Londons.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
   "source": "https://en.wikipedia.org/wiki/Barclays"
  },
  {
@@ -13207,8 +13636,8 @@
    "aboutEn"
   ],
   "old": "Barclays became one of Britain’s major banks seated in the City/Canary Wharf world. Early family partners shaped London lending. The name symbolises the capital’s institutionalised banking wealth.",
-  "new": "Barclays became one of Britain’s major banks based in London (formerly in the City, now in Canary Wharf). Early family partners shaped London lending. The name symbolises the capital’s institutionalised banking wealth.",
-  "reason": "match German",
+  "new": "Barclays became one of Britain’s major banks based in London (formerly in the City, now in Canary Wharf). Early family partners shaped London lending.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
   "source": "https://en.wikipedia.org/wiki/Barclays"
  },
  {
@@ -13317,6 +13746,58 @@
   "path": [
    "manchester",
    "powerful",
+   0,
+   "aboutDe"
+  ],
+  "old": "Quarry Bank Mill zeigt ihr Fabrikmodell. Familienkapital hing an Wasser- und Dampfkraft. Die Gregs sind eine klar benannte Industriellendynastie Greater Manchesters.",
+  "new": "Quarry Bank Mill zeigt ihr Fabrikmodell. Familienkapital hing an Wasser- und Dampfkraft. Die Gregs sind eine Industriellendynastie Greater Manchesters.",
+  "reason": "rewritten without the editor’s wording, from the facts already there",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "manchester",
+   "powerful",
+   0,
+   "aboutEn"
+  ],
+  "old": "Quarry Bank Mill shows their factory model. Family capital hung on water and steam power. The Gregs are a clearly named Greater Manchester industrial dynasty.",
+  "new": "Quarry Bank Mill shows their factory model. Family capital hung on water and steam power. The Gregs are a Greater Manchester industrial dynasty.",
+  "reason": "rewritten without the editor’s wording, from the facts already there",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "manchester",
+   "powerful",
+   1,
+   "aboutDe"
+  ],
+  "old": "John Rylands Library geht auf das Vermögen der Familie zurück. Baumwollhandel machte sie reich. Ihr Name steht für Kaufmannskapital und Mäzenatentum.",
+  "new": "John Rylands Library geht auf das Vermögen der Familie zurück. Baumwollhandel machte sie reich.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "manchester",
+   "powerful",
+   1,
+   "aboutEn"
+  ],
+  "old": "John Rylands Library stems from the family’s wealth. Cotton trading made them rich. Their name stands for merchant capital and patronage.",
+  "new": "John Rylands Library stems from the family’s wealth. Cotton trading made them rich.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "manchester",
+   "powerful",
    1,
    "originDe"
   ],
@@ -13360,8 +13841,8 @@
    "originDe"
   ],
   "old": "Whitworth bezeichnet die Ingenieursdynastie um Joseph Whitworth in Manchester.",
-  "new": "Whitworth steht für den Ingenieur Joseph Whitworth in Manchester.",
-  "reason": "page supports Joseph Whitworth only, no dynasty",
+  "new": "Whitworth ist der Name des Ingenieurs Joseph Whitworth in Manchester.",
+  "reason": "rewritten without the editor’s wording, from the facts already there",
   "source": "https://en.wikipedia.org/wiki/Joseph_Whitworth"
  },
  {
@@ -13373,8 +13854,8 @@
    "originEn"
   ],
   "old": "Whitworth names the engineering dynasty around Joseph Whitworth in Manchester.",
-  "new": "Whitworth stands for the engineer Joseph Whitworth in Manchester.",
-  "reason": "page supports Joseph Whitworth only, no dynasty",
+  "new": "Whitworth is the name of the engineer Joseph Whitworth in Manchester.",
+  "reason": "rewritten without the editor’s wording, from the facts already there",
   "source": "https://en.wikipedia.org/wiki/Joseph_Whitworth"
  },
  {
@@ -13464,6 +13945,32 @@
   "new": 2002,
   "reason": "The old source was only the ONS home page; this list (ONS name database extract, September 2002) has exactly this order",
   "source": "https://en.wiktionary.org/wiki/Appendix:English_surnames_(England_and_Wales)"
+ },
+ {
+  "file": "family",
+  "path": [
+   "newcastle",
+   "powerful",
+   0,
+   "aboutDe"
+  ],
+  "old": "Armstrongs Werke in Elswick machten Newcastle zum Rüstungs- und Maschinenbauzentrum. Familienvermögen schuf Cragside und massive Beschäftigung. Der Name definiert Newcastles Industriezeitalter.",
+  "new": "Armstrongs Werke in Elswick machten Newcastle zum Rüstungs- und Maschinenbauzentrum. Familienvermögen schuf Cragside und massive Beschäftigung.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "newcastle",
+   "powerful",
+   0,
+   "aboutEn"
+  ],
+  "old": "Armstrong’s Elswick works made Newcastle an arms and engineering hub. Family wealth created Cragside and massive employment. The name defines Newcastle’s industrial age.",
+  "new": "Armstrong’s Elswick works made Newcastle an arms and engineering hub. Family wealth created Cragside and massive employment.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
  },
  {
   "file": "family",
@@ -13604,6 +14111,32 @@
   "new": 2002,
   "reason": "The old source was only the ONS home page; this list (ONS name database extract, September 2002) has exactly this order",
   "source": "https://en.wiktionary.org/wiki/Appendix:English_surnames_(England_and_Wales)"
+ },
+ {
+  "file": "family",
+  "path": [
+   "nottingham",
+   "powerful",
+   0,
+   "aboutDe"
+  ],
+  "old": "Die Players bauten eine der großen britischen Tabakmarken in Nottingham auf. Fabriken und Markenexport schufen lokales Vermögen. Der Name bleibt mit der Stadtindustrie verbunden.",
+  "new": "Die Players bauten eine der großen britischen Tabakmarken in Nottingham auf. Fabriken und Markenexport schufen lokales Vermögen.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "nottingham",
+   "powerful",
+   0,
+   "aboutEn"
+  ],
+  "old": "The Players built one of Britain’s major tobacco brands in Nottingham. Factories and brand exports created local wealth. The name remains tied to the city’s industry.",
+  "new": "The Players built one of Britain’s major tobacco brands in Nottingham. Factories and brand exports created local wealth.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "source": null
  },
  {
   "file": "family",

@@ -4,222 +4,221 @@ The files in this folder are resized WebP copies of photos in `images/` and of t
 replacement photos in `next/photos/uk/` (named `new-<name>-<width>.webp`). No other
 editing was done beyond rotating by EXIF orientation and converting to sRGB.
 Each copy keeps the source, author and license of its original, copied below from
-`images/ATTRIBUTION.md` or `next/photos/<cc>/credits.json`. A copy of `images/a/b.jpg` is named `a-b-<width>.webp`
+`images/ATTRIBUTION.md` or `next/photos/<cc>/credits.json` (completed from `scripts/next/countries/uk-attribution.json`). A copy of `images/a/b.jpg` is named `a-b-<width>.webp`
 (without the country folder for photos under `images/<country>/`). Byte-identical
 originals share one copy, named after the first of them in alphabetical order.
 
 | File | Source | License | Author |
 | --- | --- | --- | --- |
-| `images/uk/culture/belfast.jpg` | Wikimedia Commons (see download logs / file page) | see Commons file page |
-| `images/uk/culture/birmingham.jpg` | Wikimedia Commons (see download logs / file page) | see Commons file page |
-| `images/uk/culture/brighton.jpg` | Wikimedia Commons (see download logs / file page) | see Commons file page |
-| `images/uk/culture/bristol.jpg` | Wikimedia Commons (see download logs / file page) | see Commons file page |
-| `images/uk/culture/cambridge.jpg` | [File:A busy Kings Parade - geograph.org.uk - 7243811.jpg](https://commons.wikimedia.org/wiki/File:A_busy_Kings_Parade_-_geograph.org.uk_-_7243811.jpg) | CC BY-SA 2.0 | Martin Tester (same photo as `images/uk/streets/cambridge.jpg`) |
-| `images/uk/culture/cardiff.jpg` | Wikimedia Commons (see download logs / file page) | see Commons file page |
-| `images/uk/culture/edinburgh.jpg` | Wikimedia Commons (see download logs / file page) | see Commons file page |
-| `images/uk/culture/glasgow.jpg` | Wikimedia Commons (see download logs / file page) | see Commons file page |
-| `images/uk/culture/leeds.jpg` | Wikimedia Commons (see download logs / file page) | see Commons file page |
-| `images/uk/culture/liverpool.jpg` | [File:Bold Street, Liverpool - geograph.org.uk - 3766176.jpg](https://commons.wikimedia.org/wiki/File:Bold_Street,_Liverpool_-_geograph.org.uk_-_3766176.jpg) | CC BY-SA 2.0 | Bill Boaden (same photo as `images/uk/streets/liverpool.jpg`) |
-| `images/uk/culture/london.jpg` | [File:Regent Street, London - geograph.org.uk - 2192697.jpg](https://commons.wikimedia.org/wiki/File:Regent_Street,_London_-_geograph.org.uk_-_2192697.jpg) | CC BY-SA 2.0 | Ian S (same photo as `images/uk/streets/london.jpg`) |
-| `images/uk/culture/manchester.jpg` | Wikimedia Commons (see download logs / file page) | see Commons file page |
-| `images/uk/culture/newcastle.jpg` | Wikimedia Commons (see download logs / file page) | see Commons file page |
-| `images/uk/culture/nottingham.jpg` | Wikimedia Commons (see download logs / file page) | see Commons file page |
-| `images/uk/education/belfast.jpg` | Wikimedia Commons (see download logs / file page) | see Commons file page |
-| `images/uk/education/birmingham.jpg` | Wikimedia Commons (see download logs / file page) | see Commons file page |
-| `images/uk/education/brighton.jpg` | Wikimedia Commons (see download logs / file page) | see Commons file page |
-| `images/uk/education/bristol.jpg` | Wikimedia Commons (see download logs / file page) | see Commons file page |
-| `images/uk/education/cambridge.jpg` | [File:A busy Kings Parade - geograph.org.uk - 7243811.jpg](https://commons.wikimedia.org/wiki/File:A_busy_Kings_Parade_-_geograph.org.uk_-_7243811.jpg) | CC BY-SA 2.0 | Martin Tester (same photo as `images/uk/streets/cambridge.jpg`) |
-| `images/uk/education/cardiff.jpg` | Wikimedia Commons (see download logs / file page) | see Commons file page |
-| `images/uk/education/edinburgh.jpg` | Wikimedia Commons (see download logs / file page) | see Commons file page |
-| `images/uk/education/glasgow.jpg` | Wikimedia Commons (see download logs / file page) | see Commons file page |
-| `images/uk/education/leeds.jpg` | Wikimedia Commons (see download logs / file page) | see Commons file page |
-| `images/uk/education/liverpool.jpg` | [File:Bold Street, Liverpool - geograph.org.uk - 3766176.jpg](https://commons.wikimedia.org/wiki/File:Bold_Street,_Liverpool_-_geograph.org.uk_-_3766176.jpg) | CC BY-SA 2.0 | Bill Boaden (same photo as `images/uk/streets/liverpool.jpg`) |
-| `images/uk/education/london.jpg` | [File:Regent Street, London - geograph.org.uk - 2192697.jpg](https://commons.wikimedia.org/wiki/File:Regent_Street,_London_-_geograph.org.uk_-_2192697.jpg) | CC BY-SA 2.0 | Ian S (same photo as `images/uk/streets/london.jpg`) |
-| `images/uk/education/manchester.jpg` | Wikimedia Commons (see download logs / file page) | see Commons file page |
-| `images/uk/education/newcastle.jpg` | Wikimedia Commons (see download logs / file page) | see Commons file page |
-| `images/uk/education/nottingham.jpg` | Wikimedia Commons (see download logs / file page) | see Commons file page |
-| `images/uk/famous/ada-lovelace.jpg` | Ada Lovelace portrait.jpg | Public domain |
-| `images/uk/famous/alan-turing.jpg` | Alan Turing (1951).jpg | Public domain |
-| `images/uk/famous/alexander-graham-bell.jpg` | Alexander Graham Bell.jpg | Public domain |
-| `images/uk/famous/aneurin-bevan.jpg` | Aneurin Bevan.jpg | No restrictions |
-| `images/uk/famous/barbara-hepworth.jpg` | [File:Barbara Hepworth (1966) by Erling Mandelmann.jpg](https://commons.wikimedia.org/wiki/File:Barbara_Hepworth_(1966)_by_Erling_Mandelmann.jpg) | CC BY-SA 3.0 | Erling Mandelmann |
-| `images/uk/famous/c-s-lewis.jpg` | CS Lewis (1917).jpg | Public domain |
-| `images/uk/famous/cary-grant.jpg` | Cary Grant.jpg | Public domain |
-| `images/uk/famous/charles-darwin.jpg` | Charles Darwin seated crop.jpg | Public domain |
-| `images/uk/famous/charles-rennie-mackintosh.jpg` | Charles Rennie Mackintosh.jpg | Public domain |
-| `images/uk/famous/d-h-lawrence.jpg` | D H Lawrence passport photograph.jpg | Public domain |
-| `images/uk/famous/emmeline-pankhurst.jpg` | Emmeline Pankhurst, seated (1913).jpg | Public domain |
-| `images/uk/famous/francis-crick.jpg` | Francis Crick.png | CC BY 2.5 |
-| `images/uk/famous/george-stephenson.jpg` | George Stephenson.png | Public domain |
-| `images/uk/famous/h-h-asquith.jpg` | Herbert Henry Asquith.jpg | Public domain |
-| `images/uk/famous/isaac-newton.jpg` | GodfreyKneller-IsaacNewton-1689.jpg | Public domain |
-| `images/uk/famous/james-clerk-maxwell.jpg` | James Clerk Maxwell.png | Public domain |
-| `images/uk/famous/james-watt.jpg` | James Watt.jpg | Public domain |
-| `images/uk/famous/john-lennon.jpg` | JohnLennonpeace.jpg | CC BY 2.5 |
-| `images/uk/famous/joseph-priestley.jpg` | Joseph Priestley.jpg | CC BY-SA 4.0 |
-| `images/uk/famous/martha-gunn.jpg` | British School - Martha Gunn (1726–1815) - FA001251 - Brighton Museum ^ Art Gallery.jpg | Public domain |
-| `images/uk/famous/mary-seacole.jpg` | Seacole - Challen.jpg | Public domain |
-| `images/uk/famous/matthew-boulton.jpg` | Matthew Boulton.jpg | Public domain |
-| `images/uk/famous/paul-dirac.jpg` | Dirac 4.jpg | Public domain |
-| `images/uk/famous/roald-dahl.jpg` | Roald Dahl (1982).jpg | CC BY-SA 3.0 |
-| `images/uk/famous/stephen-hawking.jpg` | Stephen Hawking.StarChild.jpg | Public domain |
-| `images/uk/famous/virginia-woolf.jpg` | Virginia Woolf 1927.jpg | Public domain |
-| `images/uk/famous/walter-scott.jpg` | Sir Henry Raeburn - Portrait of Sir Walter Scott.jpg | Public domain |
-| `images/uk/famous/william-gladstone.jpg` | Gladstone.jpg | Public domain |
-| `images/uk/famous/winston-churchill.jpg` | Sir Winston Churchill - 19086236948.jpg | Public domain |
-| `images/uk/food/afternoon-tea.jpg` | Scone with clotted cream and jam - Dyke Road Park Cafe 2025-08-10.jpg | CC0 |
-| `images/uk/food/bakewell-pudding.jpg` | Mrs Beeton's Breadcrumb-Based Bakewell Pudding.JPG | CC BY-SA 3.0 |
-| `images/uk/food/balti.jpg` | Chicken_balti.jpg | CC BY 2.0 uk |
-| `images/uk/food/bara-brith.jpg` | Bara_Brith.jpg | Public domain |
-| `images/uk/food/black-pudding.jpg` | Stornoway Black Pudding.jpg | CC BY-SA 3.0 |
-| `images/uk/food/cawl.jpg` | Cawl_Cymreig.jpg | CC BY-SA 3.0 |
-| `images/uk/food/cheddar-cheese.jpg` | Cheese salad roll at The Original Tea Hut at High Beach, Essex, England 02 higher dynamic range.jpg | CC BY-SA 4.0 |
-| `images/uk/food/clotted-cream.jpg` | Clotted cream (cropped).JPG | CC BY-SA 3.0 |
-| `images/uk/food/colchester-oysters.jpg` | Oysters.jpg | CC BY-SA 4.0 |
-| `images/uk/food/cornish-pasty.jpg` | Cornish_pasty.jpg | CC BY-SA 3.0 |
-| `images/uk/food/cromer-crab.jpg` | Brown crab.jpg | CC0 |
-| `images/uk/food/eccles-cake.jpg` | Eccles_cake.jpg | CC BY-SA 3.0 |
-| `images/uk/food/faggots-and-peas.jpg` | Faggots-and-gravy.jpg | CC BY-SA 3.0 |
-| `images/uk/food/fish-and-chips.jpg` | Fish_and_chips_blackpool.jpg | CC BY-SA 4.0 |
-| `images/uk/food/full-english-breakfast.jpg` | Full_English_breakfast.jpg | CC BY-SA 3.0 at |
-| `images/uk/food/gypsy-tart.jpg` | Gypsy tart (3560662964).jpg | CC BY-SA 2.0 |
-| `images/uk/food/haggis.jpg` | Haggis_neeps_and_tatties.jpg | CC BY 2.0 |
-| `images/uk/food/irish-stew.jpg` | Irish stew.jpg | CC BY-SA 2.0 |
-| `images/uk/food/lancashire-hotpot.jpg` | Lancashire_hotpot.jpg | CC BY 2.0 |
-| `images/uk/food/melton-mowbray-pork-pie.jpg` | Melton Mowbray pork pie.jpg | CC BY-SA 2.0 |
-| `images/uk/food/pan-haggerty.jpg` | Panackelty.jpg | Public domain |
-| `images/uk/food/parkin.jpg` | YorkShireParkin.jpg | CC BY-SA 2.0 |
-| `images/uk/food/pork-scratchings.jpg` | Pork scratchings.jpg | CC BY-SA 2.0 |
-| `images/uk/food/saffron-cake.jpg` | Cornish Saffron Buns.jpg | CC BY-SA 4.0 |
-| `images/uk/food/scotch-broth.jpg` | Lunch at Inveraray Castle - Scotch broth (14342541740).jpg | CC BY-SA 2.0 |
-| `images/uk/food/shortbread.jpg` | Shortbread fingers.jpg | CC BY-SA 2.5 |
-| `images/uk/food/singing-hinnies.jpg` | Singing hinnies.jpg | CC BY 2.0 |
-| `images/uk/food/stilton-cheese.jpg` | Blue Stilton 08.jpg | CC BY-SA 3.0 |
-| `images/uk/food/stottie-cake.jpg` | Stotty1.JPG | CC BY-SA 3.0 |
-| `images/uk/food/sussex-pond-pudding.jpg` | Sussex Pond Pudding 1.jpg | Public domain |
-| `images/uk/food/ulster-fry.jpg` | Ulster_fry.jpg | CC BY-SA 4.0 |
-| `images/uk/food/welsh-rarebit.jpg` | Jielbeaumadier welsh 2010.jpg | CC BY-SA 4.0 |
-| `images/uk/food/wensleydale-cheese.jpg` | Wensleydale cheese.jpg | Public domain |
-| `images/uk/food/whitstable-oysters.jpg` | Oysters on ice.jpg | CC BY 2.0 |
-| `images/uk/food/yellowman.jpg` | Yellowman candy.jpg | CC BY-SA 3.0 |
-| `images/uk/food/yorkshire-pudding.jpg` | Yorkshire_Pudding.jpg | CC BY 2.0 |
-| `images/uk/housing/belfast.jpg` | Wikimedia Commons (see download logs / file page) | see Commons file page |
-| `images/uk/housing/birmingham.jpg` | Wikimedia Commons (see download logs / file page) | see Commons file page |
-| `images/uk/housing/brighton.jpg` | Wikimedia Commons (see download logs / file page) | see Commons file page |
-| `images/uk/housing/bristol.jpg` | Wikimedia Commons (see download logs / file page) | see Commons file page |
-| `images/uk/housing/cambridge.jpg` | [File:A busy Kings Parade - geograph.org.uk - 7243811.jpg](https://commons.wikimedia.org/wiki/File:A_busy_Kings_Parade_-_geograph.org.uk_-_7243811.jpg) | CC BY-SA 2.0 | Martin Tester (same photo as `images/uk/streets/cambridge.jpg`) |
-| `images/uk/housing/cardiff.jpg` | Wikimedia Commons (see download logs / file page) | see Commons file page |
-| `images/uk/housing/edinburgh.jpg` | Wikimedia Commons (see download logs / file page) | see Commons file page |
-| `images/uk/housing/glasgow.jpg` | Wikimedia Commons (see download logs / file page) | see Commons file page |
-| `images/uk/housing/leeds.jpg` | Wikimedia Commons (see download logs / file page) | see Commons file page |
-| `images/uk/housing/liverpool.jpg` | [File:Bold Street, Liverpool - geograph.org.uk - 3766176.jpg](https://commons.wikimedia.org/wiki/File:Bold_Street,_Liverpool_-_geograph.org.uk_-_3766176.jpg) | CC BY-SA 2.0 | Bill Boaden (same photo as `images/uk/streets/liverpool.jpg`) |
-| `images/uk/housing/london.jpg` | [File:Regent Street, London - geograph.org.uk - 2192697.jpg](https://commons.wikimedia.org/wiki/File:Regent_Street,_London_-_geograph.org.uk_-_2192697.jpg) | CC BY-SA 2.0 | Ian S (same photo as `images/uk/streets/london.jpg`) |
-| `images/uk/housing/manchester.jpg` | Wikimedia Commons (see download logs / file page) | see Commons file page |
-| `images/uk/housing/newcastle.jpg` | Wikimedia Commons (see download logs / file page) | see Commons file page |
-| `images/uk/housing/nottingham.jpg` | Wikimedia Commons (see download logs / file page) | see Commons file page |
-| `images/uk/people/belfast.jpg` | Wikimedia Commons (see download logs / file page) | see Commons file page |
-| `images/uk/people/birmingham.jpg` | Wikimedia Commons (see download logs / file page) | see Commons file page |
-| `images/uk/people/brighton.jpg` | Wikimedia Commons (see download logs / file page) | see Commons file page |
-| `images/uk/people/bristol.jpg` | Wikimedia Commons (see download logs / file page) | see Commons file page |
-| `images/uk/people/cambridge.jpg` | [File:A busy Kings Parade - geograph.org.uk - 7243811.jpg](https://commons.wikimedia.org/wiki/File:A_busy_Kings_Parade_-_geograph.org.uk_-_7243811.jpg) | CC BY-SA 2.0 | Martin Tester (same photo as `images/uk/streets/cambridge.jpg`) |
-| `images/uk/people/cardiff.jpg` | Wikimedia Commons (see download logs / file page) | see Commons file page |
-| `images/uk/people/edinburgh.jpg` | Wikimedia Commons (see download logs / file page) | see Commons file page |
-| `images/uk/people/glasgow.jpg` | Wikimedia Commons (see download logs / file page) | see Commons file page |
-| `images/uk/people/leeds.jpg` | Wikimedia Commons (see download logs / file page) | see Commons file page |
-| `images/uk/people/liverpool.jpg` | [File:Bold Street, Liverpool - geograph.org.uk - 3766176.jpg](https://commons.wikimedia.org/wiki/File:Bold_Street,_Liverpool_-_geograph.org.uk_-_3766176.jpg) | CC BY-SA 2.0 | Bill Boaden (same photo as `images/uk/streets/liverpool.jpg`) |
-| `images/uk/people/london.jpg` | [File:Regent Street, London - geograph.org.uk - 2192697.jpg](https://commons.wikimedia.org/wiki/File:Regent_Street,_London_-_geograph.org.uk_-_2192697.jpg) | CC BY-SA 2.0 | Ian S (same photo as `images/uk/streets/london.jpg`) |
-| `images/uk/people/manchester.jpg` | Wikimedia Commons (see download logs / file page) | see Commons file page |
-| `images/uk/people/newcastle.jpg` | Wikimedia Commons (see download logs / file page) | see Commons file page |
-| `images/uk/people/nottingham.jpg` | Wikimedia Commons (see download logs / file page) | see Commons file page |
-| `images/uk/politics/belfast.jpg` | Wikimedia Commons (see download logs / file page) | see Commons file page |
-| `images/uk/politics/birmingham.jpg` | Wikimedia Commons (see download logs / file page) | see Commons file page |
-| `images/uk/politics/brighton.jpg` | Wikimedia Commons (see download logs / file page) | see Commons file page |
-| `images/uk/politics/bristol.jpg` | Wikimedia Commons (see download logs / file page) | see Commons file page |
-| `images/uk/politics/cambridge.jpg` | [File:A busy Kings Parade - geograph.org.uk - 7243811.jpg](https://commons.wikimedia.org/wiki/File:A_busy_Kings_Parade_-_geograph.org.uk_-_7243811.jpg) | CC BY-SA 2.0 | Martin Tester (same photo as `images/uk/streets/cambridge.jpg`) |
-| `images/uk/politics/cardiff.jpg` | Wikimedia Commons (see download logs / file page) | see Commons file page |
-| `images/uk/politics/edinburgh.jpg` | Wikimedia Commons (see download logs / file page) | see Commons file page |
-| `images/uk/politics/glasgow.jpg` | Wikimedia Commons (see download logs / file page) | see Commons file page |
-| `images/uk/politics/leeds.jpg` | Wikimedia Commons (see download logs / file page) | see Commons file page |
-| `images/uk/politics/liverpool.jpg` | [File:Bold Street, Liverpool - geograph.org.uk - 3766176.jpg](https://commons.wikimedia.org/wiki/File:Bold_Street,_Liverpool_-_geograph.org.uk_-_3766176.jpg) | CC BY-SA 2.0 | Bill Boaden (same photo as `images/uk/streets/liverpool.jpg`) |
-| `images/uk/politics/london.jpg` | [File:Regent Street, London - geograph.org.uk - 2192697.jpg](https://commons.wikimedia.org/wiki/File:Regent_Street,_London_-_geograph.org.uk_-_2192697.jpg) | CC BY-SA 2.0 | Ian S (same photo as `images/uk/streets/london.jpg`) |
-| `images/uk/politics/manchester.jpg` | Wikimedia Commons (see download logs / file page) | see Commons file page |
-| `images/uk/politics/newcastle.jpg` | Wikimedia Commons (see download logs / file page) | see Commons file page |
-| `images/uk/politics/nottingham.jpg` | Wikimedia Commons (see download logs / file page) | see Commons file page |
-| `images/uk/sights/albert-memorial-clock.jpg` | [File:Albert Memorial Clock Belfast 2014 006.jpg](https://commons.wikimedia.org/wiki/File:Albert_Memorial_Clock_Belfast_2014_006.jpg) | CC BY-SA 4.0 | Yamen | Belfast city |
-| `images/uk/sights/angel-of-the-north.jpg` | Angel_of_the_North.jpg | CC BY-SA 4.0 |
-| `images/uk/sights/arthur-s-seat.jpg` | [File:Edinburgh Arthur Seat dsc06165.jpg](https://commons.wikimedia.org/wiki/File:Edinburgh_Arthur_Seat_dsc06165.jpg) | CC BY-SA 3.0 | David Monniaux | Edinburgh city |
-| `images/uk/sights/belfast-city-hall.jpg` | [File:Belfast City Hall 007.jpg](https://commons.wikimedia.org/wiki/File:Belfast_City_Hall_007.jpg) | CC BY-SA 4.0 | Simon Burchell | Belfast city |
-| `images/uk/sights/birmingham-canal-network.jpg` | Gas_Street_Basin,_Birmingham.jpg | CC BY-SA 4.0 |
-| `images/uk/sights/black-country-living-museum.jpg` | Black Country Living Museum, August 2025 05.jpg | CC BY 4.0 |
-| `images/uk/sights/bridge-of-sighs-cambridge.jpg` | [File:Bridge of Sighs, St John's College, Cambridge, UK - Diliff.jpg](https://commons.wikimedia.org/wiki/File:Bridge_of_Sighs,_St_John%27s_College,_Cambridge,_UK_-_Diliff.jpg) | CC BY-SA 3.0 | Diliff | Cambridge city |
-| `images/uk/sights/brighton-i360.jpg` | [File:Brighton i360, September 2023 03.jpg](https://commons.wikimedia.org/wiki/File:Brighton_i360,_September_2023_03.jpg) | CC BY-SA 4.0 | DaHuzyBru | Brighton city |
-| `images/uk/sights/brighton-palace-pier.jpg` | [File:Brighton Palace Pier at the golden hour 2019-05-28 - 2.jpg](https://commons.wikimedia.org/wiki/File:Brighton_Palace_Pier_at_the_golden_hour_2019-05-28_-_2.jpg) | CC BY 4.0 | August Schwerdfeger | Brighton city |
-| `images/uk/sights/bristol-cathedral.jpg` | [File:Bristol Cathedral (Dec2010).jpg](https://commons.wikimedia.org/wiki/File:Bristol_Cathedral_(Dec2010).jpg) | CC BY-SA 3.0 | NotFromUtrecht | Bristol city |
-| `images/uk/sights/british-museum.jpg` | Wikimedia Commons (see download logs / file page) | see Commons file page |
-| `images/uk/sights/canterbury-cathedral.jpg` | Canterbury Cathedral Tower Ceiling.jpg | CC0 |
-| `images/uk/sights/cardiff-castle.jpg` | Cardiff Castle keep 2018.jpg | CC BY-SA 4.0 |
-| `images/uk/sights/city-of-bath.jpg` | Roman_Baths_in_Bath_Spa,_England_-_July_2006.jpg | CC BY 2.5 |
-| `images/uk/sights/clifton-suspension-bridge.jpg` | Clifton_Suspension_Bridge.jpg | CC BY-SA 2.0 |
-| `images/uk/sights/constable-country.jpg` | Flatford_Mill.jpg | CC BY-SA 2.0 |
-| `images/uk/sights/durham-cathedral.jpg` | Durham - Cathedral - Exterior - 06.jpg | CC BY-SA 4.0 |
-| `images/uk/sights/edinburgh-castle.jpg` | Edinburgh Castle from Grass Market.jpg | Public domain |
-| `images/uk/sights/giant-s-causeway.jpg` | Giant's_Causeway_(13).JPG | CC BY 3.0 |
-| `images/uk/sights/glasgow-cathedral.jpg` | [File:Glasgow Cathedral seen from Castle Street.jpg](https://commons.wikimedia.org/wiki/File:Glasgow_Cathedral_seen_from_Castle_Street.jpg) | CC BY-SA 4.0 | Ymblanter | Glasgow city |
-| `images/uk/sights/hadrian-s-wall.jpg` | Hadrian's Wall on Housesteads Crags - 06.jpg | CC BY-SA 4.0 |
-| `images/uk/sights/john-rylands-library.jpg` | [File:The John Rylands Library, Deansgate - geograph.org.uk - 6362327.jpg](https://commons.wikimedia.org/wiki/File:The_John_Rylands_Library,_Deansgate_-_geograph.org.uk_-_6362327.jpg) | CC BY-SA 2.0 | Eirian Evans | Manchester city |
-| `images/uk/sights/kelvingrove-art-gallery-and-museum.jpg` | Kelvingrove_Art_Gallery_and_Museum.jpg | CC BY-SA 4.0 |
-| `images/uk/sights/kelvingrove-art-gallery-glasgow.jpg` | [File:Kelvingrove Art Gallery and Museum - geograph.org.uk - 6312408.jpg](https://commons.wikimedia.org/wiki/File:Kelvingrove_Art_Gallery_and_Museum_-_geograph.org.uk_-_6312408.jpg) | CC BY-SA 2.0 | Richard Sutcliffe | Glasgow city |
-| `images/uk/sights/king-s-college-chapel.jpg` | Kings College Cambridge Chapel from the river.jpg | CC BY-SA 4.0 |
-| `images/uk/sights/kirkgate-market.jpg` | [File:Interior of the Kirkgate Market, Leeds (23rd August 2025) 001.jpg](https://commons.wikimedia.org/wiki/File:Interior_of_the_Kirkgate_Market,_Leeds_(23rd_August_2025)_001.jpg) | CC BY-SA 4.0 | Mtaylor848 | Leeds city |
-| `images/uk/sights/lake-district.jpg` | Keswick Panorama - Oct 2009.jpg | CC BY-SA 3.0 |
-| `images/uk/sights/leeds-town-hall.jpg` | [File:Leeds Town Hall, The Headrow - DSC07716.JPG](https://commons.wikimedia.org/wiki/File:Leeds_Town_Hall,_The_Headrow_-_DSC07716.JPG) | CC BY-SA 3.0 | Rept0n1x | Leeds city |
-| `images/uk/sights/library-of-birmingham.jpg` | [File:The Library of Birmingham - geograph.org.uk - 4635119.jpg](https://commons.wikimedia.org/wiki/File:The_Library_of_Birmingham_-_geograph.org.uk_-_4635119.jpg) | CC BY-SA 2.0 | Philip Pankhurst | Birmingham city |
-| `images/uk/sights/lincoln-cathedral.jpg` | Lincoln Cathedral Presbytery, Lincolnshire, UK - Diliff.jpg | CC BY-SA 3.0 |
-| `images/uk/sights/liverpool-cathedral.jpg` | [File:Liverpool Anglican Cathedral from Hope Street.jpg](https://commons.wikimedia.org/wiki/File:Liverpool_Anglican_Cathedral_from_Hope_Street.jpg) | CC BY-SA 4.0 | Rodhullandemu | Liverpool city |
-| `images/uk/sights/liverpool-waterfront.jpg` | Liverpool_Pier_Head.jpg | CC BY-SA 3.0 |
-| `images/uk/sights/loch-ness.jpg` | The Loch Ness and Urquhart castle.jpg | CC BY 3.0 |
-| `images/uk/sights/manchester-cathedral.jpg` | [File:Manchester Cathedral außen.jpg](https://commons.wikimedia.org/wiki/File:Manchester_Cathedral_au%C3%9Fen.jpg) | Public domain | Rensi | Manchester city |
-| `images/uk/sights/manchester-town-hall.jpg` | Manchester_Town_Hall_from_Lloyd_St.jpg | CC BY 2.0 |
-| `images/uk/sights/mathematical-bridge.jpg` | [File:Mathematical Bridge in Cambridge, UK.jpg](https://commons.wikimedia.org/wiki/File:Mathematical_Bridge_in_Cambridge,_UK.jpg) | CC0 | TheKaphox | Cambridge city |
-| `images/uk/sights/national-museum-cardiff.jpg` | [File:Amgueddfa Genedlaethol Caerdydd.JPG](https://commons.wikimedia.org/wiki/File:Amgueddfa_Genedlaethol_Caerdydd.JPG) | CC BY-SA 3.0 | Ham II | Cardiff city |
-| `images/uk/sights/newcastle-castle-keep.jpg` | [File:Newcastle upon Tyne - Keep - 2.jpg](https://commons.wikimedia.org/wiki/File:Newcastle_upon_Tyne_-_Keep_-_2.jpg) | CC BY-SA 4.0 | Benjamin Smith | Newcastle city |
-| `images/uk/sights/norwich-cathedral.jpg` | Norwich Cathedral Choir 1, Norfolk, UK - Diliff.jpg | CC BY-SA 3.0 |
-| `images/uk/sights/nottingham-castle-exterior.jpg` | [File:Nottingham Castle and Gardens 03.jpg](https://commons.wikimedia.org/wiki/File:Nottingham_Castle_and_Gardens_03.jpg) | CC BY-SA 4.0 | Enchufla Con Clave | Nottingham city |
-| `images/uk/sights/nottingham-castle.jpg` | Nottingham Castle - floor murals.jpg | CC BY-SA 4.0 |
-| `images/uk/sights/nottingham-council-house.jpg` | [File:Nottingham Council House.jpg](https://commons.wikimedia.org/wiki/File:Nottingham_Council_House.jpg) | CC BY-SA 3.0 | Necrothesp | Nottingham city |
-| `images/uk/sights/palace-of-holyroodhouse.jpg` | [File:Palace of Holyroodhouse, Edinburgh (geograph 3536499).jpg](https://commons.wikimedia.org/wiki/File:Palace_of_Holyroodhouse,_Edinburgh_(geograph_3536499).jpg) | CC BY-SA 2.0 | John Lord | Edinburgh city |
-| `images/uk/sights/peace-bridge.jpg` | Peace Bridge Derry.jpg | CC BY-SA 3.0 |
-| `images/uk/sights/peak-district.jpg` | The Eagle Stone, Peak District, UK.jpg | CC BY-SA 4.0 |
-| `images/uk/sights/pontcysyllte-aqueduct.jpg` | Pontcysyllte_Aqueduct.jpg | CC BY 2.0 |
-| `images/uk/sights/riverside-museum.jpg` | [File:The Riverside Museum, Glasgow - geograph.org.uk - 7266106.jpg](https://commons.wikimedia.org/wiki/File:The_Riverside_Museum,_Glasgow_-_geograph.org.uk_-_7266106.jpg) | CC BY-SA 2.0 | habiloid | Glasgow city |
-| `images/uk/sights/royal-albert-dock.jpg` | [File:Albert Dock - Liverpool - geograph.org.uk - 5724781.jpg](https://commons.wikimedia.org/wiki/File:Albert_Dock_-_Liverpool_-_geograph.org.uk_-_5724781.jpg) | CC BY-SA 2.0 | Anthony Parkes | Liverpool city |
-| `images/uk/sights/royal-armouries-museum.jpg` | Royal Armouries - geograph.org.uk - 1066711.jpg | CC BY-SA 2.0 |
-| `images/uk/sights/royal-pavilion.jpg` | Brighton_Royal_Pavilion.jpg | CC BY-SA 3.0 |
-| `images/uk/sights/selfridges-birmingham.jpg` | [File:Selfridges Building Birmingham.jpg](https://commons.wikimedia.org/wiki/File:Selfridges_Building_Birmingham.jpg) | CC BY-SA 4.0 | Fatih Renkligil | Birmingham city |
-| `images/uk/sights/snowdon-yr-wyddfa.jpg` | Snowdon_from_Llyn_Llydaw.jpg | CC BY-SA 3.0 |
-| `images/uk/sights/ss-great-britain.jpg` | [File:SS Great Britain in Bristol.jpg](https://commons.wikimedia.org/wiki/File:SS_Great_Britain_in_Bristol.jpg) | CC BY-SA 4.0 | Chris Mitchell | Bristol city |
-| `images/uk/sights/stonehenge.jpg` | Stonehenge2007_07_30.jpg | CC BY 2.0 |
-| `images/uk/sights/stratford-upon-avon.jpg` | Shakespeare's_Birthplace.jpg | CC BY-SA 2.0 |
-| `images/uk/sights/titanic-belfast.jpg` | Titanic Belfast side view.jpg | CC BY-SA 4.0 |
-| `images/uk/sights/tower-of-london.jpg` | Tower_of_London_viewed_from_the_River_Thames.jpg | CC BY-SA 3.0 |
-| `images/uk/sights/tyne-bridge.jpg` | [File:Tyne Bridge & Swing Bridge 20170917.jpg](https://commons.wikimedia.org/wiki/File:Tyne_Bridge_%26_Swing_Bridge_20170917.jpg) | CC BY-SA 4.0 | Suicasmo | Newcastle city |
-| `images/uk/sights/wales-millennium-centre.jpg` | [File:Wales Millennium Centre, Cardiff Bay.jpg](https://commons.wikimedia.org/wiki/File:Wales_Millennium_Centre,_Cardiff_Bay.jpg) | CC BY-SA 4.0 | The wub | Cardiff city |
-| `images/uk/sights/westminster-abbey.jpg` | Wikimedia Commons (see download logs / file page) | see Commons file page |
-| `images/uk/sights/white-cliffs-of-dover.jpg` | White_Cliffs_of_Dover_02.JPG | CC BY-SA 3.0 |
-| `images/uk/sights/wollaton-hall.jpg` | [File:Wollaton Hall, Nottingham (1).JPG](https://commons.wikimedia.org/wiki/File:Wollaton_Hall,_Nottingham_(1).JPG) | CC BY-SA 3.0 | Harry Mitchell | Nottingham city |
-| `images/uk/sights/york-minster.jpg` | York_Minster_from_city_wall.jpg | CC BY-SA 4.0 |
-| `images/uk/sights/yorkshire-dales.jpg` | Malham Cove.jpg | CC BY-SA 3.0 |
-| `images/uk/streets/belfast.jpg` | [File:Blackstaff Square, Belfast - geograph.org.uk - 1593977.jpg](https://commons.wikimedia.org/wiki/File:Blackstaff_Square,_Belfast_-_geograph.org.uk_-_1593977.jpg) | CC BY-SA 2.0 | Kenneth Allen |
-| `images/uk/streets/birmingham.jpg` | [File:Corporation Street - Birmingham - geograph.org.uk - 4061274.jpg](https://commons.wikimedia.org/wiki/File:Corporation_Street_-_Birmingham_-_geograph.org.uk_-_4061274.jpg) | CC BY-SA 2.0 | Martin Richard Phelan |
-| `images/uk/streets/brighton.jpg` | [File:Church Street, Brighton at the Brighton Dome - geograph.org.uk - 1901734.jpg](https://commons.wikimedia.org/wiki/File:Church_Street,_Brighton_at_the_Brighton_Dome_-_geograph.org.uk_-_1901734.jpg) | CC BY-SA 2.0 | Robin Sones |
-| `images/uk/streets/bristol.jpg` | [File:Guildhall, Small Street, Bristol (geograph 3733984).jpg](https://commons.wikimedia.org/wiki/File:Guildhall,_Small_Street,_Bristol_(geograph_3733984).jpg) | CC BY-SA 2.0 | Stephen Richards |
-| `images/uk/streets/cambridge.jpg` | [File:A busy Kings Parade - geograph.org.uk - 7243811.jpg](https://commons.wikimedia.org/wiki/File:A_busy_Kings_Parade_-_geograph.org.uk_-_7243811.jpg) | CC BY-SA 2.0 | Martin Tester |
-| `images/uk/streets/cardiff.jpg` | [File:Cardiff , St Mary Street - geograph.org.uk - 3916106.jpg](https://commons.wikimedia.org/wiki/File:Cardiff_,_St_Mary_Street_-_geograph.org.uk_-_3916106.jpg) | CC BY-SA 2.0 | Lewis Clarke |
-| `images/uk/streets/edinburgh.jpg` | Street performer, Royal Mile, Edinburgh.jpg | CC BY-SA 4.0 |
-| `images/uk/streets/glasgow.jpg` | [File:John Street, Glasgow (geograph 7808817).jpg](https://commons.wikimedia.org/wiki/File:John_Street,_Glasgow_(geograph_7808817).jpg) | CC BY-SA 2.0 | Thomas Nugent |
-| `images/uk/streets/leeds.jpg` | [File:Leeds Cathedral on Cookridge Street, Leeds (geograph 4280648).jpg](https://commons.wikimedia.org/wiki/File:Leeds_Cathedral_on_Cookridge_Street,_Leeds_(geograph_4280648).jpg) | CC BY-SA 2.0 | Ian S |
-| `images/uk/streets/liverpool.jpg` | [File:Bold Street, Liverpool - geograph.org.uk - 3766176.jpg](https://commons.wikimedia.org/wiki/File:Bold_Street,_Liverpool_-_geograph.org.uk_-_3766176.jpg) | CC BY-SA 2.0 | Bill Boaden |
-| `images/uk/streets/london.jpg` | [File:Regent Street, London - geograph.org.uk - 2192697.jpg](https://commons.wikimedia.org/wiki/File:Regent_Street,_London_-_geograph.org.uk_-_2192697.jpg) | CC BY-SA 2.0 | Ian S |
-| `images/uk/streets/manchester.jpg` | [File:Bunsen Street, Manchester-geograph-2784244.jpg](https://commons.wikimedia.org/wiki/File:Bunsen_Street,_Manchester-geograph-2784244.jpg) | CC BY-SA 2.0 | Stephen Richards |
-| `images/uk/streets/newcastle.jpg` | [File:Street planting in Newcastle (geograph 2497356).jpg](https://commons.wikimedia.org/wiki/File:Street_planting_in_Newcastle_(geograph_2497356).jpg) | CC BY-SA 2.0 | Alex McGregor |
-| `images/uk/streets/nottingham.jpg` | [File:Broad Street, Nottingham (geograph 4594033).jpg](https://commons.wikimedia.org/wiki/File:Broad_Street,_Nottingham_(geograph_4594033).jpg) | CC BY-SA 2.0 | Chris Whippet |
+| `images/uk/famous/ada-lovelace.jpg` | [File:Ada Lovelace portrait.jpg](https://commons.wikimedia.org/wiki/File:Ada_Lovelace_portrait.jpg) | [Public domain](https://commons.wikimedia.org/wiki/File:Ada_Lovelace_portrait.jpg) | Alfred Edward Chalon |
+| `images/uk/famous/alan-turing.jpg` | [File:Alan Turing (1951).jpg](https://commons.wikimedia.org/wiki/File:Alan_Turing_%281951%29.jpg) | [Public domain](https://commons.wikimedia.org/wiki/File:Alan_Turing_%281951%29.jpg) | Elliott & Fry |
+| `images/uk/famous/alexander-graham-bell.jpg` | [File:Alexander Graham Bell.jpg](https://commons.wikimedia.org/wiki/File:Alexander_Graham_Bell.jpg) | [Public domain](https://commons.wikimedia.org/wiki/File:Alexander_Graham_Bell.jpg) | Moffett Studio |
+| `images/uk/famous/barbara-hepworth.jpg` | [File:Barbara Hepworth (1966) by Erling Mandelmann.jpg](https://commons.wikimedia.org/wiki/File:Barbara_Hepworth_%281966%29_by_Erling_Mandelmann.jpg) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | Erling Mandelmann |
+| `images/uk/famous/c-s-lewis.jpg` | [File:CS Lewis (1917).jpg](https://commons.wikimedia.org/wiki/File:CS_Lewis_%281917%29.jpg) | [Public domain](https://commons.wikimedia.org/wiki/File:CS_Lewis_%281917%29.jpg) | Unknown author |
+| `images/uk/famous/cary-grant.jpg` | [File:Cary Grant.jpg](https://commons.wikimedia.org/wiki/File:Cary_Grant.jpg) | [Public domain](https://commons.wikimedia.org/wiki/File:Cary_Grant.jpg) | Macfadden Publications |
+| `images/uk/famous/charles-darwin.jpg` | [File:Charles Darwin seated crop.jpg](https://commons.wikimedia.org/wiki/File:Charles_Darwin_seated_crop.jpg) | [Public domain](https://commons.wikimedia.org/wiki/File:Charles_Darwin_seated_crop.jpg) | Henry Maull and John Fox (Maull & Fox) |
+| `images/uk/famous/charles-rennie-mackintosh.jpg` | [File:Charles Rennie Mackintosh.jpg](https://commons.wikimedia.org/wiki/File:Charles_Rennie_Mackintosh.jpg) | [Public domain](https://commons.wikimedia.org/wiki/File:Charles_Rennie_Mackintosh.jpg) | James Craig Annan |
+| `images/uk/famous/d-h-lawrence.jpg` | [File:D H Lawrence passport photograph.jpg](https://commons.wikimedia.org/wiki/File:D_H_Lawrence_passport_photograph.jpg) | [Public domain](https://commons.wikimedia.org/wiki/File:D_H_Lawrence_passport_photograph.jpg) | Unknown author (passport office) |
+| `images/uk/famous/emmeline-pankhurst.jpg` | [File:Emmeline Pankhurst, seated (1913).jpg](https://commons.wikimedia.org/wiki/File:Emmeline_Pankhurst,_seated_%281913%29.jpg) | [Public domain](https://commons.wikimedia.org/wiki/File:Emmeline_Pankhurst,_seated_%281913%29.jpg) | Adam Cuerden |
+| `images/uk/famous/francis-crick.jpg` | [File:Francis Crick.png](https://commons.wikimedia.org/wiki/File:Francis_Crick.png) | [CC BY 2.5](https://creativecommons.org/licenses/by/2.5) | Photo: Marc Lieberman, per ticket:2015100910022707 |
+| `images/uk/famous/george-stephenson.jpg` | [File:George Stephenson.png](https://commons.wikimedia.org/wiki/File:George_Stephenson.png) | [Public domain](https://commons.wikimedia.org/wiki/File:George_Stephenson.png) | Auguste Perdonnet |
+| `images/uk/famous/h-h-asquith.jpg` | [File:Herbert Henry Asquith.jpg](https://commons.wikimedia.org/wiki/File:Herbert_Henry_Asquith.jpg) | [Public domain](https://commons.wikimedia.org/wiki/File:Herbert_Henry_Asquith.jpg) | Bain News Service |
+| `images/uk/famous/isaac-newton.jpg` | [File:GodfreyKneller-IsaacNewton-1689.jpg](https://commons.wikimedia.org/wiki/File:GodfreyKneller-IsaacNewton-1689.jpg) | [Public domain](https://commons.wikimedia.org/wiki/File:GodfreyKneller-IsaacNewton-1689.jpg) | Godfrey Kneller |
+| `images/uk/famous/james-clerk-maxwell.jpg` | [File:James Clerk Maxwell big.jpg](https://commons.wikimedia.org/wiki/File:James_Clerk_Maxwell_big.jpg) | [Public domain](https://commons.wikimedia.org/wiki/File:James_Clerk_Maxwell_big.jpg) | G. J. Stodart, engraving from a photograph by Fergus of Greenock |
+| `images/uk/famous/james-watt.jpg` | [File:James Watt.jpg](https://commons.wikimedia.org/wiki/File:James_Watt.jpg) | [Public domain](https://commons.wikimedia.org/wiki/File:James_Watt.jpg) | Unknown author |
+| `images/uk/famous/john-lennon.jpg` | [File:JohnLennonpeace.jpg](https://commons.wikimedia.org/wiki/File:JohnLennonpeace.jpg) | [CC BY 2.5](https://creativecommons.org/licenses/by/2.5) | Roy Kerwood |
+| `images/uk/famous/joseph-priestley.jpg` | [File:Joseph Priestley.jpg](https://commons.wikimedia.org/wiki/File:Joseph_Priestley.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | Unknown author |
+| `images/uk/famous/martha-gunn.jpg` | [File:British School - Martha Gunn (1726–1815) - FA001251 - Brighton Museum ^ Art Gallery.jpg](https://commons.wikimedia.org/wiki/File:British_School_-_Martha_Gunn_%281726%E2%80%931815%29_-_FA001251_-_Brighton_Museum_%5E_Art_Gallery.jpg) | [Public domain](https://commons.wikimedia.org/wiki/File:British_School_-_Martha_Gunn_%281726%E2%80%931815%29_-_FA001251_-_Brighton_Museum_%5E_Art_Gallery.jpg) | anonymous |
+| `images/uk/famous/mary-seacole.jpg` | [File:Seacole - Challen.jpg](https://commons.wikimedia.org/wiki/File:Seacole_-_Challen.jpg) | [Public domain](https://commons.wikimedia.org/wiki/File:Seacole_-_Challen.jpg) | Albert Charles Challen |
+| `images/uk/famous/matthew-boulton.jpg` | [File:Matthew Boulton.jpg](https://commons.wikimedia.org/wiki/File:Matthew_Boulton.jpg) | [Public domain](https://commons.wikimedia.org/wiki/File:Matthew_Boulton.jpg) | User Magnus Manske on en.wikipedia |
+| `images/uk/famous/paul-dirac.jpg` | [File:Paul Dirac, 1933.jpg](https://commons.wikimedia.org/wiki/File:Paul_Dirac,_1933.jpg) | [Public domain](https://commons.wikimedia.org/wiki/File:Paul_Dirac,_1933.jpg) | Nobel Foundation |
+| `images/uk/famous/roald-dahl.jpg` | [File:Roald Dahl (1982).jpg](https://commons.wikimedia.org/wiki/File:Roald_Dahl_%281982%29.jpg) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | Hans van Dijk for Anefo |
+| `images/uk/famous/stephen-hawking.jpg` | [File:Stephen Hawking.StarChild.jpg](https://commons.wikimedia.org/wiki/File:Stephen_Hawking.StarChild.jpg) | [Public domain](https://commons.wikimedia.org/wiki/File:Stephen_Hawking.StarChild.jpg) | NASA |
+| `images/uk/famous/virginia-woolf.jpg` | [File:Virginia Woolf 1927.jpg](https://commons.wikimedia.org/wiki/File:Virginia_Woolf_1927.jpg) | [Public domain](https://commons.wikimedia.org/wiki/File:Virginia_Woolf_1927.jpg) | Unknown author |
+| `images/uk/famous/walter-scott.jpg` | [File:Sir Henry Raeburn - Portrait of Sir Walter Scott.jpg](https://commons.wikimedia.org/wiki/File:Sir_Henry_Raeburn_-_Portrait_of_Sir_Walter_Scott.jpg) | [Public domain](https://commons.wikimedia.org/wiki/File:Sir_Henry_Raeburn_-_Portrait_of_Sir_Walter_Scott.jpg) | Henry Raeburn |
+| `images/uk/famous/william-gladstone.jpg` | [File:Gladstone.jpg](https://commons.wikimedia.org/wiki/File:Gladstone.jpg) | [Public domain](https://commons.wikimedia.org/wiki/File:Gladstone.jpg) | London Stereoscopic Company |
+| `images/uk/famous/winston-churchill.jpg` | [File:Sir Winston Churchill - 19086236948.jpg](https://commons.wikimedia.org/wiki/File:Sir_Winston_Churchill_-_19086236948.jpg) | [Public domain](https://commons.wikimedia.org/wiki/File:Sir_Winston_Churchill_-_19086236948.jpg) | Yousuf Karsh |
+| `images/uk/food/afternoon-tea.jpg` | [File:Scone with clotted cream and jam - Dyke Road Park Cafe 2025-08-10.jpg](https://commons.wikimedia.org/wiki/File:Scone_with_clotted_cream_and_jam_-_Dyke_Road_Park_Cafe_2025-08-10.jpg) | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | Andy Li |
+| `images/uk/food/bakewell-pudding.jpg` | [File:Mrs Beeton's Breadcrumb-Based Bakewell Pudding.JPG](https://commons.wikimedia.org/wiki/File:Mrs_Beeton%27s_Breadcrumb-Based_Bakewell_Pudding.JPG) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | Wkerry |
+| `images/uk/food/balti.jpg` | [File:Chicken balti.jpg](https://commons.wikimedia.org/wiki/File:Chicken_balti.jpg) | [CC BY 2.0 uk](https://creativecommons.org/licenses/by/2.0/uk/deed.en) | The Endinburgh Blog |
+| `images/uk/food/bara-brith.jpg` | [File:Bara Brith.jpg](https://commons.wikimedia.org/wiki/File:Bara_Brith.jpg) | [Public domain](https://commons.wikimedia.org/wiki/File:Bara_Brith.jpg) | Matthew R Dunn |
+| `images/uk/food/black-pudding.jpg` | [File:Stornoway Black Pudding.jpg](https://commons.wikimedia.org/wiki/File:Stornoway_Black_Pudding.jpg) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | Alexbrn |
+| `images/uk/food/cawl.jpg` | [File:Cawl Cymreig.jpg](https://commons.wikimedia.org/wiki/File:Cawl_Cymreig.jpg) | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) | Rhyshuw1 at Welsh Wikipedia |
+| `images/uk/food/clotted-cream.jpg` | [File:Clotted cream (cropped).JPG](https://commons.wikimedia.org/wiki/File:Clotted_cream_%28cropped%29.JPG) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | Biggishben |
+| `images/uk/food/cornish-pasty.jpg` | [File:Cornish pasty.jpg](https://commons.wikimedia.org/wiki/File:Cornish_pasty.jpg) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | Kicior99 |
+| `images/uk/food/eccles-cake.jpg` | [File:Eccles cake.jpg](https://commons.wikimedia.org/wiki/File:Eccles_cake.jpg) | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) | Sean Whitton ( User:Xyrael ) |
+| `images/uk/food/faggots-and-peas.jpg` | [File:Faggots-and-gravy.jpg](https://commons.wikimedia.org/wiki/File:Faggots-and-gravy.jpg) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | w:en:User:Judgej |
+| `images/uk/food/fish-and-chips.jpg` | [File:Fish and chips blackpool.jpg](https://commons.wikimedia.org/wiki/File:Fish_and_chips_blackpool.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | Matthias Meckel |
+| `images/uk/food/full-english-breakfast.jpg` | [File:Full English breakfast.jpg](https://commons.wikimedia.org/wiki/File:Full_English_breakfast.jpg) | [CC BY-SA 3.0 at](https://creativecommons.org/licenses/by-sa/3.0/at/deed.en) | Joadl |
+| `images/uk/food/haggis.jpg` | [File:Haggis neeps and tatties.jpg](https://commons.wikimedia.org/wiki/File:Haggis_neeps_and_tatties.jpg) | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | Biology Big Brother |
+| `images/uk/food/irish-stew.jpg` | [File:Irish stew.jpg](https://commons.wikimedia.org/wiki/File:Irish_stew.jpg) | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | charles Haynes |
+| `images/uk/food/lancashire-hotpot.jpg` | [File:Lancashire hotpot.jpg](https://commons.wikimedia.org/wiki/File:Lancashire_hotpot.jpg) | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | alexcwood |
+| `images/uk/food/melton-mowbray-pork-pie.jpg` | [File:Melton Mowbray pork pie.jpg](https://commons.wikimedia.org/wiki/File:Melton_Mowbray_pork_pie.jpg) | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | Flickr user 58915463@N05 |
+| `images/uk/food/parkin.jpg` | [File:YorkShireParkin.jpg](https://commons.wikimedia.org/wiki/File:YorkShireParkin.jpg) | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | Spider.Dog |
+| `images/uk/food/pork-scratchings.jpg` | [File:Pork scratchings.jpg](https://commons.wikimedia.org/wiki/File:Pork_scratchings.jpg) | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | Ewan Munro from London, UK |
+| `images/uk/food/scotch-broth.jpg` | [File:Lunch at Inveraray Castle - Scotch broth (14342541740).jpg](https://commons.wikimedia.org/wiki/File:Lunch_at_Inveraray_Castle_-_Scotch_broth_%2814342541740%29.jpg) | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | bnhsu |
+| `images/uk/food/shortbread.jpg` | [File:Shortbread fingers.jpg](https://commons.wikimedia.org/wiki/File:Shortbread_fingers.jpg) | [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5) | User:Dave souza |
+| `images/uk/food/singing-hinnies.jpg` | [File:Singing hinnies.jpg](https://commons.wikimedia.org/wiki/File:Singing_hinnies.jpg) | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | Paul Downey |
+| `images/uk/food/stilton-cheese.jpg` | [File:Blue Stilton 08.jpg](https://commons.wikimedia.org/wiki/File:Blue_Stilton_08.jpg) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | Coyau |
+| `images/uk/food/stottie-cake.jpg` | [File:Stotty1.JPG](https://commons.wikimedia.org/wiki/File:Stotty1.JPG) | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) | Mariegriffiths at English Wikipedia |
+| `images/uk/food/sussex-pond-pudding.jpg` | [File:Sussex Pond Pudding 1.jpg](https://commons.wikimedia.org/wiki/File:Sussex_Pond_Pudding_1.jpg) | [Public domain](https://commons.wikimedia.org/wiki/File:Sussex_Pond_Pudding_1.jpg) | Ad084257 at English Wikipedia |
+| `images/uk/food/ulster-fry.jpg` | [File:Ulster fry.jpg](https://commons.wikimedia.org/wiki/File:Ulster_fry.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | Adriao |
+| `images/uk/food/welsh-rarebit.jpg` | [File:Jielbeaumadier welsh 2010.jpg](https://commons.wikimedia.org/wiki/File:Jielbeaumadier_welsh_2010.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | Jiel Beaumadier |
+| `images/uk/food/wensleydale-cheese.jpg` | [File:Wensleydale cheese.jpg](https://commons.wikimedia.org/wiki/File:Wensleydale_cheese.jpg) | [Public domain](https://commons.wikimedia.org/wiki/File:Wensleydale_cheese.jpg) | Jon Sullivan |
+| `images/uk/food/whitstable-oysters.jpg` | [File:Oysters on ice.jpg](https://commons.wikimedia.org/wiki/File:Oysters_on_ice.jpg) | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | Angie Garrett |
+| `images/uk/food/yellowman.jpg` | [File:Yellowman candy.jpg](https://commons.wikimedia.org/wiki/File:Yellowman_candy.jpg) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | Wild quinine |
+| `images/uk/food/yorkshire-pudding.jpg` | [File:Yorkshire Pudding.jpg](https://commons.wikimedia.org/wiki/File:Yorkshire_Pudding.jpg) | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | stef yau from Seattle, USA |
+| `images/uk/housing/nottingham.jpg` | [File:Broad Street, Nottingham (geograph 4594033).jpg](https://commons.wikimedia.org/wiki/File:Broad_Street,_Nottingham_%28geograph_4594033%29.jpg) | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | Chris Whippet |
+| `images/uk/people/belfast.jpg` | [File:Blackstaff Square, Belfast - geograph.org.uk - 1593977.jpg](https://commons.wikimedia.org/wiki/File:Blackstaff_Square,_Belfast_-_geograph.org.uk_-_1593977.jpg) | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | Kenneth Allen |
+| `images/uk/people/bristol.jpg` | [File:Guildhall, Small Street, Bristol (geograph 3733984).jpg](https://commons.wikimedia.org/wiki/File:Guildhall,_Small_Street,_Bristol_%28geograph_3733984%29.jpg) | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | Stephen Richards |
+| `images/uk/people/edinburgh.jpg` | [File:Street performer, Royal Mile, Edinburgh.jpg](https://commons.wikimedia.org/wiki/File:Street_performer,_Royal_Mile,_Edinburgh.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | Lirazelf |
+| `images/uk/people/london.jpg` | [File:Regent Street, London - geograph.org.uk - 2192697.jpg](https://commons.wikimedia.org/wiki/File:Regent_Street,_London_-_geograph.org.uk_-_2192697.jpg) | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | Ian S |
+| `images/uk/sights/albert-memorial-clock.jpg` | [File:Albert Memorial Clock Belfast 2014 006.jpg](https://commons.wikimedia.org/wiki/File:Albert_Memorial_Clock_Belfast_2014_006.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | Yamen |
+| `images/uk/sights/angel-of-the-north.jpg` | [File:Angel of the North.jpg](https://commons.wikimedia.org/wiki/File:Angel_of_the_North.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | Amourgirl1 |
+| `images/uk/sights/arthur-s-seat.jpg` | [File:Edinburgh Arthur Seat dsc06165.jpg](https://commons.wikimedia.org/wiki/File:Edinburgh_Arthur_Seat_dsc06165.jpg) | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) | David Monniaux |
+| `images/uk/sights/belfast-city-hall.jpg` | [File:Belfast City Hall 007.jpg](https://commons.wikimedia.org/wiki/File:Belfast_City_Hall_007.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | Simon Burchell |
+| `images/uk/sights/birmingham-canal-network.jpg` | [File:Gas Street Basin, Birmingham.jpg](https://commons.wikimedia.org/wiki/File:Gas_Street_Basin,_Birmingham.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | The wub |
+| `images/uk/sights/black-country-living-museum.jpg` | [File:Black Country Living Museum, August 2025 05.jpg](https://commons.wikimedia.org/wiki/File:Black_Country_Living_Museum,_August_2025_05.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | HJ Mitchell |
+| `images/uk/sights/bridge-of-sighs-cambridge.jpg` | [File:Bridge of Sighs, St John's College, Cambridge, UK - Diliff.jpg](https://commons.wikimedia.org/wiki/File:Bridge_of_Sighs,_St_John%27s_College,_Cambridge,_UK_-_Diliff.jpg) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | Diliff |
+| `images/uk/sights/brighton-i360.jpg` | [File:Brighton i360, September 2023 03.jpg](https://commons.wikimedia.org/wiki/File:Brighton_i360,_September_2023_03.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | DaHuzyBru |
+| `images/uk/sights/brighton-palace-pier.jpg` | [File:Brighton Palace Pier at the golden hour 2019-05-28 - 2.jpg](https://commons.wikimedia.org/wiki/File:Brighton_Palace_Pier_at_the_golden_hour_2019-05-28_-_2.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | August Schwerdfeger |
+| `images/uk/sights/bristol-cathedral.jpg` | [File:Bristol Cathedral (Dec2010).jpg](https://commons.wikimedia.org/wiki/File:Bristol_Cathedral_%28Dec2010%29.jpg) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | NotFromUtrecht |
+| `images/uk/sights/british-museum.jpg` | [File:British Museum Great Court.jpg](https://commons.wikimedia.org/wiki/File:British_Museum_Great_Court.jpg) | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | Andres Rueda |
+| `images/uk/sights/canterbury-cathedral.jpg` | [File:Canterbury Cathedral Tower Ceiling.jpg](https://commons.wikimedia.org/wiki/File:Canterbury_Cathedral_Tower_Ceiling.jpg) | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | Michael D Beckwith |
+| `images/uk/sights/cardiff-castle.jpg` | [File:Cardiff Castle keep 2018.jpg](https://commons.wikimedia.org/wiki/File:Cardiff_Castle_keep_2018.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | DeFacto |
+| `images/uk/sights/city-of-bath.jpg` | [File:Roman Baths in Bath Spa, England - July 2006.jpg](https://commons.wikimedia.org/wiki/File:Roman_Baths_in_Bath_Spa,_England_-_July_2006.jpg) | [CC BY 2.5](https://creativecommons.org/licenses/by/2.5) | Diliff |
+| `images/uk/sights/clifton-suspension-bridge.jpg` | [File:Clifton Suspension Bridge.jpg](https://commons.wikimedia.org/wiki/File:Clifton_Suspension_Bridge.jpg) | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | Hariprasath Raajaraajan from Bristol, United kingdom |
+| `images/uk/sights/constable-country.jpg` | [File:Flatford Mill.jpg](https://commons.wikimedia.org/wiki/File:Flatford_Mill.jpg) | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | hugh llewelyn |
+| `images/uk/sights/durham-cathedral.jpg` | [File:Durham - Cathedral - Exterior - 06.jpg](https://commons.wikimedia.org/wiki/File:Durham_-_Cathedral_-_Exterior_-_06.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | Benjamin Smith |
+| `images/uk/sights/edinburgh-castle.jpg` | [File:Edinburgh Castle from Grass Market.jpg](https://commons.wikimedia.org/wiki/File:Edinburgh_Castle_from_Grass_Market.jpg) | [Public domain](https://commons.wikimedia.org/wiki/File:Edinburgh_Castle_from_Grass_Market.jpg) | George Washington Wilson / Adam Cuerden |
+| `images/uk/sights/giant-s-causeway.jpg` | [File:Giant's Causeway (13).JPG](https://commons.wikimedia.org/wiki/File:Giant%27s_Causeway_%2813%29.JPG) | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) | Chmee2 |
+| `images/uk/sights/glasgow-cathedral.jpg` | [File:Glasgow Cathedral seen from Castle Street.jpg](https://commons.wikimedia.org/wiki/File:Glasgow_Cathedral_seen_from_Castle_Street.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | Ymblanter |
+| `images/uk/sights/hadrian-s-wall.jpg` | [File:Hadrian's Wall on Housesteads Crags - 06.jpg](https://commons.wikimedia.org/wiki/File:Hadrian%27s_Wall_on_Housesteads_Crags_-_06.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | Benjamin Smith |
+| `images/uk/sights/john-rylands-library.jpg` | [File:The John Rylands Library, Deansgate - geograph.org.uk - 6362327.jpg](https://commons.wikimedia.org/wiki/File:The_John_Rylands_Library,_Deansgate_-_geograph.org.uk_-_6362327.jpg) | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | Eirian Evans |
+| `images/uk/sights/kelvingrove-art-gallery-and-museum.jpg` | [File:Kelvingrove Art Gallery and Museum.jpg](https://commons.wikimedia.org/wiki/File:Kelvingrove_Art_Gallery_and_Museum.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | LornaMCampbell |
+| `images/uk/sights/kelvingrove-art-gallery-glasgow.jpg` | [File:Kelvingrove Art Gallery and Museum - geograph.org.uk - 6312408.jpg](https://commons.wikimedia.org/wiki/File:Kelvingrove_Art_Gallery_and_Museum_-_geograph.org.uk_-_6312408.jpg) | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | Richard Sutcliffe |
+| `images/uk/sights/king-s-college-chapel.jpg` | [File:Kings College Cambridge Chapel from the river.jpg](https://commons.wikimedia.org/wiki/File:Kings_College_Cambridge_Chapel_from_the_river.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | Martinvl |
+| `images/uk/sights/kirkgate-market.jpg` | [File:Interior of the Kirkgate Market, Leeds (23rd August 2025) 001.jpg](https://commons.wikimedia.org/wiki/File:Interior_of_the_Kirkgate_Market,_Leeds_%2823rd_August_2025%29_001.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | Mtaylor848 |
+| `images/uk/sights/lake-district.jpg` | [File:Keswick Panorama - Oct 2009.jpg](https://commons.wikimedia.org/wiki/File:Keswick_Panorama_-_Oct_2009.jpg) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | Diliff |
+| `images/uk/sights/leeds-town-hall.jpg` | [File:Leeds Town Hall, The Headrow - DSC07716.JPG](https://commons.wikimedia.org/wiki/File:Leeds_Town_Hall,_The_Headrow_-_DSC07716.JPG) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | Rept0n1x |
+| `images/uk/sights/library-of-birmingham.jpg` | [File:The Library of Birmingham - geograph.org.uk - 4635119.jpg](https://commons.wikimedia.org/wiki/File:The_Library_of_Birmingham_-_geograph.org.uk_-_4635119.jpg) | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | Philip Pankhurst |
+| `images/uk/sights/lincoln-cathedral.jpg` | [File:Lincoln Cathedral Presbytery, Lincolnshire, UK - Diliff.jpg](https://commons.wikimedia.org/wiki/File:Lincoln_Cathedral_Presbytery,_Lincolnshire,_UK_-_Diliff.jpg) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | Diliff |
+| `images/uk/sights/liverpool-cathedral.jpg` | [File:Liverpool Anglican Cathedral from Hope Street.jpg](https://commons.wikimedia.org/wiki/File:Liverpool_Anglican_Cathedral_from_Hope_Street.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | Rodhullandemu |
+| `images/uk/sights/liverpool-waterfront.jpg` | [File:Liverpool Pier Head.jpg](https://commons.wikimedia.org/wiki/File:Liverpool_Pier_Head.jpg) | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) | Chowells at English Wikipedia |
+| `images/uk/sights/loch-ness.jpg` | [File:The Loch Ness and Urquhart castle.jpg](https://commons.wikimedia.org/wiki/File:The_Loch_Ness_and_Urquhart_castle.jpg) | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) | Eusebius |
+| `images/uk/sights/manchester-cathedral.jpg` | [File:Manchester Cathedral außen.jpg](https://commons.wikimedia.org/wiki/File:Manchester_Cathedral_au%C3%9Fen.jpg) | [Public domain](https://commons.wikimedia.org/wiki/File:Manchester_Cathedral_au%C3%9Fen.jpg) | -- Rensi 18:27, 17. Jan. 2010 (CET) |
+| `images/uk/sights/manchester-town-hall.jpg` | [File:Manchester Town Hall from Lloyd St.jpg](https://commons.wikimedia.org/wiki/File:Manchester_Town_Hall_from_Lloyd_St.jpg) | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | Mark Andrew . |
+| `images/uk/sights/mathematical-bridge.jpg` | [File:Mathematical Bridge in Cambridge, UK.jpg](https://commons.wikimedia.org/wiki/File:Mathematical_Bridge_in_Cambridge,_UK.jpg) | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | TheKaphox |
+| `images/uk/sights/national-museum-cardiff.jpg` | [File:Amgueddfa Genedlaethol Caerdydd.JPG](https://commons.wikimedia.org/wiki/File:Amgueddfa_Genedlaethol_Caerdydd.JPG) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | Ham II |
+| `images/uk/sights/newcastle-castle-keep.jpg` | [File:Newcastle upon Tyne - Keep - 2.jpg](https://commons.wikimedia.org/wiki/File:Newcastle_upon_Tyne_-_Keep_-_2.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | Benjamin Smith |
+| `images/uk/sights/norwich-cathedral.jpg` | [File:Norwich Cathedral Choir 1, Norfolk, UK - Diliff.jpg](https://commons.wikimedia.org/wiki/File:Norwich_Cathedral_Choir_1,_Norfolk,_UK_-_Diliff.jpg) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | Diliff |
+| `images/uk/sights/nottingham-castle-exterior.jpg` | [File:Nottingham Castle and Gardens 03.jpg](https://commons.wikimedia.org/wiki/File:Nottingham_Castle_and_Gardens_03.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | Enchufla Con Clave |
+| `images/uk/sights/nottingham-council-house.jpg` | [File:Nottingham Council House.jpg](https://commons.wikimedia.org/wiki/File:Nottingham_Council_House.jpg) | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) | Necrothesp at English Wikipedia |
+| `images/uk/sights/palace-of-holyroodhouse.jpg` | [File:Palace of Holyroodhouse, Edinburgh (geograph 3536499).jpg](https://commons.wikimedia.org/wiki/File:Palace_of_Holyroodhouse,_Edinburgh_%28geograph_3536499%29.jpg) | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | John Lord |
+| `images/uk/sights/peace-bridge.jpg` | [File:Peace Bridge Derry.jpg](https://commons.wikimedia.org/wiki/File:Peace_Bridge_Derry.jpg) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | NorthernCounties |
+| `images/uk/sights/peak-district.jpg` | [File:The Eagle Stone, Peak District, UK.jpg](https://commons.wikimedia.org/wiki/File:The_Eagle_Stone,_Peak_District,_UK.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | Minimonsterphotography |
+| `images/uk/sights/riverside-museum.jpg` | [File:The Riverside Museum, Glasgow - geograph.org.uk - 7266106.jpg](https://commons.wikimedia.org/wiki/File:The_Riverside_Museum,_Glasgow_-_geograph.org.uk_-_7266106.jpg) | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | habiloid |
+| `images/uk/sights/royal-albert-dock.jpg` | [File:Albert Dock - Liverpool - geograph.org.uk - 5724781.jpg](https://commons.wikimedia.org/wiki/File:Albert_Dock_-_Liverpool_-_geograph.org.uk_-_5724781.jpg) | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | Anthony Parkes |
+| `images/uk/sights/royal-armouries-museum.jpg` | [File:Royal Armouries - geograph.org.uk - 1066711.jpg](https://commons.wikimedia.org/wiki/File:Royal_Armouries_-_geograph.org.uk_-_1066711.jpg) | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | Tim Marchant |
+| `images/uk/sights/royal-pavilion.jpg` | [File:Brighton Royal Pavilion.jpg](https://commons.wikimedia.org/wiki/File:Brighton_Royal_Pavilion.jpg) | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) | Xgkkp |
+| `images/uk/sights/selfridges-birmingham.jpg` | [File:Selfridges Building Birmingham.jpg](https://commons.wikimedia.org/wiki/File:Selfridges_Building_Birmingham.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | Fatih Renkligil |
+| `images/uk/sights/snowdon-yr-wyddfa.jpg` | [File:Snowdon from Llyn Llydaw.jpg](https://commons.wikimedia.org/wiki/File:Snowdon_from_Llyn_Llydaw.jpg) | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) | User:Gdr |
+| `images/uk/sights/ss-great-britain.jpg` | [File:SS Great Britain in Bristol.jpg](https://commons.wikimedia.org/wiki/File:SS_Great_Britain_in_Bristol.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | Chris Mitchell |
+| `images/uk/sights/stonehenge.jpg` | [File:Stonehenge2007 07 30.jpg](https://commons.wikimedia.org/wiki/File:Stonehenge2007_07_30.jpg) | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | garethwiscombe |
+| `images/uk/sights/stratford-upon-avon.jpg` | [File:Shakespeare's Birthplace.jpg](https://commons.wikimedia.org/wiki/File:Shakespeare%27s_Birthplace.jpg) | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | Stuart Yeates |
+| `images/uk/sights/titanic-belfast.jpg` | [File:Titanic Belfast side view.jpg](https://commons.wikimedia.org/wiki/File:Titanic_Belfast_side_view.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | Prioryman |
+| `images/uk/sights/tower-of-london.jpg` | [File:Tower of London viewed from the River Thames.jpg](https://commons.wikimedia.org/wiki/File:Tower_of_London_viewed_from_the_River_Thames.jpg) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | Bob Collowan |
+| `images/uk/sights/tyne-bridge.jpg` | [File:Tyne Bridge & Swing Bridge 20170917.jpg](https://commons.wikimedia.org/wiki/File:Tyne_Bridge_%26_Swing_Bridge_20170917.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | Suicasmo |
+| `images/uk/sights/wales-millennium-centre.jpg` | [File:Wales Millennium Centre, Cardiff Bay.jpg](https://commons.wikimedia.org/wiki/File:Wales_Millennium_Centre,_Cardiff_Bay.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | The wub |
+| `images/uk/sights/westminster-abbey.jpg` | [File:Westminster Abbey.jpg](https://commons.wikimedia.org/wiki/File:Westminster_Abbey.jpg) | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) | Kyrosh (nl.wikipedia) |
+| `images/uk/sights/white-cliffs-of-dover.jpg` | [File:White Cliffs of Dover 02.JPG](https://commons.wikimedia.org/wiki/File:White_Cliffs_of_Dover_02.JPG) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | Immanuel Giel |
+| `images/uk/sights/wollaton-hall.jpg` | [File:Wollaton Hall, Nottingham (1).JPG](https://commons.wikimedia.org/wiki/File:Wollaton_Hall,_Nottingham_%281%29.JPG) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | Harry Mitchell |
+| `images/uk/sights/york-minster.jpg` | [File:York Minster from city wall.jpg](https://commons.wikimedia.org/wiki/File:York_Minster_from_city_wall.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | Joël van der Loo |
+| `images/uk/sights/yorkshire-dales.jpg` | [File:Malham Cove.jpg](https://commons.wikimedia.org/wiki/File:Malham_Cove.jpg) | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) | Dbenbenn (assumed) |
+| `images/uk/streets/belfast.jpg` | [File:Blackstaff Square, Belfast - geograph.org.uk - 1593977.jpg](https://commons.wikimedia.org/wiki/File:Blackstaff_Square,_Belfast_-_geograph.org.uk_-_1593977.jpg) | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | Kenneth Allen |
+| `images/uk/streets/birmingham.jpg` | [File:Corporation Street - Birmingham - geograph.org.uk - 4061274.jpg](https://commons.wikimedia.org/wiki/File:Corporation_Street_-_Birmingham_-_geograph.org.uk_-_4061274.jpg) | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | Martin Richard Phelan |
+| `images/uk/streets/brighton.jpg` | [File:Church Street, Brighton at the Brighton Dome - geograph.org.uk - 1901734.jpg](https://commons.wikimedia.org/wiki/File:Church_Street,_Brighton_at_the_Brighton_Dome_-_geograph.org.uk_-_1901734.jpg) | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | Robin Sones |
+| `images/uk/streets/bristol.jpg` | [File:Guildhall, Small Street, Bristol (geograph 3733984).jpg](https://commons.wikimedia.org/wiki/File:Guildhall,_Small_Street,_Bristol_%28geograph_3733984%29.jpg) | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | Stephen Richards |
+| `images/uk/streets/cambridge.jpg` | [File:A busy Kings Parade - geograph.org.uk - 7243811.jpg](https://commons.wikimedia.org/wiki/File:A_busy_Kings_Parade_-_geograph.org.uk_-_7243811.jpg) | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | Martin Tester |
+| `images/uk/streets/cardiff.jpg` | [File:Cardiff , St Mary Street - geograph.org.uk - 3916106.jpg](https://commons.wikimedia.org/wiki/File:Cardiff_,_St_Mary_Street_-_geograph.org.uk_-_3916106.jpg) | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | Lewis Clarke |
+| `images/uk/streets/edinburgh.jpg` | [File:Street performer, Royal Mile, Edinburgh.jpg](https://commons.wikimedia.org/wiki/File:Street_performer,_Royal_Mile,_Edinburgh.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | Lirazelf |
+| `images/uk/streets/glasgow.jpg` | [File:John Street, Glasgow (geograph 7808817).jpg](https://commons.wikimedia.org/wiki/File:John_Street,_Glasgow_%28geograph_7808817%29.jpg) | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | Thomas Nugent |
+| `images/uk/streets/leeds.jpg` | [File:Leeds Cathedral on Cookridge Street, Leeds (geograph 4280648).jpg](https://commons.wikimedia.org/wiki/File:Leeds_Cathedral_on_Cookridge_Street,_Leeds_%28geograph_4280648%29.jpg) | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | Ian S |
+| `images/uk/streets/liverpool.jpg` | [File:Bold Street, Liverpool - geograph.org.uk - 3766176.jpg](https://commons.wikimedia.org/wiki/File:Bold_Street,_Liverpool_-_geograph.org.uk_-_3766176.jpg) | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | Bill Boaden |
+| `images/uk/streets/london.jpg` | [File:Regent Street, London - geograph.org.uk - 2192697.jpg](https://commons.wikimedia.org/wiki/File:Regent_Street,_London_-_geograph.org.uk_-_2192697.jpg) | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | Ian S |
+| `images/uk/streets/manchester.jpg` | [File:Bunsen Street, Manchester-geograph-2784244.jpg](https://commons.wikimedia.org/wiki/File:Bunsen_Street,_Manchester-geograph-2784244.jpg) | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | Stephen Richards |
+| `images/uk/streets/newcastle.jpg` | [File:Street planting in Newcastle (geograph 2497356).jpg](https://commons.wikimedia.org/wiki/File:Street_planting_in_Newcastle_%28geograph_2497356%29.jpg) | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | Alex McGregor |
+| `images/uk/streets/nottingham.jpg` | [File:Broad Street, Nottingham (geograph 4594033).jpg](https://commons.wikimedia.org/wiki/File:Broad_Street,_Nottingham_%28geograph_4594033%29.jpg) | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | Chris Whippet |
+| `next/photos/uk/belfast-culture.jpg` | [File:The Grand Opera House Belfast.jpg](https://commons.wikimedia.org/wiki/File:The_Grand_Opera_House_Belfast.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0); resized | GFoxGOH |
+| `next/photos/uk/belfast-education.jpg` | [File:Main lanyon building Queen's University Belfast.jpg](https://commons.wikimedia.org/wiki/File:Main_lanyon_building_Queen%27s_University_Belfast.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0); resized | Steven Lek |
+| `next/photos/uk/belfast-housing.jpg` | [File:Annadale Terrace, Belfast - geograph.org.uk - 1756758.jpg](https://commons.wikimedia.org/wiki/File:Annadale_Terrace,_Belfast_-_geograph.org.uk_-_1756758.jpg) | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0); resized | Dean Molyneaux |
+| `next/photos/uk/belfast-politics.jpg` | [File:StormontGeneral.jpg](https://commons.wikimedia.org/wiki/File:StormontGeneral.jpg) | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0); resized | robertpaulyoung (Flickr) |
+| `next/photos/uk/birmingham-culture.jpg` | [File:Birmingham Hippodrome.jpg](https://commons.wikimedia.org/wiki/File:Birmingham_Hippodrome.jpg) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0); resized | Oosoom at English Wikipedia |
+| `next/photos/uk/birmingham-education.jpg` | [File:Aston Webb buildings in snow, The University of Birmingham, Dec 2009.jpg](https://commons.wikimedia.org/wiki/File:Aston_Webb_buildings_in_snow,_The_University_of_Birmingham,_Dec_2009.jpg) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0); resized | Simonham |
+| `next/photos/uk/birmingham-housing.jpg` | [File:Terraced housing on Coldbath Lane - geograph.org.uk - 5798357.jpg](https://commons.wikimedia.org/wiki/File:Terraced_housing_on_Coldbath_Lane_-_geograph.org.uk_-_5798357.jpg) | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0); resized | Richard Law |
+| `next/photos/uk/birmingham-people.jpg` | [File:04 Night view of BirminghamUK - New Street.jpg](https://commons.wikimedia.org/wiki/File:04_Night_view_of_BirminghamUK_-_New_Street.jpg) | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) | Marek Ślusarczyk (Tupungato) |
+| `next/photos/uk/birmingham-politics.jpg` | [File:Council House, Victoria Square, Birmingham - July 2022.jpg](https://commons.wikimedia.org/wiki/File:Council_House,_Victoria_Square,_Birmingham_-_July_2022.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0); resized | Mutney |
+| `next/photos/uk/brighton-culture.jpg` | [File:Theatre Royal, New Road, Brighton (NHLE Code 1380103) (May 2020) (3).JPG](https://commons.wikimedia.org/wiki/File:Theatre_Royal,_New_Road,_Brighton_%28NHLE_Code_1380103%29_%28May_2020%29_%283%29.JPG) | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en); resized | Hassocks5489 |
+| `next/photos/uk/brighton-education.jpg` | [File:Falmer House, University of Sussex, Falmer (NHLE Code 1381044) (April 2013) (1).JPG](https://commons.wikimedia.org/wiki/File:Falmer_House,_University_of_Sussex,_Falmer_%28NHLE_Code_1381044%29_%28April_2013%29_%281%29.JPG) | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en); resized | Hassocks5489 |
+| `next/photos/uk/brighton-housing.jpg` | [File:11–14 Richmond Terrace, Brighton (NHLE Code 1380823) (January 2012).jpg](https://commons.wikimedia.org/wiki/File:11%E2%80%9314_Richmond_Terrace,_Brighton_%28NHLE_Code_1380823%29_%28January_2012%29.jpg) | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en); resized | Hassocks5489 |
+| `next/photos/uk/brighton-people.jpg` | [File:Kensington Gardens, Brighton.jpg](https://commons.wikimedia.org/wiki/File:Kensington_Gardens,_Brighton.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0); resized | Antiquary |
+| `next/photos/uk/brighton-politics.jpg` | [File:Hove Town Hall, Norton Road-Tisbury Road-Church Road, Hove (December 2016) (2).JPG](https://commons.wikimedia.org/wiki/File:Hove_Town_Hall,_Norton_Road-Tisbury_Road-Church_Road,_Hove_%28December_2016%29_%282%29.JPG) | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en); resized | Hassocks5489 |
+| `next/photos/uk/bristol-culture.jpg` | [File:Bristol Old Vic old and new exterior.jpg](https://commons.wikimedia.org/wiki/File:Bristol_Old_Vic_old_and_new_exterior.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0); resized | Rodw |
+| `next/photos/uk/bristol-education.jpg` | [File:University of bristol tower after cleaning arp.jpg](https://commons.wikimedia.org/wiki/File:University_of_bristol_tower_after_cleaning_arp.jpg) | [Public domain](https://commons.wikimedia.org/wiki/File:University_of_bristol_tower_after_cleaning_arp.jpg); resized | Arpingstone |
+| `next/photos/uk/bristol-housing.jpg` | [File:Totterdown houses, from Albert Road railway bridge.jpg](https://commons.wikimedia.org/wiki/File:Totterdown_houses,_from_Albert_Road_railway_bridge.jpg) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0); resized | Rwendland |
+| `next/photos/uk/bristol-politics.jpg` | [File:Brandon, Bristol, UK - panoramio.jpg](https://commons.wikimedia.org/wiki/File:Brandon,_Bristol,_UK_-_panoramio.jpg) | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0); resized | IIya Kuzhekin |
+| `next/photos/uk/cambridge-culture.jpg` | [File:Cambridge Arts Theatre, St Edward's Passage 2.JPG](https://commons.wikimedia.org/wiki/File:Cambridge_Arts_Theatre,_St_Edward%27s_Passage_2.JPG) | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0); resized | SlimVirgin (uploader) |
+| `next/photos/uk/cambridge-education.jpg` | [File:Cambridge University Senate House.jpg](https://commons.wikimedia.org/wiki/File:Cambridge_University_Senate_House.jpg) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0); resized | Cmglee at English Wikipedia |
+| `next/photos/uk/cambridge-housing.jpg` | [File:Terraced houses on Northampton Street, Cambridge - geograph.org.uk - 6828559.jpg](https://commons.wikimedia.org/wiki/File:Terraced_houses_on_Northampton_Street,_Cambridge_-_geograph.org.uk_-_6828559.jpg) | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0); resized | David Howard |
+| `next/photos/uk/cambridge-people.jpg` | [File:CambridgeMarketSquare.jpg](https://commons.wikimedia.org/wiki/File:CambridgeMarketSquare.jpg) | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | Andrew Dunn |
+| `next/photos/uk/cambridge-politics.jpg` | [File:Cambridge Guildhall.jpg](https://commons.wikimedia.org/wiki/File:Cambridge_Guildhall.jpg) | [Public domain](https://commons.wikimedia.org/wiki/File:Cambridge_Guildhall.jpg); resized | Hogweard |
+| `next/photos/uk/cardiff-culture.jpg` | [File:New Theatre Cardiff.jpg](https://commons.wikimedia.org/wiki/File:New_Theatre_Cardiff.jpg) | [Public domain](https://commons.wikimedia.org/wiki/File:New_Theatre_Cardiff.jpg); resized | Seth Whales |
+| `next/photos/uk/cardiff-education.jpg` | [File:Cardiff University - geograph.org.uk - 2101364.jpg](https://commons.wikimedia.org/wiki/File:Cardiff_University_-_geograph.org.uk_-_2101364.jpg) | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0); resized | M J Richardson |
+| `next/photos/uk/cardiff-housing.jpg` | [File:Cottages in Westbury Terrace, Llandaff - geograph.org.uk - 5080186.jpg](https://commons.wikimedia.org/wiki/File:Cottages_in_Westbury_Terrace,_Llandaff_-_geograph.org.uk_-_5080186.jpg) | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0); resized | john bristow |
+| `next/photos/uk/cardiff-people.jpg` | [File:The Hayes South in Cardiff.JPG](https://commons.wikimedia.org/wiki/File:The_Hayes_South_in_Cardiff.JPG) | [Public domain](https://commons.wikimedia.org/wiki/File:The_Hayes_South_in_Cardiff.JPG); resized | Welshleprechaun |
+| `next/photos/uk/cardiff-politics.jpg` | [File:Senedd, Welsh parliament, Cardiff Bay.jpg](https://commons.wikimedia.org/wiki/File:Senedd,_Welsh_parliament,_Cardiff_Bay.jpg) | [Public domain](https://commons.wikimedia.org/wiki/File:Senedd,_Welsh_parliament,_Cardiff_Bay.jpg); resized | User: (WT-shared) Cardiff at wts wikivoyage |
+| `next/photos/uk/cheddar-cheese.jpg` | [File:Somerset-Cheddar.jpg](https://commons.wikimedia.org/wiki/File:Somerset-Cheddar.jpg) | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) | J.P.Lon |
+| `next/photos/uk/colchester-oysters.jpg` | [File:FMIB 48318 Colchester Pyefleet Oysters--Three Views.jpeg](https://commons.wikimedia.org/wiki/File:FMIB_48318_Colchester_Pyefleet_Oysters--Three_Views.jpeg) | [Public domain](https://commons.wikimedia.org/wiki/File:FMIB_48318_Colchester_Pyefleet_Oysters--Three_Views.jpeg) | Henry Laver |
+| `next/photos/uk/cromer-crab.jpg` | [File:Cancer pagurus.jpg](https://commons.wikimedia.org/wiki/File:Cancer_pagurus.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0); resized | Hans Hillewaert |
+| `next/photos/uk/edinburgh-culture.jpg` | [File:Usher Hall, Edinburgh.jpg](https://commons.wikimedia.org/wiki/File:Usher_Hall,_Edinburgh.jpg) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0); resized | Kim Traynor |
+| `next/photos/uk/edinburgh-education.jpg` | [File:Old College, University of Edinburgh (24923171570).jpg](https://commons.wikimedia.org/wiki/File:Old_College,_University_of_Edinburgh_%2824923171570%29.jpg) | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0); resized | LWYang from USA |
+| `next/photos/uk/edinburgh-housing.jpg` | [File:Warrender Park Road, Edinburgh.JPG](https://commons.wikimedia.org/wiki/File:Warrender_Park_Road,_Edinburgh.JPG) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0); resized | Kim Traynor |
+| `next/photos/uk/edinburgh-politics.jpg` | [File:Holyrood Parliament Edinburgh (6096619764).jpg](https://commons.wikimedia.org/wiki/File:Holyrood_Parliament_Edinburgh_%286096619764%29.jpg) | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | dun_deagh |
+| `next/photos/uk/glasgow-culture.jpg` | [File:Theatre Royal, Hope Street, Glasgow.jpg](https://commons.wikimedia.org/wiki/File:Theatre_Royal,_Hope_Street,_Glasgow.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0); resized | Stinglehammer |
+| `next/photos/uk/glasgow-education.jpg` | [File:University of Glasgow Gilbert Scott Building - Feb 2008.jpg](https://commons.wikimedia.org/wiki/File:University_of_Glasgow_Gilbert_Scott_Building_-_Feb_2008.jpg) | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0); resized | Diliff |
+| `next/photos/uk/glasgow-housing.jpg` | [File:Glasgow Tenements (25639105040).jpg](https://commons.wikimedia.org/wiki/File:Glasgow_Tenements_%2825639105040%29.jpg) | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0); resized | John Mason from Edinburgh, UK |
+| `next/photos/uk/glasgow-people.jpg` | [File:A Sunday stroll in Glasgow (50006991056).jpg](https://commons.wikimedia.org/wiki/File:A_Sunday_stroll_in_Glasgow_%2850006991056%29.jpg) | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0); resized | Daniel from Glasgow, United Kingdom |
+| `next/photos/uk/glasgow-politics.jpg` | [File:Glasgow City Chambers Exterior.jpg](https://commons.wikimedia.org/wiki/File:Glasgow_City_Chambers_Exterior.jpg) | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en); resized | Michael D Beckwith |
+| `next/photos/uk/gypsy-tart.jpg` | [File:Kentish Gypsy tart.jpg](https://commons.wikimedia.org/wiki/File:Kentish_Gypsy_tart.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0); resized | Liamaustin25 |
+| `next/photos/uk/leeds-culture.jpg` | [File:Leeds - Grand Theater.jpg](https://commons.wikimedia.org/wiki/File:Leeds_-_Grand_Theater.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0); resized | Benjamin Smith |
+| `next/photos/uk/leeds-education.jpg` | [File:Parkinson Leeds Uni 3 27 August 2017.jpg](https://commons.wikimedia.org/wiki/File:Parkinson_Leeds_Uni_3_27_August_2017.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0); resized | Chemical Engineer |
+| `next/photos/uk/leeds-housing.jpg` | [File:Florence Street, Leeds - geograph.org.uk - 7011094.jpg](https://commons.wikimedia.org/wiki/File:Florence_Street,_Leeds_-_geograph.org.uk_-_7011094.jpg) | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0); resized | habiloid |
+| `next/photos/uk/leeds-people.jpg` | [File:Leeds - Briggate - 1.jpg](https://commons.wikimedia.org/wiki/File:Leeds_-_Briggate_-_1.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0); resized | Benjamin Smith |
+| `next/photos/uk/leeds-politics.jpg` | [File:Civic Hall, Leeds - geograph.org.uk - 4474866.jpg](https://commons.wikimedia.org/wiki/File:Civic_Hall,_Leeds_-_geograph.org.uk_-_4474866.jpg) | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0); resized | Chris Heaton |
+| `next/photos/uk/liverpool-culture.jpg` | [File:Empire Theatre, Liverpool 2018.jpg](https://commons.wikimedia.org/wiki/File:Empire_Theatre,_Liverpool_2018.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0); resized | Rodhullandemu |
+| `next/photos/uk/liverpool-education.jpg` | [File:Victoria Gallery and Museum University of Liverpool.jpg](https://commons.wikimedia.org/wiki/File:Victoria_Gallery_and_Museum_University_of_Liverpool.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0); resized | XeresNelro |
+| `next/photos/uk/liverpool-housing.jpg` | [File:Bromley Avenue, Greenbank Road, Liverpool - geograph.org.uk - 6191421.jpg](https://commons.wikimedia.org/wiki/File:Bromley_Avenue,_Greenbank_Road,_Liverpool_-_geograph.org.uk_-_6191421.jpg) | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0); resized | Ian S |
+| `next/photos/uk/liverpool-people.jpg` | [File:Church Street - geograph.org.uk - 5858710.jpg](https://commons.wikimedia.org/wiki/File:Church_Street_-_geograph.org.uk_-_5858710.jpg) | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | DS Pugh |
+| `next/photos/uk/liverpool-politics.jpg` | [File:Liverpool Townhall (7684898060).jpg](https://commons.wikimedia.org/wiki/File:Liverpool_Townhall_%287684898060%29.jpg) | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0); resized | Miguel Mendez from Malahide, Ireland |
+| `next/photos/uk/london-culture.jpg` | [File:The National Theatre, South Bank, London - geograph.org.uk - 1861458.jpg](https://commons.wikimedia.org/wiki/File:The_National_Theatre,_South_Bank,_London_-_geograph.org.uk_-_1861458.jpg) | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0); resized | Anthony O'Neil |
+| `next/photos/uk/london-education.jpg` | [File:Wilkins Building 1, UCL, London - Diliff.jpg](https://commons.wikimedia.org/wiki/File:Wilkins_Building_1,_UCL,_London_-_Diliff.jpg) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0); resized | Diliff |
+| `next/photos/uk/london-housing.jpg` | [File:Early victorian Terrace with 38 bus,N1 - Flickr - sludgegulper.jpg](https://commons.wikimedia.org/wiki/File:Early_victorian_Terrace_with_38_bus,N1_-_Flickr_-_sludgegulper.jpg) | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0); resized | Felix O |
+| `next/photos/uk/london-politics.jpg` | [File:Palace of Westminster as seen from Westminster Bridge.jpg](https://commons.wikimedia.org/wiki/File:Palace_of_Westminster_as_seen_from_Westminster_Bridge.jpg) | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en); resized | ThatsTheBoss |
+| `next/photos/uk/manchester-culture.jpg` | [File:Palace Theatre, Manchester, September 2017.jpg](https://commons.wikimedia.org/wiki/File:Palace_Theatre,_Manchester,_September_2017.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0); resized | Ardfern |
+| `next/photos/uk/manchester-education.jpg` | [File:Old Quadrangle, Manchester 1.jpg](https://commons.wikimedia.org/wiki/File:Old_Quadrangle,_Manchester_1.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0); resized | Photograph by Mike Peel ( www.mikepeel.net ). |
+| `next/photos/uk/manchester-housing.jpg` | [File:Platt Lane in Rusholme.jpg](https://commons.wikimedia.org/wiki/File:Platt_Lane_in_Rusholme.jpg) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | Rusholmeruffian |
+| `next/photos/uk/manchester-people.jpg` | [File:Market Street (1).jpg](https://commons.wikimedia.org/wiki/File:Market_Street_%281%29.jpg) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0); resized | Vanbasten 23 |
+| `next/photos/uk/manchester-politics.jpg` | [File:Manchester's epicentre - geograph.org.uk - 5363709.jpg](https://commons.wikimedia.org/wiki/File:Manchester%27s_epicentre_-_geograph.org.uk_-_5363709.jpg) | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0); resized | Anthony O'Neil |
+| `next/photos/uk/newcastle-culture.jpg` | [File:Theatre Royal, Newcastle.jpg](https://commons.wikimedia.org/wiki/File:Theatre_Royal,_Newcastle.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0); resized | Christopher Down |
+| `next/photos/uk/newcastle-education.jpg` | [File:Newcastle University campus.jpg](https://commons.wikimedia.org/wiki/File:Newcastle_University_campus.jpg) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0); resized | Sarah Cossom |
+| `next/photos/uk/newcastle-housing.jpg` | [File:Tyneside flats in Jesmond - geograph.org.uk - 6392411.jpg](https://commons.wikimedia.org/wiki/File:Tyneside_flats_in_Jesmond_-_geograph.org.uk_-_6392411.jpg) | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0); resized | Robert Graham |
+| `next/photos/uk/newcastle-people.jpg` | [File:Northumberland Street, Newcastle.jpg](https://commons.wikimedia.org/wiki/File:Northumberland_Street,_Newcastle.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0); resized | Christopher Down |
+| `next/photos/uk/newcastle-politics.jpg` | [File:Newcastle Civic Centre.JPG](https://commons.wikimedia.org/wiki/File:Newcastle_Civic_Centre.JPG) | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/); resized | Bob Castle at English Wikipedia |
+| `next/photos/uk/nottingham-castle.jpg` | [File:Nottingham Castle and Gardens 03.jpg](https://commons.wikimedia.org/wiki/File:Nottingham_Castle_and_Gardens_03.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0); resized | Enchufla Con Clave |
+| `next/photos/uk/nottingham-culture.jpg` | [File:Theatre Royal, Nottingham - geograph.org.uk - 7313941.jpg](https://commons.wikimedia.org/wiki/File:Theatre_Royal,_Nottingham_-_geograph.org.uk_-_7313941.jpg) | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | David Dixon |
+| `next/photos/uk/nottingham-education.jpg` | [File:0130 - England, Nottingham, Trent Building HDR -HQ-.jpg](https://commons.wikimedia.org/wiki/File:0130_-_England,_Nottingham,_Trent_Building_HDR_-HQ-.jpg) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0); resized | Barry Mangham |
+| `next/photos/uk/nottingham-people.jpg` | [File:Across Old Market Square - geograph.org.uk - 6972860.jpg](https://commons.wikimedia.org/wiki/File:Across_Old_Market_Square_-_geograph.org.uk_-_6972860.jpg) | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | John Sutton |
+| `next/photos/uk/nottingham-politics.jpg` | [File:Nottingham City Council - geograph.org.uk - 3266780.jpg](https://commons.wikimedia.org/wiki/File:Nottingham_City_Council_-_geograph.org.uk_-_3266780.jpg) | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | Alan Murray-Rust |
+| `next/photos/uk/pan-haggerty.jpg` | [File:-2021-11-25 A dish of Pan haggerty, Trimingham, Norfolk (2).JPG](https://commons.wikimedia.org/wiki/File:-2021-11-25_A_dish_of_Pan_haggerty,_Trimingham,_Norfolk_%282%29.JPG) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0); resized | Kolforn |
+| `next/photos/uk/pontcysyllte-aqueduct.jpg` | [File:Pontcysyllte aqueduct arp.jpg](https://commons.wikimedia.org/wiki/File:Pontcysyllte_aqueduct_arp.jpg) | [Public domain](https://commons.wikimedia.org/wiki/File:Pontcysyllte_aqueduct_arp.jpg); resized | Adrian Pingstone |
+| `next/photos/uk/van-morrison.jpg` | [File:Van Morrison at Notodden Blues Festival.JPG](https://commons.wikimedia.org/wiki/File:Van_Morrison_at_Notodden_Blues_Festival.JPG) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0); resized | Jarvin |

@@ -42890,6 +42890,4394 @@
     "ru:Керашев, Тембот Магометович"
    ],
    "deep": true
+  },
+  "uk:sights/pontcysyllte-aqueduct": {
+   "key": "uk:sights/pontcysyllte-aqueduct",
+   "cc": "uk",
+   "status": "flagged",
+   "shows": "a wooded river valley, no aqueduct",
+   "sources": [
+    "file:File:Pontcysyllte aqueduct arp.jpg"
+   ],
+   "uses": [
+    {
+     "file": "data",
+     "path": [
+      "states",
+      "GB-WLS",
+      "sights",
+      2,
+      "img"
+     ],
+     "old": "images/uk/sights/pontcysyllte-aqueduct.jpg",
+     "role": "sights",
+     "itemEn": "Pontcysyllte Aqueduct",
+     "sid": "GB-WLS",
+     "kind": "states",
+     "place": "Wales",
+     "placeDe": "Wales",
+     "pid": "GB-WLS",
+     "item": "Pontcysyllte Aqueduct",
+     "years": ""
+    }
+   ],
+   "candidates": [
+    {
+     "title": "File:Pontcysyllte aqueduct arp.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Pontcysyllte_aqueduct_arp.jpg",
+     "author": "Adrian Pingstone",
+     "licence": "Public domain",
+     "licenceUrl": "",
+     "width": 2816,
+     "height": 2078,
+     "bytes": 3862682,
+     "mime": "image/jpeg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Pontcysyllte_aqueduct_arp.jpg/1280px-Pontcysyllte_aqueduct_arp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "gps": {
+      "lat": 52.9693,
+      "lon": -3.088083
+     },
+     "description": "The Pontcysyllte Aqueduct on the Llangollen Canal, Denbighshire, Wales.",
+     "categories": [
+      "June 2008 in Wales",
+      "Narrowboats in Wales",
+      "Pontcysyllte Aqueduct",
+      "Summer 2008 in the United Kingdom",
+      "Summer in Wales",
+      "Watercraft in motion"
+     ],
+     "how": "picked by hand from Commons",
+     "confidence": "high",
+     "doubts": []
+    }
+   ],
+   "refused": {},
+   "sources_done": [
+    "file:File:Pontcysyllte aqueduct arp.jpg"
+   ],
+   "deep": false
+  },
+  "uk:sights/nottingham-castle": {
+   "key": "uk:sights/nottingham-castle",
+   "cc": "uk",
+   "status": "flagged",
+   "shows": "a paving mosaic",
+   "sources": [
+    "file:File:Nottingham Castle and Gardens 03.jpg"
+   ],
+   "uses": [
+    {
+     "file": "data",
+     "path": [
+      "states",
+      "GB-EM",
+      "sights",
+      2,
+      "img"
+     ],
+     "old": "images/uk/sights/nottingham-castle.jpg",
+     "role": "sights",
+     "itemEn": "Nottingham Castle",
+     "sid": "GB-EM",
+     "kind": "states",
+     "place": "East Midlands",
+     "placeDe": "East Midlands",
+     "pid": "GB-EM",
+     "item": "Nottingham Castle",
+     "years": ""
+    }
+   ],
+   "candidates": [
+    {
+     "title": "File:Nottingham Castle and Gardens 03.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Nottingham_Castle_and_Gardens_03.jpg",
+     "author": "Enchufla Con Clave",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "width": 3072,
+     "height": 2304,
+     "bytes": 2260128,
+     "mime": "image/jpeg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Nottingham_Castle_and_Gardens_03.jpg/1280px-Nottingham_Castle_and_Gardens_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "gps": {
+      "lat": 52.9499,
+      "lon": -1.15424
+     },
+     "description": "Nottingham Castle and Gardens .mw-parser-output .messagebox{margin:4px 0;width:auto;border-collapse:collapse;border:2px solid var(--border-color-progressive,#6485d1);background-color:var(--background-",
+     "categories": [
+      "Middle Bridge Adjoining Archway and Porter's Lodge at Nottingham Castle",
+      "Nottingham Castle Ducal Mansion",
+      "Nottingham Castle Grounds"
+     ],
+     "how": "picked by hand from Commons",
+     "confidence": "high",
+     "doubts": []
+    }
+   ],
+   "refused": {},
+   "sources_done": [
+    "file:File:Nottingham Castle and Gardens 03.jpg"
+   ],
+   "deep": false
+  },
+  "uk:food/cheddar-cheese": {
+   "key": "uk:food/cheddar-cheese",
+   "cc": "uk",
+   "status": "flagged",
+   "shows": "a tasting table with several cheeses",
+   "sources": [
+    "file:File:Somerset-Cheddar.jpg"
+   ],
+   "uses": [
+    {
+     "file": "data",
+     "path": [
+      "cities",
+      "bristol",
+      "food",
+      2,
+      "img"
+     ],
+     "old": "images/uk/food/cheddar-cheese.jpg",
+     "role": "food",
+     "itemEn": "Cheddar cheese",
+     "sid": "GB-SW",
+     "kind": "cities",
+     "place": "Bristol",
+     "placeDe": "Bristol",
+     "pid": "bristol",
+     "item": "Cheddar cheese",
+     "years": ""
+    },
+    {
+     "file": "data",
+     "path": [
+      "states",
+      "GB-SW",
+      "food",
+      2,
+      "img"
+     ],
+     "old": "images/uk/food/cheddar-cheese.jpg",
+     "role": "food",
+     "itemEn": "Cheddar cheese",
+     "sid": "GB-SW",
+     "kind": "states",
+     "place": "South West England",
+     "placeDe": "Südwestengland",
+     "pid": "GB-SW",
+     "item": "Cheddar cheese",
+     "years": ""
+    }
+   ],
+   "candidates": [
+    {
+     "title": "File:Somerset-Cheddar.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Somerset-Cheddar.jpg",
+     "author": "J.P.Lon",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "width": 879,
+     "height": 628,
+     "bytes": 94912,
+     "mime": "image/jpeg",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/18/Somerset-Cheddar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "gps": null,
+     "description": "A wedge of Unpasteurised West Country Cheddar cheese , made in Somerset (with PDO )",
+     "categories": [
+      "Cheddar cheese",
+      "Cutting of cheese",
+      "Kitchen knives",
+      "Wooden cutting boards with food"
+     ],
+     "how": "picked by hand from Commons",
+     "confidence": "high",
+     "doubts": []
+    }
+   ],
+   "refused": {},
+   "sources_done": [
+    "file:File:Somerset-Cheddar.jpg"
+   ],
+   "deep": false
+  },
+  "uk:food/pan-haggerty": {
+   "key": "uk:food/pan-haggerty",
+   "cc": "uk",
+   "status": "flagged",
+   "shows": "a bowl of dark stew",
+   "sources": [
+    "file:File:-2021-11-25 A dish of Pan haggerty, Trimingham, Norfolk (2).JPG"
+   ],
+   "uses": [
+    {
+     "file": "data",
+     "path": [
+      "cities",
+      "newcastle",
+      "food",
+      1,
+      "img"
+     ],
+     "old": "images/uk/food/pan-haggerty.jpg",
+     "role": "food",
+     "itemEn": "pan haggerty",
+     "sid": "GB-NE",
+     "kind": "cities",
+     "place": "Newcastle upon Tyne",
+     "placeDe": "Newcastle",
+     "pid": "newcastle",
+     "item": "Pan haggerty",
+     "years": ""
+    },
+    {
+     "file": "data",
+     "path": [
+      "states",
+      "GB-NE",
+      "food",
+      1,
+      "img"
+     ],
+     "old": "images/uk/food/pan-haggerty.jpg",
+     "role": "food",
+     "itemEn": "pan haggerty",
+     "sid": "GB-NE",
+     "kind": "states",
+     "place": "North East England",
+     "placeDe": "Nordostengland",
+     "pid": "GB-NE",
+     "item": "Pan haggerty",
+     "years": ""
+    }
+   ],
+   "candidates": [
+    {
+     "title": "File:-2021-11-25 A dish of Pan haggerty, Trimingham, Norfolk (2).JPG",
+     "page": "https://commons.wikimedia.org/wiki/File:-2021-11-25_A_dish_of_Pan_haggerty,_Trimingham,_Norfolk_(2).JPG",
+     "author": "Kolforn ( Kolforn ) I'd appreciate if you could mail me (Kolforn@gmail.com) if you want to use this picture out of the Wikimedia project scope. This file is lic",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "width": 4089,
+     "height": 2761,
+     "bytes": 2067241,
+     "mime": "image/jpeg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/-2021-11-25_A_dish_of_Pan_haggerty%2C_Trimingham%2C_Norfolk_%282%29.JPG/1280px--2021-11-25_A_dish_of_Pan_haggerty%2C_Trimingham%2C_Norfolk_%282%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "gps": null,
+     "description": "A dish of Panackelty served in the village of Trimingham Norfolk, England. Panackelty (also spelt pan haggerty, panacalty, panaculty, panackerty, panaggie or panack) dish traditional throughout the no",
+     "categories": [
+      "Bacon dishes",
+      "Casseroles",
+      "Panackelty",
+      "Potato casseroles",
+      "Sliced carrot",
+      "Sliced onion"
+     ],
+     "how": "picked by hand from Commons",
+     "confidence": "high",
+     "doubts": []
+    }
+   ],
+   "refused": {},
+   "sources_done": [
+    "file:File:-2021-11-25 A dish of Pan haggerty, Trimingham, Norfolk (2).JPG"
+   ],
+   "deep": false
+  },
+  "uk:food/cromer-crab": {
+   "key": "uk:food/cromer-crab",
+   "cc": "uk",
+   "status": "flagged",
+   "shows": "a small live crab on gravel",
+   "sources": [
+    "file:File:Cancer pagurus.jpg"
+   ],
+   "uses": [
+    {
+     "file": "data",
+     "path": [
+      "cities",
+      "cambridge",
+      "food",
+      0,
+      "img"
+     ],
+     "old": "images/uk/food/cromer-crab.jpg",
+     "role": "food",
+     "itemEn": "Cromer crab",
+     "sid": "GB-EE",
+     "kind": "cities",
+     "place": "Cambridge",
+     "placeDe": "Cambridge",
+     "pid": "cambridge",
+     "item": "Cromer crab",
+     "years": ""
+    },
+    {
+     "file": "data",
+     "path": [
+      "states",
+      "GB-EE",
+      "food",
+      0,
+      "img"
+     ],
+     "old": "images/uk/food/cromer-crab.jpg",
+     "role": "food",
+     "itemEn": "Cromer crab",
+     "sid": "GB-EE",
+     "kind": "states",
+     "place": "East of England",
+     "placeDe": "Ostengland",
+     "pid": "GB-EE",
+     "item": "Cromer crab",
+     "years": ""
+    }
+   ],
+   "candidates": [
+    {
+     "title": "File:Cancer pagurus.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Cancer_pagurus.jpg",
+     "author": "Hans Hillewaert",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "width": 2803,
+     "height": 2104,
+     "bytes": 2463676,
+     "mime": "image/jpeg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Cancer_pagurus.jpg/1280px-Cancer_pagurus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "gps": null,
+     "description": "Edible crab form the Belgian part of the North Sea",
+     "categories": [
+      "Brown arthropods",
+      "Cancer pagurus in Belgium",
+      "Crabs with black background"
+     ],
+     "how": "picked by hand from Commons",
+     "confidence": "high",
+     "doubts": []
+    }
+   ],
+   "refused": {},
+   "sources_done": [
+    "file:File:Cancer pagurus.jpg"
+   ],
+   "deep": false
+  },
+  "uk:food/gypsy-tart": {
+   "key": "uk:food/gypsy-tart",
+   "cc": "uk",
+   "status": "flagged",
+   "shows": "a dark tart",
+   "sources": [
+    "file:File:Kentish Gypsy tart.jpg"
+   ],
+   "uses": [
+    {
+     "file": "data",
+     "path": [
+      "cities",
+      "brighton",
+      "food",
+      1,
+      "img"
+     ],
+     "old": "images/uk/food/gypsy-tart.jpg",
+     "role": "food",
+     "itemEn": "gypsy tart",
+     "sid": "GB-SE",
+     "kind": "cities",
+     "place": "Brighton",
+     "placeDe": "Brighton",
+     "pid": "brighton",
+     "item": "Gypsy tart",
+     "years": ""
+    },
+    {
+     "file": "data",
+     "path": [
+      "states",
+      "GB-SE",
+      "food",
+      1,
+      "img"
+     ],
+     "old": "images/uk/food/gypsy-tart.jpg",
+     "role": "food",
+     "itemEn": "gypsy tart",
+     "sid": "GB-SE",
+     "kind": "states",
+     "place": "South East England",
+     "placeDe": "Südostengland",
+     "pid": "GB-SE",
+     "item": "Gypsy tart",
+     "years": ""
+    }
+   ],
+   "candidates": [
+    {
+     "title": "File:Kentish Gypsy tart.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Kentish_Gypsy_tart.jpg",
+     "author": "Liamaustin25",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "width": 3324,
+     "height": 2956,
+     "bytes": 4054379,
+     "mime": "image/jpeg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Kentish_Gypsy_tart.jpg/1280px-Kentish_Gypsy_tart.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "gps": null,
+     "description": "Gypsy tart form Kent UK",
+     "categories": [
+      "Food of the United Kingdom"
+     ],
+     "how": "picked by hand from Commons",
+     "confidence": "high",
+     "doubts": []
+    }
+   ],
+   "refused": {},
+   "sources_done": [
+    "file:File:Kentish Gypsy tart.jpg"
+   ],
+   "deep": false
+  },
+  "uk:food/colchester-oysters": {
+   "key": "uk:food/colchester-oysters",
+   "cc": "uk",
+   "status": "flagged",
+   "shows": "oysters in a US supermarket",
+   "sources": [
+    "file:File:FMIB 48318 Colchester Pyefleet Oysters--Three Views.jpeg"
+   ],
+   "uses": [
+    {
+     "file": "data",
+     "path": [
+      "cities",
+      "cambridge",
+      "food",
+      1,
+      "img"
+     ],
+     "old": "images/uk/food/colchester-oysters.jpg",
+     "role": "food",
+     "itemEn": "Colchester oysters",
+     "sid": "GB-EE",
+     "kind": "cities",
+     "place": "Cambridge",
+     "placeDe": "Cambridge",
+     "pid": "cambridge",
+     "item": "Colchester oysters",
+     "years": ""
+    },
+    {
+     "file": "data",
+     "path": [
+      "states",
+      "GB-EE",
+      "food",
+      1,
+      "img"
+     ],
+     "old": "images/uk/food/colchester-oysters.jpg",
+     "role": "food",
+     "itemEn": "Colchester oysters",
+     "sid": "GB-EE",
+     "kind": "states",
+     "place": "East of England",
+     "placeDe": "Ostengland",
+     "pid": "GB-EE",
+     "item": "Colchester oysters",
+     "years": ""
+    }
+   ],
+   "candidates": [
+    {
+     "title": "File:FMIB 48318 Colchester Pyefleet Oysters--Three Views.jpeg",
+     "page": "https://commons.wikimedia.org/wiki/File:FMIB_48318_Colchester_Pyefleet_Oysters--Three_Views.jpeg",
+     "author": "Henry Laver",
+     "licence": "Public domain",
+     "licenceUrl": "",
+     "width": 1189,
+     "height": 774,
+     "bytes": 273218,
+     "mime": "image/jpeg",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/15/FMIB_48318_Colchester_Pyefleet_Oysters--Three_Views.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "gps": null,
+     "description": "Colchester Pyefleet Oysters--Three Views Subject: Oysters Tag: Shellfish",
+     "categories": [
+      "Aquaculture in the United Kingdom",
+      "Henry Laver"
+     ],
+     "how": "picked by hand from Commons",
+     "confidence": "high",
+     "doubts": []
+    }
+   ],
+   "refused": {},
+   "sources_done": [
+    "file:File:FMIB 48318 Colchester Pyefleet Oysters--Three Views.jpeg"
+   ],
+   "deep": false
+  },
+  "uk:famous/van-morrison": {
+   "key": "uk:famous/van-morrison",
+   "cc": "uk",
+   "status": "missing",
+   "shows": "no photo",
+   "sources": [
+    "file:File:Van Morrison at Notodden Blues Festival.JPG"
+   ],
+   "uses": [
+    {
+     "file": "famous",
+     "path": [
+      "belfast",
+      "spans",
+      1,
+      "people",
+      0,
+      "img"
+     ],
+     "old": null,
+     "role": "portrait",
+     "itemEn": "",
+     "sid": "",
+     "kind": "cities",
+     "place": "Belfast",
+     "placeDe": "Belfast",
+     "pid": "belfast",
+     "item": "Van Morrison",
+     "years": "1945–"
+    }
+   ],
+   "candidates": [
+    {
+     "title": "File:Van Morrison at Notodden Blues Festival.JPG",
+     "page": "https://commons.wikimedia.org/wiki/File:Van_Morrison_at_Notodden_Blues_Festival.JPG",
+     "author": "Jarvin",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "width": 1600,
+     "height": 1109,
+     "bytes": 688675,
+     "mime": "image/jpeg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Van_Morrison_at_Notodden_Blues_Festival.JPG/1280px-Van_Morrison_at_Notodden_Blues_Festival.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "gps": null,
+     "description": "Van Morrison at Notodden Blues Festival 2013",
+     "categories": [
+      "Notodden Blues Festival 2013",
+      "Van Morrison"
+     ],
+     "how": "picked by hand from Commons",
+     "confidence": "high",
+     "doubts": []
+    }
+   ],
+   "refused": {},
+   "sources_done": [
+    "file:File:Van Morrison at Notodden Blues Festival.JPG"
+   ],
+   "deep": false
+  },
+  "uk:life/london/politics": {
+   "key": "uk:life/london/politics",
+   "cc": "uk",
+   "status": "repeated",
+   "shows": "the street photo again",
+   "sources": [
+    "file:File:Palace of Westminster as seen from Westminster Bridge.jpg"
+   ],
+   "uses": [
+    {
+     "file": "life",
+     "path": [
+      "london",
+      "politics",
+      "img"
+     ],
+     "old": "images/uk/politics/london.jpg",
+     "role": "life",
+     "itemEn": "",
+     "sid": "",
+     "kind": "cities",
+     "place": "London",
+     "placeDe": "London",
+     "pid": "london",
+     "item": "politics",
+     "years": ""
+    }
+   ],
+   "candidates": [
+    {
+     "title": "File:Palace of Westminster as seen from Westminster Bridge.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Palace_of_Westminster_as_seen_from_Westminster_Bridge.jpg",
+     "author": "ThatsTheBoss",
+     "licence": "CC0",
+     "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "width": 4032,
+     "height": 3024,
+     "bytes": 3876697,
+     "mime": "image/jpeg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Palace_of_Westminster_as_seen_from_Westminster_Bridge.jpg/1280px-Palace_of_Westminster_as_seen_from_Westminster_Bridge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "gps": {
+      "lat": 51.500947,
+      "lon": -0.121833
+     },
+     "description": "The view of the Palace of Westminster from a path across Westminster Bridge",
+     "categories": [
+      "Palace of Westminster"
+     ],
+     "how": "picked by hand from Commons",
+     "confidence": "high",
+     "doubts": []
+    }
+   ],
+   "refused": {},
+   "sources_done": [
+    "file:File:Palace of Westminster as seen from Westminster Bridge.jpg"
+   ],
+   "deep": false
+  },
+  "uk:life/london/culture": {
+   "key": "uk:life/london/culture",
+   "cc": "uk",
+   "status": "repeated",
+   "shows": "the street photo again",
+   "sources": [
+    "file:File:The National Theatre, South Bank, London - geograph.org.uk - 1861458.jpg"
+   ],
+   "uses": [
+    {
+     "file": "life",
+     "path": [
+      "london",
+      "culture",
+      "img"
+     ],
+     "old": "images/uk/culture/london.jpg",
+     "role": "life",
+     "itemEn": "",
+     "sid": "",
+     "kind": "cities",
+     "place": "London",
+     "placeDe": "London",
+     "pid": "london",
+     "item": "culture",
+     "years": ""
+    }
+   ],
+   "candidates": [
+    {
+     "title": "File:The National Theatre, South Bank, London - geograph.org.uk - 1861458.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:The_National_Theatre,_South_Bank,_London_-_geograph.org.uk_-_1861458.jpg",
+     "author": "Anthony O'Neil",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "width": 3829,
+     "height": 2329,
+     "bytes": 1972156,
+     "mime": "image/jpeg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/The_National_Theatre%2C_South_Bank%2C_London_-_geograph.org.uk_-_1861458.jpg/1280px-The_National_Theatre%2C_South_Bank%2C_London_-_geograph.org.uk_-_1861458.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "gps": {
+      "lat": 51.507734,
+      "lon": -0.114943
+     },
+     "description": "The National Theatre, South Bank, London",
+     "categories": [
+      "National Theatre, London"
+     ],
+     "how": "picked by hand from Commons",
+     "confidence": "high",
+     "doubts": []
+    }
+   ],
+   "refused": {},
+   "sources_done": [
+    "file:File:The National Theatre, South Bank, London - geograph.org.uk - 1861458.jpg"
+   ],
+   "deep": false
+  },
+  "uk:life/london/education": {
+   "key": "uk:life/london/education",
+   "cc": "uk",
+   "status": "repeated",
+   "shows": "the street photo again",
+   "sources": [
+    "file:File:Wilkins Building 1, UCL, London - Diliff.jpg"
+   ],
+   "uses": [
+    {
+     "file": "life",
+     "path": [
+      "london",
+      "education",
+      "img"
+     ],
+     "old": "images/uk/education/london.jpg",
+     "role": "life",
+     "itemEn": "",
+     "sid": "",
+     "kind": "cities",
+     "place": "London",
+     "placeDe": "London",
+     "pid": "london",
+     "item": "education",
+     "years": ""
+    }
+   ],
+   "candidates": [
+    {
+     "title": "File:Wilkins Building 1, UCL, London - Diliff.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Wilkins_Building_1,_UCL,_London_-_Diliff.jpg",
+     "author": "Diliff",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "width": 4000,
+     "height": 2636,
+     "bytes": 9641263,
+     "mime": "image/jpeg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Wilkins_Building_1%2C_UCL%2C_London_-_Diliff.jpg/1280px-Wilkins_Building_1%2C_UCL%2C_London_-_Diliff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "gps": {
+      "lat": 51.524437,
+      "lon": -0.133979
+     },
+     "description": "The Wilkins Building, University College London, Gower Street, Bloomsbury, London, England",
+     "categories": [
+      "Educational institutions in London",
+      "Wilkins Building, University College London"
+     ],
+     "how": "picked by hand from Commons",
+     "confidence": "high",
+     "doubts": []
+    }
+   ],
+   "refused": {},
+   "sources_done": [
+    "file:File:Wilkins Building 1, UCL, London - Diliff.jpg"
+   ],
+   "deep": false
+  },
+  "uk:life/london/housing": {
+   "key": "uk:life/london/housing",
+   "cc": "uk",
+   "status": "repeated",
+   "shows": "the street photo again",
+   "sources": [
+    "file:File:Early victorian Terrace with 38 bus,N1 - Flickr - sludgegulper.jpg"
+   ],
+   "uses": [
+    {
+     "file": "life",
+     "path": [
+      "london",
+      "housing",
+      "img"
+     ],
+     "old": "images/uk/housing/london.jpg",
+     "role": "life",
+     "itemEn": "",
+     "sid": "",
+     "kind": "cities",
+     "place": "London",
+     "placeDe": "London",
+     "pid": "london",
+     "item": "housing",
+     "years": ""
+    }
+   ],
+   "candidates": [
+    {
+     "title": "File:Early victorian Terrace with 38 bus,N1 - Flickr - sludgegulper.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Early_victorian_Terrace_with_38_bus,N1_-_Flickr_-_sludgegulper.jpg",
+     "author": "Felix O",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "width": 2133,
+     "height": 1600,
+     "bytes": 416655,
+     "mime": "image/jpeg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Early_victorian_Terrace_with_38_bus%2CN1_-_Flickr_-_sludgegulper.jpg/1280px-Early_victorian_Terrace_with_38_bus%2CN1_-_Flickr_-_sludgegulper.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "gps": {
+      "lat": 51.546515,
+      "lon": -0.085
+     },
+     "description": "A new bus on the 38 route passes a fine early Victorian terrace on Balls Pond Road, one house of which has been given a facelift indicating that the ensemble is not Grade II listed. A nice fanlight re",
+     "categories": [
+      "2010 in the London Borough of Islington",
+      "Balls Pond Road",
+      "DW class London buses in Arriva Mk3 livery",
+      "DW class London buses on route 38",
+      "Fanlights in London",
+      "Green houses in London"
+     ],
+     "how": "picked by hand from Commons",
+     "confidence": "high",
+     "doubts": []
+    }
+   ],
+   "refused": {},
+   "sources_done": [
+    "file:File:Early victorian Terrace with 38 bus,N1 - Flickr - sludgegulper.jpg"
+   ],
+   "deep": false
+  },
+  "uk:life/birmingham/politics": {
+   "key": "uk:life/birmingham/politics",
+   "cc": "uk",
+   "status": "repeated",
+   "shows": "the street photo again",
+   "sources": [
+    "file:File:Council House, Victoria Square, Birmingham - July 2022.jpg"
+   ],
+   "uses": [
+    {
+     "file": "life",
+     "path": [
+      "birmingham",
+      "politics",
+      "img"
+     ],
+     "old": "images/uk/politics/birmingham.jpg",
+     "role": "life",
+     "itemEn": "",
+     "sid": "",
+     "kind": "cities",
+     "place": "Birmingham",
+     "placeDe": "Birmingham",
+     "pid": "birmingham",
+     "item": "politics",
+     "years": ""
+    }
+   ],
+   "candidates": [
+    {
+     "title": "File:Council House, Victoria Square, Birmingham - July 2022.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Council_House,_Victoria_Square,_Birmingham_-_July_2022.jpg",
+     "author": "Mutney",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "width": 4309,
+     "height": 3456,
+     "bytes": 1596152,
+     "mime": "image/jpeg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Council_House%2C_Victoria_Square%2C_Birmingham_-_July_2022.jpg/1280px-Council_House%2C_Victoria_Square%2C_Birmingham_-_July_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "gps": {
+      "lat": 52.47983,
+      "lon": -1.90299
+     },
+     "description": "Council House, Victoria Square, Birmingham - July 2022",
+     "categories": [
+      "Council House, Birmingham",
+      "July 2022 in Birmingham",
+      "Victoria Square, Birmingham"
+     ],
+     "how": "picked by hand from Commons",
+     "confidence": "high",
+     "doubts": []
+    }
+   ],
+   "refused": {},
+   "sources_done": [
+    "file:File:Council House, Victoria Square, Birmingham - July 2022.jpg"
+   ],
+   "deep": false
+  },
+  "uk:life/birmingham/culture": {
+   "key": "uk:life/birmingham/culture",
+   "cc": "uk",
+   "status": "repeated",
+   "shows": "the street photo again",
+   "sources": [
+    "file:File:Birmingham Hippodrome.jpg"
+   ],
+   "uses": [
+    {
+     "file": "life",
+     "path": [
+      "birmingham",
+      "culture",
+      "img"
+     ],
+     "old": "images/uk/culture/birmingham.jpg",
+     "role": "life",
+     "itemEn": "",
+     "sid": "",
+     "kind": "cities",
+     "place": "Birmingham",
+     "placeDe": "Birmingham",
+     "pid": "birmingham",
+     "item": "culture",
+     "years": ""
+    }
+   ],
+   "candidates": [
+    {
+     "title": "File:Birmingham Hippodrome.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Birmingham_Hippodrome.jpg",
+     "author": "Oosoom at English Wikipedia",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "width": 2494,
+     "height": 1939,
+     "bytes": 665423,
+     "mime": "image/jpeg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Birmingham_Hippodrome.jpg/1280px-Birmingham_Hippodrome.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "gps": {
+      "lat": 52.4745,
+      "lon": -1.8971
+     },
+     "description": "Birmingham Hippodrome on the corner of Hurst Street and Inge Street, Birmingham, England. Photographed 20 July 2006 by me.",
+     "categories": [
+      "Birmingham Hippodrome"
+     ],
+     "how": "picked by hand from Commons",
+     "confidence": "high",
+     "doubts": []
+    }
+   ],
+   "refused": {},
+   "sources_done": [
+    "file:File:Birmingham Hippodrome.jpg"
+   ],
+   "deep": false
+  },
+  "uk:life/birmingham/education": {
+   "key": "uk:life/birmingham/education",
+   "cc": "uk",
+   "status": "repeated",
+   "shows": "the street photo again",
+   "sources": [
+    "file:File:Aston Webb buildings in snow, The University of Birmingham, Dec 2009.jpg"
+   ],
+   "uses": [
+    {
+     "file": "life",
+     "path": [
+      "birmingham",
+      "education",
+      "img"
+     ],
+     "old": "images/uk/education/birmingham.jpg",
+     "role": "life",
+     "itemEn": "",
+     "sid": "",
+     "kind": "cities",
+     "place": "Birmingham",
+     "placeDe": "Birmingham",
+     "pid": "birmingham",
+     "item": "education",
+     "years": ""
+    }
+   ],
+   "candidates": [
+    {
+     "title": "File:Aston Webb buildings in snow, The University of Birmingham, Dec 2009.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Aston_Webb_buildings_in_snow,_The_University_of_Birmingham,_Dec_2009.jpg",
+     "author": "Simonham",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "width": 4752,
+     "height": 3168,
+     "bytes": 6923144,
+     "mime": "image/jpeg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Aston_Webb_buildings_in_snow%2C_The_University_of_Birmingham%2C_Dec_2009.jpg/1280px-Aston_Webb_buildings_in_snow%2C_The_University_of_Birmingham%2C_Dec_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "gps": null,
+     "description": "Showing the Great Hall and adjacent buildings in the snow. Was testing a wide angle lens around my campus.",
+     "categories": [
+      "Aston Webb Building",
+      "Structures in the West Midlands (county) in snow"
+     ],
+     "how": "picked by hand from Commons",
+     "confidence": "high",
+     "doubts": []
+    }
+   ],
+   "refused": {},
+   "sources_done": [
+    "file:File:Aston Webb buildings in snow, The University of Birmingham, Dec 2009.jpg"
+   ],
+   "deep": false
+  },
+  "uk:life/birmingham/housing": {
+   "key": "uk:life/birmingham/housing",
+   "cc": "uk",
+   "status": "repeated",
+   "shows": "the street photo again",
+   "sources": [
+    "file:File:Terraced housing on Coldbath Lane - geograph.org.uk - 5798357.jpg"
+   ],
+   "uses": [
+    {
+     "file": "life",
+     "path": [
+      "birmingham",
+      "housing",
+      "img"
+     ],
+     "old": "images/uk/housing/birmingham.jpg",
+     "role": "life",
+     "itemEn": "",
+     "sid": "",
+     "kind": "cities",
+     "place": "Birmingham",
+     "placeDe": "Birmingham",
+     "pid": "birmingham",
+     "item": "housing",
+     "years": ""
+    }
+   ],
+   "candidates": [
+    {
+     "title": "File:Terraced housing on Coldbath Lane - geograph.org.uk - 5798357.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Terraced_housing_on_Coldbath_Lane_-_geograph.org.uk_-_5798357.jpg",
+     "author": "Richard Law",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "width": 1469,
+     "height": 1102,
+     "bytes": 441120,
+     "mime": "image/jpeg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Terraced_housing_on_Coldbath_Lane_-_geograph.org.uk_-_5798357.jpg/1280px-Terraced_housing_on_Coldbath_Lane_-_geograph.org.uk_-_5798357.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "gps": {
+      "lat": 52.431414,
+      "lon": -1.876704
+     },
+     "description": "Terraced housing on Coldbath Lane",
+     "categories": [
+      "Moseley, Birmingham",
+      "Terraced houses in the West Midlands (county)"
+     ],
+     "how": "picked by hand from Commons",
+     "confidence": "high",
+     "doubts": []
+    }
+   ],
+   "refused": {},
+   "sources_done": [
+    "file:File:Terraced housing on Coldbath Lane - geograph.org.uk - 5798357.jpg"
+   ],
+   "deep": false
+  },
+  "uk:life/manchester/politics": {
+   "key": "uk:life/manchester/politics",
+   "cc": "uk",
+   "status": "repeated",
+   "shows": "the street photo again",
+   "sources": [
+    "file:File:Manchester's epicentre - geograph.org.uk - 5363709.jpg"
+   ],
+   "uses": [
+    {
+     "file": "life",
+     "path": [
+      "manchester",
+      "politics",
+      "img"
+     ],
+     "old": "images/uk/politics/manchester.jpg",
+     "role": "life",
+     "itemEn": "",
+     "sid": "",
+     "kind": "cities",
+     "place": "Manchester",
+     "placeDe": "Manchester",
+     "pid": "manchester",
+     "item": "politics",
+     "years": ""
+    }
+   ],
+   "candidates": [
+    {
+     "title": "File:Manchester's epicentre - geograph.org.uk - 5363709.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Manchester%27s_epicentre_-_geograph.org.uk_-_5363709.jpg",
+     "author": "Anthony O'Neil",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "width": 4626,
+     "height": 3151,
+     "bytes": 5927445,
+     "mime": "image/jpeg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Manchester%27s_epicentre_-_geograph.org.uk_-_5363709.jpg/1280px-Manchester%27s_epicentre_-_geograph.org.uk_-_5363709.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "gps": {
+      "lat": 53.479281,
+      "lon": -2.245265
+     },
+     "description": "Manchester's epicentre",
+     "categories": [
+      "Manchester Town Hall"
+     ],
+     "how": "picked by hand from Commons",
+     "confidence": "high",
+     "doubts": [],
+     "thumbBytes": 441194
+    }
+   ],
+   "refused": {},
+   "sources_done": [
+    "file:File:Manchester's epicentre - geograph.org.uk - 5363709.jpg"
+   ],
+   "deep": false
+  },
+  "uk:life/manchester/culture": {
+   "key": "uk:life/manchester/culture",
+   "cc": "uk",
+   "status": "repeated",
+   "shows": "the street photo again",
+   "sources": [
+    "file:File:Palace Theatre, Manchester, September 2017.jpg"
+   ],
+   "uses": [
+    {
+     "file": "life",
+     "path": [
+      "manchester",
+      "culture",
+      "img"
+     ],
+     "old": "images/uk/culture/manchester.jpg",
+     "role": "life",
+     "itemEn": "",
+     "sid": "",
+     "kind": "cities",
+     "place": "Manchester",
+     "placeDe": "Manchester",
+     "pid": "manchester",
+     "item": "culture",
+     "years": ""
+    }
+   ],
+   "candidates": [
+    {
+     "title": "File:Palace Theatre, Manchester, September 2017.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Palace_Theatre,_Manchester,_September_2017.jpg",
+     "author": "Ardfern",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "width": 2560,
+     "height": 1920,
+     "bytes": 2831872,
+     "mime": "image/jpeg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Palace_Theatre%2C_Manchester%2C_September_2017.jpg/1280px-Palace_Theatre%2C_Manchester%2C_September_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "gps": null,
+     "description": "Palace Theatre, 97 Oxford Street, Manchester, Greater Manchester, England, 21 September 2017",
+     "categories": [
+      "Night in the City of Manchester",
+      "Palace Theatre, Manchester",
+      "September 2017 in the City of Manchester"
+     ],
+     "how": "picked by hand from Commons",
+     "confidence": "high",
+     "doubts": []
+    }
+   ],
+   "refused": {},
+   "sources_done": [
+    "file:File:Palace Theatre, Manchester, September 2017.jpg"
+   ],
+   "deep": false
+  },
+  "uk:life/manchester/education": {
+   "key": "uk:life/manchester/education",
+   "cc": "uk",
+   "status": "repeated",
+   "shows": "the street photo again",
+   "sources": [
+    "file:File:Old Quadrangle, Manchester 1.jpg"
+   ],
+   "uses": [
+    {
+     "file": "life",
+     "path": [
+      "manchester",
+      "education",
+      "img"
+     ],
+     "old": "images/uk/education/manchester.jpg",
+     "role": "life",
+     "itemEn": "",
+     "sid": "",
+     "kind": "cities",
+     "place": "Manchester",
+     "placeDe": "Manchester",
+     "pid": "manchester",
+     "item": "education",
+     "years": ""
+    }
+   ],
+   "candidates": [
+    {
+     "title": "File:Old Quadrangle, Manchester 1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Old_Quadrangle,_Manchester_1.jpg",
+     "author": "Photograph by Mike Peel ( www.mikepeel.net ).",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "width": 3888,
+     "height": 2592,
+     "bytes": 3376064,
+     "mime": "image/jpeg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Old_Quadrangle%2C_Manchester_1.jpg/1280px-Old_Quadrangle%2C_Manchester_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "gps": null,
+     "description": "Old Quadrangle, Manchester, in the snow. This quad doubled as the entrance to the Louvre in Paris in the Sherlock Holmes episode \"The Final Problem\" (1985) starring Jeremy Brett.",
+     "categories": [
+      "Higher education institutions quadrangles in snow",
+      "Old Quadrangle, University of Manchester",
+      "The Beyer Building, University of Manchester",
+      "University of Manchester in snow"
+     ],
+     "how": "picked by hand from Commons",
+     "confidence": "high",
+     "doubts": []
+    }
+   ],
+   "refused": {},
+   "sources_done": [
+    "file:File:Old Quadrangle, Manchester 1.jpg"
+   ],
+   "deep": false
+  },
+  "uk:life/manchester/housing": {
+   "key": "uk:life/manchester/housing",
+   "cc": "uk",
+   "status": "repeated",
+   "shows": "the street photo again",
+   "sources": [
+    "file:File:Platt Lane in Rusholme.jpg"
+   ],
+   "uses": [
+    {
+     "file": "life",
+     "path": [
+      "manchester",
+      "housing",
+      "img"
+     ],
+     "old": "images/uk/housing/manchester.jpg",
+     "role": "life",
+     "itemEn": "",
+     "sid": "",
+     "kind": "cities",
+     "place": "Manchester",
+     "placeDe": "Manchester",
+     "pid": "manchester",
+     "item": "housing",
+     "years": ""
+    }
+   ],
+   "candidates": [
+    {
+     "title": "File:Platt Lane in Rusholme.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Platt_Lane_in_Rusholme.jpg",
+     "author": "Rusholmeruffian",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "width": 1189,
+     "height": 849,
+     "bytes": 321023,
+     "mime": "image/jpeg",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/59/Platt_Lane_in_Rusholme.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "gps": null,
+     "description": "Terrace Houses on Platt Lane in Rusholme",
+     "categories": [
+      "Streets in Rusholme"
+     ],
+     "how": "picked by hand from Commons",
+     "confidence": "high",
+     "doubts": []
+    }
+   ],
+   "refused": {},
+   "sources_done": [
+    "file:File:Platt Lane in Rusholme.jpg"
+   ],
+   "deep": false
+  },
+  "uk:life/liverpool/politics": {
+   "key": "uk:life/liverpool/politics",
+   "cc": "uk",
+   "status": "repeated",
+   "shows": "the street photo again",
+   "sources": [
+    "file:File:Liverpool Townhall (7684898060).jpg"
+   ],
+   "uses": [
+    {
+     "file": "life",
+     "path": [
+      "liverpool",
+      "politics",
+      "img"
+     ],
+     "old": "images/uk/politics/liverpool.jpg",
+     "role": "life",
+     "itemEn": "",
+     "sid": "",
+     "kind": "cities",
+     "place": "Liverpool",
+     "placeDe": "Liverpool",
+     "pid": "liverpool",
+     "item": "politics",
+     "years": ""
+    }
+   ],
+   "candidates": [
+    {
+     "title": "File:Liverpool Townhall (7684898060).jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Liverpool_Townhall_(7684898060).jpg",
+     "author": "Miguel Mendez from Malahide, Ireland",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+     "width": 5608,
+     "height": 3925,
+     "bytes": 12093260,
+     "mime": "image/jpeg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Liverpool_Townhall_%287684898060%29.jpg/1280px-Liverpool_Townhall_%287684898060%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "gps": {
+      "lat": 53.407073,
+      "lon": -2.991392
+     },
+     "description": "Liverpool Town Hall",
+     "categories": [
+      "Frontage of Liverpool Town Hall"
+     ],
+     "how": "picked by hand from Commons",
+     "confidence": "high",
+     "doubts": []
+    }
+   ],
+   "refused": {},
+   "sources_done": [
+    "file:File:Liverpool Townhall (7684898060).jpg"
+   ],
+   "deep": false
+  },
+  "uk:life/liverpool/culture": {
+   "key": "uk:life/liverpool/culture",
+   "cc": "uk",
+   "status": "repeated",
+   "shows": "the street photo again",
+   "sources": [
+    "file:File:Empire Theatre, Liverpool 2018.jpg"
+   ],
+   "uses": [
+    {
+     "file": "life",
+     "path": [
+      "liverpool",
+      "culture",
+      "img"
+     ],
+     "old": "images/uk/culture/liverpool.jpg",
+     "role": "life",
+     "itemEn": "",
+     "sid": "",
+     "kind": "cities",
+     "place": "Liverpool",
+     "placeDe": "Liverpool",
+     "pid": "liverpool",
+     "item": "culture",
+     "years": ""
+    }
+   ],
+   "candidates": [
+    {
+     "title": "File:Empire Theatre, Liverpool 2018.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Empire_Theatre,_Liverpool_2018.jpg",
+     "author": "Rodhullandemu",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "width": 4804,
+     "height": 3035,
+     "bytes": 8603436,
+     "mime": "image/jpeg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Empire_Theatre%2C_Liverpool_2018.jpg/1280px-Empire_Theatre%2C_Liverpool_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "gps": {
+      "lat": 53.40883,
+      "lon": -2.9783
+     },
+     "description": "Viewed across Lime Street. Grade II listed theatre built 1920s for Moss Empires. Loosely neo-classical style with innovations in audience seating arrangement.",
+     "categories": [
+      "Empire Theatre, Liverpool",
+      "Valued images of Liverpool"
+     ],
+     "how": "picked by hand from Commons",
+     "confidence": "high",
+     "doubts": []
+    }
+   ],
+   "refused": {},
+   "sources_done": [
+    "file:File:Empire Theatre, Liverpool 2018.jpg"
+   ],
+   "deep": false
+  },
+  "uk:life/liverpool/education": {
+   "key": "uk:life/liverpool/education",
+   "cc": "uk",
+   "status": "repeated",
+   "shows": "the street photo again",
+   "sources": [
+    "file:File:Victoria Gallery and Museum University of Liverpool.jpg"
+   ],
+   "uses": [
+    {
+     "file": "life",
+     "path": [
+      "liverpool",
+      "education",
+      "img"
+     ],
+     "old": "images/uk/education/liverpool.jpg",
+     "role": "life",
+     "itemEn": "",
+     "sid": "",
+     "kind": "cities",
+     "place": "Liverpool",
+     "placeDe": "Liverpool",
+     "pid": "liverpool",
+     "item": "education",
+     "years": ""
+    }
+   ],
+   "candidates": [
+    {
+     "title": "File:Victoria Gallery and Museum University of Liverpool.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Victoria_Gallery_and_Museum_University_of_Liverpool.jpg",
+     "author": "XeresNelro",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "width": 1567,
+     "height": 942,
+     "bytes": 393827,
+     "mime": "image/jpeg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Victoria_Gallery_and_Museum_University_of_Liverpool.jpg/1280px-Victoria_Gallery_and_Museum_University_of_Liverpool.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "gps": null,
+     "description": "Liverpool",
+     "categories": [
+      "Exteriors of museums in the United Kingdom",
+      "Victoria Building, University of Liverpool"
+     ],
+     "how": "picked by hand from Commons",
+     "confidence": "high",
+     "doubts": []
+    }
+   ],
+   "refused": {},
+   "sources_done": [
+    "file:File:Victoria Gallery and Museum University of Liverpool.jpg"
+   ],
+   "deep": false
+  },
+  "uk:life/liverpool/housing": {
+   "key": "uk:life/liverpool/housing",
+   "cc": "uk",
+   "status": "repeated",
+   "shows": "the street photo again",
+   "sources": [
+    "file:File:Bromley Avenue, Greenbank Road, Liverpool - geograph.org.uk - 6191421.jpg"
+   ],
+   "uses": [
+    {
+     "file": "life",
+     "path": [
+      "liverpool",
+      "housing",
+      "img"
+     ],
+     "old": "images/uk/housing/liverpool.jpg",
+     "role": "life",
+     "itemEn": "",
+     "sid": "",
+     "kind": "cities",
+     "place": "Liverpool",
+     "placeDe": "Liverpool",
+     "pid": "liverpool",
+     "item": "housing",
+     "years": ""
+    }
+   ],
+   "candidates": [
+    {
+     "title": "File:Bromley Avenue, Greenbank Road, Liverpool - geograph.org.uk - 6191421.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Bromley_Avenue,_Greenbank_Road,_Liverpool_-_geograph.org.uk_-_6191421.jpg",
+     "author": "Ian S",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "width": 1600,
+     "height": 1065,
+     "bytes": 573728,
+     "mime": "image/jpeg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Bromley_Avenue%2C_Greenbank_Road%2C_Liverpool_-_geograph.org.uk_-_6191421.jpg/1280px-Bromley_Avenue%2C_Greenbank_Road%2C_Liverpool_-_geograph.org.uk_-_6191421.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "gps": {
+      "lat": 53.386876,
+      "lon": -2.924482
+     },
+     "description": "Bromley Avenue, Greenbank Road, Liverpool",
+     "categories": [
+      "Terraced houses in Liverpool"
+     ],
+     "how": "picked by hand from Commons",
+     "confidence": "high",
+     "doubts": []
+    }
+   ],
+   "refused": {},
+   "sources_done": [
+    "file:File:Bromley Avenue, Greenbank Road, Liverpool - geograph.org.uk - 6191421.jpg"
+   ],
+   "deep": false
+  },
+  "uk:life/liverpool/people": {
+   "key": "uk:life/liverpool/people",
+   "cc": "uk",
+   "status": "repeated",
+   "shows": "the street photo again",
+   "sources": [
+    "file:File:Church Street - geograph.org.uk - 5858710.jpg"
+   ],
+   "uses": [
+    {
+     "file": "life",
+     "path": [
+      "liverpool",
+      "people",
+      "img"
+     ],
+     "old": "images/uk/people/liverpool.jpg",
+     "role": "life",
+     "itemEn": "",
+     "sid": "",
+     "kind": "cities",
+     "place": "Liverpool",
+     "placeDe": "Liverpool",
+     "pid": "liverpool",
+     "item": "people",
+     "years": ""
+    }
+   ],
+   "candidates": [
+    {
+     "title": "File:Church Street - geograph.org.uk - 5858710.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Church_Street_-_geograph.org.uk_-_5858710.jpg",
+     "author": "DS Pugh",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "width": 1024,
+     "height": 683,
+     "bytes": 531003,
+     "mime": "image/jpeg",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Church_Street_-_geograph.org.uk_-_5858710.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "gps": {
+      "lat": 53.404717,
+      "lon": -2.981307
+     },
+     "description": "Church Street",
+     "categories": [
+      "Church Street, Liverpool"
+     ],
+     "how": "picked by hand from Commons",
+     "confidence": "high",
+     "doubts": []
+    }
+   ],
+   "refused": {},
+   "sources_done": [
+    "file:File:Church Street - geograph.org.uk - 5858710.jpg"
+   ],
+   "deep": false
+  },
+  "uk:life/leeds/politics": {
+   "key": "uk:life/leeds/politics",
+   "cc": "uk",
+   "status": "repeated",
+   "shows": "the street photo again",
+   "sources": [
+    "file:File:Civic Hall, Leeds - geograph.org.uk - 4474866.jpg"
+   ],
+   "uses": [
+    {
+     "file": "life",
+     "path": [
+      "leeds",
+      "politics",
+      "img"
+     ],
+     "old": "images/uk/politics/leeds.jpg",
+     "role": "life",
+     "itemEn": "",
+     "sid": "",
+     "kind": "cities",
+     "place": "Leeds",
+     "placeDe": "Leeds",
+     "pid": "leeds",
+     "item": "politics",
+     "years": ""
+    }
+   ],
+   "candidates": [
+    {
+     "title": "File:Civic Hall, Leeds - geograph.org.uk - 4474866.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Civic_Hall,_Leeds_-_geograph.org.uk_-_4474866.jpg",
+     "author": "Chris Heaton",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "width": 5184,
+     "height": 3456,
+     "bytes": 6502160,
+     "mime": "image/jpeg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Civic_Hall%2C_Leeds_-_geograph.org.uk_-_4474866.jpg/1280px-Civic_Hall%2C_Leeds_-_geograph.org.uk_-_4474866.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "gps": {
+      "lat": 53.801544,
+      "lon": -1.548873
+     },
+     "description": "Civic Hall, Leeds",
+     "categories": [
+      "Leeds Civic Hall"
+     ],
+     "how": "picked by hand from Commons",
+     "confidence": "high",
+     "doubts": []
+    }
+   ],
+   "refused": {},
+   "sources_done": [
+    "file:File:Civic Hall, Leeds - geograph.org.uk - 4474866.jpg"
+   ],
+   "deep": false
+  },
+  "uk:life/leeds/culture": {
+   "key": "uk:life/leeds/culture",
+   "cc": "uk",
+   "status": "repeated",
+   "shows": "the street photo again",
+   "sources": [
+    "file:File:Leeds - Grand Theater.jpg"
+   ],
+   "uses": [
+    {
+     "file": "life",
+     "path": [
+      "leeds",
+      "culture",
+      "img"
+     ],
+     "old": "images/uk/culture/leeds.jpg",
+     "role": "life",
+     "itemEn": "",
+     "sid": "",
+     "kind": "cities",
+     "place": "Leeds",
+     "placeDe": "Leeds",
+     "pid": "leeds",
+     "item": "culture",
+     "years": ""
+    }
+   ],
+   "candidates": [
+    {
+     "title": "File:Leeds - Grand Theater.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Leeds_-_Grand_Theater.jpg",
+     "author": "Benjamin Smith",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "width": 3649,
+     "height": 5469,
+     "bytes": 7719302,
+     "mime": "image/jpeg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Leeds_-_Grand_Theater.jpg/1280px-Leeds_-_Grand_Theater.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "gps": null,
+     "description": "Leeds (West Yorkshire, England, UK) - The Grand Theater",
+     "categories": [
+      "Grand Theatre, Leeds",
+      "July 2026 in Leeds"
+     ],
+     "how": "picked by hand from Commons",
+     "confidence": "high",
+     "doubts": []
+    }
+   ],
+   "refused": {},
+   "sources_done": [
+    "file:File:Leeds - Grand Theater.jpg"
+   ],
+   "deep": false
+  },
+  "uk:life/leeds/education": {
+   "key": "uk:life/leeds/education",
+   "cc": "uk",
+   "status": "repeated",
+   "shows": "the street photo again",
+   "sources": [
+    "file:File:Parkinson Leeds Uni 3 27 August 2017.jpg"
+   ],
+   "uses": [
+    {
+     "file": "life",
+     "path": [
+      "leeds",
+      "education",
+      "img"
+     ],
+     "old": "images/uk/education/leeds.jpg",
+     "role": "life",
+     "itemEn": "",
+     "sid": "",
+     "kind": "cities",
+     "place": "Leeds",
+     "placeDe": "Leeds",
+     "pid": "leeds",
+     "item": "education",
+     "years": ""
+    }
+   ],
+   "candidates": [
+    {
+     "title": "File:Parkinson Leeds Uni 3 27 August 2017.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Parkinson_Leeds_Uni_3_27_August_2017.jpg",
+     "author": "Chemical Engineer",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "width": 3072,
+     "height": 2304,
+     "bytes": 1838752,
+     "mime": "image/jpeg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Parkinson_Leeds_Uni_3_27_August_2017.jpg/1280px-Parkinson_Leeds_Uni_3_27_August_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "gps": null,
+     "description": "Parkinson Building, University of Leeds, Woodhouse Lane LS1.",
+     "categories": [
+      "2017 at the University of Leeds",
+      "August 2017 in Leeds",
+      "Parkinson Building, University of Leeds"
+     ],
+     "how": "picked by hand from Commons",
+     "confidence": "high",
+     "doubts": []
+    }
+   ],
+   "refused": {},
+   "sources_done": [
+    "file:File:Parkinson Leeds Uni 3 27 August 2017.jpg"
+   ],
+   "deep": false
+  },
+  "uk:life/leeds/housing": {
+   "key": "uk:life/leeds/housing",
+   "cc": "uk",
+   "status": "repeated",
+   "shows": "the street photo again",
+   "sources": [
+    "file:File:Florence Street, Leeds - geograph.org.uk - 7011094.jpg"
+   ],
+   "uses": [
+    {
+     "file": "life",
+     "path": [
+      "leeds",
+      "housing",
+      "img"
+     ],
+     "old": "images/uk/housing/leeds.jpg",
+     "role": "life",
+     "itemEn": "",
+     "sid": "",
+     "kind": "cities",
+     "place": "Leeds",
+     "placeDe": "Leeds",
+     "pid": "leeds",
+     "item": "housing",
+     "years": ""
+    }
+   ],
+   "candidates": [
+    {
+     "title": "File:Florence Street, Leeds - geograph.org.uk - 7011094.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Florence_Street,_Leeds_-_geograph.org.uk_-_7011094.jpg",
+     "author": "habiloid",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "width": 2000,
+     "height": 1356,
+     "bytes": 2575975,
+     "mime": "image/jpeg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Florence_Street%2C_Leeds_-_geograph.org.uk_-_7011094.jpg/1280px-Florence_Street%2C_Leeds_-_geograph.org.uk_-_7011094.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "gps": {
+      "lat": 53.809641,
+      "lon": -1.514192
+     },
+     "description": "Florence Street, Leeds",
+     "categories": [
+      "Barber shops in Harehills",
+      "Brick houses in Leeds",
+      "Florence Street, Harehills",
+      "Terraced houses in Harehills"
+     ],
+     "how": "picked by hand from Commons",
+     "confidence": "high",
+     "doubts": []
+    }
+   ],
+   "refused": {},
+   "sources_done": [
+    "file:File:Florence Street, Leeds - geograph.org.uk - 7011094.jpg"
+   ],
+   "deep": false
+  },
+  "uk:life/leeds/people": {
+   "key": "uk:life/leeds/people",
+   "cc": "uk",
+   "status": "repeated",
+   "shows": "the street photo again",
+   "sources": [
+    "file:File:Leeds - Briggate - 1.jpg"
+   ],
+   "uses": [
+    {
+     "file": "life",
+     "path": [
+      "leeds",
+      "people",
+      "img"
+     ],
+     "old": "images/uk/people/leeds.jpg",
+     "role": "life",
+     "itemEn": "",
+     "sid": "",
+     "kind": "cities",
+     "place": "Leeds",
+     "placeDe": "Leeds",
+     "pid": "leeds",
+     "item": "people",
+     "years": ""
+    }
+   ],
+   "candidates": [
+    {
+     "title": "File:Leeds - Briggate - 1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Leeds_-_Briggate_-_1.jpg",
+     "author": "Benjamin Smith",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "width": 6015,
+     "height": 4014,
+     "bytes": 8742563,
+     "mime": "image/jpeg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Leeds_-_Briggate_-_1.jpg/1280px-Leeds_-_Briggate_-_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "gps": null,
+     "description": "Leeds (West Yorkshire, England, UK) - Briggate, the main shopping street in the city",
+     "categories": [
+      "Briggate, Leeds",
+      "July 2026 in Leeds"
+     ],
+     "how": "picked by hand from Commons",
+     "confidence": "high",
+     "doubts": []
+    }
+   ],
+   "refused": {},
+   "sources_done": [
+    "file:File:Leeds - Briggate - 1.jpg"
+   ],
+   "deep": false
+  },
+  "uk:life/newcastle/politics": {
+   "key": "uk:life/newcastle/politics",
+   "cc": "uk",
+   "status": "repeated",
+   "shows": "the street photo again",
+   "sources": [
+    "file:File:Newcastle Civic Centre.JPG"
+   ],
+   "uses": [
+    {
+     "file": "life",
+     "path": [
+      "newcastle",
+      "politics",
+      "img"
+     ],
+     "old": "images/uk/politics/newcastle.jpg",
+     "role": "life",
+     "itemEn": "",
+     "sid": "",
+     "kind": "cities",
+     "place": "Newcastle upon Tyne",
+     "placeDe": "Newcastle",
+     "pid": "newcastle",
+     "item": "politics",
+     "years": ""
+    }
+   ],
+   "candidates": [
+    {
+     "title": "File:Newcastle Civic Centre.JPG",
+     "page": "https://commons.wikimedia.org/wiki/File:Newcastle_Civic_Centre.JPG",
+     "author": "The original uploader was Bob Castle at English Wikipedia .",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "width": 2048,
+     "height": 1536,
+     "bytes": 656025,
+     "mime": "image/jpeg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Newcastle_Civic_Centre.JPG/1280px-Newcastle_Civic_Centre.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "gps": {
+      "lat": 54.978444,
+      "lon": -1.612417
+     },
+     "description": "Photograph of en:Newcastle Civic Centre taken by en:User:Bob Castle in February 2007, licensed under GDFL.",
+     "categories": [
+      "Newcastle upon Tyne Civic Centre bell tower",
+      "Newcastle upon Tyne Civic Centre council chamber",
+      "Newcastle upon Tyne Civic Centre grounds",
+      "Newcastle upon Tyne Civic Centre quadrangle wings"
+     ],
+     "how": "picked by hand from Commons",
+     "confidence": "high",
+     "doubts": []
+    }
+   ],
+   "refused": {},
+   "sources_done": [
+    "file:File:Newcastle Civic Centre.JPG"
+   ],
+   "deep": false
+  },
+  "uk:life/newcastle/culture": {
+   "key": "uk:life/newcastle/culture",
+   "cc": "uk",
+   "status": "repeated",
+   "shows": "the street photo again",
+   "sources": [
+    "file:File:Theatre Royal, Newcastle.jpg"
+   ],
+   "uses": [
+    {
+     "file": "life",
+     "path": [
+      "newcastle",
+      "culture",
+      "img"
+     ],
+     "old": "images/uk/culture/newcastle.jpg",
+     "role": "life",
+     "itemEn": "",
+     "sid": "",
+     "kind": "cities",
+     "place": "Newcastle upon Tyne",
+     "placeDe": "Newcastle",
+     "pid": "newcastle",
+     "item": "culture",
+     "years": ""
+    }
+   ],
+   "candidates": [
+    {
+     "title": "File:Theatre Royal, Newcastle.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Theatre_Royal,_Newcastle.jpg",
+     "author": "Christopher Down",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+     "width": 5966,
+     "height": 4996,
+     "bytes": 9109702,
+     "mime": "image/jpeg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Theatre_Royal%2C_Newcastle.jpg/1280px-Theatre_Royal%2C_Newcastle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "gps": null,
+     "description": "Theatre Royal, Newcastle",
+     "categories": [
+      "Buildings in Newcastle upon Tyne",
+      "Porticos in England"
+     ],
+     "how": "picked by hand from Commons",
+     "confidence": "high",
+     "doubts": []
+    }
+   ],
+   "refused": {},
+   "sources_done": [
+    "file:File:Theatre Royal, Newcastle.jpg"
+   ],
+   "deep": false
+  },
+  "uk:life/newcastle/education": {
+   "key": "uk:life/newcastle/education",
+   "cc": "uk",
+   "status": "repeated",
+   "shows": "the street photo again",
+   "sources": [
+    "file:File:Newcastle University campus.jpg"
+   ],
+   "uses": [
+    {
+     "file": "life",
+     "path": [
+      "newcastle",
+      "education",
+      "img"
+     ],
+     "old": "images/uk/education/newcastle.jpg",
+     "role": "life",
+     "itemEn": "",
+     "sid": "",
+     "kind": "cities",
+     "place": "Newcastle upon Tyne",
+     "placeDe": "Newcastle",
+     "pid": "newcastle",
+     "item": "education",
+     "years": ""
+    }
+   ],
+   "candidates": [
+    {
+     "title": "File:Newcastle University campus.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Newcastle_University_campus.jpg",
+     "author": "Sarah Cossom",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "width": 2256,
+     "height": 1496,
+     "bytes": 1795012,
+     "mime": "image/jpeg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Newcastle_University_campus.jpg/1280px-Newcastle_University_campus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "gps": null,
+     "description": "King's Walk on Newcastle University's campus, looking towards the Arches with the Student Union building on the left (2013)",
+     "categories": [
+      "Students' Union Building, Newcastle upon Tyne"
+     ],
+     "how": "picked by hand from Commons",
+     "confidence": "high",
+     "doubts": []
+    }
+   ],
+   "refused": {},
+   "sources_done": [
+    "file:File:Newcastle University campus.jpg"
+   ],
+   "deep": false
+  },
+  "uk:life/newcastle/housing": {
+   "key": "uk:life/newcastle/housing",
+   "cc": "uk",
+   "status": "repeated",
+   "shows": "the street photo again",
+   "sources": [
+    "file:File:Tyneside flats in Jesmond - geograph.org.uk - 6392411.jpg"
+   ],
+   "uses": [
+    {
+     "file": "life",
+     "path": [
+      "newcastle",
+      "housing",
+      "img"
+     ],
+     "old": "images/uk/housing/newcastle.jpg",
+     "role": "life",
+     "itemEn": "",
+     "sid": "",
+     "kind": "cities",
+     "place": "Newcastle upon Tyne",
+     "placeDe": "Newcastle",
+     "pid": "newcastle",
+     "item": "housing",
+     "years": ""
+    }
+   ],
+   "candidates": [
+    {
+     "title": "File:Tyneside flats in Jesmond - geograph.org.uk - 6392411.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Tyneside_flats_in_Jesmond_-_geograph.org.uk_-_6392411.jpg",
+     "author": "Robert Graham",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "width": 4367,
+     "height": 2771,
+     "bytes": 1908677,
+     "mime": "image/jpeg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Tyneside_flats_in_Jesmond_-_geograph.org.uk_-_6392411.jpg/1280px-Tyneside_flats_in_Jesmond_-_geograph.org.uk_-_6392411.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "gps": {
+      "lat": 54.991294,
+      "lon": -1.610342
+     },
+     "description": "Tyneside flats in Jesmond",
+     "categories": [
+      "Newcastle upon Tyne"
+     ],
+     "how": "picked by hand from Commons",
+     "confidence": "high",
+     "doubts": [],
+     "thumbBytes": 252938
+    }
+   ],
+   "refused": {},
+   "sources_done": [
+    "file:File:Tyneside flats in Jesmond - geograph.org.uk - 6392411.jpg"
+   ],
+   "deep": false
+  },
+  "uk:life/newcastle/people": {
+   "key": "uk:life/newcastle/people",
+   "cc": "uk",
+   "status": "repeated",
+   "shows": "the street photo again",
+   "sources": [
+    "file:File:Northumberland Street, Newcastle.jpg"
+   ],
+   "uses": [
+    {
+     "file": "life",
+     "path": [
+      "newcastle",
+      "people",
+      "img"
+     ],
+     "old": "images/uk/people/newcastle.jpg",
+     "role": "life",
+     "itemEn": "",
+     "sid": "",
+     "kind": "cities",
+     "place": "Newcastle upon Tyne",
+     "placeDe": "Newcastle",
+     "pid": "newcastle",
+     "item": "people",
+     "years": ""
+    }
+   ],
+   "candidates": [
+    {
+     "title": "File:Northumberland Street, Newcastle.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Northumberland_Street,_Newcastle.jpg",
+     "author": "Christopher Down",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+     "width": 4000,
+     "height": 2672,
+     "bytes": 5042688,
+     "mime": "image/jpeg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Northumberland_Street%2C_Newcastle.jpg/1280px-Northumberland_Street%2C_Newcastle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "gps": null,
+     "description": "Northumberland Street, Newcastle",
+     "categories": [
+      "Northumberland Street, Newcastle upon Tyne",
+      "Pedestrian zones in England"
+     ],
+     "how": "picked by hand from Commons",
+     "confidence": "high",
+     "doubts": []
+    }
+   ],
+   "refused": {},
+   "sources_done": [
+    "file:File:Northumberland Street, Newcastle.jpg"
+   ],
+   "deep": false
+  },
+  "uk:life/nottingham/politics": {
+   "key": "uk:life/nottingham/politics",
+   "cc": "uk",
+   "status": "repeated",
+   "shows": "the street photo again",
+   "sources": [
+    "file:File:Nottingham City Council - geograph.org.uk - 3266780.jpg"
+   ],
+   "uses": [
+    {
+     "file": "life",
+     "path": [
+      "nottingham",
+      "politics",
+      "img"
+     ],
+     "old": "images/uk/politics/nottingham.jpg",
+     "role": "life",
+     "itemEn": "",
+     "sid": "",
+     "kind": "cities",
+     "place": "Nottingham",
+     "placeDe": "Nottingham",
+     "pid": "nottingham",
+     "item": "politics",
+     "years": ""
+    }
+   ],
+   "candidates": [
+    {
+     "title": "File:Nottingham City Council - geograph.org.uk - 3266780.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Nottingham_City_Council_-_geograph.org.uk_-_3266780.jpg",
+     "author": "Alan Murray-Rust",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "width": 1280,
+     "height": 934,
+     "bytes": 141029,
+     "mime": "image/jpeg",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/79/Nottingham_City_Council_-_geograph.org.uk_-_3266780.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "gps": {
+      "lat": 52.947746,
+      "lon": -1.144925
+     },
+     "description": "Nottingham City Council",
+     "categories": [
+      "Loxley House, Nottingham"
+     ],
+     "how": "picked by hand from Commons",
+     "confidence": "high",
+     "doubts": []
+    }
+   ],
+   "refused": {},
+   "sources_done": [
+    "file:File:Nottingham City Council - geograph.org.uk - 3266780.jpg"
+   ],
+   "deep": false
+  },
+  "uk:life/nottingham/culture": {
+   "key": "uk:life/nottingham/culture",
+   "cc": "uk",
+   "status": "repeated",
+   "shows": "the street photo again",
+   "sources": [
+    "file:File:Theatre Royal, Nottingham - geograph.org.uk - 7313941.jpg"
+   ],
+   "uses": [
+    {
+     "file": "life",
+     "path": [
+      "nottingham",
+      "culture",
+      "img"
+     ],
+     "old": "images/uk/culture/nottingham.jpg",
+     "role": "life",
+     "itemEn": "",
+     "sid": "",
+     "kind": "cities",
+     "place": "Nottingham",
+     "placeDe": "Nottingham",
+     "pid": "nottingham",
+     "item": "culture",
+     "years": ""
+    }
+   ],
+   "candidates": [
+    {
+     "title": "File:Theatre Royal, Nottingham - geograph.org.uk - 7313941.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Theatre_Royal,_Nottingham_-_geograph.org.uk_-_7313941.jpg",
+     "author": "David Dixon",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "width": 1024,
+     "height": 683,
+     "bytes": 1022548,
+     "mime": "image/jpeg",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/52/Theatre_Royal%2C_Nottingham_-_geograph.org.uk_-_7313941.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "gps": {
+      "lat": 52.954798,
+      "lon": -1.151663
+     },
+     "description": "Theatre Royal, Nottingham",
+     "categories": [
+      "Buildings in Nottingham"
+     ],
+     "how": "picked by hand from Commons",
+     "confidence": "high",
+     "doubts": []
+    }
+   ],
+   "refused": {},
+   "sources_done": [
+    "file:File:Theatre Royal, Nottingham - geograph.org.uk - 7313941.jpg"
+   ],
+   "deep": false
+  },
+  "uk:life/nottingham/education": {
+   "key": "uk:life/nottingham/education",
+   "cc": "uk",
+   "status": "repeated",
+   "shows": "the street photo again",
+   "sources": [
+    "file:File:0130 - England, Nottingham, Trent Building HDR -HQ-.jpg"
+   ],
+   "uses": [
+    {
+     "file": "life",
+     "path": [
+      "nottingham",
+      "education",
+      "img"
+     ],
+     "old": "images/uk/education/nottingham.jpg",
+     "role": "life",
+     "itemEn": "",
+     "sid": "",
+     "kind": "cities",
+     "place": "Nottingham",
+     "placeDe": "Nottingham",
+     "pid": "nottingham",
+     "item": "education",
+     "years": ""
+    }
+   ],
+   "candidates": [
+    {
+     "title": "File:0130 - England, Nottingham, Trent Building HDR -HQ-.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:0130_-_England,_Nottingham,_Trent_Building_HDR_-HQ-.jpg",
+     "author": "Barry Mangham",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "width": 2560,
+     "height": 1600,
+     "bytes": 3343712,
+     "mime": "image/jpeg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/0130_-_England%2C_Nottingham%2C_Trent_Building_HDR_-HQ-.jpg/1280px-0130_-_England%2C_Nottingham%2C_Trent_Building_HDR_-HQ-.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "gps": null,
+     "description": "A high dynamic range (HDR) image of the Trent Building at the University of Nottingham. Composed from three seperate images (+1ev, 0ev, -1ev).",
+     "categories": [
+      "2009 in education",
+      "May 2009 in Nottingham",
+      "Trent Building, University of Nottingham"
+     ],
+     "how": "picked by hand from Commons",
+     "confidence": "high",
+     "doubts": []
+    }
+   ],
+   "refused": {},
+   "sources_done": [
+    "file:File:0130 - England, Nottingham, Trent Building HDR -HQ-.jpg"
+   ],
+   "deep": false
+  },
+  "uk:life/nottingham/people": {
+   "key": "uk:life/nottingham/people",
+   "cc": "uk",
+   "status": "repeated",
+   "shows": "the street photo again",
+   "sources": [
+    "file:File:Across Old Market Square - geograph.org.uk - 6972860.jpg"
+   ],
+   "uses": [
+    {
+     "file": "life",
+     "path": [
+      "nottingham",
+      "people",
+      "img"
+     ],
+     "old": "images/uk/people/nottingham.jpg",
+     "role": "life",
+     "itemEn": "",
+     "sid": "",
+     "kind": "cities",
+     "place": "Nottingham",
+     "placeDe": "Nottingham",
+     "pid": "nottingham",
+     "item": "people",
+     "years": ""
+    }
+   ],
+   "candidates": [
+    {
+     "title": "File:Across Old Market Square - geograph.org.uk - 6972860.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Across_Old_Market_Square_-_geograph.org.uk_-_6972860.jpg",
+     "author": "John Sutton",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "width": 1200,
+     "height": 900,
+     "bytes": 1314453,
+     "mime": "image/jpeg",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/30/Across_Old_Market_Square_-_geograph.org.uk_-_6972860.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "gps": {
+      "lat": 52.953442,
+      "lon": -1.150647
+     },
+     "description": "Across Old Market Square",
+     "categories": [
+      "Fountains in Nottingham",
+      "Old Market Square, Nottingham",
+      "Pearl Assurance House, Nottingham",
+      "September 2021 in Nottingham"
+     ],
+     "how": "picked by hand from Commons",
+     "confidence": "high",
+     "doubts": []
+    }
+   ],
+   "refused": {},
+   "sources_done": [
+    "file:File:Across Old Market Square - geograph.org.uk - 6972860.jpg"
+   ],
+   "deep": false
+  },
+  "uk:life/cambridge/politics": {
+   "key": "uk:life/cambridge/politics",
+   "cc": "uk",
+   "status": "repeated",
+   "shows": "the street photo again",
+   "sources": [
+    "file:File:Cambridge Guildhall.jpg"
+   ],
+   "uses": [
+    {
+     "file": "life",
+     "path": [
+      "cambridge",
+      "politics",
+      "img"
+     ],
+     "old": "images/uk/politics/cambridge.jpg",
+     "role": "life",
+     "itemEn": "",
+     "sid": "",
+     "kind": "cities",
+     "place": "Cambridge",
+     "placeDe": "Cambridge",
+     "pid": "cambridge",
+     "item": "politics",
+     "years": ""
+    }
+   ],
+   "candidates": [
+    {
+     "title": "File:Cambridge Guildhall.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Cambridge_Guildhall.jpg",
+     "author": "Hogweard",
+     "licence": "Public domain",
+     "licenceUrl": "",
+     "width": 1769,
+     "height": 1224,
+     "bytes": 1546609,
+     "mime": "image/jpeg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Cambridge_Guildhall.jpg/1280px-Cambridge_Guildhall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "gps": null,
+     "description": "The Guildhall, Cambridge",
+     "categories": [
+      "Cambridge Guildhall"
+     ],
+     "how": "picked by hand from Commons",
+     "confidence": "high",
+     "doubts": []
+    }
+   ],
+   "refused": {},
+   "sources_done": [
+    "file:File:Cambridge Guildhall.jpg"
+   ],
+   "deep": false
+  },
+  "uk:life/cambridge/culture": {
+   "key": "uk:life/cambridge/culture",
+   "cc": "uk",
+   "status": "repeated",
+   "shows": "the street photo again",
+   "sources": [
+    "file:File:Cambridge Arts Theatre, St Edward's Passage 2.JPG"
+   ],
+   "uses": [
+    {
+     "file": "life",
+     "path": [
+      "cambridge",
+      "culture",
+      "img"
+     ],
+     "old": "images/uk/culture/cambridge.jpg",
+     "role": "life",
+     "itemEn": "",
+     "sid": "",
+     "kind": "cities",
+     "place": "Cambridge",
+     "placeDe": "Cambridge",
+     "pid": "cambridge",
+     "item": "culture",
+     "years": ""
+    }
+   ],
+   "candidates": [
+    {
+     "title": "File:Cambridge Arts Theatre, St Edward's Passage 2.JPG",
+     "page": "https://commons.wikimedia.org/wiki/File:Cambridge_Arts_Theatre,_St_Edward%27s_Passage_2.JPG",
+     "author": "I, the copyright holder of this work, hereby publish it under the following license:",
+     "licence": "CC BY 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+     "width": 1500,
+     "height": 1125,
+     "bytes": 299372,
+     "mime": "image/jpeg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Cambridge_Arts_Theatre%2C_St_Edward%27s_Passage_2.JPG/1280px-Cambridge_Arts_Theatre%2C_St_Edward%27s_Passage_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "gps": null,
+     "description": "St Edward's Passage, Cambridge",
+     "categories": [
+      "Cambridge Arts Theatre",
+      "St Edward's Passage, Cambridge"
+     ],
+     "how": "picked by hand from Commons",
+     "confidence": "high",
+     "doubts": []
+    }
+   ],
+   "refused": {},
+   "sources_done": [
+    "file:File:Cambridge Arts Theatre, St Edward's Passage 2.JPG"
+   ],
+   "deep": false
+  },
+  "uk:life/cambridge/education": {
+   "key": "uk:life/cambridge/education",
+   "cc": "uk",
+   "status": "repeated",
+   "shows": "the street photo again",
+   "sources": [
+    "file:File:Cambridge University Senate House.jpg"
+   ],
+   "uses": [
+    {
+     "file": "life",
+     "path": [
+      "cambridge",
+      "education",
+      "img"
+     ],
+     "old": "images/uk/education/cambridge.jpg",
+     "role": "life",
+     "itemEn": "",
+     "sid": "",
+     "kind": "cities",
+     "place": "Cambridge",
+     "placeDe": "Cambridge",
+     "pid": "cambridge",
+     "item": "education",
+     "years": ""
+    }
+   ],
+   "candidates": [
+    {
+     "title": "File:Cambridge University Senate House.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Cambridge_University_Senate_House.jpg",
+     "author": "Cmglee at English Wikipedia",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "width": 1536,
+     "height": 1024,
+     "bytes": 262082,
+     "mime": "image/jpeg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Cambridge_University_Senate_House.jpg/1280px-Cambridge_University_Senate_House.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "gps": null,
+     "description": "Cambridge University Senate House viewed from the Great St Mary's tower.",
+     "categories": [
+      "Senate House, Cambridge"
+     ],
+     "how": "picked by hand from Commons",
+     "confidence": "high",
+     "doubts": []
+    }
+   ],
+   "refused": {},
+   "sources_done": [
+    "file:File:Cambridge University Senate House.jpg"
+   ],
+   "deep": false
+  },
+  "uk:life/cambridge/housing": {
+   "key": "uk:life/cambridge/housing",
+   "cc": "uk",
+   "status": "repeated",
+   "shows": "the street photo again",
+   "sources": [
+    "file:File:Terraced houses on Northampton Street, Cambridge - geograph.org.uk - 6828559.jpg"
+   ],
+   "uses": [
+    {
+     "file": "life",
+     "path": [
+      "cambridge",
+      "housing",
+      "img"
+     ],
+     "old": "images/uk/housing/cambridge.jpg",
+     "role": "life",
+     "itemEn": "",
+     "sid": "",
+     "kind": "cities",
+     "place": "Cambridge",
+     "placeDe": "Cambridge",
+     "pid": "cambridge",
+     "item": "housing",
+     "years": ""
+    }
+   ],
+   "candidates": [
+    {
+     "title": "File:Terraced houses on Northampton Street, Cambridge - geograph.org.uk - 6828559.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Terraced_houses_on_Northampton_Street,_Cambridge_-_geograph.org.uk_-_6828559.jpg",
+     "author": "David Howard",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "width": 1886,
+     "height": 1228,
+     "bytes": 1279180,
+     "mime": "image/jpeg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Terraced_houses_on_Northampton_Street%2C_Cambridge_-_geograph.org.uk_-_6828559.jpg/1280px-Terraced_houses_on_Northampton_Street%2C_Cambridge_-_geograph.org.uk_-_6828559.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "gps": {
+      "lat": 52.210543,
+      "lon": 0.11373
+     },
+     "description": "Terraced houses on Northampton Street, Cambridge",
+     "categories": [
+      "Northampton Street, Cambridge"
+     ],
+     "how": "picked by hand from Commons",
+     "confidence": "high",
+     "doubts": []
+    }
+   ],
+   "refused": {},
+   "sources_done": [
+    "file:File:Terraced houses on Northampton Street, Cambridge - geograph.org.uk - 6828559.jpg"
+   ],
+   "deep": false
+  },
+  "uk:life/cambridge/people": {
+   "key": "uk:life/cambridge/people",
+   "cc": "uk",
+   "status": "repeated",
+   "shows": "the street photo again",
+   "sources": [
+    "file:File:CambridgeMarketSquare.jpg"
+   ],
+   "uses": [
+    {
+     "file": "life",
+     "path": [
+      "cambridge",
+      "people",
+      "img"
+     ],
+     "old": "images/uk/people/cambridge.jpg",
+     "role": "life",
+     "itemEn": "",
+     "sid": "",
+     "kind": "cities",
+     "place": "Cambridge",
+     "placeDe": "Cambridge",
+     "pid": "cambridge",
+     "item": "people",
+     "years": ""
+    }
+   ],
+   "candidates": [
+    {
+     "title": "File:CambridgeMarketSquare.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:CambridgeMarketSquare.jpg",
+     "author": "Andrew Dunn",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "width": 1024,
+     "height": 768,
+     "bytes": 232123,
+     "mime": "image/jpeg",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/50/CambridgeMarketSquare.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "gps": null,
+     "description": "The market in Cambridge , with Great St Mary's Church in the background",
+     "categories": [
+      "Market Hill, Cambridge"
+     ],
+     "how": "picked by hand from Commons",
+     "confidence": "high",
+     "doubts": []
+    }
+   ],
+   "refused": {},
+   "sources_done": [
+    "file:File:CambridgeMarketSquare.jpg"
+   ],
+   "deep": false
+  },
+  "uk:life/brighton/politics": {
+   "key": "uk:life/brighton/politics",
+   "cc": "uk",
+   "status": "repeated",
+   "shows": "the street photo again",
+   "sources": [
+    "file:File:Hove Town Hall, Norton Road-Tisbury Road-Church Road, Hove (December 2016) (2).JPG"
+   ],
+   "uses": [
+    {
+     "file": "life",
+     "path": [
+      "brighton",
+      "politics",
+      "img"
+     ],
+     "old": "images/uk/politics/brighton.jpg",
+     "role": "life",
+     "itemEn": "",
+     "sid": "",
+     "kind": "cities",
+     "place": "Brighton",
+     "placeDe": "Brighton",
+     "pid": "brighton",
+     "item": "politics",
+     "years": ""
+    }
+   ],
+   "candidates": [
+    {
+     "title": "File:Hove Town Hall, Norton Road-Tisbury Road-Church Road, Hove (December 2016) (2).JPG",
+     "page": "https://commons.wikimedia.org/wiki/File:Hove_Town_Hall,_Norton_Road-Tisbury_Road-Church_Road,_Hove_(December_2016)_(2).JPG",
+     "author": "Hassocks5489",
+     "licence": "CC0",
+     "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "width": 2400,
+     "height": 2200,
+     "bytes": 986504,
+     "mime": "image/jpeg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Hove_Town_Hall%2C_Norton_Road-Tisbury_Road-Church_Road%2C_Hove_%28December_2016%29_%282%29.JPG/1280px-Hove_Town_Hall%2C_Norton_Road-Tisbury_Road-Church_Road%2C_Hove_%28December_2016%29_%282%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "gps": null,
+     "description": "Hove Town Hall, junction of Tisbury Road, Norton Road and Church Road, Hove, City of Brighton and Hove, England. Hove's original town hall burnt down on 9 January 1966. Its replacement was built in th",
+     "categories": [
+      "Hove Town Hall"
+     ],
+     "how": "picked by hand from Commons",
+     "confidence": "high",
+     "doubts": []
+    }
+   ],
+   "refused": {},
+   "sources_done": [
+    "file:File:Hove Town Hall, Norton Road-Tisbury Road-Church Road, Hove (December 2016) (2).JPG"
+   ],
+   "deep": false
+  },
+  "uk:life/brighton/culture": {
+   "key": "uk:life/brighton/culture",
+   "cc": "uk",
+   "status": "repeated",
+   "shows": "the street photo again",
+   "sources": [
+    "file:File:Theatre Royal, New Road, Brighton (NHLE Code 1380103) (May 2020) (3).JPG"
+   ],
+   "uses": [
+    {
+     "file": "life",
+     "path": [
+      "brighton",
+      "culture",
+      "img"
+     ],
+     "old": "images/uk/culture/brighton.jpg",
+     "role": "life",
+     "itemEn": "",
+     "sid": "",
+     "kind": "cities",
+     "place": "Brighton",
+     "placeDe": "Brighton",
+     "pid": "brighton",
+     "item": "culture",
+     "years": ""
+    }
+   ],
+   "candidates": [
+    {
+     "title": "File:Theatre Royal, New Road, Brighton (NHLE Code 1380103) (May 2020) (3).JPG",
+     "page": "https://commons.wikimedia.org/wiki/File:Theatre_Royal,_New_Road,_Brighton_(NHLE_Code_1380103)_(May_2020)_(3).JPG",
+     "author": "Hassocks5489",
+     "licence": "CC0",
+     "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "width": 2000,
+     "height": 2800,
+     "bytes": 1935303,
+     "mime": "image/jpeg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Theatre_Royal%2C_New_Road%2C_Brighton_%28NHLE_Code_1380103%29_%28May_2020%29_%283%29.JPG/1280px-Theatre_Royal%2C_New_Road%2C_Brighton_%28NHLE_Code_1380103%29_%28May_2020%29_%283%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "gps": null,
+     "description": "Theatre Royal, New Road, Brighton, City of Brighton and Hove, England.",
+     "categories": [
+      "Theatre Royal, Brighton"
+     ],
+     "how": "picked by hand from Commons",
+     "confidence": "high",
+     "doubts": []
+    }
+   ],
+   "refused": {},
+   "sources_done": [
+    "file:File:Theatre Royal, New Road, Brighton (NHLE Code 1380103) (May 2020) (3).JPG"
+   ],
+   "deep": false
+  },
+  "uk:life/brighton/education": {
+   "key": "uk:life/brighton/education",
+   "cc": "uk",
+   "status": "repeated",
+   "shows": "the street photo again",
+   "sources": [
+    "file:File:Falmer House, University of Sussex, Falmer (NHLE Code 1381044) (April 2013) (1).JPG"
+   ],
+   "uses": [
+    {
+     "file": "life",
+     "path": [
+      "brighton",
+      "education",
+      "img"
+     ],
+     "old": "images/uk/education/brighton.jpg",
+     "role": "life",
+     "itemEn": "",
+     "sid": "",
+     "kind": "cities",
+     "place": "Brighton",
+     "placeDe": "Brighton",
+     "pid": "brighton",
+     "item": "education",
+     "years": ""
+    }
+   ],
+   "candidates": [
+    {
+     "title": "File:Falmer House, University of Sussex, Falmer (NHLE Code 1381044) (April 2013) (1).JPG",
+     "page": "https://commons.wikimedia.org/wiki/File:Falmer_House,_University_of_Sussex,_Falmer_(NHLE_Code_1381044)_(April_2013)_(1).JPG",
+     "author": "Hassocks5489",
+     "licence": "CC0",
+     "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "width": 2500,
+     "height": 1500,
+     "bytes": 740985,
+     "mime": "image/jpeg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Falmer_House%2C_University_of_Sussex%2C_Falmer_%28NHLE_Code_1381044%29_%28April_2013%29_%281%29.JPG/1280px-Falmer_House%2C_University_of_Sussex%2C_Falmer_%28NHLE_Code_1381044%29_%28April_2013%29_%281%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "gps": null,
+     "description": "Falmer House, University of Sussex, City of Brighton and Hove, England. Built in 1962 by Sir Basil Spence.",
+     "categories": [
+      "Falmer House"
+     ],
+     "how": "picked by hand from Commons",
+     "confidence": "high",
+     "doubts": []
+    }
+   ],
+   "refused": {},
+   "sources_done": [
+    "file:File:Falmer House, University of Sussex, Falmer (NHLE Code 1381044) (April 2013) (1).JPG"
+   ],
+   "deep": false
+  },
+  "uk:life/brighton/housing": {
+   "key": "uk:life/brighton/housing",
+   "cc": "uk",
+   "status": "repeated",
+   "shows": "the street photo again",
+   "sources": [
+    "file:File:11–14 Richmond Terrace, Brighton (NHLE Code 1380823) (January 2012).jpg"
+   ],
+   "uses": [
+    {
+     "file": "life",
+     "path": [
+      "brighton",
+      "housing",
+      "img"
+     ],
+     "old": "images/uk/housing/brighton.jpg",
+     "role": "life",
+     "itemEn": "",
+     "sid": "",
+     "kind": "cities",
+     "place": "Brighton",
+     "placeDe": "Brighton",
+     "pid": "brighton",
+     "item": "housing",
+     "years": ""
+    }
+   ],
+   "candidates": [
+    {
+     "title": "File:11–14 Richmond Terrace, Brighton (NHLE Code 1380823) (January 2012).jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:11%E2%80%9314_Richmond_Terrace,_Brighton_(NHLE_Code_1380823)_(January_2012).jpg",
+     "author": "Hassocks5489",
+     "licence": "CC0",
+     "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "width": 1900,
+     "height": 1200,
+     "bytes": 576877,
+     "mime": "image/jpeg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/11%E2%80%9314_Richmond_Terrace%2C_Brighton_%28NHLE_Code_1380823%29_%28January_2012%29.jpg/1280px-11%E2%80%9314_Richmond_Terrace%2C_Brighton_%28NHLE_Code_1380823%29_%28January_2012%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "gps": null,
+     "description": "11–14 Richmond Terrace, Brighton, City of Brighton and Hove, England.",
+     "categories": [
+      "19th-century architecture in East Sussex",
+      "Buildings in Brighton, East Sussex",
+      "Grade II listed buildings in Brighton and Hove",
+      "Houses in England built in 1818",
+      "Housing in Brighton and Hove",
+      "Richmond Terrace, Brighton"
+     ],
+     "how": "picked by hand from Commons",
+     "confidence": "high",
+     "doubts": []
+    }
+   ],
+   "refused": {},
+   "sources_done": [
+    "file:File:11–14 Richmond Terrace, Brighton (NHLE Code 1380823) (January 2012).jpg"
+   ],
+   "deep": false
+  },
+  "uk:life/bristol/politics": {
+   "key": "uk:life/bristol/politics",
+   "cc": "uk",
+   "status": "repeated",
+   "shows": "the street photo again",
+   "sources": [
+    "file:File:Brandon, Bristol, UK - panoramio.jpg"
+   ],
+   "uses": [
+    {
+     "file": "life",
+     "path": [
+      "bristol",
+      "politics",
+      "img"
+     ],
+     "old": "images/uk/politics/bristol.jpg",
+     "role": "life",
+     "itemEn": "",
+     "sid": "",
+     "kind": "cities",
+     "place": "Bristol",
+     "placeDe": "Bristol",
+     "pid": "bristol",
+     "item": "politics",
+     "years": ""
+    }
+   ],
+   "candidates": [
+    {
+     "title": "File:Brandon, Bristol, UK - panoramio.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Brandon,_Bristol,_UK_-_panoramio.jpg",
+     "author": "IIya Kuzhekin",
+     "licence": "CC BY 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+     "width": 4000,
+     "height": 3000,
+     "bytes": 3279143,
+     "mime": "image/jpeg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Brandon%2C_Bristol%2C_UK_-_panoramio.jpg/1280px-Brandon%2C_Bristol%2C_UK_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "gps": {
+      "lat": 51.452108,
+      "lon": -2.601619
+     },
+     "description": "City Hall, Bristol, UK",
+     "categories": [
+      "City Hall, Bristol"
+     ],
+     "how": "picked by hand from Commons",
+     "confidence": "high",
+     "doubts": []
+    }
+   ],
+   "refused": {},
+   "sources_done": [
+    "file:File:Brandon, Bristol, UK - panoramio.jpg"
+   ],
+   "deep": false
+  },
+  "uk:life/bristol/culture": {
+   "key": "uk:life/bristol/culture",
+   "cc": "uk",
+   "status": "repeated",
+   "shows": "the street photo again",
+   "sources": [
+    "file:File:Bristol Old Vic old and new exterior.jpg"
+   ],
+   "uses": [
+    {
+     "file": "life",
+     "path": [
+      "bristol",
+      "culture",
+      "img"
+     ],
+     "old": "images/uk/culture/bristol.jpg",
+     "role": "life",
+     "itemEn": "",
+     "sid": "",
+     "kind": "cities",
+     "place": "Bristol",
+     "placeDe": "Bristol",
+     "pid": "bristol",
+     "item": "culture",
+     "years": ""
+    }
+   ],
+   "candidates": [
+    {
+     "title": "File:Bristol Old Vic old and new exterior.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Bristol_Old_Vic_old_and_new_exterior.jpg",
+     "author": "Rodw",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "width": 4752,
+     "height": 3168,
+     "bytes": 6130775,
+     "mime": "image/jpeg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Bristol_Old_Vic_old_and_new_exterior.jpg/1280px-Bristol_Old_Vic_old_and_new_exterior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "gps": {
+      "lat": 51.452,
+      "lon": -2.594
+     },
+     "description": "Bristol Old Vic .mw-parser-output .messagebox{margin:4px 0;width:auto;border-collapse:collapse;border:2px solid var(--border-color-progressive,#6485d1);background-color:var(--background-color-neutral-",
+     "categories": [
+      "Bristol Old Vic"
+     ],
+     "how": "picked by hand from Commons",
+     "confidence": "high",
+     "doubts": []
+    }
+   ],
+   "refused": {},
+   "sources_done": [
+    "file:File:Bristol Old Vic old and new exterior.jpg"
+   ],
+   "deep": false
+  },
+  "uk:life/bristol/education": {
+   "key": "uk:life/bristol/education",
+   "cc": "uk",
+   "status": "repeated",
+   "shows": "the street photo again",
+   "sources": [
+    "file:File:University of bristol tower after cleaning arp.jpg"
+   ],
+   "uses": [
+    {
+     "file": "life",
+     "path": [
+      "bristol",
+      "education",
+      "img"
+     ],
+     "old": "images/uk/education/bristol.jpg",
+     "role": "life",
+     "itemEn": "",
+     "sid": "",
+     "kind": "cities",
+     "place": "Bristol",
+     "placeDe": "Bristol",
+     "pid": "bristol",
+     "item": "education",
+     "years": ""
+    }
+   ],
+   "candidates": [
+    {
+     "title": "File:University of bristol tower after cleaning arp.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:University_of_bristol_tower_after_cleaning_arp.jpg",
+     "author": "Arpingstone",
+     "licence": "Public domain",
+     "licenceUrl": "",
+     "width": 1944,
+     "height": 2568,
+     "bytes": 5376213,
+     "mime": "image/jpeg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/University_of_bristol_tower_after_cleaning_arp.jpg/1280px-University_of_bristol_tower_after_cleaning_arp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "gps": null,
+     "description": "The Wills Memorial Building, a part of the University of Bristol, at the top of Park Street, Bristol, England. The building was started in 1915, interrupted by World War I, and finished in 1925. Heigh",
+     "categories": [
+      "Wills Memorial Building"
+     ],
+     "how": "picked by hand from Commons",
+     "confidence": "high",
+     "doubts": []
+    }
+   ],
+   "refused": {},
+   "sources_done": [
+    "file:File:University of bristol tower after cleaning arp.jpg"
+   ],
+   "deep": false
+  },
+  "uk:life/bristol/housing": {
+   "key": "uk:life/bristol/housing",
+   "cc": "uk",
+   "status": "repeated",
+   "shows": "the street photo again",
+   "sources": [
+    "file:File:Totterdown houses, from Albert Road railway bridge.jpg"
+   ],
+   "uses": [
+    {
+     "file": "life",
+     "path": [
+      "bristol",
+      "housing",
+      "img"
+     ],
+     "old": "images/uk/housing/bristol.jpg",
+     "role": "life",
+     "itemEn": "",
+     "sid": "",
+     "kind": "cities",
+     "place": "Bristol",
+     "placeDe": "Bristol",
+     "pid": "bristol",
+     "item": "housing",
+     "years": ""
+    }
+   ],
+   "candidates": [
+    {
+     "title": "File:Totterdown houses, from Albert Road railway bridge.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Totterdown_houses,_from_Albert_Road_railway_bridge.jpg",
+     "author": "Rwendland",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "width": 2372,
+     "height": 764,
+     "bytes": 1596845,
+     "mime": "image/jpeg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Totterdown_houses%2C_from_Albert_Road_railway_bridge.jpg/1280px-Totterdown_houses%2C_from_Albert_Road_railway_bridge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "gps": {
+      "lat": 51.44543,
+      "lon": -2.57755
+     },
+     "description": "Totterdown, Bristol houses, Upper Street on left, Vale Street on right, taken from Albert Road railway bridge over the River Avon.",
+     "categories": [
+      "Houses in Bristol",
+      "Terraced houses in England",
+      "Totterdown"
+     ],
+     "how": "picked by hand from Commons",
+     "confidence": "high",
+     "doubts": []
+    }
+   ],
+   "refused": {},
+   "sources_done": [
+    "file:File:Totterdown houses, from Albert Road railway bridge.jpg"
+   ],
+   "deep": false
+  },
+  "uk:life/edinburgh/politics": {
+   "key": "uk:life/edinburgh/politics",
+   "cc": "uk",
+   "status": "repeated",
+   "shows": "the street photo again",
+   "sources": [
+    "file:File:Holyrood Parliament Edinburgh (6096619764).jpg"
+   ],
+   "uses": [
+    {
+     "file": "life",
+     "path": [
+      "edinburgh",
+      "politics",
+      "img"
+     ],
+     "old": "images/uk/politics/edinburgh.jpg",
+     "role": "life",
+     "itemEn": "",
+     "sid": "",
+     "kind": "cities",
+     "place": "Edinburgh",
+     "placeDe": "Edinburgh",
+     "pid": "edinburgh",
+     "item": "politics",
+     "years": ""
+    }
+   ],
+   "candidates": [
+    {
+     "title": "File:Holyrood Parliament Edinburgh (6096619764).jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Holyrood_Parliament_Edinburgh_(6096619764).jpg",
+     "author": "dun_deagh",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "width": 1280,
+     "height": 782,
+     "bytes": 1036961,
+     "mime": "image/jpeg",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Holyrood_Parliament_Edinburgh_%286096619764%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "gps": {
+      "lat": 55.952731,
+      "lon": -3.176379
+     },
+     "description": "Holyrood Parliament Edinburgh",
+     "categories": [
+      "Scottish Parliament Building"
+     ],
+     "how": "picked by hand from Commons",
+     "confidence": "high",
+     "doubts": []
+    }
+   ],
+   "refused": {},
+   "sources_done": [
+    "file:File:Holyrood Parliament Edinburgh (6096619764).jpg"
+   ],
+   "deep": false
+  },
+  "uk:life/edinburgh/culture": {
+   "key": "uk:life/edinburgh/culture",
+   "cc": "uk",
+   "status": "repeated",
+   "shows": "the street photo again",
+   "sources": [
+    "file:File:Usher Hall, Edinburgh.jpg"
+   ],
+   "uses": [
+    {
+     "file": "life",
+     "path": [
+      "edinburgh",
+      "culture",
+      "img"
+     ],
+     "old": "images/uk/culture/edinburgh.jpg",
+     "role": "life",
+     "itemEn": "",
+     "sid": "",
+     "kind": "cities",
+     "place": "Edinburgh",
+     "placeDe": "Edinburgh",
+     "pid": "edinburgh",
+     "item": "culture",
+     "years": ""
+    }
+   ],
+   "candidates": [
+    {
+     "title": "File:Usher Hall, Edinburgh.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Usher_Hall,_Edinburgh.jpg",
+     "author": "Kim Traynor",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "width": 4000,
+     "height": 2248,
+     "bytes": 2872993,
+     "mime": "image/jpeg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Usher_Hall%2C_Edinburgh.jpg/1280px-Usher_Hall%2C_Edinburgh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "gps": null,
+     "description": "Usher Hall, Edinburgh",
+     "categories": [
+      "Usher Hall",
+      "Venues of the Eurovision Song Contest"
+     ],
+     "how": "picked by hand from Commons",
+     "confidence": "high",
+     "doubts": []
+    }
+   ],
+   "refused": {},
+   "sources_done": [
+    "file:File:Usher Hall, Edinburgh.jpg"
+   ],
+   "deep": false
+  },
+  "uk:life/edinburgh/education": {
+   "key": "uk:life/edinburgh/education",
+   "cc": "uk",
+   "status": "repeated",
+   "shows": "the street photo again",
+   "sources": [
+    "file:File:Old College, University of Edinburgh (24923171570).jpg"
+   ],
+   "uses": [
+    {
+     "file": "life",
+     "path": [
+      "edinburgh",
+      "education",
+      "img"
+     ],
+     "old": "images/uk/education/edinburgh.jpg",
+     "role": "life",
+     "itemEn": "",
+     "sid": "",
+     "kind": "cities",
+     "place": "Edinburgh",
+     "placeDe": "Edinburgh",
+     "pid": "edinburgh",
+     "item": "education",
+     "years": ""
+    }
+   ],
+   "candidates": [
+    {
+     "title": "File:Old College, University of Edinburgh (24923171570).jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Old_College,_University_of_Edinburgh_(24923171570).jpg",
+     "author": "LWYang from USA",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+     "width": 5472,
+     "height": 3648,
+     "bytes": 2149406,
+     "mime": "image/jpeg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Old_College%2C_University_of_Edinburgh_%2824923171570%29.jpg/1280px-Old_College%2C_University_of_Edinburgh_%2824923171570%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "gps": null,
+     "description": "University of Edinburgh",
+     "categories": [
+      "February 2016 in Edinburgh",
+      "Old College, Edinburgh"
+     ],
+     "how": "picked by hand from Commons",
+     "confidence": "high",
+     "doubts": []
+    }
+   ],
+   "refused": {},
+   "sources_done": [
+    "file:File:Old College, University of Edinburgh (24923171570).jpg"
+   ],
+   "deep": false
+  },
+  "uk:life/edinburgh/housing": {
+   "key": "uk:life/edinburgh/housing",
+   "cc": "uk",
+   "status": "repeated",
+   "shows": "the street photo again",
+   "sources": [
+    "file:File:Warrender Park Road, Edinburgh.JPG"
+   ],
+   "uses": [
+    {
+     "file": "life",
+     "path": [
+      "edinburgh",
+      "housing",
+      "img"
+     ],
+     "old": "images/uk/housing/edinburgh.jpg",
+     "role": "life",
+     "itemEn": "",
+     "sid": "",
+     "kind": "cities",
+     "place": "Edinburgh",
+     "placeDe": "Edinburgh",
+     "pid": "edinburgh",
+     "item": "housing",
+     "years": ""
+    }
+   ],
+   "candidates": [
+    {
+     "title": "File:Warrender Park Road, Edinburgh.JPG",
+     "page": "https://commons.wikimedia.org/wiki/File:Warrender_Park_Road,_Edinburgh.JPG",
+     "author": "Kim Traynor",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "width": 2577,
+     "height": 1968,
+     "bytes": 1028751,
+     "mime": "image/jpeg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Warrender_Park_Road%2C_Edinburgh.JPG/1280px-Warrender_Park_Road%2C_Edinburgh.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "gps": null,
+     "description": "Warrender Park Road, Edinburgh",
+     "categories": [
+      "Roads in Edinburgh"
+     ],
+     "how": "picked by hand from Commons",
+     "confidence": "high",
+     "doubts": []
+    }
+   ],
+   "refused": {},
+   "sources_done": [
+    "file:File:Warrender Park Road, Edinburgh.JPG"
+   ],
+   "deep": false
+  },
+  "uk:life/glasgow/politics": {
+   "key": "uk:life/glasgow/politics",
+   "cc": "uk",
+   "status": "repeated",
+   "shows": "the street photo again",
+   "sources": [
+    "file:File:Glasgow City Chambers Exterior.jpg"
+   ],
+   "uses": [
+    {
+     "file": "life",
+     "path": [
+      "glasgow",
+      "politics",
+      "img"
+     ],
+     "old": "images/uk/politics/glasgow.jpg",
+     "role": "life",
+     "itemEn": "",
+     "sid": "",
+     "kind": "cities",
+     "place": "Glasgow",
+     "placeDe": "Glasgow",
+     "pid": "glasgow",
+     "item": "politics",
+     "years": ""
+    }
+   ],
+   "candidates": [
+    {
+     "title": "File:Glasgow City Chambers Exterior.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Glasgow_City_Chambers_Exterior.jpg",
+     "author": "Michael D Beckwith",
+     "licence": "CC0",
+     "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "width": 8688,
+     "height": 5792,
+     "bytes": 28164258,
+     "mime": "image/jpeg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Glasgow_City_Chambers_Exterior.jpg/1280px-Glasgow_City_Chambers_Exterior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "gps": {
+      "lat": 55.860968,
+      "lon": -4.248436
+     },
+     "description": "Here is a photograph taken from outside Glasgow City Chambers. Located in Glasgow, Scotland, UK.",
+     "categories": [
+      "Glasgow City Chambers"
+     ],
+     "how": "picked by hand from Commons",
+     "confidence": "high",
+     "doubts": []
+    }
+   ],
+   "refused": {},
+   "sources_done": [
+    "file:File:Glasgow City Chambers Exterior.jpg"
+   ],
+   "deep": false
+  },
+  "uk:life/glasgow/culture": {
+   "key": "uk:life/glasgow/culture",
+   "cc": "uk",
+   "status": "repeated",
+   "shows": "the street photo again",
+   "sources": [
+    "file:File:Theatre Royal, Hope Street, Glasgow.jpg"
+   ],
+   "uses": [
+    {
+     "file": "life",
+     "path": [
+      "glasgow",
+      "culture",
+      "img"
+     ],
+     "old": "images/uk/culture/glasgow.jpg",
+     "role": "life",
+     "itemEn": "",
+     "sid": "",
+     "kind": "cities",
+     "place": "Glasgow",
+     "placeDe": "Glasgow",
+     "pid": "glasgow",
+     "item": "culture",
+     "years": ""
+    }
+   ],
+   "candidates": [
+    {
+     "title": "File:Theatre Royal, Hope Street, Glasgow.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Theatre_Royal,_Hope_Street,_Glasgow.jpg",
+     "author": "Stinglehammer",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "width": 4032,
+     "height": 2268,
+     "bytes": 3368733,
+     "mime": "image/jpeg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Theatre_Royal%2C_Hope_Street%2C_Glasgow.jpg/1280px-Theatre_Royal%2C_Hope_Street%2C_Glasgow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "gps": {
+      "lat": 55.8662,
+      "lon": -4.2562
+     },
+     "description": "This is a photo of listed building number",
+     "categories": [
+      "Theatre Royal, Glasgow"
+     ],
+     "how": "picked by hand from Commons",
+     "confidence": "high",
+     "doubts": []
+    }
+   ],
+   "refused": {},
+   "sources_done": [
+    "file:File:Theatre Royal, Hope Street, Glasgow.jpg"
+   ],
+   "deep": false
+  },
+  "uk:life/glasgow/education": {
+   "key": "uk:life/glasgow/education",
+   "cc": "uk",
+   "status": "repeated",
+   "shows": "the street photo again",
+   "sources": [
+    "file:File:University of Glasgow Gilbert Scott Building - Feb 2008.jpg"
+   ],
+   "uses": [
+    {
+     "file": "life",
+     "path": [
+      "glasgow",
+      "education",
+      "img"
+     ],
+     "old": "images/uk/education/glasgow.jpg",
+     "role": "life",
+     "itemEn": "",
+     "sid": "",
+     "kind": "cities",
+     "place": "Glasgow",
+     "placeDe": "Glasgow",
+     "pid": "glasgow",
+     "item": "education",
+     "years": ""
+    }
+   ],
+   "candidates": [
+    {
+     "title": "File:University of Glasgow Gilbert Scott Building - Feb 2008.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:University_of_Glasgow_Gilbert_Scott_Building_-_Feb_2008.jpg",
+     "author": "Diliff",
+     "licence": "CC BY 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+     "width": 4056,
+     "height": 3099,
+     "bytes": 4396889,
+     "mime": "image/jpeg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/University_of_Glasgow_Gilbert_Scott_Building_-_Feb_2008.jpg/1280px-University_of_Glasgow_Gilbert_Scott_Building_-_Feb_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "gps": null,
+     "description": "The Gilbert Scott Building at the University of Glasgow. Taken by myself with a Canon 5D and 100mm f/2.8 lens. It is a four segment HDR tone mapped and stitched image.",
+     "categories": [
+      "Main building of the University of Glasgow"
+     ],
+     "how": "picked by hand from Commons",
+     "confidence": "high",
+     "doubts": []
+    }
+   ],
+   "refused": {},
+   "sources_done": [
+    "file:File:University of Glasgow Gilbert Scott Building - Feb 2008.jpg"
+   ],
+   "deep": false
+  },
+  "uk:life/glasgow/housing": {
+   "key": "uk:life/glasgow/housing",
+   "cc": "uk",
+   "status": "repeated",
+   "shows": "the street photo again",
+   "sources": [
+    "file:File:Glasgow Tenements (25639105040).jpg"
+   ],
+   "uses": [
+    {
+     "file": "life",
+     "path": [
+      "glasgow",
+      "housing",
+      "img"
+     ],
+     "old": "images/uk/housing/glasgow.jpg",
+     "role": "life",
+     "itemEn": "",
+     "sid": "",
+     "kind": "cities",
+     "place": "Glasgow",
+     "placeDe": "Glasgow",
+     "pid": "glasgow",
+     "item": "housing",
+     "years": ""
+    }
+   ],
+   "candidates": [
+    {
+     "title": "File:Glasgow Tenements (25639105040).jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Glasgow_Tenements_(25639105040).jpg",
+     "author": "John Mason from Edinburgh, UK",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+     "width": 4608,
+     "height": 3456,
+     "bytes": 6114137,
+     "mime": "image/jpeg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Glasgow_Tenements_%2825639105040%29.jpg/1280px-Glasgow_Tenements_%2825639105040%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "gps": {
+      "lat": 55.87519,
+      "lon": -4.295868
+     },
+     "description": "Glasgow Tenements",
+     "categories": [
+      "Glasgow"
+     ],
+     "how": "picked by hand from Commons",
+     "confidence": "high",
+     "doubts": []
+    }
+   ],
+   "refused": {},
+   "sources_done": [
+    "file:File:Glasgow Tenements (25639105040).jpg"
+   ],
+   "deep": false
+  },
+  "uk:life/glasgow/people": {
+   "key": "uk:life/glasgow/people",
+   "cc": "uk",
+   "status": "repeated",
+   "shows": "the street photo again",
+   "sources": [
+    "file:File:A Sunday stroll in Glasgow (50006991056).jpg"
+   ],
+   "uses": [
+    {
+     "file": "life",
+     "path": [
+      "glasgow",
+      "people",
+      "img"
+     ],
+     "old": "images/uk/people/glasgow.jpg",
+     "role": "life",
+     "itemEn": "",
+     "sid": "",
+     "kind": "cities",
+     "place": "Glasgow",
+     "placeDe": "Glasgow",
+     "pid": "glasgow",
+     "item": "people",
+     "years": ""
+    }
+   ],
+   "candidates": [
+    {
+     "title": "File:A Sunday stroll in Glasgow (50006991056).jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:A_Sunday_stroll_in_Glasgow_(50006991056).jpg",
+     "author": "Daniel from Glasgow, United Kingdom",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+     "width": 4032,
+     "height": 3024,
+     "bytes": 4718150,
+     "mime": "image/jpeg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/A_Sunday_stroll_in_Glasgow_%2850006991056%29.jpg/1280px-A_Sunday_stroll_in_Glasgow_%2850006991056%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "gps": {
+      "lat": 55.862522,
+      "lon": -4.253275
+     },
+     "description": "A Sunday stroll in Glasgow",
+     "categories": [
+      "Buchanan Street, Glasgow"
+     ],
+     "how": "picked by hand from Commons",
+     "confidence": "high",
+     "doubts": []
+    }
+   ],
+   "refused": {},
+   "sources_done": [
+    "file:File:A Sunday stroll in Glasgow (50006991056).jpg"
+   ],
+   "deep": false
+  },
+  "uk:life/cardiff/politics": {
+   "key": "uk:life/cardiff/politics",
+   "cc": "uk",
+   "status": "repeated",
+   "shows": "the street photo again",
+   "sources": [
+    "file:File:Senedd, Welsh parliament, Cardiff Bay.jpg"
+   ],
+   "uses": [
+    {
+     "file": "life",
+     "path": [
+      "cardiff",
+      "politics",
+      "img"
+     ],
+     "old": "images/uk/politics/cardiff.jpg",
+     "role": "life",
+     "itemEn": "",
+     "sid": "",
+     "kind": "cities",
+     "place": "Cardiff",
+     "placeDe": "Cardiff",
+     "pid": "cardiff",
+     "item": "politics",
+     "years": ""
+    }
+   ],
+   "candidates": [
+    {
+     "title": "File:Senedd, Welsh parliament, Cardiff Bay.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Senedd,_Welsh_parliament,_Cardiff_Bay.jpg",
+     "author": "User: (WT-shared) Cardiff at wts wikivoyage",
+     "licence": "Public domain",
+     "licenceUrl": "",
+     "width": 4886,
+     "height": 3054,
+     "bytes": 2373635,
+     "mime": "image/jpeg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Senedd%2C_Welsh_parliament%2C_Cardiff_Bay.jpg/1280px-Senedd%2C_Welsh_parliament%2C_Cardiff_Bay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "gps": null,
+     "description": "Senedd, Welsh parliament, Cardiff Bay.",
+     "categories": [
+      "Senedd (building)"
+     ],
+     "how": "picked by hand from Commons",
+     "confidence": "high",
+     "doubts": []
+    }
+   ],
+   "refused": {},
+   "sources_done": [
+    "file:File:Senedd, Welsh parliament, Cardiff Bay.jpg"
+   ],
+   "deep": false
+  },
+  "uk:life/cardiff/culture": {
+   "key": "uk:life/cardiff/culture",
+   "cc": "uk",
+   "status": "repeated",
+   "shows": "the street photo again",
+   "sources": [
+    "file:File:New Theatre Cardiff.jpg"
+   ],
+   "uses": [
+    {
+     "file": "life",
+     "path": [
+      "cardiff",
+      "culture",
+      "img"
+     ],
+     "old": "images/uk/culture/cardiff.jpg",
+     "role": "life",
+     "itemEn": "",
+     "sid": "",
+     "kind": "cities",
+     "place": "Cardiff",
+     "placeDe": "Cardiff",
+     "pid": "cardiff",
+     "item": "culture",
+     "years": ""
+    }
+   ],
+   "candidates": [
+    {
+     "title": "File:New Theatre Cardiff.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:New_Theatre_Cardiff.jpg",
+     "author": "Seth Whales",
+     "licence": "Public domain",
+     "licenceUrl": "",
+     "width": 2575,
+     "height": 1999,
+     "bytes": 2963908,
+     "mime": "image/jpeg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/New_Theatre_Cardiff.jpg/1280px-New_Theatre_Cardiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "gps": {
+      "lat": 51.483367,
+      "lon": -3.174833
+     },
+     "description": "The New Theatre, Cardiff, Wales",
+     "categories": [
+      "New Theatre, Cardiff",
+      "November 2007 in Cardiff"
+     ],
+     "how": "picked by hand from Commons",
+     "confidence": "high",
+     "doubts": []
+    }
+   ],
+   "refused": {},
+   "sources_done": [
+    "file:File:New Theatre Cardiff.jpg"
+   ],
+   "deep": false
+  },
+  "uk:life/cardiff/education": {
+   "key": "uk:life/cardiff/education",
+   "cc": "uk",
+   "status": "repeated",
+   "shows": "the street photo again",
+   "sources": [
+    "file:File:Cardiff University - geograph.org.uk - 2101364.jpg"
+   ],
+   "uses": [
+    {
+     "file": "life",
+     "path": [
+      "cardiff",
+      "education",
+      "img"
+     ],
+     "old": "images/uk/education/cardiff.jpg",
+     "role": "life",
+     "itemEn": "",
+     "sid": "",
+     "kind": "cities",
+     "place": "Cardiff",
+     "placeDe": "Cardiff",
+     "pid": "cardiff",
+     "item": "education",
+     "years": ""
+    }
+   ],
+   "candidates": [
+    {
+     "title": "File:Cardiff University - geograph.org.uk - 2101364.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Cardiff_University_-_geograph.org.uk_-_2101364.jpg",
+     "author": "M J Richardson",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "width": 2048,
+     "height": 1536,
+     "bytes": 1799226,
+     "mime": "image/jpeg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Cardiff_University_-_geograph.org.uk_-_2101364.jpg/1280px-Cardiff_University_-_geograph.org.uk_-_2101364.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "gps": {
+      "lat": 51.486915,
+      "lon": -3.17892
+     },
+     "description": "Cardiff University",
+     "categories": [
+      "Main Building, Cardiff University"
+     ],
+     "how": "picked by hand from Commons",
+     "confidence": "high",
+     "doubts": []
+    }
+   ],
+   "refused": {},
+   "sources_done": [
+    "file:File:Cardiff University - geograph.org.uk - 2101364.jpg"
+   ],
+   "deep": false
+  },
+  "uk:life/cardiff/housing": {
+   "key": "uk:life/cardiff/housing",
+   "cc": "uk",
+   "status": "repeated",
+   "shows": "the street photo again",
+   "sources": [
+    "file:File:Cottages in Westbury Terrace, Llandaff - geograph.org.uk - 5080186.jpg"
+   ],
+   "uses": [
+    {
+     "file": "life",
+     "path": [
+      "cardiff",
+      "housing",
+      "img"
+     ],
+     "old": "images/uk/housing/cardiff.jpg",
+     "role": "life",
+     "itemEn": "",
+     "sid": "",
+     "kind": "cities",
+     "place": "Cardiff",
+     "placeDe": "Cardiff",
+     "pid": "cardiff",
+     "item": "housing",
+     "years": ""
+    }
+   ],
+   "candidates": [
+    {
+     "title": "File:Cottages in Westbury Terrace, Llandaff - geograph.org.uk - 5080186.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Cottages_in_Westbury_Terrace,_Llandaff_-_geograph.org.uk_-_5080186.jpg",
+     "author": "john bristow",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "width": 1995,
+     "height": 1343,
+     "bytes": 1616088,
+     "mime": "image/jpeg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Cottages_in_Westbury_Terrace%2C_Llandaff_-_geograph.org.uk_-_5080186.jpg/1280px-Cottages_in_Westbury_Terrace%2C_Llandaff_-_geograph.org.uk_-_5080186.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "gps": {
+      "lat": 51.48112,
+      "lon": -3.218229
+     },
+     "description": "Cottages in Westbury Terrace, Llandaff",
+     "categories": [
+      "Canton, Cardiff"
+     ],
+     "how": "picked by hand from Commons",
+     "confidence": "high",
+     "doubts": []
+    }
+   ],
+   "refused": {},
+   "sources_done": [
+    "file:File:Cottages in Westbury Terrace, Llandaff - geograph.org.uk - 5080186.jpg"
+   ],
+   "deep": false
+  },
+  "uk:life/cardiff/people": {
+   "key": "uk:life/cardiff/people",
+   "cc": "uk",
+   "status": "repeated",
+   "shows": "the street photo again",
+   "sources": [
+    "file:File:The Hayes South in Cardiff.JPG"
+   ],
+   "uses": [
+    {
+     "file": "life",
+     "path": [
+      "cardiff",
+      "people",
+      "img"
+     ],
+     "old": "images/uk/people/cardiff.jpg",
+     "role": "life",
+     "itemEn": "",
+     "sid": "",
+     "kind": "cities",
+     "place": "Cardiff",
+     "placeDe": "Cardiff",
+     "pid": "cardiff",
+     "item": "people",
+     "years": ""
+    }
+   ],
+   "candidates": [
+    {
+     "title": "File:The Hayes South in Cardiff.JPG",
+     "page": "https://commons.wikimedia.org/wiki/File:The_Hayes_South_in_Cardiff.JPG",
+     "author": "Welshleprechaun ( talk )",
+     "licence": "Public domain",
+     "licenceUrl": "",
+     "width": 3264,
+     "height": 2448,
+     "bytes": 2026264,
+     "mime": "image/jpeg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/The_Hayes_South_in_Cardiff.JPG/1280px-The_Hayes_South_in_Cardiff.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "gps": null,
+     "description": "The southern ares of The Hayes in Cardiff .",
+     "categories": [
+      "Alliance (sculpture)",
+      "Cardiff Central Library",
+      "John Lewis & Partners, Cardiff"
+     ],
+     "how": "picked by hand from Commons",
+     "confidence": "high",
+     "doubts": []
+    }
+   ],
+   "refused": {},
+   "sources_done": [
+    "file:File:The Hayes South in Cardiff.JPG"
+   ],
+   "deep": false
+  },
+  "uk:life/belfast/politics": {
+   "key": "uk:life/belfast/politics",
+   "cc": "uk",
+   "status": "repeated",
+   "shows": "the street photo again",
+   "sources": [
+    "file:File:StormontGeneral.jpg"
+   ],
+   "uses": [
+    {
+     "file": "life",
+     "path": [
+      "belfast",
+      "politics",
+      "img"
+     ],
+     "old": "images/uk/politics/belfast.jpg",
+     "role": "life",
+     "itemEn": "",
+     "sid": "",
+     "kind": "cities",
+     "place": "Belfast",
+     "placeDe": "Belfast",
+     "pid": "belfast",
+     "item": "politics",
+     "years": ""
+    }
+   ],
+   "candidates": [
+    {
+     "title": "File:StormontGeneral.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:StormontGeneral.jpg",
+     "author": "https://www.flickr.com/photos/robertpaulyoung/",
+     "licence": "CC BY 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+     "width": 2304,
+     "height": 1728,
+     "bytes": 1218360,
+     "mime": "image/jpeg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/StormontGeneral.jpg/1280px-StormontGeneral.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "gps": null,
+     "description": "General view of Parliament Buildings",
+     "categories": [
+      "Parliament Buildings (Northern Ireland)"
+     ],
+     "how": "picked by hand from Commons",
+     "confidence": "high",
+     "doubts": []
+    }
+   ],
+   "refused": {},
+   "sources_done": [
+    "file:File:StormontGeneral.jpg"
+   ],
+   "deep": false
+  },
+  "uk:life/belfast/culture": {
+   "key": "uk:life/belfast/culture",
+   "cc": "uk",
+   "status": "repeated",
+   "shows": "the street photo again",
+   "sources": [
+    "file:File:The Grand Opera House Belfast.jpg"
+   ],
+   "uses": [
+    {
+     "file": "life",
+     "path": [
+      "belfast",
+      "culture",
+      "img"
+     ],
+     "old": "images/uk/culture/belfast.jpg",
+     "role": "life",
+     "itemEn": "",
+     "sid": "",
+     "kind": "cities",
+     "place": "Belfast",
+     "placeDe": "Belfast",
+     "pid": "belfast",
+     "item": "culture",
+     "years": ""
+    }
+   ],
+   "candidates": [
+    {
+     "title": "File:The Grand Opera House Belfast.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:The_Grand_Opera_House_Belfast.jpg",
+     "author": "GFoxGOH",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "width": 1920,
+     "height": 1282,
+     "bytes": 2300186,
+     "mime": "image/jpeg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/The_Grand_Opera_House_Belfast.jpg/1280px-The_Grand_Opera_House_Belfast.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "gps": null,
+     "description": "Grand Opera House in Belfast",
+     "categories": [
+      "Grand Opera House (Belfast)",
+      "May 2021 in Belfast"
+     ],
+     "how": "picked by hand from Commons",
+     "confidence": "high",
+     "doubts": []
+    }
+   ],
+   "refused": {},
+   "sources_done": [
+    "file:File:The Grand Opera House Belfast.jpg"
+   ],
+   "deep": false
+  },
+  "uk:life/belfast/education": {
+   "key": "uk:life/belfast/education",
+   "cc": "uk",
+   "status": "repeated",
+   "shows": "the street photo again",
+   "sources": [
+    "file:File:Main lanyon building Queen's University Belfast.jpg"
+   ],
+   "uses": [
+    {
+     "file": "life",
+     "path": [
+      "belfast",
+      "education",
+      "img"
+     ],
+     "old": "images/uk/education/belfast.jpg",
+     "role": "life",
+     "itemEn": "",
+     "sid": "",
+     "kind": "cities",
+     "place": "Belfast",
+     "placeDe": "Belfast",
+     "pid": "belfast",
+     "item": "education",
+     "years": ""
+    }
+   ],
+   "candidates": [
+    {
+     "title": "File:Main lanyon building Queen's University Belfast.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Main_lanyon_building_Queen%27s_University_Belfast.jpg",
+     "author": "Steven Lek",
+     "licence": "CC BY-SA 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "width": 7433,
+     "height": 3386,
+     "bytes": 9068069,
+     "mime": "image/jpeg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Main_lanyon_building_Queen%27s_University_Belfast.jpg/1280px-Main_lanyon_building_Queen%27s_University_Belfast.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "gps": null,
+     "description": "Een gebouw van de Queen's University Belfast.",
+     "categories": [
+      "Lanyon Building, QUB"
+     ],
+     "how": "picked by hand from Commons",
+     "confidence": "high",
+     "doubts": []
+    }
+   ],
+   "refused": {},
+   "sources_done": [
+    "file:File:Main lanyon building Queen's University Belfast.jpg"
+   ],
+   "deep": false
+  },
+  "uk:life/belfast/housing": {
+   "key": "uk:life/belfast/housing",
+   "cc": "uk",
+   "status": "repeated",
+   "shows": "the street photo again",
+   "sources": [
+    "file:File:Annadale Terrace, Belfast - geograph.org.uk - 1756758.jpg"
+   ],
+   "uses": [
+    {
+     "file": "life",
+     "path": [
+      "belfast",
+      "housing",
+      "img"
+     ],
+     "old": "images/uk/housing/belfast.jpg",
+     "role": "life",
+     "itemEn": "",
+     "sid": "",
+     "kind": "cities",
+     "place": "Belfast",
+     "placeDe": "Belfast",
+     "pid": "belfast",
+     "item": "housing",
+     "years": ""
+    }
+   ],
+   "candidates": [
+    {
+     "title": "File:Annadale Terrace, Belfast - geograph.org.uk - 1756758.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Annadale_Terrace,_Belfast_-_geograph.org.uk_-_1756758.jpg",
+     "author": "Dean Molyneaux",
+     "licence": "CC BY-SA 2.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "width": 3648,
+     "height": 2736,
+     "bytes": 2375213,
+     "mime": "image/jpeg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Annadale_Terrace%2C_Belfast_-_geograph.org.uk_-_1756758.jpg/1280px-Annadale_Terrace%2C_Belfast_-_geograph.org.uk_-_1756758.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "gps": {
+      "lat": 54.57472,
+      "lon": -5.9296
+     },
+     "description": "Annadale Terrace, Belfast A row of red-brick terraced house - constructed in the 1950s along Annadale Embankment.",
+     "categories": [
+      "March 2010 in Northern Ireland",
+      "Streets in Belfast",
+      "Terraced houses in Belfast"
+     ],
+     "how": "picked by hand from Commons",
+     "confidence": "high",
+     "doubts": []
+    }
+   ],
+   "refused": {},
+   "sources_done": [
+    "file:File:Annadale Terrace, Belfast - geograph.org.uk - 1756758.jpg"
+   ],
+   "deep": false
+  },
+  "uk:life/birmingham/people": {
+   "key": "uk:life/birmingham/people",
+   "cc": "uk",
+   "status": "repeated",
+   "shows": "the street photo again",
+   "sources": [
+    "file:File:04 Night view of BirminghamUK - New Street.jpg"
+   ],
+   "uses": [
+    {
+     "file": "life",
+     "path": [
+      "birmingham",
+      "people",
+      "img"
+     ],
+     "old": "images/uk/people/birmingham.jpg",
+     "role": "life",
+     "itemEn": "",
+     "sid": "",
+     "kind": "cities",
+     "place": "Birmingham",
+     "placeDe": "Birmingham",
+     "pid": "birmingham",
+     "item": "people",
+     "years": ""
+    }
+   ],
+   "candidates": [
+    {
+     "title": "File:04 Night view of BirminghamUK - New Street.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:04_Night_view_of_BirminghamUK_-_New_Street.jpg",
+     "author": "Marek Ślusarczyk ( Tupungato ) Photo gallery",
+     "licence": "CC BY 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+     "width": 1260,
+     "height": 840,
+     "bytes": 982399,
+     "mime": "image/jpeg",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/29/04_Night_view_of_BirminghamUK_-_New_Street.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "gps": null,
+     "description": "Evening view of New Street shopping area in Birmingham , UK. Pedestrianized street.",
+     "categories": [
+      "March 2010 in Birmingham",
+      "New Street, Birmingham",
+      "Night in Birmingham",
+      "Pedestrianised streets in England"
+     ],
+     "how": "picked by hand from Commons",
+     "confidence": "high",
+     "doubts": [],
+     "thumbBytes": 982399
+    }
+   ],
+   "refused": {},
+   "sources_done": [
+    "file:File:04 Night view of BirminghamUK - New Street.jpg"
+   ],
+   "deep": false
+  },
+  "uk:life/manchester/people": {
+   "key": "uk:life/manchester/people",
+   "cc": "uk",
+   "status": "repeated",
+   "shows": "the street photo again",
+   "sources": [
+    "file:File:Market Street (1).jpg"
+   ],
+   "uses": [
+    {
+     "file": "life",
+     "path": [
+      "manchester",
+      "people",
+      "img"
+     ],
+     "old": "images/uk/people/manchester.jpg",
+     "role": "life",
+     "itemEn": "",
+     "sid": "",
+     "kind": "cities",
+     "place": "Manchester",
+     "placeDe": "Manchester",
+     "pid": "manchester",
+     "item": "people",
+     "years": ""
+    }
+   ],
+   "candidates": [
+    {
+     "title": "File:Market Street (1).jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Market_Street_(1).jpg",
+     "author": "Vanbasten 23",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "width": 4000,
+     "height": 3000,
+     "bytes": 4025302,
+     "mime": "image/jpeg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Market_Street_%281%29.jpg/1280px-Market_Street_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "gps": {
+      "lat": 53.482117,
+      "lon": -2.240044
+     },
+     "description": "Market Street",
+     "categories": [
+      "Market Street, Manchester"
+     ],
+     "how": "picked by hand from Commons",
+     "confidence": "high",
+     "doubts": [],
+     "thumbBytes": 411848
+    }
+   ],
+   "refused": {},
+   "sources_done": [
+    "file:File:Market Street (1).jpg"
+   ],
+   "deep": false
+  },
+  "uk:life/brighton/people": {
+   "key": "uk:life/brighton/people",
+   "cc": "uk",
+   "status": "repeated",
+   "shows": "the street photo again",
+   "sources": [
+    "file:File:Kensington Gardens, Brighton.jpg"
+   ],
+   "uses": [
+    {
+     "file": "life",
+     "path": [
+      "brighton",
+      "people",
+      "img"
+     ],
+     "old": "images/uk/people/brighton.jpg",
+     "role": "life",
+     "itemEn": "",
+     "sid": "",
+     "kind": "cities",
+     "place": "Brighton",
+     "placeDe": "Brighton",
+     "pid": "brighton",
+     "item": "people",
+     "years": ""
+    }
+   ],
+   "candidates": [
+    {
+     "title": "File:Kensington Gardens, Brighton.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Kensington_Gardens,_Brighton.jpg",
+     "author": "Antiquary",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+     "width": 4608,
+     "height": 3456,
+     "bytes": 4915022,
+     "mime": "image/jpeg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Kensington_Gardens%2C_Brighton.jpg/1280px-Kensington_Gardens%2C_Brighton.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "gps": null,
+     "description": "Kensington Gardens, in the North Laine district of Brighton, East Sussex.",
+     "categories": [
+      "Kensington Gardens, Brighton",
+      "Shops in Brighton, East Sussex"
+     ],
+     "how": "picked by hand from Commons",
+     "confidence": "high",
+     "doubts": [],
+     "thumbBytes": 392410
+    }
+   ],
+   "refused": {},
+   "sources_done": [
+    "file:File:Kensington Gardens, Brighton.jpg"
+   ],
+   "deep": false
   }
  },
  "review": {
@@ -44617,6 +49005,225 @@
   },
   "ru:portrait/Tembot Keraschew": {
    "none": "no usable photo found by article, category or name"
+  },
+  "uk:sights/pontcysyllte-aqueduct": {
+   "ok": "File:Pontcysyllte aqueduct arp.jpg"
+  },
+  "uk:sights/nottingham-castle": {
+   "ok": "File:Nottingham Castle and Gardens 03.jpg"
+  },
+  "uk:food/cheddar-cheese": {
+   "ok": "File:Somerset-Cheddar.jpg"
+  },
+  "uk:food/pan-haggerty": {
+   "ok": "File:-2021-11-25 A dish of Pan haggerty, Trimingham, Norfolk (2).JPG"
+  },
+  "uk:food/cromer-crab": {
+   "ok": "File:Cancer pagurus.jpg"
+  },
+  "uk:food/gypsy-tart": {
+   "ok": "File:Kentish Gypsy tart.jpg"
+  },
+  "uk:food/colchester-oysters": {
+   "ok": "File:FMIB 48318 Colchester Pyefleet Oysters--Three Views.jpeg"
+  },
+  "uk:famous/van-morrison": {
+   "ok": "File:Van Morrison at Notodden Blues Festival.JPG"
+  },
+  "uk:life/london/politics": {
+   "ok": "File:Palace of Westminster as seen from Westminster Bridge.jpg"
+  },
+  "uk:life/london/culture": {
+   "ok": "File:The National Theatre, South Bank, London - geograph.org.uk - 1861458.jpg"
+  },
+  "uk:life/london/education": {
+   "ok": "File:Wilkins Building 1, UCL, London - Diliff.jpg"
+  },
+  "uk:life/london/housing": {
+   "ok": "File:Early victorian Terrace with 38 bus,N1 - Flickr - sludgegulper.jpg"
+  },
+  "uk:life/birmingham/politics": {
+   "ok": "File:Council House, Victoria Square, Birmingham - July 2022.jpg"
+  },
+  "uk:life/birmingham/culture": {
+   "ok": "File:Birmingham Hippodrome.jpg"
+  },
+  "uk:life/birmingham/education": {
+   "ok": "File:Aston Webb buildings in snow, The University of Birmingham, Dec 2009.jpg"
+  },
+  "uk:life/birmingham/housing": {
+   "ok": "File:Terraced housing on Coldbath Lane - geograph.org.uk - 5798357.jpg"
+  },
+  "uk:life/manchester/politics": {
+   "ok": "File:Manchester's epicentre - geograph.org.uk - 5363709.jpg"
+  },
+  "uk:life/manchester/culture": {
+   "ok": "File:Palace Theatre, Manchester, September 2017.jpg"
+  },
+  "uk:life/manchester/education": {
+   "ok": "File:Old Quadrangle, Manchester 1.jpg"
+  },
+  "uk:life/manchester/housing": {
+   "ok": "File:Platt Lane in Rusholme.jpg"
+  },
+  "uk:life/liverpool/politics": {
+   "ok": "File:Liverpool Townhall (7684898060).jpg"
+  },
+  "uk:life/liverpool/culture": {
+   "ok": "File:Empire Theatre, Liverpool 2018.jpg"
+  },
+  "uk:life/liverpool/education": {
+   "ok": "File:Victoria Gallery and Museum University of Liverpool.jpg"
+  },
+  "uk:life/liverpool/housing": {
+   "ok": "File:Bromley Avenue, Greenbank Road, Liverpool - geograph.org.uk - 6191421.jpg"
+  },
+  "uk:life/liverpool/people": {
+   "ok": "File:Church Street - geograph.org.uk - 5858710.jpg"
+  },
+  "uk:life/leeds/politics": {
+   "ok": "File:Civic Hall, Leeds - geograph.org.uk - 4474866.jpg"
+  },
+  "uk:life/leeds/culture": {
+   "ok": "File:Leeds - Grand Theater.jpg"
+  },
+  "uk:life/leeds/education": {
+   "ok": "File:Parkinson Leeds Uni 3 27 August 2017.jpg"
+  },
+  "uk:life/leeds/housing": {
+   "ok": "File:Florence Street, Leeds - geograph.org.uk - 7011094.jpg"
+  },
+  "uk:life/leeds/people": {
+   "ok": "File:Leeds - Briggate - 1.jpg"
+  },
+  "uk:life/newcastle/politics": {
+   "ok": "File:Newcastle Civic Centre.JPG"
+  },
+  "uk:life/newcastle/culture": {
+   "ok": "File:Theatre Royal, Newcastle.jpg"
+  },
+  "uk:life/newcastle/education": {
+   "ok": "File:Newcastle University campus.jpg"
+  },
+  "uk:life/newcastle/housing": {
+   "ok": "File:Tyneside flats in Jesmond - geograph.org.uk - 6392411.jpg"
+  },
+  "uk:life/newcastle/people": {
+   "ok": "File:Northumberland Street, Newcastle.jpg"
+  },
+  "uk:life/nottingham/politics": {
+   "ok": "File:Nottingham City Council - geograph.org.uk - 3266780.jpg"
+  },
+  "uk:life/nottingham/culture": {
+   "ok": "File:Theatre Royal, Nottingham - geograph.org.uk - 7313941.jpg"
+  },
+  "uk:life/nottingham/education": {
+   "ok": "File:0130 - England, Nottingham, Trent Building HDR -HQ-.jpg"
+  },
+  "uk:life/nottingham/people": {
+   "ok": "File:Across Old Market Square - geograph.org.uk - 6972860.jpg"
+  },
+  "uk:life/cambridge/politics": {
+   "ok": "File:Cambridge Guildhall.jpg"
+  },
+  "uk:life/cambridge/culture": {
+   "ok": "File:Cambridge Arts Theatre, St Edward's Passage 2.JPG"
+  },
+  "uk:life/cambridge/education": {
+   "ok": "File:Cambridge University Senate House.jpg"
+  },
+  "uk:life/cambridge/housing": {
+   "ok": "File:Terraced houses on Northampton Street, Cambridge - geograph.org.uk - 6828559.jpg"
+  },
+  "uk:life/cambridge/people": {
+   "ok": "File:CambridgeMarketSquare.jpg"
+  },
+  "uk:life/brighton/politics": {
+   "ok": "File:Hove Town Hall, Norton Road-Tisbury Road-Church Road, Hove (December 2016) (2).JPG"
+  },
+  "uk:life/brighton/culture": {
+   "ok": "File:Theatre Royal, New Road, Brighton (NHLE Code 1380103) (May 2020) (3).JPG"
+  },
+  "uk:life/brighton/education": {
+   "ok": "File:Falmer House, University of Sussex, Falmer (NHLE Code 1381044) (April 2013) (1).JPG"
+  },
+  "uk:life/brighton/housing": {
+   "ok": "File:11–14 Richmond Terrace, Brighton (NHLE Code 1380823) (January 2012).jpg"
+  },
+  "uk:life/bristol/politics": {
+   "ok": "File:Brandon, Bristol, UK - panoramio.jpg"
+  },
+  "uk:life/bristol/culture": {
+   "ok": "File:Bristol Old Vic old and new exterior.jpg"
+  },
+  "uk:life/bristol/education": {
+   "ok": "File:University of bristol tower after cleaning arp.jpg"
+  },
+  "uk:life/bristol/housing": {
+   "ok": "File:Totterdown houses, from Albert Road railway bridge.jpg"
+  },
+  "uk:life/edinburgh/politics": {
+   "ok": "File:Holyrood Parliament Edinburgh (6096619764).jpg"
+  },
+  "uk:life/edinburgh/culture": {
+   "ok": "File:Usher Hall, Edinburgh.jpg"
+  },
+  "uk:life/edinburgh/education": {
+   "ok": "File:Old College, University of Edinburgh (24923171570).jpg"
+  },
+  "uk:life/edinburgh/housing": {
+   "ok": "File:Warrender Park Road, Edinburgh.JPG"
+  },
+  "uk:life/glasgow/politics": {
+   "ok": "File:Glasgow City Chambers Exterior.jpg"
+  },
+  "uk:life/glasgow/culture": {
+   "ok": "File:Theatre Royal, Hope Street, Glasgow.jpg"
+  },
+  "uk:life/glasgow/education": {
+   "ok": "File:University of Glasgow Gilbert Scott Building - Feb 2008.jpg"
+  },
+  "uk:life/glasgow/housing": {
+   "ok": "File:Glasgow Tenements (25639105040).jpg"
+  },
+  "uk:life/glasgow/people": {
+   "ok": "File:A Sunday stroll in Glasgow (50006991056).jpg"
+  },
+  "uk:life/cardiff/politics": {
+   "ok": "File:Senedd, Welsh parliament, Cardiff Bay.jpg"
+  },
+  "uk:life/cardiff/culture": {
+   "ok": "File:New Theatre Cardiff.jpg"
+  },
+  "uk:life/cardiff/education": {
+   "ok": "File:Cardiff University - geograph.org.uk - 2101364.jpg"
+  },
+  "uk:life/cardiff/housing": {
+   "ok": "File:Cottages in Westbury Terrace, Llandaff - geograph.org.uk - 5080186.jpg"
+  },
+  "uk:life/cardiff/people": {
+   "ok": "File:The Hayes South in Cardiff.JPG"
+  },
+  "uk:life/belfast/politics": {
+   "ok": "File:StormontGeneral.jpg"
+  },
+  "uk:life/belfast/culture": {
+   "ok": "File:The Grand Opera House Belfast.jpg"
+  },
+  "uk:life/belfast/education": {
+   "ok": "File:Main lanyon building Queen's University Belfast.jpg"
+  },
+  "uk:life/belfast/housing": {
+   "ok": "File:Annadale Terrace, Belfast - geograph.org.uk - 1756758.jpg"
+  },
+  "uk:life/manchester/people": {
+   "ok": "File:Market Street (1).jpg"
+  },
+  "uk:life/brighton/people": {
+   "ok": "File:Kensington Gardens, Brighton.jpg"
+  },
+  "uk:life/birmingham/people": {
+   "ok": "File:04 Night view of BirminghamUK - New Street.jpg"
   }
  }
 }
