@@ -6,7 +6,7 @@
 // The work folder in the temp folder is removed at the end; screenshots stay after a failure or with --keep-shots.
 import { spawn } from 'node:child_process';
 import { createRequire } from 'node:module';
-import { cpSync, copyFileSync, existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, renameSync, rmdirSync, statSync, symlinkSync, writeFileSync } from 'node:fs';
+import { cpSync, copyFileSync, existsSync, lstatSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, renameSync, rmdirSync, statSync, symlinkSync, unlinkSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
@@ -101,8 +101,10 @@ process.on('exit', freeSlot);
 // WORK holds junctions into the repo, so it is never deleted recursively: the links go first, by name,
 // then the known sub-folders, then WORK itself with a plain rmdir, which fails on anything unexpected.
 function removeWork(work, links, keepShots) {
-  for (const l of links) { try { rmdirSync(l); } catch { /* left in place rather than followed */ } }
-  if (!links.every((l) => !existsSync(l))) { console.log(`a link into the project could not be removed, so nothing was deleted in: ${work}`); return; }
+  // only what lstat calls a link (junction or symlink) is unlinked; only ENOENT counts as gone, as a dead link is still one
+  for (const l of links) { try { if (lstatSync(l).isSymbolicLink()) unlinkSync(l); } catch { /* left in place rather than followed */ } }
+  const gone = (l) => { try { lstatSync(l); return false; } catch (e) { return e.code === 'ENOENT'; } };
+  if (!links.every(gone)) { console.log(`a link into the project could not be removed, so nothing was deleted in: ${work}`); return; }
   const until = Date.now() + 3000; // Chrome's child processes may hold the profile a moment longer
   for (const name of ['site', 'modes', 'profile', ...(keepShots ? [] : ['shots'])]) {
     const dir = join(work, name);
