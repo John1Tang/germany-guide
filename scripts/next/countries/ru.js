@@ -24,7 +24,7 @@ module.exports = {
   region: { de: 'Föderationssubjekt', en: 'federal subject' },
   regions: { de: 'Föderationssubjekte', en: 'federal subjects' },
   files: { data: 'js/ru-data.js', life: 'js/ru-city-life.js', famous: 'js/ru-famous-people.js' },
-  globals: { data: 'RU_DATA', life: 'RU_CITY_LIFE', famous: 'RU_FAMOUS_PEOPLE' },   // no GG_ prefix
+  globals: { data: 'GG_RU_DATA', life: 'GG_RU_CITY_LIFE', famous: 'GG_RU_FAMOUS_PEOPLE' },
   svg: 'russia-map',
   startCity: 'moscow',
   tolerance: 0.6,
