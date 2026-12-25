@@ -466,6 +466,20 @@ async function world(tab) {
     await tab.ev(click(`[data-answer="${target}"]`));
     ok(`${at}: the game accepts the right answer`, await tab.ev(`GG_WORLD.state().game.score===1&&!!document.querySelector('.w-feedback.is-right')`), target);
     await tab.shot(`world-${w}-game`);
+    // then the rest of the game: every country is asked once, and the end counts them all
+    const asked = [];
+    const dots = await tab.ev(`document.querySelectorAll('.w-dots i').length`);
+    let counter = '';
+    for (let target = await tab.ev('GG_WORLD.state().game.target'); ;) {
+      asked.push(target);
+      counter = await tab.ev(`document.querySelector('.w-count').textContent`);
+      if (asked.length > 1) await tab.ev(click(`[data-answer="${target}"]`));
+      await tab.ev(click('[data-w=next]'));
+      if (asked.length >= 7 || await tab.ev(`!document.querySelector('[data-w=again]').hidden`)) break;
+      target = await tab.ev('GG_WORLD.state().game.target');
+    }
+    const end = await tab.ev(`document.querySelector('.w-feedback').textContent`);
+    ok(`${at}: the whole game asks every country once and counts them all`, dots === 7 && counter === '7 / 7' && new Set(asked).size === 7 && asked.length === 7 && end.includes('7 of 7') && end.includes('Perfekt!'), JSON.stringify({ dots, counter, asked, end }));
     ok(`${at}: no page errors, remote requests or failed files`, !tab.errors.length && !tab.remote.length && !tab.broken.length, [...tab.errors, ...tab.remote, ...tab.broken].slice(0, 2).join(' | '));
   }
   await tab.cdp('Page.removeScriptToEvaluateOnNewDocument', { identifier: stub.identifier });

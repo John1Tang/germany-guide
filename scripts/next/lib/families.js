@@ -1,7 +1,7 @@
 'use strict';
 // Family names: the city page's "Notable families" topic and the country home page's common-name lists.
-// Every branch of js/app.js's renderFamilyNames() is here. Functions take the country's family data and
-// cities, so they also work for a country that has no config yet (uk).
+// Follows js/app.js's renderFamilyNames(), but leaves out leads, unsourced families and the few-families
+// note on purpose. Functions take a country's family data and cities.
 const { domainToUnicode } = require('url');
 const { esc, bi, pair } = require('./html');
 const { chart, source, topicVocab } = require('./sections');

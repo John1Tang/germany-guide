@@ -1851,7 +1851,7 @@
 
   function buildGame() {
     gameEl.innerHTML =
-      '<div class="w-round"><div class="w-top"><span class="w-count"></span><span class="w-dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span></div>' +
+      '<div class="w-round"><div class="w-top"><span class="w-count"></span><span class="w-dots" aria-hidden="true">' + new Array(LIST.length + 1).join('<i></i>') + '</span></div>' +
       '<div class="speakable"><h2 class="speak-text" lang="de" tabindex="-1"></h2><button type="button" data-action="play-text" aria-label="Anhören · Listen"></button></div>' +
       '<p class="w-q-en" lang="en"></p></div>' +
       '<p class="w-feedback" role="status"></p>' +
@@ -1967,7 +1967,7 @@
   function nextRound(byKeyboard) {
     if (!game || !game.answered || game.over) return;
     stopSpeech();
-    if (game.round < 5) {
+    if (game.round < LIST.length - 1) {
       game.round++;
       showRound();
       if (mode !== 'none') flyTo(cam.lon, cam.lat, 1);
