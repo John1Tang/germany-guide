@@ -1,0 +1,5795 @@
+[
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-SCT",
+   "adminLabelDe"
+  ],
+  "old": null,
+  "new": "Landesteil",
+  "reason": "Scotland, Wales and Northern Ireland are not regions like the English ones",
+  "source": "https://www.ons.gov.uk/methodology/geography/ukgeographies/administrativegeography"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-SCT",
+   "adminLabelEn"
+  ],
+  "old": null,
+  "new": "nation",
+  "reason": "Scotland, Wales and Northern Ireland are not regions like the English ones",
+  "source": "https://www.ons.gov.uk/methodology/geography/ukgeographies/administrativegeography"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-WLS",
+   "adminLabelDe"
+  ],
+  "old": null,
+  "new": "Landesteil",
+  "reason": "Scotland, Wales and Northern Ireland are not regions like the English ones",
+  "source": "https://www.ons.gov.uk/methodology/geography/ukgeographies/administrativegeography"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-WLS",
+   "adminLabelEn"
+  ],
+  "old": null,
+  "new": "nation",
+  "reason": "Scotland, Wales and Northern Ireland are not regions like the English ones",
+  "source": "https://www.ons.gov.uk/methodology/geography/ukgeographies/administrativegeography"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-NIR",
+   "adminLabelDe"
+  ],
+  "old": null,
+  "new": "Landesteil",
+  "reason": "Scotland, Wales and Northern Ireland are not regions like the English ones",
+  "source": "https://www.ons.gov.uk/methodology/geography/ukgeographies/administrativegeography"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-NIR",
+   "adminLabelEn"
+  ],
+  "old": null,
+  "new": "nation",
+  "reason": "Scotland, Wales and Northern Ireland are not regions like the English ones",
+  "source": "https://www.ons.gov.uk/methodology/geography/ukgeographies/administrativegeography"
+ },
+ {
+  "file": "life",
+  "path": [
+   "newcastle",
+   "politics",
+   "rulesDe"
+  ],
+  "old": "Das Vereinigte Königreich ist eine konstitutionelle Monarchie mit Parlament in Westminster. Schottland, Wales und Nordirland haben devolved legislatures; England wird vor allem über das UK-Parlament und Kommunen verwaltet. Kommunalwahlen und UK-Unterhauswahlen folgen unterschiedlichen Zyklen.",
+  "new": "Das Vereinigte Königreich ist eine konstitutionelle Monarchie mit Parlament in Westminster. Schottland, Wales und Nordirland haben eigene Parlamente mit übertragenen Zuständigkeiten; England wird vor allem über das UK-Parlament und Kommunen verwaltet. Kommunalwahlen und UK-Unterhauswahlen folgen unterschiedlichen Zyklen.",
+  "reason": "English words in the German text",
+  "source": null
+ },
+ {
+  "file": "life",
+  "path": [
+   "newcastle",
+   "politics",
+   "leaningDe"
+  ],
+  "old": "Bei der UK-Unterhauswahl 2024 lagen die stärksten Parteien in diesem Stadtzuschnitt so: Labour 48.8%, Reform UK 16.7%, Conservative 10.9%, Green Party 10.2%. Kommunalmehrheiten können abweichen.",
+  "new": "Bei der UK-Unterhauswahl 2024 lagen die stärksten Parteien in diesem Stadtzuschnitt so: Labour 48,8 %, Reform UK 16,7 %, Conservative 10,9 %, Green Party 10,2 %. Kommunalmehrheiten können abweichen.",
+  "reason": "German decimal comma and space before %",
+  "source": null
+ },
+ {
+  "file": "life",
+  "path": [
+   "newcastle",
+   "politics",
+   "electionScope"
+  ],
+  "old": "3 constituencies: Newcastle upon Tyne Central and West; Newcastle upon Tyne East and Wallsend; Newcastle upon Tyne North",
+  "new": "city",
+  "reason": "the page shows the kind of figure; the constituencies are named in the chart note",
+  "source": "https://electionresults.parliament.uk/general-elections/6/candidacies.csv"
+ },
+ {
+  "file": "life",
+  "path": [
+   "newcastle",
+   "people",
+   "foreignLabelDe"
+  ],
+  "old": null,
+  "new": "Außerhalb des UK geboren",
+  "reason": "the figure is country of birth, not nationality",
+  "source": "https://download.ons.gov.uk/downloads/datasets/TS004/editions/2021/versions/3.csv"
+ },
+ {
+  "file": "life",
+  "path": [
+   "newcastle",
+   "people",
+   "foreignLabelEn"
+  ],
+  "old": null,
+  "new": "Born outside the UK",
+  "reason": "the figure is country of birth, not nationality",
+  "source": "https://download.ons.gov.uk/downloads/datasets/TS004/editions/2021/versions/3.csv"
+ },
+ {
+  "file": "life",
+  "path": [
+   "newcastle",
+   "people",
+   "scope"
+  ],
+  "old": "Newcastle upon Tyne",
+  "new": "city",
+  "reason": "the page shows the kind of figure; the area is named in the lead",
+  "source": "https://download.ons.gov.uk/downloads/datasets/TS004/editions/2021/versions/3.csv"
+ },
+ {
+  "file": "life",
+  "path": [
+   "newcastle",
+   "people",
+   "leadDe"
+  ],
+  "old": "Census 2021: 17,4 % der üblichen Einwohner (Newcastle upon Tyne) wurden außerhalb des UK geboren (Geburtsland, nicht Staatsangehörigkeit). Die UK-Statistik berichtet Geburtsland bzw. Pass — keine „Rassen“-Kategorien wie in den USA.",
+  "new": "Census 2021: 17,4 % der üblichen Einwohner (Newcastle upon Tyne) wurden außerhalb des UK geboren (Geburtsland, nicht Staatsangehörigkeit). Die ethnische Gruppe fragt die Volkszählung getrennt ab; diese Zahl zeigt nur das Geburtsland.",
+  "reason": "the census does record ethnic group; area name shortened",
+  "source": "https://www.ons.gov.uk/peoplepopulationandcommunity/culturalidentity/ethnicity/bulletins/ethnicgroupenglandandwales/census2021"
+ },
+ {
+  "file": "life",
+  "path": [
+   "newcastle",
+   "people",
+   "leadEn"
+  ],
+  "old": "Census 2021: 17.4% of usual residents (Newcastle upon Tyne) were born outside the UK (birthplace, not nationality). UK statistics report country of birth or passports — not U.S.-style race categories.",
+  "new": "Census 2021: 17.4% of usual residents (Newcastle upon Tyne) were born outside the UK (birthplace, not nationality). The census asks about ethnic group separately; this figure shows country of birth only.",
+  "reason": "the census does record ethnic group; area name shortened",
+  "source": "https://www.ons.gov.uk/peoplepopulationandcommunity/culturalidentity/ethnicity/bulletins/ethnicgroupenglandandwales/census2021"
+ },
+ {
+  "file": "life",
+  "path": [
+   "newcastle",
+   "housing",
+   "rentSrc",
+   "scope"
+  ],
+  "old": "Newcastle upon Tyne local authority (ONS PIPR, Sept 2025)",
+  "new": "city",
+  "reason": "the page shows the kind of figure; the area is named in the note",
+  "source": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/october2025"
+ },
+ {
+  "file": "life",
+  "path": [
+   "newcastle",
+   "housing",
+   "rentSrc",
+   "noteDe"
+  ],
+  "old": "Durchschnittliche private Monatsmiete: £1131. Scope: Newcastle upon Tyne local authority (ONS PIPR, Sept 2025). Die Miete ist eine durchschnittliche Monatsmiete in Pfund, keine Angabe pro Quadratmeter.",
+  "new": "Durchschnittliche private Monatsmiete: 1.131 £. Gebiet: Stadtgebiet Newcastle (ONS PIPR, September 2025). Die Miete ist ein Monatsbetrag in Pfund, keine Angabe pro Quadratmeter.",
+  "reason": "German text with German number format and no English labels",
+  "source": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/october2025"
+ },
+ {
+  "file": "life",
+  "path": [
+   "newcastle",
+   "housing",
+   "rentSrc",
+   "noteEn"
+  ],
+  "old": "Average private monthly rent: £1131. Scope: Newcastle upon Tyne local authority (ONS PIPR, Sept 2025). The rent is an average monthly rent in pounds, not a per-square-metre figure.",
+  "new": "Average private monthly rent: £1,131. Area: Newcastle upon Tyne local authority (ONS PIPR, September 2025). This is a monthly amount in pounds, not a per-square-metre figure.",
+  "reason": "shorter area wording, thousands separator",
+  "source": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/october2025"
+ },
+ {
+  "file": "life",
+  "path": [
+   "newcastle",
+   "housing",
+   "leadDe"
+  ],
+  "old": "Private Monatsmieten laut ONS PIPR: etwa £1131 (Newcastle upon Tyne local authority (ONS PIPR, Sept 2025)). Kaufpreise unten als durchschnittliche Verkaufspreise (UK HPI), nicht als £/m².",
+  "new": "Private Monatsmieten laut ONS PIPR: etwa 1.131 £ (Stadtgebiet Newcastle, September 2025). Die Kaufpreise unten sind durchschnittliche Verkaufspreise aus dem UK House Price Index, keine Preise pro Quadratmeter.",
+  "reason": "no nested brackets or English labels in the German text",
+  "source": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/october2025"
+ },
+ {
+  "file": "life",
+  "path": [
+   "newcastle",
+   "housing",
+   "leadEn"
+  ],
+  "old": "Private monthly rents from ONS PIPR: about £1131 (Newcastle upon Tyne local authority (ONS PIPR, Sept 2025)). Purchase prices below are average sale prices (UK HPI), not £/m².",
+  "new": "Private monthly rents from ONS PIPR: about £1,131 (Newcastle upon Tyne local authority, September 2025). The purchase prices below are average sale prices from the UK House Price Index, not prices per square metre.",
+  "reason": "no nested brackets",
+  "source": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/october2025"
+ },
+ {
+  "file": "life",
+  "path": [
+   "newcastle",
+   "housing",
+   "buySrc",
+   "scope"
+  ],
+  "old": "UK HPI region average sale price, period 2025-08",
+  "new": "city",
+  "reason": "the page shows the kind of figure",
+  "source": "https://landregistry.data.gov.uk/data/ukhpi/region/newcastle-upon-tyne/month/2025-08.json"
+ },
+ {
+  "file": "life",
+  "path": [
+   "newcastle",
+   "housing",
+   "buySrc",
+   "noteDe"
+  ],
+  "old": "Durchschnittlicher Verkaufspreis gesamt £199674; Flat/Maisonette £126845. Keine £/m²-Angabe in dieser Quelle.",
+  "new": "Durchschnittlicher Verkaufspreis aller Wohnimmobilien: 199.674 £ (August 2025); Wohnung (Flat/Maisonette): 126.845 £. Die Quelle nennt keine Preise pro Quadratmeter.",
+  "reason": "German number format; period stated",
+  "source": "https://landregistry.data.gov.uk/data/ukhpi/region/newcastle-upon-tyne/month/2025-08.json"
+ },
+ {
+  "file": "life",
+  "path": [
+   "newcastle",
+   "housing",
+   "buySrc",
+   "noteEn"
+  ],
+  "old": "Overall average sale price £199674; flat/maisonette £126845. This source does not publish £/m².",
+  "new": "Average sale price of all homes: £199,674 (August 2025); flat/maisonette: £126,845. This source does not publish prices per square metre.",
+  "reason": "thousands separator; period stated",
+  "source": "https://landregistry.data.gov.uk/data/ukhpi/region/newcastle-upon-tyne/month/2025-08.json"
+ },
+ {
+  "file": "life",
+  "path": [
+   "newcastle",
+   "housing",
+   "buyHouseLabelDe"
+  ],
+  "old": "Haus / Semi Durchschnittspreis",
+  "new": "Doppelhaushälfte Durchschnittspreis",
+  "reason": "the figure is the UK HPI semi-detached average",
+  "source": "https://landregistry.data.gov.uk/data/ukhpi/region/newcastle-upon-tyne/month/2025-08.json"
+ },
+ {
+  "file": "life",
+  "path": [
+   "newcastle",
+   "housing",
+   "buyHouseLabelEn"
+  ],
+  "old": "House / semi average sale price",
+  "new": "Semi-detached house average sale price",
+  "reason": "the figure is the UK HPI semi-detached average",
+  "source": "https://landregistry.data.gov.uk/data/ukhpi/region/newcastle-upon-tyne/month/2025-08.json"
+ },
+ {
+  "file": "life",
+  "path": [
+   "manchester",
+   "politics",
+   "rulesDe"
+  ],
+  "old": "Das Vereinigte Königreich ist eine konstitutionelle Monarchie mit Parlament in Westminster. Schottland, Wales und Nordirland haben devolved legislatures; England wird vor allem über das UK-Parlament und Kommunen verwaltet. Kommunalwahlen und UK-Unterhauswahlen folgen unterschiedlichen Zyklen.",
+  "new": "Das Vereinigte Königreich ist eine konstitutionelle Monarchie mit Parlament in Westminster. Schottland, Wales und Nordirland haben eigene Parlamente mit übertragenen Zuständigkeiten; England wird vor allem über das UK-Parlament und Kommunen verwaltet. Kommunalwahlen und UK-Unterhauswahlen folgen unterschiedlichen Zyklen.",
+  "reason": "English words in the German text",
+  "source": null
+ },
+ {
+  "file": "life",
+  "path": [
+   "manchester",
+   "politics",
+   "leaningDe"
+  ],
+  "old": "Bei der UK-Unterhauswahl 2024 lagen die stärksten Parteien in diesem Stadtzuschnitt so: Labour 51.9%, Green Party 19.3%, Liberal Democrats 7.7%, Reform UK 7.3%. Kommunalmehrheiten können abweichen.",
+  "new": "Bei der UK-Unterhauswahl 2024 lagen die stärksten Parteien in diesem Stadtzuschnitt so: Labour 51,9 %, Green Party 19,3 %, Liberal Democrats 7,7 %, Reform UK 7,3 %. Kommunalmehrheiten können abweichen.",
+  "reason": "German decimal comma and space before %",
+  "source": null
+ },
+ {
+  "file": "life",
+  "path": [
+   "manchester",
+   "politics",
+   "electionScope"
+  ],
+  "old": "3 constituencies: Manchester Central; Manchester Rusholme; Manchester Withington",
+  "new": "city",
+  "reason": "the page shows the kind of figure; the constituencies are named in the chart note",
+  "source": "https://electionresults.parliament.uk/general-elections/6/candidacies.csv"
+ },
+ {
+  "file": "life",
+  "path": [
+   "manchester",
+   "people",
+   "foreignLabelDe"
+  ],
+  "old": null,
+  "new": "Außerhalb des UK geboren",
+  "reason": "the figure is country of birth, not nationality",
+  "source": "https://download.ons.gov.uk/downloads/datasets/TS004/editions/2021/versions/3.csv"
+ },
+ {
+  "file": "life",
+  "path": [
+   "manchester",
+   "people",
+   "foreignLabelEn"
+  ],
+  "old": null,
+  "new": "Born outside the UK",
+  "reason": "the figure is country of birth, not nationality",
+  "source": "https://download.ons.gov.uk/downloads/datasets/TS004/editions/2021/versions/3.csv"
+ },
+ {
+  "file": "life",
+  "path": [
+   "manchester",
+   "people",
+   "scope"
+  ],
+  "old": "Manchester",
+  "new": "city",
+  "reason": "the page shows the kind of figure; the area is named in the lead",
+  "source": "https://download.ons.gov.uk/downloads/datasets/TS004/editions/2021/versions/3.csv"
+ },
+ {
+  "file": "life",
+  "path": [
+   "manchester",
+   "people",
+   "leadDe"
+  ],
+  "old": "Census 2021: 31,4 % der üblichen Einwohner (Manchester) wurden außerhalb des UK geboren (Geburtsland, nicht Staatsangehörigkeit). Die UK-Statistik berichtet Geburtsland bzw. Pass — keine „Rassen“-Kategorien wie in den USA.",
+  "new": "Census 2021: 31,4 % der üblichen Einwohner (Manchester) wurden außerhalb des UK geboren (Geburtsland, nicht Staatsangehörigkeit). Die ethnische Gruppe fragt die Volkszählung getrennt ab; diese Zahl zeigt nur das Geburtsland.",
+  "reason": "the census does record ethnic group; area name shortened",
+  "source": "https://www.ons.gov.uk/peoplepopulationandcommunity/culturalidentity/ethnicity/bulletins/ethnicgroupenglandandwales/census2021"
+ },
+ {
+  "file": "life",
+  "path": [
+   "manchester",
+   "people",
+   "leadEn"
+  ],
+  "old": "Census 2021: 31.4% of usual residents (Manchester) were born outside the UK (birthplace, not nationality). UK statistics report country of birth or passports — not U.S.-style race categories.",
+  "new": "Census 2021: 31.4% of usual residents (Manchester) were born outside the UK (birthplace, not nationality). The census asks about ethnic group separately; this figure shows country of birth only.",
+  "reason": "the census does record ethnic group; area name shortened",
+  "source": "https://www.ons.gov.uk/peoplepopulationandcommunity/culturalidentity/ethnicity/bulletins/ethnicgroupenglandandwales/census2021"
+ },
+ {
+  "file": "life",
+  "path": [
+   "manchester",
+   "housing",
+   "rentSrc",
+   "scope"
+  ],
+  "old": "Manchester local authority (ONS PIPR, Sept 2025)",
+  "new": "city",
+  "reason": "the page shows the kind of figure; the area is named in the note",
+  "source": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/october2025"
+ },
+ {
+  "file": "life",
+  "path": [
+   "manchester",
+   "housing",
+   "rentSrc",
+   "noteDe"
+  ],
+  "old": "Durchschnittliche private Monatsmiete: £1319. Scope: Manchester local authority (ONS PIPR, Sept 2025). Die Miete ist eine durchschnittliche Monatsmiete in Pfund, keine Angabe pro Quadratmeter.",
+  "new": "Durchschnittliche private Monatsmiete: 1.319 £. Gebiet: Stadtgebiet Manchester (ONS PIPR, September 2025). Die Miete ist ein Monatsbetrag in Pfund, keine Angabe pro Quadratmeter.",
+  "reason": "German text with German number format and no English labels",
+  "source": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/october2025"
+ },
+ {
+  "file": "life",
+  "path": [
+   "manchester",
+   "housing",
+   "rentSrc",
+   "noteEn"
+  ],
+  "old": "Average private monthly rent: £1319. Scope: Manchester local authority (ONS PIPR, Sept 2025). The rent is an average monthly rent in pounds, not a per-square-metre figure.",
+  "new": "Average private monthly rent: £1,319. Area: Manchester local authority (ONS PIPR, September 2025). This is a monthly amount in pounds, not a per-square-metre figure.",
+  "reason": "shorter area wording, thousands separator",
+  "source": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/october2025"
+ },
+ {
+  "file": "life",
+  "path": [
+   "manchester",
+   "housing",
+   "leadDe"
+  ],
+  "old": "Private Monatsmieten laut ONS PIPR: etwa £1319 (Manchester local authority (ONS PIPR, Sept 2025)). Kaufpreise unten als durchschnittliche Verkaufspreise (UK HPI), nicht als £/m².",
+  "new": "Private Monatsmieten laut ONS PIPR: etwa 1.319 £ (Stadtgebiet Manchester, September 2025). Die Kaufpreise unten sind durchschnittliche Verkaufspreise aus dem UK House Price Index, keine Preise pro Quadratmeter.",
+  "reason": "no nested brackets or English labels in the German text",
+  "source": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/october2025"
+ },
+ {
+  "file": "life",
+  "path": [
+   "manchester",
+   "housing",
+   "leadEn"
+  ],
+  "old": "Private monthly rents from ONS PIPR: about £1319 (Manchester local authority (ONS PIPR, Sept 2025)). Purchase prices below are average sale prices (UK HPI), not £/m².",
+  "new": "Private monthly rents from ONS PIPR: about £1,319 (Manchester local authority, September 2025). The purchase prices below are average sale prices from the UK House Price Index, not prices per square metre.",
+  "reason": "no nested brackets",
+  "source": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/october2025"
+ },
+ {
+  "file": "life",
+  "path": [
+   "manchester",
+   "housing",
+   "buySrc",
+   "scope"
+  ],
+  "old": "UK HPI region average sale price, period 2025-08",
+  "new": "city",
+  "reason": "the page shows the kind of figure",
+  "source": "https://landregistry.data.gov.uk/data/ukhpi/region/manchester/month/2025-08.json"
+ },
+ {
+  "file": "life",
+  "path": [
+   "manchester",
+   "housing",
+   "buySrc",
+   "noteDe"
+  ],
+  "old": "Durchschnittlicher Verkaufspreis gesamt £251442; Flat/Maisonette £198439. Keine £/m²-Angabe in dieser Quelle.",
+  "new": "Durchschnittlicher Verkaufspreis aller Wohnimmobilien: 251.442 £ (August 2025); Wohnung (Flat/Maisonette): 198.439 £. Die Quelle nennt keine Preise pro Quadratmeter.",
+  "reason": "German number format; period stated",
+  "source": "https://landregistry.data.gov.uk/data/ukhpi/region/manchester/month/2025-08.json"
+ },
+ {
+  "file": "life",
+  "path": [
+   "manchester",
+   "housing",
+   "buySrc",
+   "noteEn"
+  ],
+  "old": "Overall average sale price £251442; flat/maisonette £198439. This source does not publish £/m².",
+  "new": "Average sale price of all homes: £251,442 (August 2025); flat/maisonette: £198,439. This source does not publish prices per square metre.",
+  "reason": "thousands separator; period stated",
+  "source": "https://landregistry.data.gov.uk/data/ukhpi/region/manchester/month/2025-08.json"
+ },
+ {
+  "file": "life",
+  "path": [
+   "manchester",
+   "housing",
+   "buyHouseLabelDe"
+  ],
+  "old": "Haus / Semi Durchschnittspreis",
+  "new": "Doppelhaushälfte Durchschnittspreis",
+  "reason": "the figure is the UK HPI semi-detached average",
+  "source": "https://landregistry.data.gov.uk/data/ukhpi/region/manchester/month/2025-08.json"
+ },
+ {
+  "file": "life",
+  "path": [
+   "manchester",
+   "housing",
+   "buyHouseLabelEn"
+  ],
+  "old": "House / semi average sale price",
+  "new": "Semi-detached house average sale price",
+  "reason": "the figure is the UK HPI semi-detached average",
+  "source": "https://landregistry.data.gov.uk/data/ukhpi/region/manchester/month/2025-08.json"
+ },
+ {
+  "file": "life",
+  "path": [
+   "liverpool",
+   "politics",
+   "rulesDe"
+  ],
+  "old": "Das Vereinigte Königreich ist eine konstitutionelle Monarchie mit Parlament in Westminster. Schottland, Wales und Nordirland haben devolved legislatures; England wird vor allem über das UK-Parlament und Kommunen verwaltet. Kommunalwahlen und UK-Unterhauswahlen folgen unterschiedlichen Zyklen.",
+  "new": "Das Vereinigte Königreich ist eine konstitutionelle Monarchie mit Parlament in Westminster. Schottland, Wales und Nordirland haben eigene Parlamente mit übertragenen Zuständigkeiten; England wird vor allem über das UK-Parlament und Kommunen verwaltet. Kommunalwahlen und UK-Unterhauswahlen folgen unterschiedlichen Zyklen.",
+  "reason": "English words in the German text",
+  "source": null
+ },
+ {
+  "file": "life",
+  "path": [
+   "liverpool",
+   "politics",
+   "leaningDe"
+  ],
+  "old": "Bei der UK-Unterhauswahl 2024 lagen die stärksten Parteien in diesem Stadtzuschnitt so: Labour 62.9%, Reform UK 11.5%, Green Party 10.5%, Liberal Democrats 5.2%. Kommunalmehrheiten können abweichen.",
+  "new": "Bei der UK-Unterhauswahl 2024 lagen die stärksten Parteien in diesem Stadtzuschnitt so: Labour 62,9 %, Reform UK 11,5 %, Green Party 10,5 %, Liberal Democrats 5,2 %. Kommunalmehrheiten können abweichen.",
+  "reason": "German decimal comma and space before %",
+  "source": null
+ },
+ {
+  "file": "life",
+  "path": [
+   "liverpool",
+   "politics",
+   "electionScope"
+  ],
+  "old": "5 constituencies: Liverpool Garston; Liverpool Riverside; Liverpool Walton; Liverpool Wavertree; Liverpool West Derby",
+  "new": "city",
+  "reason": "the page shows the kind of figure; the constituencies are named in the chart note",
+  "source": "https://electionresults.parliament.uk/general-elections/6/candidacies.csv"
+ },
+ {
+  "file": "life",
+  "path": [
+   "liverpool",
+   "people",
+   "foreignLabelDe"
+  ],
+  "old": null,
+  "new": "Außerhalb des UK geboren",
+  "reason": "the figure is country of birth, not nationality",
+  "source": "https://download.ons.gov.uk/downloads/datasets/TS004/editions/2021/versions/3.csv"
+ },
+ {
+  "file": "life",
+  "path": [
+   "liverpool",
+   "people",
+   "foreignLabelEn"
+  ],
+  "old": null,
+  "new": "Born outside the UK",
+  "reason": "the figure is country of birth, not nationality",
+  "source": "https://download.ons.gov.uk/downloads/datasets/TS004/editions/2021/versions/3.csv"
+ },
+ {
+  "file": "life",
+  "path": [
+   "liverpool",
+   "people",
+   "scope"
+  ],
+  "old": "Liverpool",
+  "new": "city",
+  "reason": "the page shows the kind of figure; the area is named in the lead",
+  "source": "https://download.ons.gov.uk/downloads/datasets/TS004/editions/2021/versions/3.csv"
+ },
+ {
+  "file": "life",
+  "path": [
+   "liverpool",
+   "people",
+   "leadDe"
+  ],
+  "old": "Census 2021: 14,9 % der üblichen Einwohner (Liverpool) wurden außerhalb des UK geboren (Geburtsland, nicht Staatsangehörigkeit). Die UK-Statistik berichtet Geburtsland bzw. Pass — keine „Rassen“-Kategorien wie in den USA.",
+  "new": "Census 2021: 14,9 % der üblichen Einwohner (Liverpool) wurden außerhalb des UK geboren (Geburtsland, nicht Staatsangehörigkeit). Die ethnische Gruppe fragt die Volkszählung getrennt ab; diese Zahl zeigt nur das Geburtsland.",
+  "reason": "the census does record ethnic group; area name shortened",
+  "source": "https://www.ons.gov.uk/peoplepopulationandcommunity/culturalidentity/ethnicity/bulletins/ethnicgroupenglandandwales/census2021"
+ },
+ {
+  "file": "life",
+  "path": [
+   "liverpool",
+   "people",
+   "leadEn"
+  ],
+  "old": "Census 2021: 14.9% of usual residents (Liverpool) were born outside the UK (birthplace, not nationality). UK statistics report country of birth or passports — not U.S.-style race categories.",
+  "new": "Census 2021: 14.9% of usual residents (Liverpool) were born outside the UK (birthplace, not nationality). The census asks about ethnic group separately; this figure shows country of birth only.",
+  "reason": "the census does record ethnic group; area name shortened",
+  "source": "https://www.ons.gov.uk/peoplepopulationandcommunity/culturalidentity/ethnicity/bulletins/ethnicgroupenglandandwales/census2021"
+ },
+ {
+  "file": "life",
+  "path": [
+   "liverpool",
+   "housing",
+   "rentSrc",
+   "scope"
+  ],
+  "old": "Liverpool local authority (ONS PIPR, Sept 2025)",
+  "new": "city",
+  "reason": "the page shows the kind of figure; the area is named in the note",
+  "source": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/october2025"
+ },
+ {
+  "file": "life",
+  "path": [
+   "liverpool",
+   "housing",
+   "rentSrc",
+   "noteDe"
+  ],
+  "old": "Durchschnittliche private Monatsmiete: £869. Scope: Liverpool local authority (ONS PIPR, Sept 2025). Die Miete ist eine durchschnittliche Monatsmiete in Pfund, keine Angabe pro Quadratmeter.",
+  "new": "Durchschnittliche private Monatsmiete: 869 £. Gebiet: Stadtgebiet Liverpool (ONS PIPR, September 2025). Die Miete ist ein Monatsbetrag in Pfund, keine Angabe pro Quadratmeter.",
+  "reason": "German text with German number format and no English labels",
+  "source": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/october2025"
+ },
+ {
+  "file": "life",
+  "path": [
+   "liverpool",
+   "housing",
+   "rentSrc",
+   "noteEn"
+  ],
+  "old": "Average private monthly rent: £869. Scope: Liverpool local authority (ONS PIPR, Sept 2025). The rent is an average monthly rent in pounds, not a per-square-metre figure.",
+  "new": "Average private monthly rent: £869. Area: Liverpool local authority (ONS PIPR, September 2025). This is a monthly amount in pounds, not a per-square-metre figure.",
+  "reason": "shorter area wording, thousands separator",
+  "source": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/october2025"
+ },
+ {
+  "file": "life",
+  "path": [
+   "liverpool",
+   "housing",
+   "leadDe"
+  ],
+  "old": "Private Monatsmieten laut ONS PIPR: etwa £869 (Liverpool local authority (ONS PIPR, Sept 2025)). Kaufpreise unten als durchschnittliche Verkaufspreise (UK HPI), nicht als £/m².",
+  "new": "Private Monatsmieten laut ONS PIPR: etwa 869 £ (Stadtgebiet Liverpool, September 2025). Die Kaufpreise unten sind durchschnittliche Verkaufspreise aus dem UK House Price Index, keine Preise pro Quadratmeter.",
+  "reason": "no nested brackets or English labels in the German text",
+  "source": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/october2025"
+ },
+ {
+  "file": "life",
+  "path": [
+   "liverpool",
+   "housing",
+   "leadEn"
+  ],
+  "old": "Private monthly rents from ONS PIPR: about £869 (Liverpool local authority (ONS PIPR, Sept 2025)). Purchase prices below are average sale prices (UK HPI), not £/m².",
+  "new": "Private monthly rents from ONS PIPR: about £869 (Liverpool local authority, September 2025). The purchase prices below are average sale prices from the UK House Price Index, not prices per square metre.",
+  "reason": "no nested brackets",
+  "source": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/october2025"
+ },
+ {
+  "file": "life",
+  "path": [
+   "liverpool",
+   "housing",
+   "buySrc",
+   "scope"
+  ],
+  "old": "UK HPI region average sale price, period 2025-08",
+  "new": "city",
+  "reason": "the page shows the kind of figure",
+  "source": "https://landregistry.data.gov.uk/data/ukhpi/region/liverpool/month/2025-08.json"
+ },
+ {
+  "file": "life",
+  "path": [
+   "liverpool",
+   "housing",
+   "buySrc",
+   "noteDe"
+  ],
+  "old": "Durchschnittlicher Verkaufspreis gesamt £179995; Flat/Maisonette £127480. Keine £/m²-Angabe in dieser Quelle.",
+  "new": "Durchschnittlicher Verkaufspreis aller Wohnimmobilien: 179.995 £ (August 2025); Wohnung (Flat/Maisonette): 127.480 £. Die Quelle nennt keine Preise pro Quadratmeter.",
+  "reason": "German number format; period stated",
+  "source": "https://landregistry.data.gov.uk/data/ukhpi/region/liverpool/month/2025-08.json"
+ },
+ {
+  "file": "life",
+  "path": [
+   "liverpool",
+   "housing",
+   "buySrc",
+   "noteEn"
+  ],
+  "old": "Overall average sale price £179995; flat/maisonette £127480. This source does not publish £/m².",
+  "new": "Average sale price of all homes: £179,995 (August 2025); flat/maisonette: £127,480. This source does not publish prices per square metre.",
+  "reason": "thousands separator; period stated",
+  "source": "https://landregistry.data.gov.uk/data/ukhpi/region/liverpool/month/2025-08.json"
+ },
+ {
+  "file": "life",
+  "path": [
+   "liverpool",
+   "housing",
+   "buyHouseLabelDe"
+  ],
+  "old": "Haus / Semi Durchschnittspreis",
+  "new": "Doppelhaushälfte Durchschnittspreis",
+  "reason": "the figure is the UK HPI semi-detached average",
+  "source": "https://landregistry.data.gov.uk/data/ukhpi/region/liverpool/month/2025-08.json"
+ },
+ {
+  "file": "life",
+  "path": [
+   "liverpool",
+   "housing",
+   "buyHouseLabelEn"
+  ],
+  "old": "House / semi average sale price",
+  "new": "Semi-detached house average sale price",
+  "reason": "the figure is the UK HPI semi-detached average",
+  "source": "https://landregistry.data.gov.uk/data/ukhpi/region/liverpool/month/2025-08.json"
+ },
+ {
+  "file": "life",
+  "path": [
+   "leeds",
+   "politics",
+   "rulesDe"
+  ],
+  "old": "Das Vereinigte Königreich ist eine konstitutionelle Monarchie mit Parlament in Westminster. Schottland, Wales und Nordirland haben devolved legislatures; England wird vor allem über das UK-Parlament und Kommunen verwaltet. Kommunalwahlen und UK-Unterhauswahlen folgen unterschiedlichen Zyklen.",
+  "new": "Das Vereinigte Königreich ist eine konstitutionelle Monarchie mit Parlament in Westminster. Schottland, Wales und Nordirland haben eigene Parlamente mit übertragenen Zuständigkeiten; England wird vor allem über das UK-Parlament und Kommunen verwaltet. Kommunalwahlen und UK-Unterhauswahlen folgen unterschiedlichen Zyklen.",
+  "reason": "English words in the German text",
+  "source": null
+ },
+ {
+  "file": "life",
+  "path": [
+   "leeds",
+   "politics",
+   "leaningDe"
+  ],
+  "old": "Bei der UK-Unterhauswahl 2024 lagen die stärksten Parteien in diesem Stadtzuschnitt so: Labour 48.6%, Conservative 17.1%, Reform UK 12.2%, Green Party 11.7%. Kommunalmehrheiten können abweichen.",
+  "new": "Bei der UK-Unterhauswahl 2024 lagen die stärksten Parteien in diesem Stadtzuschnitt so: Labour 48,6 %, Conservative 17,1 %, Reform UK 12,2 %, Green Party 11,7 %. Kommunalmehrheiten können abweichen.",
+  "reason": "German decimal comma and space before %",
+  "source": null
+ },
+ {
+  "file": "life",
+  "path": [
+   "leeds",
+   "politics",
+   "electionScope"
+  ],
+  "old": "7 constituencies: Leeds Central and Headingley; Leeds East; Leeds North East; Leeds North West; Leeds South; Leeds South West and Morley; Leeds West and Pudsey",
+  "new": "city",
+  "reason": "the page shows the kind of figure; the constituencies are named in the chart note",
+  "source": "https://electionresults.parliament.uk/general-elections/6/candidacies.csv"
+ },
+ {
+  "file": "life",
+  "path": [
+   "leeds",
+   "people",
+   "foreignLabelDe"
+  ],
+  "old": null,
+  "new": "Außerhalb des UK geboren",
+  "reason": "the figure is country of birth, not nationality",
+  "source": "https://download.ons.gov.uk/downloads/datasets/TS004/editions/2021/versions/3.csv"
+ },
+ {
+  "file": "life",
+  "path": [
+   "leeds",
+   "people",
+   "foreignLabelEn"
+  ],
+  "old": null,
+  "new": "Born outside the UK",
+  "reason": "the figure is country of birth, not nationality",
+  "source": "https://download.ons.gov.uk/downloads/datasets/TS004/editions/2021/versions/3.csv"
+ },
+ {
+  "file": "life",
+  "path": [
+   "leeds",
+   "people",
+   "scope"
+  ],
+  "old": "Leeds",
+  "new": "city",
+  "reason": "the page shows the kind of figure; the area is named in the lead",
+  "source": "https://download.ons.gov.uk/downloads/datasets/TS004/editions/2021/versions/3.csv"
+ },
+ {
+  "file": "life",
+  "path": [
+   "leeds",
+   "people",
+   "leadDe"
+  ],
+  "old": "Census 2021: 15,8 % der üblichen Einwohner (Leeds) wurden außerhalb des UK geboren (Geburtsland, nicht Staatsangehörigkeit). Die UK-Statistik berichtet Geburtsland bzw. Pass — keine „Rassen“-Kategorien wie in den USA.",
+  "new": "Census 2021: 15,8 % der üblichen Einwohner (Leeds) wurden außerhalb des UK geboren (Geburtsland, nicht Staatsangehörigkeit). Die ethnische Gruppe fragt die Volkszählung getrennt ab; diese Zahl zeigt nur das Geburtsland.",
+  "reason": "the census does record ethnic group; area name shortened",
+  "source": "https://www.ons.gov.uk/peoplepopulationandcommunity/culturalidentity/ethnicity/bulletins/ethnicgroupenglandandwales/census2021"
+ },
+ {
+  "file": "life",
+  "path": [
+   "leeds",
+   "people",
+   "leadEn"
+  ],
+  "old": "Census 2021: 15.8% of usual residents (Leeds) were born outside the UK (birthplace, not nationality). UK statistics report country of birth or passports — not U.S.-style race categories.",
+  "new": "Census 2021: 15.8% of usual residents (Leeds) were born outside the UK (birthplace, not nationality). The census asks about ethnic group separately; this figure shows country of birth only.",
+  "reason": "the census does record ethnic group; area name shortened",
+  "source": "https://www.ons.gov.uk/peoplepopulationandcommunity/culturalidentity/ethnicity/bulletins/ethnicgroupenglandandwales/census2021"
+ },
+ {
+  "file": "life",
+  "path": [
+   "leeds",
+   "housing",
+   "rentSrc",
+   "scope"
+  ],
+  "old": "Leeds local authority (ONS PIPR, Sept 2025)",
+  "new": "city",
+  "reason": "the page shows the kind of figure; the area is named in the note",
+  "source": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/october2025"
+ },
+ {
+  "file": "life",
+  "path": [
+   "leeds",
+   "housing",
+   "rentSrc",
+   "noteDe"
+  ],
+  "old": "Durchschnittliche private Monatsmiete: £1098. Scope: Leeds local authority (ONS PIPR, Sept 2025). Die Miete ist eine durchschnittliche Monatsmiete in Pfund, keine Angabe pro Quadratmeter.",
+  "new": "Durchschnittliche private Monatsmiete: 1.098 £. Gebiet: Stadtgebiet Leeds (ONS PIPR, September 2025). Die Miete ist ein Monatsbetrag in Pfund, keine Angabe pro Quadratmeter.",
+  "reason": "German text with German number format and no English labels",
+  "source": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/october2025"
+ },
+ {
+  "file": "life",
+  "path": [
+   "leeds",
+   "housing",
+   "rentSrc",
+   "noteEn"
+  ],
+  "old": "Average private monthly rent: £1098. Scope: Leeds local authority (ONS PIPR, Sept 2025). The rent is an average monthly rent in pounds, not a per-square-metre figure.",
+  "new": "Average private monthly rent: £1,098. Area: Leeds local authority (ONS PIPR, September 2025). This is a monthly amount in pounds, not a per-square-metre figure.",
+  "reason": "shorter area wording, thousands separator",
+  "source": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/october2025"
+ },
+ {
+  "file": "life",
+  "path": [
+   "leeds",
+   "housing",
+   "leadDe"
+  ],
+  "old": "Private Monatsmieten laut ONS PIPR: etwa £1098 (Leeds local authority (ONS PIPR, Sept 2025)). Kaufpreise unten als durchschnittliche Verkaufspreise (UK HPI), nicht als £/m².",
+  "new": "Private Monatsmieten laut ONS PIPR: etwa 1.098 £ (Stadtgebiet Leeds, September 2025). Die Kaufpreise unten sind durchschnittliche Verkaufspreise aus dem UK House Price Index, keine Preise pro Quadratmeter.",
+  "reason": "no nested brackets or English labels in the German text",
+  "source": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/october2025"
+ },
+ {
+  "file": "life",
+  "path": [
+   "leeds",
+   "housing",
+   "leadEn"
+  ],
+  "old": "Private monthly rents from ONS PIPR: about £1098 (Leeds local authority (ONS PIPR, Sept 2025)). Purchase prices below are average sale prices (UK HPI), not £/m².",
+  "new": "Private monthly rents from ONS PIPR: about £1,098 (Leeds local authority, September 2025). The purchase prices below are average sale prices from the UK House Price Index, not prices per square metre.",
+  "reason": "no nested brackets",
+  "source": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/october2025"
+ },
+ {
+  "file": "life",
+  "path": [
+   "leeds",
+   "housing",
+   "buySrc",
+   "scope"
+  ],
+  "old": "UK HPI region average sale price, period 2025-08",
+  "new": "city",
+  "reason": "the page shows the kind of figure",
+  "source": "https://landregistry.data.gov.uk/data/ukhpi/region/leeds/month/2025-08.json"
+ },
+ {
+  "file": "life",
+  "path": [
+   "leeds",
+   "housing",
+   "buySrc",
+   "noteDe"
+  ],
+  "old": "Durchschnittlicher Verkaufspreis gesamt £240604; Flat/Maisonette £152141. Keine £/m²-Angabe in dieser Quelle.",
+  "new": "Durchschnittlicher Verkaufspreis aller Wohnimmobilien: 240.604 £ (August 2025); Wohnung (Flat/Maisonette): 152.141 £. Die Quelle nennt keine Preise pro Quadratmeter.",
+  "reason": "German number format; period stated",
+  "source": "https://landregistry.data.gov.uk/data/ukhpi/region/leeds/month/2025-08.json"
+ },
+ {
+  "file": "life",
+  "path": [
+   "leeds",
+   "housing",
+   "buySrc",
+   "noteEn"
+  ],
+  "old": "Overall average sale price £240604; flat/maisonette £152141. This source does not publish £/m².",
+  "new": "Average sale price of all homes: £240,604 (August 2025); flat/maisonette: £152,141. This source does not publish prices per square metre.",
+  "reason": "thousands separator; period stated",
+  "source": "https://landregistry.data.gov.uk/data/ukhpi/region/leeds/month/2025-08.json"
+ },
+ {
+  "file": "life",
+  "path": [
+   "leeds",
+   "housing",
+   "buyHouseLabelDe"
+  ],
+  "old": "Haus / Semi Durchschnittspreis",
+  "new": "Doppelhaushälfte Durchschnittspreis",
+  "reason": "the figure is the UK HPI semi-detached average",
+  "source": "https://landregistry.data.gov.uk/data/ukhpi/region/leeds/month/2025-08.json"
+ },
+ {
+  "file": "life",
+  "path": [
+   "leeds",
+   "housing",
+   "buyHouseLabelEn"
+  ],
+  "old": "House / semi average sale price",
+  "new": "Semi-detached house average sale price",
+  "reason": "the figure is the UK HPI semi-detached average",
+  "source": "https://landregistry.data.gov.uk/data/ukhpi/region/leeds/month/2025-08.json"
+ },
+ {
+  "file": "life",
+  "path": [
+   "nottingham",
+   "politics",
+   "rulesDe"
+  ],
+  "old": "Das Vereinigte Königreich ist eine konstitutionelle Monarchie mit Parlament in Westminster. Schottland, Wales und Nordirland haben devolved legislatures; England wird vor allem über das UK-Parlament und Kommunen verwaltet. Kommunalwahlen und UK-Unterhauswahlen folgen unterschiedlichen Zyklen.",
+  "new": "Das Vereinigte Königreich ist eine konstitutionelle Monarchie mit Parlament in Westminster. Schottland, Wales und Nordirland haben eigene Parlamente mit übertragenen Zuständigkeiten; England wird vor allem über das UK-Parlament und Kommunen verwaltet. Kommunalwahlen und UK-Unterhauswahlen folgen unterschiedlichen Zyklen.",
+  "reason": "English words in the German text",
+  "source": null
+ },
+ {
+  "file": "life",
+  "path": [
+   "nottingham",
+   "politics",
+   "leaningDe"
+  ],
+  "old": "Bei der UK-Unterhauswahl 2024 lagen die stärksten Parteien in diesem Stadtzuschnitt so: Labour 49.4%, Conservative 15.3%, Reform UK 14.9%, Green Party 10.2%. Kommunalmehrheiten können abweichen.",
+  "new": "Bei der UK-Unterhauswahl 2024 lagen die stärksten Parteien in diesem Stadtzuschnitt so: Labour 49,4 %, Conservative 15,3 %, Reform UK 14,9 %, Green Party 10,2 %. Kommunalmehrheiten können abweichen.",
+  "reason": "German decimal comma and space before %",
+  "source": null
+ },
+ {
+  "file": "life",
+  "path": [
+   "nottingham",
+   "politics",
+   "electionScope"
+  ],
+  "old": "3 constituencies: Nottingham East; Nottingham North and Kimberley; Nottingham South",
+  "new": "city",
+  "reason": "the page shows the kind of figure; the constituencies are named in the chart note",
+  "source": "https://electionresults.parliament.uk/general-elections/6/candidacies.csv"
+ },
+ {
+  "file": "life",
+  "path": [
+   "nottingham",
+   "people",
+   "foreignLabelDe"
+  ],
+  "old": null,
+  "new": "Außerhalb des UK geboren",
+  "reason": "the figure is country of birth, not nationality",
+  "source": "https://download.ons.gov.uk/downloads/datasets/TS004/editions/2021/versions/3.csv"
+ },
+ {
+  "file": "life",
+  "path": [
+   "nottingham",
+   "people",
+   "foreignLabelEn"
+  ],
+  "old": null,
+  "new": "Born outside the UK",
+  "reason": "the figure is country of birth, not nationality",
+  "source": "https://download.ons.gov.uk/downloads/datasets/TS004/editions/2021/versions/3.csv"
+ },
+ {
+  "file": "life",
+  "path": [
+   "nottingham",
+   "people",
+   "scope"
+  ],
+  "old": "Nottingham",
+  "new": "city",
+  "reason": "the page shows the kind of figure; the area is named in the lead",
+  "source": "https://download.ons.gov.uk/downloads/datasets/TS004/editions/2021/versions/3.csv"
+ },
+ {
+  "file": "life",
+  "path": [
+   "nottingham",
+   "people",
+   "leadDe"
+  ],
+  "old": "Census 2021: 24,6 % der üblichen Einwohner (Nottingham) wurden außerhalb des UK geboren (Geburtsland, nicht Staatsangehörigkeit). Die UK-Statistik berichtet Geburtsland bzw. Pass — keine „Rassen“-Kategorien wie in den USA.",
+  "new": "Census 2021: 24,6 % der üblichen Einwohner (Nottingham) wurden außerhalb des UK geboren (Geburtsland, nicht Staatsangehörigkeit). Die ethnische Gruppe fragt die Volkszählung getrennt ab; diese Zahl zeigt nur das Geburtsland.",
+  "reason": "the census does record ethnic group; area name shortened",
+  "source": "https://www.ons.gov.uk/peoplepopulationandcommunity/culturalidentity/ethnicity/bulletins/ethnicgroupenglandandwales/census2021"
+ },
+ {
+  "file": "life",
+  "path": [
+   "nottingham",
+   "people",
+   "leadEn"
+  ],
+  "old": "Census 2021: 24.6% of usual residents (Nottingham) were born outside the UK (birthplace, not nationality). UK statistics report country of birth or passports — not U.S.-style race categories.",
+  "new": "Census 2021: 24.6% of usual residents (Nottingham) were born outside the UK (birthplace, not nationality). The census asks about ethnic group separately; this figure shows country of birth only.",
+  "reason": "the census does record ethnic group; area name shortened",
+  "source": "https://www.ons.gov.uk/peoplepopulationandcommunity/culturalidentity/ethnicity/bulletins/ethnicgroupenglandandwales/census2021"
+ },
+ {
+  "file": "life",
+  "path": [
+   "nottingham",
+   "housing",
+   "rentSrc",
+   "scope"
+  ],
+  "old": "Nottingham local authority (ONS PIPR, Sept 2025)",
+  "new": "city",
+  "reason": "the page shows the kind of figure; the area is named in the note",
+  "source": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/october2025"
+ },
+ {
+  "file": "life",
+  "path": [
+   "nottingham",
+   "housing",
+   "rentSrc",
+   "noteDe"
+  ],
+  "old": "Durchschnittliche private Monatsmiete: £998. Scope: Nottingham local authority (ONS PIPR, Sept 2025). Die Miete ist eine durchschnittliche Monatsmiete in Pfund, keine Angabe pro Quadratmeter.",
+  "new": "Durchschnittliche private Monatsmiete: 998 £. Gebiet: Stadtgebiet Nottingham (ONS PIPR, September 2025). Die Miete ist ein Monatsbetrag in Pfund, keine Angabe pro Quadratmeter.",
+  "reason": "German text with German number format and no English labels",
+  "source": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/october2025"
+ },
+ {
+  "file": "life",
+  "path": [
+   "nottingham",
+   "housing",
+   "rentSrc",
+   "noteEn"
+  ],
+  "old": "Average private monthly rent: £998. Scope: Nottingham local authority (ONS PIPR, Sept 2025). The rent is an average monthly rent in pounds, not a per-square-metre figure.",
+  "new": "Average private monthly rent: £998. Area: Nottingham local authority (ONS PIPR, September 2025). This is a monthly amount in pounds, not a per-square-metre figure.",
+  "reason": "shorter area wording, thousands separator",
+  "source": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/october2025"
+ },
+ {
+  "file": "life",
+  "path": [
+   "nottingham",
+   "housing",
+   "leadDe"
+  ],
+  "old": "Private Monatsmieten laut ONS PIPR: etwa £998 (Nottingham local authority (ONS PIPR, Sept 2025)). Kaufpreise unten als durchschnittliche Verkaufspreise (UK HPI), nicht als £/m².",
+  "new": "Private Monatsmieten laut ONS PIPR: etwa 998 £ (Stadtgebiet Nottingham, September 2025). Die Kaufpreise unten sind durchschnittliche Verkaufspreise aus dem UK House Price Index, keine Preise pro Quadratmeter.",
+  "reason": "no nested brackets or English labels in the German text",
+  "source": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/october2025"
+ },
+ {
+  "file": "life",
+  "path": [
+   "nottingham",
+   "housing",
+   "leadEn"
+  ],
+  "old": "Private monthly rents from ONS PIPR: about £998 (Nottingham local authority (ONS PIPR, Sept 2025)). Purchase prices below are average sale prices (UK HPI), not £/m².",
+  "new": "Private monthly rents from ONS PIPR: about £998 (Nottingham local authority, September 2025). The purchase prices below are average sale prices from the UK House Price Index, not prices per square metre.",
+  "reason": "no nested brackets",
+  "source": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/october2025"
+ },
+ {
+  "file": "life",
+  "path": [
+   "nottingham",
+   "housing",
+   "buySrc",
+   "scope"
+  ],
+  "old": "UK HPI region average sale price, period 2025-08",
+  "new": "city",
+  "reason": "the page shows the kind of figure",
+  "source": "https://landregistry.data.gov.uk/data/ukhpi/region/city-of-nottingham/month/2025-08.json"
+ },
+ {
+  "file": "life",
+  "path": [
+   "nottingham",
+   "housing",
+   "buySrc",
+   "noteDe"
+  ],
+  "old": "Durchschnittlicher Verkaufspreis gesamt £193046; Flat/Maisonette £130359. Keine £/m²-Angabe in dieser Quelle.",
+  "new": "Durchschnittlicher Verkaufspreis aller Wohnimmobilien: 193.046 £ (August 2025); Wohnung (Flat/Maisonette): 130.359 £. Die Quelle nennt keine Preise pro Quadratmeter.",
+  "reason": "German number format; period stated",
+  "source": "https://landregistry.data.gov.uk/data/ukhpi/region/city-of-nottingham/month/2025-08.json"
+ },
+ {
+  "file": "life",
+  "path": [
+   "nottingham",
+   "housing",
+   "buySrc",
+   "noteEn"
+  ],
+  "old": "Overall average sale price £193046; flat/maisonette £130359. This source does not publish £/m².",
+  "new": "Average sale price of all homes: £193,046 (August 2025); flat/maisonette: £130,359. This source does not publish prices per square metre.",
+  "reason": "thousands separator; period stated",
+  "source": "https://landregistry.data.gov.uk/data/ukhpi/region/city-of-nottingham/month/2025-08.json"
+ },
+ {
+  "file": "life",
+  "path": [
+   "nottingham",
+   "housing",
+   "buyHouseLabelDe"
+  ],
+  "old": "Haus / Semi Durchschnittspreis",
+  "new": "Doppelhaushälfte Durchschnittspreis",
+  "reason": "the figure is the UK HPI semi-detached average",
+  "source": "https://landregistry.data.gov.uk/data/ukhpi/region/city-of-nottingham/month/2025-08.json"
+ },
+ {
+  "file": "life",
+  "path": [
+   "nottingham",
+   "housing",
+   "buyHouseLabelEn"
+  ],
+  "old": "House / semi average sale price",
+  "new": "Semi-detached house average sale price",
+  "reason": "the figure is the UK HPI semi-detached average",
+  "source": "https://landregistry.data.gov.uk/data/ukhpi/region/city-of-nottingham/month/2025-08.json"
+ },
+ {
+  "file": "life",
+  "path": [
+   "birmingham",
+   "politics",
+   "rulesDe"
+  ],
+  "old": "Das Vereinigte Königreich ist eine konstitutionelle Monarchie mit Parlament in Westminster. Schottland, Wales und Nordirland haben devolved legislatures; England wird vor allem über das UK-Parlament und Kommunen verwaltet. Kommunalwahlen und UK-Unterhauswahlen folgen unterschiedlichen Zyklen.",
+  "new": "Das Vereinigte Königreich ist eine konstitutionelle Monarchie mit Parlament in Westminster. Schottland, Wales und Nordirland haben eigene Parlamente mit übertragenen Zuständigkeiten; England wird vor allem über das UK-Parlament und Kommunen verwaltet. Kommunalwahlen und UK-Unterhauswahlen folgen unterschiedlichen Zyklen.",
+  "reason": "English words in the German text",
+  "source": null
+ },
+ {
+  "file": "life",
+  "path": [
+   "birmingham",
+   "politics",
+   "leaningDe"
+  ],
+  "old": "Bei der UK-Unterhauswahl 2024 lagen die stärksten Parteien in diesem Stadtzuschnitt so: Labour 38.0%, Independent 14.7%, Conservative 14.3%, Reform UK 13.0%. Kommunalmehrheiten können abweichen.",
+  "new": "Bei der UK-Unterhauswahl 2024 lagen die stärksten Parteien in diesem Stadtzuschnitt so: Labour 38,0 %, Independent 14,7 %, Conservative 14,3 %, Reform UK 13,0 %. Kommunalmehrheiten können abweichen.",
+  "reason": "German decimal comma and space before %",
+  "source": null
+ },
+ {
+  "file": "life",
+  "path": [
+   "birmingham",
+   "politics",
+   "electionScope"
+  ],
+  "old": "9 constituencies: Birmingham Edgbaston; Birmingham Erdington; Birmingham Hall Green and Moseley; Birmingham Hodge Hill and Solihull North; Birmingham Ladywood; Birmingham Northfield; Birmingham Perry Barr; Birmingham Selly Oak; Birmingham Yardley",
+  "new": "city",
+  "reason": "the page shows the kind of figure; the constituencies are named in the chart note",
+  "source": "https://electionresults.parliament.uk/general-elections/6/candidacies.csv"
+ },
+ {
+  "file": "life",
+  "path": [
+   "birmingham",
+   "people",
+   "foreignLabelDe"
+  ],
+  "old": null,
+  "new": "Außerhalb des UK geboren",
+  "reason": "the figure is country of birth, not nationality",
+  "source": "https://download.ons.gov.uk/downloads/datasets/TS004/editions/2021/versions/3.csv"
+ },
+ {
+  "file": "life",
+  "path": [
+   "birmingham",
+   "people",
+   "foreignLabelEn"
+  ],
+  "old": null,
+  "new": "Born outside the UK",
+  "reason": "the figure is country of birth, not nationality",
+  "source": "https://download.ons.gov.uk/downloads/datasets/TS004/editions/2021/versions/3.csv"
+ },
+ {
+  "file": "life",
+  "path": [
+   "birmingham",
+   "people",
+   "scope"
+  ],
+  "old": "Birmingham",
+  "new": "city",
+  "reason": "the page shows the kind of figure; the area is named in the lead",
+  "source": "https://download.ons.gov.uk/downloads/datasets/TS004/editions/2021/versions/3.csv"
+ },
+ {
+  "file": "life",
+  "path": [
+   "birmingham",
+   "people",
+   "leadDe"
+  ],
+  "old": "Census 2021: 26,7 % der üblichen Einwohner (Birmingham) wurden außerhalb des UK geboren (Geburtsland, nicht Staatsangehörigkeit). Die UK-Statistik berichtet Geburtsland bzw. Pass — keine „Rassen“-Kategorien wie in den USA.",
+  "new": "Census 2021: 26,7 % der üblichen Einwohner (Birmingham) wurden außerhalb des UK geboren (Geburtsland, nicht Staatsangehörigkeit). Die ethnische Gruppe fragt die Volkszählung getrennt ab; diese Zahl zeigt nur das Geburtsland.",
+  "reason": "the census does record ethnic group; area name shortened",
+  "source": "https://www.ons.gov.uk/peoplepopulationandcommunity/culturalidentity/ethnicity/bulletins/ethnicgroupenglandandwales/census2021"
+ },
+ {
+  "file": "life",
+  "path": [
+   "birmingham",
+   "people",
+   "leadEn"
+  ],
+  "old": "Census 2021: 26.7% of usual residents (Birmingham) were born outside the UK (birthplace, not nationality). UK statistics report country of birth or passports — not U.S.-style race categories.",
+  "new": "Census 2021: 26.7% of usual residents (Birmingham) were born outside the UK (birthplace, not nationality). The census asks about ethnic group separately; this figure shows country of birth only.",
+  "reason": "the census does record ethnic group; area name shortened",
+  "source": "https://www.ons.gov.uk/peoplepopulationandcommunity/culturalidentity/ethnicity/bulletins/ethnicgroupenglandandwales/census2021"
+ },
+ {
+  "file": "life",
+  "path": [
+   "birmingham",
+   "housing",
+   "rentSrc",
+   "scope"
+  ],
+  "old": "Birmingham local authority (ONS PIPR, Sept 2025)",
+  "new": "city",
+  "reason": "the page shows the kind of figure; the area is named in the note",
+  "source": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/october2025"
+ },
+ {
+  "file": "life",
+  "path": [
+   "birmingham",
+   "housing",
+   "rentSrc",
+   "noteDe"
+  ],
+  "old": "Durchschnittliche private Monatsmiete: £1070. Scope: Birmingham local authority (ONS PIPR, Sept 2025). Die Miete ist eine durchschnittliche Monatsmiete in Pfund, keine Angabe pro Quadratmeter.",
+  "new": "Durchschnittliche private Monatsmiete: 1.070 £. Gebiet: Stadtgebiet Birmingham (ONS PIPR, September 2025). Die Miete ist ein Monatsbetrag in Pfund, keine Angabe pro Quadratmeter.",
+  "reason": "German text with German number format and no English labels",
+  "source": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/october2025"
+ },
+ {
+  "file": "life",
+  "path": [
+   "birmingham",
+   "housing",
+   "rentSrc",
+   "noteEn"
+  ],
+  "old": "Average private monthly rent: £1070. Scope: Birmingham local authority (ONS PIPR, Sept 2025). The rent is an average monthly rent in pounds, not a per-square-metre figure.",
+  "new": "Average private monthly rent: £1,070. Area: Birmingham local authority (ONS PIPR, September 2025). This is a monthly amount in pounds, not a per-square-metre figure.",
+  "reason": "shorter area wording, thousands separator",
+  "source": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/october2025"
+ },
+ {
+  "file": "life",
+  "path": [
+   "birmingham",
+   "housing",
+   "leadDe"
+  ],
+  "old": "Private Monatsmieten laut ONS PIPR: etwa £1070 (Birmingham local authority (ONS PIPR, Sept 2025)). Kaufpreise unten als durchschnittliche Verkaufspreise (UK HPI), nicht als £/m².",
+  "new": "Private Monatsmieten laut ONS PIPR: etwa 1.070 £ (Stadtgebiet Birmingham, September 2025). Die Kaufpreise unten sind durchschnittliche Verkaufspreise aus dem UK House Price Index, keine Preise pro Quadratmeter.",
+  "reason": "no nested brackets or English labels in the German text",
+  "source": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/october2025"
+ },
+ {
+  "file": "life",
+  "path": [
+   "birmingham",
+   "housing",
+   "leadEn"
+  ],
+  "old": "Private monthly rents from ONS PIPR: about £1070 (Birmingham local authority (ONS PIPR, Sept 2025)). Purchase prices below are average sale prices (UK HPI), not £/m².",
+  "new": "Private monthly rents from ONS PIPR: about £1,070 (Birmingham local authority, September 2025). The purchase prices below are average sale prices from the UK House Price Index, not prices per square metre.",
+  "reason": "no nested brackets",
+  "source": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/october2025"
+ },
+ {
+  "file": "life",
+  "path": [
+   "birmingham",
+   "housing",
+   "buySrc",
+   "scope"
+  ],
+  "old": "UK HPI region average sale price, period 2025-08",
+  "new": "city",
+  "reason": "the page shows the kind of figure",
+  "source": "https://landregistry.data.gov.uk/data/ukhpi/region/birmingham/month/2025-08.json"
+ },
+ {
+  "file": "life",
+  "path": [
+   "birmingham",
+   "housing",
+   "buySrc",
+   "noteDe"
+  ],
+  "old": "Durchschnittlicher Verkaufspreis gesamt £231366; Flat/Maisonette £147425. Keine £/m²-Angabe in dieser Quelle.",
+  "new": "Durchschnittlicher Verkaufspreis aller Wohnimmobilien: 231.366 £ (August 2025); Wohnung (Flat/Maisonette): 147.425 £. Die Quelle nennt keine Preise pro Quadratmeter.",
+  "reason": "German number format; period stated",
+  "source": "https://landregistry.data.gov.uk/data/ukhpi/region/birmingham/month/2025-08.json"
+ },
+ {
+  "file": "life",
+  "path": [
+   "birmingham",
+   "housing",
+   "buySrc",
+   "noteEn"
+  ],
+  "old": "Overall average sale price £231366; flat/maisonette £147425. This source does not publish £/m².",
+  "new": "Average sale price of all homes: £231,366 (August 2025); flat/maisonette: £147,425. This source does not publish prices per square metre.",
+  "reason": "thousands separator; period stated",
+  "source": "https://landregistry.data.gov.uk/data/ukhpi/region/birmingham/month/2025-08.json"
+ },
+ {
+  "file": "life",
+  "path": [
+   "birmingham",
+   "housing",
+   "buyHouseLabelDe"
+  ],
+  "old": "Haus / Semi Durchschnittspreis",
+  "new": "Doppelhaushälfte Durchschnittspreis",
+  "reason": "the figure is the UK HPI semi-detached average",
+  "source": "https://landregistry.data.gov.uk/data/ukhpi/region/birmingham/month/2025-08.json"
+ },
+ {
+  "file": "life",
+  "path": [
+   "birmingham",
+   "housing",
+   "buyHouseLabelEn"
+  ],
+  "old": "House / semi average sale price",
+  "new": "Semi-detached house average sale price",
+  "reason": "the figure is the UK HPI semi-detached average",
+  "source": "https://landregistry.data.gov.uk/data/ukhpi/region/birmingham/month/2025-08.json"
+ },
+ {
+  "file": "life",
+  "path": [
+   "cambridge",
+   "politics",
+   "rulesDe"
+  ],
+  "old": "Das Vereinigte Königreich ist eine konstitutionelle Monarchie mit Parlament in Westminster. Schottland, Wales und Nordirland haben devolved legislatures; England wird vor allem über das UK-Parlament und Kommunen verwaltet. Kommunalwahlen und UK-Unterhauswahlen folgen unterschiedlichen Zyklen.",
+  "new": "Das Vereinigte Königreich ist eine konstitutionelle Monarchie mit Parlament in Westminster. Schottland, Wales und Nordirland haben eigene Parlamente mit übertragenen Zuständigkeiten; England wird vor allem über das UK-Parlament und Kommunen verwaltet. Kommunalwahlen und UK-Unterhauswahlen folgen unterschiedlichen Zyklen.",
+  "reason": "English words in the German text",
+  "source": null
+ },
+ {
+  "file": "life",
+  "path": [
+   "cambridge",
+   "politics",
+   "leaningDe"
+  ],
+  "old": "Bei der UK-Unterhauswahl 2024 lagen die stärksten Parteien in diesem Stadtzuschnitt so: Labour 46.6%, Liberal Democrats 20.3%, Green Party 16.3%, Conservative 12.0%. Kommunalmehrheiten können abweichen.",
+  "new": "Bei der UK-Unterhauswahl 2024 lagen die stärksten Parteien in diesem Stadtzuschnitt so: Labour 46,6 %, Liberal Democrats 20,3 %, Green Party 16,3 %, Conservative 12,0 %. Kommunalmehrheiten können abweichen.",
+  "reason": "German decimal comma and space before %",
+  "source": null
+ },
+ {
+  "file": "life",
+  "path": [
+   "cambridge",
+   "politics",
+   "electionScope"
+  ],
+  "old": "1 constituencies: Cambridge",
+  "new": "city",
+  "reason": "the page shows the kind of figure; the constituencies are named in the chart note",
+  "source": "https://electionresults.parliament.uk/general-elections/6/candidacies.csv"
+ },
+ {
+  "file": "life",
+  "path": [
+   "cambridge",
+   "people",
+   "foreignLabelDe"
+  ],
+  "old": null,
+  "new": "Außerhalb des UK geboren",
+  "reason": "the figure is country of birth, not nationality",
+  "source": "https://download.ons.gov.uk/downloads/datasets/TS004/editions/2021/versions/3.csv"
+ },
+ {
+  "file": "life",
+  "path": [
+   "cambridge",
+   "people",
+   "foreignLabelEn"
+  ],
+  "old": null,
+  "new": "Born outside the UK",
+  "reason": "the figure is country of birth, not nationality",
+  "source": "https://download.ons.gov.uk/downloads/datasets/TS004/editions/2021/versions/3.csv"
+ },
+ {
+  "file": "life",
+  "path": [
+   "cambridge",
+   "people",
+   "scope"
+  ],
+  "old": "Cambridge",
+  "new": "city",
+  "reason": "the page shows the kind of figure; the area is named in the lead",
+  "source": "https://download.ons.gov.uk/downloads/datasets/TS004/editions/2021/versions/3.csv"
+ },
+ {
+  "file": "life",
+  "path": [
+   "cambridge",
+   "people",
+   "leadDe"
+  ],
+  "old": "Census 2021: 38,0 % der üblichen Einwohner (Cambridge) wurden außerhalb des UK geboren (Geburtsland, nicht Staatsangehörigkeit). Die UK-Statistik berichtet Geburtsland bzw. Pass — keine „Rassen“-Kategorien wie in den USA.",
+  "new": "Census 2021: 38,0 % der üblichen Einwohner (Cambridge) wurden außerhalb des UK geboren (Geburtsland, nicht Staatsangehörigkeit). Die ethnische Gruppe fragt die Volkszählung getrennt ab; diese Zahl zeigt nur das Geburtsland.",
+  "reason": "the census does record ethnic group; area name shortened",
+  "source": "https://www.ons.gov.uk/peoplepopulationandcommunity/culturalidentity/ethnicity/bulletins/ethnicgroupenglandandwales/census2021"
+ },
+ {
+  "file": "life",
+  "path": [
+   "cambridge",
+   "people",
+   "leadEn"
+  ],
+  "old": "Census 2021: 38.0% of usual residents (Cambridge) were born outside the UK (birthplace, not nationality). UK statistics report country of birth or passports — not U.S.-style race categories.",
+  "new": "Census 2021: 38.0% of usual residents (Cambridge) were born outside the UK (birthplace, not nationality). The census asks about ethnic group separately; this figure shows country of birth only.",
+  "reason": "the census does record ethnic group; area name shortened",
+  "source": "https://www.ons.gov.uk/peoplepopulationandcommunity/culturalidentity/ethnicity/bulletins/ethnicgroupenglandandwales/census2021"
+ },
+ {
+  "file": "life",
+  "path": [
+   "cambridge",
+   "housing",
+   "rentSrc",
+   "scope"
+  ],
+  "old": "Cambridge local authority (ONS PIPR, Sept 2025)",
+  "new": "city",
+  "reason": "the page shows the kind of figure; the area is named in the note",
+  "source": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/october2025"
+ },
+ {
+  "file": "life",
+  "path": [
+   "cambridge",
+   "housing",
+   "rentSrc",
+   "noteDe"
+  ],
+  "old": "Durchschnittliche private Monatsmiete: £1772. Scope: Cambridge local authority (ONS PIPR, Sept 2025). Die Miete ist eine durchschnittliche Monatsmiete in Pfund, keine Angabe pro Quadratmeter.",
+  "new": "Durchschnittliche private Monatsmiete: 1.772 £. Gebiet: Stadtgebiet Cambridge (ONS PIPR, September 2025). Die Miete ist ein Monatsbetrag in Pfund, keine Angabe pro Quadratmeter.",
+  "reason": "German text with German number format and no English labels",
+  "source": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/october2025"
+ },
+ {
+  "file": "life",
+  "path": [
+   "cambridge",
+   "housing",
+   "rentSrc",
+   "noteEn"
+  ],
+  "old": "Average private monthly rent: £1772. Scope: Cambridge local authority (ONS PIPR, Sept 2025). The rent is an average monthly rent in pounds, not a per-square-metre figure.",
+  "new": "Average private monthly rent: £1,772. Area: Cambridge local authority (ONS PIPR, September 2025). This is a monthly amount in pounds, not a per-square-metre figure.",
+  "reason": "shorter area wording, thousands separator",
+  "source": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/october2025"
+ },
+ {
+  "file": "life",
+  "path": [
+   "cambridge",
+   "housing",
+   "leadDe"
+  ],
+  "old": "Private Monatsmieten laut ONS PIPR: etwa £1772 (Cambridge local authority (ONS PIPR, Sept 2025)). Kaufpreise unten als durchschnittliche Verkaufspreise (UK HPI), nicht als £/m².",
+  "new": "Private Monatsmieten laut ONS PIPR: etwa 1.772 £ (Stadtgebiet Cambridge, September 2025). Die Kaufpreise unten sind durchschnittliche Verkaufspreise aus dem UK House Price Index, keine Preise pro Quadratmeter.",
+  "reason": "no nested brackets or English labels in the German text",
+  "source": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/october2025"
+ },
+ {
+  "file": "life",
+  "path": [
+   "cambridge",
+   "housing",
+   "leadEn"
+  ],
+  "old": "Private monthly rents from ONS PIPR: about £1772 (Cambridge local authority (ONS PIPR, Sept 2025)). Purchase prices below are average sale prices (UK HPI), not £/m².",
+  "new": "Private monthly rents from ONS PIPR: about £1,772 (Cambridge local authority, September 2025). The purchase prices below are average sale prices from the UK House Price Index, not prices per square metre.",
+  "reason": "no nested brackets",
+  "source": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/october2025"
+ },
+ {
+  "file": "life",
+  "path": [
+   "cambridge",
+   "housing",
+   "buySrc",
+   "scope"
+  ],
+  "old": "UK HPI region average sale price, period 2025-08",
+  "new": "city",
+  "reason": "the page shows the kind of figure",
+  "source": "https://landregistry.data.gov.uk/data/ukhpi/region/cambridge/month/2025-08.json"
+ },
+ {
+  "file": "life",
+  "path": [
+   "cambridge",
+   "housing",
+   "buySrc",
+   "noteDe"
+  ],
+  "old": "Durchschnittlicher Verkaufspreis gesamt £480868; Flat/Maisonette £309073. Keine £/m²-Angabe in dieser Quelle.",
+  "new": "Durchschnittlicher Verkaufspreis aller Wohnimmobilien: 480.868 £ (August 2025); Wohnung (Flat/Maisonette): 309.073 £. Die Quelle nennt keine Preise pro Quadratmeter.",
+  "reason": "German number format; period stated",
+  "source": "https://landregistry.data.gov.uk/data/ukhpi/region/cambridge/month/2025-08.json"
+ },
+ {
+  "file": "life",
+  "path": [
+   "cambridge",
+   "housing",
+   "buySrc",
+   "noteEn"
+  ],
+  "old": "Overall average sale price £480868; flat/maisonette £309073. This source does not publish £/m².",
+  "new": "Average sale price of all homes: £480,868 (August 2025); flat/maisonette: £309,073. This source does not publish prices per square metre.",
+  "reason": "thousands separator; period stated",
+  "source": "https://landregistry.data.gov.uk/data/ukhpi/region/cambridge/month/2025-08.json"
+ },
+ {
+  "file": "life",
+  "path": [
+   "cambridge",
+   "housing",
+   "buyHouseLabelDe"
+  ],
+  "old": "Haus / Semi Durchschnittspreis",
+  "new": "Doppelhaushälfte Durchschnittspreis",
+  "reason": "the figure is the UK HPI semi-detached average",
+  "source": "https://landregistry.data.gov.uk/data/ukhpi/region/cambridge/month/2025-08.json"
+ },
+ {
+  "file": "life",
+  "path": [
+   "cambridge",
+   "housing",
+   "buyHouseLabelEn"
+  ],
+  "old": "House / semi average sale price",
+  "new": "Semi-detached house average sale price",
+  "reason": "the figure is the UK HPI semi-detached average",
+  "source": "https://landregistry.data.gov.uk/data/ukhpi/region/cambridge/month/2025-08.json"
+ },
+ {
+  "file": "life",
+  "path": [
+   "london",
+   "politics",
+   "rulesDe"
+  ],
+  "old": "Das Vereinigte Königreich ist eine konstitutionelle Monarchie mit Parlament in Westminster. Schottland, Wales und Nordirland haben devolved legislatures; England wird vor allem über das UK-Parlament und Kommunen verwaltet. Kommunalwahlen und UK-Unterhauswahlen folgen unterschiedlichen Zyklen.",
+  "new": "Das Vereinigte Königreich ist eine konstitutionelle Monarchie mit Parlament in Westminster. Schottland, Wales und Nordirland haben eigene Parlamente mit übertragenen Zuständigkeiten; England wird vor allem über das UK-Parlament und Kommunen verwaltet. Kommunalwahlen und UK-Unterhauswahlen folgen unterschiedlichen Zyklen.",
+  "reason": "English words in the German text",
+  "source": null
+ },
+ {
+  "file": "life",
+  "path": [
+   "london",
+   "politics",
+   "leaningDe"
+  ],
+  "old": "Bei der UK-Unterhauswahl 2024 lagen die stärksten Parteien in diesem Stadtzuschnitt so: Labour 43.0%, Conservative 20.5%, Liberal Democrats 11.0%, Green Party 10.1%. Kommunalmehrheiten können abweichen.",
+  "new": "Bei der UK-Unterhauswahl 2024 lagen die stärksten Parteien in diesem Stadtzuschnitt so: Labour 43,0 %, Conservative 20,5 %, Liberal Democrats 11,0 %, Green Party 10,1 %. Kommunalmehrheiten können abweichen.",
+  "reason": "German decimal comma and space before %",
+  "source": null
+ },
+ {
+  "file": "life",
+  "path": [
+   "london",
+   "politics",
+   "electionScope"
+  ],
+  "old": "Greater London constituencies (aggregated)",
+  "new": "region",
+  "reason": "the page shows the kind of figure; the constituencies are named in the chart note",
+  "source": "https://electionresults.parliament.uk/general-elections/6/candidacies.csv"
+ },
+ {
+  "file": "life",
+  "path": [
+   "london",
+   "people",
+   "foreignLabelDe"
+  ],
+  "old": null,
+  "new": "Außerhalb des UK geboren",
+  "reason": "the figure is country of birth, not nationality",
+  "source": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/bulletins/internationalmigrationenglandandwales/census2021"
+ },
+ {
+  "file": "life",
+  "path": [
+   "london",
+   "people",
+   "foreignLabelEn"
+  ],
+  "old": null,
+  "new": "Born outside the UK",
+  "reason": "the figure is country of birth, not nationality",
+  "source": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/bulletins/internationalmigrationenglandandwales/census2021"
+ },
+ {
+  "file": "life",
+  "path": [
+   "london",
+   "people",
+   "scope"
+  ],
+  "old": "Greater London (all London boroughs / ONS region)",
+  "new": "region",
+  "reason": "the page shows the kind of figure; the area is named in the lead",
+  "source": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/bulletins/internationalmigrationenglandandwales/census2021"
+ },
+ {
+  "file": "life",
+  "path": [
+   "london",
+   "people",
+   "leadDe"
+  ],
+  "old": "Census 2021: 40,6 % der üblichen Einwohner (Greater London (all London boroughs / ONS region)) wurden außerhalb des UK geboren (Geburtsland, nicht Staatsangehörigkeit). Die UK-Statistik berichtet Geburtsland bzw. Pass — keine „Rassen“-Kategorien wie in den USA.",
+  "new": "Census 2021: 40,6 % der üblichen Einwohner (Greater London) wurden außerhalb des UK geboren (Geburtsland, nicht Staatsangehörigkeit). Die ethnische Gruppe fragt die Volkszählung getrennt ab; diese Zahl zeigt nur das Geburtsland.",
+  "reason": "the census does record ethnic group; area name shortened",
+  "source": "https://www.ons.gov.uk/peoplepopulationandcommunity/culturalidentity/ethnicity/bulletins/ethnicgroupenglandandwales/census2021"
+ },
+ {
+  "file": "life",
+  "path": [
+   "london",
+   "people",
+   "leadEn"
+  ],
+  "old": "Census 2021: 40.6% of usual residents (Greater London (all London boroughs / ONS region)) were born outside the UK (birthplace, not nationality). UK statistics report country of birth or passports — not U.S.-style race categories.",
+  "new": "Census 2021: 40.6% of usual residents (Greater London) were born outside the UK (birthplace, not nationality). The census asks about ethnic group separately; this figure shows country of birth only.",
+  "reason": "the census does record ethnic group; area name shortened",
+  "source": "https://www.ons.gov.uk/peoplepopulationandcommunity/culturalidentity/ethnicity/bulletins/ethnicgroupenglandandwales/census2021"
+ },
+ {
+  "file": "life",
+  "path": [
+   "london",
+   "housing",
+   "rentSrc",
+   "scope"
+  ],
+  "old": "Greater London region (ONS PIPR, Sept 2025)",
+  "new": "region",
+  "reason": "the page shows the kind of figure; the area is named in the note",
+  "source": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/october2025"
+ },
+ {
+  "file": "life",
+  "path": [
+   "london",
+   "housing",
+   "rentSrc",
+   "noteDe"
+  ],
+  "old": "Durchschnittliche private Monatsmiete: £2260. Scope: Greater London region (ONS PIPR, Sept 2025). Die Miete ist eine durchschnittliche Monatsmiete in Pfund, keine Angabe pro Quadratmeter.",
+  "new": "Durchschnittliche private Monatsmiete: 2.260 £. Gebiet: Region London (ONS PIPR, September 2025). Die Miete ist ein Monatsbetrag in Pfund, keine Angabe pro Quadratmeter.",
+  "reason": "German text with German number format and no English labels",
+  "source": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/october2025"
+ },
+ {
+  "file": "life",
+  "path": [
+   "london",
+   "housing",
+   "rentSrc",
+   "noteEn"
+  ],
+  "old": "Average private monthly rent: £2260. Scope: Greater London region (ONS PIPR, Sept 2025). The rent is an average monthly rent in pounds, not a per-square-metre figure.",
+  "new": "Average private monthly rent: £2,260. Area: London region (ONS PIPR, September 2025). This is a monthly amount in pounds, not a per-square-metre figure.",
+  "reason": "shorter area wording, thousands separator",
+  "source": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/october2025"
+ },
+ {
+  "file": "life",
+  "path": [
+   "london",
+   "housing",
+   "leadDe"
+  ],
+  "old": "Private Monatsmieten laut ONS PIPR: etwa £2260 (Greater London region (ONS PIPR, Sept 2025)). Kaufpreise unten als durchschnittliche Verkaufspreise (UK HPI), nicht als £/m².",
+  "new": "Private Monatsmieten laut ONS PIPR: etwa 2.260 £ (Region London, September 2025). Die Kaufpreise unten sind durchschnittliche Verkaufspreise aus dem UK House Price Index, keine Preise pro Quadratmeter.",
+  "reason": "no nested brackets or English labels in the German text",
+  "source": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/october2025"
+ },
+ {
+  "file": "life",
+  "path": [
+   "london",
+   "housing",
+   "leadEn"
+  ],
+  "old": "Private monthly rents from ONS PIPR: about £2260 (Greater London region (ONS PIPR, Sept 2025)). Purchase prices below are average sale prices (UK HPI), not £/m².",
+  "new": "Private monthly rents from ONS PIPR: about £2,260 (London region, September 2025). The purchase prices below are average sale prices from the UK House Price Index, not prices per square metre.",
+  "reason": "no nested brackets",
+  "source": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/october2025"
+ },
+ {
+  "file": "life",
+  "path": [
+   "london",
+   "housing",
+   "buySrc",
+   "scope"
+  ],
+  "old": "UK HPI region average sale price, period 2025-08",
+  "new": "region",
+  "reason": "the page shows the kind of figure",
+  "source": "https://landregistry.data.gov.uk/data/ukhpi/region/london/month/2025-08.json"
+ },
+ {
+  "file": "life",
+  "path": [
+   "london",
+   "housing",
+   "buySrc",
+   "noteDe"
+  ],
+  "old": "Durchschnittlicher Verkaufspreis gesamt £567115; Flat/Maisonette £449962. Keine £/m²-Angabe in dieser Quelle.",
+  "new": "Durchschnittlicher Verkaufspreis aller Wohnimmobilien: 567.115 £ (August 2025); Wohnung (Flat/Maisonette): 449.962 £. Die Quelle nennt keine Preise pro Quadratmeter.",
+  "reason": "German number format; period stated",
+  "source": "https://landregistry.data.gov.uk/data/ukhpi/region/london/month/2025-08.json"
+ },
+ {
+  "file": "life",
+  "path": [
+   "london",
+   "housing",
+   "buySrc",
+   "noteEn"
+  ],
+  "old": "Overall average sale price £567115; flat/maisonette £449962. This source does not publish £/m².",
+  "new": "Average sale price of all homes: £567,115 (August 2025); flat/maisonette: £449,962. This source does not publish prices per square metre.",
+  "reason": "thousands separator; period stated",
+  "source": "https://landregistry.data.gov.uk/data/ukhpi/region/london/month/2025-08.json"
+ },
+ {
+  "file": "life",
+  "path": [
+   "london",
+   "housing",
+   "buyHouseLabelDe"
+  ],
+  "old": "Haus / Semi Durchschnittspreis",
+  "new": "Doppelhaushälfte Durchschnittspreis",
+  "reason": "the figure is the UK HPI semi-detached average",
+  "source": "https://landregistry.data.gov.uk/data/ukhpi/region/london/month/2025-08.json"
+ },
+ {
+  "file": "life",
+  "path": [
+   "london",
+   "housing",
+   "buyHouseLabelEn"
+  ],
+  "old": "House / semi average sale price",
+  "new": "Semi-detached house average sale price",
+  "reason": "the figure is the UK HPI semi-detached average",
+  "source": "https://landregistry.data.gov.uk/data/ukhpi/region/london/month/2025-08.json"
+ },
+ {
+  "file": "life",
+  "path": [
+   "brighton",
+   "politics",
+   "rulesDe"
+  ],
+  "old": "Das Vereinigte Königreich ist eine konstitutionelle Monarchie mit Parlament in Westminster. Schottland, Wales und Nordirland haben devolved legislatures; England wird vor allem über das UK-Parlament und Kommunen verwaltet. Kommunalwahlen und UK-Unterhauswahlen folgen unterschiedlichen Zyklen.",
+  "new": "Das Vereinigte Königreich ist eine konstitutionelle Monarchie mit Parlament in Westminster. Schottland, Wales und Nordirland haben eigene Parlamente mit übertragenen Zuständigkeiten; England wird vor allem über das UK-Parlament und Kommunen verwaltet. Kommunalwahlen und UK-Unterhauswahlen folgen unterschiedlichen Zyklen.",
+  "reason": "English words in the German text",
+  "source": null
+ },
+ {
+  "file": "life",
+  "path": [
+   "brighton",
+   "politics",
+   "leaningDe"
+  ],
+  "old": "Bei der UK-Unterhauswahl 2024 lagen die stärksten Parteien in diesem Stadtzuschnitt so: Green Party 39.6%, Labour 34.8%, Conservative 13.1%, Liberal Democrats 6.0%. Kommunalmehrheiten können abweichen.",
+  "new": "Bei der UK-Unterhauswahl 2024 lagen die stärksten Parteien in diesem Stadtzuschnitt so: Green Party 39,6 %, Labour 34,8 %, Conservative 13,1 %, Liberal Democrats 6,0 %. Kommunalmehrheiten können abweichen.",
+  "reason": "German decimal comma and space before %",
+  "source": null
+ },
+ {
+  "file": "life",
+  "path": [
+   "brighton",
+   "politics",
+   "electionScope"
+  ],
+  "old": "2 constituencies: Brighton Kemptown and Peacehaven; Brighton Pavilion",
+  "new": "city",
+  "reason": "the page shows the kind of figure; the constituencies are named in the chart note",
+  "source": "https://electionresults.parliament.uk/general-elections/6/candidacies.csv"
+ },
+ {
+  "file": "life",
+  "path": [
+   "brighton",
+   "people",
+   "foreignLabelDe"
+  ],
+  "old": null,
+  "new": "Außerhalb des UK geboren",
+  "reason": "the figure is country of birth, not nationality",
+  "source": "https://download.ons.gov.uk/downloads/datasets/TS004/editions/2021/versions/3.csv"
+ },
+ {
+  "file": "life",
+  "path": [
+   "brighton",
+   "people",
+   "foreignLabelEn"
+  ],
+  "old": null,
+  "new": "Born outside the UK",
+  "reason": "the figure is country of birth, not nationality",
+  "source": "https://download.ons.gov.uk/downloads/datasets/TS004/editions/2021/versions/3.csv"
+ },
+ {
+  "file": "life",
+  "path": [
+   "brighton",
+   "people",
+   "scope"
+  ],
+  "old": "Brighton and Hove",
+  "new": "city",
+  "reason": "the page shows the kind of figure; the area is named in the lead",
+  "source": "https://download.ons.gov.uk/downloads/datasets/TS004/editions/2021/versions/3.csv"
+ },
+ {
+  "file": "life",
+  "path": [
+   "brighton",
+   "people",
+   "leadDe"
+  ],
+  "old": "Census 2021: 19,6 % der üblichen Einwohner (Brighton and Hove) wurden außerhalb des UK geboren (Geburtsland, nicht Staatsangehörigkeit). Die UK-Statistik berichtet Geburtsland bzw. Pass — keine „Rassen“-Kategorien wie in den USA.",
+  "new": "Census 2021: 19,6 % der üblichen Einwohner (Brighton and Hove) wurden außerhalb des UK geboren (Geburtsland, nicht Staatsangehörigkeit). Die ethnische Gruppe fragt die Volkszählung getrennt ab; diese Zahl zeigt nur das Geburtsland.",
+  "reason": "the census does record ethnic group; area name shortened",
+  "source": "https://www.ons.gov.uk/peoplepopulationandcommunity/culturalidentity/ethnicity/bulletins/ethnicgroupenglandandwales/census2021"
+ },
+ {
+  "file": "life",
+  "path": [
+   "brighton",
+   "people",
+   "leadEn"
+  ],
+  "old": "Census 2021: 19.6% of usual residents (Brighton and Hove) were born outside the UK (birthplace, not nationality). UK statistics report country of birth or passports — not U.S.-style race categories.",
+  "new": "Census 2021: 19.6% of usual residents (Brighton and Hove) were born outside the UK (birthplace, not nationality). The census asks about ethnic group separately; this figure shows country of birth only.",
+  "reason": "the census does record ethnic group; area name shortened",
+  "source": "https://www.ons.gov.uk/peoplepopulationandcommunity/culturalidentity/ethnicity/bulletins/ethnicgroupenglandandwales/census2021"
+ },
+ {
+  "file": "life",
+  "path": [
+   "brighton",
+   "housing",
+   "rentSrc",
+   "scope"
+  ],
+  "old": "Brighton and Hove local authority (ONS PIPR, Sept 2025)",
+  "new": "city",
+  "reason": "the page shows the kind of figure; the area is named in the note",
+  "source": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/october2025"
+ },
+ {
+  "file": "life",
+  "path": [
+   "brighton",
+   "housing",
+   "rentSrc",
+   "noteDe"
+  ],
+  "old": "Durchschnittliche private Monatsmiete: £1830. Scope: Brighton and Hove local authority (ONS PIPR, Sept 2025). Die Miete ist eine durchschnittliche Monatsmiete in Pfund, keine Angabe pro Quadratmeter.",
+  "new": "Durchschnittliche private Monatsmiete: 1.830 £. Gebiet: Stadtgebiet Brighton (ONS PIPR, September 2025). Die Miete ist ein Monatsbetrag in Pfund, keine Angabe pro Quadratmeter.",
+  "reason": "German text with German number format and no English labels",
+  "source": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/october2025"
+ },
+ {
+  "file": "life",
+  "path": [
+   "brighton",
+   "housing",
+   "rentSrc",
+   "noteEn"
+  ],
+  "old": "Average private monthly rent: £1830. Scope: Brighton and Hove local authority (ONS PIPR, Sept 2025). The rent is an average monthly rent in pounds, not a per-square-metre figure.",
+  "new": "Average private monthly rent: £1,830. Area: Brighton local authority (ONS PIPR, September 2025). This is a monthly amount in pounds, not a per-square-metre figure.",
+  "reason": "shorter area wording, thousands separator",
+  "source": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/october2025"
+ },
+ {
+  "file": "life",
+  "path": [
+   "brighton",
+   "housing",
+   "leadDe"
+  ],
+  "old": "Private Monatsmieten laut ONS PIPR: etwa £1830 (Brighton and Hove local authority (ONS PIPR, Sept 2025)). Kaufpreise unten als durchschnittliche Verkaufspreise (UK HPI), nicht als £/m².",
+  "new": "Private Monatsmieten laut ONS PIPR: etwa 1.830 £ (Stadtgebiet Brighton, September 2025). Die Kaufpreise unten sind durchschnittliche Verkaufspreise aus dem UK House Price Index, keine Preise pro Quadratmeter.",
+  "reason": "no nested brackets or English labels in the German text",
+  "source": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/october2025"
+ },
+ {
+  "file": "life",
+  "path": [
+   "brighton",
+   "housing",
+   "leadEn"
+  ],
+  "old": "Private monthly rents from ONS PIPR: about £1830 (Brighton and Hove local authority (ONS PIPR, Sept 2025)). Purchase prices below are average sale prices (UK HPI), not £/m².",
+  "new": "Private monthly rents from ONS PIPR: about £1,830 (Brighton local authority, September 2025). The purchase prices below are average sale prices from the UK House Price Index, not prices per square metre.",
+  "reason": "no nested brackets",
+  "source": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/october2025"
+ },
+ {
+  "file": "life",
+  "path": [
+   "brighton",
+   "housing",
+   "buySrc",
+   "scope"
+  ],
+  "old": "UK HPI region average sale price, period 2025-08",
+  "new": "city",
+  "reason": "the page shows the kind of figure",
+  "source": "https://landregistry.data.gov.uk/data/ukhpi/region/brighton-and-hove/month/2025-08.json"
+ },
+ {
+  "file": "life",
+  "path": [
+   "brighton",
+   "housing",
+   "buySrc",
+   "noteDe"
+  ],
+  "old": "Durchschnittlicher Verkaufspreis gesamt £416969; Flat/Maisonette £307241. Keine £/m²-Angabe in dieser Quelle.",
+  "new": "Durchschnittlicher Verkaufspreis aller Wohnimmobilien: 416.969 £ (August 2025); Wohnung (Flat/Maisonette): 307.241 £. Die Quelle nennt keine Preise pro Quadratmeter.",
+  "reason": "German number format; period stated",
+  "source": "https://landregistry.data.gov.uk/data/ukhpi/region/brighton-and-hove/month/2025-08.json"
+ },
+ {
+  "file": "life",
+  "path": [
+   "brighton",
+   "housing",
+   "buySrc",
+   "noteEn"
+  ],
+  "old": "Overall average sale price £416969; flat/maisonette £307241. This source does not publish £/m².",
+  "new": "Average sale price of all homes: £416,969 (August 2025); flat/maisonette: £307,241. This source does not publish prices per square metre.",
+  "reason": "thousands separator; period stated",
+  "source": "https://landregistry.data.gov.uk/data/ukhpi/region/brighton-and-hove/month/2025-08.json"
+ },
+ {
+  "file": "life",
+  "path": [
+   "brighton",
+   "housing",
+   "buyHouseLabelDe"
+  ],
+  "old": "Haus / Semi Durchschnittspreis",
+  "new": "Doppelhaushälfte Durchschnittspreis",
+  "reason": "the figure is the UK HPI semi-detached average",
+  "source": "https://landregistry.data.gov.uk/data/ukhpi/region/brighton-and-hove/month/2025-08.json"
+ },
+ {
+  "file": "life",
+  "path": [
+   "brighton",
+   "housing",
+   "buyHouseLabelEn"
+  ],
+  "old": "House / semi average sale price",
+  "new": "Semi-detached house average sale price",
+  "reason": "the figure is the UK HPI semi-detached average",
+  "source": "https://landregistry.data.gov.uk/data/ukhpi/region/brighton-and-hove/month/2025-08.json"
+ },
+ {
+  "file": "life",
+  "path": [
+   "bristol",
+   "politics",
+   "rulesDe"
+  ],
+  "old": "Das Vereinigte Königreich ist eine konstitutionelle Monarchie mit Parlament in Westminster. Schottland, Wales und Nordirland haben devolved legislatures; England wird vor allem über das UK-Parlament und Kommunen verwaltet. Kommunalwahlen und UK-Unterhauswahlen folgen unterschiedlichen Zyklen.",
+  "new": "Das Vereinigte Königreich ist eine konstitutionelle Monarchie mit Parlament in Westminster. Schottland, Wales und Nordirland haben eigene Parlamente mit übertragenen Zuständigkeiten; England wird vor allem über das UK-Parlament und Kommunen verwaltet. Kommunalwahlen und UK-Unterhauswahlen folgen unterschiedlichen Zyklen.",
+  "reason": "English words in the German text",
+  "source": null
+ },
+ {
+  "file": "life",
+  "path": [
+   "bristol",
+   "politics",
+   "leaningDe"
+  ],
+  "old": "Bei der UK-Unterhauswahl 2024 lagen die stärksten Parteien in diesem Stadtzuschnitt so: Labour 43.2%, Green Party 29.4%, Conservative 11.8%, Reform UK 8.0%. Kommunalmehrheiten können abweichen.",
+  "new": "Bei der UK-Unterhauswahl 2024 lagen die stärksten Parteien in diesem Stadtzuschnitt so: Labour 43,2 %, Green Party 29,4 %, Conservative 11,8 %, Reform UK 8,0 %. Kommunalmehrheiten können abweichen.",
+  "reason": "German decimal comma and space before %",
+  "source": null
+ },
+ {
+  "file": "life",
+  "path": [
+   "bristol",
+   "politics",
+   "electionScope"
+  ],
+  "old": "5 constituencies: Bristol Central; Bristol East; Bristol North East; Bristol North West; Bristol South",
+  "new": "city",
+  "reason": "the page shows the kind of figure; the constituencies are named in the chart note",
+  "source": "https://electionresults.parliament.uk/general-elections/6/candidacies.csv"
+ },
+ {
+  "file": "life",
+  "path": [
+   "bristol",
+   "people",
+   "foreignLabelDe"
+  ],
+  "old": null,
+  "new": "Außerhalb des UK geboren",
+  "reason": "the figure is country of birth, not nationality",
+  "source": "https://download.ons.gov.uk/downloads/datasets/TS004/editions/2021/versions/3.csv"
+ },
+ {
+  "file": "life",
+  "path": [
+   "bristol",
+   "people",
+   "foreignLabelEn"
+  ],
+  "old": null,
+  "new": "Born outside the UK",
+  "reason": "the figure is country of birth, not nationality",
+  "source": "https://download.ons.gov.uk/downloads/datasets/TS004/editions/2021/versions/3.csv"
+ },
+ {
+  "file": "life",
+  "path": [
+   "bristol",
+   "people",
+   "scope"
+  ],
+  "old": "Bristol",
+  "new": "city",
+  "reason": "the page shows the kind of figure; the area is named in the lead",
+  "source": "https://download.ons.gov.uk/downloads/datasets/TS004/editions/2021/versions/3.csv"
+ },
+ {
+  "file": "life",
+  "path": [
+   "bristol",
+   "people",
+   "leadDe"
+  ],
+  "old": "Census 2021: 18,8 % der üblichen Einwohner (Bristol) wurden außerhalb des UK geboren (Geburtsland, nicht Staatsangehörigkeit). Die UK-Statistik berichtet Geburtsland bzw. Pass — keine „Rassen“-Kategorien wie in den USA.",
+  "new": "Census 2021: 18,8 % der üblichen Einwohner (Bristol) wurden außerhalb des UK geboren (Geburtsland, nicht Staatsangehörigkeit). Die ethnische Gruppe fragt die Volkszählung getrennt ab; diese Zahl zeigt nur das Geburtsland.",
+  "reason": "the census does record ethnic group; area name shortened",
+  "source": "https://www.ons.gov.uk/peoplepopulationandcommunity/culturalidentity/ethnicity/bulletins/ethnicgroupenglandandwales/census2021"
+ },
+ {
+  "file": "life",
+  "path": [
+   "bristol",
+   "people",
+   "leadEn"
+  ],
+  "old": "Census 2021: 18.8% of usual residents (Bristol) were born outside the UK (birthplace, not nationality). UK statistics report country of birth or passports — not U.S.-style race categories.",
+  "new": "Census 2021: 18.8% of usual residents (Bristol) were born outside the UK (birthplace, not nationality). The census asks about ethnic group separately; this figure shows country of birth only.",
+  "reason": "the census does record ethnic group; area name shortened",
+  "source": "https://www.ons.gov.uk/peoplepopulationandcommunity/culturalidentity/ethnicity/bulletins/ethnicgroupenglandandwales/census2021"
+ },
+ {
+  "file": "life",
+  "path": [
+   "bristol",
+   "housing",
+   "rentSrc",
+   "scope"
+  ],
+  "old": "Bristol, City of local authority (ONS PIPR, Sept 2025)",
+  "new": "city",
+  "reason": "the page shows the kind of figure; the area is named in the note",
+  "source": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/october2025"
+ },
+ {
+  "file": "life",
+  "path": [
+   "bristol",
+   "housing",
+   "rentSrc",
+   "noteDe"
+  ],
+  "old": "Durchschnittliche private Monatsmiete: £1791. Scope: Bristol, City of local authority (ONS PIPR, Sept 2025). Die Miete ist eine durchschnittliche Monatsmiete in Pfund, keine Angabe pro Quadratmeter.",
+  "new": "Durchschnittliche private Monatsmiete: 1.791 £. Gebiet: Stadtgebiet Bristol (ONS PIPR, September 2025). Die Miete ist ein Monatsbetrag in Pfund, keine Angabe pro Quadratmeter.",
+  "reason": "German text with German number format and no English labels",
+  "source": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/october2025"
+ },
+ {
+  "file": "life",
+  "path": [
+   "bristol",
+   "housing",
+   "rentSrc",
+   "noteEn"
+  ],
+  "old": "Average private monthly rent: £1791. Scope: Bristol, City of local authority (ONS PIPR, Sept 2025). The rent is an average monthly rent in pounds, not a per-square-metre figure.",
+  "new": "Average private monthly rent: £1,791. Area: Bristol local authority (ONS PIPR, September 2025). This is a monthly amount in pounds, not a per-square-metre figure.",
+  "reason": "shorter area wording, thousands separator",
+  "source": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/october2025"
+ },
+ {
+  "file": "life",
+  "path": [
+   "bristol",
+   "housing",
+   "leadDe"
+  ],
+  "old": "Private Monatsmieten laut ONS PIPR: etwa £1791 (Bristol, City of local authority (ONS PIPR, Sept 2025)). Kaufpreise unten als durchschnittliche Verkaufspreise (UK HPI), nicht als £/m².",
+  "new": "Private Monatsmieten laut ONS PIPR: etwa 1.791 £ (Stadtgebiet Bristol, September 2025). Die Kaufpreise unten sind durchschnittliche Verkaufspreise aus dem UK House Price Index, keine Preise pro Quadratmeter.",
+  "reason": "no nested brackets or English labels in the German text",
+  "source": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/october2025"
+ },
+ {
+  "file": "life",
+  "path": [
+   "bristol",
+   "housing",
+   "leadEn"
+  ],
+  "old": "Private monthly rents from ONS PIPR: about £1791 (Bristol, City of local authority (ONS PIPR, Sept 2025)). Purchase prices below are average sale prices (UK HPI), not £/m².",
+  "new": "Private monthly rents from ONS PIPR: about £1,791 (Bristol local authority, September 2025). The purchase prices below are average sale prices from the UK House Price Index, not prices per square metre.",
+  "reason": "no nested brackets",
+  "source": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/october2025"
+ },
+ {
+  "file": "life",
+  "path": [
+   "bristol",
+   "housing",
+   "buySrc",
+   "scope"
+  ],
+  "old": "UK HPI region average sale price, period 2025-08",
+  "new": "city",
+  "reason": "the page shows the kind of figure",
+  "source": "https://landregistry.data.gov.uk/data/ukhpi/region/city-of-bristol/month/2025-08.json"
+ },
+ {
+  "file": "life",
+  "path": [
+   "bristol",
+   "housing",
+   "buySrc",
+   "noteDe"
+  ],
+  "old": "Durchschnittlicher Verkaufspreis gesamt £350385; Flat/Maisonette £245870. Keine £/m²-Angabe in dieser Quelle.",
+  "new": "Durchschnittlicher Verkaufspreis aller Wohnimmobilien: 350.385 £ (August 2025); Wohnung (Flat/Maisonette): 245.870 £. Die Quelle nennt keine Preise pro Quadratmeter.",
+  "reason": "German number format; period stated",
+  "source": "https://landregistry.data.gov.uk/data/ukhpi/region/city-of-bristol/month/2025-08.json"
+ },
+ {
+  "file": "life",
+  "path": [
+   "bristol",
+   "housing",
+   "buySrc",
+   "noteEn"
+  ],
+  "old": "Overall average sale price £350385; flat/maisonette £245870. This source does not publish £/m².",
+  "new": "Average sale price of all homes: £350,385 (August 2025); flat/maisonette: £245,870. This source does not publish prices per square metre.",
+  "reason": "thousands separator; period stated",
+  "source": "https://landregistry.data.gov.uk/data/ukhpi/region/city-of-bristol/month/2025-08.json"
+ },
+ {
+  "file": "life",
+  "path": [
+   "bristol",
+   "housing",
+   "buyHouseLabelDe"
+  ],
+  "old": "Haus / Semi Durchschnittspreis",
+  "new": "Doppelhaushälfte Durchschnittspreis",
+  "reason": "the figure is the UK HPI semi-detached average",
+  "source": "https://landregistry.data.gov.uk/data/ukhpi/region/city-of-bristol/month/2025-08.json"
+ },
+ {
+  "file": "life",
+  "path": [
+   "bristol",
+   "housing",
+   "buyHouseLabelEn"
+  ],
+  "old": "House / semi average sale price",
+  "new": "Semi-detached house average sale price",
+  "reason": "the figure is the UK HPI semi-detached average",
+  "source": "https://landregistry.data.gov.uk/data/ukhpi/region/city-of-bristol/month/2025-08.json"
+ },
+ {
+  "file": "life",
+  "path": [
+   "edinburgh",
+   "politics",
+   "rulesDe"
+  ],
+  "old": "Das Vereinigte Königreich ist eine konstitutionelle Monarchie mit Parlament in Westminster. Schottland, Wales und Nordirland haben devolved legislatures; England wird vor allem über das UK-Parlament und Kommunen verwaltet. Kommunalwahlen und UK-Unterhauswahlen folgen unterschiedlichen Zyklen.",
+  "new": "Das Vereinigte Königreich ist eine konstitutionelle Monarchie mit Parlament in Westminster. Schottland, Wales und Nordirland haben eigene Parlamente mit übertragenen Zuständigkeiten; England wird vor allem über das UK-Parlament und Kommunen verwaltet. Kommunalwahlen und UK-Unterhauswahlen folgen unterschiedlichen Zyklen.",
+  "reason": "English words in the German text",
+  "source": null
+ },
+ {
+  "file": "life",
+  "path": [
+   "edinburgh",
+   "politics",
+   "leaningDe"
+  ],
+  "old": "Bei der UK-Unterhauswahl 2024 lagen die stärksten Parteien in diesem Stadtzuschnitt so: Labour 38.0%, Scottish National Party 24.6%, Liberal Democrats 15.9%, Scottish Green Party 8.3%. Kommunalmehrheiten können abweichen.",
+  "new": "Bei der UK-Unterhauswahl 2024 lagen die stärksten Parteien in diesem Stadtzuschnitt so: Labour 38,0 %, Scottish National Party 24,6 %, Liberal Democrats 15,9 %, Scottish Green Party 8,3 %. Kommunalmehrheiten können abweichen.",
+  "reason": "German decimal comma and space before %",
+  "source": null
+ },
+ {
+  "file": "life",
+  "path": [
+   "edinburgh",
+   "politics",
+   "electionScope"
+  ],
+  "old": "5 constituencies: Edinburgh East and Musselburgh; Edinburgh North and Leith; Edinburgh South; Edinburgh South West; Edinburgh West",
+  "new": "city",
+  "reason": "the page shows the kind of figure; the constituencies are named in the chart note",
+  "source": "https://electionresults.parliament.uk/general-elections/6/candidacies.csv"
+ },
+ {
+  "file": "life",
+  "path": [
+   "edinburgh",
+   "people",
+   "foreignLabelDe"
+  ],
+  "old": null,
+  "new": "Außerhalb des UK geboren",
+  "reason": "the figure is country of birth, not nationality",
+  "source": "https://www.scotlandscensus.gov.uk/search-the-census#/search-by"
+ },
+ {
+  "file": "life",
+  "path": [
+   "edinburgh",
+   "people",
+   "foreignLabelEn"
+  ],
+  "old": null,
+  "new": "Born outside the UK",
+  "reason": "the figure is country of birth, not nationality",
+  "source": "https://www.scotlandscensus.gov.uk/search-the-census#/search-by"
+ },
+ {
+  "file": "life",
+  "path": [
+   "edinburgh",
+   "people",
+   "scope"
+  ],
+  "old": "City of Edinburgh council area",
+  "new": "city",
+  "reason": "the page shows the kind of figure; the area is named in the lead",
+  "source": "https://www.scotlandscensus.gov.uk/search-the-census#/search-by"
+ },
+ {
+  "file": "life",
+  "path": [
+   "edinburgh",
+   "housing",
+   "rentSrc",
+   "scope"
+  ],
+  "old": "Lothian Broad Rental Market Area (ONS PIPR, Sept 2025; mainly advertised new lets)",
+  "new": "region",
+  "reason": "the page shows the kind of figure; the area is named in the note",
+  "source": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/october2025"
+ },
+ {
+  "file": "life",
+  "path": [
+   "edinburgh",
+   "housing",
+   "rentSrc",
+   "noteDe"
+  ],
+  "old": "Durchschnittliche private Monatsmiete: £1397. Scope: Lothian Broad Rental Market Area (ONS PIPR, Sept 2025; mainly advertised new lets). Die Miete ist eine durchschnittliche Monatsmiete in Pfund, keine Angabe pro Quadratmeter.",
+  "new": "Durchschnittliche private Monatsmiete: 1.397 £. Gebiet: Mietgebiet Lothian (Broad Rental Market Area) (ONS PIPR, September 2025; überwiegend neu angebotene Mietverträge). Die Miete ist ein Monatsbetrag in Pfund, keine Angabe pro Quadratmeter.",
+  "reason": "German text with German number format and no English labels",
+  "source": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/october2025"
+ },
+ {
+  "file": "life",
+  "path": [
+   "edinburgh",
+   "housing",
+   "rentSrc",
+   "noteEn"
+  ],
+  "old": "Average private monthly rent: £1397. Scope: Lothian Broad Rental Market Area (ONS PIPR, Sept 2025; mainly advertised new lets). The rent is an average monthly rent in pounds, not a per-square-metre figure.",
+  "new": "Average private monthly rent: £1,397. Area: Lothian Broad Rental Market Area (ONS PIPR, September 2025; mainly advertised new lets). This is a monthly amount in pounds, not a per-square-metre figure.",
+  "reason": "shorter area wording, thousands separator",
+  "source": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/october2025"
+ },
+ {
+  "file": "life",
+  "path": [
+   "edinburgh",
+   "housing",
+   "leadDe"
+  ],
+  "old": "Private Monatsmieten laut ONS PIPR: etwa £1397 (Lothian Broad Rental Market Area (ONS PIPR, Sept 2025; mainly advertised new lets)). Kaufpreise unten als durchschnittliche Verkaufspreise (UK HPI), nicht als £/m².",
+  "new": "Private Monatsmieten laut ONS PIPR: etwa 1.397 £ (Mietgebiet Lothian (Broad Rental Market Area), September 2025). Die Kaufpreise unten sind durchschnittliche Verkaufspreise aus dem UK House Price Index, keine Preise pro Quadratmeter.",
+  "reason": "no nested brackets or English labels in the German text",
+  "source": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/october2025"
+ },
+ {
+  "file": "life",
+  "path": [
+   "edinburgh",
+   "housing",
+   "leadEn"
+  ],
+  "old": "Private monthly rents from ONS PIPR: about £1397 (Lothian Broad Rental Market Area (ONS PIPR, Sept 2025; mainly advertised new lets)). Purchase prices below are average sale prices (UK HPI), not £/m².",
+  "new": "Private monthly rents from ONS PIPR: about £1,397 (Lothian Broad Rental Market Area, September 2025). The purchase prices below are average sale prices from the UK House Price Index, not prices per square metre.",
+  "reason": "no nested brackets",
+  "source": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/october2025"
+ },
+ {
+  "file": "life",
+  "path": [
+   "edinburgh",
+   "housing",
+   "buySrc",
+   "scope"
+  ],
+  "old": "UK HPI region average sale price, period 2025-08",
+  "new": "city",
+  "reason": "the page shows the kind of figure",
+  "source": "https://landregistry.data.gov.uk/data/ukhpi/region/city-of-edinburgh/month/2025-08.json"
+ },
+ {
+  "file": "life",
+  "path": [
+   "edinburgh",
+   "housing",
+   "buySrc",
+   "noteDe"
+  ],
+  "old": "Durchschnittlicher Verkaufspreis gesamt £293049; Flat/Maisonette £239531. Keine £/m²-Angabe in dieser Quelle.",
+  "new": "Durchschnittlicher Verkaufspreis aller Wohnimmobilien: 293.049 £ (August 2025); Wohnung (Flat/Maisonette): 239.531 £. Die Quelle nennt keine Preise pro Quadratmeter.",
+  "reason": "German number format; period stated",
+  "source": "https://landregistry.data.gov.uk/data/ukhpi/region/city-of-edinburgh/month/2025-08.json"
+ },
+ {
+  "file": "life",
+  "path": [
+   "edinburgh",
+   "housing",
+   "buySrc",
+   "noteEn"
+  ],
+  "old": "Overall average sale price £293049; flat/maisonette £239531. This source does not publish £/m².",
+  "new": "Average sale price of all homes: £293,049 (August 2025); flat/maisonette: £239,531. This source does not publish prices per square metre.",
+  "reason": "thousands separator; period stated",
+  "source": "https://landregistry.data.gov.uk/data/ukhpi/region/city-of-edinburgh/month/2025-08.json"
+ },
+ {
+  "file": "life",
+  "path": [
+   "edinburgh",
+   "housing",
+   "buyHouseLabelDe"
+  ],
+  "old": "Haus / Semi Durchschnittspreis",
+  "new": "Doppelhaushälfte Durchschnittspreis",
+  "reason": "the figure is the UK HPI semi-detached average",
+  "source": "https://landregistry.data.gov.uk/data/ukhpi/region/city-of-edinburgh/month/2025-08.json"
+ },
+ {
+  "file": "life",
+  "path": [
+   "edinburgh",
+   "housing",
+   "buyHouseLabelEn"
+  ],
+  "old": "House / semi average sale price",
+  "new": "Semi-detached house average sale price",
+  "reason": "the figure is the UK HPI semi-detached average",
+  "source": "https://landregistry.data.gov.uk/data/ukhpi/region/city-of-edinburgh/month/2025-08.json"
+ },
+ {
+  "file": "life",
+  "path": [
+   "glasgow",
+   "politics",
+   "rulesDe"
+  ],
+  "old": "Das Vereinigte Königreich ist eine konstitutionelle Monarchie mit Parlament in Westminster. Schottland, Wales und Nordirland haben devolved legislatures; England wird vor allem über das UK-Parlament und Kommunen verwaltet. Kommunalwahlen und UK-Unterhauswahlen folgen unterschiedlichen Zyklen.",
+  "new": "Das Vereinigte Königreich ist eine konstitutionelle Monarchie mit Parlament in Westminster. Schottland, Wales und Nordirland haben eigene Parlamente mit übertragenen Zuständigkeiten; England wird vor allem über das UK-Parlament und Kommunen verwaltet. Kommunalwahlen und UK-Unterhauswahlen folgen unterschiedlichen Zyklen.",
+  "reason": "English words in the German text",
+  "source": null
+ },
+ {
+  "file": "life",
+  "path": [
+   "glasgow",
+   "politics",
+   "leaningDe"
+  ],
+  "old": "Bei der UK-Unterhauswahl 2024 lagen die stärksten Parteien in diesem Stadtzuschnitt so: Labour 44.0%, Scottish National Party 32.3%, Scottish Green Party 9.6%, Reform UK 5.6%. Kommunalmehrheiten können abweichen.",
+  "new": "Bei der UK-Unterhauswahl 2024 lagen die stärksten Parteien in diesem Stadtzuschnitt so: Labour 44,0 %, Scottish National Party 32,3 %, Scottish Green Party 9,6 %, Reform UK 5,6 %. Kommunalmehrheiten können abweichen.",
+  "reason": "German decimal comma and space before %",
+  "source": null
+ },
+ {
+  "file": "life",
+  "path": [
+   "glasgow",
+   "politics",
+   "electionScope"
+  ],
+  "old": "6 constituencies: Glasgow East; Glasgow North; Glasgow North East; Glasgow South; Glasgow South West; Glasgow West",
+  "new": "city",
+  "reason": "the page shows the kind of figure; the constituencies are named in the chart note",
+  "source": "https://electionresults.parliament.uk/general-elections/6/candidacies.csv"
+ },
+ {
+  "file": "life",
+  "path": [
+   "glasgow",
+   "people",
+   "foreignLabelDe"
+  ],
+  "old": null,
+  "new": "Außerhalb des UK geboren",
+  "reason": "the figure is country of birth, not nationality",
+  "source": "https://www.scotlandscensus.gov.uk/search-the-census#/search-by"
+ },
+ {
+  "file": "life",
+  "path": [
+   "glasgow",
+   "people",
+   "foreignLabelEn"
+  ],
+  "old": null,
+  "new": "Born outside the UK",
+  "reason": "the figure is country of birth, not nationality",
+  "source": "https://www.scotlandscensus.gov.uk/search-the-census#/search-by"
+ },
+ {
+  "file": "life",
+  "path": [
+   "glasgow",
+   "people",
+   "scope"
+  ],
+  "old": "Glasgow City council area",
+  "new": "city",
+  "reason": "the page shows the kind of figure; the area is named in the lead",
+  "source": "https://www.scotlandscensus.gov.uk/search-the-census#/search-by"
+ },
+ {
+  "file": "life",
+  "path": [
+   "glasgow",
+   "housing",
+   "rentSrc",
+   "scope"
+  ],
+  "old": "Greater Glasgow Broad Rental Market Area (ONS PIPR, Sept 2025; mainly advertised new lets)",
+  "new": "region",
+  "reason": "the page shows the kind of figure; the area is named in the note",
+  "source": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/october2025"
+ },
+ {
+  "file": "life",
+  "path": [
+   "glasgow",
+   "housing",
+   "rentSrc",
+   "noteDe"
+  ],
+  "old": "Durchschnittliche private Monatsmiete: £1252. Scope: Greater Glasgow Broad Rental Market Area (ONS PIPR, Sept 2025; mainly advertised new lets). Die Miete ist eine durchschnittliche Monatsmiete in Pfund, keine Angabe pro Quadratmeter.",
+  "new": "Durchschnittliche private Monatsmiete: 1.252 £. Gebiet: Mietgebiet Greater Glasgow (Broad Rental Market Area) (ONS PIPR, September 2025; überwiegend neu angebotene Mietverträge). Die Miete ist ein Monatsbetrag in Pfund, keine Angabe pro Quadratmeter.",
+  "reason": "German text with German number format and no English labels",
+  "source": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/october2025"
+ },
+ {
+  "file": "life",
+  "path": [
+   "glasgow",
+   "housing",
+   "rentSrc",
+   "noteEn"
+  ],
+  "old": "Average private monthly rent: £1252. Scope: Greater Glasgow Broad Rental Market Area (ONS PIPR, Sept 2025; mainly advertised new lets). The rent is an average monthly rent in pounds, not a per-square-metre figure.",
+  "new": "Average private monthly rent: £1,252. Area: Greater Glasgow Broad Rental Market Area (ONS PIPR, September 2025; mainly advertised new lets). This is a monthly amount in pounds, not a per-square-metre figure.",
+  "reason": "shorter area wording, thousands separator",
+  "source": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/october2025"
+ },
+ {
+  "file": "life",
+  "path": [
+   "glasgow",
+   "housing",
+   "leadDe"
+  ],
+  "old": "Private Monatsmieten laut ONS PIPR: etwa £1252 (Greater Glasgow Broad Rental Market Area (ONS PIPR, Sept 2025; mainly advertised new lets)). Kaufpreise unten als durchschnittliche Verkaufspreise (UK HPI), nicht als £/m².",
+  "new": "Private Monatsmieten laut ONS PIPR: etwa 1.252 £ (Mietgebiet Greater Glasgow (Broad Rental Market Area), September 2025). Die Kaufpreise unten sind durchschnittliche Verkaufspreise aus dem UK House Price Index, keine Preise pro Quadratmeter.",
+  "reason": "no nested brackets or English labels in the German text",
+  "source": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/october2025"
+ },
+ {
+  "file": "life",
+  "path": [
+   "glasgow",
+   "housing",
+   "leadEn"
+  ],
+  "old": "Private monthly rents from ONS PIPR: about £1252 (Greater Glasgow Broad Rental Market Area (ONS PIPR, Sept 2025; mainly advertised new lets)). Purchase prices below are average sale prices (UK HPI), not £/m².",
+  "new": "Private monthly rents from ONS PIPR: about £1,252 (Greater Glasgow Broad Rental Market Area, September 2025). The purchase prices below are average sale prices from the UK House Price Index, not prices per square metre.",
+  "reason": "no nested brackets",
+  "source": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/october2025"
+ },
+ {
+  "file": "life",
+  "path": [
+   "glasgow",
+   "housing",
+   "buySrc",
+   "scope"
+  ],
+  "old": "UK HPI region average sale price, period 2025-08",
+  "new": "city",
+  "reason": "the page shows the kind of figure",
+  "source": "https://landregistry.data.gov.uk/data/ukhpi/region/city-of-glasgow/month/2025-08.json"
+ },
+ {
+  "file": "life",
+  "path": [
+   "glasgow",
+   "housing",
+   "buySrc",
+   "noteDe"
+  ],
+  "old": "Durchschnittlicher Verkaufspreis gesamt £190997; Flat/Maisonette £161701. Keine £/m²-Angabe in dieser Quelle.",
+  "new": "Durchschnittlicher Verkaufspreis aller Wohnimmobilien: 190.997 £ (August 2025); Wohnung (Flat/Maisonette): 161.701 £. Die Quelle nennt keine Preise pro Quadratmeter.",
+  "reason": "German number format; period stated",
+  "source": "https://landregistry.data.gov.uk/data/ukhpi/region/city-of-glasgow/month/2025-08.json"
+ },
+ {
+  "file": "life",
+  "path": [
+   "glasgow",
+   "housing",
+   "buySrc",
+   "noteEn"
+  ],
+  "old": "Overall average sale price £190997; flat/maisonette £161701. This source does not publish £/m².",
+  "new": "Average sale price of all homes: £190,997 (August 2025); flat/maisonette: £161,701. This source does not publish prices per square metre.",
+  "reason": "thousands separator; period stated",
+  "source": "https://landregistry.data.gov.uk/data/ukhpi/region/city-of-glasgow/month/2025-08.json"
+ },
+ {
+  "file": "life",
+  "path": [
+   "glasgow",
+   "housing",
+   "buyHouseLabelDe"
+  ],
+  "old": "Haus / Semi Durchschnittspreis",
+  "new": "Doppelhaushälfte Durchschnittspreis",
+  "reason": "the figure is the UK HPI semi-detached average",
+  "source": "https://landregistry.data.gov.uk/data/ukhpi/region/city-of-glasgow/month/2025-08.json"
+ },
+ {
+  "file": "life",
+  "path": [
+   "glasgow",
+   "housing",
+   "buyHouseLabelEn"
+  ],
+  "old": "House / semi average sale price",
+  "new": "Semi-detached house average sale price",
+  "reason": "the figure is the UK HPI semi-detached average",
+  "source": "https://landregistry.data.gov.uk/data/ukhpi/region/city-of-glasgow/month/2025-08.json"
+ },
+ {
+  "file": "life",
+  "path": [
+   "cardiff",
+   "politics",
+   "rulesDe"
+  ],
+  "old": "Das Vereinigte Königreich ist eine konstitutionelle Monarchie mit Parlament in Westminster. Schottland, Wales und Nordirland haben devolved legislatures; England wird vor allem über das UK-Parlament und Kommunen verwaltet. Kommunalwahlen und UK-Unterhauswahlen folgen unterschiedlichen Zyklen.",
+  "new": "Das Vereinigte Königreich ist eine konstitutionelle Monarchie mit Parlament in Westminster. Schottland, Wales und Nordirland haben eigene Parlamente mit übertragenen Zuständigkeiten; England wird vor allem über das UK-Parlament und Kommunen verwaltet. Kommunalwahlen und UK-Unterhauswahlen folgen unterschiedlichen Zyklen.",
+  "reason": "English words in the German text",
+  "source": null
+ },
+ {
+  "file": "life",
+  "path": [
+   "cardiff",
+   "politics",
+   "leaningDe"
+  ],
+  "old": "Bei der UK-Unterhauswahl 2024 lagen die stärksten Parteien in diesem Stadtzuschnitt so: Labour 41.4%, Conservative 15.2%, Reform UK 12.4%, Plaid Cymru 12.2%. Kommunalmehrheiten können abweichen.",
+  "new": "Bei der UK-Unterhauswahl 2024 lagen die stärksten Parteien in diesem Stadtzuschnitt so: Labour 41,4 %, Conservative 15,2 %, Reform UK 12,4 %, Plaid Cymru 12,2 %. Kommunalmehrheiten können abweichen.",
+  "reason": "German decimal comma and space before %",
+  "source": null
+ },
+ {
+  "file": "life",
+  "path": [
+   "cardiff",
+   "politics",
+   "electionScope"
+  ],
+  "old": "4 constituencies: Cardiff East; Cardiff North; Cardiff South and Penarth; Cardiff West",
+  "new": "city",
+  "reason": "the page shows the kind of figure; the constituencies are named in the chart note",
+  "source": "https://electionresults.parliament.uk/general-elections/6/candidacies.csv"
+ },
+ {
+  "file": "life",
+  "path": [
+   "cardiff",
+   "people",
+   "foreignLabelDe"
+  ],
+  "old": null,
+  "new": "Außerhalb des UK geboren",
+  "reason": "the figure is country of birth, not nationality",
+  "source": "https://download.ons.gov.uk/downloads/datasets/TS004/editions/2021/versions/3.csv"
+ },
+ {
+  "file": "life",
+  "path": [
+   "cardiff",
+   "people",
+   "foreignLabelEn"
+  ],
+  "old": null,
+  "new": "Born outside the UK",
+  "reason": "the figure is country of birth, not nationality",
+  "source": "https://download.ons.gov.uk/downloads/datasets/TS004/editions/2021/versions/3.csv"
+ },
+ {
+  "file": "life",
+  "path": [
+   "cardiff",
+   "people",
+   "scope"
+  ],
+  "old": "Cardiff",
+  "new": "city",
+  "reason": "the page shows the kind of figure; the area is named in the lead",
+  "source": "https://download.ons.gov.uk/downloads/datasets/TS004/editions/2021/versions/3.csv"
+ },
+ {
+  "file": "life",
+  "path": [
+   "cardiff",
+   "people",
+   "leadDe"
+  ],
+  "old": "Census 2021: 16,5 % der üblichen Einwohner (Cardiff) wurden außerhalb des UK geboren (Geburtsland, nicht Staatsangehörigkeit). Die UK-Statistik berichtet Geburtsland bzw. Pass — keine „Rassen“-Kategorien wie in den USA.",
+  "new": "Census 2021: 16,5 % der üblichen Einwohner (Cardiff) wurden außerhalb des UK geboren (Geburtsland, nicht Staatsangehörigkeit). Die ethnische Gruppe fragt die Volkszählung getrennt ab; diese Zahl zeigt nur das Geburtsland.",
+  "reason": "the census does record ethnic group; area name shortened",
+  "source": "https://www.ons.gov.uk/peoplepopulationandcommunity/culturalidentity/ethnicity/bulletins/ethnicgroupenglandandwales/census2021"
+ },
+ {
+  "file": "life",
+  "path": [
+   "cardiff",
+   "people",
+   "leadEn"
+  ],
+  "old": "Census 2021: 16.5% of usual residents (Cardiff) were born outside the UK (birthplace, not nationality). UK statistics report country of birth or passports — not U.S.-style race categories.",
+  "new": "Census 2021: 16.5% of usual residents (Cardiff) were born outside the UK (birthplace, not nationality). The census asks about ethnic group separately; this figure shows country of birth only.",
+  "reason": "the census does record ethnic group; area name shortened",
+  "source": "https://www.ons.gov.uk/peoplepopulationandcommunity/culturalidentity/ethnicity/bulletins/ethnicgroupenglandandwales/census2021"
+ },
+ {
+  "file": "life",
+  "path": [
+   "cardiff",
+   "housing",
+   "rentSrc",
+   "scope"
+  ],
+  "old": "Cardiff local authority (ONS PIPR, Sept 2025)",
+  "new": "city",
+  "reason": "the page shows the kind of figure; the area is named in the note",
+  "source": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/october2025"
+ },
+ {
+  "file": "life",
+  "path": [
+   "cardiff",
+   "housing",
+   "rentSrc",
+   "noteDe"
+  ],
+  "old": "Durchschnittliche private Monatsmiete: £1143. Scope: Cardiff local authority (ONS PIPR, Sept 2025). Die Miete ist eine durchschnittliche Monatsmiete in Pfund, keine Angabe pro Quadratmeter.",
+  "new": "Durchschnittliche private Monatsmiete: 1.143 £. Gebiet: Stadtgebiet Cardiff (ONS PIPR, September 2025). Die Miete ist ein Monatsbetrag in Pfund, keine Angabe pro Quadratmeter.",
+  "reason": "German text with German number format and no English labels",
+  "source": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/october2025"
+ },
+ {
+  "file": "life",
+  "path": [
+   "cardiff",
+   "housing",
+   "rentSrc",
+   "noteEn"
+  ],
+  "old": "Average private monthly rent: £1143. Scope: Cardiff local authority (ONS PIPR, Sept 2025). The rent is an average monthly rent in pounds, not a per-square-metre figure.",
+  "new": "Average private monthly rent: £1,143. Area: Cardiff local authority (ONS PIPR, September 2025). This is a monthly amount in pounds, not a per-square-metre figure.",
+  "reason": "shorter area wording, thousands separator",
+  "source": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/october2025"
+ },
+ {
+  "file": "life",
+  "path": [
+   "cardiff",
+   "housing",
+   "leadDe"
+  ],
+  "old": "Private Monatsmieten laut ONS PIPR: etwa £1143 (Cardiff local authority (ONS PIPR, Sept 2025)). Kaufpreise unten als durchschnittliche Verkaufspreise (UK HPI), nicht als £/m².",
+  "new": "Private Monatsmieten laut ONS PIPR: etwa 1.143 £ (Stadtgebiet Cardiff, September 2025). Die Kaufpreise unten sind durchschnittliche Verkaufspreise aus dem UK House Price Index, keine Preise pro Quadratmeter.",
+  "reason": "no nested brackets or English labels in the German text",
+  "source": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/october2025"
+ },
+ {
+  "file": "life",
+  "path": [
+   "cardiff",
+   "housing",
+   "leadEn"
+  ],
+  "old": "Private monthly rents from ONS PIPR: about £1143 (Cardiff local authority (ONS PIPR, Sept 2025)). Purchase prices below are average sale prices (UK HPI), not £/m².",
+  "new": "Private monthly rents from ONS PIPR: about £1,143 (Cardiff local authority, September 2025). The purchase prices below are average sale prices from the UK House Price Index, not prices per square metre.",
+  "reason": "no nested brackets",
+  "source": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/october2025"
+ },
+ {
+  "file": "life",
+  "path": [
+   "cardiff",
+   "housing",
+   "buySrc",
+   "scope"
+  ],
+  "old": "UK HPI region average sale price, period 2025-08",
+  "new": "city",
+  "reason": "the page shows the kind of figure",
+  "source": "https://landregistry.data.gov.uk/data/ukhpi/region/cardiff/month/2025-08.json"
+ },
+ {
+  "file": "life",
+  "path": [
+   "cardiff",
+   "housing",
+   "buySrc",
+   "noteDe"
+  ],
+  "old": "Durchschnittlicher Verkaufspreis gesamt £266750; Flat/Maisonette £161536. Keine £/m²-Angabe in dieser Quelle.",
+  "new": "Durchschnittlicher Verkaufspreis aller Wohnimmobilien: 266.750 £ (August 2025); Wohnung (Flat/Maisonette): 161.536 £. Die Quelle nennt keine Preise pro Quadratmeter.",
+  "reason": "German number format; period stated",
+  "source": "https://landregistry.data.gov.uk/data/ukhpi/region/cardiff/month/2025-08.json"
+ },
+ {
+  "file": "life",
+  "path": [
+   "cardiff",
+   "housing",
+   "buySrc",
+   "noteEn"
+  ],
+  "old": "Overall average sale price £266750; flat/maisonette £161536. This source does not publish £/m².",
+  "new": "Average sale price of all homes: £266,750 (August 2025); flat/maisonette: £161,536. This source does not publish prices per square metre.",
+  "reason": "thousands separator; period stated",
+  "source": "https://landregistry.data.gov.uk/data/ukhpi/region/cardiff/month/2025-08.json"
+ },
+ {
+  "file": "life",
+  "path": [
+   "cardiff",
+   "housing",
+   "buyHouseLabelDe"
+  ],
+  "old": "Haus / Semi Durchschnittspreis",
+  "new": "Doppelhaushälfte Durchschnittspreis",
+  "reason": "the figure is the UK HPI semi-detached average",
+  "source": "https://landregistry.data.gov.uk/data/ukhpi/region/cardiff/month/2025-08.json"
+ },
+ {
+  "file": "life",
+  "path": [
+   "cardiff",
+   "housing",
+   "buyHouseLabelEn"
+  ],
+  "old": "House / semi average sale price",
+  "new": "Semi-detached house average sale price",
+  "reason": "the figure is the UK HPI semi-detached average",
+  "source": "https://landregistry.data.gov.uk/data/ukhpi/region/cardiff/month/2025-08.json"
+ },
+ {
+  "file": "life",
+  "path": [
+   "belfast",
+   "politics",
+   "rulesDe"
+  ],
+  "old": "Das Vereinigte Königreich ist eine konstitutionelle Monarchie mit Parlament in Westminster. Schottland, Wales und Nordirland haben devolved legislatures; England wird vor allem über das UK-Parlament und Kommunen verwaltet. Kommunalwahlen und UK-Unterhauswahlen folgen unterschiedlichen Zyklen.",
+  "new": "Das Vereinigte Königreich ist eine konstitutionelle Monarchie mit Parlament in Westminster. Schottland, Wales und Nordirland haben eigene Parlamente mit übertragenen Zuständigkeiten; England wird vor allem über das UK-Parlament und Kommunen verwaltet. Kommunalwahlen und UK-Unterhauswahlen folgen unterschiedlichen Zyklen.",
+  "reason": "English words in the German text",
+  "source": null
+ },
+ {
+  "file": "life",
+  "path": [
+   "belfast",
+   "politics",
+   "leaningDe"
+  ],
+  "old": "Bei der UK-Unterhauswahl 2024 lagen die stärksten Parteien in diesem Stadtzuschnitt so: Democratic Unionist Party 25.9%, Sinn Féin 23.2%, Alliance 18.9%, SDLP 16.6%. Kommunalmehrheiten können abweichen.",
+  "new": "Bei der UK-Unterhauswahl 2024 lagen die stärksten Parteien in diesem Stadtzuschnitt so: Democratic Unionist Party 25,9 %, Sinn Féin 23,2 %, Alliance 18,9 %, SDLP 16,6 %. Kommunalmehrheiten können abweichen.",
+  "reason": "German decimal comma and space before %",
+  "source": null
+ },
+ {
+  "file": "life",
+  "path": [
+   "belfast",
+   "politics",
+   "electionScope"
+  ],
+  "old": "4 constituencies: Belfast East; Belfast North; Belfast South and Mid Down; Belfast West",
+  "new": "city",
+  "reason": "the page shows the kind of figure; the constituencies are named in the chart note",
+  "source": "https://electionresults.parliament.uk/general-elections/6/candidacies.csv"
+ },
+ {
+  "file": "life",
+  "path": [
+   "belfast",
+   "people",
+   "foreignLabelDe"
+  ],
+  "old": null,
+  "new": "Außerhalb des UK geboren",
+  "reason": "the figure is country of birth, not nationality",
+  "source": "https://www.nisra.gov.uk/system/files/statistics/census-2021-ms-a16.xlsx"
+ },
+ {
+  "file": "life",
+  "path": [
+   "belfast",
+   "people",
+   "foreignLabelEn"
+  ],
+  "old": null,
+  "new": "Born outside the UK",
+  "reason": "the figure is country of birth, not nationality",
+  "source": "https://www.nisra.gov.uk/system/files/statistics/census-2021-ms-a16.xlsx"
+ },
+ {
+  "file": "life",
+  "path": [
+   "belfast",
+   "people",
+   "scope"
+  ],
+  "old": "Belfast local government district",
+  "new": "city",
+  "reason": "the page shows the kind of figure; the area is named in the lead",
+  "source": "https://www.nisra.gov.uk/system/files/statistics/census-2021-ms-a16.xlsx"
+ },
+ {
+  "file": "life",
+  "path": [
+   "belfast",
+   "people",
+   "leadDe"
+  ],
+  "old": "Census 2021: 11,7 % der üblichen Einwohner (Belfast local government district) wurden außerhalb des UK geboren (Geburtsland, nicht Staatsangehörigkeit). Die UK-Statistik berichtet Geburtsland bzw. Pass — keine „Rassen“-Kategorien wie in den USA.",
+  "new": "Census 2021: 11,7 % der üblichen Einwohner (Verwaltungsbezirk Belfast) wurden außerhalb des UK geboren (Geburtsland, nicht Staatsangehörigkeit). Die ethnische Gruppe fragt die Volkszählung getrennt ab; diese Zahl zeigt nur das Geburtsland.",
+  "reason": "the census does record ethnic group; area name shortened",
+  "source": "https://www.nisra.gov.uk/statistics/census/2021-census"
+ },
+ {
+  "file": "life",
+  "path": [
+   "belfast",
+   "people",
+   "leadEn"
+  ],
+  "old": "Census 2021: 11.7% of usual residents (Belfast local government district) were born outside the UK (birthplace, not nationality). UK statistics report country of birth or passports — not U.S.-style race categories.",
+  "new": "Census 2021: 11.7% of usual residents (Belfast local government district) were born outside the UK (birthplace, not nationality). The census asks about ethnic group separately; this figure shows country of birth only.",
+  "reason": "the census does record ethnic group; area name shortened",
+  "source": "https://www.nisra.gov.uk/statistics/census/2021-census"
+ },
+ {
+  "file": "life",
+  "path": [
+   "belfast",
+   "housing",
+   "rentSrc",
+   "scope"
+  ],
+  "old": "Belfast Broad Rental Market Area (ONS PIPR, July 2025; advertised new lets)",
+  "new": "region",
+  "reason": "the page shows the kind of figure; the area is named in the note",
+  "source": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/october2025"
+ },
+ {
+  "file": "life",
+  "path": [
+   "belfast",
+   "housing",
+   "rentSrc",
+   "noteDe"
+  ],
+  "old": "Durchschnittliche private Monatsmiete: £1107. Scope: Belfast Broad Rental Market Area (ONS PIPR, July 2025; advertised new lets). Die Miete ist eine durchschnittliche Monatsmiete in Pfund, keine Angabe pro Quadratmeter.",
+  "new": "Durchschnittliche private Monatsmiete: 1.107 £. Gebiet: Mietgebiet Belfast (Broad Rental Market Area) (ONS PIPR, Juli 2025; vor allem neu angebotene Mietverträge). Die Miete ist ein Monatsbetrag in Pfund, keine Angabe pro Quadratmeter.",
+  "reason": "German text with German number format and no English labels",
+  "source": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/october2025"
+ },
+ {
+  "file": "life",
+  "path": [
+   "belfast",
+   "housing",
+   "rentSrc",
+   "noteEn"
+  ],
+  "old": "Average private monthly rent: £1107. Scope: Belfast Broad Rental Market Area (ONS PIPR, July 2025; advertised new lets). The rent is an average monthly rent in pounds, not a per-square-metre figure.",
+  "new": "Average private monthly rent: £1,107. Area: Belfast Broad Rental Market Area (ONS PIPR, July 2025; advertised new lets). This is a monthly amount in pounds, not a per-square-metre figure.",
+  "reason": "shorter area wording, thousands separator",
+  "source": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/october2025"
+ },
+ {
+  "file": "life",
+  "path": [
+   "belfast",
+   "housing",
+   "leadDe"
+  ],
+  "old": "Private Monatsmieten laut ONS PIPR: etwa £1107 (Belfast Broad Rental Market Area (ONS PIPR, July 2025; advertised new lets)). Kaufpreise unten als durchschnittliche Verkaufspreise (UK HPI), nicht als £/m².",
+  "new": "Private Monatsmieten laut ONS PIPR: etwa 1.107 £ (Mietgebiet Belfast (Broad Rental Market Area), Juli 2025). Die Kaufpreise unten sind durchschnittliche Verkaufspreise aus dem UK House Price Index, keine Preise pro Quadratmeter.",
+  "reason": "no nested brackets or English labels in the German text",
+  "source": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/october2025"
+ },
+ {
+  "file": "life",
+  "path": [
+   "belfast",
+   "housing",
+   "leadEn"
+  ],
+  "old": "Private monthly rents from ONS PIPR: about £1107 (Belfast Broad Rental Market Area (ONS PIPR, July 2025; advertised new lets)). Purchase prices below are average sale prices (UK HPI), not £/m².",
+  "new": "Private monthly rents from ONS PIPR: about £1,107 (Belfast Broad Rental Market Area, July 2025). The purchase prices below are average sale prices from the UK House Price Index, not prices per square metre.",
+  "reason": "no nested brackets",
+  "source": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/october2025"
+ },
+ {
+  "file": "life",
+  "path": [
+   "belfast",
+   "housing",
+   "buySrc",
+   "scope"
+  ],
+  "old": "UK HPI region average sale price, period 2025-08",
+  "new": "city",
+  "reason": "the page shows the kind of figure",
+  "source": "https://landregistry.data.gov.uk/data/ukhpi/region/belfast/month/2025-08.json"
+ },
+ {
+  "file": "life",
+  "path": [
+   "belfast",
+   "housing",
+   "buySrc",
+   "noteDe"
+  ],
+  "old": "Durchschnittlicher Verkaufspreis insgesamt £177759. Der UK House Price Index weist für Belfast keinen getrennten Durchschnitt für Wohnungen und Häuser aus. Keine £/m²-Angabe in dieser Quelle.",
+  "new": "Durchschnittlicher Verkaufspreis insgesamt 177.759 £. Der UK House Price Index weist für Belfast keinen getrennten Durchschnitt für Wohnungen und Häuser aus. Keine £/m²-Angabe in dieser Quelle.",
+  "reason": "German number format",
+  "source": "https://landregistry.data.gov.uk/data/ukhpi/region/belfast/month/2025-08.json"
+ },
+ {
+  "file": "life",
+  "path": [
+   "belfast",
+   "housing",
+   "buySrc",
+   "noteEn"
+  ],
+  "old": "Overall average sale price £177759. The UK House Price Index does not publish separate flat and house averages for Belfast. This source does not publish £/m².",
+  "new": "Overall average sale price £177,759. The UK House Price Index does not publish separate flat and house averages for Belfast. This source does not publish £/m².",
+  "reason": "thousands separator",
+  "source": "https://landregistry.data.gov.uk/data/ukhpi/region/belfast/month/2025-08.json"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-EM",
+   "sights",
+   0,
+   "noteDe"
+  ],
+  "old": "Britains erster Nationalpark, geteilt mit Nachbarregionen.",
+  "new": "Großbritanniens erster Nationalpark, geteilt mit Nachbarregionen.",
+  "reason": "English genitive in the German text",
+  "source": null
+ },
+ {
+  "file": "famous",
+  "path": [
+   "leeds",
+   "spans",
+   1,
+   "people",
+   0,
+   "aboutDe"
+  ],
+  "old": "Barbara Hepworth (1903–1975) wurde in Wakefield geboren und wurde zu einer der führenden modernistischer Bildhauerinnen Großbritanniens. Sie studierte in Leeds und London und entwickelte durchbohrte abstrakte Formen in Stein und Bronze, die Yorkshire und später St Ives zentral für die britische Moderne machten. Leeds City Art Gallery und Yorkshire Sculpture Park halten Hauptwerke; ihr Ateliermuseum in Cornwall führt die Geschichte weiter. Hepworth arbeitete durch Krieg, Mutterschaft und internationale Ausstellungen und warb für Skulptur im öffentlichen Raum. Auf dieser Karte verankert sie die moderne Kunstgeschichte der Leeds-Region. Lernende können eine Kindheit im industriellen Yorkshire mit einer abstrakten Sprache verbinden, die in Parks und Galerien im ganzen UK steht.",
+  "new": "Barbara Hepworth (1903–1975) wurde in Wakefield geboren und wurde zu einer der führenden modernistischen Bildhauerinnen Großbritanniens. Sie studierte in Leeds und London und entwickelte durchbohrte abstrakte Formen in Stein und Bronze, die Yorkshire und später St Ives zentral für die britische Moderne machten. Leeds City Art Gallery und Yorkshire Sculpture Park halten Hauptwerke; ihr Ateliermuseum in Cornwall führt die Geschichte weiter. Hepworth arbeitete durch Krieg, Mutterschaft und internationale Ausstellungen und warb für Skulptur im öffentlichen Raum. Auf dieser Karte verankert sie die moderne Kunstgeschichte der Leeds-Region. Lernende können eine Kindheit im industriellen Yorkshire mit einer abstrakten Sprache verbinden, die in Parks und Galerien im ganzen UK steht.",
+  "reason": "wrong adjective ending",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-NE",
+   "conversations",
+   "A1",
+   "lines",
+   0,
+   "de"
+  ],
+  "old": "Entschuldigung, ist das Hadrianswall?",
+  "new": "Entschuldigung, ist das der Hadrianswall?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-NE",
+   "conversations",
+   "A2",
+   "lines",
+   2,
+   "de"
+  ],
+  "old": "Und wie komme ich am besten zu Hadrianswall?",
+  "new": "Und wie komme ich am besten zum Hadrianswall?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-NE",
+   "conversations",
+   "B1",
+   "lines",
+   4,
+   "de"
+  ],
+  "old": "Gut zu wissen. Ich wollte auch Hadrianswall sehen.",
+  "new": "Gut zu wissen. Ich wollte auch den Hadrianswall sehen.",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-NE",
+   "conversations",
+   "B2",
+   "lines",
+   4,
+   "de"
+  ],
+  "old": "Und in der Freizeit — neben Hadrianswall und Stottie cake?",
+  "new": "Und in der Freizeit — neben dem Hadrianswall und Stottie cake?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-NE",
+   "conversations",
+   "C1",
+   "lines",
+   5,
+   "de"
+  ],
+  "old": "Nicht nur Hadrianswall abhaken. Mit Menschen sprechen, Märkte besuchen, Geschichte lesen.",
+  "new": "Nicht nur den Hadrianswall abhaken. Mit Menschen sprechen, Märkte besuchen, Geschichte lesen.",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-NW",
+   "conversations",
+   "A1",
+   "lines",
+   0,
+   "de"
+  ],
+  "old": "Entschuldigung, ist das Lake District?",
+  "new": "Entschuldigung, ist das der Lake District?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-NW",
+   "conversations",
+   "A1",
+   "lines",
+   0,
+   "en"
+  ],
+  "old": "Excuse me, is that Lake District?",
+  "new": "Excuse me, is that the Lake District?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-NW",
+   "conversations",
+   "A2",
+   "lines",
+   2,
+   "de"
+  ],
+  "old": "Und wie komme ich am besten zu Lake District?",
+  "new": "Und wie komme ich am besten zum Lake District?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-NW",
+   "conversations",
+   "A2",
+   "lines",
+   2,
+   "en"
+  ],
+  "old": "And what is the best way to get to Lake District?",
+  "new": "And what is the best way to get to the Lake District?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-NW",
+   "conversations",
+   "B1",
+   "lines",
+   4,
+   "de"
+  ],
+  "old": "Gut zu wissen. Ich wollte auch Lake District sehen.",
+  "new": "Gut zu wissen. Ich wollte auch den Lake District sehen.",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-NW",
+   "conversations",
+   "B1",
+   "lines",
+   4,
+   "en"
+  ],
+  "old": "Good to know. I also wanted to see Lake District.",
+  "new": "Good to know. I also wanted to see the Lake District.",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-NW",
+   "conversations",
+   "B2",
+   "lines",
+   4,
+   "de"
+  ],
+  "old": "Und in der Freizeit — neben Lake District und Lancashire hotpot?",
+  "new": "Und in der Freizeit — neben dem Lake District und Lancashire hotpot?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-NW",
+   "conversations",
+   "B2",
+   "lines",
+   4,
+   "en"
+  ],
+  "old": "And in free time — besides Lake District and Lancashire hotpot?",
+  "new": "And in free time — besides the Lake District and Lancashire hotpot?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-NW",
+   "conversations",
+   "C1",
+   "lines",
+   5,
+   "de"
+  ],
+  "old": "Nicht nur Lake District abhaken. Mit Menschen sprechen, Märkte besuchen, Geschichte lesen.",
+  "new": "Nicht nur den Lake District abhaken. Mit Menschen sprechen, Märkte besuchen, Geschichte lesen.",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-NW",
+   "conversations",
+   "C1",
+   "lines",
+   5,
+   "en"
+  ],
+  "old": "Do not just tick off Lake District. Talk to people, visit markets, read history.",
+  "new": "Do not just tick off the Lake District. Talk to people, visit markets, read history.",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-YH",
+   "conversations",
+   "A2",
+   "lines",
+   2,
+   "de"
+  ],
+  "old": "Und wie komme ich am besten zu York Minster?",
+  "new": "Und wie komme ich am besten zum York Minster?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-YH",
+   "conversations",
+   "B1",
+   "lines",
+   4,
+   "de"
+  ],
+  "old": "Gut zu wissen. Ich wollte auch York Minster sehen.",
+  "new": "Gut zu wissen. Ich wollte auch das York Minster sehen.",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-YH",
+   "conversations",
+   "B2",
+   "lines",
+   4,
+   "de"
+  ],
+  "old": "Und in der Freizeit — neben York Minster und Yorkshire pudding?",
+  "new": "Und in der Freizeit — neben dem York Minster und Yorkshire pudding?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-YH",
+   "conversations",
+   "C1",
+   "lines",
+   5,
+   "de"
+  ],
+  "old": "Nicht nur York Minster abhaken. Mit Menschen sprechen, Märkte besuchen, Geschichte lesen.",
+  "new": "Nicht nur das York Minster abhaken. Mit Menschen sprechen, Märkte besuchen, Geschichte lesen.",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-EM",
+   "conversations",
+   "A1",
+   "lines",
+   0,
+   "de"
+  ],
+  "old": "Entschuldigung, ist das Peak District?",
+  "new": "Entschuldigung, ist das der Peak District?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-EM",
+   "conversations",
+   "A1",
+   "lines",
+   0,
+   "en"
+  ],
+  "old": "Excuse me, is that Peak District?",
+  "new": "Excuse me, is that the Peak District?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-EM",
+   "conversations",
+   "A2",
+   "lines",
+   2,
+   "de"
+  ],
+  "old": "Und wie komme ich am besten zu Peak District?",
+  "new": "Und wie komme ich am besten zum Peak District?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-EM",
+   "conversations",
+   "A2",
+   "lines",
+   2,
+   "en"
+  ],
+  "old": "And what is the best way to get to Peak District?",
+  "new": "And what is the best way to get to the Peak District?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-EM",
+   "conversations",
+   "B1",
+   "lines",
+   4,
+   "de"
+  ],
+  "old": "Gut zu wissen. Ich wollte auch Peak District sehen.",
+  "new": "Gut zu wissen. Ich wollte auch den Peak District sehen.",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-EM",
+   "conversations",
+   "B1",
+   "lines",
+   4,
+   "en"
+  ],
+  "old": "Good to know. I also wanted to see Peak District.",
+  "new": "Good to know. I also wanted to see the Peak District.",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-EM",
+   "conversations",
+   "B2",
+   "lines",
+   4,
+   "de"
+  ],
+  "old": "Und in der Freizeit — neben Peak District und Melton Mowbray pork pie?",
+  "new": "Und in der Freizeit — neben dem Peak District und Melton Mowbray pork pie?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-EM",
+   "conversations",
+   "B2",
+   "lines",
+   4,
+   "en"
+  ],
+  "old": "And in free time — besides Peak District and Melton Mowbray pork pie?",
+  "new": "And in free time — besides the Peak District and Melton Mowbray pork pie?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-EM",
+   "conversations",
+   "C1",
+   "lines",
+   5,
+   "de"
+  ],
+  "old": "Nicht nur Peak District abhaken. Mit Menschen sprechen, Märkte besuchen, Geschichte lesen.",
+  "new": "Nicht nur den Peak District abhaken. Mit Menschen sprechen, Märkte besuchen, Geschichte lesen.",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-EM",
+   "conversations",
+   "C1",
+   "lines",
+   5,
+   "en"
+  ],
+  "old": "Do not just tick off Peak District. Talk to people, visit markets, read history.",
+  "new": "Do not just tick off the Peak District. Talk to people, visit markets, read history.",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-WM",
+   "conversations",
+   "A1",
+   "lines",
+   0,
+   "de"
+  ],
+  "old": "Entschuldigung, ist das Black Country Living Museum?",
+  "new": "Entschuldigung, ist das das Black Country Living Museum?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-WM",
+   "conversations",
+   "A1",
+   "lines",
+   0,
+   "en"
+  ],
+  "old": "Excuse me, is that Black Country Living Museum?",
+  "new": "Excuse me, is that the Black Country Living Museum?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-WM",
+   "conversations",
+   "A2",
+   "lines",
+   2,
+   "de"
+  ],
+  "old": "Und wie komme ich am besten zu Black Country Living Museum?",
+  "new": "Und wie komme ich am besten zum Black Country Living Museum?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-WM",
+   "conversations",
+   "A2",
+   "lines",
+   2,
+   "en"
+  ],
+  "old": "And what is the best way to get to Black Country Living Museum?",
+  "new": "And what is the best way to get to the Black Country Living Museum?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-WM",
+   "conversations",
+   "B1",
+   "lines",
+   4,
+   "de"
+  ],
+  "old": "Gut zu wissen. Ich wollte auch Black Country Living Museum sehen.",
+  "new": "Gut zu wissen. Ich wollte auch das Black Country Living Museum sehen.",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-WM",
+   "conversations",
+   "B1",
+   "lines",
+   4,
+   "en"
+  ],
+  "old": "Good to know. I also wanted to see Black Country Living Museum.",
+  "new": "Good to know. I also wanted to see the Black Country Living Museum.",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-WM",
+   "conversations",
+   "B2",
+   "lines",
+   4,
+   "de"
+  ],
+  "old": "Und in der Freizeit — neben Black Country Living Museum und Balti?",
+  "new": "Und in der Freizeit — neben dem Black Country Living Museum und Balti?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-WM",
+   "conversations",
+   "B2",
+   "lines",
+   4,
+   "en"
+  ],
+  "old": "And in free time — besides Black Country Living Museum and Balti?",
+  "new": "And in free time — besides the Black Country Living Museum and Balti?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-WM",
+   "conversations",
+   "C1",
+   "lines",
+   5,
+   "de"
+  ],
+  "old": "Nicht nur Black Country Living Museum abhaken. Mit Menschen sprechen, Märkte besuchen, Geschichte lesen.",
+  "new": "Nicht nur das Black Country Living Museum abhaken. Mit Menschen sprechen, Märkte besuchen, Geschichte lesen.",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-WM",
+   "conversations",
+   "C1",
+   "lines",
+   5,
+   "en"
+  ],
+  "old": "Do not just tick off Black Country Living Museum. Talk to people, visit markets, read history.",
+  "new": "Do not just tick off the Black Country Living Museum. Talk to people, visit markets, read history.",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-EE",
+   "conversations",
+   "A1",
+   "lines",
+   0,
+   "de"
+  ],
+  "old": "Entschuldigung, ist das King's College Chapel?",
+  "new": "Entschuldigung, ist das die King's College Chapel?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-EE",
+   "conversations",
+   "A2",
+   "lines",
+   2,
+   "de"
+  ],
+  "old": "Und wie komme ich am besten zu King's College Chapel?",
+  "new": "Und wie komme ich am besten zur King's College Chapel?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-EE",
+   "conversations",
+   "B1",
+   "lines",
+   4,
+   "de"
+  ],
+  "old": "Gut zu wissen. Ich wollte auch King's College Chapel sehen.",
+  "new": "Gut zu wissen. Ich wollte auch die King's College Chapel sehen.",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-EE",
+   "conversations",
+   "B2",
+   "lines",
+   4,
+   "de"
+  ],
+  "old": "Und in der Freizeit — neben King's College Chapel und Cromer crab?",
+  "new": "Und in der Freizeit — neben der King's College Chapel und Cromer crab?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-EE",
+   "conversations",
+   "C1",
+   "lines",
+   5,
+   "de"
+  ],
+  "old": "Nicht nur King's College Chapel abhaken. Mit Menschen sprechen, Märkte besuchen, Geschichte lesen.",
+  "new": "Nicht nur die King's College Chapel abhaken. Mit Menschen sprechen, Märkte besuchen, Geschichte lesen.",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-LN",
+   "conversations",
+   "A1",
+   "lines",
+   0,
+   "de"
+  ],
+  "old": "Entschuldigung, ist das Tower of London?",
+  "new": "Entschuldigung, ist das der Tower of London?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-LN",
+   "conversations",
+   "A1",
+   "lines",
+   0,
+   "en"
+  ],
+  "old": "Excuse me, is that Tower of London?",
+  "new": "Excuse me, is that the Tower of London?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-LN",
+   "conversations",
+   "A2",
+   "lines",
+   2,
+   "de"
+  ],
+  "old": "Und wie komme ich am besten zu Tower of London?",
+  "new": "Und wie komme ich am besten zum Tower of London?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-LN",
+   "conversations",
+   "A2",
+   "lines",
+   2,
+   "en"
+  ],
+  "old": "And what is the best way to get to Tower of London?",
+  "new": "And what is the best way to get to the Tower of London?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-LN",
+   "conversations",
+   "B1",
+   "lines",
+   4,
+   "de"
+  ],
+  "old": "Gut zu wissen. Ich wollte auch Tower of London sehen.",
+  "new": "Gut zu wissen. Ich wollte auch den Tower of London sehen.",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-LN",
+   "conversations",
+   "B1",
+   "lines",
+   4,
+   "en"
+  ],
+  "old": "Good to know. I also wanted to see Tower of London.",
+  "new": "Good to know. I also wanted to see the Tower of London.",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-LN",
+   "conversations",
+   "B2",
+   "lines",
+   4,
+   "de"
+  ],
+  "old": "Und in der Freizeit — neben Tower of London und Fish and chips?",
+  "new": "Und in der Freizeit — neben dem Tower of London und Fish and chips?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-LN",
+   "conversations",
+   "B2",
+   "lines",
+   4,
+   "en"
+  ],
+  "old": "And in free time — besides Tower of London and Fish and chips?",
+  "new": "And in free time — besides the Tower of London and Fish and chips?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-LN",
+   "conversations",
+   "C1",
+   "lines",
+   5,
+   "de"
+  ],
+  "old": "Nicht nur Tower of London abhaken. Mit Menschen sprechen, Märkte besuchen, Geschichte lesen.",
+  "new": "Nicht nur den Tower of London abhaken. Mit Menschen sprechen, Märkte besuchen, Geschichte lesen.",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-LN",
+   "conversations",
+   "C1",
+   "lines",
+   5,
+   "en"
+  ],
+  "old": "Do not just tick off Tower of London. Talk to people, visit markets, read history.",
+  "new": "Do not just tick off the Tower of London. Talk to people, visit markets, read history.",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-SE",
+   "conversations",
+   "A2",
+   "lines",
+   2,
+   "de"
+  ],
+  "old": "Und wie komme ich am besten zu Brighton Pavilion?",
+  "new": "Und wie komme ich am besten zum Brighton Pavilion?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-SE",
+   "conversations",
+   "B1",
+   "lines",
+   4,
+   "de"
+  ],
+  "old": "Gut zu wissen. Ich wollte auch Brighton Pavilion sehen.",
+  "new": "Gut zu wissen. Ich wollte auch den Brighton Pavilion sehen.",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-SE",
+   "conversations",
+   "B2",
+   "lines",
+   4,
+   "de"
+  ],
+  "old": "Und in der Freizeit — neben Brighton Pavilion und Whitstable oysters?",
+  "new": "Und in der Freizeit — neben dem Brighton Pavilion und Whitstable oysters?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-SE",
+   "conversations",
+   "C1",
+   "lines",
+   5,
+   "de"
+  ],
+  "old": "Nicht nur Brighton Pavilion abhaken. Mit Menschen sprechen, Märkte besuchen, Geschichte lesen.",
+  "new": "Nicht nur den Brighton Pavilion abhaken. Mit Menschen sprechen, Märkte besuchen, Geschichte lesen.",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-SCT",
+   "conversations",
+   "A2",
+   "lines",
+   2,
+   "de"
+  ],
+  "old": "Und wie komme ich am besten zu Edinburgh Castle?",
+  "new": "Und wie komme ich am besten zum Edinburgh Castle?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-SCT",
+   "conversations",
+   "B1",
+   "lines",
+   4,
+   "de"
+  ],
+  "old": "Gut zu wissen. Ich wollte auch Edinburgh Castle sehen.",
+  "new": "Gut zu wissen. Ich wollte auch das Edinburgh Castle sehen.",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-SCT",
+   "conversations",
+   "B2",
+   "lines",
+   4,
+   "de"
+  ],
+  "old": "Und in der Freizeit — neben Edinburgh Castle und Haggis?",
+  "new": "Und in der Freizeit — neben dem Edinburgh Castle und Haggis?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-SCT",
+   "conversations",
+   "C1",
+   "lines",
+   5,
+   "de"
+  ],
+  "old": "Nicht nur Edinburgh Castle abhaken. Mit Menschen sprechen, Märkte besuchen, Geschichte lesen.",
+  "new": "Nicht nur das Edinburgh Castle abhaken. Mit Menschen sprechen, Märkte besuchen, Geschichte lesen.",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-WLS",
+   "conversations",
+   "A2",
+   "lines",
+   2,
+   "de"
+  ],
+  "old": "Und wie komme ich am besten zu Cardiff Castle?",
+  "new": "Und wie komme ich am besten zum Cardiff Castle?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-WLS",
+   "conversations",
+   "B1",
+   "lines",
+   4,
+   "de"
+  ],
+  "old": "Gut zu wissen. Ich wollte auch Cardiff Castle sehen.",
+  "new": "Gut zu wissen. Ich wollte auch das Cardiff Castle sehen.",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-WLS",
+   "conversations",
+   "B2",
+   "lines",
+   4,
+   "de"
+  ],
+  "old": "Und in der Freizeit — neben Cardiff Castle und Welsh rarebit?",
+  "new": "Und in der Freizeit — neben dem Cardiff Castle und Welsh rarebit?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-WLS",
+   "conversations",
+   "C1",
+   "lines",
+   5,
+   "de"
+  ],
+  "old": "Nicht nur Cardiff Castle abhaken. Mit Menschen sprechen, Märkte besuchen, Geschichte lesen.",
+  "new": "Nicht nur das Cardiff Castle abhaken. Mit Menschen sprechen, Märkte besuchen, Geschichte lesen.",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-NIR",
+   "conversations",
+   "A1",
+   "lines",
+   0,
+   "de"
+  ],
+  "old": "Entschuldigung, ist das Giant's Causeway?",
+  "new": "Entschuldigung, ist das der Giant's Causeway?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-NIR",
+   "conversations",
+   "A1",
+   "lines",
+   0,
+   "en"
+  ],
+  "old": "Excuse me, is that Giant's Causeway?",
+  "new": "Excuse me, is that the Giant's Causeway?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-NIR",
+   "conversations",
+   "A2",
+   "lines",
+   2,
+   "de"
+  ],
+  "old": "Und wie komme ich am besten zu Giant's Causeway?",
+  "new": "Und wie komme ich am besten zum Giant's Causeway?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-NIR",
+   "conversations",
+   "A2",
+   "lines",
+   2,
+   "en"
+  ],
+  "old": "And what is the best way to get to Giant's Causeway?",
+  "new": "And what is the best way to get to the Giant's Causeway?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-NIR",
+   "conversations",
+   "B1",
+   "lines",
+   4,
+   "de"
+  ],
+  "old": "Gut zu wissen. Ich wollte auch Giant's Causeway sehen.",
+  "new": "Gut zu wissen. Ich wollte auch den Giant's Causeway sehen.",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-NIR",
+   "conversations",
+   "B1",
+   "lines",
+   4,
+   "en"
+  ],
+  "old": "Good to know. I also wanted to see Giant's Causeway.",
+  "new": "Good to know. I also wanted to see the Giant's Causeway.",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-NIR",
+   "conversations",
+   "B2",
+   "lines",
+   4,
+   "de"
+  ],
+  "old": "Und in der Freizeit — neben Giant's Causeway und Ulster fry?",
+  "new": "Und in der Freizeit — neben dem Giant's Causeway und Ulster fry?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-NIR",
+   "conversations",
+   "B2",
+   "lines",
+   4,
+   "en"
+  ],
+  "old": "And in free time — besides Giant's Causeway and Ulster fry?",
+  "new": "And in free time — besides the Giant's Causeway and Ulster fry?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-NIR",
+   "conversations",
+   "C1",
+   "lines",
+   5,
+   "de"
+  ],
+  "old": "Nicht nur Giant's Causeway abhaken. Mit Menschen sprechen, Märkte besuchen, Geschichte lesen.",
+  "new": "Nicht nur den Giant's Causeway abhaken. Mit Menschen sprechen, Märkte besuchen, Geschichte lesen.",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "GB-NIR",
+   "conversations",
+   "C1",
+   "lines",
+   5,
+   "en"
+  ],
+  "old": "Do not just tick off Giant's Causeway. Talk to people, visit markets, read history.",
+  "new": "Do not just tick off the Giant's Causeway. Talk to people, visit markets, read history.",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "newcastle",
+   "conversations",
+   "A1",
+   "lines",
+   0,
+   "de"
+  ],
+  "old": "Entschuldigung, ist das Hadrianswall?",
+  "new": "Entschuldigung, ist das der Hadrianswall?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "newcastle",
+   "conversations",
+   "A2",
+   "lines",
+   2,
+   "de"
+  ],
+  "old": "Und wie komme ich am besten zu Hadrianswall?",
+  "new": "Und wie komme ich am besten zum Hadrianswall?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "newcastle",
+   "conversations",
+   "B1",
+   "lines",
+   4,
+   "de"
+  ],
+  "old": "Gut zu wissen. Ich wollte auch Hadrianswall sehen.",
+  "new": "Gut zu wissen. Ich wollte auch den Hadrianswall sehen.",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "newcastle",
+   "conversations",
+   "B2",
+   "lines",
+   4,
+   "de"
+  ],
+  "old": "Und in der Freizeit — neben Hadrianswall und Stottie cake?",
+  "new": "Und in der Freizeit — neben dem Hadrianswall und Stottie cake?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "newcastle",
+   "conversations",
+   "C1",
+   "lines",
+   5,
+   "de"
+  ],
+  "old": "Nicht nur Hadrianswall abhaken. Mit Menschen sprechen, Märkte besuchen, Geschichte lesen.",
+  "new": "Nicht nur den Hadrianswall abhaken. Mit Menschen sprechen, Märkte besuchen, Geschichte lesen.",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "manchester",
+   "conversations",
+   "A1",
+   "lines",
+   0,
+   "de"
+  ],
+  "old": "Entschuldigung, ist das Lake District?",
+  "new": "Entschuldigung, ist das der Lake District?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "manchester",
+   "conversations",
+   "A1",
+   "lines",
+   0,
+   "en"
+  ],
+  "old": "Excuse me, is that Lake District?",
+  "new": "Excuse me, is that the Lake District?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "manchester",
+   "conversations",
+   "A2",
+   "lines",
+   2,
+   "de"
+  ],
+  "old": "Und wie komme ich am besten zu Lake District?",
+  "new": "Und wie komme ich am besten zum Lake District?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "manchester",
+   "conversations",
+   "A2",
+   "lines",
+   2,
+   "en"
+  ],
+  "old": "And what is the best way to get to Lake District?",
+  "new": "And what is the best way to get to the Lake District?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "manchester",
+   "conversations",
+   "B1",
+   "lines",
+   4,
+   "de"
+  ],
+  "old": "Gut zu wissen. Ich wollte auch Lake District sehen.",
+  "new": "Gut zu wissen. Ich wollte auch den Lake District sehen.",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "manchester",
+   "conversations",
+   "B1",
+   "lines",
+   4,
+   "en"
+  ],
+  "old": "Good to know. I also wanted to see Lake District.",
+  "new": "Good to know. I also wanted to see the Lake District.",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "manchester",
+   "conversations",
+   "B2",
+   "lines",
+   4,
+   "de"
+  ],
+  "old": "Und in der Freizeit — neben Lake District und Lancashire hotpot?",
+  "new": "Und in der Freizeit — neben dem Lake District und Lancashire hotpot?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "manchester",
+   "conversations",
+   "B2",
+   "lines",
+   4,
+   "en"
+  ],
+  "old": "And in free time — besides Lake District and Lancashire hotpot?",
+  "new": "And in free time — besides the Lake District and Lancashire hotpot?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "manchester",
+   "conversations",
+   "C1",
+   "lines",
+   5,
+   "de"
+  ],
+  "old": "Nicht nur Lake District abhaken. Mit Menschen sprechen, Märkte besuchen, Geschichte lesen.",
+  "new": "Nicht nur den Lake District abhaken. Mit Menschen sprechen, Märkte besuchen, Geschichte lesen.",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "manchester",
+   "conversations",
+   "C1",
+   "lines",
+   5,
+   "en"
+  ],
+  "old": "Do not just tick off Lake District. Talk to people, visit markets, read history.",
+  "new": "Do not just tick off the Lake District. Talk to people, visit markets, read history.",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "liverpool",
+   "conversations",
+   "A1",
+   "lines",
+   0,
+   "de"
+  ],
+  "old": "Entschuldigung, ist das Lake District?",
+  "new": "Entschuldigung, ist das der Lake District?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "liverpool",
+   "conversations",
+   "A1",
+   "lines",
+   0,
+   "en"
+  ],
+  "old": "Excuse me, is that Lake District?",
+  "new": "Excuse me, is that the Lake District?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "liverpool",
+   "conversations",
+   "A2",
+   "lines",
+   2,
+   "de"
+  ],
+  "old": "Und wie komme ich am besten zu Lake District?",
+  "new": "Und wie komme ich am besten zum Lake District?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "liverpool",
+   "conversations",
+   "A2",
+   "lines",
+   2,
+   "en"
+  ],
+  "old": "And what is the best way to get to Lake District?",
+  "new": "And what is the best way to get to the Lake District?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "liverpool",
+   "conversations",
+   "B1",
+   "lines",
+   4,
+   "de"
+  ],
+  "old": "Gut zu wissen. Ich wollte auch Lake District sehen.",
+  "new": "Gut zu wissen. Ich wollte auch den Lake District sehen.",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "liverpool",
+   "conversations",
+   "B1",
+   "lines",
+   4,
+   "en"
+  ],
+  "old": "Good to know. I also wanted to see Lake District.",
+  "new": "Good to know. I also wanted to see the Lake District.",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "liverpool",
+   "conversations",
+   "B2",
+   "lines",
+   4,
+   "de"
+  ],
+  "old": "Und in der Freizeit — neben Lake District und Lancashire hotpot?",
+  "new": "Und in der Freizeit — neben dem Lake District und Lancashire hotpot?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "liverpool",
+   "conversations",
+   "B2",
+   "lines",
+   4,
+   "en"
+  ],
+  "old": "And in free time — besides Lake District and Lancashire hotpot?",
+  "new": "And in free time — besides the Lake District and Lancashire hotpot?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "liverpool",
+   "conversations",
+   "C1",
+   "lines",
+   5,
+   "de"
+  ],
+  "old": "Nicht nur Lake District abhaken. Mit Menschen sprechen, Märkte besuchen, Geschichte lesen.",
+  "new": "Nicht nur den Lake District abhaken. Mit Menschen sprechen, Märkte besuchen, Geschichte lesen.",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "liverpool",
+   "conversations",
+   "C1",
+   "lines",
+   5,
+   "en"
+  ],
+  "old": "Do not just tick off Lake District. Talk to people, visit markets, read history.",
+  "new": "Do not just tick off the Lake District. Talk to people, visit markets, read history.",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "leeds",
+   "conversations",
+   "A2",
+   "lines",
+   2,
+   "de"
+  ],
+  "old": "Und wie komme ich am besten zu York Minster?",
+  "new": "Und wie komme ich am besten zum York Minster?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "leeds",
+   "conversations",
+   "B1",
+   "lines",
+   4,
+   "de"
+  ],
+  "old": "Gut zu wissen. Ich wollte auch York Minster sehen.",
+  "new": "Gut zu wissen. Ich wollte auch das York Minster sehen.",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "leeds",
+   "conversations",
+   "B2",
+   "lines",
+   4,
+   "de"
+  ],
+  "old": "Und in der Freizeit — neben York Minster und Yorkshire pudding?",
+  "new": "Und in der Freizeit — neben dem York Minster und Yorkshire pudding?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "leeds",
+   "conversations",
+   "C1",
+   "lines",
+   5,
+   "de"
+  ],
+  "old": "Nicht nur York Minster abhaken. Mit Menschen sprechen, Märkte besuchen, Geschichte lesen.",
+  "new": "Nicht nur das York Minster abhaken. Mit Menschen sprechen, Märkte besuchen, Geschichte lesen.",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "nottingham",
+   "conversations",
+   "A1",
+   "lines",
+   0,
+   "de"
+  ],
+  "old": "Entschuldigung, ist das Peak District?",
+  "new": "Entschuldigung, ist das der Peak District?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "nottingham",
+   "conversations",
+   "A1",
+   "lines",
+   0,
+   "en"
+  ],
+  "old": "Excuse me, is that Peak District?",
+  "new": "Excuse me, is that the Peak District?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "nottingham",
+   "conversations",
+   "A2",
+   "lines",
+   2,
+   "de"
+  ],
+  "old": "Und wie komme ich am besten zu Peak District?",
+  "new": "Und wie komme ich am besten zum Peak District?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "nottingham",
+   "conversations",
+   "A2",
+   "lines",
+   2,
+   "en"
+  ],
+  "old": "And what is the best way to get to Peak District?",
+  "new": "And what is the best way to get to the Peak District?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "nottingham",
+   "conversations",
+   "B1",
+   "lines",
+   4,
+   "de"
+  ],
+  "old": "Gut zu wissen. Ich wollte auch Peak District sehen.",
+  "new": "Gut zu wissen. Ich wollte auch den Peak District sehen.",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "nottingham",
+   "conversations",
+   "B1",
+   "lines",
+   4,
+   "en"
+  ],
+  "old": "Good to know. I also wanted to see Peak District.",
+  "new": "Good to know. I also wanted to see the Peak District.",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "nottingham",
+   "conversations",
+   "B2",
+   "lines",
+   4,
+   "de"
+  ],
+  "old": "Und in der Freizeit — neben Peak District und Melton Mowbray pork pie?",
+  "new": "Und in der Freizeit — neben dem Peak District und Melton Mowbray pork pie?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "nottingham",
+   "conversations",
+   "B2",
+   "lines",
+   4,
+   "en"
+  ],
+  "old": "And in free time — besides Peak District and Melton Mowbray pork pie?",
+  "new": "And in free time — besides the Peak District and Melton Mowbray pork pie?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "nottingham",
+   "conversations",
+   "C1",
+   "lines",
+   5,
+   "de"
+  ],
+  "old": "Nicht nur Peak District abhaken. Mit Menschen sprechen, Märkte besuchen, Geschichte lesen.",
+  "new": "Nicht nur den Peak District abhaken. Mit Menschen sprechen, Märkte besuchen, Geschichte lesen.",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "nottingham",
+   "conversations",
+   "C1",
+   "lines",
+   5,
+   "en"
+  ],
+  "old": "Do not just tick off Peak District. Talk to people, visit markets, read history.",
+  "new": "Do not just tick off the Peak District. Talk to people, visit markets, read history.",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "birmingham",
+   "conversations",
+   "A1",
+   "lines",
+   0,
+   "de"
+  ],
+  "old": "Entschuldigung, ist das Black Country Living Museum?",
+  "new": "Entschuldigung, ist das das Black Country Living Museum?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "birmingham",
+   "conversations",
+   "A1",
+   "lines",
+   0,
+   "en"
+  ],
+  "old": "Excuse me, is that Black Country Living Museum?",
+  "new": "Excuse me, is that the Black Country Living Museum?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "birmingham",
+   "conversations",
+   "A2",
+   "lines",
+   2,
+   "de"
+  ],
+  "old": "Und wie komme ich am besten zu Black Country Living Museum?",
+  "new": "Und wie komme ich am besten zum Black Country Living Museum?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "birmingham",
+   "conversations",
+   "A2",
+   "lines",
+   2,
+   "en"
+  ],
+  "old": "And what is the best way to get to Black Country Living Museum?",
+  "new": "And what is the best way to get to the Black Country Living Museum?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "birmingham",
+   "conversations",
+   "B1",
+   "lines",
+   4,
+   "de"
+  ],
+  "old": "Gut zu wissen. Ich wollte auch Black Country Living Museum sehen.",
+  "new": "Gut zu wissen. Ich wollte auch das Black Country Living Museum sehen.",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "birmingham",
+   "conversations",
+   "B1",
+   "lines",
+   4,
+   "en"
+  ],
+  "old": "Good to know. I also wanted to see Black Country Living Museum.",
+  "new": "Good to know. I also wanted to see the Black Country Living Museum.",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "birmingham",
+   "conversations",
+   "B2",
+   "lines",
+   4,
+   "de"
+  ],
+  "old": "Und in der Freizeit — neben Black Country Living Museum und Balti?",
+  "new": "Und in der Freizeit — neben dem Black Country Living Museum und Balti?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "birmingham",
+   "conversations",
+   "B2",
+   "lines",
+   4,
+   "en"
+  ],
+  "old": "And in free time — besides Black Country Living Museum and Balti?",
+  "new": "And in free time — besides the Black Country Living Museum and Balti?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "birmingham",
+   "conversations",
+   "C1",
+   "lines",
+   5,
+   "de"
+  ],
+  "old": "Nicht nur Black Country Living Museum abhaken. Mit Menschen sprechen, Märkte besuchen, Geschichte lesen.",
+  "new": "Nicht nur das Black Country Living Museum abhaken. Mit Menschen sprechen, Märkte besuchen, Geschichte lesen.",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "birmingham",
+   "conversations",
+   "C1",
+   "lines",
+   5,
+   "en"
+  ],
+  "old": "Do not just tick off Black Country Living Museum. Talk to people, visit markets, read history.",
+  "new": "Do not just tick off the Black Country Living Museum. Talk to people, visit markets, read history.",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "cambridge",
+   "conversations",
+   "A1",
+   "lines",
+   0,
+   "de"
+  ],
+  "old": "Entschuldigung, ist das King's College Chapel?",
+  "new": "Entschuldigung, ist das die King's College Chapel?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "cambridge",
+   "conversations",
+   "A2",
+   "lines",
+   2,
+   "de"
+  ],
+  "old": "Und wie komme ich am besten zu King's College Chapel?",
+  "new": "Und wie komme ich am besten zur King's College Chapel?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "cambridge",
+   "conversations",
+   "B1",
+   "lines",
+   4,
+   "de"
+  ],
+  "old": "Gut zu wissen. Ich wollte auch King's College Chapel sehen.",
+  "new": "Gut zu wissen. Ich wollte auch die King's College Chapel sehen.",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "cambridge",
+   "conversations",
+   "B2",
+   "lines",
+   4,
+   "de"
+  ],
+  "old": "Und in der Freizeit — neben King's College Chapel und Cromer crab?",
+  "new": "Und in der Freizeit — neben der King's College Chapel und Cromer crab?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "cambridge",
+   "conversations",
+   "C1",
+   "lines",
+   5,
+   "de"
+  ],
+  "old": "Nicht nur King's College Chapel abhaken. Mit Menschen sprechen, Märkte besuchen, Geschichte lesen.",
+  "new": "Nicht nur die King's College Chapel abhaken. Mit Menschen sprechen, Märkte besuchen, Geschichte lesen.",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "london",
+   "conversations",
+   "A1",
+   "lines",
+   0,
+   "de"
+  ],
+  "old": "Entschuldigung, ist das Tower of London?",
+  "new": "Entschuldigung, ist das der Tower of London?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "london",
+   "conversations",
+   "A1",
+   "lines",
+   0,
+   "en"
+  ],
+  "old": "Excuse me, is that Tower of London?",
+  "new": "Excuse me, is that the Tower of London?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "london",
+   "conversations",
+   "A2",
+   "lines",
+   2,
+   "de"
+  ],
+  "old": "Und wie komme ich am besten zu Tower of London?",
+  "new": "Und wie komme ich am besten zum Tower of London?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "london",
+   "conversations",
+   "A2",
+   "lines",
+   2,
+   "en"
+  ],
+  "old": "And what is the best way to get to Tower of London?",
+  "new": "And what is the best way to get to the Tower of London?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "london",
+   "conversations",
+   "B1",
+   "lines",
+   4,
+   "de"
+  ],
+  "old": "Gut zu wissen. Ich wollte auch Tower of London sehen.",
+  "new": "Gut zu wissen. Ich wollte auch den Tower of London sehen.",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "london",
+   "conversations",
+   "B1",
+   "lines",
+   4,
+   "en"
+  ],
+  "old": "Good to know. I also wanted to see Tower of London.",
+  "new": "Good to know. I also wanted to see the Tower of London.",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "london",
+   "conversations",
+   "B2",
+   "lines",
+   4,
+   "de"
+  ],
+  "old": "Und in der Freizeit — neben Tower of London und Fish and chips?",
+  "new": "Und in der Freizeit — neben dem Tower of London und Fish and chips?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "london",
+   "conversations",
+   "B2",
+   "lines",
+   4,
+   "en"
+  ],
+  "old": "And in free time — besides Tower of London and Fish and chips?",
+  "new": "And in free time — besides the Tower of London and Fish and chips?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "london",
+   "conversations",
+   "C1",
+   "lines",
+   5,
+   "de"
+  ],
+  "old": "Nicht nur Tower of London abhaken. Mit Menschen sprechen, Märkte besuchen, Geschichte lesen.",
+  "new": "Nicht nur den Tower of London abhaken. Mit Menschen sprechen, Märkte besuchen, Geschichte lesen.",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "london",
+   "conversations",
+   "C1",
+   "lines",
+   5,
+   "en"
+  ],
+  "old": "Do not just tick off Tower of London. Talk to people, visit markets, read history.",
+  "new": "Do not just tick off the Tower of London. Talk to people, visit markets, read history.",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "brighton",
+   "conversations",
+   "A2",
+   "lines",
+   2,
+   "de"
+  ],
+  "old": "Und wie komme ich am besten zu Brighton Pavilion?",
+  "new": "Und wie komme ich am besten zum Brighton Pavilion?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "brighton",
+   "conversations",
+   "B1",
+   "lines",
+   4,
+   "de"
+  ],
+  "old": "Gut zu wissen. Ich wollte auch Brighton Pavilion sehen.",
+  "new": "Gut zu wissen. Ich wollte auch den Brighton Pavilion sehen.",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "brighton",
+   "conversations",
+   "B2",
+   "lines",
+   4,
+   "de"
+  ],
+  "old": "Und in der Freizeit — neben Brighton Pavilion und Whitstable oysters?",
+  "new": "Und in der Freizeit — neben dem Brighton Pavilion und Whitstable oysters?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "brighton",
+   "conversations",
+   "C1",
+   "lines",
+   5,
+   "de"
+  ],
+  "old": "Nicht nur Brighton Pavilion abhaken. Mit Menschen sprechen, Märkte besuchen, Geschichte lesen.",
+  "new": "Nicht nur den Brighton Pavilion abhaken. Mit Menschen sprechen, Märkte besuchen, Geschichte lesen.",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "edinburgh",
+   "conversations",
+   "A2",
+   "lines",
+   2,
+   "de"
+  ],
+  "old": "Und wie komme ich am besten zu Edinburgh Castle?",
+  "new": "Und wie komme ich am besten zum Edinburgh Castle?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "edinburgh",
+   "conversations",
+   "B1",
+   "lines",
+   4,
+   "de"
+  ],
+  "old": "Gut zu wissen. Ich wollte auch Edinburgh Castle sehen.",
+  "new": "Gut zu wissen. Ich wollte auch das Edinburgh Castle sehen.",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "edinburgh",
+   "conversations",
+   "B2",
+   "lines",
+   4,
+   "de"
+  ],
+  "old": "Und in der Freizeit — neben Edinburgh Castle und Haggis?",
+  "new": "Und in der Freizeit — neben dem Edinburgh Castle und Haggis?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "edinburgh",
+   "conversations",
+   "C1",
+   "lines",
+   5,
+   "de"
+  ],
+  "old": "Nicht nur Edinburgh Castle abhaken. Mit Menschen sprechen, Märkte besuchen, Geschichte lesen.",
+  "new": "Nicht nur das Edinburgh Castle abhaken. Mit Menschen sprechen, Märkte besuchen, Geschichte lesen.",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "glasgow",
+   "conversations",
+   "A2",
+   "lines",
+   2,
+   "de"
+  ],
+  "old": "Und wie komme ich am besten zu Edinburgh Castle?",
+  "new": "Und wie komme ich am besten zum Edinburgh Castle?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "glasgow",
+   "conversations",
+   "B1",
+   "lines",
+   4,
+   "de"
+  ],
+  "old": "Gut zu wissen. Ich wollte auch Edinburgh Castle sehen.",
+  "new": "Gut zu wissen. Ich wollte auch das Edinburgh Castle sehen.",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "glasgow",
+   "conversations",
+   "B2",
+   "lines",
+   4,
+   "de"
+  ],
+  "old": "Und in der Freizeit — neben Edinburgh Castle und Haggis?",
+  "new": "Und in der Freizeit — neben dem Edinburgh Castle und Haggis?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "glasgow",
+   "conversations",
+   "C1",
+   "lines",
+   5,
+   "de"
+  ],
+  "old": "Nicht nur Edinburgh Castle abhaken. Mit Menschen sprechen, Märkte besuchen, Geschichte lesen.",
+  "new": "Nicht nur das Edinburgh Castle abhaken. Mit Menschen sprechen, Märkte besuchen, Geschichte lesen.",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "cardiff",
+   "conversations",
+   "A2",
+   "lines",
+   2,
+   "de"
+  ],
+  "old": "Und wie komme ich am besten zu Cardiff Castle?",
+  "new": "Und wie komme ich am besten zum Cardiff Castle?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "cardiff",
+   "conversations",
+   "B1",
+   "lines",
+   4,
+   "de"
+  ],
+  "old": "Gut zu wissen. Ich wollte auch Cardiff Castle sehen.",
+  "new": "Gut zu wissen. Ich wollte auch das Cardiff Castle sehen.",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "cardiff",
+   "conversations",
+   "B2",
+   "lines",
+   4,
+   "de"
+  ],
+  "old": "Und in der Freizeit — neben Cardiff Castle und Welsh rarebit?",
+  "new": "Und in der Freizeit — neben dem Cardiff Castle und Welsh rarebit?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "cardiff",
+   "conversations",
+   "C1",
+   "lines",
+   5,
+   "de"
+  ],
+  "old": "Nicht nur Cardiff Castle abhaken. Mit Menschen sprechen, Märkte besuchen, Geschichte lesen.",
+  "new": "Nicht nur das Cardiff Castle abhaken. Mit Menschen sprechen, Märkte besuchen, Geschichte lesen.",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "belfast",
+   "conversations",
+   "A1",
+   "lines",
+   0,
+   "de"
+  ],
+  "old": "Entschuldigung, ist das Giant's Causeway?",
+  "new": "Entschuldigung, ist das der Giant's Causeway?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "belfast",
+   "conversations",
+   "A1",
+   "lines",
+   0,
+   "en"
+  ],
+  "old": "Excuse me, is that Giant's Causeway?",
+  "new": "Excuse me, is that the Giant's Causeway?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "belfast",
+   "conversations",
+   "A2",
+   "lines",
+   2,
+   "de"
+  ],
+  "old": "Und wie komme ich am besten zu Giant's Causeway?",
+  "new": "Und wie komme ich am besten zum Giant's Causeway?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "belfast",
+   "conversations",
+   "A2",
+   "lines",
+   2,
+   "en"
+  ],
+  "old": "And what is the best way to get to Giant's Causeway?",
+  "new": "And what is the best way to get to the Giant's Causeway?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "belfast",
+   "conversations",
+   "B1",
+   "lines",
+   4,
+   "de"
+  ],
+  "old": "Gut zu wissen. Ich wollte auch Giant's Causeway sehen.",
+  "new": "Gut zu wissen. Ich wollte auch den Giant's Causeway sehen.",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "belfast",
+   "conversations",
+   "B1",
+   "lines",
+   4,
+   "en"
+  ],
+  "old": "Good to know. I also wanted to see Giant's Causeway.",
+  "new": "Good to know. I also wanted to see the Giant's Causeway.",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "belfast",
+   "conversations",
+   "B2",
+   "lines",
+   4,
+   "de"
+  ],
+  "old": "Und in der Freizeit — neben Giant's Causeway und Ulster fry?",
+  "new": "Und in der Freizeit — neben dem Giant's Causeway und Ulster fry?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "belfast",
+   "conversations",
+   "B2",
+   "lines",
+   4,
+   "en"
+  ],
+  "old": "And in free time — besides Giant's Causeway and Ulster fry?",
+  "new": "And in free time — besides the Giant's Causeway and Ulster fry?",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "belfast",
+   "conversations",
+   "C1",
+   "lines",
+   5,
+   "de"
+  ],
+  "old": "Nicht nur Giant's Causeway abhaken. Mit Menschen sprechen, Märkte besuchen, Geschichte lesen.",
+  "new": "Nicht nur den Giant's Causeway abhaken. Mit Menschen sprechen, Märkte besuchen, Geschichte lesen.",
+  "reason": "article before the sight name",
+  "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "belfast",
+   "conversations",
+   "C1",
+   "lines",
+   5,
+   "en"
+  ],
+  "old": "Do not just tick off Giant's Causeway. Talk to people, visit markets, read history.",
+  "new": "Do not just tick off the Giant's Causeway. Talk to people, visit markets, read history.",
+  "reason": "article before the sight name",
+  "source": null
+ }
+]

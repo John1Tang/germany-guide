@@ -15,7 +15,7 @@ const { majorRank } = require('./lib/labels');
 const REPO = path.resolve(__dirname, '..', '..');
 const HOME = path.join(REPO, 'next'); // where the pages live for resolving ../ links
 const CONFIGS = path.resolve(process.env.GG_COUNTRIES_DIR || path.join(__dirname, 'countries'));
-const COUNTRIES = ['de', 'cn', 'us', 'es', 'it', 'ru'];
+const COUNTRIES = ['de', 'cn', 'us', 'es', 'it', 'ru', 'uk'];
 const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
 const FIELDS = {
   science: ['Wissenschaft / Mathematik', 'Science / mathematics'],
@@ -281,6 +281,8 @@ function mapPositions(svgId) {
     const y = dot && /\bcy="([-\d.]+)"/.exec(dot[0]);
     if (x && y) pos.set(m[1], [+x[1], +y[1]]);
   }
+  // today's UK map draws its dots without a group of their own
+  if (!pos.size) for (const m of svg.matchAll(/<circle\b[^>]*\bdata-city="([^"]+)"[^>]*\bcx="([-\d.]+)" cy="([-\d.]+)"/g)) pos.set(m[1], [+m[2], +m[3]]);
   return pos;
 }
 function computeRoute(slugs, pos, start) {
@@ -437,7 +439,7 @@ function checkFills(C, n, svg) {
 
 /* ---------- the map's credit line ---------- */
 // The projection each scripts/build_*_map.py uses (Germany's is documented in docs/02-map.md).
-const PROJECTION = { de: 'lambert', cn: 'albers', us: 'albers', es: 'albers', it: 'albers', ru: 'albers' };
+const PROJECTION = { de: 'lambert', cn: 'albers', us: 'albers', es: 'albers', it: 'albers', ru: 'albers', uk: 'albers' };
 function checkMapCredit(C, n, doc) {
   const text = visible(one(one(doc, 'section.map-section'), 'p.map-credit'));
   const words = { lambert: [/Lambert/g, 'Lambert'], albers: [/Albers/g, 'Albers'] };
@@ -654,6 +656,7 @@ const OWN_CITIES = {
   es: ['madrid', 'barcelona', 'sevilla', 'valencia', 'palma', 'santiago'],
   it: ['roma', 'milano', 'firenze', 'venezia', 'napoli', 'palermo'],
   ru: ['moscow', 'saint-petersburg', 'kazan', 'yekaterinburg', 'irkutsk', 'vladivostok'],
+  uk: ['london', 'edinburgh', 'manchester', 'cardiff', 'belfast'],
 };
 const object = (v) => (v && typeof v === 'object' && !Array.isArray(v) ? v : {});
 const array = (v) => (Array.isArray(v) ? v : []);
@@ -679,7 +682,7 @@ function checkDialogueFile(cc, speakerEn) {
   const json = dialogueFile(cc);
   const name = `${cc}-dialogues.json`;
   if (!json) {
-    if (OWN_CITIES[cc].length) fail(name, 'file is missing');
+    if ((OWN_CITIES[cc] || []).length) fail(name, 'file is missing');
     return;
   }
   const cities = object(json.cities);
@@ -690,7 +693,7 @@ function checkDialogueFile(cc, speakerEn) {
   const straight = (where, o, keys) => { for (const key of keys) if (/["']/.test(o[key] || '')) fail(where, `straight quote in "${key}"`); };
   // the loader's roles: js/app.js SPEAKER_EN plus lib/speakers.js, so MORE_SPEAKERS above cannot drift from it
   const loaderRoles = require('./lib/data.js').speakerTable();
-  for (const city of OWN_CITIES[cc]) if (!Object.prototype.hasOwnProperty.call(cities, city)) fail(`${name} ${city}`, 'main city is missing');
+  for (const city of OWN_CITIES[cc] || []) if (!Object.prototype.hasOwnProperty.call(cities, city)) fail(`${name} ${city}`, 'main city is missing');
 
   // lines of all other own dialogues, of every country
   const elsewhere = new Map();
@@ -773,7 +776,7 @@ function allData() {
 }
 
 // An own title is used once in its country. The main cities' lines (the start city, the cities the map names
-// first, the cities with own dialogues) are counted against the cities of all six countries.
+// first, the cities with own dialogues) are counted against the cities of all seven countries.
 function checkDialogueRepeats(C) {
   const own = new Set(ownDialogues(C.cc).map((x) => x.city));
   const titles = new Map();
@@ -1318,7 +1321,7 @@ function checkCityTopics(C, n, doc, city, life, famous) {
     const local = [pe.germanPct, pe.spanishPct, pe.italianPct, pe.localPct].find((v) => v != null);
     const nationals = [[textOr(pe.localLabelDe, es ? 'Spanier' : it ? 'Italiener' : 'Deutsche'),
       textOr(pe.localLabelEn, es ? 'Spanish nationals' : it ? 'Italian nationals' : 'German nationals'), local],
-    ['Ausländer', 'Foreign nationals', pe.foreignPct]];
+    [textOr(pe.foreignLabelDe, 'Ausländer'), textOr(pe.foreignLabelEn, 'Foreign nationals'), pe.foreignPct]];
     charts(W('people'), T('people'), groups.length ? [[nationals, ' %'], groupRows] : [[nationals, ' %']]);
     sources(W('people'), T('people'), [{ name: pe.srcName, year: pe.year, url: pe.srcUrl, scope: pe.scope,
       noteDe: 'Kategorien wie in der amtlichen Statistik (keine „Rassen“-Gruppen).', noteEn: 'Categories as in official statistics (not “racial” groups).' }]);
@@ -1364,7 +1367,15 @@ function checkHousing(C, w, sec, h, strs, both) {
     if (h.buyLabelDe && all(sec, 'div.bar-row').some((r) => headingIs(one(r, 'span.bar-label'), h.buyLabelDe))) return [h.buyLabelDe, h.buyLabelEn];
     return ['Eigentumswohnung Bestand', 'Existing apartment'];
   };
-  if ((h.mode === 'note' || h.rentColdPerSqm == null) && !buyApt) {
+  if (h.rentMonthlyGbp != null) { // uk: pounds a month and average sale prices, never per m²
+    unitHeading(w, sec, 'Miete', 'Rent', h.rentUnit);
+    const buy = [[h.buyLabelDe, h.buyLabelEn, buyApt]];
+    if (h.buyHousePerSqm) buy.push([h.buyHouseLabelDe, h.buyHouseLabelEn, h.buyHousePerSqm]);
+    charts(w, sec, [[[[h.rentLabelDe, h.rentLabelEn, h.rentMonthlyGbp]], ' £'], [buy, ' £']]);
+    sources(w, sec, [h.rentSrc, h.buySrc]);
+    note('Kaufpreise (Durchschnitt in £)', 'Purchase prices (average, £)');
+    if (all(sec, 'h3').concat(all(sec, 'span.bar-value')).some((el) => /m²/.test(visible(el)))) fail(w, 'a UK figure is shown per m²');
+  } else if ((h.mode === 'note' || h.rentColdPerSqm == null) && !buyApt) {
     note(textOr(h.unavailableDe, 'Keine belegte Zahl aus unseren Quellen vorhanden.'), textOr(h.unavailableEn, 'No sourced figure is available in our sources here.'));
     charts(w, sec, []);
   } else if (h.rentColdPerSqm == null) {
@@ -1594,7 +1605,7 @@ function checkState(C, page, id) {
   checkHead(C, page, st, ((st.sights || []).find((s) => s.img) || {}).img);
   const main = one(doc, 'main');
   has(`${n} capital`, main, st.capital);
-  has(`${n} capital label`, main, 'Hauptstadt');
+  has(`${n} capital label`, main, (C.config.mainCityStates || []).includes(id) ? 'Wichtige Stadt' : 'Hauptstadt');
   has(`${n} admin label`, main, st.adminLabelDe);
   has(`${n} admin label`, main, st.adminLabelEn);
   if ((C.config.cityStates || []).includes(id)) { has(n, main, 'Stadtstaat'); has(n, main, 'city-state'); }

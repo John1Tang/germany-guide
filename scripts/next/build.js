@@ -19,7 +19,8 @@ const S = require('./lib/sections');
 const read = f => fs.readFileSync(path.join(ROOT, f), 'utf8').replace(/\r\n/g, '\n');
 const NEXT = path.join(ROOT, 'next');
 const COUNTRIES = [['de', 'Deutschland', 'Germany'], ['cn', 'China', 'China'], ['us', 'USA', 'USA'], ['es', 'Spanien', 'Spain'],
-  ['it', 'Italien', 'Italy'], ['ru', 'Russland', 'Russia']];
+  ['it', 'Italien', 'Italy'], ['ru', 'Russland', 'Russia'],
+  ['uk', 'Vereinigtes Königreich', 'United Kingdom']];
 const LEVEL_NAMES = {
   A1: 'Anfänger · Beginner', A2: 'Grundlagen · Elementary', B1: 'Mittelstufe · Intermediate',
   B2: 'Gute Mittelstufe · Upper intermediate', C1: 'Fortgeschritten · Advanced', C2: 'Annähernd muttersprachlich · Proficient'
@@ -128,6 +129,7 @@ function mapSvg(ctx) {
   const at = html.indexOf('id="' + config.svg + '"');
   if (at < 0) throw new Error('No map #' + config.svg + ' in index.html');
   let svg = html.slice(html.lastIndexOf('<svg', at), html.indexOf('</svg>', at) + 6);
+  if (config.prepareSvg) svg = config.prepareSvg(svg); // a map with other markup (uk)
   const viewBox = attr(svg, 'viewBox').trim().split(/\s+/).map(Number);
 
   const shapes = [];
@@ -398,12 +400,14 @@ function statePage(ctx, id, order) {
   const label = regionLabel(ctx, s);
   const sight = (s.sights || []).find(x => x.img && fs.existsSync(path.join(ROOT, x.img)));
   const cityState = (ctx.config.cityStates || []).includes(id);
+  // a region without a capital of its own shows its main city (uk: the English regions)
+  const capital = (ctx.config.mainCityStates || []).includes(id) ? ['Wichtige Stadt', 'Main city'] : ['Hauptstadt', 'Capital'];
   const links = cities.map(c => '<li><a href="' + c + '.html">' + bi(DATA.cities[c].name, DATA.cities[c].nameEn) + '</a></li>').join('');
 
   const body = header(ctx) + '\n<main>\n' + breadcrumb(ctx, [], s) +
     '<section class="place-head state-head' + (sight ? '' : ' no-photo') + '"><h1>' + nameHeading(s.name, s.nameEn) + '</h1>' +
     (sight ? img(sight.img, altFor(sight.name, sight.en), { cls: 'place-photo', eager: true, sizes: '(min-width: 600px) 240px, 92vw' }) : '') +
-    '<p class="meta">' + bi(label[0], label[1]) + ' · ' + bi('Hauptstadt', 'Capital') + ': <strong>' + esc(s.capital) + '</strong>' +
+    '<p class="meta">' + bi(label[0], label[1]) + ' · ' + bi(...capital) + ': <strong>' + esc(s.capital) + '</strong>' +
     (cityState ? ' · ' + bi('Stadtstaat', 'city-state') : '') + '</p>' +
     '<p class="tagline" lang="de">' + esc(s.taglineDe) + '</p><p class="tagline-en" lang="en">' + esc(s.tagline) + '</p>' +
     (s.noteDe || s.noteEn ? '<div class="state-note"><p class="note" lang="de">' + esc(s.noteDe) + '</p>' + (s.noteEn ? '<p class="note" lang="en">' + esc(s.noteEn) + '</p>' : '') + '</div>' : '') +

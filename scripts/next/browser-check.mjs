@@ -19,8 +19,8 @@ const port = Number(opt('--port') || 0); // 0: Chrome picks a free one, so paral
 const pagesArg = opt('--pages');
 const NEXT = resolve(opt('--dir') || join(REPO, 'next'));
 const cc = argv[0];
-if (!/^(de|cn|us|es|it|ru|world)$/.test(cc || '')) {
-  console.log('usage: node scripts/next/browser-check.mjs <de|cn|us|es|it|ru|world> [--port N] [--pages a,b|all] [--dir <next folder>]');
+if (!/^(de|cn|us|es|it|ru|uk|world)$/.test(cc || '')) {
+  console.log('usage: node scripts/next/browser-check.mjs <de|cn|us|es|it|ru|uk|world> [--port N] [--pages a,b|all] [--dir <next folder>]');
   process.exit(1);
 }
 const sub = cc === 'de' ? '' : `${cc}/`;
@@ -411,10 +411,10 @@ async function world(tab) {
         small:btns.filter(b=>b.offsetHeight<44||b.offsetWidth<44).length}})()`);
     await tab.shot(`world-${w}`);
     ok(`${at}: no sideways scroll`, m.sw <= w, `${m.sw}/${w}`);
-    ok(`${at}: six country buttons, on the first screen and nothing spilling out`, m.n === 6 && m.low <= h && !m.out.length && !m.small, JSON.stringify(m));
+    ok(`${at}: seven country buttons, on the first screen and nothing spilling out`, m.n === 7 && m.low <= h && !m.out.length && !m.small, JSON.stringify(m));
     ok(`${at}: globe on the first screen`, m.globe, JSON.stringify(m));
-    ok(`${at}: English lead and country names shown`, m.english === 5, `${m.english} of 5`);
-    for (const id of ['de', 'cn', 'us', 'es', 'it', 'ru']) {
+    ok(`${at}: English lead and country names shown`, m.english === 6, `${m.english} of 6`);
+    for (const id of ['de', 'cn', 'us', 'es', 'it', 'ru', 'uk']) {
       await tab.ev(click(button(id)));
       const card = await tab.ev(`[...document.querySelectorAll('.w-card')].filter(c=>c.checkVisibility()).map(c=>[c.dataset.cc,c.querySelector('.w-open').getAttribute('href')])`);
       const page = id === 'de' ? 'index.html' : `${id}/index.html`;
@@ -495,8 +495,8 @@ try {
     console.log(`page checks: ${pageFails} failures; flow and modes: ${fails.length - pageFails}`);
   }
   // a trial build of one country has no other homes, so there is no World page to test there
-  const whole = ['world.html', 'index.html', 'cn/index.html', 'us/index.html', 'es/index.html', 'it/index.html', 'ru/index.html'].every((f) => existsSync(join(NEXT, f)));
-  if (cc === 'de' && !whole) console.log('World test skipped: not all six countries are built here');
+  const whole = ['world.html', 'index.html', 'cn/index.html', 'us/index.html', 'es/index.html', 'it/index.html', 'ru/index.html', 'uk/index.html'].every((f) => existsSync(join(NEXT, f)));
+  if (cc === 'de' && !whole) console.log('World test skipped: not all seven countries are built here');
   if (cc === 'world' || (cc === 'de' && whole)) {
     try { await world(await newTab()); } catch (e) { ok('world: test completed', false, e.message); }
   }
