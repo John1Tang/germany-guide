@@ -31,8 +31,8 @@ module.exports = {
   projection: 'lambert',
   legendBoxHtml: '<p class="legend-title"><span lang="de">Nachbarn und Meere</span> · Neighbouring countries and seas</p>' +
     '<p class="legend-body">Spanien · Spain · Italien · Italy · Schweiz · Switzerland · Deutschland · Germany · Luxemburg · Luxembourg · ' +
-    'Belgien · Belgium · Vereinigtes Königreich · United Kingdom · Andorra · Andorra · Monaco · Monaco · ' +
-    'Atlantik · Atlantic Ocean · Ärmelkanal · English Channel · Nordsee · North Sea · Mittelmeer · Mediterranean Sea</p>',
+    'Belgien · Belgium · Vereinigtes Königreich · United Kingdom · Andorra · Andorra · Monaco · Monaco · Brasilien · Brazil · Suriname · Suriname · ' +
+    'Atlantik · Atlantic Ocean · Golf von Biskaya · Bay of Biscay · Ärmelkanal · English Channel · Nordsee · North Sea · Mittelmeer · Mediterranean Sea</p>',
   startCity: 'paris',
   tolerance: 0.6,
   noOldSite: true, // no "previous version": today's site has no France
