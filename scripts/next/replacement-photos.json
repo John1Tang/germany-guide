@@ -43966,7 +43966,7 @@
    "status": "repeated",
    "shows": "the street photo again",
    "sources": [
-    "file:File:2016 Manchester (29573729432).jpg"
+    "file:File:Manchester's epicentre - geograph.org.uk - 5363709.jpg"
    ],
    "uses": [
     {
@@ -43990,33 +43990,33 @@
    ],
    "candidates": [
     {
-     "title": "File:2016 Manchester (29573729432).jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:2016_Manchester_(29573729432).jpg",
-     "author": "marsupium photography",
+     "title": "File:Manchester's epicentre - geograph.org.uk - 5363709.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Manchester%27s_epicentre_-_geograph.org.uk_-_5363709.jpg",
+     "author": "Anthony O'Neil",
      "licence": "CC BY-SA 2.0",
      "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-     "width": 3648,
-     "height": 2432,
-     "bytes": 4508917,
+     "width": 4626,
+     "height": 3151,
+     "bytes": 5927445,
      "mime": "image/jpeg",
-     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/2016_Manchester_%2829573729432%29.jpg/1280px-2016_Manchester_%2829573729432%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "gps": null,
-     "description": "2016 Manchester",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Manchester%27s_epicentre_-_geograph.org.uk_-_5363709.jpg/1280px-Manchester%27s_epicentre_-_geograph.org.uk_-_5363709.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "gps": {
+      "lat": 53.479281,
+      "lon": -2.245265
+     },
+     "description": "Manchester's epicentre",
      "categories": [
-      "Construction in the City of Manchester",
-      "Manchester Central Library",
-      "Manchester Town Hall Extension",
-      "September 2016 in the City of Manchester",
-      "St. Peter's Square, Manchester"
+      "Manchester Town Hall"
      ],
      "how": "picked by hand from Commons",
      "confidence": "high",
-     "doubts": []
+     "doubts": [],
+     "thumbBytes": 441194
     }
    ],
    "refused": {},
    "sources_done": [
-    "file:File:2016 Manchester (29573729432).jpg"
+    "file:File:Manchester's epicentre - geograph.org.uk - 5363709.jpg"
    ],
    "deep": false
   },
@@ -44961,7 +44961,7 @@
    "status": "repeated",
    "shows": "the street photo again",
    "sources": [
-    "file:File:Cheltenham Terrace, Heaton, Newcastle - geograph.org.uk - 7601988.jpg"
+    "file:File:Tyneside flats in Jesmond - geograph.org.uk - 6392411.jpg"
    ],
    "uses": [
     {
@@ -44985,32 +44985,33 @@
    ],
    "candidates": [
     {
-     "title": "File:Cheltenham Terrace, Heaton, Newcastle - geograph.org.uk - 7601988.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Cheltenham_Terrace,_Heaton,_Newcastle_-_geograph.org.uk_-_7601988.jpg",
-     "author": "habiloid",
+     "title": "File:Tyneside flats in Jesmond - geograph.org.uk - 6392411.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Tyneside_flats_in_Jesmond_-_geograph.org.uk_-_6392411.jpg",
+     "author": "Robert Graham",
      "licence": "CC BY-SA 2.0",
      "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-     "width": 2000,
-     "height": 1535,
-     "bytes": 2944293,
+     "width": 4367,
+     "height": 2771,
+     "bytes": 1908677,
      "mime": "image/jpeg",
-     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Cheltenham_Terrace%2C_Heaton%2C_Newcastle_-_geograph.org.uk_-_7601988.jpg/1280px-Cheltenham_Terrace%2C_Heaton%2C_Newcastle_-_geograph.org.uk_-_7601988.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Tyneside_flats_in_Jesmond_-_geograph.org.uk_-_6392411.jpg/1280px-Tyneside_flats_in_Jesmond_-_geograph.org.uk_-_6392411.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "gps": {
-      "lat": 54.981042,
-      "lon": -1.58091
+      "lat": 54.991294,
+      "lon": -1.610342
      },
-     "description": "Cheltenham Terrace, Heaton, Newcastle",
+     "description": "Tyneside flats in Jesmond",
      "categories": [
-      "Streets in Heaton, Newcastle upon Tyne"
+      "Newcastle upon Tyne"
      ],
      "how": "picked by hand from Commons",
      "confidence": "high",
-     "doubts": []
+     "doubts": [],
+     "thumbBytes": 252938
     }
    ],
    "refused": {},
    "sources_done": [
-    "file:File:Cheltenham Terrace, Heaton, Newcastle - geograph.org.uk - 7601988.jpg"
+    "file:File:Tyneside flats in Jesmond - geograph.org.uk - 6392411.jpg"
    ],
    "deep": false
   },
@@ -48879,7 +48880,7 @@
    "ok": "File:04 Night view of BirminghamUK - New Street.jpg"
   },
   "uk:life/manchester/politics": {
-   "ok": "File:2016 Manchester (29573729432).jpg"
+   "ok": "File:Manchester's epicentre - geograph.org.uk - 5363709.jpg"
   },
   "uk:life/manchester/culture": {
    "ok": "File:Palace Theatre, Manchester, September 2017.jpg"
@@ -48933,7 +48934,7 @@
    "ok": "File:Newcastle University campus.jpg"
   },
   "uk:life/newcastle/housing": {
-   "ok": "File:Cheltenham Terrace, Heaton, Newcastle - geograph.org.uk - 7601988.jpg"
+   "ok": "File:Tyneside flats in Jesmond - geograph.org.uk - 6392411.jpg"
   },
   "uk:life/newcastle/people": {
    "ok": "File:Northumberland Street, Newcastle.jpg"
