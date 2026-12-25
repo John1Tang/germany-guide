@@ -4,16 +4,21 @@
 //
 //   loadCountry(cc, opts?) -> { config, DATA, LIFE, FAMOUS }   fresh copies on every call
 // countries/<cc>-photos.json (replacement photos) is applied after the corrections.
+// countries/<cc>-dialogues.json (a city's own dialogues) comes last and replaces DATA.cities[id].conversations[level].
+//
+//   speakerTable()           -> { role: English gloss }          every speaker a dialogue may use
 //
 //   listCountries(opts?)   -> ['cn', 'de', ...]                countries that have a config
 //
-// opts.countriesDir (or env GG_COUNTRIES_DIR) reads configs and corrections from another folder.
+// opts.countriesDir (or env GG_COUNTRIES_DIR) reads configs, corrections, photos and dialogues from another folder.
 const fs = require('fs');
 const path = require('path');
 const vm = require('vm');
+const SPEAKERS = require('./speakers');
 
 const ROOT = path.resolve(__dirname, '..', '..', '..');
 const ORDER = ['de', 'cn', 'us', 'es', 'it', 'ru'];
+const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
 
 function countriesDir(opts) {
   return path.resolve((opts && opts.countriesDir) || process.env.GG_COUNTRIES_DIR || path.join(__dirname, '..', 'countries'));
@@ -130,6 +135,49 @@ function applyPhotos(pack, list, label, cc, root) {
   });
 }
 
+/* ---------- own dialogues ---------- */
+// today's SPEAKER_EN (js/app.js) plus the roles it does not know (lib/speakers.js)
+function speakerTable() {
+  const app = fs.readFileSync(path.join(ROOT, 'js', 'app.js'), 'utf8');
+  return Object.assign({}, SPEAKERS, vm.runInNewContext('(' + /var SPEAKER_EN = (\{[\s\S]*?\});/.exec(app)[1] + ')'));
+}
+
+// Only title, titleEn, lines and vocab are taken over; "facts" and "plan" are not shown on pages.
+function applyDialogues(data, json, label) {
+  const speakers = speakerTable();
+  const isObject = v => !!v && typeof v === 'object' && !Array.isArray(v);
+  const fail = (at, why) => { throw new Error(label + (at ? ' ' + at : '') + ': ' + why); };
+  const text = (o, key, at) => {
+    if (!isObject(o) || typeof o[key] !== 'string' || !o[key].trim()) fail(at, 'missing "' + key + '"');
+    return o[key];
+  };
+  const list = (o, key, at) => {
+    if (!Array.isArray(o[key]) || !o[key].length) fail(at, 'missing "' + key + '"');
+    return o[key];
+  };
+  if (!isObject(json) || !isObject(json.cities)) fail('', 'missing "cities"');
+  for (const [id, levels] of Object.entries(json.cities)) {
+    if (!has(data.cities, id)) fail('cities.' + id, 'unknown city');
+    if (!isObject(levels)) fail('cities.' + id, 'expected levels A1 to C2');
+    for (const level of LEVELS) if (!has(levels, level)) fail('cities.' + id + '.' + level, 'level is missing');
+    for (const [level, d] of Object.entries(levels)) {
+      const at = 'cities.' + id + '.' + level;
+      if (!LEVELS.includes(level)) fail(at, 'unknown level');
+      const own = { title: text(d, 'title', at), titleEn: text(d, 'titleEn', at) };
+      own.lines = list(d, 'lines', at).map((l, i) => {
+        const line = at + '.lines[' + i + ']';
+        const who = text(l, 'who', line);
+        if (!has(speakers, who)) fail(line, 'unknown speaker role "' + who + '" (lib/speakers.js)');
+        return { who, de: text(l, 'de', line), en: text(l, 'en', line) };
+      });
+      own.vocab = list(d, 'vocab', at).map((v, i) => ({ de: text(v, 'de', at + '.vocab[' + i + ']'), en: text(v, 'en', at + '.vocab[' + i + ']') }));
+      const city = data.cities[id];
+      city.conversations = city.conversations || {};
+      city.conversations[level] = own;
+    }
+  }
+}
+
 function loadCountry(cc, opts) {
   const config = loadConfig(cc, opts);
   const pack = {
@@ -143,7 +191,9 @@ function loadCountry(cc, opts) {
   }
   const photos = path.join(countriesDir(opts), cc + '-photos.json');
   if (fs.existsSync(photos)) applyPhotos(pack, readJson(photos), cc + '-photos.json', cc, ROOT);
+  const dialogues = path.join(countriesDir(opts), cc + '-dialogues.json');
+  if (fs.existsSync(dialogues)) applyDialogues(pack.data, readJson(dialogues), cc + '-dialogues.json');
   return { config, DATA: pack.data, LIFE: pack.life, FAMOUS: pack.famous };
 }
 
-module.exports = { loadCountry, listCountries, applyCorrections, applyPhotos, ROOT };
+module.exports = { loadCountry, listCountries, applyCorrections, applyPhotos, speakerTable, ROOT };

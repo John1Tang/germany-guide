@@ -1,0 +1,3283 @@
+{
+ "cities": {
+  "new-york": {
+   "A1": {
+    "title": "Getoastet?",
+    "titleEn": "Toasted?",
+    "lines": [
+     {
+      "who": "Kundin",
+      "de": "Einen Bagel mit Frischkäse, bitte. Getoastet.",
+      "en": "A bagel with cream cheese, please. Toasted."
+     },
+     {
+      "who": "Verkäufer",
+      "de": "Getoastet? Der Bagel ist noch warm!",
+      "en": "Toasted? The bagel is still warm!"
+     },
+     {
+      "who": "Kundin",
+      "de": "Wirklich? Dann bitte nicht toasten.",
+      "en": "Really? Then please don’t toast it."
+     },
+     {
+      "who": "Verkäufer",
+      "de": "Sehr gut. Möchten Sie auch Lachs?",
+      "en": "Very good. Would you like salmon too?"
+     },
+     {
+      "who": "Kundin",
+      "de": "Hm, was essen Sie denn gern?",
+      "en": "Hm, what do you like to eat?"
+     },
+     {
+      "who": "Verkäufer",
+      "de": "Ich? Müsli. Ich arbeite hier jeden Tag!",
+      "en": "Me? Muesli. I work here every day!"
+     }
+    ],
+    "vocab": [
+     {
+      "de": "der Frischkäse",
+      "en": "cream cheese"
+     },
+     {
+      "de": "warm",
+      "en": "warm"
+     },
+     {
+      "de": "toasten",
+      "en": "to toast"
+     },
+     {
+      "de": "der Lachs",
+      "en": "salmon"
+     },
+     {
+      "de": "das Müsli",
+      "en": "muesli"
+     },
+     {
+      "de": "jeden Tag",
+      "en": "every day"
+     }
+    ]
+   },
+   "A2": {
+    "title": "Der falsche Zug ist der schnelle",
+    "titleEn": "The wrong train is the fast one",
+    "lines": [
+     {
+      "who": "Freundin",
+      "de": "Wo bleibst du? Ich warte schon am Lincoln Center!",
+      "en": "Where are you? I’m already waiting at Lincoln Center!"
+     },
+     {
+      "who": "Freund",
+      "de": "Ich bin zu weit gefahren, bis zur 96. Straße.",
+      "en": "I’ve gone too far, all the way to 96th Street."
+     },
+     {
+      "who": "Freundin",
+      "de": "Bist du etwa mit der 2 gefahren?",
+      "en": "Don’t tell me you took the number 2 train?"
+     },
+     {
+      "who": "Freund",
+      "de": "Ja. Endlich mal eine schnelle U-Bahn!",
+      "en": "Yes. A fast subway train, for once!"
+     },
+     {
+      "who": "Freundin",
+      "de": "Das ist der Express! Du musst mit der 1 zurückfahren.",
+      "en": "That’s the express! You have to come back on the 1."
+     },
+     {
+      "who": "Freund",
+      "de": "Und die 1 hält wirklich an der 66. Straße?",
+      "en": "And the 1 really does stop at 66th Street?"
+     },
+     {
+      "who": "Freundin",
+      "de": "Die hält überall. Nur das Konzert wartet nicht!",
+      "en": "It stops everywhere. It’s just the concert that won’t wait!"
+     }
+    ],
+    "vocab": [
+     {
+      "de": "bleiben",
+      "en": "to stay; here: to be (so long)"
+     },
+     {
+      "de": "zu weit",
+      "en": "too far"
+     },
+     {
+      "de": "das Konzert",
+      "en": "concert"
+     },
+     {
+      "de": "zurückfahren",
+      "en": "to go back"
+     },
+     {
+      "de": "halten",
+      "en": "to stop"
+     },
+     {
+      "de": "überall",
+      "en": "everywhere"
+     }
+    ]
+   },
+   "B1": {
+    "title": "Trockner Nummer drei",
+    "titleEn": "Dryer number three",
+    "lines": [
+     {
+      "who": "Nachbarin",
+      "de": "Entschuldigung, gehört die Wäsche in Trockner drei Ihnen? Die ist schon lange trocken.",
+      "en": "Excuse me, is the laundry in dryer three yours? It’s been dry for ages."
+     },
+     {
+      "who": "Nachbar",
+      "de": "Oh, tut mir leid! Ich habe vergessen, mir den Wecker zu stellen.",
+      "en": "Oh, I’m sorry! I forgot to set my alarm."
+     },
+     {
+      "who": "Nachbarin",
+      "de": "Kein Problem. Ich habe alles in den Korb gelegt. Ich brauche nur den Trockner.",
+      "en": "No problem. I’ve put everything in the basket. I only need the dryer."
+     },
+     {
+      "who": "Nachbar",
+      "de": "Danke. Warum hat hier im Haus eigentlich niemand eine eigene Waschmaschine?",
+      "en": "Thanks. Why does nobody in this building have their own washing machine, actually?"
+     },
+     {
+      "who": "Nachbarin",
+      "de": "Weil das in vielen alten Häusern in New York verboten ist. Die Rohre!",
+      "en": "Because it’s banned in many old buildings in New York. The pipes!"
+     },
+     {
+      "who": "Nachbar",
+      "de": "Verboten? Und was brummt dann jeden Abend in der Wohnung über mir?",
+      "en": "Banned? Then what’s that humming every evening in the flat above mine?"
+     },
+     {
+      "who": "Nachbarin",
+      "de": "Über Ihnen? Das ist … äh, das ist meine Kaffeemaschine.",
+      "en": "Above you? That’s … er, that’s my coffee machine."
+     },
+     {
+      "who": "Nachbar",
+      "de": "Eine Kaffeemaschine, die schleudert! Dann komme ich morgen mit meinen Hemden zum Kaffee.",
+      "en": "A coffee machine with a spin cycle! Then I’ll come round for coffee tomorrow, with my shirts."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "die Wäsche",
+      "en": "laundry"
+     },
+     {
+      "de": "der Trockner",
+      "en": "dryer"
+     },
+     {
+      "de": "verboten",
+      "en": "forbidden, banned"
+     },
+     {
+      "de": "das Rohr",
+      "en": "pipe"
+     },
+     {
+      "de": "brummen",
+      "en": "to hum"
+     },
+     {
+      "de": "schleudern",
+      "en": "to spin (laundry)"
+     }
+    ]
+   },
+   "B2": {
+    "title": "Zweimal Freiheitsstatue",
+    "titleEn": "The Statue of Liberty, twice",
+    "lines": [
+     {
+      "who": "Freundin",
+      "de": "Du hattest mir einen Spaziergang über die Brooklyn Bridge versprochen. Das hier ist ein Fährterminal.",
+      "en": "You promised me a walk across the Brooklyn Bridge. This is a ferry terminal."
+     },
+     {
+      "who": "Freund",
+      "de": "Auf der Brücke kämen wir vor lauter Menschen kaum voran. Hier hätten wir Sitzplätze.",
+      "en": "On the bridge we’d hardly get anywhere for all the people. Here we’d have somewhere to sit."
+     },
+     {
+      "who": "Freundin",
+      "de": "Dafür hätten wir dort Manhattan vor uns und den Fluss unter uns.",
+      "en": "But there we’d have Manhattan in front of us and the river below us."
+     },
+     {
+      "who": "Freund",
+      "de": "Und hier bekämen wir die Freiheitsstatue zu sehen, und zwar umsonst.",
+      "en": "And here we’d get to see the Statue of Liberty, and for free."
+     },
+     {
+      "who": "Freundin",
+      "de": "Klingt gut. Und was würden wir dann auf Staten Island machen?",
+      "en": "Sounds good. And what would we do on Staten Island then?"
+     },
+     {
+      "who": "Freund",
+      "de": "Aussteigen, durch die Halle gehen und wieder einsteigen. Das ist dort Vorschrift.",
+      "en": "Get off, walk through the terminal and get back on. Those are the rules there."
+     },
+     {
+      "who": "Freundin",
+      "de": "Wir würden also auf eine Insel fahren, nur um sie sofort wieder zu verlassen?",
+      "en": "So we’d go to an island just to leave it again straight away?"
+     },
+     {
+      "who": "Freund",
+      "de": "Dafür sähen wir die Statue gleich zweimal: einmal rechts, einmal links.",
+      "en": "But we’d see the statue twice: once on the right, once on the left."
+     },
+     {
+      "who": "Freundin",
+      "de": "Abgemacht. Und morgen sehen wir die Brücke zweimal: einmal hin, einmal zurück.",
+      "en": "Deal. And tomorrow we’ll see the bridge twice: once there, once back."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "versprechen",
+      "en": "to promise"
+     },
+     {
+      "de": "vorankommen",
+      "en": "to make progress"
+     },
+     {
+      "de": "umsonst",
+      "en": "for free"
+     },
+     {
+      "de": "die Vorschrift",
+      "en": "rule, regulation"
+     },
+     {
+      "de": "verlassen",
+      "en": "to leave"
+     },
+     {
+      "de": "abgemacht",
+      "en": "deal, agreed"
+     }
+    ]
+   },
+   "C1": {
+    "title": "Nicht ganz dicht",
+    "titleEn": "Not quite watertight",
+    "lines": [
+     {
+      "who": "Eigentümerin",
+      "de": "Der neue Wassertank auf unserem Dach ist seit gestern in Betrieb, und er tropft.",
+      "en": "The new water tank on our roof has been in use since yesterday, and it’s dripping."
+     },
+     {
+      "who": "Hausverwalter",
+      "de": "Das soll er auch. Erst durch das Aufquellen des Holzes schließen sich die Fugen.",
+      "en": "It’s supposed to. The gaps only close once the wood swells."
+     },
+     {
+      "who": "Eigentümerin",
+      "de": "Sie wollen mir also ein undichtes Fass als ausgereifte Technik verkaufen?",
+      "en": "So you’re trying to sell me a leaky barrel as mature technology?"
+     },
+     {
+      "who": "Hausverwalter",
+      "de": "Als bewährte. Leim und Dichtmittel sind überflüssig, zusammengehalten wird das Ganze von Stahlreifen.",
+      "en": "As proven technology. No glue or sealant is needed; the whole thing is held together by steel hoops."
+     },
+     {
+      "who": "Eigentümerin",
+      "de": "Und wozu der Aufwand, wenn die Stadt New York das Wasser doch mit Druck liefert?",
+      "en": "And why go to such trouble when New York City supplies the water under pressure anyway?"
+     },
+     {
+      "who": "Hausverwalter",
+      "de": "Der reicht nur für die unteren Stockwerke. Nach oben wird gepumpt, hinunter fließt es von selbst.",
+      "en": "That’s only enough for the lower floors. It’s pumped up, and it flows down by itself."
+     },
+     {
+      "who": "Eigentümerin",
+      "de": "Und die Lebensdauer, sofern das Tropfen irgendwann ein Ende hat?",
+      "en": "And how long does it last, assuming the dripping stops at some point?"
+     },
+     {
+      "who": "Hausverwalter",
+      "de": "Rund dreißig Jahre. Erst nicht ganz dicht, dann absolut zuverlässig: Von manchen Bewohnern lässt sich nur Ersteres behaupten.",
+      "en": "About thirty years. Slightly unsound at first, then totally reliable: of some residents you can only say the former."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "das Aufquellen",
+      "en": "swelling (from moisture)"
+     },
+     {
+      "de": "die Fuge",
+      "en": "joint, gap"
+     },
+     {
+      "de": "ausgereift",
+      "en": "mature, fully developed"
+     },
+     {
+      "de": "bewährt",
+      "en": "proven, tried and tested"
+     },
+     {
+      "de": "der Stahlreifen",
+      "en": "steel hoop"
+     },
+     {
+      "de": "nicht ganz dicht sein",
+      "en": "to leak; coll. to be not quite right in the head"
+     }
+    ]
+   },
+   "C2": {
+    "title": "Badewanne in Küchennähe",
+    "titleEn": "Bathtub close to the kitchen",
+    "lines": [
+     {
+      "who": "Freundin",
+      "de": "Lies vor. Aber bitte so, als hättest du deine Wohnung noch nie gesehen.",
+      "en": "Read it out. But as if you’d never seen your flat before, please."
+     },
+     {
+      "who": "Vermieter",
+      "de": "„Gemütliches Studio im East Village, Badewanne in Küchennähe.“",
+      "en": "“Cosy studio in the East Village, bathtub close to the kitchen.”"
+     },
+     {
+      "who": "Freundin",
+      "de": "Sie steht neben dem Herd. Noch näher wäre sie nur im Backofen.",
+      "en": "It’s next to the stove. The only way to get it any closer would be to put it in the oven."
+     },
+     {
+      "who": "Vermieter",
+      "de": "Den Blick auf die Brandmauer habe ich übrigens als „frei von Ablenkung“ verbucht.",
+      "en": "By the way, I’ve put the view of the blank wall down as “free of distractions”."
+     },
+     {
+      "who": "Freundin",
+      "de": "Wunderbar. Und die Nische, in die kein Bett passt?",
+      "en": "Wonderful. And the alcove that won’t take a bed?"
+     },
+     {
+      "who": "Vermieter",
+      "de": "„Homeoffice“. Wer dort beide Arme ausstreckt, hat sämtliche Wände im Griff.",
+      "en": "“Home office”. Stretch out both arms in there and you’ve got all the walls well in hand."
+     },
+     {
+      "who": "Freundin",
+      "de": "An dir ist ein Dichter verloren gegangen. Wie wurde dir die Wohnung damals eigentlich angepriesen?",
+      "en": "You should have been a poet. How did they sell the flat to you, by the way?"
+     },
+     {
+      "who": "Vermieter",
+      "de": "Als „geräumig“. Verglichen damit bin ich die Ehrlichkeit in Person.",
+      "en": "As “spacious”. Compared with that, I’m honesty itself."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "der Herd",
+      "en": "stove, cooker"
+     },
+     {
+      "de": "die Brandmauer",
+      "en": "fire wall, blank side wall"
+     },
+     {
+      "de": "verbuchen als",
+      "en": "to put down as"
+     },
+     {
+      "de": "die Nische",
+      "en": "alcove, recess"
+     },
+     {
+      "de": "anpreisen",
+      "en": "to praise, to push (goods)"
+     },
+     {
+      "de": "geräumig",
+      "en": "spacious"
+     }
+    ]
+   }
+  },
+  "washington-dc": {
+   "A1": {
+    "title": "Wo ist die Kasse?",
+    "titleEn": "Where is the ticket desk?",
+    "lines": [
+     {
+      "who": "Besucher",
+      "de": "Guten Morgen! Wo ist hier die Kasse?",
+      "en": "Good morning! Where is the ticket desk here?"
+     },
+     {
+      "who": "Mitarbeiterin",
+      "de": "Wir haben keine Kasse. Der Eintritt ist frei.",
+      "en": "We don’t have a ticket desk. Admission is free."
+     },
+     {
+      "who": "Besucher",
+      "de": "Oh! Für das ganze Museum?",
+      "en": "Oh! For the whole museum?"
+     },
+     {
+      "who": "Mitarbeiterin",
+      "de": "Ja, auch für die Dinosaurier und den Diamanten.",
+      "en": "Yes, for the dinosaurs and the diamond too."
+     },
+     {
+      "who": "Besucher",
+      "de": "Toll! Ich nehme den Diamanten!",
+      "en": "Great! I’ll take the diamond!"
+     },
+     {
+      "who": "Mitarbeiterin",
+      "de": "Nein, nein. Nur das Anschauen ist kostenlos!",
+      "en": "No, no. Only looking is free!"
+     }
+    ],
+    "vocab": [
+     {
+      "de": "die Kasse",
+      "en": "ticket desk"
+     },
+     {
+      "de": "der Eintritt",
+      "en": "admission"
+     },
+     {
+      "de": "frei",
+      "en": "free"
+     },
+     {
+      "de": "ganz",
+      "en": "whole"
+     },
+     {
+      "de": "der Diamant",
+      "en": "diamond"
+     },
+     {
+      "de": "kostenlos",
+      "en": "free of charge"
+     }
+    ]
+   },
+   "A2": {
+    "title": "Rechts stehen, links gehen",
+    "titleEn": "Stand on the right, walk on the left",
+    "lines": [
+     {
+      "who": "Kollegin",
+      "de": "Stell dich bitte rechts hin! Links wollen die Leute gehen.",
+      "en": "Stand on the right, please! People want to walk on the left."
+     },
+     {
+      "who": "Kollege",
+      "de": "Gehen? Auf dieser Rolltreppe? Die ist doch endlos!",
+      "en": "Walk? On this escalator? It goes on for ever!"
+     },
+     {
+      "who": "Kollegin",
+      "de": "57 Meter. Am Dupont Circle haben es morgens alle eilig.",
+      "en": "57 metres. At Dupont Circle everyone’s in a hurry in the morning."
+     },
+     {
+      "who": "Kollege",
+      "de": "Steht das irgendwo? Ich habe kein Schild gesehen.",
+      "en": "Is that written anywhere? I haven’t seen a sign."
+     },
+     {
+      "who": "Kollegin",
+      "de": "Nein, das weiß man einfach. Dreh dich mal um!",
+      "en": "No, you just know. Turn round for a second!"
+     },
+     {
+      "who": "Kollege",
+      "de": "Oh! Warum gucken die denn alle so böse?",
+      "en": "Oh! Why are they all looking so cross?"
+     },
+     {
+      "who": "Kollegin",
+      "de": "Du stehst immer noch links.",
+      "en": "You’re still standing on the left."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "sich hinstellen",
+      "en": "to (go and) stand"
+     },
+     {
+      "de": "die Rolltreppe",
+      "en": "escalator"
+     },
+     {
+      "de": "es eilig haben",
+      "en": "to be in a hurry"
+     },
+     {
+      "de": "das Schild",
+      "en": "sign"
+     },
+     {
+      "de": "sich umdrehen",
+      "en": "to turn round"
+     },
+     {
+      "de": "böse",
+      "en": "cross, angry"
+     }
+    ]
+   },
+   "B1": {
+    "title": "Blüten halten sich an keinen Plan",
+    "titleEn": "Blossoms don’t stick to a plan",
+    "lines": [
+     {
+      "who": "Mann",
+      "de": "Die Flüge sind gebucht! Mitte April sind wir zur Kirschblüte in Washington.",
+      "en": "The flights are booked! We’ll be in Washington for the cherry blossom in mid-April."
+     },
+     {
+      "who": "Frau",
+      "de": "Mitte April? Hoffentlich hängt dann noch etwas an den Bäumen.",
+      "en": "Mid-April? I hope there’ll still be something on the trees."
+     },
+     {
+      "who": "Mann",
+      "de": "Wieso? Die Bäume blühen doch bestimmt jedes Jahr zur gleichen Zeit.",
+      "en": "Why? Surely the trees flower at the same time every year."
+     },
+     {
+      "who": "Frau",
+      "de": "Nein, das hängt vom Wetter ab. Oft ist es schon Ende März so weit.",
+      "en": "No, that depends on the weather. It’s often as early as the end of March."
+     },
+     {
+      "who": "Mann",
+      "de": "Dann frage ich dort nach, weil ich den genauen Tag wissen will.",
+      "en": "Then I’ll ask over there, because I want to know the exact day."
+     },
+     {
+      "who": "Frau",
+      "de": "Den kennt noch keiner, obwohl Fachleute die Knospen beobachten. Zehn Tage vorher vielleicht.",
+      "en": "Nobody knows it yet, although experts watch the buds. Ten days before, perhaps."
+     },
+     {
+      "who": "Mann",
+      "de": "Aber 1958 haben sie erst am 18. April geblüht! Das habe ich gelesen.",
+      "en": "But in 1958 they didn’t flower until 18 April! I read that."
+     },
+     {
+      "who": "Frau",
+      "de": "Und 1990 schon am 15. März. Ich packe uns lieber Kirschmarmelade ein.",
+      "en": "And in 1990 as early as 15 March. I’d better pack us some cherry jam."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "die Kirschblüte",
+      "en": "cherry blossom"
+     },
+     {
+      "de": "abhängen von",
+      "en": "to depend on"
+     },
+     {
+      "de": "der Fachmann (Pl. Fachleute)",
+      "en": "expert"
+     },
+     {
+      "de": "die Knospe",
+      "en": "bud"
+     },
+     {
+      "de": "beobachten",
+      "en": "to watch, to observe"
+     },
+     {
+      "de": "einpacken",
+      "en": "to pack"
+     }
+    ]
+   },
+   "B2": {
+    "title": "Elf Minuten für die Dinosaurier",
+    "titleEn": "Eleven minutes for the dinosaurs",
+    "lines": [
+     {
+      "who": "Ehemann",
+      "de": "Laut Plan bleiben uns für die Dinosaurier noch genau elf Minuten.",
+      "en": "According to the plan we have exactly eleven minutes left for the dinosaurs."
+     },
+     {
+      "who": "Ehefrau",
+      "de": "Elf Minuten für ein paar hundert Millionen Jahre? Findest du das nicht etwas knapp?",
+      "en": "Eleven minutes for a few hundred million years? Don’t you find that a bit tight?"
+     },
+     {
+      "who": "Ehemann",
+      "de": "Wenn wir länger blieben, würden wir weder die Raketen noch die Gemälde schaffen.",
+      "en": "If we stayed longer, we wouldn’t manage either the rockets or the paintings."
+     },
+     {
+      "who": "Ehefrau",
+      "de": "Versteh mich nicht falsch, aber ich würde lieber ein Museum genießen als fünf abhaken.",
+      "en": "Don’t get me wrong, but I’d rather enjoy one museum than tick off five."
+     },
+     {
+      "who": "Ehemann",
+      "de": "Die Smithsonian-Museen kosten doch alle nichts. Da wäre es schade, eines auszulassen.",
+      "en": "But the Smithsonian museums are all free. It would be a shame to leave one out."
+     },
+     {
+      "who": "Ehefrau",
+      "de": "Gerade weil sie nichts kosten, könnten wir morgen einfach wiederkommen.",
+      "en": "Precisely because they’re free, we could simply come back tomorrow."
+     },
+     {
+      "who": "Ehemann",
+      "de": "Das Argument ist leider gut. Aber für die Raketen habe ich Zeitkarten reserviert.",
+      "en": "Unfortunately that’s a good argument. But I’ve reserved timed passes for the rockets."
+     },
+     {
+      "who": "Ehefrau",
+      "de": "Die nutzen wir. Danach setzt ihr euch beide auf eine Bank, du und dein Plan.",
+      "en": "We’ll use those. After that you’re both going to sit down on a bench, you and your plan."
+     },
+     {
+      "who": "Ehemann",
+      "de": "Bank, vierzehn Uhr zehn bis vierzehn Uhr dreißig. Ist notiert.",
+      "en": "Bench, 2.10 to 2.30 p.m. It’s in the diary."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "knapp",
+      "en": "tight, short"
+     },
+     {
+      "de": "das Gemälde",
+      "en": "painting"
+     },
+     {
+      "de": "genießen",
+      "en": "to enjoy"
+     },
+     {
+      "de": "abhaken",
+      "en": "to tick off"
+     },
+     {
+      "de": "auslassen",
+      "en": "to leave out"
+     },
+     {
+      "de": "die Zeitkarte",
+      "en": "timed-entry pass"
+     }
+    ]
+   },
+   "C1": {
+    "title": "Der Satz mit der Kuppel",
+    "titleEn": "The sentence about the dome",
+    "lines": [
+     {
+      "who": "Autor",
+      "de": "„Kein Haus darf höher sein als das Kapitol.“ Den Satz lassen wir so stehen, oder?",
+      "en": "“No building may be taller than the Capitol.” We’ll leave that sentence as it is, won’t we?"
+     },
+     {
+      "who": "Lektorin",
+      "de": "Lieber nicht. Das ist eine Legende, und zwar eine ausgesprochen langlebige.",
+      "en": "Better not. It’s a legend, and a remarkably long-lived one."
+     },
+     {
+      "who": "Autor",
+      "de": "Unser Stadtführer hat aber behauptet, das Gesetz sei eigens zum Schutz der Kuppel erlassen worden.",
+      "en": "But our guide claimed the law had been passed specifically to protect the dome."
+     },
+     {
+      "who": "Lektorin",
+      "de": "Im ersten Gesetz wird das Kapitol nicht einmal erwähnt. Seit 1910 ist vor allem die Straßenbreite maßgeblich.",
+      "en": "The first law doesn’t even mention the Capitol. Since 1910 it’s been mainly the width of the street that counts."
+     },
+     {
+      "who": "Autor",
+      "de": "Und wodurch wurde die Debatte dann ausgelöst?",
+      "en": "Then what sparked the debate?"
+     },
+     {
+      "who": "Lektorin",
+      "de": "Durch ein 1894 fertiggestelltes Wohnhaus mit zwölf Etagen. Die empörten Nachbarn verlangten daraufhin eine Höhenbegrenzung.",
+      "en": "A twelve-storey block of flats completed in 1894. The outraged neighbours then demanded a height limit."
+     },
+     {
+      "who": "Autor",
+      "de": "Verärgerte Nachbarn! Das klingt deutlich weniger erhaben als der Schutz der Kuppel.",
+      "en": "Annoyed neighbours! That sounds a good deal less lofty than protecting the dome."
+     },
+     {
+      "who": "Lektorin",
+      "de": "Dafür stimmt es. Und Ärger mit den Nachbarn versteht wirklich jeder Leser.",
+      "en": "But it’s true. And trouble with the neighbours is something every reader understands."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "erlassen",
+      "en": "to pass (a law)"
+     },
+     {
+      "de": "erwähnen",
+      "en": "to mention"
+     },
+     {
+      "de": "maßgeblich",
+      "en": "decisive"
+     },
+     {
+      "de": "auslösen",
+      "en": "to trigger, to spark"
+     },
+     {
+      "de": "empört",
+      "en": "outraged"
+     },
+     {
+      "de": "erhaben",
+      "en": "lofty, sublime"
+     }
+    ]
+   },
+   "C2": {
+    "title": "Sparsam bis ins Alphabet",
+    "titleEn": "Thrifty right down to the alphabet",
+    "lines": [
+     {
+      "who": "Kollege",
+      "de": "Fünf Minuten, hieß es an der Sicherheitsschleuse. Das war vor dem Mittagessen.",
+      "en": "Five minutes, they told us at security. That was before lunch."
+     },
+     {
+      "who": "Kollegin",
+      "de": "Amtliche Minuten, mein Lieber. Die gelten erst nach Unterschrift.",
+      "en": "Official minutes, my dear. They don’t count until they’ve been signed."
+     },
+     {
+      "who": "Kollege",
+      "de": "Der Herr vor uns sagt, er lebe seit Jahren in der DMV. Ich dachte: in der Zulassungsstelle?",
+      "en": "The man in front says he’s lived in the DMV for years. I thought: at the vehicle licensing office?"
+     },
+     {
+      "who": "Kollegin",
+      "de": "District, Maryland, Virginia. Obwohl man auch in der Zulassungsstelle Wurzeln schlagen kann.",
+      "en": "District, Maryland, Virginia. Although you can put down roots at the licensing office too."
+     },
+     {
+      "who": "Kollege",
+      "de": "Apropos: Unser Praktikant sucht noch immer das Café, das du ihm empfohlen hast. In der J Street.",
+      "en": "Speaking of which: our intern is still looking for that café you recommended. On J Street."
+     },
+     {
+      "who": "Kollegin",
+      "de": "Das kann dauern. Zwischen I und K klafft in dieser Stadt bekanntlich eine Lücke.",
+      "en": "That could take a while. In this city, as we know, there’s a yawning gap between I and K."
+     },
+     {
+      "who": "Kollege",
+      "de": "Alles wird abgekürzt, und ausgerechnet am Alphabet habt ihr auch noch gespart.",
+      "en": "Everything gets abbreviated, and then you go and economise on the alphabet of all things."
+     },
+     {
+      "who": "Kollegin",
+      "de": "Psst, wir werden aufgerufen. Nein, doch nicht. Das war nur wieder eine Behörde.",
+      "en": "Shh, they’re calling us. No, they’re not. It was just another government agency."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "die Sicherheitsschleuse",
+      "en": "security checkpoint"
+     },
+     {
+      "de": "die Zulassungsstelle",
+      "en": "vehicle licensing office"
+     },
+     {
+      "de": "Wurzeln schlagen",
+      "en": "to put down roots; to wait for ages"
+     },
+     {
+      "de": "klaffen",
+      "en": "to gape, to yawn"
+     },
+     {
+      "de": "abkürzen",
+      "en": "to abbreviate"
+     },
+     {
+      "de": "die Behörde",
+      "en": "public authority, agency"
+     }
+    ]
+   }
+  },
+  "chicago": {
+   "A1": {
+    "title": "Acht Stücke für zwei",
+    "titleEn": "Eight slices for two",
+    "lines": [
+     {
+      "who": "Kellnerin",
+      "de": "Guten Abend! Was möchten Sie essen?",
+      "en": "Good evening! What would you like to eat?"
+     },
+     {
+      "who": "Gast",
+      "de": "Eine Deep-Dish-Pizza, bitte. Wir sind zu zweit.",
+      "en": "A deep-dish pizza, please. There are two of us."
+     },
+     {
+      "who": "Kellnerin",
+      "de": "Nur zu zweit? Die Pizza hat acht Stücke!",
+      "en": "Only two? The pizza has eight slices!"
+     },
+     {
+      "who": "Gast",
+      "de": "Kein Problem, wir haben großen Hunger.",
+      "en": "No problem, we’re very hungry."
+     },
+     {
+      "who": "Kellnerin",
+      "de": "Die Stücke sind sehr dick. Zwei sind genug.",
+      "en": "The slices are very thick. Two are enough."
+     },
+     {
+      "who": "Gast",
+      "de": "Prima! Dann haben wir morgen auch Frühstück.",
+      "en": "Great! Then we’ve got breakfast for tomorrow too."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "das Stück",
+      "en": "slice, piece"
+     },
+     {
+      "de": "der Hunger",
+      "en": "hunger"
+     },
+     {
+      "de": "dick",
+      "en": "thick"
+     },
+     {
+      "de": "genug",
+      "en": "enough"
+     },
+     {
+      "de": "das Frühstück",
+      "en": "breakfast"
+     }
+    ]
+   },
+   "A2": {
+    "title": "Einmal rundherum",
+    "titleEn": "Once all the way round",
+    "lines": [
+     {
+      "who": "Touristin",
+      "de": "Schau mal, der Fluss! Hier waren wir doch schon.",
+      "en": "Look, the river! We’ve been here before."
+     },
+     {
+      "who": "Tourist",
+      "de": "Quatsch. Wir sind die ganze Zeit weitergefahren.",
+      "en": "Nonsense. We’ve been moving the whole time."
+     },
+     {
+      "who": "Touristin",
+      "de": "Ja, aber im Kreis! Das war der Loop.",
+      "en": "Yes, but in a circle! That was the Loop."
+     },
+     {
+      "who": "Tourist",
+      "de": "Und wohin fährt die Braune Linie jetzt?",
+      "en": "And where is the Brown Line going now?"
+     },
+     {
+      "who": "Touristin",
+      "de": "Zurück nach Kimball. Dort sind wir heute Morgen eingestiegen.",
+      "en": "Back to Kimball. That’s where we got on this morning."
+     },
+     {
+      "who": "Tourist",
+      "de": "Oh nein! Wir wollten doch im Zentrum aussteigen!",
+      "en": "Oh no! We wanted to get off in the centre!"
+     },
+     {
+      "who": "Touristin",
+      "de": "Dann steigen wir um und drehen noch eine Runde.",
+      "en": "Then let’s change trains and go round again."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "der Fluss",
+      "en": "river"
+     },
+     {
+      "de": "der Kreis",
+      "en": "circle"
+     },
+     {
+      "de": "einsteigen",
+      "en": "to get on"
+     },
+     {
+      "de": "das Zentrum",
+      "en": "centre"
+     },
+     {
+      "de": "aussteigen",
+      "en": "to get off"
+     },
+     {
+      "de": "eine Runde drehen",
+      "en": "to do a lap, to go round"
+     }
+    ]
+   },
+   "B1": {
+    "title": "Viel Wind um einen Namen",
+    "titleEn": "A lot of wind about a name",
+    "lines": [
+     {
+      "who": "Besucher",
+      "de": "Mein Hut! Jetzt weiß ich endlich, warum Chicago „Windy City“ heißt.",
+      "en": "My hat! Now I finally know why Chicago is called the “Windy City”."
+     },
+     {
+      "who": "Freundin",
+      "de": "Wegen des Windes? Das ist gar nicht so sicher.",
+      "en": "Because of the wind? That’s not so certain at all."
+     },
+     {
+      "who": "Besucher",
+      "de": "Machst du Witze? Hier am See ist es schwer, geradeaus zu gehen!",
+      "en": "Are you joking? Here by the lake it’s hard to walk in a straight line!"
+     },
+     {
+      "who": "Freundin",
+      "de": "Ich weiß. Trotzdem weht es in Boston im Durchschnitt stärker als hier.",
+      "en": "I know. Even so, on average it blows harder in Boston than here."
+     },
+     {
+      "who": "Besucher",
+      "de": "Und warum hat dann nicht Boston diesen Namen bekommen?",
+      "en": "Then why didn’t Boston get the name?"
+     },
+     {
+      "who": "Freundin",
+      "de": "Manche sagen: weil die Leute hier früher so viel angegeben haben. Heiße Luft eben.",
+      "en": "Some say: because people here used to boast so much. Hot air, you see."
+     },
+     {
+      "who": "Besucher",
+      "de": "Verstehe. Und gebt ihr heute immer noch gern an?",
+      "en": "I see. And do you still like to boast today?"
+     },
+     {
+      "who": "Freundin",
+      "de": "Wir? Nie! Obwohl wir natürlich die beste Pizza und den besten Wind haben.",
+      "en": "Us? Never! Although of course we do have the best pizza and the best wind."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "der Hut",
+      "en": "hat"
+     },
+     {
+      "de": "trotzdem",
+      "en": "even so, nevertheless"
+     },
+     {
+      "de": "wehen",
+      "en": "to blow"
+     },
+     {
+      "de": "der Durchschnitt",
+      "en": "average"
+     },
+     {
+      "de": "angeben",
+      "en": "to boast"
+     },
+     {
+      "de": "heiße Luft",
+      "en": "hot air"
+     }
+    ]
+   },
+   "B2": {
+    "title": "Ein Stück Heimat in der Wand",
+    "titleEn": "A piece of home in the wall",
+    "lines": [
+     {
+      "who": "Kölnerin",
+      "de": "Für die Architekturtour auf dem Boot gäbe es noch zwei Plätze. Neunzig Minuten, ganz im Sitzen.",
+      "en": "There are still two places on the architecture boat tour. Ninety minutes, sitting down all the way."
+     },
+     {
+      "who": "Kölner",
+      "de": "Wären wir zu Fuß nicht viel näher an den Häusern dran?",
+      "en": "Wouldn’t we be much closer to the buildings on foot?"
+     },
+     {
+      "who": "Kölnerin",
+      "de": "Dafür wird einem auf dem Fluss alles erklärt, während wir nur im Reiseführer blättern würden.",
+      "en": "But on the river it’s all explained to you, whereas we’d just be leafing through the guidebook."
+     },
+     {
+      "who": "Kölner",
+      "de": "Zu Fuß könnte ich dir aber etwas zeigen, was kein Boot zu bieten hat.",
+      "en": "On foot, though, I could show you something no boat has to offer."
+     },
+     {
+      "who": "Kölnerin",
+      "de": "Lass mich raten: deine Blasen von gestern?",
+      "en": "Let me guess: your blisters from yesterday?"
+     },
+     {
+      "who": "Kölner",
+      "de": "Den Tribune Tower. In seine Mauern sind Steine aus aller Welt eingelassen, auch vom Kölner Dom.",
+      "en": "The Tribune Tower. There are stones from all over the world set into its walls, including some from Cologne Cathedral."
+     },
+     {
+      "who": "Kölnerin",
+      "de": "Moment. Wir wären also über den Atlantik geflogen, um den Dom anzufassen?",
+      "en": "Hang on. So we’d have flown across the Atlantic to touch the cathedral?"
+     },
+     {
+      "who": "Kölner",
+      "de": "Nur ganz kurz. Zu Hause kommen wir ja nie dazu.",
+      "en": "Only very briefly. We never get round to it at home."
+     },
+     {
+      "who": "Kölnerin",
+      "de": "Na schön, erst der Dom, dann das Boot. Aber das erfährt in Köln niemand.",
+      "en": "All right, the cathedral first, then the boat. But nobody in Cologne hears about this."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "blättern",
+      "en": "to leaf through"
+     },
+     {
+      "de": "bieten",
+      "en": "to offer"
+     },
+     {
+      "de": "die Blase",
+      "en": "blister"
+     },
+     {
+      "de": "eingelassen in",
+      "en": "set into"
+     },
+     {
+      "de": "anfassen",
+      "en": "to touch"
+     },
+     {
+      "de": "nie dazu kommen",
+      "en": "to never get round to it"
+     }
+    ]
+   },
+   "C1": {
+    "title": "Ein Fluss macht kehrt",
+    "titleEn": "A river turns back",
+    "lines": [
+     {
+      "who": "Stadtführerin",
+      "de": "Sie sehen hier einen Fluss, der seit 1900 in die falsche Richtung fließt.",
+      "en": "What you see here is a river that’s been flowing the wrong way since 1900."
+     },
+     {
+      "who": "Besucher",
+      "de": "Ich lebe in St. Louis. Für mich ist das alles andere als eine Randnotiz.",
+      "en": "I live in St. Louis. For me that’s anything but a footnote."
+     },
+     {
+      "who": "Stadtführerin",
+      "de": "Dann kennen Sie den Grund: Das Abwasser gelangte in den See, aus dem die Stadt ihr Trinkwasser bezog.",
+      "en": "Then you know the reason: the sewage got into the lake from which the city drew its drinking water."
+     },
+     {
+      "who": "Besucher",
+      "de": "Worauf es kurzerhand in unsere Richtung umgeleitet wurde. Eine bestechend einfache Lösung.",
+      "en": "Whereupon it was simply diverted in our direction. A strikingly simple solution."
+     },
+     {
+      "who": "Stadtführerin",
+      "de": "Aber eine technische Meisterleistung. Allein durch den Bau eines Kanals wurde die Fließrichtung umgekehrt!",
+      "en": "But an engineering triumph. The direction of flow was reversed simply by building a canal!"
+     },
+     {
+      "who": "Besucher",
+      "de": "Gegen diese Meisterleistung zog Missouri immerhin bis vor den Obersten Gerichtshof.",
+      "en": "Missouri took that triumph all the way to the Supreme Court, mind you."
+     },
+     {
+      "who": "Stadtführerin",
+      "de": "Und scheiterte. Eine Schädigung durch das Chicagoer Abwasser galt 1906 als nicht hinreichend bewiesen.",
+      "en": "And failed. In 1906, harm caused by Chicago’s sewage was held not to be sufficiently proven."
+     },
+     {
+      "who": "Besucher",
+      "de": "Sehen Sie, und deshalb trinke ich zu Hause vorsichtshalber Bier.",
+      "en": "You see, and that’s why, at home, I drink beer, just to be on the safe side."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "die Randnotiz",
+      "en": "footnote, side note"
+     },
+     {
+      "de": "das Abwasser",
+      "en": "sewage, waste water"
+     },
+     {
+      "de": "umleiten",
+      "en": "to divert"
+     },
+     {
+      "de": "bestechend",
+      "en": "striking, captivating"
+     },
+     {
+      "de": "die Meisterleistung",
+      "en": "masterly achievement"
+     },
+     {
+      "de": "hinreichend",
+      "en": "sufficient(ly)"
+     }
+    ]
+   },
+   "C2": {
+    "title": "Eine Tomate mit Vergangenheit",
+    "titleEn": "A tomato with a past",
+    "lines": [
+     {
+      "who": "Imbissgast",
+      "de": "Mein Besuch aus Kassel hat gestern Ketchup verlangt. Auf den Hotdog. Laut.",
+      "en": "My visitor from Kassel asked for ketchup yesterday. On the hot dog. Out loud."
+     },
+     {
+      "who": "Bekannte",
+      "de": "Und er durfte trotzdem wieder mit zu dir nach Hause? Das nenne ich Gastfreundschaft.",
+      "en": "And you still let him come back home with you? Now that’s what I call hospitality."
+     },
+     {
+      "who": "Imbissgast",
+      "de": "Der Verkäufer sah mich an, als wäre das meine Erziehung gewesen.",
+      "en": "The man at the counter looked at me as if that was how I’d brought him up."
+     },
+     {
+      "who": "Bekannte",
+      "de": "Dabei liegen doch Tomaten drauf. Was ist Ketchup anderes als eine Tomate mit Vergangenheit?",
+      "en": "And yet there are tomatoes on it. What is ketchup but a tomato with a past?"
+     },
+     {
+      "who": "Imbissgast",
+      "de": "Fang du nicht auch noch an. Senf, Zwiebeln, Gurke, Selleriesalz: Daran hängt die öffentliche Ordnung.",
+      "en": "Don’t you start as well. Mustard, onions, pickle, celery salt: public order depends on it."
+     },
+     {
+      "who": "Bekannte",
+      "de": "Heinz hat ihn hier einmal als „Chicago Dog Sauce“ abgefüllt. Plötzlich schmeckte er selbst den Linientreuen.",
+      "en": "Heinz once bottled it here as “Chicago Dog Sauce”. Suddenly even the hardliners liked it."
+     },
+     {
+      "who": "Imbissgast",
+      "de": "Man muss die Sünde also nur umetikettieren. Das merke ich mir für die Steuererklärung.",
+      "en": "So you only have to relabel the sin. I’ll remember that for my tax return."
+     },
+     {
+      "who": "Bekannte",
+      "de": "Tu das. Und deinem Besuch bestellst du künftig Pommes, da fällt das Laster nicht auf.",
+      "en": "You do that. And from now on, order your visitor chips; nobody will notice the vice there."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "die Gastfreundschaft",
+      "en": "hospitality"
+     },
+     {
+      "de": "die Erziehung",
+      "en": "upbringing"
+     },
+     {
+      "de": "das Selleriesalz",
+      "en": "celery salt"
+     },
+     {
+      "de": "linientreu",
+      "en": "toeing the party line"
+     },
+     {
+      "de": "umetikettieren",
+      "en": "to relabel"
+     },
+     {
+      "de": "das Laster",
+      "en": "vice"
+     }
+    ]
+   }
+  },
+  "los-angeles": {
+   "A1": {
+    "title": "Am Taco-Truck",
+    "titleEn": "At the taco truck",
+    "lines": [
+     {
+      "who": "Kunde",
+      "de": "Hallo! Ist die rote Soße scharf?",
+      "en": "Hello! Is the red sauce hot?"
+     },
+     {
+      "who": "Verkäuferin",
+      "de": "Ja, sehr. Die grüne ist auch scharf.",
+      "en": "Yes, very. The green one is hot too."
+     },
+     {
+      "who": "Kunde",
+      "de": "Oh. Und was ist nicht scharf?",
+      "en": "Oh. And what isn’t hot?"
+     },
+     {
+      "who": "Verkäuferin",
+      "de": "Die Ananas! Sie ist auf dem Taco.",
+      "en": "The pineapple! It’s on the taco."
+     },
+     {
+      "who": "Kunde",
+      "de": "Zwei Tacos mit viel Ananas, bitte!",
+      "en": "Two tacos with lots of pineapple, please!"
+     },
+     {
+      "who": "Verkäuferin",
+      "de": "Gern. Und rote Soße? Nur ein Tropfen?",
+      "en": "Sure. And red sauce? Just one drop?"
+     }
+    ],
+    "vocab": [
+     {
+      "de": "die Soße",
+      "en": "sauce"
+     },
+     {
+      "de": "scharf",
+      "en": "hot, spicy"
+     },
+     {
+      "de": "die Ananas",
+      "en": "pineapple"
+     },
+     {
+      "de": "viel",
+      "en": "a lot of"
+     },
+     {
+      "de": "der Tropfen",
+      "en": "drop"
+     }
+    ]
+   },
+   "A2": {
+    "title": "Zwei Stunden bis zum Strand",
+    "titleEn": "Two hours to the beach",
+    "lines": [
+     {
+      "who": "Freund",
+      "de": "Da bist du ja! Hast du auch keinen Parkplatz gefunden?",
+      "en": "There you are! Couldn’t you find a parking space either?"
+     },
+     {
+      "who": "Freundin",
+      "de": "Ich habe keinen gebraucht. Ich bin mit der Bahn gekommen.",
+      "en": "I didn’t need one. I came by train."
+     },
+     {
+      "who": "Freund",
+      "de": "Mit der Bahn? In Los Angeles? Zum Strand?",
+      "en": "By train? In Los Angeles? To the beach?"
+     },
+     {
+      "who": "Freundin",
+      "de": "Ja, mit der Linie E. Sie fährt bis Santa Monica.",
+      "en": "Yes, on the E Line. It goes all the way to Santa Monica."
+     },
+     {
+      "who": "Freund",
+      "de": "Und wie lange hast du von Downtown gebraucht?",
+      "en": "And how long did it take you from Downtown?"
+     },
+     {
+      "who": "Freundin",
+      "de": "Ungefähr fünfzig Minuten. Ich habe sogar geschlafen. Und du?",
+      "en": "About fifty minutes. I even slept. What about you?"
+     },
+     {
+      "who": "Freund",
+      "de": "Zwei Stunden! Darf mein Auto auch mit der Bahn zurückfahren?",
+      "en": "Two hours! Can my car go back by train too?"
+     }
+    ],
+    "vocab": [
+     {
+      "de": "der Parkplatz",
+      "en": "parking space"
+     },
+     {
+      "de": "brauchen",
+      "en": "to need; to take (time)"
+     },
+     {
+      "de": "die Bahn",
+      "en": "train"
+     },
+     {
+      "de": "der Strand",
+      "en": "beach"
+     },
+     {
+      "de": "ungefähr",
+      "en": "about"
+     },
+     {
+      "de": "zurückfahren",
+      "en": "to go back"
+     }
+    ]
+   },
+   "B1": {
+    "title": "Grau in Kalifornien",
+    "titleEn": "Grey in California",
+    "lines": [
+     {
+      "who": "Cousin",
+      "de": "Du hast gesagt, in Los Angeles scheint immer die Sonne.",
+      "en": "You said the sun always shines in Los Angeles."
+     },
+     {
+      "who": "Cousine",
+      "de": "Tut sie auch. Nur im Juni kommt sie am Strand oft erst mittags raus.",
+      "en": "It does. It’s just that in June it often doesn’t come out at the beach until midday."
+     },
+     {
+      "who": "Cousin",
+      "de": "Es ist zehn Uhr, und ich friere in der Badehose!",
+      "en": "It’s ten o’clock and I’m freezing in my swimming trunks!"
+     },
+     {
+      "who": "Cousine",
+      "de": "Das Meer ist noch kalt. Deshalb bilden sich nachts Wolken, die morgens hier hängen.",
+      "en": "The sea is still cold. So at night clouds form that hang here in the morning."
+     },
+     {
+      "who": "Cousin",
+      "de": "Und dafür bin ich so weit geflogen? Grau ist es in Hamburg auch.",
+      "en": "And I flew all this way for this? It’s grey in Hamburg too."
+     },
+     {
+      "who": "Cousine",
+      "de": "Aber dort hat das Grau keinen Namen. Hier heißt es „June Gloom“.",
+      "en": "But there the grey hasn’t got a name. Here it’s called “June Gloom”."
+     },
+     {
+      "who": "Cousin",
+      "de": "Schön. Dann komme ich nächstes Mal im Juli, weil es dann bestimmt klar ist.",
+      "en": "Lovely. Then next time I’ll come in July, because it’s bound to be clear then."
+     },
+     {
+      "who": "Cousine",
+      "de": "Im „No-Sky July“? Warte lieber nicht bis August, der heißt manchmal „Fogust“.",
+      "en": "In “No-Sky July”? And don’t wait until August; that’s sometimes called “Fogust”."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "scheinen",
+      "en": "to shine"
+     },
+     {
+      "de": "frieren",
+      "en": "to be cold, to freeze"
+     },
+     {
+      "de": "die Badehose",
+      "en": "swimming trunks"
+     },
+     {
+      "de": "sich bilden",
+      "en": "to form"
+     },
+     {
+      "de": "die Wolke",
+      "en": "cloud"
+     }
+    ]
+   },
+   "B2": {
+    "title": "Die Rückseite eines Wortes",
+    "titleEn": "The back of a word",
+    "lines": [
+     {
+      "who": "Kollege",
+      "de": "Wenn wir jetzt losgingen, stünden wir mittags direkt am Hollywood-Schriftzug.",
+      "en": "If we set off now, we’d be standing right by the Hollywood Sign at midday."
+     },
+     {
+      "who": "Kollegin",
+      "de": "Direkt? Soweit ich weiß, wird der von einem Zaun und Kameras geschützt.",
+      "en": "Right by it? As far as I know, it’s protected by a fence and cameras."
+     },
+     {
+      "who": "Kollege",
+      "de": "Dann eben dahinter. Oben auf dem Berg blickt man den Buchstaben sozusagen über die Schulter.",
+      "en": "Behind it, then. Up on the hill you look over the letters’ shoulders, so to speak."
+     },
+     {
+      "who": "Kollegin",
+      "de": "Man würde also stundenlang wandern, um die Rückseite eines Wortes zu sehen?",
+      "en": "So you’d hike for hours to see the back of a word?"
+     },
+     {
+      "who": "Kollege",
+      "de": "Sag das nicht so. Die Aussicht auf die Stadt wäre großartig.",
+      "en": "Don’t put it like that. The view of the city would be magnificent."
+     },
+     {
+      "who": "Kollegin",
+      "de": "Vom Griffith Observatory aus könnten wir das Wort sogar lesen, und der Eintritt ist frei.",
+      "en": "From the Griffith Observatory we could even read the word, and admission is free."
+     },
+     {
+      "who": "Kollege",
+      "de": "Heute ist Montag. Montags ist die Sternwarte geschlossen.",
+      "en": "Today is Monday. The observatory is closed on Mondays."
+     },
+     {
+      "who": "Kollegin",
+      "de": "Nur das Gebäude. Den Blick von draußen hat noch niemand abgeschlossen.",
+      "en": "Only the building. Nobody’s locked up the view from outside yet."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "der Schriftzug",
+      "en": "lettering, sign"
+     },
+     {
+      "de": "der Zaun",
+      "en": "fence"
+     },
+     {
+      "de": "die Rückseite",
+      "en": "back, reverse side"
+     },
+     {
+      "de": "die Aussicht",
+      "en": "view"
+     },
+     {
+      "de": "die Sternwarte",
+      "en": "observatory"
+     }
+    ]
+   },
+   "C1": {
+    "title": "Ruhige Lage, diskreter Nachbar",
+    "titleEn": "Quiet location, discreet neighbour",
+    "lines": [
+     {
+      "who": "Maklerin",
+      "de": "Pico Boulevard, gepflegter Rasen gegenüber, und das Bürohaus dort hat noch nie jemanden gestört.",
+      "en": "Pico Boulevard, a well-kept lawn opposite, and that office building has never bothered anyone."
+     },
+     {
+      "who": "Interessent",
+      "de": "Merkwürdig. Seit einer Viertelstunde ist dort niemand hineingegangen oder herausgekommen.",
+      "en": "Strange. Nobody’s gone in or come out for a quarter of an hour."
+     },
+     {
+      "who": "Maklerin",
+      "de": "Das dürfte daran liegen, dass es sich bei den Fenstern um Attrappen handelt.",
+      "en": "That may be because the windows are dummies."
+     },
+     {
+      "who": "Interessent",
+      "de": "Attrappen? Und was verbirgt sich hinter dieser liebevoll gestalteten Fassade?",
+      "en": "Dummies? And what’s hidden behind this lovingly designed façade?"
+     },
+     {
+      "who": "Maklerin",
+      "de": "Eine nach allen Seiten abgeschirmte, nach oben offene Anlage. Zur Förderung von Erdöl.",
+      "en": "A facility that’s screened off on all sides and open at the top. For producing oil."
+     },
+     {
+      "who": "Interessent",
+      "de": "Ich zöge also neben ein als Bürohaus verkleidetes Ölfeld?",
+      "en": "So I’d be moving in next to an oil field disguised as an office building?"
+     },
+     {
+      "who": "Maklerin",
+      "de": "Es ist nicht das einzige. In Los Angeles bekommt eben selbst das Erdöl eine Kulisse.",
+      "en": "It isn’t the only one. In Los Angeles even oil gets a film set."
+     },
+     {
+      "who": "Interessent",
+      "de": "Dann verraten Sie mir nur noch, weshalb die Wohnung als „naturnah“ inseriert war.",
+      "en": "Then just tell me one more thing: why was the flat advertised as “close to nature”?"
+     }
+    ],
+    "vocab": [
+     {
+      "de": "gepflegt",
+      "en": "well kept"
+     },
+     {
+      "de": "die Attrappe",
+      "en": "dummy, fake"
+     },
+     {
+      "de": "abgeschirmt",
+      "en": "screened off"
+     },
+     {
+      "de": "die Förderung",
+      "en": "extraction, production"
+     },
+     {
+      "de": "verkleidet als",
+      "en": "disguised as"
+     },
+     {
+      "de": "die Kulisse",
+      "en": "(stage or film) set"
+     }
+    ]
+   },
+   "C2": {
+    "title": "Unbedingt mal lunchen",
+    "titleEn": "We really must do lunch",
+    "lines": [
+     {
+      "who": "Produzentin",
+      "de": "Du! Wir müssen unbedingt mal lunchen, das sage ich seit Monaten.",
+      "en": "You! We really must do lunch some time, I’ve been saying it for months."
+     },
+     {
+      "who": "Autor",
+      "de": "Seit zwei Jahren, aber wer zählt da schon mit. Nächste Woche?",
+      "en": "For two years, but who’s counting. Next week?"
+     },
+     {
+      "who": "Produzentin",
+      "de": "Nächste Woche ist ideal. Nur Montag bis Freitag sieht es schlecht aus.",
+      "en": "Next week is ideal. It’s just Monday to Friday that looks bad."
+     },
+     {
+      "who": "Autor",
+      "de": "Wie schade, ausgerechnet am Wochenende bin ich spontan verhindert.",
+      "en": "What a pity, the weekend is just when something has suddenly come up."
+     },
+     {
+      "who": "Produzentin",
+      "de": "Außerdem wohnst du jenseits der 405. Streng genommen ist das eine Fernbeziehung.",
+      "en": "Besides, you live on the other side of the 405. Strictly speaking, that’s a long-distance relationship."
+     },
+     {
+      "who": "Autor",
+      "de": "Dann rufen meine Leute deine Leute an, und die finden gemeinsam keinen Termin.",
+      "en": "Then my people will call your people, and together they’ll fail to find a date."
+     },
+     {
+      "who": "Produzentin",
+      "de": "Herrlich. Mit niemandem verabrede ich mich so zuverlässig nicht wie mit dir.",
+      "en": "Marvellous. There’s nobody I so reliably don’t meet up with as you."
+     },
+     {
+      "who": "Autor",
+      "de": "Das beruht auf Gegenseitigkeit. Und sollten wir uns versehentlich doch einmal treffen, zahlst du.",
+      "en": "The feeling is mutual. And should we ever meet by accident after all, you’re paying."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "unbedingt",
+      "en": "absolutely, really"
+     },
+     {
+      "de": "verhindert sein",
+      "en": "to be unable to come"
+     },
+     {
+      "de": "jenseits",
+      "en": "on the other side of"
+     },
+     {
+      "de": "die Fernbeziehung",
+      "en": "long-distance relationship"
+     },
+     {
+      "de": "zuverlässig",
+      "en": "reliable, reliably"
+     },
+     {
+      "de": "versehentlich",
+      "en": "by accident"
+     }
+    ]
+   }
+  },
+  "boston": {
+   "A1": {
+    "title": "Keine Angst vor Austern",
+    "titleEn": "Don’t be afraid of oysters",
+    "lines": [
+     {
+      "who": "Gast",
+      "de": "Eine Clam Chowder, bitte. Eine kleine.",
+      "en": "A clam chowder, please. A small one."
+     },
+     {
+      "who": "Verkäufer",
+      "de": "Hier, bitte. Vorsicht, sie ist sehr heiß!",
+      "en": "Here you are. Careful, it’s very hot!"
+     },
+     {
+      "who": "Gast",
+      "de": "Mmh, weiß und cremig! Und was ist das?",
+      "en": "Mmm, white and creamy! And what’s this?"
+     },
+     {
+      "who": "Verkäufer",
+      "de": "Das sind Oyster Crackers. Auf Deutsch: „Austern-Cracker“.",
+      "en": "Those are oyster crackers. In German: “Austern-Cracker”."
+     },
+     {
+      "who": "Gast",
+      "de": "Austern? Oh nein, ich mag keine Austern!",
+      "en": "Oysters? Oh no, I don’t like oysters!"
+     },
+     {
+      "who": "Verkäufer",
+      "de": "Keine Angst. Da sind keine Austern drin!",
+      "en": "Don’t worry. There are no oysters in them!"
+     }
+    ],
+    "vocab": [
+     {
+      "de": "klein",
+      "en": "small"
+     },
+     {
+      "de": "heiß",
+      "en": "hot"
+     },
+     {
+      "de": "cremig",
+      "en": "creamy"
+     },
+     {
+      "de": "die Auster",
+      "en": "oyster"
+     },
+     {
+      "de": "mögen",
+      "en": "to like"
+     },
+     {
+      "de": "die Angst",
+      "en": "fear"
+     }
+    ]
+   },
+   "A2": {
+    "title": "Immer der roten Linie nach",
+    "titleEn": "Just follow the red line",
+    "lines": [
+     {
+      "who": "Tourist",
+      "de": "Entschuldigung, sprechen Sie Deutsch? Ich suche den Freedom Trail.",
+      "en": "Excuse me, do you speak German? I’m looking for the Freedom Trail."
+     },
+     {
+      "who": "Studentin",
+      "de": "Hier in Cambridge? Der fängt in Boston an, im Park.",
+      "en": "Here in Cambridge? It starts in Boston, in the park."
+     },
+     {
+      "who": "Tourist",
+      "de": "Aber ich bin doch mit der roten Linie gefahren!",
+      "en": "But I did take the red line!"
+     },
+     {
+      "who": "Studentin",
+      "de": "Gefahren? Sind Sie etwa in die U-Bahn eingestiegen?",
+      "en": "Take it? You don’t mean you got on the subway?"
+     },
+     {
+      "who": "Tourist",
+      "de": "Natürlich. In meinem Buch steht: „Folgen Sie der roten Linie.“",
+      "en": "Of course. My book says: “Follow the red line.”"
+     },
+     {
+      "who": "Studentin",
+      "de": "Die Linie ist auf dem Gehweg! Sie müssen laufen.",
+      "en": "That line is on the pavement! You have to walk."
+     },
+     {
+      "who": "Tourist",
+      "de": "Ach so! Und ich habe für „Freedom“ ein Ticket gekauft!",
+      "en": "Oh, I see! And there I was buying a ticket for “Freedom”!"
+     }
+    ],
+    "vocab": [
+     {
+      "de": "suchen",
+      "en": "to look for"
+     },
+     {
+      "de": "anfangen",
+      "en": "to start"
+     },
+     {
+      "de": "einsteigen",
+      "en": "to get on"
+     },
+     {
+      "de": "folgen",
+      "en": "to follow"
+     },
+     {
+      "de": "der Gehweg",
+      "en": "pavement"
+     }
+    ]
+   },
+   "B1": {
+    "title": "Weihnachten im September",
+    "titleEn": "Christmas in September",
+    "lines": [
+     {
+      "who": "Mitbewohnerin",
+      "de": "Bleib mal stehen! Da steht ein Sofa, das offenbar niemandem gehört.",
+      "en": "Stop a second! There’s a sofa that doesn’t seem to belong to anyone."
+     },
+     {
+      "who": "Mitbewohner",
+      "de": "Mitten auf dem Gehweg? Das hat bestimmt jemand beim Umzug vergessen.",
+      "en": "In the middle of the pavement? Someone must have forgotten it when they moved."
+     },
+     {
+      "who": "Mitbewohnerin",
+      "de": "Vergessen? Heute ist der erste September! Halb Boston zieht um.",
+      "en": "Forgotten? It’s the first of September! Half of Boston is moving house."
+     },
+     {
+      "who": "Mitbewohner",
+      "de": "Und die Leute stellen einfach alles raus, was sie nicht mehr brauchen?",
+      "en": "And people just put everything outside that they don’t need any more?"
+     },
+     {
+      "who": "Mitbewohnerin",
+      "de": "Genau. Das ist ein Fest, auf das sich viele Studenten freuen: „Allston Christmas“.",
+      "en": "Exactly. It’s a festival that lots of students look forward to: “Allston Christmas”."
+     },
+     {
+      "who": "Mitbewohner",
+      "de": "Weihnachten im September! Und wo bleibt der Mann, der die Geschenke bringt?",
+      "en": "Christmas in September! And where’s the man who brings the presents?"
+     },
+     {
+      "who": "Mitbewohnerin",
+      "de": "Der steckt am Storrow Drive fest, weil sein Lkw zu hoch ist.",
+      "en": "He’s stuck on Storrow Drive because his lorry is too tall."
+     },
+     {
+      "who": "Mitbewohner",
+      "de": "Gut, wir nehmen das Sofa. Gehört der Student, der darauf schläft, auch dazu?",
+      "en": "Right, we’ll take the sofa. Does the student who’s asleep on it come with it?"
+     }
+    ],
+    "vocab": [
+     {
+      "de": "gehören",
+      "en": "to belong to"
+     },
+     {
+      "de": "der Umzug",
+      "en": "move (to a new home)"
+     },
+     {
+      "de": "sich freuen auf",
+      "en": "to look forward to"
+     },
+     {
+      "de": "das Geschenk",
+      "en": "present"
+     },
+     {
+      "de": "feststecken",
+      "en": "to be stuck"
+     },
+     {
+      "de": "der Lkw",
+      "en": "lorry, truck"
+     }
+    ]
+   },
+   "B2": {
+    "title": "Quaken oder schweigen",
+    "titleEn": "Quack or keep quiet",
+    "lines": [
+     {
+      "who": "Tochter",
+      "de": "Papa, was würdest du davon halten, heute zu den Walen hinauszufahren?",
+      "en": "Dad, how would you feel about going out to see the whales today?"
+     },
+     {
+      "who": "Vater",
+      "de": "Grundsätzlich sehr viel. Allerdings wären wir drei bis vier Stunden auf dem Meer, oder?",
+      "en": "In principle, I’d be all for it. But we’d be at sea for three to four hours, wouldn’t we?"
+     },
+     {
+      "who": "Tochter",
+      "de": "Ja, aber mit etwas Glück würden direkt neben uns Buckelwale auftauchen.",
+      "en": "Yes, but with a bit of luck humpback whales would come up right beside us."
+     },
+     {
+      "who": "Vater",
+      "de": "Dürfte ich als Alternative die Duck Tour vorschlagen? Der Bus fährt mitten in den Fluss.",
+      "en": "Might I suggest the Duck Tour as an alternative? The bus drives right into the river."
+     },
+     {
+      "who": "Tochter",
+      "de": "Das Ding, aus dem Erwachsene fremde Leute anquaken sollen? Das ist nicht dein Ernst.",
+      "en": "That thing where grown-ups are supposed to quack at strangers? You can’t be serious."
+     },
+     {
+      "who": "Vater",
+      "de": "Du müsstest ja nicht mitmachen. Du könntest auch würdevoll schweigen.",
+      "en": "You wouldn’t have to join in. You could also keep a dignified silence."
+     },
+     {
+      "who": "Tochter",
+      "de": "Kann es sein, dass du bloß Angst hast, seekrank zu werden?",
+      "en": "Could it be that you’re just afraid of getting seasick?"
+     },
+     {
+      "who": "Vater",
+      "de": "Entweder wir bleiben auf dem Fluss, oder du hältst mir drei Stunden lang die Tüte.",
+      "en": "Either we stay on the river, or you hold the bag for me for three hours."
+     },
+     {
+      "who": "Tochter",
+      "de": "Quak.",
+      "en": "Quack."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "grundsätzlich",
+      "en": "in principle"
+     },
+     {
+      "de": "auftauchen",
+      "en": "to come up, to surface"
+     },
+     {
+      "de": "vorschlagen",
+      "en": "to suggest"
+     },
+     {
+      "de": "würdevoll",
+      "en": "dignified"
+     },
+     {
+      "de": "seekrank",
+      "en": "seasick"
+     },
+     {
+      "de": "die Tüte",
+      "en": "(paper or plastic) bag"
+     }
+    ]
+   },
+   "C1": {
+    "title": "Die braune Farbe",
+    "titleEn": "The brown paint",
+    "lines": [
+     {
+      "who": "Nachbarin",
+      "de": "Eine Flutwelle aus Melasse? Das klingt zunächst wie ein schlechter Scherz.",
+      "en": "A flood of molasses? At first that sounds like a bad joke."
+     },
+     {
+      "who": "Anwohner",
+      "de": "So reagieren die meisten. Am 15. Januar 1919 kamen hier jedoch 21 Menschen ums Leben.",
+      "en": "That’s how most people react. But on 15 January 1919, 21 people lost their lives here."
+     },
+     {
+      "who": "Nachbarin",
+      "de": "Aber Melasse ist doch zähflüssig. Konnten sie sich denn nicht in Sicherheit bringen?",
+      "en": "But molasses is thick. Couldn’t they get themselves to safety?"
+     },
+     {
+      "who": "Anwohner",
+      "de": "Nein. Nach dem Bersten des Tanks raste die Masse mit über fünfzig Stundenkilometern durch die Straßen.",
+      "en": "No. After the tank burst, the mass raced through the streets at more than fifty kilometres an hour."
+     },
+     {
+      "who": "Nachbarin",
+      "de": "Gab es denn keinerlei Hinweise auf die mangelhafte Bauweise?",
+      "en": "Were there no signs at all of the faulty construction?"
+     },
+     {
+      "who": "Anwohner",
+      "de": "Doch. Der Tank leckte so stark, dass man ihn braun streichen ließ, damit es nicht auffiel.",
+      "en": "There were. The tank leaked so badly that they had it painted brown so that nobody would notice."
+     },
+     {
+      "who": "Nachbarin",
+      "de": "Farbe statt einer Reparatur. Und die Verantwortlichen?",
+      "en": "Paint instead of a repair. And those responsible?"
+     },
+     {
+      "who": "Anwohner",
+      "de": "Nach einem langen Verfahren zahlte die Firma Entschädigung. Süß gerochen hat das Viertel, so heißt es, noch jahrzehntelang.",
+      "en": "After long proceedings, the company paid compensation. They say the neighbourhood smelled sweet for decades."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "die Melasse",
+      "en": "molasses, treacle"
+     },
+     {
+      "de": "ums Leben kommen",
+      "en": "to lose one’s life"
+     },
+     {
+      "de": "das Bersten",
+      "en": "bursting"
+     },
+     {
+      "de": "mangelhaft",
+      "en": "faulty, inadequate"
+     },
+     {
+      "de": "das Verfahren",
+      "en": "(legal) proceedings"
+     },
+     {
+      "de": "die Entschädigung",
+      "en": "compensation"
+     }
+    ]
+   },
+   "C2": {
+    "title": "In der Nähe von Boston",
+    "titleEn": "Near Boston",
+    "lines": [
+     {
+      "who": "Absolvent",
+      "de": "Studiert habe ich in der Nähe von Boston. An so einer Uni eben.",
+      "en": "I went to university near Boston. Just one of those places."
+     },
+     {
+      "who": "Bekannte",
+      "de": "Davon soll es ja mehrere geben. Hat deine auch einen Namen?",
+      "en": "I hear there are several. Does yours have a name?"
+     },
+     {
+      "who": "Absolvent",
+      "de": "Einen recht bekannten. Ich erwähne ihn ungern, danach kippt erfahrungsgemäß die Stimmung.",
+      "en": "Quite a well-known one. I don’t like to mention it; in my experience it kills the mood."
+     },
+     {
+      "who": "Bekannte",
+      "de": "Du hast fast drei Minuten durchgehalten. Dein Pullover war leider weniger diskret.",
+      "en": "You held out for nearly three minutes. Your jumper was less discreet, I’m afraid."
+     },
+     {
+      "who": "Absolvent",
+      "de": "Ach, der. Purer Zufall, dass mir Dunkelrot so gut steht.",
+      "en": "Oh, that. Pure coincidence that dark red suits me so well."
+     },
+     {
+      "who": "Bekannte",
+      "de": "Sicher. Und das Denkmal des Gründers, der gar nicht der Gründer war, kennst du nur vom Hörensagen?",
+      "en": "Of course. And the statue of the founder who wasn’t the founder, you only know from hearsay?"
+     },
+     {
+      "who": "Absolvent",
+      "de": "Flüchtig. Den Schuh reiben ihm ohnehin nur Touristen, die an unsere Traditionen glauben.",
+      "en": "Vaguely. It’s only tourists who rub his shoe anyway, the ones who believe in our traditions."
+     },
+     {
+      "who": "Bekannte",
+      "de": "„Unsere“, soso. Komm, ich stelle dich meinem Bruder vor. Der war auch nur „irgendwo in New Haven“.",
+      "en": "“Our”, I see. Come on, I’ll introduce you to my brother. He was just “somewhere in New Haven” too."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "erfahrungsgemäß",
+      "en": "in my experience"
+     },
+     {
+      "de": "die Stimmung",
+      "en": "mood"
+     },
+     {
+      "de": "durchhalten",
+      "en": "to hold out"
+     },
+     {
+      "de": "vom Hörensagen",
+      "en": "from hearsay"
+     },
+     {
+      "de": "flüchtig",
+      "en": "vaguely, in passing"
+     },
+     {
+      "de": "reiben",
+      "en": "to rub"
+     }
+    ]
+   }
+  },
+  "honolulu": {
+   "A1": {
+    "title": "Blau schmeckt nach Kokos",
+    "titleEn": "Blue tastes of coconut",
+    "lines": [
+     {
+      "who": "Verkäuferin",
+      "de": "Aloha! Welche drei Farben möchten Sie?",
+      "en": "Aloha! Which three colours would you like?"
+     },
+     {
+      "who": "Kunde",
+      "de": "Rot, Gelb und … Was ist Blau?",
+      "en": "Red, yellow and … What is blue?"
+     },
+     {
+      "who": "Verkäuferin",
+      "de": "Blau ist Kokos.",
+      "en": "Blue is coconut."
+     },
+     {
+      "who": "Kunde",
+      "de": "Aber eine Kokosnuss ist doch weiß!",
+      "en": "But a coconut is white!"
+     },
+     {
+      "who": "Verkäuferin",
+      "de": "Auf dem Baum, ja. Bei uns nicht.",
+      "en": "On the tree, yes. Not here."
+     },
+     {
+      "who": "Kunde",
+      "de": "Gut, auch Blau. Ist meine Zunge dann blau?",
+      "en": "All right, blue as well. Will my tongue be blue then?"
+     }
+    ],
+    "vocab": [
+     {
+      "de": "die Farbe",
+      "en": "colour"
+     },
+     {
+      "de": "gelb",
+      "en": "yellow"
+     },
+     {
+      "de": "blau",
+      "en": "blue"
+     },
+     {
+      "de": "die Kokosnuss",
+      "en": "coconut"
+     },
+     {
+      "de": "weiß",
+      "en": "white"
+     },
+     {
+      "de": "die Zunge",
+      "en": "tongue"
+     }
+    ]
+   },
+   "A2": {
+    "title": "Ein Brett zu viel",
+    "titleEn": "One board too many",
+    "lines": [
+     {
+      "who": "Freundin",
+      "de": "Da kommt der Bus! Nimm schnell dein Surfbrett!",
+      "en": "Here comes the bus! Quick, get your surfboard!"
+     },
+     {
+      "who": "Freund",
+      "de": "Darf ich das mitnehmen? Es ist fast drei Meter lang.",
+      "en": "Am I allowed to take it? It’s nearly three metres long."
+     },
+     {
+      "who": "Freundin",
+      "de": "Warte, hier sind die Regeln. Eine Gitarre darfst du mitnehmen.",
+      "en": "Wait, here are the rules. You’re allowed to take a guitar."
+     },
+     {
+      "who": "Freund",
+      "de": "Ich habe aber keine Gitarre. Was steht da über Bretter?",
+      "en": "But I haven’t got a guitar. What does it say about boards?"
+     },
+     {
+      "who": "Freundin",
+      "de": "Nur kleine Boogie-Boards, bis 1,20 Meter. Und ohne Sand!",
+      "en": "Only small boogie boards, up to 1.20 metres. And no sand!"
+     },
+     {
+      "who": "Freund",
+      "de": "Dann fährst du mit dem Bus, und ich surfe hin.",
+      "en": "Then you take the bus and I’ll surf there."
+     },
+     {
+      "who": "Freundin",
+      "de": "Gut. Wer zuletzt ankommt, muss das Eis bezahlen!",
+      "en": "Fine. Whoever gets there last has to pay for the ice cream!"
+     }
+    ],
+    "vocab": [
+     {
+      "de": "das Surfbrett",
+      "en": "surfboard"
+     },
+     {
+      "de": "mitnehmen",
+      "en": "to take along"
+     },
+     {
+      "de": "dürfen",
+      "en": "to be allowed to"
+     },
+     {
+      "de": "die Regel",
+      "en": "rule"
+     },
+     {
+      "de": "ankommen",
+      "en": "to arrive"
+     },
+     {
+      "de": "bezahlen",
+      "en": "to pay (for)"
+     }
+    ]
+   },
+   "B1": {
+    "title": "Creme für die Korallen",
+    "titleEn": "Cream for the coral",
+    "lines": [
+     {
+      "who": "Mann",
+      "de": "Schatz, dürfen wir die Sonnencreme hier überhaupt benutzen? Die ist doch verboten.",
+      "en": "Darling, are we even allowed to use the sun cream here? It’s banned, isn’t it?"
+     },
+     {
+      "who": "Frau",
+      "de": "Nicht jede. Man darf nur keine Cremes verkaufen, die zwei bestimmte Stoffe enthalten.",
+      "en": "Not all of it. It’s just that you can’t sell creams that contain two particular substances."
+     },
+     {
+      "who": "Mann",
+      "de": "Und warum gerade diese beiden?",
+      "en": "And why those two in particular?"
+     },
+     {
+      "who": "Frau",
+      "de": "Weil sie den Korallenriffen schaden, die wir morgen beim Schnorcheln sehen wollen.",
+      "en": "Because they harm the coral reefs that we want to see tomorrow when we go snorkelling."
+     },
+     {
+      "who": "Mann",
+      "de": "Dann lese ich mal, was auf unserer Tube steht. Das klingt ja wie Latein!",
+      "en": "Then I’ll read what it says on our tube. It sounds like Latin!"
+     },
+     {
+      "who": "Frau",
+      "de": "Nehmen wir lieber die mineralische, die hier zum Schutz der Riffe empfohlen wird.",
+      "en": "Let’s take the mineral one instead, the one they recommend here to protect the reefs."
+     },
+     {
+      "who": "Mann",
+      "de": "Die habe ich gestern ausprobiert, obwohl sie sich kaum verteilen lässt. Ich war schneeweiß.",
+      "en": "I tried that yesterday, although it hardly spreads at all. I was as white as snow."
+     },
+     {
+      "who": "Frau",
+      "de": "Ach so! Und ich habe gedacht, du hast Angst vor den Fischen.",
+      "en": "Oh, I see! And I thought you were scared of the fish."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "benutzen",
+      "en": "to use"
+     },
+     {
+      "de": "der Stoff",
+      "en": "substance"
+     },
+     {
+      "de": "enthalten",
+      "en": "to contain"
+     },
+     {
+      "de": "das Korallenriff",
+      "en": "coral reef"
+     },
+     {
+      "de": "schaden",
+      "en": "to harm"
+     },
+     {
+      "de": "schneeweiß",
+      "en": "white as snow"
+     }
+    ]
+   },
+   "B2": {
+    "title": "Ein Berg mit Bürozeiten",
+    "titleEn": "A mountain with office hours",
+    "lines": [
+     {
+      "who": "Freund",
+      "de": "Falls du mit auf den Diamond Head willst, müssten wir noch heute reservieren.",
+      "en": "If you want to come up Diamond Head, we’d have to book today."
+     },
+     {
+      "who": "Freundin",
+      "de": "Einen Berg reservieren? Und wenn er schon vergeben ist?",
+      "en": "Book a mountain? What if it’s already taken?"
+     },
+     {
+      "who": "Freund",
+      "de": "Spotte nur. Wer nicht auf Hawaii wohnt, wird ohne Reservierung gar nicht erst hineingelassen.",
+      "en": "Mock all you like. If you don’t live in Hawaii, they won’t even let you in without a booking."
+     },
+     {
+      "who": "Freundin",
+      "de": "Na gut. Dann aber zum Sonnenaufgang, sonst wäre mir der Aufstieg zu heiß.",
+      "en": "All right. But at sunrise, then, otherwise the climb would be too hot for me."
+     },
+     {
+      "who": "Freund",
+      "de": "Das wird nichts. Geöffnet wird um sechs, und im Juni ist die Sonne dann schon da.",
+      "en": "No chance. It doesn’t open until six, and in June the sun’s already up by then."
+     },
+     {
+      "who": "Freundin",
+      "de": "Wir könnten also so früh aufstehen, wie wir wollten, und kämen trotzdem zu spät?",
+      "en": "So we could get up as early as we liked and we’d still be too late?"
+     },
+     {
+      "who": "Freund",
+      "de": "Richtig. Je höher wir klettern, desto höher steht auch die Sonne.",
+      "en": "Correct. The higher we climb, the higher the sun is too."
+     },
+     {
+      "who": "Freundin",
+      "de": "Dann eben der Sonnenuntergang. Zu der Zeit wäre ich sogar wach.",
+      "en": "Then let’s make it sunset. I’d even be awake at that time."
+     },
+     {
+      "who": "Freund",
+      "de": "Um sechs ist wieder Feierabend. Dieser Berg arbeitet offenbar im Büro.",
+      "en": "It knocks off again at six. This mountain apparently has an office job."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "vergeben",
+      "en": "taken, already booked"
+     },
+     {
+      "de": "spotten",
+      "en": "to mock"
+     },
+     {
+      "de": "der Aufstieg",
+      "en": "climb, ascent"
+     },
+     {
+      "de": "trotzdem",
+      "en": "still, all the same"
+     },
+     {
+      "de": "der Sonnenuntergang",
+      "en": "sunset"
+     },
+     {
+      "de": "der Feierabend",
+      "en": "end of the working day"
+     }
+    ]
+   },
+   "C1": {
+    "title": "Mahnung mit Aloha",
+    "titleEn": "A payment reminder with aloha",
+    "lines": [
+     {
+      "who": "Kollegin",
+      "de": "Haben Sie die Mahnung an unseren Kunden tatsächlich mit „Aloha“ überschrieben?",
+      "en": "Did you really head the payment reminder to our customer “Aloha”?"
+     },
+     {
+      "who": "Kollege",
+      "de": "Selbstverständlich. Das heißt doch hallo, tschüss und alles, was dazwischenliegt.",
+      "en": "Naturally. It means hello, goodbye and everything in between, doesn’t it?"
+     },
+     {
+      "who": "Kollegin",
+      "de": "Eben nicht alles. Gemeint sind auch Zuneigung, Mitgefühl und Frieden, nicht aber Verzugszinsen.",
+      "en": "Well, not everything. It also means affection, compassion and peace, but not interest on late payments."
+     },
+     {
+      "who": "Kollege",
+      "de": "Ist das nicht etwas zu fein unterschieden? Das Wort steht hier auf jedem Kaffeebecher.",
+      "en": "Isn’t that splitting hairs a little? The word is on every coffee mug here."
+     },
+     {
+      "who": "Kollegin",
+      "de": "Und im Gesetz. Staatsbedienstete sind gehalten, den Menschen mit Aloha zu begegnen, also freundlich, bescheiden und geduldig.",
+      "en": "And in the law. Public officials are required to treat people with aloha, that is, in a kind, modest and patient way."
+     },
+     {
+      "who": "Kollege",
+      "de": "Geduldig bin ich seit vier Monaten. So lange ist die Rechnung nämlich überfällig.",
+      "en": "I’ve been patient for four months. That’s how long the bill has been overdue."
+     },
+     {
+      "who": "Kollegin",
+      "de": "Dann bleiben Sie höflich und bestimmt, aber lassen Sie das Wort aus dem Spiel.",
+      "en": "Then stay polite and firm, but leave that word out of it."
+     },
+     {
+      "who": "Kollege",
+      "de": "Einverstanden, „Sehr geehrte Damen und Herren“. Das Aloha hebe ich mir für den Zahlungseingang auf.",
+      "en": "Agreed: “Dear Sir or Madam”. I’ll save the aloha for when the money arrives."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "die Mahnung",
+      "en": "payment reminder"
+     },
+     {
+      "de": "die Zuneigung",
+      "en": "affection"
+     },
+     {
+      "de": "das Mitgefühl",
+      "en": "compassion"
+     },
+     {
+      "de": "gehalten sein",
+      "en": "to be required to"
+     },
+     {
+      "de": "überfällig",
+      "en": "overdue"
+     },
+     {
+      "de": "der Zahlungseingang",
+      "en": "receipt of payment"
+     }
+    ]
+   },
+   "C2": {
+    "title": "Wer ist eigentlich Eva?",
+    "titleEn": "Who is Eva, anyway?",
+    "lines": [
+     {
+      "who": "Beifahrerin",
+      "de": "Er hat gesagt: Richtung Ewa, dann mauka, und die Einfahrt sei makai.",
+      "en": "He said: head Ewa, then mauka, and the entrance would be on the makai side."
+     },
+     {
+      "who": "Fahrer",
+      "de": "Und wer ist Eva, und woher will sie wissen, wo unser Hotel liegt?",
+      "en": "And who is Eva, and how does she claim to know where our hotel is?"
+     },
+     {
+      "who": "Beifahrerin",
+      "de": "Ewa ist ein Ort, mein lieber Adam. Grob gesagt: Westen.",
+      "en": "Ewa is a place, my dear Adam. Roughly speaking: west."
+     },
+     {
+      "who": "Fahrer",
+      "de": "Warum sagt er dann nicht Westen? Und Mauka und Makai sind vermutlich ihre Kinder.",
+      "en": "Then why doesn’t he say west? And Mauka and Makai are her children, I suppose."
+     },
+     {
+      "who": "Beifahrerin",
+      "de": "Zum Berg und zum Meer. Idiotensicher, sofern man wenigstens eins von beiden sieht.",
+      "en": "Towards the mountain and towards the sea. Foolproof, provided you can see at least one of them."
+     },
+     {
+      "who": "Fahrer",
+      "de": "Ich sehe ein Parkhaus. Gibt es dafür auch eine Himmelsrichtung?",
+      "en": "I can see a multi-storey car park. Is there a compass point for that too?"
+     },
+     {
+      "who": "Beifahrerin",
+      "de": "Fahr einfach weiter. Auf einer Insel kommt man über kurz oder lang immer makai an.",
+      "en": "Just keep driving. On an island you always end up makai sooner or later."
+     },
+     {
+      "who": "Fahrer",
+      "de": "Wie beruhigend. Adam und Eva haben schließlich auch ohne Navi aus dem Paradies gefunden.",
+      "en": "How reassuring. After all, Adam and Eve found their way out of paradise without a satnav too."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "die Einfahrt",
+      "en": "entrance, driveway"
+     },
+     {
+      "de": "grob gesagt",
+      "en": "roughly speaking"
+     },
+     {
+      "de": "idiotensicher",
+      "en": "foolproof"
+     },
+     {
+      "de": "die Himmelsrichtung",
+      "en": "compass point"
+     },
+     {
+      "de": "über kurz oder lang",
+      "en": "sooner or later"
+     },
+     {
+      "de": "das Navi",
+      "en": "satnav"
+     }
+    ]
+   }
+  }
+ },
+ "facts": [
+  {
+   "city": "new-york",
+   "level": "A1",
+   "claim": "New Yorkers traditionally do not toast fresh bagels; some New York bagel shops have had no-toasting policies.",
+   "source": "https://en.wikipedia.org/wiki/Bagel"
+  },
+  {
+   "city": "new-york",
+   "level": "A1",
+   "claim": "Cream cheese and lox (salmon) are the classic New York bagel toppings.",
+   "source": "https://en.wikipedia.org/wiki/Bagel"
+  },
+  {
+   "city": "new-york",
+   "level": "A2",
+   "claim": "66th Street–Lincoln Center is a local station; express trains bypass it. The 1 stops there at all times; the 2 (daytime) and the 3 use the express tracks.",
+   "source": "https://en.wikipedia.org/wiki/66th_Street%E2%80%93Lincoln_Center_station"
+  },
+  {
+   "city": "new-york",
+   "level": "A2",
+   "claim": "On the 2 and 3 express, 72nd Street and then 96th Street follow after Times Square–42nd Street.",
+   "source": "https://en.wikipedia.org/wiki/72nd_Street_station_(IRT_Broadway%E2%80%93Seventh_Avenue_Line)"
+  },
+  {
+   "city": "new-york",
+   "level": "B1",
+   "claim": "It is not uncommon for landlords and co-op boards in New York to ban washing machines in flats in older buildings, because of plumbing problems and flooding.",
+   "source": "https://www.brickunderground.com/rent/ask-altagracia-what-happens-if-landlord-discovers-illegal-washing-machine"
+  },
+  {
+   "city": "new-york",
+   "level": "B1",
+   "claim": "Many buildings have a common laundry room; some residents sneak a washer into the flat although they should not.",
+   "source": "https://cooperatornews.com/article/managing-in-unit-amenities"
+  },
+  {
+   "city": "new-york",
+   "level": "B2",
+   "claim": "The Brooklyn Bridge has a raised promenade between and above the roadways, used only by pedestrians since a separate bike lane was built in 2021; it is a major tourist attraction, with about 10,000 pedestrians on an average weekday in 2016.",
+   "source": "https://en.wikipedia.org/wiki/Brooklyn_Bridge"
+  },
+  {
+   "city": "new-york",
+   "level": "B2",
+   "claim": "The Staten Island Ferry is free and runs 24 hours a day; the ride has views of the Statue of Liberty and the Lower Manhattan skyline.",
+   "source": "https://en.wikipedia.org/wiki/Staten_Island_Ferry"
+  },
+  {
+   "city": "new-york",
+   "level": "B2",
+   "claim": "All passengers must leave the ferry on arrival and board again from the terminal waiting area for the return trip.",
+   "source": "https://siferry.com/faqs-trip-tips/"
+  },
+  {
+   "city": "new-york",
+   "level": "C1",
+   "claim": "A new wooden tank leaks at first; the wood soaks up water, expands and becomes watertight. No nails or synthetic sealants are used.",
+   "source": "https://www.vitalcitynyc.org/nyc-wooden-water-tanks-architecture-history.md"
+  },
+  {
+   "city": "new-york",
+   "level": "C1",
+   "claim": "No glue and no sealants; steel hoops hold the tank together.",
+   "source": "https://www.csmonitor.com//The-Culture/2009/0106/new-york-s-other-skyline-water-towers"
+  },
+  {
+   "city": "new-york",
+   "level": "C1",
+   "claim": "When New York began to build higher, the pressure in the city mains did not carry water above about five or six storeys; an electric pump fills the roof tank and gravity brings the water down.",
+   "source": "https://cooperatornews.com/article/roof-tanks-101"
+  },
+  {
+   "city": "new-york",
+   "level": "C1",
+   "claim": "A tank lasts about 30 to 35 years.",
+   "source": "https://www.untappedcities.com/cities-101-how-do-water-tanks-work/"
+  },
+  {
+   "city": "new-york",
+   "level": "C2",
+   "claim": "In New York rental adverts “cozy” is commonly read as “small”.",
+   "source": "https://wnyc.org/story/292529-open-phones-rental-ad-glossary/"
+  },
+  {
+   "city": "new-york",
+   "level": "C2",
+   "claim": "Bathtubs and showers in the kitchen are a peculiar feature of some old New York flats.",
+   "source": "https://www.6sqft.com/the-history-of-new-yorks-railroad-apartment/"
+  },
+  {
+   "city": "new-york",
+   "level": "C2",
+   "claim": "Old East Village walk-ups had a bathtub in the kitchen, beside the sink.",
+   "source": "https://www.odditycentral.com/home/some-old-new-york-apartments-hid-a-bathtub-beneath-the-kitchen-counter-ia82.html"
+  },
+  {
+   "city": "washington-dc",
+   "level": "A1",
+   "claim": "The Smithsonian’s National Museum of Natural History on the National Mall has free admission.",
+   "source": "https://en.wikipedia.org/wiki/National_Museum_of_Natural_History"
+  },
+  {
+   "city": "washington-dc",
+   "level": "A1",
+   "claim": "Its exhibits include a dinosaur hall and the Hope Diamond.",
+   "source": "https://en.wikipedia.org/wiki/National_Museum_of_Natural_History"
+  },
+  {
+   "city": "washington-dc",
+   "level": "A2",
+   "claim": "The north entrance escalators at Dupont Circle are 188 feet (57 m) long.",
+   "source": "https://en.wikipedia.org/wiki/Dupont_Circle_station"
+  },
+  {
+   "city": "washington-dc",
+   "level": "A2",
+   "claim": "“Stand right, walk left” is the unwritten rule on Washington Metro escalators.",
+   "source": "https://www.nbcwashington.com/news/local/stand-on-the-right-walk-on-the-left-or-dont-umd-professor-says-unwritten-metro-escalator-rule-is-inefficient/3668756/"
+  },
+  {
+   "city": "washington-dc",
+   "level": "A2",
+   "claim": "Washingtonians insist on a free left side; people who block it even have a nickname (“escaleftor”).",
+   "source": "https://washingtonian.com/2017/03/23/metro-doesnt-want-walk-escalator-thats-not-going-happen/"
+  },
+  {
+   "city": "washington-dc",
+   "level": "B1",
+   "claim": "Peak bloom varies each year with the weather; the most likely time is between the last week of March and the first week of April.",
+   "source": "https://www.nps.gov/subjects/cherryblossom/bloom-watch.htm"
+  },
+  {
+   "city": "washington-dc",
+   "level": "B1",
+   "claim": "Horticulturists watch the buds, but a forecast more than ten days ahead is almost impossible.",
+   "source": "https://www.nps.gov/subjects/cherryblossom/bloom-watch.htm"
+  },
+  {
+   "city": "washington-dc",
+   "level": "B1",
+   "claim": "Peak bloom was as early as 15 March (1990) and as late as 18 April (1958).",
+   "source": "https://www.nps.gov/subjects/cherryblossom/bloom-watch.htm"
+  },
+  {
+   "city": "washington-dc",
+   "level": "B2",
+   "claim": "The Smithsonian has 21 museums; almost all of its visitors are admitted without charge.",
+   "source": "https://en.wikipedia.org/wiki/Smithsonian_Institution"
+  },
+  {
+   "city": "washington-dc",
+   "level": "B2",
+   "claim": "The National Museum of Natural History has a dinosaur hall.",
+   "source": "https://en.wikipedia.org/wiki/National_Museum_of_Natural_History"
+  },
+  {
+   "city": "washington-dc",
+   "level": "B2",
+   "claim": "The National Air and Space Museum in DC is free but requires timed-entry passes.",
+   "source": "https://airandspace.si.edu/visit/museum-dc/frequently-asked-questions"
+  },
+  {
+   "city": "washington-dc",
+   "level": "C1",
+   "claim": "It is an urban myth that buildings in Washington are limited to the height of the Capitol; the 1899 act did not mention the Capitol.",
+   "source": "https://en.wikipedia.org/wiki/Height_of_Buildings_Act_of_1899"
+  },
+  {
+   "city": "washington-dc",
+   "level": "C1",
+   "claim": "Under the act of 1910 the height of a building is limited to the width of the adjacent street plus 20 feet, with fixed maximums.",
+   "source": "https://en.wikipedia.org/wiki/Height_of_Buildings_Act_of_1910"
+  },
+  {
+   "city": "washington-dc",
+   "level": "C1",
+   "claim": "The Cairo, a 12-floor apartment house completed in 1894, caused an uproar among residents, who lobbied for a height limit; the 1899 act followed.",
+   "source": "https://en.wikipedia.org/wiki/The_Cairo"
+  },
+  {
+   "city": "washington-dc",
+   "level": "C2",
+   "claim": "Locals call the region “the DMV”: District of Columbia, Maryland, Virginia.",
+   "source": "https://en.wikipedia.org/wiki/Washington_metropolitan_area"
+  },
+  {
+   "city": "washington-dc",
+   "level": "C2",
+   "claim": "Elsewhere in the US, DMV stands for the department of motor vehicles, which handles vehicle registration and driving licences.",
+   "source": "https://en.wikipedia.org/wiki/Department_of_motor_vehicles"
+  },
+  {
+   "city": "washington-dc",
+   "level": "C2",
+   "claim": "Washington’s lettered streets have no J Street; I Street is followed by K Street.",
+   "source": "https://en.wikipedia.org/wiki/Streets_and_highways_of_Washington,_D.C."
+  },
+  {
+   "city": "chicago",
+   "level": "A1",
+   "claim": "Chicago deep-dish pizza is baked in a deep pan with a high, thick edge and layers of cheese, toppings and tomatoes.",
+   "source": "https://en.wikipedia.org/wiki/Chicago-style_pizza"
+  },
+  {
+   "city": "chicago",
+   "level": "A1",
+   "claim": "According to the Chicago pizzeria Pequod’s, a medium pizza of about 12 inches has about eight slices.",
+   "source": "https://pequodspizza.com/blog/how-many-slices-in-large-pizza/"
+  },
+  {
+   "city": "chicago",
+   "level": "A1",
+   "claim": "With deep dish you do not really need more than one or two slices.",
+   "source": "https://www.timeout.com/chicago/restaurants/the-best-places-for-deep-dish-pizza-in-chicago"
+  },
+  {
+   "city": "chicago",
+   "level": "A2",
+   "claim": "Brown Line trains run from Kimball into the Loop, make a full circuit and return to Kimball; they cross the Chicago River on the Wells Street Bridge just before the Loop.",
+   "source": "https://en.wikipedia.org/wiki/Brown_Line_(CTA)"
+  },
+  {
+   "city": "chicago",
+   "level": "A2",
+   "claim": "The Loop is the elevated circuit in downtown Chicago; Brown Line trains run round it once and go back.",
+   "source": "https://en.wikipedia.org/wiki/The_Loop_(CTA)"
+  },
+  {
+   "city": "chicago",
+   "level": "B1",
+   "claim": "The origin of “Windy City” is disputed: weather, rivalry with Cincinnati, or boastful residents and politicians “full of hot air”.",
+   "source": "https://en.wikipedia.org/wiki/Windy_City_(nickname)"
+  },
+  {
+   "city": "chicago",
+   "level": "B1",
+   "claim": "Average wind speed is 10.3 mph in Chicago and 12.4 mph in Boston.",
+   "source": "https://en.wikipedia.org/wiki/Windy_City_(nickname)"
+  },
+  {
+   "city": "chicago",
+   "level": "B2",
+   "claim": "The Chicago Architecture Center’s river cruise lasts 90 minutes and is led by trained docents.",
+   "source": "https://www.architecture.org/city-tours/river-cruise"
+  },
+  {
+   "city": "chicago",
+   "level": "B2",
+   "claim": "Fragments of famous buildings from around the world are set into the walls of the Tribune Tower, among them two pieces from Cologne Cathedral.",
+   "source": "https://commons.wikimedia.org/wiki/File:Tribune_Tower_Brick_and_Rock_Collection,_Chicago,_Illinois_(11004405043)_(Cologne_Cathedral).jpg"
+  },
+  {
+   "city": "chicago",
+   "level": "C1",
+   "claim": "The Chicago Sanitary and Ship Canal, opened in 1900, reversed the river: it now flows out of Lake Michigan. Before that, sewage flowed into the lake that supplies the drinking water.",
+   "source": "https://en.wikipedia.org/wiki/Chicago_Sanitary_and_Ship_Canal"
+  },
+  {
+   "city": "chicago",
+   "level": "C1",
+   "claim": "The water now goes by way of the Des Plaines and Illinois rivers into the Mississippi, above St. Louis.",
+   "source": "https://www.law.cornell.edu/supremecourt/text/200/496"
+  },
+  {
+   "city": "chicago",
+   "level": "C1",
+   "claim": "Missouri sued up to the Supreme Court; in 1906 the harm to St. Louis was held not to be proven.",
+   "source": "https://www.law.cornell.edu/supremecourt/text/200/496"
+  },
+  {
+   "city": "chicago",
+   "level": "C2",
+   "claim": "Most Chicagoans regard ketchup on a Chicago-style hot dog as unacceptable; some vendors refuse to offer it or post signs mocking it.",
+   "source": "https://en.wikipedia.org/wiki/Chicago-style_hot_dog"
+  },
+  {
+   "city": "chicago",
+   "level": "C2",
+   "claim": "The classic toppings are mustard, onions, relish, a pickle spear, tomato, sport peppers and celery salt.",
+   "source": "https://en.wikipedia.org/wiki/Chicago-style_hot_dog"
+  },
+  {
+   "city": "chicago",
+   "level": "C2",
+   "claim": "In 2017 Heinz sold ketchup as “Chicago Dog Sauce”; in its video people who called themselves ketchup haters ate it and seemed pleased.",
+   "source": "https://www.cbsnews.com/chicago/news/ketchup-hot-dog-chicago-dog-sauce/"
+  },
+  {
+   "city": "los-angeles",
+   "level": "A1",
+   "claim": "At a Los Angeles taco truck (Leo’s) al pastor meat is shaved off the spit and finished with a chunk of pineapple.",
+   "source": "https://laist.com/news/food/the-best-taco-trucks"
+  },
+  {
+   "city": "los-angeles",
+   "level": "A1",
+   "claim": "Los Angeles taco trucks dress tacos with salsa, among them a fiery red one.",
+   "source": "https://laist.com/news/food/the-best-taco-trucks"
+  },
+  {
+   "city": "los-angeles",
+   "level": "A2",
+   "claim": "The E Line runs from East Los Angeles through Downtown to Santa Monica.",
+   "source": "https://en.wikipedia.org/wiki/E_Line_(Los_Angeles_Metro)"
+  },
+  {
+   "city": "los-angeles",
+   "level": "A2",
+   "claim": "The station in Downtown Santa Monica is the western terminus, near Santa Monica State Beach; the trip to or from Downtown Los Angeles takes 47 minutes.",
+   "source": "https://en.wikipedia.org/wiki/Downtown_Santa_Monica_station"
+  },
+  {
+   "city": "los-angeles",
+   "level": "B1",
+   "claim": "June Gloom: low clouds form over the cool water of the California Current, move in at night and usually clear between mid-morning and early afternoon.",
+   "source": "https://en.wikipedia.org/wiki/June_Gloom"
+  },
+  {
+   "city": "los-angeles",
+   "level": "B1",
+   "claim": "Other nicknames are May Gray, No-Sky July and Fogust.",
+   "source": "https://en.wikipedia.org/wiki/June_Gloom"
+  },
+  {
+   "city": "los-angeles",
+   "level": "B2",
+   "claim": "The Hollywood Sign is protected by a fence and security cameras.",
+   "source": "https://www.hollywoodsign.org/hiking"
+  },
+  {
+   "city": "los-angeles",
+   "level": "B2",
+   "claim": "The hike through Griffith Park to the top of Mount Lee, directly behind the letters, is 6.4 miles there and back; the city lies below, a fence keeps hikers away from the letters.",
+   "source": "https://www.hikespeak.com/trails/mount-lee-hollywood-sign-hike-cahuenga-peak-griffith-park/"
+  },
+  {
+   "city": "los-angeles",
+   "level": "B2",
+   "claim": "Griffith Observatory has free admission and views of the Hollywood Sign; the building is closed on Mondays, the grounds are generally open every day.",
+   "source": "https://griffithobservatory.lacity.gov/visit/"
+  },
+  {
+   "city": "los-angeles",
+   "level": "C1",
+   "claim": "At West Pico Boulevard and South Genesee Avenue stands what looks like an office building, set back behind a manicured lawn: its windows are fake, its top is open and inside is an oil well site (Packard Drill Site), one of a number in the city.",
+   "source": "https://gizmodo.com/the-revolutionary-fight-over-californias-hidden-oil-and-1845967422"
+  },
+  {
+   "city": "los-angeles",
+   "level": "C1",
+   "claim": "Wells under Los Angeles are worked from “drilling islands” that look like large windowless buildings on Pico and Olympic boulevards.",
+   "source": "https://en.wikipedia.org/wiki/Beverly_Hills_Oil_Field"
+  },
+  {
+   "city": "los-angeles",
+   "level": "C2",
+   "claim": "“Let’s do lunch” spread from 1985 in the business talk of the Los Angeles entertainment industry and became a way to brush someone off; a 1985 Los Angeles Times quotation has “have your girl call my girl”.",
+   "source": "https://barrypopik.com/blog/lets_do_lunch"
+  },
+  {
+   "city": "los-angeles",
+   "level": "C2",
+   "claim": "In Los Angeles “Let’s get lunch!” means a vague time in the future that is moved again and again.",
+   "source": "https://www.timeout.com/los-angeles/news/10-phrases-that-have-a-different-meaning-in-la-than-anywhere-else-072915"
+  },
+  {
+   "city": "los-angeles",
+   "level": "C2",
+   "claim": "The 405 freeway in Los Angeles is one of the busiest and most congested in the United States.",
+   "source": "https://en.wikipedia.org/wiki/Interstate_405_(California)"
+  },
+  {
+   "city": "boston",
+   "level": "A1",
+   "claim": "New England clam chowder is white, made with milk or cream, and is usually served with oyster crackers.",
+   "source": "https://en.wikipedia.org/wiki/Clam_chowder"
+  },
+  {
+   "city": "boston",
+   "level": "A1",
+   "claim": "Oyster crackers are made of flour, shortening, leavening, yeast, sugar and salt; they contain no oysters.",
+   "source": "https://en.wikipedia.org/wiki/Oyster_cracker"
+  },
+  {
+   "city": "boston",
+   "level": "A2",
+   "claim": "The Freedom Trail begins at Boston Common; its red brick line runs through Downtown, the North End and Charlestown.",
+   "source": "https://www.nps.gov/places/freedom-trail-start.htm"
+  },
+  {
+   "city": "boston",
+   "level": "A2",
+   "claim": "The 2.5-mile trail is walked along the red line on the pavement.",
+   "source": "https://www.nps.gov/thingstodo/walk-the-freedom-trail.htm"
+  },
+  {
+   "city": "boston",
+   "level": "A2",
+   "claim": "The Red Line of the Boston subway runs from Boston to Harvard Square in Cambridge.",
+   "source": "https://en.wikipedia.org/wiki/Red_Line_(MBTA)"
+  },
+  {
+   "city": "boston",
+   "level": "B1",
+   "claim": "Many leases in Greater Boston end on 1 September, so large numbers of tenants move at the same time; the days around it are called Allston Christmas.",
+   "source": "https://en.wikipedia.org/wiki/Allston"
+  },
+  {
+   "city": "boston",
+   "level": "B1",
+   "claim": "Storrow Drive has very low bridges; trucks, especially at the college move-in, regularly get stuck under them.",
+   "source": "https://en.wikipedia.org/wiki/Storrow_Drive"
+  },
+  {
+   "city": "boston",
+   "level": "B2",
+   "claim": "Whale watches from Boston’s Central Wharf to Stellwagen Bank last three to four hours.",
+   "source": "https://www.neaq.org/about-us/press-room/press-releases/new-england-aquarium-whale-watch-in-partnership-with-boston-harbor-city-cruises-announces-2025-season/"
+  },
+  {
+   "city": "boston",
+   "level": "B2",
+   "claim": "Whale watchers at Stellwagen Bank can frequently see humpback whales.",
+   "source": "https://en.wikipedia.org/wiki/Stellwagen_Bank_National_Marine_Sanctuary"
+  },
+  {
+   "city": "boston",
+   "level": "B2",
+   "claim": "The Duck, an amphibious vehicle, drives through the city and then into the Charles River.",
+   "source": "https://www.bu.edu/articles/2024/boston-duck-tours/"
+  },
+  {
+   "city": "boston",
+   "level": "B2",
+   "claim": "Passengers on the Duck Tour are taught to quack at other groups and at people in the street.",
+   "source": "https://www.hercampus.com/school/ucla/quacked-my-way-around-boston-famous-boston-duck-tour/"
+  },
+  {
+   "city": "boston",
+   "level": "C1",
+   "claim": "On 15 January 1919 a molasses tank burst in the North End; 21 people were killed and about 150 injured. The wave moved at an estimated 35 mph (56 km/h).",
+   "source": "https://en.wikipedia.org/wiki/Great_Molasses_Flood"
+  },
+  {
+   "city": "boston",
+   "level": "C1",
+   "claim": "The tank was poorly built and leaked so badly that it was painted brown to hide the leaks.",
+   "source": "https://en.wikipedia.org/wiki/Great_Molasses_Flood"
+  },
+  {
+   "city": "boston",
+   "level": "C1",
+   "claim": "After three years of hearings the company was found responsible and paid damages; residents said the area smelled of molasses for decades. A small plaque marks the place.",
+   "source": "https://en.wikipedia.org/wiki/Great_Molasses_Flood"
+  },
+  {
+   "city": "boston",
+   "level": "C2",
+   "claim": "Harvard students are often advised not to “drop the H-bomb” and speak of a college outside Boston instead.",
+   "source": "https://harvardindependent.com/just-say-you-go-to-harvard/"
+  },
+  {
+   "city": "boston",
+   "level": "C2",
+   "claim": "Harvard’s colour is crimson.",
+   "source": "https://en.wikipedia.org/wiki/Harvard_University"
+  },
+  {
+   "city": "boston",
+   "level": "C2",
+   "claim": "The John Harvard statue calls him “founder”, which is disputed (“Statue of the Three Lies”); tourists rub the left shoe in the mistaken belief that this is a student tradition.",
+   "source": "https://en.wikipedia.org/wiki/John_Harvard_(statue)"
+  },
+  {
+   "city": "boston",
+   "level": "C2",
+   "claim": "Yale University is in New Haven.",
+   "source": "https://en.wikipedia.org/wiki/Yale_University"
+  },
+  {
+   "city": "honolulu",
+   "level": "A1",
+   "claim": "Shave ice is thinly shaved ice with coloured syrups; customers can order by colour, and blue traditionally stands for coconut.",
+   "source": "https://en.wikipedia.org/wiki/Shave_ice"
+  },
+  {
+   "city": "honolulu",
+   "level": "A2",
+   "claim": "TheBus does not admit large, bulky items; a soft boogie board without a fin, clean of sand and up to 48 inches (about 1.20 m) long is allowed, and so is a guitar.",
+   "source": "https://www.thebus.org/howtoride/RulesReg.asp"
+  },
+  {
+   "city": "honolulu",
+   "level": "B1",
+   "claim": "Since 1 January 2021 Hawaii has banned the sale of sunscreens containing oxybenzone and octinoxate, because they harm coral reefs.",
+   "source": "https://www.thegardenisland.com/2021/01/06/lifestyles/sunscreens-ban-goes-into-effect/"
+  },
+  {
+   "city": "honolulu",
+   "level": "B1",
+   "claim": "In the same article reef-protection groups advise using only mineral sunscreens with zinc oxide or titanium dioxide.",
+   "source": "https://www.thegardenisland.com/2021/01/06/lifestyles/sunscreens-ban-goes-into-effect/"
+  },
+  {
+   "city": "honolulu",
+   "level": "B1",
+   "claim": "Mineral sunscreens can leave an opaque white cast on the skin.",
+   "source": "https://en.wikipedia.org/wiki/Sunscreen"
+  },
+  {
+   "city": "honolulu",
+   "level": "B2",
+   "claim": "Visitors who do not live in Hawaii need a reservation for Diamond Head. The park is open from 6 a.m. to 6 p.m.; the gates are locked at 6 p.m. and everybody must be out.",
+   "source": "https://dlnr.hawaii.gov/dsp/parks/oahu/diamond-head-state-monument/"
+  },
+  {
+   "city": "honolulu",
+   "level": "B2",
+   "claim": "In the summer months the sun rises in Honolulu at about 5:50 and sets at about 19:15.",
+   "source": "https://en.wikivoyage.org/wiki/Honolulu"
+  },
+  {
+   "city": "honolulu",
+   "level": "C1",
+   "claim": "Aloha means love, affection, peace, compassion and mercy and is also used as a greeting and a farewell.",
+   "source": "https://en.wikipedia.org/wiki/Aloha"
+  },
+  {
+   "city": "honolulu",
+   "level": "C1",
+   "claim": "The Aloha Spirit law of 1986 requires state officials and judges to treat the public with aloha; its text names, among other things, kindness, modesty and patience.",
+   "source": "https://en.wikipedia.org/wiki/Aloha"
+  },
+  {
+   "city": "honolulu",
+   "level": "C2",
+   "claim": "In Honolulu directions are given as mauka (towards the mountain) and makai (towards the sea); Ewa, pronounced “Eh-vah”, is a town to the west and roughly means west.",
+   "source": "https://en.wikivoyage.org/wiki/Honolulu"
+  }
+ ],
+ "plan": [
+  {
+   "city": "new-york",
+   "level": "A1",
+   "situation": "Bagel shop: a customer orders a toasted bagel; the assistant, a German-speaking student, thinks a warm one needs no toaster",
+   "skill": "order food, möchten, short questions"
+  },
+  {
+   "city": "new-york",
+   "level": "A2",
+   "situation": "Phone call between two German friends before a concert at Lincoln Center: he took the express and rode past 66th Street",
+   "skill": "Perfekt, mit + dative, separable verbs"
+  },
+  {
+   "city": "new-york",
+   "level": "B1",
+   "situation": "Laundry room in the basement: two German-speaking neighbours, and one of them needs only the dryer",
+   "skill": "reasons with weil, zu + infinitive, a relative clause"
+  },
+  {
+   "city": "new-york",
+   "level": "B2",
+   "situation": "At the Staten Island Ferry terminal: he promised her the Brooklyn Bridge and wants to talk her into the free ferry",
+   "skill": "Konjunktiv II, weighing up two options"
+  },
+  {
+   "city": "new-york",
+   "level": "C1",
+   "situation": "Roof of an apartment house: a flat owner complains to the German-speaking building manager that the new wooden water tank leaks",
+   "skill": "passive, nominal style, explaining technology, a play on words"
+  },
+  {
+   "city": "new-york",
+   "level": "C2",
+   "situation": "Two German friends in the East Village write a flat advert and outdo each other in euphemisms",
+   "skill": "irony, euphemism, implied meaning"
+  },
+  {
+   "city": "washington-dc",
+   "level": "A1",
+   "situation": "Information desk at the National Museum of Natural History, with a German-speaking member of staff: is it really free?",
+   "skill": "simple questions with wo, für + accusative"
+  },
+  {
+   "city": "washington-dc",
+   "level": "A2",
+   "situation": "Morning at Dupont Circle: a German colleague is new in town and blocks the left side of the long escalator",
+   "skill": "imperatives, modal verbs, reflexive and separable verbs"
+  },
+  {
+   "city": "washington-dc",
+   "level": "B1",
+   "situation": "A German couple at home: he has booked flights for the cherry blossom, she knows that the date moves",
+   "skill": "reasons and contrast: weil, obwohl"
+  },
+  {
+   "city": "washington-dc",
+   "level": "B2",
+   "situation": "A German couple between two Smithsonian museums: his timetable against her wish to stay",
+   "skill": "disagreeing politely, Konjunktiv II, weder … noch, sowohl … als auch"
+  },
+  {
+   "city": "washington-dc",
+   "level": "C1",
+   "situation": "A German travel-guide author and his editor check a sentence: why Washington has no skyscrapers",
+   "skill": "reported speech, passive, participles, correcting a myth"
+  },
+  {
+   "city": "washington-dc",
+   "level": "C2",
+   "situation": "Two German colleagues in a queue at a security check: acronyms, a prank on the intern and a missing street",
+   "skill": "wordplay, irony, idioms, implied meaning"
+  },
+  {
+   "city": "chicago",
+   "level": "A1",
+   "situation": "Pizzeria: two hungry German guests order a deep-dish pizza from a German-speaking waitress",
+   "skill": "numbers, möchten, ordering"
+  },
+  {
+   "city": "chicago",
+   "level": "A2",
+   "situation": "Two German tourists on the elevated Brown Line have ridden once round the Loop and out again",
+   "skill": "directions, Perfekt, separable verbs"
+  },
+  {
+   "city": "chicago",
+   "level": "B1",
+   "situation": "Walk by the lake: a German visitor and his friend, who lives in Chicago, on where the nickname comes from",
+   "skill": "reasons and doubt: weil, wegen, trotzdem, obwohl"
+  },
+  {
+   "city": "chicago",
+   "level": "B2",
+   "situation": "A couple from Cologne: see Chicago’s architecture from the boat or on foot?",
+   "skill": "comparing, Konjunktiv II, während, um … zu"
+  },
+  {
+   "city": "chicago",
+   "level": "C1",
+   "situation": "Guided walk at the Chicago River in German: the guide is proud, the visitor lives downstream in St. Louis",
+   "skill": "passive, cause and consequence, nominal style"
+  },
+  {
+   "city": "chicago",
+   "level": "C2",
+   "situation": "Two German residents at a hot dog stand treat a guest’s ketchup as a moral scandal",
+   "skill": "irony, idioms, mock seriousness"
+  },
+  {
+   "city": "los-angeles",
+   "level": "A1",
+   "situation": "Taco truck: a careful German customer looks for something that is not hot; the woman at the window speaks German",
+   "skill": "colours and adjectives, simple questions, ordering"
+  },
+  {
+   "city": "los-angeles",
+   "level": "A2",
+   "situation": "Two German friends meet at the beach in Santa Monica: she came by light rail, he by car",
+   "skill": "Perfekt, mit + dative, time"
+  },
+  {
+   "city": "los-angeles",
+   "level": "B1",
+   "situation": "Beach in June: a cousin from Hamburg expected sun, his cousin in Los Angeles explains the grey",
+   "skill": "reasons with weil and deshalb, a relative clause"
+  },
+  {
+   "city": "los-angeles",
+   "level": "B2",
+   "situation": "Two German colleagues on a free Monday: hike to the Hollywood Sign or look at it from the observatory",
+   "skill": "Konjunktiv II, passive, weighing up"
+  },
+  {
+   "city": "los-angeles",
+   "level": "C1",
+   "situation": "Flat viewing on Pico Boulevard: a German-speaking estate agent has to explain the odd building across the road",
+   "skill": "participles before nouns, nominal style, evasive wording"
+  },
+  {
+   "city": "los-angeles",
+   "level": "C2",
+   "situation": "Two Germans in the film business run into each other and take great care not to arrange a lunch",
+   "skill": "implied meaning, polite evasion, irony"
+  },
+  {
+   "city": "boston",
+   "level": "A1",
+   "situation": "Chowder counter: a German guest gets a hot soup and small crackers with a misleading name; the seller speaks German",
+   "skill": "ordering, adjectives, kein"
+  },
+  {
+   "city": "boston",
+   "level": "A2",
+   "situation": "Harvard Square: a German tourist has followed the wrong red line, the subway instead of the line on the pavement",
+   "skill": "directions, Perfekt, separable verbs, dative after mit and folgen"
+  },
+  {
+   "city": "boston",
+   "level": "B1",
+   "situation": "Allston on 1 September: two German students who share a flat find a sofa on the pavement",
+   "skill": "relative clauses, reasons"
+  },
+  {
+   "city": "boston",
+   "level": "B2",
+   "situation": "German father and grown-up daughter on holiday: whales in the bay or the amphibious Duck Tour?",
+   "skill": "polite proposals, Konjunktiv II, entweder … oder"
+  },
+  {
+   "city": "boston",
+   "level": "C1",
+   "situation": "At the plaque in the North End: a long-time German-speaking resident tells a new neighbour about 1919",
+   "skill": "Präteritum, nominal style, a sober tone"
+  },
+  {
+   "city": "boston",
+   "level": "C2",
+   "situation": "Party in Boston: a German graduate goes to great lengths not to say “Harvard”",
+   "skill": "false modesty, irony, implied meaning"
+  },
+  {
+   "city": "honolulu",
+   "level": "A1",
+   "situation": "Shave ice stand: a German tourist chooses three colours; the assistant speaks German",
+   "skill": "colours, möchten, was ist …?"
+  },
+  {
+   "city": "honolulu",
+   "level": "A2",
+   "situation": "Bus stop in Honolulu: two German friends, one very long surfboard and the rules of TheBus",
+   "skill": "modal verbs, separable verbs, mit + dative"
+  },
+  {
+   "city": "honolulu",
+   "level": "B1",
+   "situation": "A German couple packs for snorkelling: which sun cream is all right for the reef?",
+   "skill": "relative clauses, reasons with weil and obwohl"
+  },
+  {
+   "city": "honolulu",
+   "level": "B2",
+   "situation": "Two German friends plan Diamond Head in June and find that the park opens after sunrise and closes before sunset",
+   "skill": "conditional sentences, je … desto, passive"
+  },
+  {
+   "city": "honolulu",
+   "level": "C1",
+   "situation": "Office of a German-Hawaiian firm in Honolulu: may a payment reminder begin with “Aloha”?",
+   "skill": "precise wording, nominal style, fine distinctions"
+  },
+  {
+   "city": "honolulu",
+   "level": "C2",
+   "situation": "A German couple in a hire car tries to follow a local’s directions: Ewa, mauka, makai",
+   "skill": "wordplay (Ewa is said like “Eva”), irony, idioms"
+  }
+ ]
+}

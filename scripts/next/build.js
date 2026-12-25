@@ -7,7 +7,7 @@
 const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
-const { loadCountry, listCountries, ROOT } = require('./lib/data');
+const { loadCountry, listCountries, speakerTable, ROOT } = require('./lib/data');
 const { esc, bi, altFor, pair, h3, imageSize } = require('./lib/html');
 const { simplifyShapes, parseRings } = require('./lib/geo');
 const { addGraticule, fit } = require('./lib/graticule');
@@ -15,7 +15,6 @@ const { writeOut, plan, majorRank, addNeighbours, insetFrames } = require('./lib
 const { neighbours } = require('./lib/neighbors');
 const { colourRegions } = require('./lib/colors');
 const S = require('./lib/sections');
-const SPEAKERS = require('./lib/speakers');
 
 const read = f => fs.readFileSync(path.join(ROOT, f), 'utf8').replace(/\r\n/g, '\n');
 const NEXT = path.join(ROOT, 'next');
@@ -79,7 +78,7 @@ function context(cc, opts) {
       (o.eager ? '' : ' loading="lazy"') + ' decoding="async">';
   }
 
-  const speakerEn = Object.assign({}, SPEAKERS, (0, eval)('(' + /var SPEAKER_EN = (\{[\s\S]*?\});/.exec(read('js/app.js'))[1] + ')'));
+  const speakerEn = speakerTable();
   return {
     cc, config, DATA, LIFE, FAMOUS, out, pageDir, rel, img, newPage, missing, speakerEn,
     siteName: config.siteName || config.nameEn + ' Guide',

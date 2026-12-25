@@ -1,0 +1,3143 @@
+{
+ "cities": {
+  "beijing": {
+   "A1": {
+    "title": "Ein bisschen Chili",
+    "titleEn": "A little chilli",
+    "lines": [
+     {
+      "who": "Kollegin",
+      "de": "Guten Morgen! In Peking frühstücken wir Jianbing.",
+      "en": "Good morning! In Beijing we have jianbing for breakfast."
+     },
+     {
+      "who": "Gast",
+      "de": "Das riecht gut! Was ist da drin?",
+      "en": "That smells good! What’s in it?"
+     },
+     {
+      "who": "Kollegin",
+      "de": "Ei, Zwiebeln und etwas Knuspriges. Möchtest du Chili?",
+      "en": "Egg, onions and something crispy. Would you like chilli?"
+     },
+     {
+      "who": "Gast",
+      "de": "Ja, aber nur ein bisschen, bitte.",
+      "en": "Yes, but just a little, please."
+     },
+     {
+      "who": "Kollegin",
+      "de": "Oh! Der Koch nimmt gerade den dritten Löffel.",
+      "en": "Oh! The cook is on his third spoonful."
+     },
+     {
+      "who": "Gast",
+      "de": "Bitte auch ein großes Wasser!",
+      "en": "A large water too, please!"
+     }
+    ],
+    "vocab": [
+     {
+      "de": "frühstücken",
+      "en": "to have breakfast"
+     },
+     {
+      "de": "die Zwiebel",
+      "en": "onion"
+     },
+     {
+      "de": "knusprig",
+      "en": "crispy"
+     },
+     {
+      "de": "ein bisschen",
+      "en": "a little"
+     },
+     {
+      "de": "der Koch",
+      "en": "cook"
+     },
+     {
+      "de": "der Löffel",
+      "en": "spoon"
+     }
+    ]
+   },
+   "A2": {
+    "title": "Rein geht es im Süden",
+    "titleEn": "The way in is in the south",
+    "lines": [
+     {
+      "who": "Touristin",
+      "de": "Entschuldigung, ist hier der Eingang zur Verbotenen Stadt?",
+      "en": "Excuse me, is this the entrance to the Forbidden City?"
+     },
+     {
+      "who": "Reiseleiter",
+      "de": "Nein, hier kommen alle raus. Rein geht es im Süden.",
+      "en": "No, this is where everyone comes out. The way in is in the south."
+     },
+     {
+      "who": "Touristin",
+      "de": "Ach so! Meine Freundin hat „Nordtor“ gesagt.",
+      "en": "Oh, I see! My friend said “north gate”."
+     },
+     {
+      "who": "Reiseleiter",
+      "de": "Gehen Sie um die Mauer herum. Haben Sie Ihren Pass?",
+      "en": "Walk around the outside of the wall. Do you have your passport?"
+     },
+     {
+      "who": "Touristin",
+      "de": "Oh nein, den habe ich im Hotel vergessen.",
+      "en": "Oh no, I’ve left it at the hotel."
+     },
+     {
+      "who": "Reiseleiter",
+      "de": "Ohne Pass kommen Sie nicht rein. Wo ist Ihr Hotel?",
+      "en": "You can’t get in without a passport. Where is your hotel?"
+     },
+     {
+      "who": "Touristin",
+      "de": "Im Süden. Ich bin heute schon am Eingang vorbeigefahren!",
+      "en": "In the south. I’ve already driven past the entrance today!"
+     }
+    ],
+    "vocab": [
+     {
+      "de": "der Eingang",
+      "en": "entrance"
+     },
+     {
+      "de": "rauskommen",
+      "en": "to come out"
+     },
+     {
+      "de": "das Tor",
+      "en": "gate"
+     },
+     {
+      "de": "die Mauer",
+      "en": "wall"
+     },
+     {
+      "de": "vergessen",
+      "en": "to forget"
+     },
+     {
+      "de": "vorbeifahren",
+      "en": "to drive past"
+     }
+    ]
+   },
+   "B1": {
+    "title": "Geduld auf Stein",
+    "titleEn": "Patience on stone",
+    "lines": [
+     {
+      "who": "Besucher",
+      "de": "Schau mal, der alte Mann malt mit Wasser auf den Boden.",
+      "en": "Look, that old man is painting on the ground with water."
+     },
+     {
+      "who": "Freundin",
+      "de": "Er malt nicht, er schreibt. Das siehst du hier in vielen Parks.",
+      "en": "He isn’t painting, he’s writing. You see that in a lot of parks here."
+     },
+     {
+      "who": "Besucher",
+      "de": "Aber die Zeichen sind doch gleich wieder weg, weil das Wasser trocknet!",
+      "en": "But the characters are gone again in no time, because the water dries!"
+     },
+     {
+      "who": "Freundin",
+      "de": "Stimmt. Er kommt jeden Morgen, obwohl nach ein paar Minuten nichts übrig bleibt.",
+      "en": "True. He comes every morning, although there’s nothing left after a few minutes."
+     },
+     {
+      "who": "Besucher",
+      "de": "Mich würde das verrückt machen. Warum nimmt er kein Papier?",
+      "en": "It would drive me mad. Why doesn’t he use paper?"
+     },
+     {
+      "who": "Freundin",
+      "de": "Weil er hier seine Freunde trifft. Allein zu Hause ist es ihm zu langweilig.",
+      "en": "Because he meets his friends here. Being at home alone is too boring for him."
+     },
+     {
+      "who": "Besucher",
+      "de": "Und was hat er heute geschrieben?",
+      "en": "And what has he written today?"
+     },
+     {
+      "who": "Freundin",
+      "de": "Etwas über Geduld. Den Rest kann ich nicht lesen, weil du draufstehst.",
+      "en": "Something about patience. I can’t read the rest because you’re standing on it."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "der Boden",
+      "en": "ground, floor"
+     },
+     {
+      "de": "das Zeichen",
+      "en": "character, sign"
+     },
+     {
+      "de": "trocknen",
+      "en": "to dry"
+     },
+     {
+      "de": "übrig bleiben",
+      "en": "to be left over"
+     },
+     {
+      "de": "langweilig",
+      "en": "boring"
+     },
+     {
+      "de": "die Geduld",
+      "en": "patience"
+     }
+    ]
+   },
+   "B2": {
+    "title": "Hof oder Hochhaus?",
+    "titleEn": "Courtyard or tower block?",
+    "lines": [
+     {
+      "who": "Kollegin",
+      "de": "Wir müssen heute buchen. Wo bringen wir die Gäste aus Stuttgart unter?",
+      "en": "We have to book today. Where do we put up the guests from Stuttgart?"
+     },
+     {
+      "who": "Kollege",
+      "de": "Ich würde ein altes Hofhaus im Hutong nehmen. So etwas kennen sie von zu Hause nicht.",
+      "en": "I’d go for an old courtyard house in a hutong. They don’t have anything like that at home."
+     },
+     {
+      "who": "Kollegin",
+      "de": "Schön wäre das schon, aber durch die enge Gasse käme kein Reisebus.",
+      "en": "It would be lovely, but no coach would get down that narrow lane."
+     },
+     {
+      "who": "Kollege",
+      "de": "Dann müssten sie die letzten Meter eben zu Fuß gehen. Das ist zumutbar.",
+      "en": "Then they’d just have to walk the last bit. That’s not too much to ask."
+     },
+     {
+      "who": "Kollegin",
+      "de": "Im Hochhaus hätten sie nicht nur einen Aufzug, sondern auch einen herrlichen Blick.",
+      "en": "In a tower block they’d have not only a lift but a magnificent view as well."
+     },
+     {
+      "who": "Kollege",
+      "de": "Und was sähen sie von da oben? Die Dächer, unter denen sie hätten schlafen können.",
+      "en": "And what would they see from up there? The roofs they could have been sleeping under."
+     },
+     {
+      "who": "Kollegin",
+      "de": "Dafür müsste dort niemand nachts im Mantel über den Hof ins Bad.",
+      "en": "On the other hand, nobody there would have to cross the yard to the bathroom in a coat at night."
+     },
+     {
+      "who": "Kollege",
+      "de": "Es gibt auch Hofhäuser, in denen jedes Zimmer ein eigenes Bad hat.",
+      "en": "There are courtyard hotels where every room has its own bathroom, too."
+     },
+     {
+      "who": "Kollegin",
+      "de": "Einverstanden, unter einer Bedingung: Du trägst die Koffer.",
+      "en": "Agreed, on one condition: you carry the suitcases."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "unterbringen",
+      "en": "to put up, to accommodate"
+     },
+     {
+      "de": "das Hofhaus",
+      "en": "courtyard house"
+     },
+     {
+      "de": "die Gasse",
+      "en": "lane"
+     },
+     {
+      "de": "zumutbar",
+      "en": "reasonable, acceptable"
+     },
+     {
+      "de": "die Bedingung",
+      "en": "condition"
+     }
+    ]
+   },
+   "C1": {
+    "title": "Das wichtigste Denkmal",
+    "titleEn": "The most important monument",
+    "lines": [
+     {
+      "who": "Rückkehrer",
+      "de": "In dieser Gasse habe ich als Student gewohnt, und ich erkenne keine einzige Tür wieder.",
+      "en": "I lived in this lane as a student, and I don’t recognise a single door."
+     },
+     {
+      "who": "Stadtplanerin",
+      "de": "Damals waren viele Höfe auf mehrere Familien aufgeteilt und mit improvisierten Anbauten zugebaut.",
+      "en": "Back then many courtyards were divided among several families and crammed with improvised extensions."
+     },
+     {
+      "who": "Rückkehrer",
+      "de": "Genau so kenne ich es: fünf Familien, ein Wasserhahn, und im Winter war der eingefroren.",
+      "en": "That’s just how I remember it: five families, one tap, and in winter it was frozen."
+     },
+     {
+      "who": "Stadtplanerin",
+      "de": "Deshalb ging es bei der Sanierung zunächst um die Sicherung der Gebäude und den Einbau von Heizungen.",
+      "en": "That’s why the renovation was first of all about making the buildings safe and putting in heating."
+     },
+     {
+      "who": "Rückkehrer",
+      "de": "Verständlich. Aber diese makellosen grauen Ziegel wirken auf mich wie eine Kulisse.",
+      "en": "Fair enough. But to me these flawless grey bricks look like a film set."
+     },
+     {
+      "who": "Stadtplanerin",
+      "de": "Das hört man öfter. Angestrebt wird immerhin die Bewahrung des alten Maßstabs auf der Grundlage historischer Karten.",
+      "en": "You often hear that. The aim, at least, is to preserve the old scale, going by historical maps."
+     },
+     {
+      "who": "Rückkehrer",
+      "de": "Warten Sie! An dieser Ecke habe ich doch jeden Morgen angestanden, bei minus zehn Grad.",
+      "en": "Wait! This is the corner where I queued every morning, at minus ten degrees."
+     },
+     {
+      "who": "Stadtplanerin",
+      "de": "Vor der öffentlichen Toilette. Sehen Sie, auf die wirklich wichtigen Denkmäler ist Verlass.",
+      "en": "Outside the public toilet. You see, the monuments that really matter can be relied on."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "die Sanierung",
+      "en": "renovation"
+     },
+     {
+      "de": "der Anbau",
+      "en": "extension"
+     },
+     {
+      "de": "makellos",
+      "en": "flawless"
+     },
+     {
+      "de": "die Kulisse",
+      "en": "backdrop, film set"
+     },
+     {
+      "de": "der Maßstab",
+      "en": "scale"
+     },
+     {
+      "de": "das Denkmal",
+      "en": "monument"
+     }
+    ]
+   },
+   "C2": {
+    "title": "Die wievielte Ente?",
+    "titleEn": "Which number duck?",
+    "lines": [
+     {
+      "who": "Stammkundin",
+      "de": "Anderthalb Stunden anstehen für eine Ente. Früher war sogar das Warten schöner.",
+      "en": "An hour and a half’s queue for a duck. In the old days even the waiting was nicer."
+     },
+     {
+      "who": "Stammkunde",
+      "de": "Unbedingt. Früher waren wir auch gut zehn Jahre jünger, das kam der Stimmung spürbar entgegen.",
+      "en": "Absolutely. We were also a good ten years younger, which did wonders for the mood."
+     },
+     {
+      "who": "Stammkundin",
+      "de": "Ich rede von der Ente. Über Obstholz gebraten, und die Haut hat noch richtig gekracht!",
+      "en": "I’m talking about the duck. Roasted over fruit wood, and the skin still had a proper crunch!"
+     },
+     {
+      "who": "Stammkunde",
+      "de": "Das Holz ist dasselbe geblieben. Nachgelassen haben höchstens unsere Zähne.",
+      "en": "The wood is still the same. If anything has gone downhill, it’s our teeth."
+     },
+     {
+      "who": "Stammkundin",
+      "de": "Charmant wie eh und je. Und weißt du noch, die Karte mit der laufenden Nummer der Ente?",
+      "en": "Charming as ever. And do you remember the card with the duck’s serial number?"
+     },
+     {
+      "who": "Stammkunde",
+      "de": "Meine war Nummer hundertsechsundneunzig Millionen und ein paar Zerquetschte. So was hängt man sich gerahmt übers Sofa.",
+      "en": "Mine was number one hundred and ninety-six million and something. You frame that sort of thing and hang it over the sofa."
+     },
+     {
+      "who": "Stammkundin",
+      "de": "Und welche Nummer haben wir beide vorhin am Eingang gezogen?",
+      "en": "And which number did the two of us draw at the door just now?"
+     },
+     {
+      "who": "Stammkunde",
+      "de": "Zweihundertvierzehn. Gemessen an der Ente sind wir also praktisch schon dran.",
+      "en": "Two hundred and fourteen. By the duck’s standards, we’re practically next."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "anstehen",
+      "en": "to queue"
+     },
+     {
+      "de": "entgegenkommen",
+      "en": "to be favourable to, to suit"
+     },
+     {
+      "de": "nachlassen",
+      "en": "to decline, to wear off"
+     },
+     {
+      "de": "wie eh und je",
+      "en": "as ever"
+     },
+     {
+      "de": "ein paar Zerquetschte",
+      "en": "and a bit (after a round number)"
+     },
+     {
+      "de": "gemessen an",
+      "en": "compared with"
+     }
+    ]
+   }
+  },
+  "shanghai": {
+   "A1": {
+    "title": "Suppe im Teigbeutel",
+    "titleEn": "Soup inside a dumpling",
+    "lines": [
+     {
+      "who": "Sohn",
+      "de": "Halt, Mama! Die Xiaolongbao sind noch sehr heiß!",
+      "en": "Stop, Mum! The xiaolongbao are still very hot!"
+     },
+     {
+      "who": "Mutter",
+      "de": "Aber ich habe Hunger. Wie isst man das?",
+      "en": "But I’m hungry. How do you eat these?"
+     },
+     {
+      "who": "Sohn",
+      "de": "Nimm den Löffel. Beiß ein kleines Loch hinein.",
+      "en": "Take the spoon. Bite a little hole in it."
+     },
+     {
+      "who": "Mutter",
+      "de": "Ein Loch? Warum?",
+      "en": "A hole? Why?"
+     },
+     {
+      "who": "Sohn",
+      "de": "Da ist Suppe drin. Trink sie zuerst!",
+      "en": "There’s soup inside. Drink that first!"
+     },
+     {
+      "who": "Mutter",
+      "de": "Welche Suppe? Die ist auf meiner Bluse.",
+      "en": "What soup? It’s on my blouse."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "heiß",
+      "en": "hot"
+     },
+     {
+      "de": "der Löffel",
+      "en": "spoon"
+     },
+     {
+      "de": "beißen",
+      "en": "to bite"
+     },
+     {
+      "de": "das Loch",
+      "en": "hole"
+     },
+     {
+      "de": "die Suppe",
+      "en": "soup"
+     },
+     {
+      "de": "die Bluse",
+      "en": "blouse"
+     }
+    ]
+   },
+   "A2": {
+    "title": "Auf der anderen Seite",
+    "titleEn": "On the other side",
+    "lines": [
+     {
+      "who": "Freundin",
+      "de": "Wo bleibst du? Ich warte am Bund auf dich.",
+      "en": "Where are you? I’m waiting for you at the Bund."
+     },
+     {
+      "who": "Freund",
+      "de": "Ich bin gerade aus der Metro ausgestiegen. Tolle Hochhäuser!",
+      "en": "I’ve just got off the metro. Great skyscrapers!"
+     },
+     {
+      "who": "Freundin",
+      "de": "Hochhäuser? Siehst du auch einen Turm mit großen Kugeln?",
+      "en": "Skyscrapers? Can you also see a tower with big spheres?"
+     },
+     {
+      "who": "Freund",
+      "de": "Ja, der steht direkt vor mir.",
+      "en": "Yes, it’s right in front of me."
+     },
+     {
+      "who": "Freundin",
+      "de": "Dann bist du eine Station zu weit gefahren.",
+      "en": "Then you’ve gone one stop too far."
+     },
+     {
+      "who": "Freund",
+      "de": "Oh. Und wie finde ich jetzt den Bund?",
+      "en": "Oh. So how do I find the Bund now?"
+     },
+     {
+      "who": "Freundin",
+      "de": "Geh zum Fluss. Ich winke dir von drüben zu.",
+      "en": "Go to the river. I’ll wave to you from the other side."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "aussteigen",
+      "en": "to get off"
+     },
+     {
+      "de": "das Hochhaus",
+      "en": "skyscraper"
+     },
+     {
+      "de": "der Turm",
+      "en": "tower"
+     },
+     {
+      "de": "die Kugel",
+      "en": "sphere, ball"
+     },
+     {
+      "de": "der Fluss",
+      "en": "river"
+     },
+     {
+      "de": "zuwinken",
+      "en": "to wave to"
+     }
+    ]
+   },
+   "B1": {
+    "title": "Dreihundert Sachen",
+    "titleEn": "Three hundred kilometres an hour",
+    "lines": [
+     {
+      "who": "Kollegin",
+      "de": "Wir nehmen die Metro. Die Linie 2 fährt direkt in die Innenstadt.",
+      "en": "We’re taking the metro. Line 2 goes straight to the city centre."
+     },
+     {
+      "who": "Kollege",
+      "de": "Aber da vorn fährt die Magnetbahn! Die braucht nur acht Minuten.",
+      "en": "But there’s the Maglev over there! It only takes eight minutes."
+     },
+     {
+      "who": "Kollegin",
+      "de": "Acht Minuten bis zur Longyang Road. Das ist noch lange nicht das Zentrum.",
+      "en": "Eight minutes to Longyang Road. That’s still a long way from the centre."
+     },
+     {
+      "who": "Kollege",
+      "de": "Trotzdem sparen wir Zeit, weil die Metro ungefähr eine Stunde unterwegs ist.",
+      "en": "We’d still save time, because the metro takes about an hour."
+     },
+     {
+      "who": "Kollegin",
+      "de": "Dafür müssen wir umsteigen, und ich habe keine Lust, im Gedränge zu stehen.",
+      "en": "But we’d have to change, and I don’t feel like standing in a crowd."
+     },
+     {
+      "who": "Kollege",
+      "de": "Aber die Magnetbahn fährt dreihundert Sachen, weil sie über der Schiene schwebt!",
+      "en": "But the Maglev does three hundred, because it floats above the track!"
+     },
+     {
+      "who": "Kollegin",
+      "de": "Du willst gar keine Zeit sparen. Du willst nur Magnetbahn fahren.",
+      "en": "You don’t want to save time at all. You just want to ride the Maglev."
+     },
+     {
+      "who": "Kollege",
+      "de": "Ertappt. Meinst du, wir haben Zeit, zweimal zu fahren?",
+      "en": "You’ve got me. Do you think we have time to ride it twice?"
+     }
+    ],
+    "vocab": [
+     {
+      "de": "die Magnetbahn",
+      "en": "maglev train"
+     },
+     {
+      "de": "sparen",
+      "en": "to save"
+     },
+     {
+      "de": "das Gedränge",
+      "en": "crowd, crush"
+     },
+     {
+      "de": "schweben",
+      "en": "to float, to hover"
+     },
+     {
+      "de": "ertappt",
+      "en": "caught, you got me"
+     }
+    ]
+   },
+   "B2": {
+    "title": "Regenschirme bei Sonnenschein",
+    "titleEn": "Umbrellas in the sunshine",
+    "lines": [
+     {
+      "who": "Freundin",
+      "de": "Überall aufgespannte Regenschirme, und am Himmel ist keine Wolke. Was wird hier verkauft?",
+      "en": "Open umbrellas everywhere, and not a cloud in the sky. What are they selling here?"
+     },
+     {
+      "who": "Freund",
+      "de": "Gar nichts. Das ist der Heiratsmarkt: Eltern suchen einen Partner für ihre erwachsenen Kinder.",
+      "en": "Nothing at all. This is the marriage market: parents looking for a partner for their grown-up children."
+     },
+     {
+      "who": "Freundin",
+      "de": "Mit Alter, Größe und Einkommen auf einem Zettel? Das ginge mir zu weit.",
+      "en": "With age, height and income on a piece of paper? That would be going too far for me."
+     },
+     {
+      "who": "Freund",
+      "de": "Das kann ich verstehen, aber in einer Dating-App steht auch nicht viel anderes.",
+      "en": "I can understand that, but a dating app doesn’t say much else either."
+     },
+     {
+      "who": "Freundin",
+      "de": "Dort würde ich mein Profil wenigstens selbst schreiben. Hier wissen manche Kinder nicht einmal Bescheid.",
+      "en": "There at least I would write my own profile. Here some of the children don’t even know."
+     },
+     {
+      "who": "Freund",
+      "de": "Da hast du recht. Trotzdem: Diese Eltern opfern ihr Wochenende, weil sie sich Sorgen machen.",
+      "en": "You’re right there. Still, these parents are giving up their weekend because they’re worried."
+     },
+     {
+      "who": "Freundin",
+      "de": "Das ist sowohl rührend als auch peinlich. Meine Mutter würde so etwas nie tun.",
+      "en": "It’s both touching and embarrassing. My mother would never do anything like that."
+     },
+     {
+      "who": "Freund",
+      "de": "Sicher? Sie hat mich gestern gefragt, was du inzwischen verdienst.",
+      "en": "Are you sure? Yesterday she asked me what you’re earning these days."
+     },
+     {
+      "who": "Freundin",
+      "de": "Genug. Und sag ihr, der Regenschirm bleibt zu Hause!",
+      "en": "Enough. And tell her the umbrella stays at home!"
+     }
+    ],
+    "vocab": [
+     {
+      "de": "aufspannen",
+      "en": "to open (an umbrella)"
+     },
+     {
+      "de": "das Einkommen",
+      "en": "income"
+     },
+     {
+      "de": "Bescheid wissen",
+      "en": "to know, to be informed"
+     },
+     {
+      "de": "opfern",
+      "en": "to sacrifice"
+     },
+     {
+      "de": "rührend",
+      "en": "touching"
+     },
+     {
+      "de": "peinlich",
+      "en": "embarrassing"
+     }
+    ]
+   },
+   "C1": {
+    "title": "Jünger als gedacht",
+    "titleEn": "Younger than expected",
+    "lines": [
+     {
+      "who": "Journalist",
+      "de": "Diese Backsteinhäuser in Xintiandi sind ja erstaunlich gut erhalten.",
+      "en": "These brick houses in Xintiandi are remarkably well preserved."
+     },
+     {
+      "who": "Architektin",
+      "de": "„Erhalten“ ist ein großes Wort. Einiges wurde restauriert, vieles aber umgebaut oder ganz neu gebaut.",
+      "en": "“Preserved” is a big word. Some of it was restored, but a lot was converted or built completely new."
+     },
+     {
+      "who": "Journalist",
+      "de": "Dann ist die altehrwürdige Mauer, vor der ich mich eben habe fotografieren lassen, womöglich jünger als ich?",
+      "en": "So the venerable wall I’ve just had my picture taken in front of may be younger than me?"
+     },
+     {
+      "who": "Architektin",
+      "de": "Durchaus möglich. Und hinter den Steintoren liegen heute zusammengelegte, zu Restaurants umgebaute Räume.",
+      "en": "Quite possibly. And behind the stone gates there are now rooms that have been knocked together and turned into restaurants."
+     },
+     {
+      "who": "Journalist",
+      "de": "Wie hat man sich ein solches Haus denn ursprünglich vorzustellen?",
+      "en": "So how should one picture a house like this originally?"
+     },
+     {
+      "who": "Architektin",
+      "de": "Eng. Über der Küche lag ein niedriges, nach Norden ausgerichtetes Zimmerchen, das unbeliebteste im ganzen Haus.",
+      "en": "Cramped. Above the kitchen was a low, north-facing little room, the least popular in the whole house."
+     },
+     {
+      "who": "Journalist",
+      "de": "Dunkel, kalt, Küchendunst inklusive. Und was befindet sich heute an dieser Stelle?",
+      "en": "Dark, cold, kitchen fumes included. And what is in that spot today?"
+     },
+     {
+      "who": "Architektin",
+      "de": "Der Tisch, den ich für uns reserviert habe. Angeblich der begehrteste im ganzen Lokal.",
+      "en": "The table I’ve reserved for us. Supposedly the most sought-after in the whole place."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "womöglich",
+      "en": "possibly"
+     },
+     {
+      "de": "altehrwürdig",
+      "en": "venerable"
+     },
+     {
+      "de": "zusammenlegen",
+      "en": "to merge, to knock together"
+     },
+     {
+      "de": "ausgerichtet",
+      "en": "facing, oriented"
+     },
+     {
+      "de": "der Küchendunst",
+      "en": "kitchen fumes"
+     },
+     {
+      "de": "begehrt",
+      "en": "sought-after"
+     }
+    ]
+   },
+   "C2": {
+    "title": "Nur ein Kaffee",
+    "titleEn": "Just a coffee",
+    "lines": [
+     {
+      "who": "Partnerin",
+      "de": "Und, was sagst du zu der Wohnung? Sei ehrlich, aber bitte nicht wieder gründlich.",
+      "en": "So, what do you think of the flat? Be honest, but please don’t be thorough again."
+     },
+     {
+      "who": "Partner",
+      "de": "Ich sage: Jetzt trinken wir erst mal einen Kaffee. Nur einen, ganz schnell.",
+      "en": "I say: let’s have a coffee first. Just the one, very quickly."
+     },
+     {
+      "who": "Partnerin",
+      "de": "Das hast du nach den letzten vier Besichtigungen auch gesagt, und jedes Mal war die Wohnung weg.",
+      "en": "You said that after the last four viewings too, and every time the flat was gone."
+     },
+     {
+      "who": "Partner",
+      "de": "Zufall. Dafür kennen wir jetzt vier Adressen mit ganz passablem Espresso.",
+      "en": "Coincidence. But now we know four places with perfectly decent espresso."
+     },
+     {
+      "who": "Partnerin",
+      "de": "In einer Stadt mit zehntausend Cafés kann einem ein Leben lang „nur ein Kaffee“ dazwischenkommen.",
+      "en": "In a city with ten thousand cafés, “just a coffee” can get in the way for a lifetime."
+     },
+     {
+      "who": "Partner",
+      "de": "So eine Entscheidung muss eben reifen. Bohnen röstet man auch nicht zwischen Tür und Angel.",
+      "en": "A decision like that simply has to mature. You don’t roast beans in passing either."
+     },
+     {
+      "who": "Partnerin",
+      "de": "Sag doch einfach, dass du gar nicht umziehen willst.",
+      "en": "Why don’t you just say you don’t want to move at all?"
+     },
+     {
+      "who": "Partner",
+      "de": "So würde ich das nie formulieren. Mit Hafermilch oder ohne?",
+      "en": "I would never put it like that. With oat milk or without?"
+     }
+    ],
+    "vocab": [
+     {
+      "de": "gründlich",
+      "en": "thorough"
+     },
+     {
+      "de": "die Besichtigung",
+      "en": "viewing"
+     },
+     {
+      "de": "passabel",
+      "en": "decent, passable"
+     },
+     {
+      "de": "dazwischenkommen",
+      "en": "to get in the way"
+     },
+     {
+      "de": "reifen",
+      "en": "to mature, to ripen"
+     },
+     {
+      "de": "zwischen Tür und Angel",
+      "en": "in passing, in a hurry"
+     }
+    ]
+   }
+  },
+  "xian": {
+   "A1": {
+    "title": "Nur eine Nudel",
+    "titleEn": "Just one noodle",
+    "lines": [
+     {
+      "who": "Verkäufer",
+      "de": "Guten Tag! Möchten Sie Biang-Biang-Nudeln?",
+      "en": "Hello! Would you like some Biangbiang noodles?"
+     },
+     {
+      "who": "Kundin",
+      "de": "Vielleicht. Wie breit sind die Nudeln?",
+      "en": "Maybe. How wide are the noodles?"
+     },
+     {
+      "who": "Verkäufer",
+      "de": "So breit wie Ihr Gürtel.",
+      "en": "As wide as your belt."
+     },
+     {
+      "who": "Kundin",
+      "de": "Oh! Und wie lang?",
+      "en": "Oh! And how long?"
+     },
+     {
+      "who": "Verkäufer",
+      "de": "Genau wie Ihr Gürtel. Eine große Portion?",
+      "en": "Just like your belt. A large portion?"
+     },
+     {
+      "who": "Kundin",
+      "de": "Nein, danke. Nur eine Nudel, bitte!",
+      "en": "No, thank you. Just one noodle, please!"
+     }
+    ],
+    "vocab": [
+     {
+      "de": "die Nudel",
+      "en": "noodle"
+     },
+     {
+      "de": "breit",
+      "en": "wide"
+     },
+     {
+      "de": "der Gürtel",
+      "en": "belt"
+     },
+     {
+      "de": "lang",
+      "en": "long"
+     },
+     {
+      "de": "die Portion",
+      "en": "portion"
+     }
+    ]
+   },
+   "A2": {
+    "title": "Oma lenkt",
+    "titleEn": "Grandma steers",
+    "lines": [
+     {
+      "who": "Oma",
+      "de": "Wir nehmen ein Tandem. Ich möchte vorne sitzen!",
+      "en": "We’ll take a tandem. I want to sit at the front!"
+     },
+     {
+      "who": "Enkel",
+      "de": "Die Stadtmauer ist aber fast vierzehn Kilometer lang.",
+      "en": "But the city wall is almost fourteen kilometres long."
+     },
+     {
+      "who": "Oma",
+      "de": "Das schaffen wir. Du musst nur kräftig treten.",
+      "en": "We can do it. You just have to pedal hard."
+     },
+     {
+      "who": "Enkel",
+      "de": "Oma, können wir kurz anhalten? Ich bin total müde.",
+      "en": "Grandma, can we stop for a minute? I’m really tired."
+     },
+     {
+      "who": "Oma",
+      "de": "Schon? Wir sind doch gerade erst losgefahren!",
+      "en": "Already? We’ve only just set off!"
+     },
+     {
+      "who": "Enkel",
+      "de": "Ich habe die ganze Zeit allein getreten. Und du?",
+      "en": "I’ve been pedalling on my own the whole time. And you?"
+     },
+     {
+      "who": "Oma",
+      "de": "Ich habe gelenkt und den Leuten zugewinkt.",
+      "en": "I’ve been steering and waving to people."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "die Stadtmauer",
+      "en": "city wall"
+     },
+     {
+      "de": "treten",
+      "en": "to pedal, to kick"
+     },
+     {
+      "de": "anhalten",
+      "en": "to stop"
+     },
+     {
+      "de": "losfahren",
+      "en": "to set off"
+     },
+     {
+      "de": "lenken",
+      "en": "to steer"
+     },
+     {
+      "de": "zuwinken",
+      "en": "to wave to"
+     }
+    ]
+   },
+   "B1": {
+    "title": "Dreißig Ohren",
+    "titleEn": "Thirty ears",
+    "lines": [
+     {
+      "who": "Besucherin",
+      "de": "Stimmt es, dass jeder Soldat, den wir hier sehen, ein eigenes Gesicht hat?",
+      "en": "Is it true that every soldier we can see here has a face of his own?"
+     },
+     {
+      "who": "Museumsführer",
+      "de": "Offenbar ja. Es gibt aber nur zehn Grundformen, die man immer wieder verändert hat.",
+      "en": "Apparently, yes. But there are only ten basic shapes that were varied again and again."
+     },
+     {
+      "who": "Besucherin",
+      "de": "Und wer hat das nachgezählt? Das sind doch Tausende!",
+      "en": "And who counted them all? There are thousands of them!"
+     },
+     {
+      "who": "Museumsführer",
+      "de": "Niemand. Aber es gibt Forscher, die die Ohren von dreißig Figuren verglichen haben.",
+      "en": "Nobody. But there are researchers who compared the ears of thirty figures."
+     },
+     {
+      "who": "Besucherin",
+      "de": "Ohren? Warum denn ausgerechnet Ohren?",
+      "en": "Ears? Why ears, of all things?"
+     },
+     {
+      "who": "Museumsführer",
+      "de": "Weil man Menschen daran erkennen kann. Von den dreißig waren keine zwei gleich.",
+      "en": "Because you can recognise people by them. Out of the thirty, no two were the same."
+     },
+     {
+      "who": "Besucherin",
+      "de": "Der da hinten, der so streng schaut, hat genau die Ohren von meinem Chef.",
+      "en": "The one back there who looks so stern has exactly my boss’s ears."
+     },
+     {
+      "who": "Museumsführer",
+      "de": "Dann würde ich hier lieber nicht über die Arbeit reden.",
+      "en": "Then I wouldn’t talk about work in here if I were you."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "die Grundform",
+      "en": "basic shape"
+     },
+     {
+      "de": "nachzählen",
+      "en": "to count, to check the number"
+     },
+     {
+      "de": "vergleichen",
+      "en": "to compare"
+     },
+     {
+      "de": "ausgerechnet",
+      "en": "of all things"
+     },
+     {
+      "de": "erkennen",
+      "en": "to recognise"
+     },
+     {
+      "de": "streng",
+      "en": "stern, strict"
+     }
+    ]
+   },
+   "B2": {
+    "title": "Beide Hände voll",
+    "titleEn": "Both hands full",
+    "lines": [
+     {
+      "who": "Tochter",
+      "de": "Papa, an deinem letzten Abend würde ich dich gern zum Teigtaschen-Bankett einladen.",
+      "en": "Dad, on your last evening I’d like to take you to a dumpling banquet."
+     },
+     {
+      "who": "Vater",
+      "de": "Das ist lieb, aber eine Schüssel Paomo im Muslimviertel wäre mir ehrlich gesagt lieber.",
+      "en": "That’s sweet of you, but to be honest I’d prefer a bowl of paomo in the Muslim Quarter."
+     },
+     {
+      "who": "Tochter",
+      "de": "Beim Bankett bekämst du Teigtaschen, die nicht nur nach Ente schmecken, sondern auch wie Enten aussehen.",
+      "en": "At the banquet you’d get dumplings that don’t just taste of duck but look like ducks too."
+     },
+     {
+      "who": "Vater",
+      "de": "Wenn mich mein Essen ansähe, hätte ich ein schlechtes Gewissen.",
+      "en": "If my food were looking at me, I’d have a guilty conscience."
+     },
+     {
+      "who": "Tochter",
+      "de": "Für Paomo müsstest du aber erst das ganze Fladenbrot selbst in kleine Stücke zupfen.",
+      "en": "But for paomo you’d first have to tear up all the flatbread into little pieces yourself."
+     },
+     {
+      "who": "Vater",
+      "de": "Umso besser! Dann hätten wir endlich Zeit, uns in Ruhe zu unterhalten.",
+      "en": "All the better! Then we’d finally have time for a proper chat."
+     },
+     {
+      "who": "Tochter",
+      "de": "Unterhalten könnten wir uns beim Bankett doch auch.",
+      "en": "We could have a chat at the banquet as well."
+     },
+     {
+      "who": "Vater",
+      "de": "Dort würdest du jeden Gang fotografieren, statt mit mir zu reden.",
+      "en": "You’d be photographing every course there instead of talking to me."
+     },
+     {
+      "who": "Tochter",
+      "de": "Stimmt leider. Also Paomo: Zum Zupfen brauche ich sowieso beide Hände.",
+      "en": "True, I’m afraid. Paomo it is, then: I’ll need both hands for the tearing anyway."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "die Teigtasche",
+      "en": "dumpling"
+     },
+     {
+      "de": "das Gewissen",
+      "en": "conscience"
+     },
+     {
+      "de": "das Fladenbrot",
+      "en": "flatbread"
+     },
+     {
+      "de": "zupfen",
+      "en": "to pluck, to tear off"
+     },
+     {
+      "de": "der Gang",
+      "en": "course (of a meal)"
+     }
+    ]
+   },
+   "C1": {
+    "title": "Freiwillige gesucht",
+    "titleEn": "Volunteers wanted",
+    "lines": [
+     {
+      "who": "Studentin",
+      "de": "Warum bleibt ausgerechnet das Grab des Ersten Kaisers verschlossen, obwohl seine Lage längst bekannt ist?",
+      "en": "Why does the tomb of the First Emperor, of all places, stay closed, although its location has long been known?"
+     },
+     {
+      "who": "Archäologe",
+      "de": "Vor allem wohl aus Sorge um die Erhaltung der Funde. Bei den Kriegern hat man Lehrgeld gezahlt.",
+      "en": "Mainly, I suppose, out of concern for preserving the finds. With the warriors, lessons were learnt the hard way."
+     },
+     {
+      "who": "Studentin",
+      "de": "Sie meinen die Bemalung, die nach der Freilegung abgeblättert ist?",
+      "en": "You mean the paint that flaked off after they were uncovered?"
+     },
+     {
+      "who": "Archäologe",
+      "de": "Genau. An der trockenen Luft kann sich der Lack binnen fünfzehn Sekunden wellen.",
+      "en": "Exactly. In the dry air the lacquer can curl within fifteen seconds."
+     },
+     {
+      "who": "Studentin",
+      "de": "Und die Flüsse aus Quecksilber, von denen in den alten Berichten die Rede ist?",
+      "en": "And the rivers of mercury mentioned in the old accounts?"
+     },
+     {
+      "who": "Archäologe",
+      "de": "Rund um den Grabhügel wurden tatsächlich auffällig hohe Quecksilberwerte gemessen. Ein weiterer Grund zur Zurückhaltung.",
+      "en": "Strikingly high levels of mercury have indeed been measured around the tomb mound. One more reason to hold back."
+     },
+     {
+      "who": "Studentin",
+      "de": "Es heißt, dort seien außerdem Armbrüste angebracht worden, die auf jeden Eindringling schössen.",
+      "en": "They say crossbows were installed there too that would shoot at any intruder."
+     },
+     {
+      "who": "Archäologe",
+      "de": "Nach über zweitausend Jahren dürften sie kaum noch funktionieren. Für den Test fehlt uns allerdings noch ein Freiwilliger.",
+      "en": "After more than two thousand years they’re unlikely to work. We’re still short of a volunteer to test that, though."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "verschlossen",
+      "en": "closed, sealed"
+     },
+     {
+      "de": "Lehrgeld zahlen",
+      "en": "to learn the hard way"
+     },
+     {
+      "de": "abblättern",
+      "en": "to flake off"
+     },
+     {
+      "de": "das Quecksilber",
+      "en": "mercury"
+     },
+     {
+      "de": "die Zurückhaltung",
+      "en": "restraint, caution"
+     },
+     {
+      "de": "die Armbrust",
+      "en": "crossbow"
+     }
+    ]
+   },
+   "C2": {
+    "title": "Achtundfünfzig Striche",
+    "titleEn": "Fifty-eight strokes",
+    "lines": [
+     {
+      "who": "Kursteilnehmer",
+      "de": "Achtundfünfzig Striche für einen Teller Nudeln? Da ist das Essen kalt, bevor man bestellt hat.",
+      "en": "Fifty-eight strokes for a plate of noodles? The food’s cold before you’ve even ordered."
+     },
+     {
+      "who": "Lehrerin",
+      "de": "Nur keine Panik, es gibt auch eine vereinfachte Fassung. Die kommt mit zweiundvierzig aus.",
+      "en": "Don’t panic, there’s a simplified version too. That one gets by with forty-two."
+     },
+     {
+      "who": "Kursteilnehmer",
+      "de": "Vereinfacht, verstehe. So wie bei uns die Steuererklärung.",
+      "en": "Simplified, I see. Like tax returns back home."
+     },
+     {
+      "who": "Lehrerin",
+      "de": "Dabei ist es ganz logisch: ein Pferd, ein Herz, ein Messer, ein Mond, darüber eine Höhle.",
+      "en": "But it’s perfectly logical: a horse, a heart, a knife, a moon, and a cave above them."
+     },
+     {
+      "who": "Kursteilnehmer",
+      "de": "Das klingt weniger nach Nudeln als nach einem Ritterroman mit schlechtem Ausgang.",
+      "en": "That sounds less like noodles than like a tale of chivalry that ends badly."
+     },
+     {
+      "who": "Lehrerin",
+      "de": "Der Legende nach hat ein Student das Zeichen erfunden, weil er seine Nudeln nicht bezahlen konnte.",
+      "en": "Legend has it that a student invented the character because he couldn’t pay for his noodles."
+     },
+     {
+      "who": "Kursteilnehmer",
+      "de": "Dann hat er dem Wirt also gleich achtundfünfzig Striche durch die Rechnung gemacht.",
+      "en": "So he didn’t put just one line through the landlord’s bill, but fifty-eight."
+     },
+     {
+      "who": "Lehrerin",
+      "de": "Und bei Ihnen fehlt der siebenundfünfzigste. Bitte noch einmal von vorn, es ist ja ganz einfach.",
+      "en": "And yours is missing the fifty-seventh. Once more from the beginning, please; it’s really quite simple."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "der Strich",
+      "en": "stroke, line"
+     },
+     {
+      "de": "auskommen mit",
+      "en": "to get by with"
+     },
+     {
+      "de": "die Steuererklärung",
+      "en": "tax return"
+     },
+     {
+      "de": "der Ausgang",
+      "en": "ending, outcome"
+     },
+     {
+      "de": "der Wirt",
+      "en": "landlord, innkeeper"
+     },
+     {
+      "de": "jemandem einen Strich durch die Rechnung machen",
+      "en": "to thwart someone’s plans (literally: to put a line through the bill)"
+     }
+    ]
+   }
+  },
+  "chengdu": {
+   "A1": {
+    "title": "Tee bis heute Abend",
+    "titleEn": "Tea until this evening",
+    "lines": [
+     {
+      "who": "Gast",
+      "de": "Schöner Park! Ich möchte bitte einen Jasmintee.",
+      "en": "Lovely park! I’d like a jasmine tea, please."
+     },
+     {
+      "who": "Kellnerin",
+      "de": "Gern. Hier ist Ihre Tasse mit Deckel.",
+      "en": "Certainly. Here is your cup with a lid."
+     },
+     {
+      "who": "Gast",
+      "de": "Danke. Die Tasse ist aber klein!",
+      "en": "Thank you. But the cup is small!"
+     },
+     {
+      "who": "Kellnerin",
+      "de": "Kein Problem. Ich bringe immer wieder heißes Wasser.",
+      "en": "No problem. I’ll keep bringing hot water."
+     },
+     {
+      "who": "Gast",
+      "de": "Super! Wie lange darf ich hier sitzen?",
+      "en": "Great! How long can I sit here?"
+     },
+     {
+      "who": "Kellnerin",
+      "de": "Bis heute Abend. Die Toilette ist dort hinten.",
+      "en": "Until this evening. The toilet is back there."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "der Jasmintee",
+      "en": "jasmine tea"
+     },
+     {
+      "de": "die Tasse",
+      "en": "cup"
+     },
+     {
+      "de": "der Deckel",
+      "en": "lid"
+     },
+     {
+      "de": "heiß",
+      "en": "hot"
+     },
+     {
+      "de": "sitzen",
+      "en": "to sit"
+     },
+     {
+      "de": "die Toilette",
+      "en": "toilet"
+     }
+    ]
+   },
+   "A2": {
+    "title": "Onkel Panda",
+    "titleEn": "Uncle Panda",
+    "lines": [
+     {
+      "who": "Nichte",
+      "de": "Onkel Jan, warum bewegen sich die Pandas nicht?",
+      "en": "Uncle Jan, why aren’t the pandas moving?"
+     },
+     {
+      "who": "Onkel",
+      "de": "Sie schlafen. Wir sind leider zu spät gekommen.",
+      "en": "They’re asleep. I’m afraid we’ve come too late."
+     },
+     {
+      "who": "Nichte",
+      "de": "Und was haben sie heute Morgen gemacht?",
+      "en": "And what did they do this morning?"
+     },
+     {
+      "who": "Onkel",
+      "de": "Sie haben Bambus gefressen und ein bisschen gespielt.",
+      "en": "They ate bamboo and played a little."
+     },
+     {
+      "who": "Nichte",
+      "de": "Das wollte ich sehen! Warum sind wir nicht früher losgefahren?",
+      "en": "I wanted to see that! Why didn’t we leave earlier?"
+     },
+     {
+      "who": "Onkel",
+      "de": "Ich habe lange geschlafen und dann ganz viel gegessen.",
+      "en": "I slept late and then ate a lot."
+     },
+     {
+      "who": "Nichte",
+      "de": "Du bist ja auch ein Panda!",
+      "en": "You’re a panda too!"
+     }
+    ],
+    "vocab": [
+     {
+      "de": "sich bewegen",
+      "en": "to move"
+     },
+     {
+      "de": "der Bambus",
+      "en": "bamboo"
+     },
+     {
+      "de": "fressen",
+      "en": "to eat (of animals)"
+     },
+     {
+      "de": "losfahren",
+      "en": "to set off"
+     },
+     {
+      "de": "früher",
+      "en": "earlier"
+     },
+     {
+      "de": "der Panda",
+      "en": "panda"
+     }
+    ]
+   },
+   "B1": {
+    "title": "Taube Lippen",
+    "titleEn": "Numb lips",
+    "lines": [
+     {
+      "who": "Austauschschüler",
+      "de": "Hilfe, meine Lippen kribbeln! Ich glaube, ich bin allergisch.",
+      "en": "Help, my lips are tingling! I think I’m allergic."
+     },
+     {
+      "who": "Gastmutter",
+      "de": "Keine Angst. Das kommt vom Sichuanpfeffer, den ich an den Tofu getan habe.",
+      "en": "Don’t worry. It comes from the Sichuan pepper I put in the tofu."
+     },
+     {
+      "who": "Austauschschüler",
+      "de": "Ich spüre meine Zunge kaum noch, obwohl es gar nicht so scharf schmeckt.",
+      "en": "I can hardly feel my tongue, although it doesn’t taste that hot."
+     },
+     {
+      "who": "Gastmutter",
+      "de": "Der Pfeffer ist auch nicht scharf, er betäubt. Deshalb tun wir noch Chili dazu.",
+      "en": "The pepper isn’t hot, it numbs. That’s why we add chilli as well."
+     },
+     {
+      "who": "Austauschschüler",
+      "de": "Hört das wieder auf? Ich muss nämlich gleich telefonieren.",
+      "en": "Will it stop? You see, I have to make a phone call in a minute."
+     },
+     {
+      "who": "Gastmutter",
+      "de": "Natürlich, nur Geduld. Wen willst du denn so dringend anrufen?",
+      "en": "Of course, just be patient. Who do you need to call so urgently?"
+     },
+     {
+      "who": "Austauschschüler",
+      "de": "Meine Mutter, weil sie immer Angst hat, dass ich nicht genug esse.",
+      "en": "My mother, because she’s always afraid I’m not eating enough."
+     },
+     {
+      "who": "Gastmutter",
+      "de": "Dann ruf sofort an! Sie wird denken, dass du den Mund voll hast.",
+      "en": "Then call her right now! She’ll think you’ve got your mouth full."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "kribbeln",
+      "en": "to tingle"
+     },
+     {
+      "de": "die Zunge",
+      "en": "tongue"
+     },
+     {
+      "de": "scharf",
+      "en": "hot, spicy"
+     },
+     {
+      "de": "betäuben",
+      "en": "to numb"
+     },
+     {
+      "de": "aufhören",
+      "en": "to stop"
+     },
+     {
+      "de": "dringend",
+      "en": "urgent(ly)"
+     }
+    ]
+   },
+   "B2": {
+    "title": "Zwei Enten, ein Topf",
+    "titleEn": "Two ducks, one pot",
+    "lines": [
+     {
+      "who": "Ehemann",
+      "de": "Wie wäre es, wenn wir heute mal den ganz scharfen Topf nähmen?",
+      "en": "How about having the all-spicy pot today for once?"
+     },
+     {
+      "who": "Ehefrau",
+      "de": "Nach dem letzten Mal? Du hast zwei Tage lang nur trockenen Reis gegessen.",
+      "en": "After last time? You ate nothing but plain rice for two days."
+     },
+     {
+      "who": "Ehemann",
+      "de": "Mir wäre es nur peinlich, in Chengdu vor allen Leuten eine milde Brühe zu bestellen.",
+      "en": "I’d just be embarrassed to order a mild broth in Chengdu in front of everybody."
+     },
+     {
+      "who": "Ehefrau",
+      "de": "Was hieltest du von einem geteilten Topf: eine Hälfte scharf, eine Hälfte mild?",
+      "en": "What would you say to a split pot: one half spicy, one half mild?"
+     },
+     {
+      "who": "Ehemann",
+      "de": "Gern, sofern die scharfe Hälfte vor mir steht.",
+      "en": "Gladly, provided the spicy half is in front of me."
+     },
+     {
+      "who": "Ehefrau",
+      "de": "Damit du zwar tapfer aussiehst, aber heimlich bei mir mitisst?",
+      "en": "So that you look brave but secretly eat from my side?"
+     },
+     {
+      "who": "Ehemann",
+      "de": "So ein Topf ist nach Mandarinenten benannt, und die stehen für treue Paare. Paare teilen alles.",
+      "en": "A pot like this is named after mandarin ducks, and they stand for faithful couples. Couples share everything."
+     },
+     {
+      "who": "Ehefrau",
+      "de": "Wie romantisch. Und jetzt nimm deine Stäbchen aus meiner Hälfte.",
+      "en": "How romantic. And now take your chopsticks out of my half."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "die Brühe",
+      "en": "broth"
+     },
+     {
+      "de": "die Hälfte",
+      "en": "half"
+     },
+     {
+      "de": "sofern",
+      "en": "provided that"
+     },
+     {
+      "de": "heimlich",
+      "en": "secretly"
+     },
+     {
+      "de": "die Mandarinente",
+      "en": "mandarin duck"
+     },
+     {
+      "de": "das Stäbchen",
+      "en": "chopstick"
+     }
+    ]
+   },
+   "C1": {
+    "title": "Tief graben, niedrig bauen",
+    "titleEn": "Dig deep, build low",
+    "lines": [
+     {
+      "who": "Wasserbauer",
+      "de": "Und wo ist nun die berühmte Staumauer? Ich sehe nur eine Insel im Fluss.",
+      "en": "So where is the famous dam? All I can see is an island in the river."
+     },
+     {
+      "who": "Ingenieurin",
+      "de": "Es gibt keine. Die Anlage beruht auf der Teilung des Flusses, nicht auf seiner Aufstauung.",
+      "en": "There isn’t one. The system relies on dividing the river, not on damming it."
+     },
+     {
+      "who": "Wasserbauer",
+      "de": "Aber bei Hochwasser muss doch jemand für die Ableitung der überschüssigen Wassermengen sorgen.",
+      "en": "But when there’s a flood, someone must see to diverting the excess water."
+     },
+     {
+      "who": "Ingenieurin",
+      "de": "Das übernimmt die Strömung: Sie drückt das überschüssige Wasser mitsamt dem Sand über ein niedriges Wehr.",
+      "en": "The current does that: it pushes the excess water, sand and all, over a low weir."
+     },
+     {
+      "who": "Wasserbauer",
+      "de": "Über zweitausend Jahre in Betrieb! Bei uns klemmt nach zwanzig das erste Schleusentor.",
+      "en": "In operation for over two thousand years! Back home the first sluice gate jams after twenty."
+     },
+     {
+      "who": "Ingenieurin",
+      "de": "Voraussetzung ist die regelmäßige Ausbaggerung. Die überlieferte Regel lautet sinngemäß: tief graben, niedrig bauen.",
+      "en": "It depends on regular dredging. The rule that has been handed down says, roughly: dig deep, build low."
+     },
+     {
+      "who": "Wasserbauer",
+      "de": "Bei uns gilt eher: flach graben, hoch bauen und feierlich ein Band durchschneiden.",
+      "en": "Ours is more like: dig shallow, build high and ceremonially cut a ribbon."
+     },
+     {
+      "who": "Ingenieurin",
+      "de": "Gefeiert wird hier auch, jedes Frühjahr. Nur eben seit Jahrhunderten immer dieselbe Anlage.",
+      "en": "We celebrate here too, every spring. It’s just that it’s been the same system for centuries."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "die Staumauer",
+      "en": "dam wall"
+     },
+     {
+      "de": "beruhen auf",
+      "en": "to rely on, to be based on"
+     },
+     {
+      "de": "überschüssig",
+      "en": "excess"
+     },
+     {
+      "de": "die Strömung",
+      "en": "current"
+     },
+     {
+      "de": "das Wehr",
+      "en": "weir"
+     },
+     {
+      "de": "überliefert",
+      "en": "handed down"
+     }
+    ]
+   },
+   "C2": {
+    "title": "Ganz Ohr",
+    "titleEn": "All ears",
+    "lines": [
+     {
+      "who": "Freundin",
+      "de": "Na los, hinsetzen. Du hast doch getönt, du seist auf dieser Reise für alles offen.",
+      "en": "Go on, sit down. You were the one boasting you’d be open to anything on this trip."
+     },
+     {
+      "who": "Freund",
+      "de": "Für alles, ja. Aber doch nicht an jeder Stelle.",
+      "en": "To anything, yes. But not in every place."
+     },
+     {
+      "who": "Freundin",
+      "de": "Der Mann hat eine ruhige Hand und ein halbes Dutzend Werkzeuge. Was willst du mehr?",
+      "en": "The man has a steady hand and half a dozen tools. What more do you want?"
+     },
+     {
+      "who": "Freund",
+      "de": "Weniger Werkzeuge. Wozu braucht jemand eine Stimmgabel, der angeblich nur putzen will?",
+      "en": "Fewer tools. What does someone who supposedly just wants to clean need a tuning fork for?"
+     },
+     {
+      "who": "Freundin",
+      "de": "Hier wird schon niemand übers Ohr gehauen. Und du bist doch sonst immer ganz Ohr.",
+      "en": "Nobody’s going to be ripped off here. And you’re always all ears otherwise."
+     },
+     {
+      "who": "Freund",
+      "de": "Ich stelle die Ohren lieber auf Durchzug. Außerdem wird mein Tee kalt.",
+      "en": "I’d rather let that go in one ear and out the other. Besides, my tea’s getting cold."
+     },
+     {
+      "who": "Freundin",
+      "de": "Dein Tee wird hier alle naselang nachgegossen. Gib zu, du hast kalte Füße.",
+      "en": "Your tea gets topped up every few minutes here. Admit it, you’ve got cold feet."
+     },
+     {
+      "who": "Freund",
+      "de": "Wie bitte? Ich höre heute so schlecht.",
+      "en": "Pardon? My hearing is so bad today."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "tönen",
+      "en": "to boast"
+     },
+     {
+      "de": "die Stimmgabel",
+      "en": "tuning fork"
+     },
+     {
+      "de": "jemanden übers Ohr hauen",
+      "en": "to rip someone off"
+     },
+     {
+      "de": "ganz Ohr sein",
+      "en": "to be all ears"
+     },
+     {
+      "de": "die Ohren auf Durchzug stellen",
+      "en": "to let things go in one ear and out the other"
+     },
+     {
+      "de": "alle naselang",
+      "en": "every few minutes"
+     }
+    ]
+   }
+  },
+  "guangzhou": {
+   "A1": {
+    "title": "Ein Tee, zwei Körbchen",
+    "titleEn": "One tea, two baskets",
+    "lines": [
+     {
+      "who": "Gast",
+      "de": "Was ist in den kleinen Körben?",
+      "en": "What’s in the little baskets?"
+     },
+     {
+      "who": "Kellnerin",
+      "de": "Hier Garnelen, da Fleisch, dort Hühnerfüße.",
+      "en": "Prawns here, meat there, chicken feet over there."
+     },
+     {
+      "who": "Gast",
+      "de": "Ich möchte das, das und das.",
+      "en": "I’d like that, that and that."
+     },
+     {
+      "who": "Kellnerin",
+      "de": "Hier sagt man: ein Tee, zwei Körbchen.",
+      "en": "Here we say: one tea, two baskets."
+     },
+     {
+      "who": "Gast",
+      "de": "Ach so. Dann möchte ich drei Tees!",
+      "en": "Oh, I see. Then I’d like three teas!"
+     },
+     {
+      "who": "Kellnerin",
+      "de": "Also sechs Körbchen. Sie haben wirklich Hunger!",
+      "en": "So six baskets. You really are hungry!"
+     }
+    ],
+    "vocab": [
+     {
+      "de": "der Korb",
+      "en": "basket"
+     },
+     {
+      "de": "die Garnele",
+      "en": "prawn, shrimp"
+     },
+     {
+      "de": "das Fleisch",
+      "en": "meat"
+     },
+     {
+      "de": "der Hühnerfuß",
+      "en": "chicken foot"
+     },
+     {
+      "de": "sagen",
+      "en": "to say"
+     },
+     {
+      "de": "der Hunger",
+      "en": "hunger"
+     }
+    ]
+   },
+   "A2": {
+    "title": "Über den Fluss",
+    "titleEn": "Across the river",
+    "lines": [
+     {
+      "who": "Nachbar",
+      "de": "Warum sind wir nicht mit der Metro gefahren?",
+      "en": "Why didn’t we take the metro?"
+     },
+     {
+      "who": "Nachbarin",
+      "de": "Nach Fangcun fahre ich lieber mit der Fähre.",
+      "en": "I prefer to take the ferry to Fangcun."
+     },
+     {
+      "who": "Nachbar",
+      "de": "Mit der Metro ist es doch nur eine Station!",
+      "en": "But it’s only one stop by metro!"
+     },
+     {
+      "who": "Nachbarin",
+      "de": "Unter dem Fluss siehst du aber nichts. Schau mal!",
+      "en": "But you can’t see anything under the river. Look!"
+     },
+     {
+      "who": "Nachbar",
+      "de": "Moment, ich muss erst eine Nachricht schreiben.",
+      "en": "Just a moment, I have to write a message first."
+     },
+     {
+      "who": "Nachbarin",
+      "de": "Zu spät. Wir sind schon angekommen.",
+      "en": "Too late. We’ve already arrived."
+     },
+     {
+      "who": "Nachbar",
+      "de": "Was? Ich habe noch kein einziges Foto gemacht!",
+      "en": "What? I haven’t taken a single photo yet!"
+     }
+    ],
+    "vocab": [
+     {
+      "de": "die Fähre",
+      "en": "ferry"
+     },
+     {
+      "de": "lieber",
+      "en": "rather, preferably"
+     },
+     {
+      "de": "die Station",
+      "en": "stop, station"
+     },
+     {
+      "de": "der Fluss",
+      "en": "river"
+     },
+     {
+      "de": "die Nachricht",
+      "en": "message"
+     },
+     {
+      "de": "ankommen",
+      "en": "to arrive"
+     }
+    ]
+   },
+   "B1": {
+    "title": "Zwei Finger sagen danke",
+    "titleEn": "Two fingers say thank you",
+    "lines": [
+     {
+      "who": "Praktikantin",
+      "de": "Weißt du, warum die Chefin eben auf den Tisch geklopft hat?",
+      "en": "Do you know why the boss tapped on the table just now?"
+     },
+     {
+      "who": "Kollege",
+      "de": "Ja. Ich habe ihr Tee eingeschenkt, und so hat sie sich bedankt.",
+      "en": "Yes. I poured her some tea, and that was her way of saying thank you."
+     },
+     {
+      "who": "Praktikantin",
+      "de": "Mit zwei Fingern? Ich frage mich, woher das kommt.",
+      "en": "With two fingers? I wonder where that comes from."
+     },
+     {
+      "who": "Kollege",
+      "de": "Angeblich hat ein Kaiser unerkannt in einem Teehaus gesessen und seinen Begleitern eingeschenkt.",
+      "en": "Supposedly an emperor once sat in a teahouse incognito and poured tea for his companions."
+     },
+     {
+      "who": "Praktikantin",
+      "de": "Und die konnten sich nicht verbeugen, weil ihn niemand erkennen durfte?",
+      "en": "And they couldn’t bow, because nobody was supposed to recognise him?"
+     },
+     {
+      "who": "Kollege",
+      "de": "Richtig. Deshalb haben sich nur die Finger verbeugt.",
+      "en": "That’s right. So only the fingers bowed."
+     },
+     {
+      "who": "Praktikantin",
+      "de": "Oje, ich trommle hier schon die ganze Zeit, weil ich so hungrig bin.",
+      "en": "Oh dear, I’ve been drumming on the table all this time because I’m so hungry."
+     },
+     {
+      "who": "Kollege",
+      "de": "Ach, deshalb! Ich dachte schon, du wärst der höflichste Mensch in ganz Guangzhou.",
+      "en": "Oh, that’s why! I was starting to think you were the politest person in all of Guangzhou."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "klopfen",
+      "en": "to tap, to knock"
+     },
+     {
+      "de": "einschenken",
+      "en": "to pour"
+     },
+     {
+      "de": "unerkannt",
+      "en": "unrecognised, incognito"
+     },
+     {
+      "de": "sich verbeugen",
+      "en": "to bow"
+     },
+     {
+      "de": "trommeln",
+      "en": "to drum"
+     },
+     {
+      "de": "höflich",
+      "en": "polite"
+     }
+    ]
+   },
+   "B2": {
+    "title": "Erst die Suppe",
+    "titleEn": "Soup first",
+    "lines": [
+     {
+      "who": "Verlobter",
+      "de": "Gibt es heute Abend bei deinen Eltern etwas, was ich falsch machen könnte?",
+      "en": "Is there anything I could get wrong at your parents’ tonight?"
+     },
+     {
+      "who": "Verlobte",
+      "de": "Nur eins: Wenn du die Suppe ablehnst, hast du bei meiner Mutter verloren.",
+      "en": "Just one thing: if you turn down the soup, my mother will write you off."
+     },
+     {
+      "who": "Verlobter",
+      "de": "Keine Sorge, ich nehme gern welche, am liebsten ganz zum Schluss.",
+      "en": "Don’t worry, I’ll be happy to have some, ideally right at the end."
+     },
+     {
+      "who": "Verlobte",
+      "de": "Bei uns kommt sie zuerst. Sie steht schließlich schon seit Mittag auf dem Herd.",
+      "en": "In our family it comes first. After all, it’s been on the stove since midday."
+     },
+     {
+      "who": "Verlobter",
+      "de": "Seit Mittag? Wenn ich Suppe koche, dauert das genau drei Minuten.",
+      "en": "Since midday? When I make soup, it takes exactly three minutes."
+     },
+     {
+      "who": "Verlobte",
+      "de": "Behalt das bloß für dich! Lob lieber entweder den Duft oder die Kräuter.",
+      "en": "Keep that to yourself! Praise either the aroma or the herbs instead."
+     },
+     {
+      "who": "Verlobter",
+      "de": "Und wenn meine Schale leer ist, habe ich es geschafft?",
+      "en": "And once my bowl is empty, I’ve made it?"
+     },
+     {
+      "who": "Verlobte",
+      "de": "Dann bekommst du die nächste. Bliebe etwas übrig, würde meine Mutter sich Sorgen machen.",
+      "en": "Then you get the next one. If there were any left, my mother would start to worry."
+     },
+     {
+      "who": "Verlobter",
+      "de": "Dann hätte ich heute wohl besser nicht zu Mittag gegessen.",
+      "en": "Then I suppose I’d have been better off skipping lunch today."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "ablehnen",
+      "en": "to refuse, to turn down"
+     },
+     {
+      "de": "der Herd",
+      "en": "stove"
+     },
+     {
+      "de": "loben",
+      "en": "to praise"
+     },
+     {
+      "de": "der Duft",
+      "en": "aroma, scent"
+     },
+     {
+      "de": "die Schale",
+      "en": "bowl"
+     }
+    ]
+   },
+   "C1": {
+    "title": "Die Insel hinter dem Kanal",
+    "titleEn": "The island behind the canal",
+    "lines": [
+     {
+      "who": "Besucherin",
+      "de": "Auf dem Stadtplan wirkt Shamian so, als hätte jemand die Insel mit dem Lineal abgetrennt.",
+      "en": "On the map Shamian looks as if someone had cut the island off with a ruler."
+     },
+     {
+      "who": "Stadtführer",
+      "de": "So falsch ist das nicht. Zur Insel wurde die Sandbank erst 1859, durch den Bau eines Kanals.",
+      "en": "That’s not so far off. The sandbank only became an island in 1859, when a canal was built."
+     },
+     {
+      "who": "Besucherin",
+      "de": "Und auf wessen Veranlassung geschah das?",
+      "en": "And at whose instigation did that happen?"
+     },
+     {
+      "who": "Stadtführer",
+      "de": "Auf Veranlassung Großbritanniens und Frankreichs, die das Gelände anschließend als Konzessionen unter sich aufteilten.",
+      "en": "At the instigation of Great Britain and France, who then divided the site between them as concessions."
+     },
+     {
+      "who": "Besucherin",
+      "de": "Die Stadt lag also nur ein paar Schritte entfernt und war trotzdem eine andere Welt?",
+      "en": "So the city was only a few steps away and yet it was a different world?"
+     },
+     {
+      "who": "Stadtführer",
+      "de": "So könnte man es ausdrücken. Es gab zwei Brücken, und die wurden abends um zehn geschlossen.",
+      "en": "You could put it that way. There were two bridges, and they were closed at ten in the evening."
+     },
+     {
+      "who": "Besucherin",
+      "de": "In meinem Reiseführer heißt es, heute könne man hier stundenlang unter Bäumen spazieren, ohne dass etwas passiere.",
+      "en": "My guidebook says that today you can stroll under the trees here for hours without anything happening."
+     },
+     {
+      "who": "Stadtführer",
+      "de": "Nach dieser Vorgeschichte halte ich das für den schönsten Satz im ganzen Buch.",
+      "en": "Given what came before, I think that’s the loveliest sentence in the whole book."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "das Lineal",
+      "en": "ruler"
+     },
+     {
+      "de": "die Sandbank",
+      "en": "sandbank"
+     },
+     {
+      "de": "die Veranlassung",
+      "en": "instigation"
+     },
+     {
+      "de": "aufteilen",
+      "en": "to divide up"
+     },
+     {
+      "de": "die Vorgeschichte",
+      "en": "history, what came before"
+     }
+    ]
+   },
+   "C2": {
+    "title": "Kühler Tee, heiß serviert",
+    "titleEn": "Cool tea, served hot",
+    "lines": [
+     {
+      "who": "Zugereister",
+      "de": "Trink ihn, solange er heiß ist. Er heißt nicht umsonst „kühler Tee“.",
+      "en": "Drink it while it’s hot. It’s not called “cool tea” for nothing."
+     },
+     {
+      "who": "Besucherin",
+      "de": "Kühl heißt er, heiß ist er. Und welche Teesorte ist das, wenn man fragen darf?",
+      "en": "Cool in name, hot in the cup. And what kind of tea is it, if I may ask?"
+     },
+     {
+      "who": "Zugereister",
+      "de": "Gar keine. Maulbeerblätter, Bambusblätter, Chrysanthemen: alles, was im Garten sonst seine Ruhe hätte.",
+      "en": "None at all. Mulberry leaves, bamboo leaves, chrysanthemums: everything that would otherwise be left in peace in the garden."
+     },
+     {
+      "who": "Besucherin",
+      "de": "Grundgütiger! Schmecke ich da alle vierundzwanzig Zutaten aus dem Namen, oder streiten die noch?",
+      "en": "Good grief! Is that all twenty-four ingredients from the name I’m tasting, or are they still arguing?"
+     },
+     {
+      "who": "Zugereister",
+      "de": "Es können auch zehn sein oder achtundzwanzig. Mit der Zahl nimmt man es nicht so genau.",
+      "en": "It might just as well be ten or twenty-eight. They’re not that particular about the number."
+     },
+     {
+      "who": "Besucherin",
+      "de": "Mit der Bitterkeit dafür umso genauer. Da hat jemand sehr gewissenhaft gearbeitet.",
+      "en": "But all the more particular about the bitterness. Somebody was very conscientious there."
+     },
+     {
+      "who": "Zugereister",
+      "de": "Je scheußlicher, desto gesünder. Angeblich gibt es in Guangzhou mehr Kräuterteeläden als Reisläden.",
+      "en": "The more revolting, the healthier. They say Guangzhou has more herbal tea shops than rice shops."
+     },
+     {
+      "who": "Besucherin",
+      "de": "Das leuchtet ein. Nach diesem Schluck denkt kein Mensch mehr ans Essen.",
+      "en": "That makes sense. After a mouthful of this, nobody gives food another thought."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "nicht umsonst",
+      "en": "not for nothing"
+     },
+     {
+      "de": "die Zutat",
+      "en": "ingredient"
+     },
+     {
+      "de": "es genau nehmen mit",
+      "en": "to be particular about"
+     },
+     {
+      "de": "gewissenhaft",
+      "en": "conscientious"
+     },
+     {
+      "de": "scheußlich",
+      "en": "revolting"
+     },
+     {
+      "de": "einleuchten",
+      "en": "to make sense"
+     }
+    ]
+   }
+  },
+  "hongkong": {
+   "A1": {
+    "title": "Zum Fahren, nicht zum Essen",
+    "titleEn": "For travelling, not for eating",
+    "lines": [
+     {
+      "who": "Reisender",
+      "de": "Guten Tag! Einen Octopus, bitte.",
+      "en": "Hello! An Octopus, please."
+     },
+     {
+      "who": "Mitarbeiterin",
+      "de": "Zum Essen oder zum Fahren?",
+      "en": "To eat or to travel with?"
+     },
+     {
+      "who": "Reisender",
+      "de": "Zum Fahren! Ich möchte eine Karte kaufen.",
+      "en": "To travel with! I’d like to buy a card."
+     },
+     {
+      "who": "Mitarbeiterin",
+      "de": "Hier, bitte. Die geht auch im Supermarkt.",
+      "en": "Here you are. It works in the supermarket too."
+     },
+     {
+      "who": "Reisender",
+      "de": "Toll! Gibt es dort auch Oktopus?",
+      "en": "Great! Do they have octopus there too?"
+     },
+     {
+      "who": "Mitarbeiterin",
+      "de": "Ja. Den bezahlen Sie dann mit Octopus.",
+      "en": "Yes. And you pay for it with your Octopus."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "essen",
+      "en": "to eat"
+     },
+     {
+      "de": "fahren",
+      "en": "to travel, to ride"
+     },
+     {
+      "de": "die Karte",
+      "en": "card"
+     },
+     {
+      "de": "kaufen",
+      "en": "to buy"
+     },
+     {
+      "de": "der Supermarkt",
+      "en": "supermarket"
+     },
+     {
+      "de": "bezahlen",
+      "en": "to pay"
+     }
+    ]
+   },
+   "A2": {
+    "title": "Hinten rein, vorne raus",
+    "titleEn": "In at the back, out at the front",
+    "lines": [
+     {
+      "who": "Besucher",
+      "de": "Da kommt die Tram! Ich steige vorne ein.",
+      "en": "Here comes the tram! I’ll get on at the front."
+     },
+     {
+      "who": "Kollegin",
+      "de": "Halt, bei der Ding Ding steigt man hinten ein!",
+      "en": "Stop, on the Ding Ding you get on at the back!"
+     },
+     {
+      "who": "Besucher",
+      "de": "Okay. Und wo muss ich bezahlen?",
+      "en": "OK. And where do I have to pay?"
+     },
+     {
+      "who": "Kollegin",
+      "de": "Erst beim Aussteigen, vorne beim Fahrer.",
+      "en": "Not until you get off, at the front by the driver."
+     },
+     {
+      "who": "Besucher",
+      "de": "Und was kostet eine lange Fahrt?",
+      "en": "And how much is a long ride?"
+     },
+     {
+      "who": "Kollegin",
+      "de": "Genau so viel wie eine kurze.",
+      "en": "Exactly as much as a short one."
+     },
+     {
+      "who": "Besucher",
+      "de": "Und wenn ich nie aussteige, ist es kostenlos!",
+      "en": "And if I never get off, it’s free!"
+     }
+    ],
+    "vocab": [
+     {
+      "de": "die Tram",
+      "en": "tram"
+     },
+     {
+      "de": "einsteigen",
+      "en": "to get on"
+     },
+     {
+      "de": "hinten",
+      "en": "at the back"
+     },
+     {
+      "de": "vorne",
+      "en": "at the front"
+     },
+     {
+      "de": "aussteigen",
+      "en": "to get off"
+     },
+     {
+      "de": "kostenlos",
+      "en": "free of charge"
+     }
+    ]
+   },
+   "B1": {
+    "title": "Nach der Drei kommt die Acht",
+    "titleEn": "After three comes eight",
+    "lines": [
+     {
+      "who": "Chef",
+      "de": "Bitte packen Sie zusammen. Bald kommt Signal 8, deshalb gehen alle nach Hause.",
+      "en": "Please pack up. Signal 8 is coming soon, so everybody is going home."
+     },
+     {
+      "who": "Neue Kollegin",
+      "de": "Signal 8? Heute Morgen hatten wir doch erst Signal 3!",
+      "en": "Signal 8? This morning we only had signal 3!"
+     },
+     {
+      "who": "Chef",
+      "de": "Nach der Drei kommt gleich die Acht, weil es dazwischen nichts gibt.",
+      "en": "After three comes eight, because there is nothing in between."
+     },
+     {
+      "who": "Neue Kollegin",
+      "de": "Und warum müssen wir schon los, obwohl es draußen noch ruhig ist?",
+      "en": "And why do we have to go already, although it’s still calm outside?"
+     },
+     {
+      "who": "Chef",
+      "de": "Weil später vielleicht keine Busse mehr fahren. Deshalb wird zwei Stunden vorher gewarnt.",
+      "en": "Because there may be no more buses later. That’s why the warning comes two hours in advance."
+     },
+     {
+      "who": "Neue Kollegin",
+      "de": "Oje. Ich habe zu Hause gar nichts, was ich essen könnte.",
+      "en": "Oh dear. I have nothing at home that I could eat."
+     },
+     {
+      "who": "Chef",
+      "de": "Nehmen Sie den Kuchen mit, der in der Küche steht.",
+      "en": "Take the cake that’s in the kitchen."
+     },
+     {
+      "who": "Neue Kollegin",
+      "de": "Danke! Das ist übrigens der, den ich für Ihren Geburtstag gebacken habe.",
+      "en": "Thank you! That’s the one I baked for your birthday, by the way."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "zusammenpacken",
+      "en": "to pack up"
+     },
+     {
+      "de": "dazwischen",
+      "en": "in between"
+     },
+     {
+      "de": "ruhig",
+      "en": "calm"
+     },
+     {
+      "de": "warnen",
+      "en": "to warn"
+     },
+     {
+      "de": "mitnehmen",
+      "en": "to take along"
+     },
+     {
+      "de": "backen",
+      "en": "to bake"
+     }
+    ]
+   },
+   "B2": {
+    "title": "Das kleine Wort „allerdings“",
+    "titleEn": "The little word “mind you”",
+    "lines": [
+     {
+      "who": "Mitbewohner",
+      "de": "Wollen wir morgen zum Dragon’s Back? Vom Kamm aus sähen wir das Meer auf beiden Seiten.",
+      "en": "Shall we go to the Dragon’s Back tomorrow? From the ridge we’d see the sea on both sides."
+     },
+     {
+      "who": "Mitbewohnerin",
+      "de": "Verlockend, aber mit der Peak Tram wären wir in fünf Minuten oben.",
+      "en": "Tempting, but with the Peak Tram we’d be at the top in five minutes."
+     },
+     {
+      "who": "Mitbewohner",
+      "de": "Dafür müssten wir vielleicht länger anstehen, als die ganze Fahrt dauert.",
+      "en": "But we might have to queue for longer than the whole ride takes."
+     },
+     {
+      "who": "Mitbewohnerin",
+      "de": "Auf deinem Drachen gäbe es weder Schatten noch etwas zu trinken.",
+      "en": "On your dragon there’d be neither shade nor anything to drink."
+     },
+     {
+      "who": "Mitbewohner",
+      "de": "Ich würde das Wasser tragen, auch deins. Und am Ende käme ein Strand.",
+      "en": "I’d carry the water, yours as well. And at the end there’d be a beach."
+     },
+     {
+      "who": "Mitbewohnerin",
+      "de": "Ein Strand? Warum sagst du das nicht gleich?",
+      "en": "A beach? Why didn’t you say so in the first place?"
+     },
+     {
+      "who": "Mitbewohner",
+      "de": "Bis dahin sind es allerdings gut acht Kilometer.",
+      "en": "Mind you, it’s a good eight kilometres to get there."
+     },
+     {
+      "who": "Mitbewohnerin",
+      "de": "Bei dir kommt das „allerdings“ immer einen Satz zu spät.",
+      "en": "With you, the “mind you” always comes one sentence too late."
+     },
+     {
+      "who": "Mitbewohner",
+      "de": "Ich hätte es auch ganz verschweigen können. Also, um acht an der Haltestelle?",
+      "en": "I could have kept quiet about it altogether. So, eight o’clock at the bus stop?"
+     }
+    ],
+    "vocab": [
+     {
+      "de": "der Kamm",
+      "en": "ridge"
+     },
+     {
+      "de": "verlockend",
+      "en": "tempting"
+     },
+     {
+      "de": "der Schatten",
+      "en": "shade"
+     },
+     {
+      "de": "allerdings",
+      "en": "mind you, however"
+     },
+     {
+      "de": "verschweigen",
+      "en": "to keep quiet about"
+     }
+    ]
+   },
+   "C1": {
+    "title": "Vorne ist Ansichtssache",
+    "titleEn": "Front is a matter of opinion",
+    "lines": [
+     {
+      "who": "Passagierin",
+      "de": "Warum klappen denn alle ihre Rückenlehne um? Habe ich eine Durchsage verpasst?",
+      "en": "Why is everyone flipping their seat back? Did I miss an announcement?"
+     },
+     {
+      "who": "Schiffsingenieur",
+      "de": "Nein. Die Fähre muss für die Rückfahrt nicht gewendet werden, also wird stattdessen die Lehne gewendet.",
+      "en": "No. The ferry doesn’t have to be turned round for the return trip, so the seat back is turned instead."
+     },
+     {
+      "who": "Passagierin",
+      "de": "Verstehe ich das richtig: Wo hier vorne ist, ist reine Ansichtssache?",
+      "en": "Do I understand correctly: which end is the front is purely a matter of opinion?"
+     },
+     {
+      "who": "Schiffsingenieur",
+      "de": "Sozusagen. Das Schiff kann von beiden Enden aus gesteuert werden, was bei jeder Überfahrt Zeit spart.",
+      "en": "In a manner of speaking. The ship can be steered from either end, which saves time on every crossing."
+     },
+     {
+      "who": "Passagierin",
+      "de": "Bestechend einfach. Auf so etwas muss man erst einmal kommen.",
+      "en": "Brilliantly simple. It takes some doing to come up with something like that."
+     },
+     {
+      "who": "Schiffsingenieur",
+      "de": "Darauf gekommen ist man schon vor weit über hundert Jahren. Seither musste daran wenig verbessert werden.",
+      "en": "People came up with it well over a hundred years ago. Little has needed improving since."
+     },
+     {
+      "who": "Passagierin",
+      "de": "Und der schöne alte Uhrturm dort am Anleger stammt vermutlich aus derselben Zeit?",
+      "en": "And the beautiful old clock tower at the pier over there presumably dates from the same period?"
+     },
+     {
+      "who": "Schiffsingenieur",
+      "de": "Nein, von 2006. Der Anleger musste der Landgewinnung weichen und wurde weiter draußen neu gebaut, auf alt getrimmt.",
+      "en": "No, from 2006. The pier had to make way for land reclamation and was rebuilt further out, new but made to look old."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "die Rückenlehne",
+      "en": "seat back"
+     },
+     {
+      "de": "die Durchsage",
+      "en": "announcement"
+     },
+     {
+      "de": "wenden",
+      "en": "to turn round"
+     },
+     {
+      "de": "die Ansichtssache",
+      "en": "matter of opinion"
+     },
+     {
+      "de": "bestechend",
+      "en": "brilliant, impressive"
+     },
+     {
+      "de": "die Landgewinnung",
+      "en": "land reclamation"
+     }
+    ]
+   },
+   "C2": {
+    "title": "Von den Socken",
+    "titleEn": "Knocked my socks off",
+    "lines": [
+     {
+      "who": "Gastgeberin",
+      "de": "Bitte sehr, Seidenstrumpftee. Keine Sorge, der Strumpf ist nur ein Baumwollfilter, und getragen hat ihn niemand.",
+      "en": "Here you are, silk-stocking tea. Don’t worry, the stocking is just a cotton filter, and nobody has worn it."
+     },
+     {
+      "who": "Ostfriese",
+      "de": "Ich komme aus Ostfriesland. Bei uns zieht der Tee auch, aber er zieht nichts an.",
+      "en": "I’m from East Frisia. We leave our tea to draw too, but we don’t draw a stocking over it."
+     },
+     {
+      "who": "Gastgeberin",
+      "de": "Dafür ist er kräftig. Und statt Sahne nehmen wir Kondensmilch.",
+      "en": "It’s good and strong, though. And instead of cream we use evaporated milk."
+     },
+     {
+      "who": "Ostfriese",
+      "de": "Kondensmilch. Meine Großmutter hätte dich dafür höflich, aber endgültig zur Tür begleitet.",
+      "en": "Evaporated milk. For that, my grandmother would have shown you to the door, politely but for good."
+     },
+     {
+      "who": "Gastgeberin",
+      "de": "Probier erst, dann urteile. Und vorher bitte einmal umrühren.",
+      "en": "Taste first, then judge. And give it a stir before you do, please."
+     },
+     {
+      "who": "Ostfriese",
+      "de": "Umrühren auch noch! Bei uns ist die Sahne eine Wolke, und Wolken lässt man in Ruhe.",
+      "en": "Stirring, on top of it all! Where I come from the cream is a cloud, and you leave clouds alone."
+     },
+     {
+      "who": "Gastgeberin",
+      "de": "Und? Deine Tasse ist übrigens schon zum zweiten Mal leer.",
+      "en": "Well? That’s the second time your cup’s been empty, by the way."
+     },
+     {
+      "who": "Ostfriese",
+      "de": "Aus reiner Höflichkeit. Drei Tassen sind bei uns das Mindeste. Und ja, ich bin von den Socken.",
+      "en": "Purely out of politeness. Three cups are the minimum back home. And yes, it’s knocked my socks off."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "der Strumpf",
+      "en": "stocking"
+     },
+     {
+      "de": "ziehen",
+      "en": "to draw, to brew (of tea)"
+     },
+     {
+      "de": "endgültig",
+      "en": "for good, final"
+     },
+     {
+      "de": "umrühren",
+      "en": "to stir"
+     },
+     {
+      "de": "die Höflichkeit",
+      "en": "politeness"
+     },
+     {
+      "de": "von den Socken sein",
+      "en": "to be amazed (idiom)"
+     }
+    ]
+   }
+  }
+ },
+ "facts": [
+  {
+   "city": "beijing",
+   "level": "A1",
+   "claim": "Jianbing is a popular Chinese street breakfast with egg, scallions, a crispy cracker (baocui) and, if wanted, chilli sauce.",
+   "source": "https://en.wikipedia.org/wiki/Jianbing"
+  },
+  {
+   "city": "beijing",
+   "level": "A2",
+   "claim": "Visitors enter the Forbidden City at the Meridian Gate (south) and leave through the north gate (Gate of Divine Prowess) or the east gate.",
+   "source": "https://www.travelchinaguide.com/attraction/beijing/forbidden-city/useful-tips.htm"
+  },
+  {
+   "city": "beijing",
+   "level": "A2",
+   "claim": "Visitors must bring the original identification used for the reservation (for foreign visitors the passport) to enter through the Meridian Gate.",
+   "source": "https://english.beijing.gov.cn/latest/news/202306/t20230629_3150036.html"
+  },
+  {
+   "city": "beijing",
+   "level": "B1",
+   "claim": "Older men write characters with water on the ground in Beijing parks; the characters vanish within minutes. They meet friends there and find it boring to stay at home.",
+   "source": "https://chinacreative.humanities.uva.nl/evaporating-ennui-water-calligraphy-in-beijing"
+  },
+  {
+   "city": "beijing",
+   "level": "B1",
+   "claim": "Water calligraphy is also practised in the Temple of Heaven Park; well-known expressions of a few characters are written.",
+   "source": "https://nzchinasociety.org.nz/chinese-street-writing/"
+  },
+  {
+   "city": "beijing",
+   "level": "B2",
+   "claim": "Hutongs are narrow lanes lined with courtyard houses.",
+   "source": "https://en.wikipedia.org/wiki/Hutong"
+  },
+  {
+   "city": "beijing",
+   "level": "B2",
+   "claim": "Courtyard guesthouses: narrow lanes make large luggage a problem; cheaper ones often have shared bathrooms in the courtyard, others have en-suite rooms.",
+   "source": "https://www.chinavigators.com/beijing-hutong-hotels/"
+  },
+  {
+   "city": "beijing",
+   "level": "C1",
+   "claim": "Courtyards were divided among many households and extended with whatever materials were available.",
+   "source": "https://en.wikipedia.org/wiki/Hutong"
+  },
+  {
+   "city": "beijing",
+   "level": "C1",
+   "claim": "Five or six families may share one courtyard, with shared water taps and public toilets; renovation reinforced buildings and added modern plumbing and heating.",
+   "source": "https://www.travelchinaguide.com/cityguides/beijing/hutong/"
+  },
+  {
+   "city": "beijing",
+   "level": "C1",
+   "claim": "Planners try to keep the original scale of courtyards and hutongs on the basis of Qing dynasty maps.",
+   "source": "https://www.chinadaily.com.cn/a/202305/24/WS646d4cb9a310b6054fad4b68_4.html"
+  },
+  {
+   "city": "beijing",
+   "level": "C2",
+   "claim": "Quanjude roasts its ducks in open ovens over fruit wood (date, peach, pear), which gives a crisp skin.",
+   "source": "https://en.wikipedia.org/wiki/Quanjude"
+  },
+  {
+   "city": "beijing",
+   "level": "C2",
+   "claim": "A roast duck served at Quanjude in 2014 came with a commemorative card giving its number: 196,080,319. The dialogue does not name the restaurant and does not say that cards are still given.",
+   "source": "https://www.nbcnews.com/news/china/peking-duck-museum-hatches-beijings-quanjude-restaurant-n245101"
+  },
+  {
+   "city": "shanghai",
+   "level": "A1",
+   "claim": "Modern xiaolongbao come from Shanghai; they contain hot soup. One way to eat them: hold the bun with the spoon, bite a hole and drink the soup first.",
+   "source": "https://en.wikipedia.org/wiki/Xiaolongbao"
+  },
+  {
+   "city": "shanghai",
+   "level": "A2",
+   "claim": "East Nanjing Road (for the Bund) and Lujiazui are neighbouring stops on metro line 2.",
+   "source": "https://en.wikipedia.org/wiki/East_Nanjing_Road_station"
+  },
+  {
+   "city": "shanghai",
+   "level": "A2",
+   "claim": "Lujiazui station is near the eastern bank of the Huangpu; the Oriental Pearl Tower is close by.",
+   "source": "https://en.wikipedia.org/wiki/Lujiazui_station"
+  },
+  {
+   "city": "shanghai",
+   "level": "A2",
+   "claim": "The Oriental Pearl Tower stands on the river directly opposite the Bund.",
+   "source": "https://en.wikipedia.org/wiki/Oriental_Pearl_Tower"
+  },
+  {
+   "city": "shanghai",
+   "level": "B1",
+   "claim": "The Maglev (a magnetic levitation train) runs from Pudong Airport to Longyang Road in about 8 minutes and reaches 300 km/h; Longyang Road is outside the centre and passengers change to the metro there.",
+   "source": "https://en.wikipedia.org/wiki/Shanghai_maglev_train"
+  },
+  {
+   "city": "shanghai",
+   "level": "B1",
+   "claim": "Metro line 2 takes about one hour from Pudong Airport to People’s Square.",
+   "source": "https://english.shanghai.gov.cn/en-Transportation/20231214/649e06ea38f74aaeb573fa2debbe97d3.html"
+  },
+  {
+   "city": "shanghai",
+   "level": "B2",
+   "claim": "On Saturdays and Sundays parents advertise their unmarried children in People’s Park, on paper notices (age, height, income) and on umbrellas; some do so without their child’s permission.",
+   "source": "https://en.wikipedia.org/wiki/Shanghai_Marriage_Market"
+  },
+  {
+   "city": "shanghai",
+   "level": "C1",
+   "claim": "Xintiandi combines restoration, renovation and new construction of two city blocks",
+   "source": "https://old.skyscraper.org/EXHIBITIONS/CHINA_PROPHECY/xintiandi_preservation.php"
+  },
+  {
+   "city": "shanghai",
+   "level": "C1",
+   "claim": "In Xintiandi the interiors of several houses were merged to make space for restaurants, bars and shops; the redevelopment was completed in 2001.",
+   "source": "https://en.wikipedia.org/wiki/Xintiandi"
+  },
+  {
+   "city": "shanghai",
+   "level": "C1",
+   "claim": "Shikumen are brick houses with stone gates; the low, north-facing room above the kitchen (tingzijian) was the least attractive in the house.",
+   "source": "https://en.wikipedia.org/wiki/Shikumen"
+  },
+  {
+   "city": "shanghai",
+   "level": "C2",
+   "claim": "Shanghai had 10,336 coffee shops in 2025.",
+   "source": "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20260430/0a34421f91114550bd8e9e9182b38c6d.html"
+  },
+  {
+   "city": "xian",
+   "level": "A1",
+   "claim": "Biangbiang noodles from Shaanxi are compared to a belt because of their thickness and length.",
+   "source": "https://en.wikipedia.org/wiki/Biangbiang_noodles"
+  },
+  {
+   "city": "xian",
+   "level": "A2",
+   "claim": "The city wall is 13.74 km long.",
+   "source": "https://en.wikipedia.org/wiki/Fortifications_of_Xi'an"
+  },
+  {
+   "city": "xian",
+   "level": "A2",
+   "claim": "Bicycles and tandems can be hired on the wall.",
+   "source": "https://www.thechinajourney.com/xian-city-wall-visitor-guide/"
+  },
+  {
+   "city": "xian",
+   "level": "B1",
+   "claim": "The faces appear to differ; scholars have identified 10 basic face shapes that were then individualised. There are estimated to be more than 8,000 soldiers.",
+   "source": "https://en.wikipedia.org/wiki/Terracotta_Army"
+  },
+  {
+   "city": "xian",
+   "level": "B1",
+   "claim": "Researchers compared the left ears of 30 figures and found no two alike; ear shapes can be used to identify people.",
+   "source": "https://www.nationalgeographic.com/science/article/141114-terra-cotta-warriors-qin-shi-huang-tomb-china-archaeology"
+  },
+  {
+   "city": "xian",
+   "level": "B2",
+   "claim": "The Xi’an restaurant Defachang serves dumpling banquets, among them duck-shaped dumplings filled with duck (report from 2013).",
+   "source": "https://www.wfae.org/2013-08-29/move-over-pot-stickers-china-cooks-up-hundreds-of-dumplings"
+  },
+  {
+   "city": "xian",
+   "level": "B2",
+   "claim": "In traditional paomo restaurants guests break up the flatbread themselves.",
+   "source": "https://en.wikipedia.org/wiki/Paomo"
+  },
+  {
+   "city": "xian",
+   "level": "B2",
+   "claim": "Paomo is one of the main dishes in Xi’an’s Muslim Quarter.",
+   "source": "https://chinafortravelers.com/guides/muslim-quarter-xian-food/"
+  },
+  {
+   "city": "xian",
+   "level": "C1",
+   "claim": "The tomb is unopened, possibly out of concern for its contents; the lacquer on the warriors can curl within 15 seconds in dry air and the paint flaked off.",
+   "source": "https://en.wikipedia.org/wiki/Terracotta_Army"
+  },
+  {
+   "city": "xian",
+   "level": "C1",
+   "claim": "Unusually high mercury levels were measured around the tomb mound; Sima Qian describes rivers of mercury and crossbows aimed at intruders.",
+   "source": "https://en.wikipedia.org/wiki/Mausoleum_of_the_First_Qin_Emperor"
+  },
+  {
+   "city": "xian",
+   "level": "C2",
+   "claim": "The character biáng has 58 strokes in its traditional and 42 in its simplified form and contains horse, heart, knife and moon under the element for cave.",
+   "source": "https://en.wikipedia.org/wiki/Biangbiang_noodles"
+  },
+  {
+   "city": "xian",
+   "level": "C2",
+   "claim": "A legend says a student made up the character to get out of paying his noodle bill.",
+   "source": "https://en.wikipedia.org/wiki/Biangbiang_noodles"
+  },
+  {
+   "city": "chengdu",
+   "level": "A1",
+   "claim": "At the Heming tea house in People’s Park tea comes in a lidded bowl, hot water is refilled free of charge and guests may stay for hours.",
+   "source": "https://chinafortravelers.com/guides/heming-teahouse-chengdu/"
+  },
+  {
+   "city": "chengdu",
+   "level": "A2",
+   "claim": "At the Chengdu panda base the pandas are most active and feeding at about 8 to 10 a.m. and prefer to sleep in the afternoon.",
+   "source": "https://chinahighlights.com/chengdu/attraction/panda-breeding-and-research-center.htm"
+  },
+  {
+   "city": "chengdu",
+   "level": "B1",
+   "claim": "Sichuan pepper makes the mouth tingle and go numb; it is used in dishes such as mapo tofu and often combined with chilli.",
+   "source": "https://en.wikipedia.org/wiki/Sichuan_pepper"
+  },
+  {
+   "city": "chengdu",
+   "level": "B2",
+   "claim": "A hotpot with a divider between spicy and clear soup is called “mandarin duck pot”.",
+   "source": "https://www.chinahighlights.com/travelguide/chinese-food/hotpot.htm"
+  },
+  {
+   "city": "chengdu",
+   "level": "B2",
+   "claim": "Mandarin ducks are a symbol of faithful couples in China.",
+   "source": "https://en.wikipedia.org/wiki/Mandarin_duck"
+  },
+  {
+   "city": "chengdu",
+   "level": "C1",
+   "claim": "Dujiangyan (around 256 BC, still in use) divides the river instead of damming it; excess water and silt leave over the Flying Sand Weir. The opening of the waters is celebrated every spring and has been an official rite since at least 978.",
+   "source": "https://en.wikipedia.org/wiki/Dujiangyan"
+  },
+  {
+   "city": "chengdu",
+   "level": "C1",
+   "claim": "The traditional rule: deepen the channel by annual dredging and keep the weir low.",
+   "source": "https://www.globaltimes.cn/page/202601/1352104.shtml"
+  },
+  {
+   "city": "chengdu",
+   "level": "C2",
+   "claim": "Ear cleaning is common in Chengdu’s parks; the tools include ear spoons, goose-feather ticklers and tuning forks, and the work needs a steady hand.",
+   "source": "https://en.wikipedia.org/wiki/Ear_picking"
+  },
+  {
+   "city": "chengdu",
+   "level": "C2",
+   "claim": "Ear cleaners work among the tables of the Heming tea house, where hot water is constantly topped up.",
+   "source": "https://chinafortravelers.com/guides/heming-teahouse-chengdu/"
+  },
+  {
+   "city": "guangzhou",
+   "level": "A1",
+   "claim": "Morning tea in Guangzhou: “one pot of tea, two dim sum dishes”.",
+   "source": "https://en.by.gov.cn/2026-05/06/c_1180420.htm"
+  },
+  {
+   "city": "guangzhou",
+   "level": "A1",
+   "claim": "Dim sum is served in bamboo steamers and includes shrimp dumplings and pork-filled buns.",
+   "source": "https://en.wikipedia.org/wiki/Yum_cha"
+  },
+  {
+   "city": "guangzhou",
+   "level": "A1",
+   "claim": "Chicken feet are eaten as dim sum.",
+   "source": "https://en.wikipedia.org/wiki/Chicken_feet"
+  },
+  {
+   "city": "guangzhou",
+   "level": "A2",
+   "claim": "A water bus crosses the Pearl River between Huangsha and Fangcun.",
+   "source": "https://citiesinsider.com/country/china/guangzhou/ferries-and-water-transport/en"
+  },
+  {
+   "city": "guangzhou",
+   "level": "A2",
+   "claim": "Huangsha and Fangcun are neighbouring underground stations on metro line 1, on opposite sides of the Pearl River.",
+   "source": "https://en.wikipedia.org/wiki/Line_1_(Guangzhou_Metro)"
+  },
+  {
+   "city": "guangzhou",
+   "level": "B1",
+   "claim": "Tapping the table with two fingers thanks the person who poured the tea; the legend is about the Qianlong Emperor travelling incognito (it is set in Jiangnan, not in Guangzhou).",
+   "source": "https://en.wikipedia.org/wiki/Yum_cha"
+  },
+  {
+   "city": "guangzhou",
+   "level": "B2",
+   "claim": "Slow-cooked soup (lou fo tong) simmers for hours, often with herbs.",
+   "source": "https://en.wikipedia.org/wiki/Lou_fo_tong"
+  },
+  {
+   "city": "guangzhou",
+   "level": "B2",
+   "claim": "In Guangdong soup is served at the start of a meal, in much of China at the end.",
+   "source": "https://www.rnz.co.nz/news/chinese/571175/broth-steals-the-show-in-a-chinese-soup"
+  },
+  {
+   "city": "guangzhou",
+   "level": "C1",
+   "claim": "Shamian was a sandbank; in 1859 Britain and France had a canal dug that made it an island and divided it into two concessions. Two bridges led to the city and were closed at 10 p.m. Today it has quiet avenues lined with trees.",
+   "source": "https://en.wikipedia.org/wiki/Shamian_Island"
+  },
+  {
+   "city": "guangzhou",
+   "level": "C2",
+   "claim": "“24 flavors” is a bitter Cantonese herbal tea with around 24, but sometimes only 10 or as many as 28 ingredients, among them mulberry leaf, bamboo leaf and chrysanthemum.",
+   "source": "https://en.wikipedia.org/wiki/24_flavors"
+  },
+  {
+   "city": "guangzhou",
+   "level": "C2",
+   "claim": "Cooling herbal tea (liangcha) is a staple of Guangzhou; it is said that the city has more herbal tea shops than rice shops.",
+   "source": "https://govt.chinadaily.com.cn/s/201806/29/WS5c120736498eefb3fe46ebd3/liangcha.html"
+  },
+  {
+   "city": "guangzhou",
+   "level": "C2",
+   "claim": "Herbal tea shops keep the tea from cooling before it is drunk (glass covers, flasks); the page describes Hong Kong shops.",
+   "source": "https://en.wikipedia.org/wiki/Herbal_tea_shop"
+  },
+  {
+   "city": "hongkong",
+   "level": "A1",
+   "claim": "The Octopus card is used on public transport and in supermarkets.",
+   "source": "https://en.wikipedia.org/wiki/Octopus_card"
+  },
+  {
+   "city": "hongkong",
+   "level": "A2",
+   "claim": "On the “Ding Ding” tram you get on at the back and pay at the front when you get off; the fare is the same for any distance.",
+   "source": "https://hongkongcheapo.com/getting-around/hong-kong-tram-ding-ding"
+  },
+  {
+   "city": "hongkong",
+   "level": "B1",
+   "claim": "Above signal No. 3 offices and schools close and staff go home; public transport may stop at short notice; No. 8 is announced two hours in advance. The signals in use are 1, 3, 8, 9 and 10.",
+   "source": "https://en.wikipedia.org/wiki/Hong_Kong_tropical_cyclone_warning_signals"
+  },
+  {
+   "city": "hongkong",
+   "level": "B2",
+   "claim": "The Dragon’s Back ridge has sea views to the east and the west; the route to Big Wave Bay beach is about 8.5 km.",
+   "source": "https://www.lcsd.gov.hk/en/healthy/hiking/road_sky/road_sky1.html"
+  },
+  {
+   "city": "hongkong",
+   "level": "B2",
+   "claim": "The path on the ridge is not shaded.",
+   "source": "https://hongkongfp.com/2021/12/18/hkfp-guide-dragons-back-hong-kongs-classic-hike-with-breath-taking-views-and-a-bonus-on-the-beach/"
+  },
+  {
+   "city": "hongkong",
+   "level": "B2",
+   "claim": "There are no places to buy refreshments along the Dragon’s Back trail.",
+   "source": "https://en.wikipedia.org/wiki/Dragon's_Back"
+  },
+  {
+   "city": "hongkong",
+   "level": "B2",
+   "claim": "The Peak Tram takes about five minutes.",
+   "source": "https://en.wikipedia.org/wiki/Peak_Tram"
+  },
+  {
+   "city": "hongkong",
+   "level": "C1",
+   "claim": "Star Ferries are double-ended (since 1897) and do not have to turn round; since 1904 the seat backs can be flipped.",
+   "source": "https://hongkonghike.com/comprehensive-history-hong-kong-star-ferry"
+  },
+  {
+   "city": "hongkong",
+   "level": "C1",
+   "claim": "The Central pier moved about 300 metres further into the harbour because of land reclamation; the new mock-Edwardian pier has a clock tower.",
+   "source": "https://en.wikipedia.org/wiki/Star_Ferry_Pier,_Central"
+  },
+  {
+   "city": "hongkong",
+   "level": "C1",
+   "claim": "The old Central pier closed on 11 November 2006 to make way for reclamation.",
+   "source": "https://en.wikipedia.org/wiki/Star_Ferry"
+  },
+  {
+   "city": "hongkong",
+   "level": "C2",
+   "claim": "“Silk-stocking” milk tea is strong black tea with evaporated or condensed milk, strained through a cotton bag that looks like a stocking.",
+   "source": "https://en.wikipedia.org/wiki/Hong_Kong-style_milk_tea"
+  },
+  {
+   "city": "hongkong",
+   "level": "C2",
+   "claim": "East Frisian tea: cream forms a cloud, the tea is not stirred, and three cups are the minimum.",
+   "source": "https://de.wikipedia.org/wiki/Ostfriesische_Teekultur"
+  }
+ ],
+ "plan": [
+  {
+   "city": "beijing",
+   "level": "A1",
+   "situation": "Breakfast stall: a colleague translates while the guest orders a jianbing",
+   "skill": "order, ask what is in it, ein bisschen"
+  },
+  {
+   "city": "beijing",
+   "level": "A2",
+   "situation": "At the north gate of the Forbidden City: wrong gate and no passport",
+   "skill": "ask the way, Perfekt, places"
+  },
+  {
+   "city": "beijing",
+   "level": "B1",
+   "situation": "A visitor and a local friend watch a man write characters with water in the park",
+   "skill": "giving reasons with weil, contrast with obwohl"
+  },
+  {
+   "city": "beijing",
+   "level": "B2",
+   "situation": "Two colleagues choose a hotel for visitors from Stuttgart",
+   "skill": "comparing, würde and könnte, conceding a point"
+  },
+  {
+   "city": "beijing",
+   "level": "C1",
+   "situation": "A former student returns to a restored hutong and talks to an urban planner",
+   "skill": "passive, Nominalstil, describing change"
+  },
+  {
+   "city": "beijing",
+   "level": "C2",
+   "situation": "Two long-time residents queue for roast duck and compare it with the old days",
+   "skill": "irony, idioms, implied meaning"
+  },
+  {
+   "city": "shanghai",
+   "level": "A1",
+   "situation": "A son shows his visiting mother how to eat xiaolongbao",
+   "skill": "imperatives, simple questions"
+  },
+  {
+   "city": "shanghai",
+   "level": "A2",
+   "situation": "On the phone: she waits at the Bund, he got off one stop too late",
+   "skill": "separable verbs, places, Perfekt"
+  },
+  {
+   "city": "shanghai",
+   "level": "B1",
+   "situation": "Two colleagues at Pudong airport: Maglev or metro?",
+   "skill": "giving reasons with weil, zu + infinitive, trotzdem"
+  },
+  {
+   "city": "shanghai",
+   "level": "B2",
+   "situation": "Two friends disagree about parents’ notices at the marriage market in People’s Park",
+   "skill": "disagreeing politely, sowohl ... als auch, würde"
+  },
+  {
+   "city": "shanghai",
+   "level": "C1",
+   "situation": "A journalist and an architect look at the shikumen houses of Xintiandi",
+   "skill": "participles, passive, precise description"
+  },
+  {
+   "city": "shanghai",
+   "level": "C2",
+   "situation": "A couple hunting for a flat talk past each other in a city full of cafés",
+   "skill": "irony, implied meaning, saying no without saying it"
+  },
+  {
+   "city": "xian",
+   "level": "A1",
+   "situation": "Noodle shop: how wide and how long are Biangbiang noodles?",
+   "skill": "asking wie breit, wie lang; ordering"
+  },
+  {
+   "city": "xian",
+   "level": "A2",
+   "situation": "Grandmother and grandson hire a tandem on the city wall",
+   "skill": "modal verbs, Perfekt, dative plural"
+  },
+  {
+   "city": "xian",
+   "level": "B1",
+   "situation": "A visitor asks a guide about the faces of the Terracotta Army",
+   "skill": "relative clauses, giving reasons"
+  },
+  {
+   "city": "xian",
+   "level": "B2",
+   "situation": "Father and daughter: dumpling banquet or a bowl of paomo in the Muslim Quarter?",
+   "skill": "Konjunktiv II, weighing up, conceding"
+  },
+  {
+   "city": "xian",
+   "level": "C1",
+   "situation": "A student asks an archaeologist why the First Emperor’s tomb stays closed",
+   "skill": "passive, cause and consequence, reported speech"
+  },
+  {
+   "city": "xian",
+   "level": "C2",
+   "situation": "Calligraphy lesson: the character biáng, “simply” explained",
+   "skill": "irony, wordplay"
+  },
+  {
+   "city": "chengdu",
+   "level": "A1",
+   "situation": "Tea house in the park: one cup and endless hot water",
+   "skill": "ordering, quantities, asking how long"
+  },
+  {
+   "city": "chengdu",
+   "level": "A2",
+   "situation": "Uncle and niece reach the panda base too late",
+   "skill": "Perfekt, times of day"
+  },
+  {
+   "city": "chengdu",
+   "level": "B1",
+   "situation": "An exchange student tries Sichuan pepper at his host mother’s table",
+   "skill": "weil, deshalb, obwohl; the body"
+  },
+  {
+   "city": "chengdu",
+   "level": "B2",
+   "situation": "A couple agree on a split hotpot",
+   "skill": "making and accepting proposals politely, conditions"
+  },
+  {
+   "city": "chengdu",
+   "level": "C1",
+   "situation": "A German hydraulic engineer visits Dujiangyan with a local colleague",
+   "skill": "Nominalstil, passive, technical explanation"
+  },
+  {
+   "city": "chengdu",
+   "level": "C2",
+   "situation": "Two friends in the tea house: she wants him to have his ears cleaned",
+   "skill": "idioms with “Ohr”, excuses, implied meaning"
+  },
+  {
+   "city": "guangzhou",
+   "level": "A1",
+   "situation": "Morning tea: pointing at dim sum baskets",
+   "skill": "numbers, möchte, pointing with das"
+  },
+  {
+   "city": "guangzhou",
+   "level": "A2",
+   "situation": "Two neighbours on the ferry to Fangcun: why not the metro?",
+   "skill": "mit + dative, lieber, Perfekt"
+  },
+  {
+   "city": "guangzhou",
+   "level": "B1",
+   "situation": "A trainee asks why people tap the table when tea is poured",
+   "skill": "indirect questions, weil and deshalb"
+  },
+  {
+   "city": "guangzhou",
+   "level": "B2",
+   "situation": "Before dinner with her parents: rules for the slow-cooked soup",
+   "skill": "wenn ... dann, unreal past, two-part connectors"
+  },
+  {
+   "city": "guangzhou",
+   "level": "C1",
+   "situation": "A visitor and a city guide talk about how Shamian became an island",
+   "skill": "Präteritum, reported speech, Nominalstil"
+  },
+  {
+   "city": "guangzhou",
+   "level": "C2",
+   "situation": "A long-time resident gives a visitor her first bowl of bitter herbal tea",
+   "skill": "irony, wordplay heißen/heiß, je ... desto"
+  },
+  {
+   "city": "hongkong",
+   "level": "A1",
+   "situation": "Buying an Octopus card",
+   "skill": "polite request, zum + infinitive as noun"
+  },
+  {
+   "city": "hongkong",
+   "level": "A2",
+   "situation": "First ride on the “Ding Ding” tram",
+   "skill": "separable verbs, order of actions, modal verbs"
+  },
+  {
+   "city": "hongkong",
+   "level": "B1",
+   "situation": "Typhoon warning at the office: everybody goes home",
+   "skill": "giving reasons, weil, deshalb, relative clauses"
+  },
+  {
+   "city": "hongkong",
+   "level": "B2",
+   "situation": "Flatmates: hike the Dragon’s Back or take the Peak Tram?",
+   "skill": "weighing up, Konjunktiv II, weder ... noch"
+  },
+  {
+   "city": "hongkong",
+   "level": "C1",
+   "situation": "On the Star Ferry: why passengers flip the seat backs",
+   "skill": "passive with modal verbs, technical explanation"
+  },
+  {
+   "city": "hongkong",
+   "level": "C2",
+   "situation": "A host serves “silk-stocking” milk tea to a tea purist from East Frisia",
+   "skill": "wordplay ziehen/anziehen, idioms, understatement"
+  }
+ ]
+}

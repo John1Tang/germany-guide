@@ -1,0 +1,3286 @@
+{
+ "cities": {
+  "madrid": {
+   "A1": {
+    "title": "Frühstück um drei",
+    "titleEn": "Breakfast at three",
+    "lines": [
+     {
+      "who": "Freundin",
+      "de": "Wie spät ist es?",
+      "en": "What time is it?"
+     },
+     {
+      "who": "Freund",
+      "de": "Drei Uhr nachts. San Ginés ist noch offen!",
+      "en": "Three in the morning. San Ginés is still open!"
+     },
+     {
+      "who": "Freundin",
+      "de": "Gut! Ich möchte Churros und eine heiße Schokolade.",
+      "en": "Good! I’d like churros and a hot chocolate."
+     },
+     {
+      "who": "Freund",
+      "de": "Ich auch. Zuerst zahlen wir an der Kasse.",
+      "en": "Me too. First we pay at the till."
+     },
+     {
+      "who": "Freundin",
+      "de": "Ist das jetzt Abendessen oder Frühstück?",
+      "en": "So is this dinner or breakfast?"
+     },
+     {
+      "who": "Freund",
+      "de": "Beides. Und dann schlafen wir bis zwölf.",
+      "en": "Both. And then we sleep till noon."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "die Schokolade",
+      "en": "chocolate"
+     },
+     {
+      "de": "zahlen",
+      "en": "to pay"
+     },
+     {
+      "de": "die Kasse",
+      "en": "till, cash desk"
+     },
+     {
+      "de": "das Abendessen",
+      "en": "dinner"
+     },
+     {
+      "de": "das Frühstück",
+      "en": "breakfast"
+     },
+     {
+      "de": "beides",
+      "en": "both"
+     }
+    ]
+   },
+   "A2": {
+    "title": "Besuch bei einem Hund",
+    "titleEn": "Visiting a dog",
+    "lines": [
+     {
+      "who": "Freundin",
+      "de": "Na, wie war es im Prado?",
+      "en": "So, how was the Prado?"
+     },
+     {
+      "who": "Freund",
+      "de": "Kurz. Ab sechs ist es gratis, da kommen alle.",
+      "en": "Short. It’s free from six, so everybody comes."
+     },
+     {
+      "who": "Freundin",
+      "de": "Wann bist du denn hingegangen?",
+      "en": "When did you go, then?"
+     },
+     {
+      "who": "Freund",
+      "de": "Um sieben. Ich habe lange draußen in der Schlange gestanden.",
+      "en": "At seven. I stood in the queue outside for ages."
+     },
+     {
+      "who": "Freundin",
+      "de": "Dann hattest du ja kaum Zeit für die Bilder!",
+      "en": "Then you hardly had any time for the paintings!"
+     },
+     {
+      "who": "Freund",
+      "de": "Nur für eins: den kleinen Hund von Goya.",
+      "en": "Only for one: Goya’s little dog."
+     },
+     {
+      "who": "Freundin",
+      "de": "Du warst im Prado und hast einen Hund besucht?",
+      "en": "You went to the Prado and visited a dog?"
+     }
+    ],
+    "vocab": [
+     {
+      "de": "gratis",
+      "en": "free of charge"
+     },
+     {
+      "de": "hingehen",
+      "en": "to go there"
+     },
+     {
+      "de": "draußen",
+      "en": "outside"
+     },
+     {
+      "de": "die Schlange",
+      "en": "queue"
+     },
+     {
+      "de": "das Bild",
+      "en": "painting, picture"
+     },
+     {
+      "de": "besuchen",
+      "en": "to visit"
+     }
+    ]
+   },
+   "B1": {
+    "title": "Ein Tisch für sieben",
+    "titleEn": "A table for seven",
+    "lines": [
+     {
+      "who": "Neuer Kollege",
+      "de": "Ich habe für heute Abend um sieben einen Tisch reserviert.",
+      "en": "I’ve booked a table for seven this evening."
+     },
+     {
+      "who": "Kollegin",
+      "de": "Um sieben? Da ist die Küche noch zu, weil hier niemand so früh isst.",
+      "en": "At seven? The kitchen’s still closed then, because nobody here eats that early."
+     },
+     {
+      "who": "Neuer Kollege",
+      "de": "Komisch. Am Telefon hat der Mann sofort Ja gesagt, obwohl mein Spanisch furchtbar ist.",
+      "en": "Odd. On the phone the man said yes at once, although my Spanish is terrible."
+     },
+     {
+      "who": "Kollegin",
+      "de": "Die meisten essen erst zwischen neun und halb elf zu Abend.",
+      "en": "Most people don’t have dinner until between nine and half past ten."
+     },
+     {
+      "who": "Neuer Kollege",
+      "de": "Um halb elf liege ich schon im Bett! Warum denn so spät?",
+      "en": "At half past ten I’m already in bed! Why so late?"
+     },
+     {
+      "who": "Kollegin",
+      "de": "Weil wir auch spät zu Mittag essen. Manche geben sogar der Zeitzone die Schuld.",
+      "en": "Because we have lunch late too. Some people even blame the time zone."
+     },
+     {
+      "who": "Neuer Kollege",
+      "de": "Moment, das Restaurant schreibt: „Ihr Tisch für sieben Personen ist um neun bereit.“",
+      "en": "Hang on, the restaurant’s just written: “Your table for seven people will be ready at nine.”"
+     },
+     {
+      "who": "Kollegin",
+      "de": "Perfekt. Du hast bis neun Zeit, um fünf Freunde zu finden.",
+      "en": "Perfect. You’ve got until nine to find five friends."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "reservieren",
+      "en": "to book, to reserve"
+     },
+     {
+      "de": "die Küche",
+      "en": "kitchen"
+     },
+     {
+      "de": "zu Abend essen",
+      "en": "to have dinner"
+     },
+     {
+      "de": "die Zeitzone",
+      "en": "time zone"
+     },
+     {
+      "de": "jemandem die Schuld geben",
+      "en": "to blame somebody"
+     },
+     {
+      "de": "bereit",
+      "en": "ready"
+     }
+    ]
+   },
+   "B2": {
+    "title": "Nicht so verliebt gucken",
+    "titleEn": "Don’t look so in love",
+    "lines": [
+     {
+      "who": "Freund",
+      "de": "Frag nicht gleich nach dem Preis. Und guck bloß nicht so verliebt!",
+      "en": "Don’t ask the price straight away. And whatever you do, don’t look so in love!"
+     },
+     {
+      "who": "Freundin",
+      "de": "Ich gucke nicht verliebt. Ich könnte mir die Lampe nur sehr gut in der Küche vorstellen.",
+      "en": "I don’t look in love. I could just picture the lamp very nicely in the kitchen."
+     },
+     {
+      "who": "Freund",
+      "de": "Wären wir schon um neun auf dem Rastro gewesen, hätten wir in Ruhe handeln können.",
+      "en": "If we’d been at the Rastro at nine, we could have haggled in peace."
+     },
+     {
+      "who": "Freundin",
+      "de": "Dann hättest du auf dein zweites Frühstück verzichten müssen, also beschwer dich nicht.",
+      "en": "Then you’d have had to give up your second breakfast, so don’t complain."
+     },
+     {
+      "who": "Freund",
+      "de": "An deiner Stelle würde ich erwähnen, dass der Schirm einen Riss hat.",
+      "en": "If I were you, I’d mention that the shade has a tear in it."
+     },
+     {
+      "who": "Freundin",
+      "de": "Den Riss finde ich ja gerade so charmant.",
+      "en": "But the tear is exactly what I find so charming."
+     },
+     {
+      "who": "Freund",
+      "de": "Leise! Wenn der Verkäufer Deutsch könnte, wäre die Lampe jetzt schon zwanzig Euro teurer.",
+      "en": "Quiet! If the seller knew German, the lamp would already be twenty euros dearer."
+     },
+     {
+      "who": "Freundin",
+      "de": "Wir könnten so tun, als würden wir weitergehen.",
+      "en": "We could pretend to walk on."
+     },
+     {
+      "who": "Freund",
+      "de": "Gute Idee. Dazu müsstest du die Lampe allerdings erst mal loslassen.",
+      "en": "Good idea. But for that you’d have to let go of the lamp first."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "handeln",
+      "en": "to haggle, to bargain"
+     },
+     {
+      "de": "der Schirm",
+      "en": "(lamp)shade; umbrella"
+     },
+     {
+      "de": "der Riss",
+      "en": "tear, crack"
+     },
+     {
+      "de": "erwähnen",
+      "en": "to mention"
+     },
+     {
+      "de": "so tun, als (ob)",
+      "en": "to pretend that"
+     },
+     {
+      "de": "loslassen",
+      "en": "to let go of"
+     }
+    ]
+   },
+   "C1": {
+    "title": "Die Abreise der Schildkröten",
+    "titleEn": "The turtles’ departure",
+    "lines": [
+     {
+      "who": "Reisende",
+      "de": "Ich suche meinen Zug und stehe plötzlich im Regenwald. Bin ich hier noch am Bahnhof?",
+      "en": "I’m looking for my train and suddenly I’m in a rainforest. Am I still at the station?"
+     },
+     {
+      "who": "Stadtführer",
+      "de": "In der alten Halle von Atocha, ja. Wo früher Züge einfuhren, wachsen heute Palmen.",
+      "en": "In the old hall of Atocha, yes. Where trains used to pull in, palm trees now grow."
+     },
+     {
+      "who": "Reisende",
+      "de": "War das Absicht, oder hat hier nur sehr lange niemand Unkraut gejätet?",
+      "en": "Was that intentional, or has nobody done any weeding here for a very long time?"
+     },
+     {
+      "who": "Stadtführer",
+      "de": "Volle Absicht. Nach der Stilllegung der alten Halle 1992 entstand auf den Gleisen ein Gewächshaus.",
+      "en": "Entirely intentional. After the old hall was closed to trains in 1992, a greenhouse was created over the tracks."
+     },
+     {
+      "who": "Reisende",
+      "de": "In meinem Reiseführer ist auch noch von einem Teich voller Schildkröten die Rede.",
+      "en": "My guidebook also still mentions a pond full of turtles."
+     },
+     {
+      "who": "Stadtführer",
+      "de": "Den gab es. Rund dreihundert waren es am Ende, größtenteils von ihren Besitzern hier ausgesetzte Haustiere.",
+      "en": "There was one. There were around three hundred in the end, mostly pets abandoned here by their owners."
+     },
+     {
+      "who": "Reisende",
+      "de": "Dreihundert! Und die sind eines Tages einfach verschwunden?",
+      "en": "Three hundred! And one day they simply disappeared?"
+     },
+     {
+      "who": "Stadtführer",
+      "de": "Abgereist, 2018, in ein Tierzentrum auf dem Land. Nachts, als geschlossene Gruppe und ohne eine einzige Fahrkarte.",
+      "en": "They departed, in 2018, for an animal centre in the country. At night, as one group and without a single ticket."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "die Absicht",
+      "en": "intention"
+     },
+     {
+      "de": "Unkraut jäten",
+      "en": "to pull up weeds"
+     },
+     {
+      "de": "die Stilllegung",
+      "en": "closure, taking out of service"
+     },
+     {
+      "de": "das Gewächshaus",
+      "en": "greenhouse"
+     },
+     {
+      "de": "aussetzen",
+      "en": "to abandon (an animal)"
+     },
+     {
+      "de": "von etwas die Rede sein",
+      "en": "to be mentioned, to be talked about"
+     }
+    ]
+   },
+   "C2": {
+    "title": "Um sieben am Bären",
+    "titleEn": "Seven o’clock at the bear",
+    "lines": [
+     {
+      "who": "Zugezogener",
+      "de": "Drei Leute haben heute „Nos vemos“ zu mir gesagt. Meine Woche ist also praktisch ausgebucht.",
+      "en": "Three people said “Nos vemos”, “see you”, to me today. So my week is practically booked up."
+     },
+     {
+      "who": "Bekannte",
+      "de": "Wie schön für dich. Und an welchem dieser vielen Abende seht ihr euch?",
+      "en": "How lovely for you. And on which of these many evenings are you meeting?"
+     },
+     {
+      "who": "Zugezogener",
+      "de": "So kleinlich waren wir nicht. Es lag einfach eine große Herzlichkeit in der Luft.",
+      "en": "We weren’t that petty about it. There was simply great warmth in the air."
+     },
+     {
+      "who": "Bekannte",
+      "de": "In der Luft liegt sie gut. Da muss wenigstens niemand einen Tisch reservieren.",
+      "en": "The air is a good place for it. At least nobody has to book a table there."
+     },
+     {
+      "who": "Zugezogener",
+      "de": "Willst du damit andeuten, man habe mich lediglich höflich verabschiedet?",
+      "en": "Are you implying that they were merely saying a polite goodbye?"
+     },
+     {
+      "who": "Bekannte",
+      "de": "Aufs Herzlichste sogar. Ernst wird es in Madrid erst bei „Um sieben am Bären“.",
+      "en": "A most cordial one, in fact. In Madrid it only gets serious with “Seven o’clock at the bear”."
+     },
+     {
+      "who": "Zugezogener",
+      "de": "Moment. Ana hat etwas von der Puerta del Sol und einem Bären gesagt. Ich hielt das für Folklore.",
+      "en": "Wait. Ana did say something about the Puerta del Sol and a bear. I took it for folklore."
+     },
+     {
+      "who": "Bekannte",
+      "de": "Dann lauf: Es ist zwanzig nach sieben, und geduldig ist dort nur der Bär.",
+      "en": "Then run: it’s twenty past seven, and the only patient one there is the bear."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "ausgebucht",
+      "en": "booked up"
+     },
+     {
+      "de": "kleinlich",
+      "en": "petty, fussy"
+     },
+     {
+      "de": "die Herzlichkeit",
+      "en": "warmth, cordiality"
+     },
+     {
+      "de": "andeuten",
+      "en": "to imply, to hint"
+     },
+     {
+      "de": "lediglich",
+      "en": "merely"
+     },
+     {
+      "de": "etwas für etwas halten",
+      "en": "to take something for something"
+     }
+    ]
+   }
+  },
+  "barcelona": {
+   "A1": {
+    "title": "Nichts auf dem Brot",
+    "titleEn": "Nothing on the bread",
+    "lines": [
+     {
+      "who": "Kellnerin",
+      "de": "Bitte sehr, Ihr Pa amb tomàquet.",
+      "en": "Here you are, your pa amb tomàquet."
+     },
+     {
+      "who": "Gast",
+      "de": "Danke. Aber auf dem Brot ist ja nichts!",
+      "en": "Thanks. But there’s nothing on the bread!"
+     },
+     {
+      "who": "Kellnerin",
+      "de": "Ja. Hier sind Knoblauch, Tomate, Öl und Salz.",
+      "en": "That’s right. Here’s the garlic, tomato, oil and salt."
+     },
+     {
+      "who": "Gast",
+      "de": "Ach so! Und ich mache das selbst?",
+      "en": "Oh, I see! And I do it myself?"
+     },
+     {
+      "who": "Kellnerin",
+      "de": "Genau. Reiben Sie das Brot mit Tomate ein.",
+      "en": "Exactly. Rub the bread with tomato."
+     },
+     {
+      "who": "Gast",
+      "de": "So? Oh! Jetzt ist mein Hemd rot.",
+      "en": "Like this? Oh! Now my shirt is red."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "das Brot",
+      "en": "bread"
+     },
+     {
+      "de": "nichts",
+      "en": "nothing"
+     },
+     {
+      "de": "der Knoblauch",
+      "en": "garlic"
+     },
+     {
+      "de": "die Tomate",
+      "en": "tomato"
+     },
+     {
+      "de": "einreiben",
+      "en": "to rub (with something)"
+     },
+     {
+      "de": "das Hemd",
+      "en": "shirt"
+     }
+    ]
+   },
+   "A2": {
+    "title": "Auf welcher Seite?",
+    "titleEn": "Which side?",
+    "lines": [
+     {
+      "who": "Freundin",
+      "de": "Wo bleibst du? Wir haben Tickets für elf Uhr!",
+      "en": "Where are you? We’ve got tickets for eleven o’clock!"
+     },
+     {
+      "who": "Freund",
+      "de": "Ich bin schon da. Ich stehe direkt vor der Kirche.",
+      "en": "I’m already here. I’m standing right in front of the church."
+     },
+     {
+      "who": "Freundin",
+      "de": "Ich auch! Ich habe dich überall gesucht.",
+      "en": "So am I! I’ve been looking for you everywhere."
+     },
+     {
+      "who": "Freund",
+      "de": "Komisch. Ich bin mit der L5 gekommen. Und du?",
+      "en": "That’s odd. I came on the L5. And you?"
+     },
+     {
+      "who": "Freundin",
+      "de": "Mit der L2. Auf welcher Seite der Kirche stehst du?",
+      "en": "On the L2. Which side of the church are you on?"
+     },
+     {
+      "who": "Freund",
+      "de": "Auf der Seite mit den vielen Touristen.",
+      "en": "On the side with all the tourists."
+     },
+     {
+      "who": "Freundin",
+      "de": "Die sind auf jeder Seite! Bleib da, ich komme.",
+      "en": "They’re on every side! Stay there, I’m coming."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "das Ticket",
+      "en": "ticket"
+     },
+     {
+      "de": "direkt",
+      "en": "directly, right"
+     },
+     {
+      "de": "überall",
+      "en": "everywhere"
+     },
+     {
+      "de": "suchen",
+      "en": "to look for"
+     },
+     {
+      "de": "die Seite",
+      "en": "side"
+     },
+     {
+      "de": "bleiben",
+      "en": "to stay"
+     }
+    ]
+   },
+   "B1": {
+    "title": "Eine Station namens Sortida",
+    "titleEn": "A station called Sortida",
+    "lines": [
+     {
+      "who": "Reisender",
+      "de": "Ich finde auf dem Plan die Station nicht, die „Sortida“ heißt.",
+      "en": "I can’t find the station that’s called “Sortida” on the map."
+     },
+     {
+      "who": "Freundin",
+      "de": "So eine Station gibt es nicht. „Sortida“ ist Katalanisch und bedeutet „Ausgang“.",
+      "en": "There’s no such station. “Sortida” is Catalan and means “exit”."
+     },
+     {
+      "who": "Reisender",
+      "de": "Ach so! Deshalb habe ich das an jeder Station gelesen, an der wir waren.",
+      "en": "Oh, I see! That’s why I read it at every station we’ve been to."
+     },
+     {
+      "who": "Freundin",
+      "de": "Ich dachte, du lernst seit zwei Jahren Spanisch.",
+      "en": "I thought you’d been learning Spanish for two years."
+     },
+     {
+      "who": "Reisender",
+      "de": "Tue ich auch. Aber das spanische Wort, das ich gelernt habe, ist „Salida“.",
+      "en": "I have been. But the Spanish word that I learned is “salida”."
+     },
+     {
+      "who": "Freundin",
+      "de": "In Barcelona sind beide Sprachen offiziell. Es lohnt sich, beide ein bisschen zu verstehen.",
+      "en": "Both languages are official in Barcelona. It’s worth understanding a bit of both."
+     },
+     {
+      "who": "Reisender",
+      "de": "Und ich habe allen geschrieben, dass unser Hotel an der Station „Sortida“ liegt!",
+      "en": "And I’ve written to everybody that our hotel is at “Sortida” station!"
+     },
+     {
+      "who": "Freundin",
+      "de": "Das stimmt sogar. Hier liegt jedes Hotel, das ich kenne, an einer „Sortida“.",
+      "en": "That’s actually true. Every hotel I know here is at a “Sortida”."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "der Plan",
+      "en": "map, plan"
+     },
+     {
+      "de": "die Station",
+      "en": "(metro) station"
+     },
+     {
+      "de": "bedeuten",
+      "en": "to mean"
+     },
+     {
+      "de": "der Ausgang",
+      "en": "exit"
+     },
+     {
+      "de": "offiziell",
+      "en": "official"
+     },
+     {
+      "de": "sich lohnen",
+      "en": "to be worth it"
+     }
+    ]
+   },
+   "B2": {
+    "title": "Du stehst auf Gaudí",
+    "titleEn": "You’ve got a thing for Gaudí",
+    "lines": [
+     {
+      "who": "Touristin",
+      "de": "Wollen wir uns die Casa Batlló nicht doch von innen ansehen?",
+      "en": "Shouldn’t we have a look inside Casa Batlló after all?"
+     },
+     {
+      "who": "Tourist",
+      "de": "Ehrlich gesagt kann ich mit Gaudí weder von innen noch von außen etwas anfangen.",
+      "en": "To be honest, Gaudí does nothing for me, neither inside nor out."
+     },
+     {
+      "who": "Touristin",
+      "de": "Das Dach sieht aus wie ein Drachenrücken. Das müsste sogar dir gefallen.",
+      "en": "The roof looks like a dragon’s back. Even you ought to like that."
+     },
+     {
+      "who": "Tourist",
+      "de": "Das Haus nebenan wäre mir lieber. Dort würden die Bilder wenigstens gerade hängen.",
+      "en": "I’d prefer the house next door. At least the pictures would hang straight there."
+     },
+     {
+      "who": "Touristin",
+      "de": "Dann setz dich doch auf die Bank, bis ich wieder rauskomme.",
+      "en": "Then why don’t you sit on the bench until I come back out?"
+     },
+     {
+      "who": "Tourist",
+      "de": "Lieber nicht. Die ist doch bestimmt auch von ihm.",
+      "en": "I’d rather not. I bet that’s by him too."
+     },
+     {
+      "who": "Touristin",
+      "de": "Nein, die wurde von Pere Falqués entworfen. Du könntest dich also beruhigt hinsetzen.",
+      "en": "No, it was designed by Pere Falqués. So you could sit down with a clear conscience."
+     },
+     {
+      "who": "Tourist",
+      "de": "Danke, ich bleibe einfach hier auf dem Gehweg stehen, da kann nichts passieren.",
+      "en": "Thanks, I’ll just stay standing here on the pavement, nothing can happen to me there."
+     },
+     {
+      "who": "Touristin",
+      "de": "Nur sind die Bodenplatten nicht von Falqués: Du stehst schon die ganze Zeit auf Gaudí.",
+      "en": "Except that the paving tiles aren’t by Falqués: you’ve had a thing for Gaudí all along – you’re standing on him."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "mit etwas nichts anfangen können",
+      "en": "to have no use for something"
+     },
+     {
+      "de": "weder … noch",
+      "en": "neither … nor"
+     },
+     {
+      "de": "entwerfen",
+      "en": "to design"
+     },
+     {
+      "de": "beruhigt",
+      "en": "with one’s mind at ease"
+     },
+     {
+      "de": "der Gehweg",
+      "en": "pavement, sidewalk"
+     },
+     {
+      "de": "auf jemanden stehen",
+      "en": "to fancy somebody (literally: to stand on)"
+     }
+    ]
+   },
+   "C1": {
+    "title": "Treffpunkt an der Ecke",
+    "titleEn": "Meet you at the corner",
+    "lines": [
+     {
+      "who": "Besucher",
+      "de": "Wir waren an der Ecke verabredet, aber diese Kreuzung hat ja überhaupt keine Ecken!",
+      "en": "We’d arranged to meet at the corner, but this junction doesn’t have any corners at all!"
+     },
+     {
+      "who": "Architektin",
+      "de": "Das liegt an Ildefons Cerdà. In seinem Plan für den Eixample sind sämtliche Häuserblocks an den Ecken abgeschrägt.",
+      "en": "That’s down to Ildefons Cerdà. In his plan for the Eixample, every single block has its corners cut off."
+     },
+     {
+      "who": "Besucher",
+      "de": "Da gehen doch bei jedem Eckhaus etliche Quadratmeter verloren. Wozu dieser Verzicht?",
+      "en": "But that must cost every corner building quite a few square metres. Why make that sacrifice?"
+     },
+     {
+      "who": "Architektin",
+      "de": "Zugunsten der Übersicht: So ist früh zu erkennen, was aus der Seitenstraße kommt.",
+      "en": "For the sake of visibility: that way you can see early on what’s coming out of the side street."
+     },
+     {
+      "who": "Besucher",
+      "de": "Mitte des neunzehnten Jahrhunderts kam da doch höchstens mal eine Kutsche.",
+      "en": "In the middle of the nineteenth century that would have been a carriage at most."
+     },
+     {
+      "who": "Architektin",
+      "de": "Cerdà rechnete bereits mit privaten Lokomotiven, für deren Halt an den Kreuzungen Platz geschaffen werden müsse.",
+      "en": "Cerdà was already expecting private locomotives, and said space had to be created at the junctions for them to stop."
+     },
+     {
+      "who": "Besucher",
+      "de": "Lokomotiven vor der Haustür? Da hat er sich aber gründlich vertan.",
+      "en": "Locomotives outside the front door? He got that thoroughly wrong."
+     },
+     {
+      "who": "Architektin",
+      "de": "Nur in der Wortwahl. Sehen Sie sich mal um, was an unserer Ecke alles parkt.",
+      "en": "Only in his choice of word. Take a look at everything that’s parked on our corner."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "die Kreuzung",
+      "en": "junction, crossroads"
+     },
+     {
+      "de": "sämtliche",
+      "en": "all, every single"
+     },
+     {
+      "de": "abgeschrägt",
+      "en": "bevelled, cut at an angle"
+     },
+     {
+      "de": "zugunsten",
+      "en": "in favour of, for the sake of"
+     },
+     {
+      "de": "die Kutsche",
+      "en": "carriage"
+     },
+     {
+      "de": "sich vertun",
+      "en": "to get something wrong"
+     }
+    ]
+   },
+   "C2": {
+    "title": "Fast fertig",
+    "titleEn": "Almost finished",
+    "lines": [
+     {
+      "who": "Mitbewohnerin",
+      "de": "Das Regal liegt seit Ostern im Flur. Nur so als Beobachtung, ganz ohne Vorwurf.",
+      "en": "The shelf has been lying in the hall since Easter. Just an observation, no criticism intended."
+     },
+     {
+      "who": "Mitbewohner",
+      "de": "Es ist fast fertig. Schau aus dem Fenster, dort sagt man das seit Generationen.",
+      "en": "It’s almost finished. Look out of the window, they’ve been saying that over there for generations."
+     },
+     {
+      "who": "Mitbewohnerin",
+      "de": "Dort steht immerhin der höchste Kirchturm der Welt. Bei uns steht bisher nur die Bohrmaschine.",
+      "en": "Over there they do at least have the tallest church tower in the world. All we have so far is the drill."
+     },
+     {
+      "who": "Mitbewohner",
+      "de": "Gaudí soll gesagt haben, sein Auftraggeber habe es nicht eilig. Daran nehme ich mir ein Beispiel.",
+      "en": "Gaudí is supposed to have said that his client was in no hurry. I’m following his example."
+     },
+     {
+      "who": "Mitbewohnerin",
+      "de": "Seiner war der liebe Gott. Deine Auftraggeberin stolpert jeden Morgen über ein Brett.",
+      "en": "His was the good Lord. Your client trips over a plank every morning."
+     },
+     {
+      "who": "Mitbewohner",
+      "de": "Außerdem müsste man für die Löcher in der Wand erst den Vermieter um Erlaubnis bitten.",
+      "en": "Besides, we’d have to ask the landlord’s permission for the holes in the wall first."
+     },
+     {
+      "who": "Mitbewohnerin",
+      "de": "Drüben haben sie hundertsiebenunddreißig Jahre lang ohne Baugenehmigung gebaut. Also bitte keine falsche Bescheidenheit.",
+      "en": "Over there they built for a hundred and thirty-seven years without a permit. So please, no false modesty."
+     },
+     {
+      "who": "Mitbewohner",
+      "de": "Überredet. Das erste Brett hängt heute Abend, das zweite überlasse ich der nächsten Generation.",
+      "en": "You’ve talked me into it. The first plank goes up tonight, the second I’ll leave to the next generation."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "der Vorwurf",
+      "en": "reproach"
+     },
+     {
+      "de": "die Bohrmaschine",
+      "en": "drill"
+     },
+     {
+      "de": "der Auftraggeber",
+      "en": "client"
+     },
+     {
+      "de": "stolpern",
+      "en": "to trip, to stumble"
+     },
+     {
+      "de": "die Baugenehmigung",
+      "en": "building permit"
+     },
+     {
+      "de": "die Bescheidenheit",
+      "en": "modesty"
+     }
+    ]
+   }
+  },
+  "sevilla": {
+   "A1": {
+    "title": "Ein tolles Foto",
+    "titleEn": "A great photo",
+    "lines": [
+     {
+      "who": "Tourist",
+      "de": "Schau mal! Hier stehen überall Orangenbäume!",
+      "en": "Look! There are orange trees everywhere here!"
+     },
+     {
+      "who": "Freundin",
+      "de": "Ja, aber die Orangen sind sehr bitter.",
+      "en": "Yes, but the oranges are very bitter."
+     },
+     {
+      "who": "Tourist",
+      "de": "Bitter? Nein, sie sind groß und schön.",
+      "en": "Bitter? No, they’re big and beautiful."
+     },
+     {
+      "who": "Freundin",
+      "de": "Na gut. Probier eine! Ich mache ein Foto.",
+      "en": "All right then. Try one! I’ll take a photo."
+     },
+     {
+      "who": "Tourist",
+      "de": "Oh! Hast du Wasser? Schnell, bitte!",
+      "en": "Oh! Have you got any water? Quick, please!"
+     },
+     {
+      "who": "Freundin",
+      "de": "Nein. Aber das Foto ist toll!",
+      "en": "No. But the photo is great!"
+     }
+    ],
+    "vocab": [
+     {
+      "de": "der Orangenbaum",
+      "en": "orange tree"
+     },
+     {
+      "de": "die Orange",
+      "en": "orange"
+     },
+     {
+      "de": "bitter",
+      "en": "bitter"
+     },
+     {
+      "de": "probieren",
+      "en": "to try, to taste"
+     },
+     {
+      "de": "das Wasser",
+      "en": "water"
+     },
+     {
+      "de": "toll",
+      "en": "great"
+     }
+    ]
+   },
+   "A2": {
+    "title": "Ein Hut gegen die Sonne",
+    "titleEn": "A hat against the sun",
+    "lines": [
+     {
+      "who": "Touristin",
+      "de": "Ich bin durch die ganze Calle Sierpes gelaufen. Alles zu!",
+      "en": "I walked all the way down Calle Sierpes. Everything’s closed!"
+     },
+     {
+      "who": "Freund",
+      "de": "Es ist drei Uhr. Viele Geschäfte machen jetzt Pause.",
+      "en": "It’s three o’clock. A lot of shops take a break now."
+     },
+     {
+      "who": "Touristin",
+      "de": "Aber ich brauche einen Hut! Die Sonne ist furchtbar.",
+      "en": "But I need a hat! The sun is terrible."
+     },
+     {
+      "who": "Freund",
+      "de": "Der Hutladen macht um fünf wieder auf.",
+      "en": "The hat shop opens again at five."
+     },
+     {
+      "who": "Touristin",
+      "de": "Um fünf! Und was mache ich bis dahin ohne Hut?",
+      "en": "At five! And what do I do without a hat until then?"
+     },
+     {
+      "who": "Freund",
+      "de": "Du kannst hier unter den Sonnensegeln bleiben.",
+      "en": "You can stay here under the awnings."
+     },
+     {
+      "who": "Touristin",
+      "de": "Jetzt verstehe ich: Die Verkäufer haben auch keinen Hut!",
+      "en": "Now I get it: the shop assistants don’t have a hat either!"
+     }
+    ],
+    "vocab": [
+     {
+      "de": "die Pause",
+      "en": "break"
+     },
+     {
+      "de": "der Hut",
+      "en": "hat"
+     },
+     {
+      "de": "furchtbar",
+      "en": "terrible"
+     },
+     {
+      "de": "aufmachen",
+      "en": "to open"
+     },
+     {
+      "de": "das Sonnensegel",
+      "en": "awning, sun sail"
+     },
+     {
+      "de": "der Verkäufer",
+      "en": "shop assistant"
+     }
+    ]
+   },
+   "B1": {
+    "title": "Zu früh geklatscht",
+    "titleEn": "Clapping too soon",
+    "lines": [
+     {
+      "who": "Tourist",
+      "de": "Endlich Flamenco in Triana! Ich habe Lust, die ganze Zeit mitzuklatschen.",
+      "en": "Flamenco in Triana at last! I feel like clapping along the whole time."
+     },
+     {
+      "who": "Freundin",
+      "de": "Bitte nicht! Das Klatschen gehört zur Musik, deshalb machen das hier die Profis.",
+      "en": "Please don’t! The clapping is part of the music, so the professionals do it here."
+     },
+     {
+      "who": "Tourist",
+      "de": "Und wann darf ich zeigen, dass es mir gefällt?",
+      "en": "And when am I allowed to show that I like it?"
+     },
+     {
+      "who": "Freundin",
+      "de": "Es ist besser, erst am Ende eines Stücks zu klatschen.",
+      "en": "It’s better not to clap until the end of a piece."
+     },
+     {
+      "who": "Tourist",
+      "de": "Aber der Herr neben mir hat gerade mittendrin „Olé!“ gerufen.",
+      "en": "But the gentleman next to me just shouted “Olé!” right in the middle."
+     },
+     {
+      "who": "Freundin",
+      "de": "Der darf das, weil er genau weiß, wann es passt.",
+      "en": "He’s allowed to, because he knows exactly when it’s right."
+     },
+     {
+      "who": "Tourist",
+      "de": "Jetzt ist es ganz still. Also ist es zu Ende: Bravo! Bravo!",
+      "en": "Now it’s completely quiet. So it’s over: bravo! Bravo!"
+     },
+     {
+      "who": "Freundin",
+      "de": "Setz dich wieder hin. Er stimmt nur seine Gitarre.",
+      "en": "Sit down again. He’s only tuning his guitar."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "klatschen",
+      "en": "to clap"
+     },
+     {
+      "de": "der Profi",
+      "en": "professional"
+     },
+     {
+      "de": "das Stück",
+      "en": "piece (of music)"
+     },
+     {
+      "de": "mittendrin",
+      "en": "right in the middle"
+     },
+     {
+      "de": "still",
+      "en": "quiet, silent"
+     },
+     {
+      "de": "stimmen",
+      "en": "to tune (an instrument)"
+     }
+    ]
+   },
+   "B2": {
+    "title": "Die Rechnung am Ärmel",
+    "titleEn": "The bill on your sleeve",
+    "lines": [
+     {
+      "who": "Schwester",
+      "de": "Wir könnten uns doch auch an einen Tisch setzen. Meine Füße würden sich freuen.",
+      "en": "We could sit at a table, you know. My feet would be delighted."
+     },
+     {
+      "who": "Bruder",
+      "de": "Dann würdest du das Beste verpassen: Hier wird die Rechnung mit Kreide auf die Theke geschrieben.",
+      "en": "Then you’d miss the best part: here the bill is written on the counter in chalk."
+     },
+     {
+      "who": "Schwester",
+      "de": "Das mag ja sein, aber eine Rechnung könnte ich auch im Sitzen bewundern.",
+      "en": "That may be so, but I could admire a bill sitting down, too."
+     },
+     {
+      "who": "Bruder",
+      "de": "Das Rinconcillo gibt es seit 1670, und bestimmt ist hier noch niemand im Stehen verhungert.",
+      "en": "The Rinconcillo has been here since 1670, and I’m sure nobody has ever starved standing up."
+     },
+     {
+      "who": "Schwester",
+      "de": "Gut, eine Portion noch. Was hatten wir denn bis jetzt?",
+      "en": "All right, one more portion. What have we had so far?"
+     },
+     {
+      "who": "Bruder",
+      "de": "Steht alles da. Das heißt, es stand da, bevor du dich angelehnt hast.",
+      "en": "It’s all written there. Or rather, it was, before you leaned on it."
+     },
+     {
+      "who": "Schwester",
+      "de": "Oh nein. Jetzt habe ich unser ganzes Abendessen am Ärmel.",
+      "en": "Oh no. Now I’ve got our entire dinner on my sleeve."
+     },
+     {
+      "who": "Bruder",
+      "de": "Sowohl den Schinken als auch den Käse, wenn ich das richtig lese.",
+      "en": "Both the ham and the cheese, if I’m reading it correctly."
+     },
+     {
+      "who": "Schwester",
+      "de": "Dann sollte ich zum Bezahlen wohl einfach den Arm auf die Theke legen.",
+      "en": "Then I suppose I should just put my arm on the counter when we pay."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "die Kreide",
+      "en": "chalk"
+     },
+     {
+      "de": "die Theke",
+      "en": "counter, bar"
+     },
+     {
+      "de": "bewundern",
+      "en": "to admire"
+     },
+     {
+      "de": "sich anlehnen",
+      "en": "to lean on, to lean against"
+     },
+     {
+      "de": "der Ärmel",
+      "en": "sleeve"
+     },
+     {
+      "de": "sowohl … als auch",
+      "en": "both … and"
+     }
+    ]
+   },
+   "C1": {
+    "title": "Zu Pferd auf den Turm",
+    "titleEn": "Up the tower on horseback",
+    "lines": [
+     {
+      "who": "Besucherin",
+      "de": "Rampen statt Treppen in einem Turm! Hat da jemand schon an Rollkoffer gedacht?",
+      "en": "Ramps instead of stairs in a tower! Was somebody already thinking of wheeled suitcases?"
+     },
+     {
+      "who": "Historiker",
+      "de": "Eher an Pferde. Wer zum Gebet rief, sollte die Giralda hinaufreiten können, statt sich hinaufzuquälen.",
+      "en": "Horses, more likely. The person giving the call to prayer was to be able to ride up the Giralda instead of struggling up."
+     },
+     {
+      "who": "Besucherin",
+      "de": "Ein Minarett mit eingebautem Reitweg also. Und das ist historisch belegt?",
+      "en": "So, a minaret with a built-in bridle path. And is there historical evidence for that?"
+     },
+     {
+      "who": "Historiker",
+      "de": "Belegt ist die dafür ausreichende Breite der Rampen, nicht aber ein einziger tatsächlich erfolgter Ritt.",
+      "en": "There is evidence that the ramps are wide enough for it, but not of a single ride that actually took place."
+     },
+     {
+      "who": "Besucherin",
+      "de": "Schade. Und wieso hängen oben dann ausgerechnet Glocken?",
+      "en": "Pity. And why is it bells, of all things, that hang at the top?"
+     },
+     {
+      "who": "Historiker",
+      "de": "Mit der Umwandlung der Moschee in eine Kathedrale wurde auch das Minarett zum Glockenturm.",
+      "en": "When the mosque was converted into a cathedral, the minaret became a bell tower, too."
+     },
+     {
+      "who": "Besucherin",
+      "de": "Dann lasse ich mich jetzt in Gedanken hinauftragen, und zwar im Galopp bis ganz oben.",
+      "en": "Then I shall now have myself carried up in my imagination, at a gallop, all the way to the top."
+     },
+     {
+      "who": "Historiker",
+      "de": "Dort müssen Sie leider absteigen: Auf die fünfunddreißig Rampen folgen siebzehn ganz gewöhnliche Stufen.",
+      "en": "I’m afraid you’ll have to dismount there: the thirty-five ramps are followed by seventeen perfectly ordinary steps."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "die Rampe",
+      "en": "ramp"
+     },
+     {
+      "de": "belegt",
+      "en": "documented, proven"
+     },
+     {
+      "de": "der Ritt",
+      "en": "ride (on horseback)"
+     },
+     {
+      "de": "ausgerechnet",
+      "en": "of all things"
+     },
+     {
+      "de": "die Umwandlung",
+      "en": "conversion, transformation"
+     },
+     {
+      "de": "absteigen",
+      "en": "to dismount"
+     }
+    ]
+   },
+   "C2": {
+    "title": "Nur noch fünf Minuten",
+    "titleEn": "Just five more minutes",
+    "lines": [
+     {
+      "who": "Ehemann",
+      "de": "Du wolltest in fünf Minuten fertig sein. Inzwischen ist meine Rasur nicht mehr ganz frisch.",
+      "en": "You said you’d be ready in five minutes. By now my shave is no longer quite fresh."
+     },
+     {
+      "who": "Ehefrau",
+      "de": "Gut Ding will Weile haben, und dieses Kleid hat mehr Rüschen als du Geduld.",
+      "en": "Good things take time, and this dress has more frills than you have patience."
+     },
+     {
+      "who": "Ehemann",
+      "de": "Um Mitternacht gehen am Festplatz die Lichter an, ob mit oder ohne deine Rüschen.",
+      "en": "At midnight the lights go on at the fairground, with or without your frills."
+     },
+     {
+      "who": "Ehefrau",
+      "de": "Und du willst wirklich in Lackschuhen durch den gelben Sand der Feria? Mutig, mutig.",
+      "en": "And you really want to walk through the yellow sand of the Feria in patent leather shoes? Brave, very brave."
+     },
+     {
+      "who": "Ehemann",
+      "de": "Wo mich der Schuh drückt, weiß ich selbst. Im Moment drängt vor allem die Zeit.",
+      "en": "I know perfectly well where my shoe pinches. Right now it’s time that’s pressing."
+     },
+     {
+      "who": "Ehefrau",
+      "de": "Immer mit der Ruhe. Du hast doch hoffentlich die Einladung für die Caseta eingesteckt?",
+      "en": "Easy now. You have got the invitation for the caseta in your pocket, I hope?"
+     },
+     {
+      "who": "Ehemann",
+      "de": "Die Einladung … Gib mir fünf Minuten.",
+      "en": "The invitation … Give me five minutes."
+     },
+     {
+      "who": "Ehefrau",
+      "de": "Aber gern. Ich sitze so lange hier, in Schale geworfen und wie auf heißen Kohlen.",
+      "en": "With pleasure. I’ll just sit here in the meantime, dressed up to the nines and on tenterhooks."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "die Rüsche",
+      "en": "frill, ruffle"
+     },
+     {
+      "de": "der Lackschuh",
+      "en": "patent leather shoe"
+     },
+     {
+      "de": "wissen, wo der Schuh drückt",
+      "en": "to know where the problem lies"
+     },
+     {
+      "de": "einstecken",
+      "en": "to put in one’s pocket"
+     },
+     {
+      "de": "sich in Schale werfen",
+      "en": "to dress up to the nines"
+     },
+     {
+      "de": "wie auf heißen Kohlen sitzen",
+      "en": "to be on tenterhooks"
+     }
+    ]
+   }
+  },
+  "valencia": {
+   "A1": {
+    "title": "Der Fartón hat Durst",
+    "titleEn": "The fartón is thirsty",
+    "lines": [
+     {
+      "who": "Verkäufer",
+      "de": "Hallo! Was möchten Sie trinken?",
+      "en": "Hi! What would you like to drink?"
+     },
+     {
+      "who": "Kundin",
+      "de": "Eine Horchata, bitte. Ist da Milch drin?",
+      "en": "A horchata, please. Is there milk in it?"
+     },
+     {
+      "who": "Verkäufer",
+      "de": "Nein, nur Erdmandeln, Wasser und Zucker.",
+      "en": "No, just tiger nuts, water and sugar."
+     },
+     {
+      "who": "Kundin",
+      "de": "Prima! Und was ist das lange Gebäck?",
+      "en": "Great! And what’s that long pastry?"
+     },
+     {
+      "who": "Verkäufer",
+      "de": "Ein Fartón. Tauchen Sie ihn in die Horchata!",
+      "en": "A fartón. Dip it in the horchata!"
+     },
+     {
+      "who": "Kundin",
+      "de": "Oh! Er trinkt alles. Noch eine Horchata, bitte!",
+      "en": "Oh! It’s drinking everything. Another horchata, please!"
+     }
+    ],
+    "vocab": [
+     {
+      "de": "trinken",
+      "en": "to drink"
+     },
+     {
+      "de": "die Milch",
+      "en": "milk"
+     },
+     {
+      "de": "die Erdmandel",
+      "en": "tiger nut"
+     },
+     {
+      "de": "der Zucker",
+      "en": "sugar"
+     },
+     {
+      "de": "das Gebäck",
+      "en": "pastry"
+     },
+     {
+      "de": "tauchen",
+      "en": "to dip"
+     }
+    ]
+   },
+   "A2": {
+    "title": "Mitten im Fluss",
+    "titleEn": "In the middle of the river",
+    "lines": [
+     {
+      "who": "Freund",
+      "de": "Endlich! Ich habe dich schon zweimal angerufen. Was machst du?",
+      "en": "At last! I’ve already called you twice. What are you doing?"
+     },
+     {
+      "who": "Freundin",
+      "de": "Ich fahre gerade mit dem Rad durch den Fluss.",
+      "en": "I’m just cycling through the river."
+     },
+     {
+      "who": "Freund",
+      "de": "Durch den Fluss? Bist du ganz nass geworden?",
+      "en": "Through the river? Did you get soaked?"
+     },
+     {
+      "who": "Freundin",
+      "de": "Nein! Hier gibt es kein Wasser, nur Bäume und Wege.",
+      "en": "No! There’s no water here, just trees and paths."
+     },
+     {
+      "who": "Freund",
+      "de": "Und wo ist der Fluss geblieben?",
+      "en": "So where has the river gone?"
+     },
+     {
+      "who": "Freundin",
+      "de": "Der Turia fließt jetzt außen herum. Hier ist ein Park.",
+      "en": "The Turia flows round the outside now. Here it’s a park."
+     },
+     {
+      "who": "Freund",
+      "de": "Ach so. Dann packe ich die Handtücher wieder aus.",
+      "en": "Oh, right. Then I’ll unpack the towels again."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "anrufen",
+      "en": "to call, to phone"
+     },
+     {
+      "de": "das Rad",
+      "en": "bike"
+     },
+     {
+      "de": "der Fluss",
+      "en": "river"
+     },
+     {
+      "de": "nass",
+      "en": "wet"
+     },
+     {
+      "de": "fließen",
+      "en": "to flow"
+     },
+     {
+      "de": "auspacken",
+      "en": "to unpack"
+     }
+    ]
+   },
+   "B1": {
+    "title": "Und die Zwiebel?",
+    "titleEn": "And the onion?",
+    "lines": [
+     {
+      "who": "Freundin",
+      "de": "Meine Eltern kommen gleich. Was machst du denn da mit der Zwiebel?",
+      "en": "My parents will be here any minute. What are you doing with that onion?"
+     },
+     {
+      "who": "Freund",
+      "de": "Die kommt in die Paella, weil Zwiebeln einfach überall gut schmecken.",
+      "en": "It’s going in the paella, because onions simply taste good in everything."
+     },
+     {
+      "who": "Freundin",
+      "de": "Hier nicht! Zwiebeln geben Wasser ab, und deshalb wird der Reis matschig.",
+      "en": "Not here! Onions give off water, and that makes the rice mushy."
+     },
+     {
+      "who": "Freund",
+      "de": "Und die Erbsen, die ich extra gekauft habe?",
+      "en": "And the peas that I bought specially?"
+     },
+     {
+      "who": "Freundin",
+      "de": "Die auch nicht. Nimm Huhn, Kaninchen und grüne Bohnen, so wie meine Oma.",
+      "en": "Not those either. Use chicken, rabbit and green beans, like my grandma."
+     },
+     {
+      "who": "Freund",
+      "de": "Zum Glück habe ich noch die Chorizo, die dein Vater so gern isst.",
+      "en": "Luckily I’ve still got the chorizo that your father likes so much."
+     },
+     {
+      "who": "Freundin",
+      "de": "Dann leg sie auf ein Brot, aber bitte nicht in die Pfanne!",
+      "en": "Then put it on some bread, but please not in the pan!"
+     },
+     {
+      "who": "Freund",
+      "de": "Und die Zwiebel, wegen der ich schon die ganze Zeit weine?",
+      "en": "And the onion that I’ve been crying over all this time?"
+     }
+    ],
+    "vocab": [
+     {
+      "de": "die Zwiebel",
+      "en": "onion"
+     },
+     {
+      "de": "matschig",
+      "en": "mushy"
+     },
+     {
+      "de": "die Erbse",
+      "en": "pea"
+     },
+     {
+      "de": "das Kaninchen",
+      "en": "rabbit"
+     },
+     {
+      "de": "die Pfanne",
+      "en": "pan"
+     },
+     {
+      "de": "weinen",
+      "en": "to cry"
+     }
+    ]
+   },
+   "B2": {
+    "title": "Und dann ein Streichholz",
+    "titleEn": "And then a match",
+    "lines": [
+     {
+      "who": "Zuschauer",
+      "de": "Ein ganzes Jahr Arbeit, und heute Nacht wird alles verbrannt. Ich könnte das nicht.",
+      "en": "A whole year’s work, and tonight it all gets burnt. I couldn’t do it."
+     },
+     {
+      "who": "Zuschauerin",
+      "de": "Gerade das gefällt mir an den Fallas. Stell dir vor, man müsste die Figuren alle aufheben!",
+      "en": "That’s exactly what I like about the Fallas. Imagine having to keep all those figures!"
+     },
+     {
+      "who": "Zuschauer",
+      "de": "Man könnte doch wenigstens die schönsten retten, statt zuzusehen, wie sie in Flammen aufgehen.",
+      "en": "They could at least save the most beautiful ones instead of watching them go up in flames."
+     },
+     {
+      "who": "Zuschauerin",
+      "de": "Das wird ja gemacht: Das Publikum stimmt ab, und die Gewinner kommen ins Museum.",
+      "en": "They do: the public votes, and the winners go to the museum."
+     },
+     {
+      "who": "Zuschauer",
+      "de": "Wenn ich Künstler wäre, würde ich vor der Abstimmung kein Auge zutun.",
+      "en": "If I were an artist, I wouldn’t sleep a wink before the vote."
+     },
+     {
+      "who": "Zuschauerin",
+      "de": "Und wenn du selbst etwas ins Feuer werfen dürftest?",
+      "en": "And what if you were allowed to throw something into the fire yourself?"
+     },
+     {
+      "who": "Zuschauer",
+      "de": "Dann würde ich natürlich verzichten. Obwohl … meine alten Steuerunterlagen würden bestimmt wunderbar brennen.",
+      "en": "Then I’d decline, of course. Although … I bet my old tax papers would burn beautifully."
+     },
+     {
+      "who": "Zuschauerin",
+      "de": "Siehst du! Und eben wolltest du noch alles aufheben.",
+      "en": "You see! And a moment ago you wanted to keep everything."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "verbrennen",
+      "en": "to burn"
+     },
+     {
+      "de": "aufheben",
+      "en": "to keep; to pick up"
+     },
+     {
+      "de": "retten",
+      "en": "to save, to rescue"
+     },
+     {
+      "de": "abstimmen",
+      "en": "to vote"
+     },
+     {
+      "de": "kein Auge zutun",
+      "en": "not to sleep a wink"
+     },
+     {
+      "de": "die Steuerunterlagen (Plural)",
+      "en": "tax papers"
+     }
+    ]
+   },
+   "C1": {
+    "title": "Ein Gericht ohne Papier",
+    "titleEn": "A court without paper",
+    "lines": [
+     {
+      "who": "Juristin",
+      "de": "Donnerstag, Punkt zwölf, vor dem Portal der Kathedrale. Und hier tagt wirklich ein Gericht?",
+      "en": "Thursday, twelve on the dot, outside the cathedral door. And a court really sits here?"
+     },
+     {
+      "who": "Reiseleiter",
+      "de": "Angeblich sogar das älteste der Welt, zuständig für Streit um das Wasser zur Bewässerung der Felder.",
+      "en": "Supposedly even the oldest in the world, responsible for disputes over the water used to irrigate the fields."
+     },
+     {
+      "who": "Juristin",
+      "de": "Und wo sind die Akten? Bei uns füllt ein einziger Gartenzaun drei Ordner.",
+      "en": "And where are the files? Back home a single garden fence fills three folders."
+     },
+     {
+      "who": "Reiseleiter",
+      "de": "Es gibt keine. Verhandelt wird ausschließlich mündlich, und zwar auf Valencianisch.",
+      "en": "There aren’t any. Proceedings are exclusively oral, and in Valencian at that."
+     },
+     {
+      "who": "Juristin",
+      "de": "Aber gegen das Urteil wird man doch wenigstens Berufung einlegen können!",
+      "en": "But surely one can at least appeal against the verdict!"
+     },
+     {
+      "who": "Reiseleiter",
+      "de": "Nein, es gilt als unanfechtbar. Das Wort erteilt der Vorsitzende übrigens mit dem Fuß.",
+      "en": "No, it’s considered final. Incidentally, the presiding judge gives people the floor with his foot."
+     },
+     {
+      "who": "Juristin",
+      "de": "Mit dem Fuß! Und warum stehen jetzt alle schon wieder auf?",
+      "en": "With his foot! And why are they all getting up again already?"
+     },
+     {
+      "who": "Reiseleiter",
+      "de": "Mangels Streit. Getagt wird auch ohne Klage, nur der Feierabend beginnt dann etwas früher.",
+      "en": "For lack of a dispute. They sit even without a case, only then they knock off a little earlier."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "tagen",
+      "en": "to sit, to be in session"
+     },
+     {
+      "de": "zuständig für",
+      "en": "responsible for"
+     },
+     {
+      "de": "die Akte",
+      "en": "file"
+     },
+     {
+      "de": "Berufung einlegen",
+      "en": "to appeal (against a verdict)"
+     },
+     {
+      "de": "unanfechtbar",
+      "en": "incontestable, final"
+     },
+     {
+      "de": "mangels",
+      "en": "for lack of"
+     }
+    ]
+   },
+   "C2": {
+    "title": "Reis mit Sachen",
+    "titleEn": "Rice with things",
+    "lines": [
+     {
+      "who": "Anklägerin",
+      "de": "Dem Angeklagten wird vorgeworfen, eine Reispfanne mit Würstchen öffentlich als Paella bezeichnet zu haben.",
+      "en": "The defendant is accused of having publicly described a rice dish with sausages as paella."
+     },
+     {
+      "who": "Angeklagter",
+      "de": "Öffentlich? Das war unsere Dachterrasse, und getrunken hatten zu dem Zeitpunkt alle.",
+      "en": "Publicly? That was our roof terrace, and by that point everyone had been drinking."
+     },
+     {
+      "who": "Anklägerin",
+      "de": "Unser Nachbar hat das Foto gesehen. Er ist Valencianer und spricht mit mir nur noch übers Wetter.",
+      "en": "Our neighbour saw the photo. He’s a Valencian and now talks to me about nothing but the weather."
+     },
+     {
+      "who": "Angeklagter",
+      "de": "Ich plädiere auf mildernde Umstände: In Dortmund hat sich nie jemand beschwert.",
+      "en": "I plead mitigating circumstances: nobody in Dortmund ever complained."
+     },
+     {
+      "who": "Anklägerin",
+      "de": "Dortmund hat auch keine Reisfelder vor der Haustür. Hier nimmt man so etwas persönlich.",
+      "en": "Dortmund doesn’t have rice fields on its doorstep either. Here they take that kind of thing personally."
+     },
+     {
+      "who": "Angeklagter",
+      "de": "Dann nenne ich es eben „Reis mit Sachen“, so wie ihr es hinter meinem Rücken tut.",
+      "en": "Then I’ll just call it “rice with things”, the way you all do behind my back."
+     },
+     {
+      "who": "Anklägerin",
+      "de": "Damit könnte das Gericht leben. Zuvor wäre allerdings noch eine Probe sicherzustellen, reine Formsache.",
+      "en": "The court could live with that. First, however, a sample would have to be secured, purely a formality."
+     },
+     {
+      "who": "Angeklagter",
+      "de": "Das ist schon Ihr dritter Teller, Frau Staatsanwältin.",
+      "en": "That’s already your third plate, Madam Prosecutor."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "der Angeklagte",
+      "en": "defendant"
+     },
+     {
+      "de": "jemandem etwas vorwerfen",
+      "en": "to accuse somebody of something"
+     },
+     {
+      "de": "mildernde Umstände (Plural)",
+      "en": "mitigating circumstances"
+     },
+     {
+      "de": "etwas persönlich nehmen",
+      "en": "to take something personally"
+     },
+     {
+      "de": "sicherstellen",
+      "en": "to secure, to seize"
+     },
+     {
+      "de": "die Formsache",
+      "en": "formality"
+     }
+    ]
+   }
+  },
+  "palma": {
+   "A1": {
+    "title": "Kein Platz für den Koffer",
+    "titleEn": "No room for the suitcase",
+    "lines": [
+     {
+      "who": "Verkäufer",
+      "de": "Möchten Sie die kleine oder die große Ensaimada?",
+      "en": "Would you like the small or the large ensaimada?"
+     },
+     {
+      "who": "Kundin",
+      "de": "Die große, bitte. Ich fliege heute nach Köln.",
+      "en": "The large one, please. I’m flying to Cologne today."
+     },
+     {
+      "who": "Verkäufer",
+      "de": "Bitte schön. Die Schachtel ist ein bisschen groß.",
+      "en": "Here you are. The box is a little big."
+     },
+     {
+      "who": "Kundin",
+      "de": "Oh! Sie ist so groß wie mein Koffer.",
+      "en": "Oh! It’s as big as my suitcase."
+     },
+     {
+      "who": "Verkäufer",
+      "de": "Haben Sie denn noch mehr Gepäck?",
+      "en": "Do you have any more luggage, then?"
+     },
+     {
+      "who": "Kundin",
+      "de": "Nein. Meine Kleidung bleibt auf Mallorca!",
+      "en": "No. My clothes are staying in Mallorca!"
+     }
+    ],
+    "vocab": [
+     {
+      "de": "klein",
+      "en": "small"
+     },
+     {
+      "de": "fliegen",
+      "en": "to fly"
+     },
+     {
+      "de": "die Schachtel",
+      "en": "box"
+     },
+     {
+      "de": "der Koffer",
+      "en": "suitcase"
+     },
+     {
+      "de": "das Gepäck",
+      "en": "luggage"
+     },
+     {
+      "de": "die Kleidung",
+      "en": "clothes"
+     }
+    ]
+   },
+   "A2": {
+    "title": "Dreizehn Tunnel",
+    "titleEn": "Thirteen tunnels",
+    "lines": [
+     {
+      "who": "Reisende",
+      "de": "Aufwachen! Wir sind in Sóller angekommen.",
+      "en": "Wake up! We’ve arrived in Sóller."
+     },
+     {
+      "who": "Reisender",
+      "de": "Was? Wir sind doch gerade erst in Palma abgefahren!",
+      "en": "What? But we’ve only just left Palma!"
+     },
+     {
+      "who": "Reisende",
+      "de": "Vor einer Stunde. Du bist sofort eingeschlafen.",
+      "en": "An hour ago. You fell asleep straight away."
+     },
+     {
+      "who": "Reisender",
+      "de": "Oh nein! Was habe ich denn verpasst?",
+      "en": "Oh no! So what did I miss?"
+     },
+     {
+      "who": "Reisende",
+      "de": "Die Berge, den schönen alten Holzzug und dreizehn Tunnel.",
+      "en": "The mountains, the lovely old wooden train and thirteen tunnels."
+     },
+     {
+      "who": "Reisender",
+      "de": "Tunnel? Da ist es doch sowieso dunkel.",
+      "en": "Tunnels? It’s dark in those anyway."
+     },
+     {
+      "who": "Reisende",
+      "de": "Genau. Für dich war es ein einziger langer Tunnel.",
+      "en": "Exactly. For you it was one single long tunnel."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "aufwachen",
+      "en": "to wake up"
+     },
+     {
+      "de": "abfahren",
+      "en": "to depart, to leave"
+     },
+     {
+      "de": "einschlafen",
+      "en": "to fall asleep"
+     },
+     {
+      "de": "verpassen",
+      "en": "to miss"
+     },
+     {
+      "de": "der Berg",
+      "en": "mountain"
+     },
+     {
+      "de": "dunkel",
+      "en": "dark"
+     }
+    ]
+   },
+   "B1": {
+    "title": "Wo fängt ein rundes Schloss an?",
+    "titleEn": "Where does a round castle begin?",
+    "lines": [
+     {
+      "who": "Touristin",
+      "de": "Da steht wieder der Herr, der uns vorhin so nett gegrüßt hat.",
+      "en": "There’s that gentleman again who greeted us so nicely earlier."
+     },
+     {
+      "who": "Tourist",
+      "de": "Stimmt. Und das ist die Tür, durch die wir gekommen sind.",
+      "en": "You’re right. And that’s the door we came in through."
+     },
+     {
+      "who": "Touristin",
+      "de": "Wie kann man sich in einem Schloss verlaufen, das gar keine Ecken hat?",
+      "en": "How can you get lost in a castle that has no corners at all?"
+     },
+     {
+      "who": "Tourist",
+      "de": "Wir haben uns nicht verlaufen. Bellver ist rund, deshalb hört es einfach nicht auf.",
+      "en": "We haven’t got lost. Bellver is round, so it just doesn’t stop."
+     },
+     {
+      "who": "Touristin",
+      "de": "Und wo fängt es an? Ich suche den Raum, in dem man beginnen soll.",
+      "en": "And where does it start? I’m looking for the room you’re supposed to begin in."
+     },
+     {
+      "who": "Tourist",
+      "de": "Du kannst überall anfangen. Das ist der Vorteil, den runde Schlösser haben.",
+      "en": "You can start anywhere. That’s the advantage that round castles have."
+     },
+     {
+      "who": "Touristin",
+      "de": "Die Gefangenen, die früher hier saßen, haben das bestimmt anders gesehen.",
+      "en": "The prisoners who used to be held here surely saw that differently."
+     },
+     {
+      "who": "Tourist",
+      "de": "Komm weiter. Der Herr grüßt schon zum dritten Mal.",
+      "en": "Come on. The gentleman is greeting us for the third time."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "grüßen",
+      "en": "to greet, to say hello"
+     },
+     {
+      "de": "sich verlaufen",
+      "en": "to get lost"
+     },
+     {
+      "de": "rund",
+      "en": "round"
+     },
+     {
+      "de": "aufhören",
+      "en": "to stop, to end"
+     },
+     {
+      "de": "der Vorteil",
+      "en": "advantage"
+     },
+     {
+      "de": "der Gefangene",
+      "en": "prisoner"
+     }
+    ]
+   },
+   "B2": {
+    "title": "Dir zuliebe",
+    "titleEn": "For your sake",
+    "lines": [
+     {
+      "who": "Urlauber",
+      "de": "Wenn du unbedingt wandern willst, komme ich morgen eben mit in die Tramuntana.",
+      "en": "If you’re dead set on hiking, then I’ll come along to the Tramuntana tomorrow."
+     },
+     {
+      "who": "Urlauberin",
+      "de": "Ich? Ich dachte, du wolltest in die Berge! Ich läge viel lieber am Strand.",
+      "en": "Me? I thought you wanted to go to the mountains! I’d much rather be lying on the beach."
+     },
+     {
+      "who": "Urlauber",
+      "de": "Wieso hast du dann im August Wanderschuhe eingepackt?",
+      "en": "Then why did you pack hiking boots in August?"
+     },
+     {
+      "who": "Urlauberin",
+      "de": "Weil du sie mir geschenkt hast. Es wäre unhöflich gewesen, sie zu Hause zu lassen.",
+      "en": "Because you gave them to me. It would have been rude to leave them at home."
+     },
+     {
+      "who": "Urlauber",
+      "de": "Bei dreißig Grad würde ich ehrlich gesagt nicht einmal zum Bäcker wandern.",
+      "en": "At thirty degrees, to be honest, I wouldn’t even hike to the bakery."
+     },
+     {
+      "who": "Urlauberin",
+      "de": "Dann wären wir uns ja einig: Strand, Schatten und kein einziger Höhenmeter.",
+      "en": "Then we’d be in agreement: beach, shade and not a single metre of climbing."
+     },
+     {
+      "who": "Urlauber",
+      "de": "Es gäbe da allerdings die Bucht von Deià, vom Dorf nur eine halbe Stunde zu Fuß.",
+      "en": "There is the cove at Deià, though, only half an hour on foot from the village."
+     },
+     {
+      "who": "Urlauberin",
+      "de": "Bergab klingt das wunderbar. Und wie kämen wir wieder hinauf?",
+      "en": "Downhill, that sounds wonderful. And how would we get back up?"
+     },
+     {
+      "who": "Urlauber",
+      "de": "Entweder zu Fuß oder gar nicht. Ich wäre für gar nicht.",
+      "en": "Either on foot or not at all. I’d be in favour of not at all."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "unbedingt",
+      "en": "absolutely, at all costs"
+     },
+     {
+      "de": "sich einig sein",
+      "en": "to agree, to be in agreement"
+     },
+     {
+      "de": "der Schatten",
+      "en": "shade"
+     },
+     {
+      "de": "der Höhenmeter",
+      "en": "metre of altitude"
+     },
+     {
+      "de": "die Bucht",
+      "en": "cove, bay"
+     },
+     {
+      "de": "entweder … oder",
+      "en": "either … or"
+     }
+    ]
+   },
+   "C1": {
+    "title": "Von der Acht zur Null",
+    "titleEn": "From eight to zero",
+    "lines": [
+     {
+      "who": "Besucherin",
+      "de": "Halb neun an einem Februarmorgen, und die Kathedrale ist voll. Worauf warten all diese Leute?",
+      "en": "Half past eight on a February morning, and the cathedral is full. What are all these people waiting for?"
+     },
+     {
+      "who": "Kunsthistoriker",
+      "de": "Auf eine Acht aus Licht. Zu sehen ist sie nur heute und noch einmal im November.",
+      "en": "For a figure eight made of light. It can only be seen today and once more in November."
+     },
+     {
+      "who": "Besucherin",
+      "de": "Und wer malt die an die Wand?",
+      "en": "And who paints it on the wall?"
+     },
+     {
+      "who": "Kunsthistoriker",
+      "de": "Die Sonne. Das tief einfallende Licht wirft das große Rosettenfenster als farbigen Kreis auf die gegenüberliegende Wand.",
+      "en": "The sun. The low light coming in casts the great rose window on to the opposite wall as a coloured circle."
+     },
+     {
+      "who": "Besucherin",
+      "de": "Das wäre für mich erst eine halbe Acht.",
+      "en": "To my mind that would only be half an eight."
+     },
+     {
+      "who": "Kunsthistoriker",
+      "de": "Die andere Hälfte sitzt genau darüber: ein kleineres Fenster, unter dem der Lichtkreis für wenige Minuten stehen bleibt.",
+      "en": "The other half is directly above it: a smaller window, beneath which the circle of light rests for a few minutes."
+     },
+     {
+      "who": "Besucherin",
+      "de": "Und wenn ausgerechnet heute Wolken aufziehen?",
+      "en": "And what if clouds move in today of all days?"
+     },
+     {
+      "who": "Kunsthistoriker",
+      "de": "Dann bleibt von der Acht nur die obere Null. Aber auch die ist ausgesprochen hübsch.",
+      "en": "Then all that’s left of the eight is the upper zero. But that’s decidedly pretty, too."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "das Rosettenfenster",
+      "en": "rose window"
+     },
+     {
+      "de": "einfallen",
+      "en": "to shine in, to enter (of light)"
+     },
+     {
+      "de": "gegenüberliegend",
+      "en": "opposite"
+     },
+     {
+      "de": "der Kreis",
+      "en": "circle"
+     },
+     {
+      "de": "aufziehen",
+      "en": "to gather, to move in (of clouds)"
+     },
+     {
+      "de": "ausgesprochen",
+      "en": "decidedly, extremely"
+     }
+    ]
+   },
+   "C2": {
+    "title": "Aber das bleibt unter uns",
+    "titleEn": "But that stays between us",
+    "lines": [
+     {
+      "who": "Stammgast",
+      "de": "Ich kenne ja noch ein ganz ruhiges Mallorca. Aber das bleibt bitte unter uns.",
+      "en": "I still know a really quiet Mallorca, you see. But please keep that between us."
+     },
+     {
+      "who": "Wirtin",
+      "de": "Selbstverständlich. Das haben mir diese Woche auch erst sechs andere Gäste anvertraut.",
+      "en": "Of course. Only six other guests have confided that to me this week."
+     },
+     {
+      "who": "Stammgast",
+      "de": "Ich spreche von einer winzigen Bucht im Südosten. Platz für hundert Handtücher, mehr nicht.",
+      "en": "I’m talking about a tiny cove in the south-east. Room for a hundred towels, no more."
+     },
+     {
+      "who": "Wirtin",
+      "de": "Ach, Caló des Moro. Da sollen an manchen Tagen viertausend Leute die Einsamkeit genießen.",
+      "en": "Ah, Caló des Moro. They say that on some days four thousand people enjoy the solitude there."
+     },
+     {
+      "who": "Stammgast",
+      "de": "Dann hat jemand geplaudert. Zu meiner Zeit stand die Bucht in keinem Prospekt.",
+      "en": "Then somebody has blabbed. In my day the cove wasn’t in any brochure."
+     },
+     {
+      "who": "Wirtin",
+      "de": "Heute auch nicht mehr, die Behörden haben ihre Fotos gelöscht. Ihres steht allerdings noch im Netz.",
+      "en": "Nor is it any more, the authorities have deleted their photos. Yours is still online, though."
+     },
+     {
+      "who": "Stammgast",
+      "de": "Das ist nur für enge Freunde. Es sind kaum neunhundert.",
+      "en": "That’s just for close friends. There are barely nine hundred of them."
+     },
+     {
+      "who": "Wirtin",
+      "de": "Dann verrate ich Ihnen auch etwas: Palma, diese Terrasse, im Januar. Aber wehe, Sie laden das hoch!",
+      "en": "Then I’ll tell you a secret, too: Palma, this terrace, in January. But don’t you dare upload it!"
+     }
+    ],
+    "vocab": [
+     {
+      "de": "jemandem etwas anvertrauen",
+      "en": "to confide something to somebody"
+     },
+     {
+      "de": "winzig",
+      "en": "tiny"
+     },
+     {
+      "de": "die Einsamkeit",
+      "en": "solitude"
+     },
+     {
+      "de": "plaudern",
+      "en": "to chat; to blab"
+     },
+     {
+      "de": "löschen",
+      "en": "to delete"
+     },
+     {
+      "de": "verraten",
+      "en": "to reveal, to give away"
+     }
+    ]
+   }
+  },
+  "santiago": {
+   "A1": {
+    "title": "Der letzte Stempel",
+    "titleEn": "The last stamp",
+    "lines": [
+     {
+      "who": "Mitarbeiterin",
+      "de": "Hallo! Ist das Ihr erster Stempel?",
+      "en": "Hello! Is this your first stamp?"
+     },
+     {
+      "who": "Pilger",
+      "de": "Nein, das ist mein letzter!",
+      "en": "No, it’s my last!"
+     },
+     {
+      "who": "Mitarbeiterin",
+      "de": "Wunderbar! Und woher kommen Sie?",
+      "en": "Wonderful! And where have you come from?"
+     },
+     {
+      "who": "Pilger",
+      "de": "Aus Sarria. Zu Fuß! Über hundert Kilometer!",
+      "en": "From Sarria. On foot! Over a hundred kilometres!"
+     },
+     {
+      "who": "Mitarbeiterin",
+      "de": "Bravo! Möchten Sie einen Stuhl?",
+      "en": "Well done! Would you like a chair?"
+     },
+     {
+      "who": "Pilger",
+      "de": "Lieber nicht. Sonst stehe ich nie wieder auf!",
+      "en": "Better not. Otherwise I’ll never get up again!"
+     }
+    ],
+    "vocab": [
+     {
+      "de": "der Stempel",
+      "en": "stamp"
+     },
+     {
+      "de": "letzte",
+      "en": "last"
+     },
+     {
+      "de": "woher",
+      "en": "where from"
+     },
+     {
+      "de": "der Fuß",
+      "en": "foot"
+     },
+     {
+      "de": "der Stuhl",
+      "en": "chair"
+     },
+     {
+      "de": "aufstehen",
+      "en": "to get up"
+     }
+    ]
+   },
+   "A2": {
+    "title": "Ohne Rucksack",
+    "titleEn": "Without a rucksack",
+    "lines": [
+     {
+      "who": "Pilgerin",
+      "de": "Sag mal, wo ist eigentlich dein Rucksack?",
+      "en": "Tell me, where’s your rucksack, actually?"
+     },
+     {
+      "who": "Pilger",
+      "de": "Oh nein! Ich habe ihn am Bahnhof stehen lassen!",
+      "en": "Oh no! I left it at the station!"
+     },
+     {
+      "who": "Pilgerin",
+      "de": "Du hast ihn fünf Wochen getragen! Und jetzt vergessen?",
+      "en": "You carried it for five weeks! And now you’ve forgotten it?"
+     },
+     {
+      "who": "Pilger",
+      "de": "Ich habe nur schnell die Fahrkarte nach Hause gekauft.",
+      "en": "I just quickly bought the ticket home."
+     },
+     {
+      "who": "Pilgerin",
+      "de": "Dann ruf dort an und hol ihn sofort ab!",
+      "en": "Then call them and go and get it right now!"
+     },
+     {
+      "who": "Pilger",
+      "de": "Sofort? Wir wollten doch jetzt in die Kathedrale gehen.",
+      "en": "Right now? But we wanted to go to the cathedral now."
+     },
+     {
+      "who": "Pilgerin",
+      "de": "Gut, später. Mit Rucksack darfst du da sowieso nicht rein.",
+      "en": "All right, later. You’re not allowed in there with a rucksack anyway."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "der Rucksack",
+      "en": "rucksack, backpack"
+     },
+     {
+      "de": "tragen",
+      "en": "to carry, to wear"
+     },
+     {
+      "de": "vergessen",
+      "en": "to forget"
+     },
+     {
+      "de": "die Fahrkarte",
+      "en": "ticket"
+     },
+     {
+      "de": "abholen",
+      "en": "to pick up, to collect"
+     },
+     {
+      "de": "die Kathedrale",
+      "en": "cathedral"
+     }
+    ]
+   },
+   "B1": {
+    "title": "Der trockene Weg",
+    "titleEn": "The dry way",
+    "lines": [
+     {
+      "who": "Studentin",
+      "de": "Es regnet seit drei Tagen, und du hast nicht mal einen Schirm dabei!",
+      "en": "It’s been raining for three days and you haven’t even got an umbrella with you!"
+     },
+     {
+      "who": "Mitbewohner",
+      "de": "Brauche ich nicht, weil ich in der Rúa do Vilar unter den Arkaden gehe.",
+      "en": "I don’t need one, because I walk under the arcades in Rúa do Vilar."
+     },
+     {
+      "who": "Studentin",
+      "de": "Du kommst also immer trocken an, obwohl du nie pünktlich bist?",
+      "en": "So you always arrive dry, although you’re never on time?"
+     },
+     {
+      "who": "Mitbewohner",
+      "de": "Ich bin nicht pünktlich, weil der trockene Weg länger ist.",
+      "en": "I’m not on time because the dry way is longer."
+     },
+     {
+      "who": "Studentin",
+      "de": "Und warum schimpft hier eigentlich niemand über das Wetter?",
+      "en": "And why does nobody here actually grumble about the weather?"
+     },
+     {
+      "who": "Mitbewohner",
+      "de": "Weil wir es gewohnt sind. Für feinen Regen haben wir ein eigenes Wort: Orballo.",
+      "en": "Because we’re used to it. We have a word of our own for fine rain: orballo."
+     },
+     {
+      "who": "Studentin",
+      "de": "Schön. Morgen soll übrigens den ganzen Tag die Sonne scheinen.",
+      "en": "Lovely. By the way, it’s supposed to be sunny all day tomorrow."
+     },
+     {
+      "who": "Mitbewohner",
+      "de": "Oh je, da brauche ich eine neue Ausrede.",
+      "en": "Oh dear, I’ll need a new excuse."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "der Schirm",
+      "en": "umbrella"
+     },
+     {
+      "de": "die Arkade",
+      "en": "arcade, covered walkway"
+     },
+     {
+      "de": "pünktlich",
+      "en": "on time"
+     },
+     {
+      "de": "schimpfen",
+      "en": "to grumble, to complain"
+     },
+     {
+      "de": "etwas gewohnt sein",
+      "en": "to be used to something"
+     },
+     {
+      "de": "die Ausrede",
+      "en": "excuse"
+     }
+    ]
+   },
+   "B2": {
+    "title": "Bis ans Ende der Welt",
+    "titleEn": "To the end of the world",
+    "lines": [
+     {
+      "who": "Pilger",
+      "de": "Noch neunzig Kilometer, dann wären wir in Finisterre, am Ende der Welt.",
+      "en": "Another ninety kilometres and we’d be in Finisterre, at the end of the world."
+     },
+     {
+      "who": "Pilgerin",
+      "de": "Meine Knie waren heute Morgen schon am Ende der Welt.",
+      "en": "My knees were already at the end of the world this morning."
+     },
+     {
+      "who": "Pilger",
+      "de": "Wenn wir jetzt aufgäben, würden wir uns ewig darüber ärgern.",
+      "en": "If we gave up now, we’d be annoyed about it for ever."
+     },
+     {
+      "who": "Pilgerin",
+      "de": "Du vielleicht. Ich würde mich in die Badewanne legen und nie wieder herauskommen.",
+      "en": "You might. I’d get into the bath and never come out again."
+     },
+     {
+      "who": "Pilger",
+      "de": "Dort steht ein Kilometerstein, auf dem nur noch eine Null zu lesen ist.",
+      "en": "There’s a kilometre stone there with nothing but a zero left on it."
+     },
+     {
+      "who": "Pilgerin",
+      "de": "Null Kilometer würde ich heute sogar noch schaffen.",
+      "en": "Zero kilometres I could even manage today."
+     },
+     {
+      "who": "Pilger",
+      "de": "Und was wäre, wenn ich allein ginge und dir jeden Abend ein Foto schickte?",
+      "en": "And what if I went on my own and sent you a photo every evening?"
+     },
+     {
+      "who": "Pilgerin",
+      "de": "Nicht nötig. Ich säße längst dort im Café. Es fährt nämlich ein Bus.",
+      "en": "No need. I’d have been sitting in a café there for ages. There’s a bus, you see."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "das Knie",
+      "en": "knee"
+     },
+     {
+      "de": "sich ärgern über",
+      "en": "to be annoyed about"
+     },
+     {
+      "de": "ewig",
+      "en": "for ever, eternally"
+     },
+     {
+      "de": "der Kilometerstein",
+      "en": "kilometre stone"
+     },
+     {
+      "de": "schaffen",
+      "en": "to manage"
+     },
+     {
+      "de": "die Badewanne",
+      "en": "bathtub"
+     }
+    ]
+   },
+   "C1": {
+    "title": "In der Flugbahn",
+    "titleEn": "In the flight path",
+    "lines": [
+     {
+      "who": "Besucher",
+      "de": "Dieses Weihrauchfass ist ja fast so groß wie meine Tochter. Und das wird ernsthaft geschwungen?",
+      "en": "That censer is almost as big as my daughter. And they seriously swing it?"
+     },
+     {
+      "who": "Stadtführerin",
+      "de": "An hohen Feiertagen, ja. Bewegt werden die dreiundfünfzig Kilo von acht Männern an einem Seil.",
+      "en": "On major feast days, yes. Its fifty-three kilos are set in motion by eight men on a rope."
+     },
+     {
+      "who": "Besucher",
+      "de": "Wozu der Aufwand? Für ein bisschen Rauch hätte es auch eine Nummer kleiner getan.",
+      "en": "Why all the effort? For a bit of smoke, something a size smaller would have done."
+     },
+     {
+      "who": "Stadtführerin",
+      "de": "Der Überlieferung nach half der Rauch gegen den Geruch der hier übernachtenden, lange ungewaschenen Pilger.",
+      "en": "According to tradition, the smoke helped against the smell of the long-unwashed pilgrims who slept here."
+     },
+     {
+      "who": "Besucher",
+      "de": "Verstehe, ein Deo für die ganze Kathedrale. Und dabei ist nie etwas passiert?",
+      "en": "I see, a deodorant for the whole cathedral. And nothing ever went wrong?"
+     },
+     {
+      "who": "Stadtführerin",
+      "de": "Doch. Beim Besuch Katharinas von Aragón 1499 löste es sich und flog aus der Kirche hinaus.",
+      "en": "Oh yes. During Catherine of Aragon’s visit in 1499 it came loose and flew right out of the church."
+     },
+     {
+      "who": "Besucher",
+      "de": "Um Himmels willen! Wurde jemand verletzt?",
+      "en": "Good heavens! Was anyone hurt?"
+     },
+     {
+      "who": "Stadtführerin",
+      "de": "Niemand. Trotzdem wäre ich Ihnen dankbar, wenn Sie einen Schritt zurückträten.",
+      "en": "No one. Even so, I’d be grateful if you took a step back."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "das Weihrauchfass",
+      "en": "censer, incense burner"
+     },
+     {
+      "de": "schwingen",
+      "en": "to swing"
+     },
+     {
+      "de": "der Aufwand",
+      "en": "effort, expense"
+     },
+     {
+      "de": "die Überlieferung",
+      "en": "tradition, what has been handed down"
+     },
+     {
+      "de": "sich lösen",
+      "en": "to come loose"
+     },
+     {
+      "de": "zurücktreten",
+      "en": "to step back"
+     }
+    ]
+   },
+   "C2": {
+    "title": "Das Pflaster sitzt links",
+    "titleEn": "The plaster is on the left",
+    "lines": [
+     {
+      "who": "Pilgerin",
+      "de": "Fast achthundert Kilometer, und du siehst aus wie frisch aus dem Wellnesshotel. Respekt.",
+      "en": "Almost eight hundred kilometres, and you look as if you’ve just come out of a spa hotel. Impressive."
+     },
+     {
+      "who": "Pilger",
+      "de": "Alles eine Frage der inneren Haltung. Deine Blase ist übrigens auch bemerkenswert ordentlich verklebt.",
+      "en": "It’s all a question of inner attitude. Your blister is remarkably neatly dressed too, by the way."
+     },
+     {
+      "who": "Pilgerin",
+      "de": "Die ist echt, falls du das andeuten willst. Ich habe sie mir redlich verdient.",
+      "en": "It’s real, if that’s what you’re hinting at. I earned it fair and square."
+     },
+     {
+      "who": "Pilger",
+      "de": "Gewiss. Das Pflaster sitzt links, und gehumpelt hast du gestern rechts.",
+      "en": "Certainly. The plaster is on the left, and yesterday you were limping on the right."
+     },
+     {
+      "who": "Pilgerin",
+      "de": "Schmerz wandert eben. Und dein Rucksack muss unterwegs erleuchtet worden sein, so leicht ist er.",
+      "en": "Pain does travel, you know. And your rucksack must have been enlightened on the way, it’s that light."
+     },
+     {
+      "who": "Pilger",
+      "de": "Er ist meistens vorausgefahren. Er brauchte wohl etwas Zeit für sich.",
+      "en": "It mostly went on ahead by car. I suppose it needed some time to itself."
+     },
+     {
+      "who": "Pilgerin",
+      "de": "Dann müssten sich unsere Rucksäcke ja kennen. Meiner schwärmt von netter Gesellschaft im Taxi.",
+      "en": "Then our rucksacks ought to know each other. Mine raves about the pleasant company in the taxi."
+     },
+     {
+      "who": "Pilger",
+      "de": "Meiner auch. Vorn habe eine Dame mit Sonnenbrille gesessen und die ganze Zeit von Demut gesprochen.",
+      "en": "Mine too. It says a lady in sunglasses sat in front and talked about humility the whole time."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "die Haltung",
+      "en": "attitude; posture"
+     },
+     {
+      "de": "die Blase",
+      "en": "blister; bubble"
+     },
+     {
+      "de": "sich etwas redlich verdienen",
+      "en": "to earn something fair and square"
+     },
+     {
+      "de": "humpeln",
+      "en": "to limp"
+     },
+     {
+      "de": "schwärmen von",
+      "en": "to rave about"
+     },
+     {
+      "de": "die Demut",
+      "en": "humility"
+     }
+    ]
+   }
+  }
+ },
+ "facts": [
+  {
+   "city": "madrid",
+   "level": "A1",
+   "claim": "San Ginés serves chocolate with churros, is known for its night-time opening all year round and is a meeting place for night owls.",
+   "source": "https://es.wikipedia.org/wiki/Chocolater%C3%ADa_San_Gin%C3%A9s"
+  },
+  {
+   "city": "madrid",
+   "level": "A1",
+   "claim": "Guests first get a receipt at the till for what they want and then hand it to the waiter; ending a night out with churros there is a Madrid tradition.",
+   "source": "https://chocolateriasangines.com/"
+  },
+  {
+   "city": "madrid",
+   "level": "A2",
+   "claim": "Entry is free in the last two hours: 6 to 8 p.m. Monday to Saturday (5 to 7 p.m. on Sunday); the queue starts forming over an hour early.",
+   "source": "https://www.civitatis.com/blog/en/madrid-museo-prado/"
+  },
+  {
+   "city": "madrid",
+   "level": "A2",
+   "claim": "Goya’s painting The Dog, showing only the head of a dog, hangs in the Prado.",
+   "source": "https://en.wikipedia.org/wiki/The_Dog_(Goya)"
+  },
+  {
+   "city": "madrid",
+   "level": "B1",
+   "claim": "In Madrid dinner usually starts at 8.30 p.m. and most people eat between 9 and 10.30 p.m.",
+   "source": "https://www.hosteltur.com/madrid-responde/en/times-lunch-dinner-madrid"
+  },
+  {
+   "city": "madrid",
+   "level": "B1",
+   "claim": "Lunch in Madrid is generally from 2 to 4 p.m.; you may arrive before a restaurant’s kitchen is open.",
+   "source": "https://www.themakingofmadrid.com/?p=4074"
+  },
+  {
+   "city": "madrid",
+   "level": "B1",
+   "claim": "Some observers and activists think that Spain’s time zone contributes to the late daily schedule.",
+   "source": "https://en.wikipedia.org/wiki/Time_in_Spain"
+  },
+  {
+   "city": "madrid",
+   "level": "B2",
+   "claim": "The Rastro is an open-air flea market held on Sundays and public holidays from 9 a.m. to 3 p.m.; antiques and rarities are typical goods.",
+   "source": "https://en.wikipedia.org/wiki/El_Rastro"
+  },
+  {
+   "city": "madrid",
+   "level": "B2",
+   "claim": "Anyone who wants to haggle should come early, between 9 and 10 a.m.; around 11 it is busiest.",
+   "source": "https://en.wikipedia.org/wiki/El_Rastro"
+  },
+  {
+   "city": "madrid",
+   "level": "C1",
+   "claim": "In 1992 the original station building was taken out of service as a terminal and got a covered tropical garden.",
+   "source": "https://en.wikipedia.org/wiki/Madrid_Atocha_railway_station"
+  },
+  {
+   "city": "madrid",
+   "level": "C1",
+   "claim": "The garden lies where tracks and platforms used to be and has about 7,200 plants; people abandoned exotic pets such as turtles in its ponds.",
+   "source": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_de_Atocha"
+  },
+  {
+   "city": "madrid",
+   "level": "C1",
+   "claim": "The hall is a lush tropical garden with palms.",
+   "source": "https://travelgumbo.com/2018/01/29/madrids-atocha-turtles-facing-eviction"
+  },
+  {
+   "city": "madrid",
+   "level": "C1",
+   "claim": "In May 2018 the roughly 300 turtles were moved at night to an animal centre in Navas del Rey.",
+   "source": "https://www.ecoticias.com/naturaleza/183855_300-tortugas-abandonadas-estanque-estacion-atocha-salvo"
+  },
+  {
+   "city": "madrid",
+   "level": "C1",
+   "claim": "The turtles had been abandoned by their owners (report of 9 May 2018).",
+   "source": "https://lepetitjournal.com/madrid/les-tortues-de-la-gare-datocha-ont-ete-deplacees-navas-del-rey-230174"
+  },
+  {
+   "city": "madrid",
+   "level": "C2",
+   "claim": "Nos vemos is a casual goodbye that does not commit you to any specific time.",
+   "source": "https://migaku.com/blog/spanish/goodbye-in-spanish/"
+  },
+  {
+   "city": "madrid",
+   "level": "C2",
+   "claim": "The statue of the Bear and the Strawberry Tree at the Puerta del Sol is a meeting point for locals and visitors.",
+   "source": "https://www.esmadrid.com/informacion-turistica/oso-madrono"
+  },
+  {
+   "city": "barcelona",
+   "level": "A1",
+   "claim": "Pa amb tomàquet is bread rubbed with fresh tomato, with olive oil and salt and optionally garlic; it is a Catalan dish.",
+   "source": "https://en.wikipedia.org/wiki/Pa_amb_tom%C3%A0quet"
+  },
+  {
+   "city": "barcelona",
+   "level": "A1",
+   "claim": "Some restaurants bring bread, tomatoes, garlic, olive oil and salt separately so that guests make their own.",
+   "source": "https://smittenkitchen.com/?p=33398"
+  },
+  {
+   "city": "barcelona",
+   "level": "A2",
+   "claim": "The metro station Sagrada Família is next to the church and is served by lines L2 and L5.",
+   "source": "https://en.wikipedia.org/wiki/Sagrada_Fam%C3%ADlia_(Barcelona_Metro)"
+  },
+  {
+   "city": "barcelona",
+   "level": "A2",
+   "claim": "Tickets are only valid for the time slot chosen.",
+   "source": "https://sagradafamilia.org/en/faqs"
+  },
+  {
+   "city": "barcelona",
+   "level": "A2",
+   "claim": "The church has façades on several sides (Nativity in the east, Passion in the west, Glory in the south).",
+   "source": "https://en.wikipedia.org/wiki/Sagrada_Fam%C3%ADlia"
+  },
+  {
+   "city": "barcelona",
+   "level": "B1",
+   "claim": "Catalan sortida means exit.",
+   "source": "https://en.wiktionary.org/wiki/sortida"
+  },
+  {
+   "city": "barcelona",
+   "level": "B1",
+   "claim": "Catalan and Spanish are both official languages in Barcelona.",
+   "source": "https://en.wikipedia.org/wiki/Barcelona"
+  },
+  {
+   "city": "barcelona",
+   "level": "B2",
+   "claim": "Casa Batlló has an arched roof that has been likened to a dragon’s back; Casa Amatller, by another architect, is directly next to it.",
+   "source": "https://en.wikipedia.org/wiki/Casa_Batll%C3%B3"
+  },
+  {
+   "city": "barcelona",
+   "level": "B2",
+   "claim": "Pere Falqués designed the ornate benches with street lamps on Passeig de Gràcia (1906).",
+   "source": "https://en.wikipedia.org/wiki/Passeig_de_Gr%C3%A0cia"
+  },
+  {
+   "city": "barcelona",
+   "level": "B2",
+   "claim": "The pavement of Passeig de Gràcia is made of hexagonal tiles that Gaudí designed in 1904.",
+   "source": "https://www.casabatllo.es/en/news/pavement-paseo-de-gracia/"
+  },
+  {
+   "city": "barcelona",
+   "level": "C1",
+   "claim": "The blocks of the Eixample have chamfered corners; the streets widen at every junction, which gives better visibility and today some short-term parking.",
+   "source": "https://en.wikipedia.org/wiki/Eixample"
+  },
+  {
+   "city": "barcelona",
+   "level": "C1",
+   "claim": "Cerdà justified the chamfers with visibility for traffic and expected private locomotives that would need room to stop at each junction; the plan dates from 1859.",
+   "source": "https://es.wikipedia.org/wiki/Plan_Cerd%C3%A1"
+  },
+  {
+   "city": "barcelona",
+   "level": "C2",
+   "claim": "The church has been under construction since 1882; since February 2026 its central tower (172.5 m) has made it the tallest church in the world.",
+   "source": "https://en.wikipedia.org/wiki/Sagrada_Fam%C3%ADlia"
+  },
+  {
+   "city": "barcelona",
+   "level": "C2",
+   "claim": "Gaudí is said to have remarked: “My client is not in a hurry.”",
+   "source": "https://en.wikipedia.org/wiki/Sagrada_Fam%C3%ADlia"
+  },
+  {
+   "city": "barcelona",
+   "level": "C2",
+   "claim": "The building permit was issued in 2019, 137 years after work began.",
+   "source": "https://www.theartnewspaper.com/2019/06/10/gaudis-sagrada-familia-secures-building-permit137-years-later"
+  },
+  {
+   "city": "sevilla",
+   "level": "A1",
+   "claim": "Seville has more than 47,700 orange trees in its streets; their fruit is not suitable for eating.",
+   "source": "https://maldita.es/malditaciencia/20230329/mermelada-arboles-sevilla-contaminacion/"
+  },
+  {
+   "city": "sevilla",
+   "level": "A1",
+   "claim": "The oranges on Seville’s street trees are bitter oranges, planted as ornamental trees.",
+   "source": "https://www.esdiario.com/andalucia/240116/120572/naranjas-amargas-sevilla.html"
+  },
+  {
+   "city": "sevilla",
+   "level": "A2",
+   "claim": "The hat shop Maquedano in Seville opens Monday to Friday from 10 a.m. to 1.30 p.m. and again from 5 to 8.30 p.m.",
+   "source": "https://www.arrivalguides.com/en/Travelguide/SEVILLE/shopping/sombreros-maquedano-77929"
+  },
+  {
+   "city": "sevilla",
+   "level": "A2",
+   "claim": "In summer large awnings are hung over Calle Sierpes, a shopping street, against the heat.",
+   "source": "https://www.barcelo.com/guia-turismo/en/spain/seville/things-to-do/calle-sierpes-seville/"
+  },
+  {
+   "city": "sevilla",
+   "level": "B1",
+   "claim": "Rhythmic clapping (palmas) is an art in itself and best left to the experts; the audience applauds at the end of a piece; olé is a spontaneous call of approval.",
+   "source": "https://modern-life-lab.pages.dev/topics/guide-flamenco-culture-seville"
+  },
+  {
+   "city": "sevilla",
+   "level": "B1",
+   "claim": "Flamenco hand-clapping is a precise percussion instrument, not random applause.",
+   "source": "https://cardamomo.com/en/flamenco-palmas/"
+  },
+  {
+   "city": "sevilla",
+   "level": "B1",
+   "claim": "Triana is a district of Seville with a vibrant flamenco culture.",
+   "source": "https://en.wikipedia.org/wiki/Triana,_Seville"
+  },
+  {
+   "city": "sevilla",
+   "level": "B2",
+   "claim": "El Rinconcillo dates from 1670 and is the oldest bar in the city.",
+   "source": "https://elrinconcillo.es/"
+  },
+  {
+   "city": "sevilla",
+   "level": "B2",
+   "claim": "The bill is still written in chalk on the mahogany counter there.",
+   "source": "https://sevillasecreta.co/curiosidades-rinconcillo-bar-mas-historia-sevilla/"
+  },
+  {
+   "city": "sevilla",
+   "level": "C1",
+   "claim": "The Giralda has 35 ramps, wide enough for the man calling to prayer to ride up on horseback, though it is not documented that this was ever done, and a final flight of 17 steps to the bells.",
+   "source": "https://es.wikipedia.org/wiki/Giralda"
+  },
+  {
+   "city": "sevilla",
+   "level": "C1",
+   "claim": "The tower was built as the minaret of the great mosque and is now the bell tower of the cathedral.",
+   "source": "https://en.wikipedia.org/wiki/Giralda"
+  },
+  {
+   "city": "sevilla",
+   "level": "C2",
+   "claim": "The Feria officially starts at midnight, when the lights of the main gate are switched on.",
+   "source": "https://en.wikipedia.org/wiki/Seville_Fair"
+  },
+  {
+   "city": "sevilla",
+   "level": "C2",
+   "claim": "Private casetas are only open to members and invited guests; there are also public ones.",
+   "source": "https://www.andalucia.org/eventos/feria-de-abril/casetas-publicas-y-privadas/"
+  },
+  {
+   "city": "sevilla",
+   "level": "C2",
+   "claim": "Good shoes get covered in albero, the yellow sand of the fairground.",
+   "source": "https://sevillasecreta.co/7-consejos-para-sobrevivir-a-la-feria-de-abril-de-sevilla/"
+  },
+  {
+   "city": "sevilla",
+   "level": "C2",
+   "claim": "Women come in flamenca dresses.",
+   "source": "https://matadornetwork.com/es/10-consejos-para-no-parecer-un-guiri-en-la-feria-de-abril/"
+  },
+  {
+   "city": "valencia",
+   "level": "A1",
+   "claim": "Horchata de chufa, especially associated with Valencia, is made from soaked, ground and sweetened tiger nuts.",
+   "source": "https://en.wikipedia.org/wiki/Horchata"
+  },
+  {
+   "city": "valencia",
+   "level": "A1",
+   "claim": "Fartons are long, spongy glazed pastries made for dipping in horchata.",
+   "source": "https://en.wikipedia.org/wiki/Fartons"
+  },
+  {
+   "city": "valencia",
+   "level": "A2",
+   "claim": "The Turia used to run through the centre and was diverted round the south of the city; the old course is now a park, the Garden of the Turia.",
+   "source": "https://en.wikipedia.org/wiki/Turia_(river)"
+  },
+  {
+   "city": "valencia",
+   "level": "A2",
+   "claim": "You can cycle through the 9 km of gardens in the former riverbed.",
+   "source": "https://www.visitvalencia.com/en/what-to-see-valencia/turia-garden"
+  },
+  {
+   "city": "valencia",
+   "level": "B1",
+   "claim": "The ten basic ingredients of paella valenciana are chicken, rabbit, green beans, garrofó beans, tomato, rice, olive oil, water, saffron and salt; paellas made outside Valencia include peas, onion or chorizo.",
+   "source": "https://es.wikipedia.org/wiki/Paella_valenciana"
+  },
+  {
+   "city": "valencia",
+   "level": "B1",
+   "claim": "Onion is not in the official recipe; the usual argument is that it releases water and sugar and can make the rice soft.",
+   "source": "https://www.que.es/2026/06/28/cebolla-en-el-arroz-dani-garcia/"
+  },
+  {
+   "city": "valencia",
+   "level": "B2",
+   "claim": "Each neighbourhood commission works all year long; its falla is burnt on the last night, 19 March.",
+   "source": "https://en.wikipedia.org/wiki/Falles"
+  },
+  {
+   "city": "valencia",
+   "level": "B2",
+   "claim": "A popular vote decides which figures are spared from burning; they go to the Fallas museum.",
+   "source": "https://en.wikipedia.org/wiki/Falles"
+  },
+  {
+   "city": "valencia",
+   "level": "C1",
+   "claim": "The Water Tribunal settles disputes over irrigation water, is purely oral with nothing in writing, is held in Valencian and is described as the world’s oldest court.",
+   "source": "https://en.wikipedia.org/wiki/Water_Tribunal_of_the_plain_of_Valencia"
+  },
+  {
+   "city": "valencia",
+   "level": "C1",
+   "claim": "It meets every Thursday at 12 noon at the Apostles’ Door of the cathedral; its decisions cannot be appealed and it can be very brief.",
+   "source": "https://www.visitvalencia.com/en/what-to-do-valencia/valencian-culture/monuments-in-valencia/water-court"
+  },
+  {
+   "city": "valencia",
+   "level": "C1",
+   "claim": "It meets whether or not there are disputes.",
+   "source": "https://www.valencia.es/es/-/infociudad-tribunal-de-las-aguas"
+  },
+  {
+   "city": "valencia",
+   "level": "C1",
+   "claim": "The president gives people the right to speak by pointing with his foot.",
+   "source": "https://es.wikipedia.org/wiki/Tribunal_de_las_Aguas_de_Valencia"
+  },
+  {
+   "city": "valencia",
+   "level": "C2",
+   "claim": "Rice dishes with things that Valencians say do not belong in paella are mockingly called arroz con cosas (rice with things).",
+   "source": "https://en.wikipedia.org/wiki/Paella"
+  },
+  {
+   "city": "valencia",
+   "level": "C2",
+   "claim": "Rice is grown around the Albufera lagoon next to Valencia.",
+   "source": "https://en.wikipedia.org/wiki/Albufera"
+  },
+  {
+   "city": "palma",
+   "level": "A1",
+   "claim": "Ensaimadas are sold in the typical octagonal boxes, also at the airport, and few visitors leave the island without one; there are large ones for celebrations.",
+   "source": "https://www.illesbalears.travel/en/ibiza/local-product-ensaimada-de-mallorca"
+  },
+  {
+   "city": "palma",
+   "level": "A1",
+   "claim": "Travellers carrying ensaimadas on to planes are a normal sight at Palma airport.",
+   "source": "https://www.xataka.com/magnet/ryanair-quiere-que-sus-pasajeros-paguen-llevar-ensaimadas-aeropuerto-palma-obviamente-hay-lio"
+  },
+  {
+   "city": "palma",
+   "level": "A2",
+   "claim": "The train from Palma to Sóller opened in 1912 and goes through 13 tunnels of the Serra de Tramuntana mountains.",
+   "source": "https://en.wikipedia.org/wiki/Ferrocarril_de_S%C3%B3ller"
+  },
+  {
+   "city": "palma",
+   "level": "A2",
+   "claim": "The journey takes an hour; the carriages are panelled in wood.",
+   "source": "https://trendesoller.com/eng/train/"
+  },
+  {
+   "city": "palma",
+   "level": "B1",
+   "claim": "Bellver near Palma, built in the 14th century, is one of the few circular castles in Europe; its rooms all face a round courtyard.",
+   "source": "https://en.wikipedia.org/wiki/Bellver_Castle"
+  },
+  {
+   "city": "palma",
+   "level": "B1",
+   "claim": "It was long used as a prison.",
+   "source": "https://en.wikipedia.org/wiki/Bellver_Castle"
+  },
+  {
+   "city": "palma",
+   "level": "B2",
+   "claim": "In August the average daily high in Palma is about 30 °C.",
+   "source": "https://en.wikipedia.org/wiki/Palma_de_Mallorca"
+  },
+  {
+   "city": "palma",
+   "level": "B2",
+   "claim": "From Deià it is a downhill walk of about half an hour to the cove; July and August are not recommended for the long-distance trail there.",
+   "source": "https://homeoftravel.de/wanderung-serra-de-tramuntana-lohnt-es-sich/"
+  },
+  {
+   "city": "palma",
+   "level": "B2",
+   "claim": "Deià’s pebble cove Cala de Deià lies below the village and is reached by a popular short walk.",
+   "source": "https://de.wikipedia.org/wiki/Dei%C3%A0"
+  },
+  {
+   "city": "palma",
+   "level": "C1",
+   "claim": "On 2 February and 11 November sunlight through the great rose window is projected just below the rose window of the opposite façade, so that the two briefly form an eight.",
+   "source": "https://www.mallorcadiario.com/festa-llum-vuit-seu-catedral-palma-noviembre-2025"
+  },
+  {
+   "city": "palma",
+   "level": "C1",
+   "claim": "It happens at about 8.30 a.m. and lasts a few minutes; the projection sits beneath the smaller window.",
+   "source": "https://www.imperial-properties.com/en/blog/the-spectacle-of-the-eight-mallorcas-solar-masterpiece"
+  },
+  {
+   "city": "palma",
+   "level": "C2",
+   "claim": "Caló des Moro near Santanyí is a tiny cove with room for around 100 people that attracted over 4,000 visitors a day; the authorities deleted its photos from their website.",
+   "source": "https://petapixel.com/2025/05/21/spanish-islands-ban-influencers-after-4000-tourists-flock-to-tiny-beach-for-selfies"
+  },
+  {
+   "city": "palma",
+   "level": "C2",
+   "claim": "According to the mayor, up to 4,000 bathers come to the cove on some days.",
+   "source": "https://www.mallorcamagazin.com/nachrichten/lokales/2024/06/19/123091/nach-strandbesetzung-calo-des-moro-ein-weiter-darf-fur-viele-auf-mallorca-nicht-geben.html"
+  },
+  {
+   "city": "santiago",
+   "level": "A1",
+   "claim": "The pilgrims’ office in Santiago puts the final stamp of the cathedral in the pilgrim’s passport.",
+   "source": "https://oficinadelperegrino.com/en/"
+  },
+  {
+   "city": "santiago",
+   "level": "A1",
+   "claim": "Pilgrims on foot need at least the last 100 km; Sarria is the usual closest starting point.",
+   "source": "https://en.wikipedia.org/wiki/Camino_de_Santiago"
+  },
+  {
+   "city": "santiago",
+   "level": "A2",
+   "claim": "Rucksacks are not allowed inside the cathedral of Santiago.",
+   "source": "https://www.pilgrim.es/planificar/consejos-al-llegar-a-santiago/"
+  },
+  {
+   "city": "santiago",
+   "level": "A2",
+   "claim": "The French Way from the Pyrenees typically takes at least four weeks on foot.",
+   "source": "https://en.wikipedia.org/wiki/French_Way"
+  },
+  {
+   "city": "santiago",
+   "level": "B1",
+   "claim": "Rúa do Vilar is an old-town street lined with stone arcades that shelter people in changeable weather.",
+   "source": "https://www.nomads-travel-guide.com/places/rua-do-vilar-santiago-de-compostela/"
+  },
+  {
+   "city": "santiago",
+   "level": "B1",
+   "claim": "Santiago has some of the highest rainfall in Spain, about 1,800 mm a year.",
+   "source": "https://en.wikipedia.org/wiki/Santiago_de_Compostela"
+  },
+  {
+   "city": "santiago",
+   "level": "B1",
+   "claim": "Orballo is the Galician word for a very fine rain.",
+   "source": "https://es.wikipedia.org/wiki/Orvallo"
+  },
+  {
+   "city": "santiago",
+   "level": "B2",
+   "claim": "Cape Finisterre, whose name means end of the earth, is about 90 km from Santiago and the final destination for many pilgrims.",
+   "source": "https://en.wikipedia.org/wiki/Cape_Finisterre"
+  },
+  {
+   "city": "santiago",
+   "level": "B2",
+   "claim": "The last waymark near the lighthouse shows 0.00 km; there are buses from Santiago to Fisterra.",
+   "source": "https://en.wikivoyage.org/wiki/Fisterra"
+  },
+  {
+   "city": "santiago",
+   "level": "C1",
+   "claim": "The Botafumeiro weighs 53 kg, measures 1.50 m, is moved by eight men and is used on the cathedral’s main solemnities.",
+   "source": "https://catedraldesantiago.es/en/liturgy/"
+  },
+  {
+   "city": "santiago",
+   "level": "C1",
+   "claim": "According to tradition it was meant to cover the smell of the tired, sweaty pilgrims, who were allowed to sleep in the cathedral.",
+   "source": "https://es.wikipedia.org/wiki/Botafumeiro"
+  },
+  {
+   "city": "santiago",
+   "level": "C1",
+   "claim": "In 1499, during a visit by Catherine of Aragon, it flew out of the cathedral; nobody was reported injured.",
+   "source": "https://en.wikipedia.org/wiki/Botafumeiro"
+  },
+  {
+   "city": "santiago",
+   "level": "C1",
+   "claim": "In 1499 it came loose in the presence of Catherine of Aragon; none of the accidents had victims.",
+   "source": "https://es.wikipedia.org/wiki/Botafumeiro"
+  },
+  {
+   "city": "santiago",
+   "level": "C2",
+   "claim": "The French Way is about 780 km long from Roncesvalles to Santiago.",
+   "source": "https://en.wikipedia.org/wiki/French_Way"
+  },
+  {
+   "city": "santiago",
+   "level": "C2",
+   "claim": "Pilgrims can have their rucksacks driven from one stage to the next, often by taxi firms.",
+   "source": "https://www.gronze.com/camino-de-santiago/servicios/transporte-mochilas"
+  }
+ ],
+ "plan": [
+  {
+   "city": "madrid",
+   "level": "A1",
+   "situation": "Two German friends get churros with hot chocolate in the middle of the night",
+   "skill": "tell the time, order, simple questions"
+  },
+  {
+   "city": "madrid",
+   "level": "A2",
+   "situation": "A friend tells how his visit to the Prado in the free evening hours went",
+   "skill": "Perfekt, times of day"
+  },
+  {
+   "city": "madrid",
+   "level": "B1",
+   "situation": "A new German colleague has booked dinner for seven o’clock",
+   "skill": "giving reasons with weil and obwohl, um ... zu"
+  },
+  {
+   "city": "madrid",
+   "level": "B2",
+   "situation": "A couple at the Rastro flea market: he has a haggling strategy, she has already fallen for a lamp",
+   "skill": "Konjunktiv II, advice, unreal conditions"
+  },
+  {
+   "city": "madrid",
+   "level": "C1",
+   "situation": "A traveller looking for her train ends up in the tropical garden of Atocha station",
+   "skill": "participles, Nominalstil, precise description"
+  },
+  {
+   "city": "madrid",
+   "level": "C2",
+   "situation": "A newcomer believes every “Nos vemos” is an appointment; an old hand explains when it is meant seriously",
+   "skill": "irony, implied meaning, idioms"
+  },
+  {
+   "city": "barcelona",
+   "level": "A1",
+   "situation": "A guest gets plain bread and has to make his own tomato bread at the table",
+   "skill": "questions, polite imperative, food"
+  },
+  {
+   "city": "barcelona",
+   "level": "A2",
+   "situation": "Two friends on the phone outside the Sagrada Família, both on time, neither can see the other",
+   "skill": "Perfekt, mit + dative, places"
+  },
+  {
+   "city": "barcelona",
+   "level": "B1",
+   "situation": "A traveller looks on the metro map for a station called Sortida, the Catalan word for exit",
+   "skill": "relative clauses, comparing words, zu + infinitive"
+  },
+  {
+   "city": "barcelona",
+   "level": "B2",
+   "situation": "In front of Casa Batlló: she wants to go in, he wants nothing to do with Gaudí",
+   "skill": "polite refusal, Konjunktiv II, weder ... noch, wordplay"
+  },
+  {
+   "city": "barcelona",
+   "level": "C1",
+   "situation": "A visitor cannot find the corner he is supposed to meet at; an architect explains Cerdà’s street plan",
+   "skill": "passive, Nominalstil, reported speech"
+  },
+  {
+   "city": "barcelona",
+   "level": "C2",
+   "situation": "Flatmates with a view of the Sagrada Família argue about a shelf that is “almost finished”",
+   "skill": "irony, implied criticism, reported speech"
+  },
+  {
+   "city": "sevilla",
+   "level": "A1",
+   "situation": "A tourist does not believe that the oranges on the street trees are bitter",
+   "skill": "adjectives, simple questions, du-imperative"
+  },
+  {
+   "city": "sevilla",
+   "level": "A2",
+   "situation": "A tourist wants to buy a sun hat at three in the afternoon, but the hat shop is closed",
+   "skill": "separable and modal verbs, times, Perfekt"
+  },
+  {
+   "city": "sevilla",
+   "level": "B1",
+   "situation": "A tourist at a flamenco evening in Triana wants to clap along",
+   "skill": "zu + infinitive, weil, deshalb"
+  },
+  {
+   "city": "sevilla",
+   "level": "B2",
+   "situation": "Sister and brother in Seville’s oldest bar: she wants to sit down, he wants to stand where the bill is chalked on the counter",
+   "skill": "polite disagreement, passive, sowohl ... als auch"
+  },
+  {
+   "city": "sevilla",
+   "level": "C1",
+   "situation": "A visitor asks a German historian why the Giralda has ramps",
+   "skill": "purpose, extended participles, fact and legend"
+  },
+  {
+   "city": "sevilla",
+   "level": "C2",
+   "situation": "A German couple living in Seville is getting ready for the opening night of the Feria",
+   "skill": "idioms, irony, reversal of roles"
+  },
+  {
+   "city": "valencia",
+   "level": "A1",
+   "situation": "A customer tries horchata with a fartón for dipping for the first time",
+   "skill": "order, ask about ingredients"
+  },
+  {
+   "city": "valencia",
+   "level": "A2",
+   "situation": "On the phone: she is cycling through the old bed of the Turia, he is worried about water",
+   "skill": "Perfekt, places, mit and in/durch"
+  },
+  {
+   "city": "valencia",
+   "level": "B1",
+   "situation": "A German is cooking paella for his Valencian girlfriend’s parents and reaches for the wrong ingredients",
+   "skill": "weil, deshalb, relative clauses"
+  },
+  {
+   "city": "valencia",
+   "level": "B2",
+   "situation": "Two spectators on the last night of the Fallas: is it a shame to burn a year’s work?",
+   "skill": "Konjunktiv II, passive, giving an opinion"
+  },
+  {
+   "city": "valencia",
+   "level": "C1",
+   "situation": "A German lawyer watches the Water Tribunal at the cathedral and misses the paperwork",
+   "skill": "Nominalstil, impersonal passive, legal language"
+  },
+  {
+   "city": "valencia",
+   "level": "C2",
+   "situation": "German friends in Valencia hold a mock trial over a rice dish with sausages",
+   "skill": "irony, legal register, double meaning"
+  },
+  {
+   "city": "palma",
+   "level": "A1",
+   "situation": "At a bakery: a customer buys a huge ensaimada in a box to take on the plane",
+   "skill": "buying, sizes, simple comparison"
+  },
+  {
+   "city": "palma",
+   "level": "A2",
+   "situation": "On the wooden train from Palma to Sóller: he has slept through the whole trip",
+   "skill": "Perfekt with sein, separable verbs"
+  },
+  {
+   "city": "palma",
+   "level": "B1",
+   "situation": "Two tourists keep coming past the same man in the round castle of Bellver",
+   "skill": "relative clauses, deshalb, reflexive verbs"
+  },
+  {
+   "city": "palma",
+   "level": "B2",
+   "situation": "A couple planning a day out from Palma in August: each has been planning a hike only to please the other",
+   "skill": "Konjunktiv II, if ... then, entweder ... oder"
+  },
+  {
+   "city": "palma",
+   "level": "C1",
+   "situation": "A visitor finds the cathedral packed early on a February morning and asks an art historian why",
+   "skill": "participles, precise description"
+  },
+  {
+   "city": "palma",
+   "level": "C2",
+   "situation": "In a bar in Palma a regular tells the German landlady about his secret, quiet Mallorca",
+   "skill": "irony, implied meaning, understatement"
+  },
+  {
+   "city": "santiago",
+   "level": "A1",
+   "situation": "At the pilgrims’ office: a tired pilgrim gets the last stamp in his pilgrim’s passport",
+   "skill": "simple questions, woher, möchten"
+  },
+  {
+   "city": "santiago",
+   "level": "A2",
+   "situation": "After weeks on the Way a pilgrim has left his rucksack at Santiago station",
+   "skill": "Perfekt, separable verbs, modal verbs"
+  },
+  {
+   "city": "santiago",
+   "level": "B1",
+   "situation": "A German student and her Galician flatmate, who never carries an umbrella and is never on time",
+   "skill": "giving reasons with weil, obwohl"
+  },
+  {
+   "city": "santiago",
+   "level": "B2",
+   "situation": "Two pilgrims have reached Santiago: he wants to walk on to Finisterre, her knees do not",
+   "skill": "Konjunktiv II, unreal conditions"
+  },
+  {
+   "city": "santiago",
+   "level": "C1",
+   "situation": "A visitor in the cathedral asks a German-speaking guide about the giant censer, the Botafumeiro",
+   "skill": "passive, extended participles, Nominalstil"
+  },
+  {
+   "city": "santiago",
+   "level": "C2",
+   "situation": "Two pilgrims in Santiago compare blisters, and each knows more about the other than is comfortable",
+   "skill": "implied meaning, irony, reported speech"
+  }
+ ]
+}

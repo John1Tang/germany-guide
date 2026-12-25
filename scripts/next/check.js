@@ -2,6 +2,7 @@
 'use strict';
 // Independent checker for next/. Usage: node scripts/next/check.js <cc|all> [--dir <next folder>] [--strict]
 // Expectations come from the data (through lib/data.js), js/app.js and today's map, never from build.js.
+// The cities' own dialogues (<cc>-dialogues.json) are also read raw: checked themselves and against the loader.
 // Exit 1 on any failure. --strict: links to other countries' homes and world.html must exist too.
 const fs = require('fs');
 const path = require('path');
@@ -9,6 +10,7 @@ const vm = require('vm');
 const crypto = require('crypto');
 const zlib = require('zlib');
 const { spawnSync } = require('child_process');
+const { majorRank } = require('./lib/labels');
 
 const REPO = path.resolve(__dirname, '..', '..');
 const HOME = path.join(REPO, 'next'); // where the pages live for resolving ../ links
@@ -36,6 +38,34 @@ const SCOPES = {
 const MORE_SPEAKERS = {
   'Einheimische': 'local', 'Einheimischer': 'local', 'Kollege': 'colleague', 'Journalistin': 'journalist', 'Dozentin': 'lecturer',
   'Anna': 'Anna', 'Tom': 'Tom', 'Lena': 'Lena', 'Jonas': 'Jonas',
+  // roles of the cities' own dialogues
+  'Freundin': 'friend', 'Freund': 'friend', 'Nachbarin': 'neighbour', 'Nachbar': 'neighbour',
+  'Eigentümerin': 'owner', 'Hausverwalter': 'property manager', 'Vermieter': 'landlord', 'Kollegin': 'colleague',
+  'Mann': 'man', 'Frau': 'woman', 'Ehemann': 'husband', 'Ehefrau': 'wife',
+  'Autor': 'author', 'Lektorin': 'editor', 'Kölnerin': 'person from Cologne', 'Kölner': 'person from Cologne',
+  'Stadtführerin': 'city guide', 'Imbissgast': 'snack bar customer', 'Bekannte': 'acquaintance', 'Cousin': 'cousin',
+  'Cousine': 'cousin', 'Maklerin': 'estate agent', 'Interessent': 'prospective tenant', 'Produzentin': 'producer',
+  'Studentin': 'student', 'Mitbewohnerin': 'flatmate', 'Mitbewohner': 'flatmate', 'Tochter': 'daughter',
+  'Anwohner': 'local resident', 'Absolvent': 'graduate', 'Beifahrerin': 'passenger', 'Fahrer': 'driver',
+  'Reiseleiter': 'tour guide', 'Rückkehrer': 'returnee', 'Stadtplanerin': 'urban planner', 'Stammkundin': 'regular customer',
+  'Stammkunde': 'regular customer', 'Sohn': 'son', 'Journalist': 'journalist', 'Architektin': 'architect',
+  'Partnerin': 'partner', 'Partner': 'partner', 'Oma': 'grandma', 'Enkel': 'grandson',
+  'Museumsführer': 'museum guide', 'Archäologe': 'archaeologist', 'Kursteilnehmer': 'course participant', 'Lehrerin': 'teacher',
+  'Nichte': 'niece', 'Onkel': 'uncle', 'Austauschschüler': 'exchange student', 'Gastmutter': 'host mother',
+  'Wasserbauer': 'hydraulic engineer', 'Ingenieurin': 'engineer', 'Praktikantin': 'intern', 'Verlobter': 'fiancé',
+  'Verlobte': 'fiancée', 'Stadtführer': 'city guide', 'Zugereister': 'newcomer', 'Chef': 'boss',
+  'Neue Kollegin': 'new colleague', 'Passagierin': 'passenger', 'Schiffsingenieur': 'ship’s engineer', 'Gastgeberin': 'host',
+  'Ostfriese': 'East Frisian', 'Neuer Kollege': 'new colleague', 'Zugezogener': 'newcomer', 'Schwester': 'sister',
+  'Bruder': 'brother', 'Historiker': 'historian', 'Zuschauer': 'spectator', 'Zuschauerin': 'spectator',
+  'Juristin': 'lawyer', 'Anklägerin': 'prosecutor', 'Angeklagter': 'defendant',
+  'Kunsthistoriker': 'art historian', 'Stammgast': 'regular guest', 'Wirtin': 'innkeeper',
+  'Pilger': 'pilgrim', 'Pilgerin': 'pilgrim', 'Großmutter': 'grandmother',
+  'Assistent': 'assistant', 'Chefin': 'boss', 'Steinmetzin': 'stonemason', 'Fotograf': 'photographer',
+  'Statiker': 'structural engineer', 'Bauleiterin': 'site manager', 'Rezeptionistin': 'receptionist', 'Urlauberin': 'holidaymaker',
+  'Hafenlogistiker': 'port logistics specialist', 'Meeresbiologin': 'marine biologist', 'Barista': 'barista', 'Mieter': 'tenant',
+  'Vermieterin': 'landlady', 'Physikerin': 'physicist', 'Physiker': 'physicist', 'Händler': 'trader',
+  'Urlauber': 'holidaymaker', 'Lektor': 'editor', 'Übersetzerin': 'translator', 'Freiwillige': 'volunteer',
+  'Begleiter': 'companion', 'Guide': 'guide', 'Denkmalpflegerin': 'heritage conservator',
 };
 // English that must not be left in German text: units as the data may spell them
 const ENGLISH_UNIT = /\/mo\b|\/month\b|\bthsd\b/;
@@ -613,6 +643,179 @@ function readList(name) {
   try { return JSON.parse(fs.readFileSync(file, 'utf8').replace(/^\ufeff/, '')); } catch (e) { fail(name, 'not valid JSON'); return []; }
 }
 const isImage = (v) => typeof v === 'string' && /\.(jpe?g|png|webp)$/i.test(v);
+/* ---------- the cities' own dialogues ---------- */
+const LINE_LIMITS = { A1: [6, 8], A2: [7, 10], B1: [8, 14], B2: [9, 16], C1: [8, 18], C2: [8, 18] }; // [lines, words per line]
+const REPEAT_LIMIT = 5; // percent of an own-dialogue city's lines that other cities may also have
+// the cities that must have their own dialogues
+const OWN_CITIES = {
+  de: [],
+  cn: ['beijing', 'shanghai', 'xian', 'chengdu', 'guangzhou', 'hongkong'],
+  us: ['new-york', 'washington-dc', 'chicago', 'los-angeles', 'boston', 'honolulu'],
+  es: ['madrid', 'barcelona', 'sevilla', 'valencia', 'palma', 'santiago'],
+  it: ['roma', 'milano', 'firenze', 'venezia', 'napoli', 'palermo'],
+  ru: ['moscow', 'saint-petersburg', 'kazan', 'yekaterinburg', 'irkutsk', 'vladivostok'],
+};
+const object = (v) => (v && typeof v === 'object' && !Array.isArray(v) ? v : {});
+const array = (v) => (Array.isArray(v) ? v : []);
+const words = (s) => String(s || '').split(/\s+/).filter((w) => /[\p{L}\d]/u.test(w)).length;
+const dialogueFiles = new Map(); // cc -> parsed file, null if there is none, {} if unreadable
+function dialogueFile(cc) {
+  if (!dialogueFiles.has(cc)) {
+    const file = path.join(CONFIGS, `${cc}-dialogues.json`);
+    let json = null;
+    if (fs.existsSync(file)) {
+      try { json = object(JSON.parse(fs.readFileSync(file, 'utf8').replace(/^\ufeff/, ''))); } catch (e) { json = {}; }
+    }
+    dialogueFiles.set(cc, json);
+  }
+  return dialogueFiles.get(cc);
+}
+// every city/level of a dialogue file
+const ownDialogues = (cc) => Object.entries(object((dialogueFile(cc) || {}).cities))
+  .flatMap(([city, levels]) => Object.entries(object(levels)).map(([level, d]) => ({ cc, city, level, d: object(d) })));
+
+// The files themselves, before the loader sees them.
+function checkDialogueFile(cc, speakerEn) {
+  const json = dialogueFile(cc);
+  const name = `${cc}-dialogues.json`;
+  if (!json) {
+    if (OWN_CITIES[cc].length) fail(name, 'file is missing');
+    return;
+  }
+  const cities = object(json.cities);
+  if (!Object.keys(cities).length) return fail(name, 'not valid JSON with "cities"');
+  let known = {};
+  try { known = rawPack(require(path.join(CONFIGS, `${cc}.js`))).data.cities; } catch (e) { fail(name, `city list not readable: ${e.message}`); }
+  const text = (where, o, key) => { if (typeof o[key] !== 'string' || !o[key].trim()) fail(where, `"${key}" is missing`); };
+  const straight = (where, o, keys) => { for (const key of keys) if (/["']/.test(o[key] || '')) fail(where, `straight quote in "${key}"`); };
+  // the loader's roles: js/app.js SPEAKER_EN plus lib/speakers.js, so MORE_SPEAKERS above cannot drift from it
+  const loaderRoles = require('./lib/data.js').speakerTable();
+  for (const city of OWN_CITIES[cc]) if (!Object.prototype.hasOwnProperty.call(cities, city)) fail(`${name} ${city}`, 'main city is missing');
+
+  // lines of all other own dialogues, of every country
+  const elsewhere = new Map();
+  for (const x of COUNTRIES.flatMap(ownDialogues)) {
+    for (const l of array(x.d.lines)) {
+      const de = norm(object(l).de);
+      if (!elsewhere.has(de)) elsewhere.set(de, new Set());
+      elsewhere.get(de).add(`${x.cc} ${x.city} ${x.level}`);
+    }
+  }
+  for (const [city, levels] of Object.entries(cities)) {
+    if (!Object.prototype.hasOwnProperty.call(known, city)) fail(`${name} ${city}`, 'unknown city');
+    for (const lv of LEVELS) if (!object(levels)[lv]) fail(`${name} ${city} ${lv}`, 'level is missing');
+    for (const lv of Object.keys(object(levels))) if (!LEVELS.includes(lv)) fail(`${name} ${city} ${lv}`, 'unknown level');
+    for (const lv of LEVELS) if (!array(json.plan).some((p) => object(p).city === city && object(p).level === lv)) fail(`${name} ${city} ${lv}`, 'no plan entry');
+    if (!array(json.facts).some((f) => object(f).city === city)) fail(`${name} ${city}`, 'no fact for this city');
+  }
+  for (const { city, level, d } of ownDialogues(cc)) {
+    if (!LINE_LIMITS[level]) continue;
+    const w = `${name} ${city} ${level}`;
+    const [count, longest] = LINE_LIMITS[level];
+    text(w, d, 'title');
+    text(w, d, 'titleEn');
+    straight(w, d, ['title', 'titleEn']);
+    const lines = array(d.lines);
+    if (lines.length > count || lines.length < count - 1) fail(w, `${lines.length} lines, want ${count - 1} or ${count}`);
+    const speakers = new Set(lines.map((l) => object(l).who)).size;
+    if (speakers !== 2) fail(w, `${speakers} speakers, want exactly 2`);
+    lines.forEach((raw, i) => {
+      const l = object(raw), lw = `${w} line ${i + 1}`;
+      for (const key of ['who', 'de', 'en']) text(lw, l, key);
+      if (l.who && !Object.prototype.hasOwnProperty.call(speakerEn, l.who)) fail(lw, `unknown speaker role "${l.who}"`);
+      if (l.who && !Object.prototype.hasOwnProperty.call(loaderRoles, l.who)) fail(lw, `speaker role "${l.who}" is missing from lib/speakers.js`);
+      straight(lw, l, ['de', 'en']);
+      const n = words(l.de);
+      if (n > longest) fail(lw, `${n} words, limit ${longest}`);
+      // as in the drafts' lint: greetings of one or two words may come again
+      const others = [...(elsewhere.get(norm(l.de)) || [])].filter((o) => o !== `${cc} ${city} ${level}`);
+      if (n > 2 && others.length) fail(lw, `the same line is in the own dialogue ${others[0]}: "${norm(l.de).slice(0, 60)}"`);
+    });
+    const vocab = array(d.vocab);
+    if (vocab.length < 5 || vocab.length > 6) fail(w, `${vocab.length} vocab, want 5 or 6`);
+    vocab.forEach((v, i) => {
+      for (const key of ['de', 'en']) text(`${w} vocab ${i + 1}`, object(v), key);
+      straight(`${w} vocab ${i + 1}`, object(v), ['de', 'en']);
+    });
+  }
+  if (!array(json.facts).length) fail(name, '"facts" list is missing or empty');
+  array(json.facts).forEach((raw, i) => {
+    const f = object(raw), w = `${name} facts[${i}]`;
+    if (typeof f.claim !== 'string' || !f.claim.trim()) fail(w, '"claim" is missing');
+    if (!/^https:\/\/\S+$/.test(f.source || '')) fail(w, `source is not an https URL: ${JSON.stringify(f.source)}`);
+    if (!Object.prototype.hasOwnProperty.call(cities, f.city) || !Object.prototype.hasOwnProperty.call(known, f.city)) fail(w, `unknown city ${JSON.stringify(f.city)}`);
+    else if (!LEVELS.includes(f.level) || !object(cities[f.city])[f.level]) fail(w, `unknown level ${JSON.stringify(f.level)} of ${f.city}`);
+  });
+}
+
+// What the loader gave must be what the file says.
+function checkDialoguesApplied(C) {
+  for (const { cc, city, level, d } of ownDialogues(C.cc)) {
+    const want = {
+      title: d.title, titleEn: d.titleEn,
+      lines: array(d.lines).map((l) => ({ who: l.who, de: l.de, en: l.en })),
+      vocab: array(d.vocab).map((v) => ({ de: v.de, en: v.en })),
+    };
+    const got = at(C.DATA.cities, [city, 'conversations', level]);
+    if (JSON.stringify(got) !== JSON.stringify(want)) fail(`${cc}-dialogues.json ${city} ${level}`, 'dialogue is not applied by the loader');
+  }
+}
+
+let everyCountry; // cc -> DATA with corrections and dialogues
+function allData() {
+  if (!everyCountry) {
+    everyCountry = new Map();
+    for (const cc of COUNTRIES) {
+      try { everyCountry.set(cc, require('./lib/data.js').loadCountry(cc, { countriesDir: CONFIGS }).DATA); } catch (e) { fail(cc, `cannot load data to compare dialogues: ${e.message}`); }
+    }
+  }
+  return everyCountry;
+}
+
+// An own title is used once in its country. The main cities' lines (the start city, the cities the map names
+// first, the cities with own dialogues) are counted against the cities of all six countries.
+function checkDialogueRepeats(C) {
+  const own = new Set(ownDialogues(C.cc).map((x) => x.city));
+  const titles = new Map();
+  for (const [kind, list] of [['city', C.DATA.cities], ['state', C.DATA.states]]) {
+    for (const [id, place] of Object.entries(list)) {
+      for (const [lv, c] of Object.entries(place.conversations || {})) {
+        const t = norm(c.title);
+        if (!titles.has(t)) titles.set(t, []);
+        titles.get(t).push({ who: `${kind} ${id} ${lv}`, own: kind === 'city' && own.has(id) });
+      }
+    }
+  }
+  for (const [t, uses] of titles) {
+    if (uses.length > 1 && uses.some((u) => u.own)) fail(`${C.cc} titles`, `"${t}" is used by ${uses.slice(0, 3).map((u) => u.who).join(' and ')}`);
+  }
+
+  const where = new Map(); // line -> the cities that have it
+  const linesOf = (city) => Object.values(city.conversations || {}).flatMap((c) => c.lines.map((l) => norm(l.de)));
+  for (const [cc, data] of allData()) {
+    for (const [id, city] of Object.entries(data.cities)) {
+      for (const line of linesOf(city)) {
+        if (!where.has(line)) where.set(line, new Set());
+        where.get(line).add(`${cc}/${id}`);
+      }
+    }
+  }
+  const main = Object.keys(C.DATA.cities).filter((id) => own.has(id) || id === C.config.startCity || majorRank(C.cc, id) < Infinity);
+  let repeated = 0, total = 0;
+  const each = [];
+  for (const id of main) {
+    const lines = linesOf(C.DATA.cities[id]);
+    const n = lines.filter((line) => [...(where.get(line) || [])].some((x) => x !== `${C.cc}/${id}`)).length;
+    repeated += n;
+    total += lines.length;
+    if (!own.has(id)) continue;
+    const share = (100 * n) / (lines.length || 1);
+    each.push(`${id} ${n}/${lines.length}`);
+    if (share > REPEAT_LIMIT) fail(`${C.cc} ${id}`, `${n} of ${lines.length} lines (${share.toFixed(1)} %) are also in other cities, limit ${REPEAT_LIMIT} %`);
+  }
+  console.log(`${C.cc} repeated lines: ${repeated}/${total} (${((100 * repeated) / (total || 1)).toFixed(1)} %) of ${main.length} main cities' lines are also in other cities; own dialogues: ${each.join(', ') || 'none'}`);
+}
+
 // Corrections, then the photo overlay, replayed on the raw data and compared with what the loader gives.
 function checkCorrections(C, loaded) {
   const fixes = readList(`${C.cc}-corrections.json`).map((c, i) => ({ ...c, w: `${C.cc}-corrections.json [${i}] ${c.path.join('.')}` }));
@@ -620,8 +823,12 @@ function checkCorrections(C, loaded) {
   const list = fixes.concat(photos);
   const pack = { data: loaded.DATA, life: loaded.LIFE, famous: loaded.FAMOUS };
   const current = JSON.stringify(pack);
-  if (list.length) {
+  const own = ownDialogues(C.cc);
+  const replaced = []; // long lines of the dialogues the own ones replace
+  if (list.length || own.length) {
     const now = rawPack(loaded.config);
+    // an own dialogue replaces whatever a correction did to that conversation
+    const overridden = (c) => c.file === 'data' && c.path[0] === 'cities' && c.path[2] === 'conversations' && own.some((x) => x.city === c.path[1] && x.level === c.path[3]);
     const key = (c) => `${c.file}\n${c.path.join('\n')}\n`;
     list.forEach((c, i) => {
       const before = at(now[c.file], c.path);
@@ -630,12 +837,17 @@ function checkCorrections(C, loaded) {
       c.path.slice(0, -1).forEach((k) => { node = node[k]; });
       node[c.path[c.path.length - 1]] = c.new;
       const later = list.slice(i + 1).some((d) => key(d).startsWith(key(c)));
-      if (!later && JSON.stringify(at(pack[c.file], c.path)) !== JSON.stringify(c.new)) fail(c.w, 'entry is not applied by the loader');
+      if (!later && !overridden(c) && JSON.stringify(at(pack[c.file], c.path)) !== JSON.stringify(c.new)) fail(c.w, 'entry is not applied by the loader');
     });
+    for (const { city, level } of own) {
+      for (const l of array(object(at(now.data, ['cities', city, 'conversations', level])).lines)) {
+        if (l.de.length >= 30 && !current.includes(JSON.stringify(l.de).slice(1, -1))) replaced.push(norm(l.de));
+      }
+    }
   }
   // long replaced sentences and replaced or hidden photos must be gone from every page
   const gone = list.filter((c) => typeof c.old === 'string' && !current.includes(JSON.stringify(c.old).slice(1, -1)));
-  C.gone = gone.filter((c) => !isImage(c.old) && c.old.length >= 30).map((c) => norm(c.old));
+  C.gone = gone.filter((c) => !isImage(c.old) && c.old.length >= 30).map((c) => norm(c.old)).concat(replaced);
   C.goneImages = new Map(gone.filter((c) => isImage(c.old)).map((c) => [path.resolve(REPO, c.old), c.old]));
   C.replaced = new Set(photos.map((c) => path.resolve(REPO, String(c.new))));
   if (photos.length) checkCredits(C, photos);
@@ -773,7 +985,7 @@ function checkGeneric(C, page) {
     if (k.text !== undefined && /^\s*null\s*$/.test(k.text) && el.tag !== 'script') fail(name, `text "null" in <${el.tag}>`);
   }
   const bodyText = visible(body);
-  for (const s of C.gone) if (bodyText.includes(s)) fail(name, `text replaced by a correction is still there: "${s.slice(0, 70)}"`);
+  for (const s of C.gone) if (bodyText.includes(s)) fail(name, `text replaced by a correction or an own dialogue is still there: "${s.slice(0, 70)}"`);
   checkRefs(C, page);
 }
 // A place page shows each photo (by content) once. One exception: the cropped head photo is shown
@@ -1517,6 +1729,7 @@ const gz = (b) => (b ? zlib.gzipSync(b, { level: 9 }).length : 0);
 
 function checkCountry(cc, shared, speakerEn) {
   const t0 = Date.now();
+  checkDialogueFile(cc, speakerEn);
   let loaded;
   try {
     const configFile = path.join(CONFIGS, `${cc}.js`);
@@ -1536,6 +1749,8 @@ function checkCountry(cc, shared, speakerEn) {
   C.foreign = new Set(COUNTRIES.filter((id) => id !== cc).map(C.homeOf).concat(`${up}world.html`));
   C.route = computeRoute(Object.keys(DATA.cities), mapPositions(config.svg), config.startCity);
   checkCorrections(C, loaded);
+  checkDialoguesApplied(C);
+  checkDialogueRepeats(C);
   const manifestRel = [`img/${cc}/manifest.json`].concat(cc === 'de' ? ['img/manifest.json'] : []).find((f) => fs.existsSync(path.join(NEXT, f)));
   if (!manifestRel) fail(cc, `photo manifest next/img/${cc}/manifest.json is missing`);
   else {
@@ -1643,7 +1858,8 @@ function checkSources() {
   if (todos.length > 1) fail('next/ + scripts/next/', `want at most one TODO(human), found ${todos.length} [${todos.slice(0, 6)}]`);
 }
 function checkGit() {
-  const r = spawnSync('git', ['-C', REPO, 'diff', '--name-only', 'HEAD', '--'], { encoding: 'utf8' });
+  // the redesign's own folders are committed and worked on; every other tracked file is today's site
+  const r = spawnSync('git', ['-C', REPO, 'diff', '--name-only', 'HEAD', '--', '.', ':(exclude)next', ':(exclude)scripts/next'], { encoding: 'utf8' });
   if (r.status !== 0) return fail('git', `git diff failed: ${r.error ? r.error.message : r.stderr}`);
   for (const f of r.stdout.split('\n').filter(Boolean)) fail('git', `tracked file changed: ${f}`);
   // today's site must not gain files either

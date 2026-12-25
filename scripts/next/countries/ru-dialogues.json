@@ -1,0 +1,3188 @@
+{
+ "cities": {
+  "moscow": {
+   "A1": {
+    "title": "Eis im Winter",
+    "titleEn": "Ice cream in winter",
+    "lines": [
+     {
+      "who": "Kunde",
+      "de": "Ist das wirklich Eis? Im Winter?",
+      "en": "Is that really ice cream? In winter?"
+     },
+     {
+      "who": "Verkäuferin",
+      "de": "Ja! Das Eis im GUM ist berühmt.",
+      "en": "Yes! The ice cream at GUM is famous."
+     },
+     {
+      "who": "Kunde",
+      "de": "Aber auf dem Roten Platz ist es eiskalt!",
+      "en": "But it’s freezing out on Red Square!"
+     },
+     {
+      "who": "Verkäuferin",
+      "de": "Perfekt! Dann schmilzt es nicht.",
+      "en": "Perfect! Then it won’t melt."
+     },
+     {
+      "who": "Kunde",
+      "de": "Stimmt. Ich nehme zwei, bitte.",
+      "en": "Good point. I’ll take two, please."
+     },
+     {
+      "who": "Verkäuferin",
+      "de": "Zwei? Haben Sie auch Handschuhe?",
+      "en": "Two? Do you have gloves, too?"
+     }
+    ],
+    "vocab": [
+     {
+      "de": "das Eis",
+      "en": "ice cream"
+     },
+     {
+      "de": "berühmt",
+      "en": "famous"
+     },
+     {
+      "de": "eiskalt",
+      "en": "freezing cold"
+     },
+     {
+      "de": "schmelzen",
+      "en": "to melt"
+     },
+     {
+      "de": "nehmen",
+      "en": "to take"
+     },
+     {
+      "de": "der Handschuh",
+      "en": "glove"
+     }
+    ]
+   },
+   "A2": {
+    "title": "Zwei Stationen, ein Name",
+    "titleEn": "Two stations, one name",
+    "lines": [
+     {
+      "who": "Freund",
+      "de": "Wo bleibst du? Ich warte schon seit zwanzig Minuten!",
+      "en": "Where are you? I’ve been waiting for twenty minutes!"
+     },
+     {
+      "who": "Freundin",
+      "de": "Ich auch! Ich stehe an der Arbatskaja, am Gleis.",
+      "en": "So have I! I’m at Arbatskaya, on the platform."
+     },
+     {
+      "who": "Freund",
+      "de": "Bei mir hängen große Kronleuchter. Siehst du sie?",
+      "en": "There are big chandeliers here. Can you see them?"
+     },
+     {
+      "who": "Freundin",
+      "de": "Nein. Hier gibt es nur rosa Säulen.",
+      "en": "No. There are only pink columns here."
+     },
+     {
+      "who": "Freund",
+      "de": "Rosa? Bist du mit der dunkelblauen Linie gefahren?",
+      "en": "Pink? Did you take the dark blue line?"
+     },
+     {
+      "who": "Freundin",
+      "de": "Nein, mit der hellblauen. Zwei Stationen, ein Name! Ich komme!",
+      "en": "No, the light blue one. Two stations, one name! I’m coming!"
+     },
+     {
+      "who": "Freund",
+      "de": "Halt! Ich bin schon losgegangen – zu dir!",
+      "en": "Stop! I’ve already set off – to you!"
+     }
+    ],
+    "vocab": [
+     {
+      "de": "das Gleis",
+      "en": "track, platform"
+     },
+     {
+      "de": "der Kronleuchter",
+      "en": "chandelier"
+     },
+     {
+      "de": "die Säule",
+      "en": "column"
+     },
+     {
+      "de": "dunkelblau",
+      "en": "dark blue"
+     },
+     {
+      "de": "hellblau",
+      "en": "light blue"
+     },
+     {
+      "de": "losgehen",
+      "en": "to set off"
+     }
+    ]
+   },
+   "B1": {
+    "title": "Mit geschlossenen Augen",
+    "titleEn": "With my eyes closed",
+    "lines": [
+     {
+      "who": "Studentin",
+      "de": "Wetten, dass ich mit geschlossenen Augen weiß, wohin der Zug fährt?",
+      "en": "Bet you I can tell where the train is going with my eyes closed?"
+     },
+     {
+      "who": "Besucher",
+      "de": "Wie soll das gehen? Du kannst doch kaum Russisch!",
+      "en": "How’s that supposed to work? You hardly speak any Russian!"
+     },
+     {
+      "who": "Studentin",
+      "de": "Brauche ich nicht. Wenn ein Mann die Station ansagt, fahren wir ins Zentrum.",
+      "en": "Don’t need to. If a man announces the station, we’re heading into the centre."
+     },
+     {
+      "who": "Besucher",
+      "de": "Und wenn es eine Frau ist, fahren wir wieder raus?",
+      "en": "And if it’s a woman, we’re heading back out?"
+     },
+     {
+      "who": "Studentin",
+      "de": "Genau. Deshalb bin ich noch nie in die falsche Richtung gefahren.",
+      "en": "Exactly. That’s why I’ve never gone in the wrong direction."
+     },
+     {
+      "who": "Besucher",
+      "de": "Aber wir sitzen in der Linie, die immer im Kreis fährt.",
+      "en": "But we’re on the line that just goes round in a circle."
+     },
+     {
+      "who": "Studentin",
+      "de": "Da spricht der Mann, wenn der Zug im Uhrzeigersinn fährt.",
+      "en": "There, it’s the man if the train is going clockwise."
+     },
+     {
+      "who": "Besucher",
+      "de": "Dann mach die Augen auf. Wir sind nämlich schon zum zweiten Mal hier.",
+      "en": "Then open your eyes. This is the second time we’ve been here."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "wetten",
+      "en": "to bet"
+     },
+     {
+      "de": "ansagen",
+      "en": "to announce"
+     },
+     {
+      "de": "deshalb",
+      "en": "that’s why"
+     },
+     {
+      "de": "die Richtung",
+      "en": "direction"
+     },
+     {
+      "de": "im Kreis fahren",
+      "en": "to go round in circles"
+     },
+     {
+      "de": "der Uhrzeigersinn",
+      "en": "clockwise direction"
+     }
+    ]
+   },
+   "B2": {
+    "title": "Die Bären vom Bonbonpapier",
+    "titleEn": "The bears from the sweet wrapper",
+    "lines": [
+     {
+      "who": "Tochter",
+      "de": "Im Gorki-Park könnten wir kilometerweit Schlittschuh laufen. Und du willst ins Museum?",
+      "en": "We could skate for miles in Gorky Park. And you want to go to a museum?"
+     },
+     {
+      "who": "Vater",
+      "de": "In die Tretjakow-Galerie, ja. Dort würde ich mir wenigstens nichts brechen.",
+      "en": "To the Tretyakov Gallery, yes. At least I wouldn’t break anything there."
+     },
+     {
+      "who": "Tochter",
+      "de": "Du könntest dich doch an mir festhalten!",
+      "en": "But you could hold on to me!"
+     },
+     {
+      "who": "Vater",
+      "de": "Und wenn wir uns vorher das Bild mit den Bären im Wald ansehen würden?",
+      "en": "What if we went to see the picture with the bears in the forest first?"
+     },
+     {
+      "who": "Tochter",
+      "de": "Die Bären vom Bonbonpapier? Die hängen dort im Original?",
+      "en": "The bears from the sweet wrapper? The original’s there?"
+     },
+     {
+      "who": "Vater",
+      "de": "Genau die. Den Wald hat Schischkin gemalt, die Bären sollen von einem Kollegen stammen.",
+      "en": "The very ones. Shishkin painted the forest; the bears are said to be by a colleague."
+     },
+     {
+      "who": "Tochter",
+      "de": "Also gut, eine Stunde Bären. Aber danach müsstest du wirklich mit aufs Eis.",
+      "en": "All right, an hour of bears. But then you’d really have to come on the ice with me."
+     },
+     {
+      "who": "Vater",
+      "de": "Einverstanden. Ich mache es wie Schischkin und überlasse das Schwierige den anderen.",
+      "en": "Agreed. I’ll do as Shishkin did and leave the hard part to others."
+     },
+     {
+      "who": "Tochter",
+      "de": "Vergiss es. Deine Schlittschuhe sind längst reserviert.",
+      "en": "Forget it. Your skates have been booked for ages."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "der Schlittschuh",
+      "en": "ice skate"
+     },
+     {
+      "de": "sich festhalten an",
+      "en": "to hold on to"
+     },
+     {
+      "de": "das Bonbonpapier",
+      "en": "sweet wrapper"
+     },
+     {
+      "de": "stammen von",
+      "en": "to be by, to come from"
+     },
+     {
+      "de": "einverstanden",
+      "en": "agreed"
+     },
+     {
+      "de": "überlassen",
+      "en": "to leave (to someone)"
+     }
+    ]
+   },
+   "C1": {
+    "title": "Mit Absicht schief",
+    "titleEn": "Crooked on purpose",
+    "lines": [
+     {
+      "who": "Besucherin",
+      "de": "Von den sieben Zuckerbäckertürmen wirkt dieser hier an der Metrostation Krasnyje Worota fast bescheiden.",
+      "en": "Of the seven wedding-cake towers, this one by Krasnye Vorota metro station looks almost modest."
+     },
+     {
+      "who": "Stadtführer",
+      "de": "Dafür hat er die eigenwilligste Baugeschichte: Sein Tragwerk wurde absichtlich schief errichtet.",
+      "en": "But it has the oddest construction history: its frame was deliberately put up at a slant."
+     },
+     {
+      "who": "Besucherin",
+      "de": "Sie wollen mir erzählen, man habe ein Hochhaus mit voller Absicht krumm gebaut?",
+      "en": "You’re telling me they built a high-rise crooked entirely on purpose?"
+     },
+     {
+      "who": "Stadtführer",
+      "de": "Für die Rolltreppen der Metro war der Boden eingefroren worden, und auftauender Boden gibt nach.",
+      "en": "The ground had been frozen for the metro escalators, and thawing ground gives way."
+     },
+     {
+      "who": "Besucherin",
+      "de": "Die Neigung war also als Ausgleich für das zu erwartende Absacken gedacht?",
+      "en": "So the tilt was meant to offset the subsidence they were expecting?"
+     },
+     {
+      "who": "Stadtführer",
+      "de": "Genau. Da der Turm danach noch immer nicht gerade stand, wurde mit heißem Wasser nachgeholfen.",
+      "en": "Exactly. As the tower still wasn’t straight afterwards, they helped it along with hot water."
+     },
+     {
+      "who": "Besucherin",
+      "de": "Und nun steht er kerzengerade, ein Triumph der Ingenieurskunst?",
+      "en": "And now it stands perfectly upright, a triumph of engineering?"
+     },
+     {
+      "who": "Stadtführer",
+      "de": "Beinahe. Das Wasser wirkte etwas zu gut: Seither neigt er sich minimal zur anderen Seite.",
+      "en": "Nearly. The water worked a little too well: since then it has leaned very slightly the other way."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "bescheiden",
+      "en": "modest"
+     },
+     {
+      "de": "absichtlich",
+      "en": "deliberately"
+     },
+     {
+      "de": "nachgeben",
+      "en": "to give way"
+     },
+     {
+      "de": "die Neigung",
+      "en": "tilt"
+     },
+     {
+      "de": "das Absacken",
+      "en": "subsidence"
+     },
+     {
+      "de": "kerzengerade",
+      "en": "bolt upright"
+     }
+    ]
+   },
+   "C2": {
+    "title": "Ein erholsames Wochenende",
+    "titleEn": "A restful weekend",
+    "lines": [
+     {
+      "who": "Kollegin",
+      "de": "Freitagabend, dreißig Grad, und wir stehen auf dem Moskauer Autobahnring. Erholung pur.",
+      "en": "Friday evening, thirty degrees, and we’re stuck on the Moscow ring road. Pure relaxation."
+     },
+     {
+      "who": "Kollege",
+      "de": "Geduld. Sobald wir auf Sergejs Datscha sind, legst du die Füße hoch.",
+      "en": "Patience. As soon as we’re at Sergey’s dacha, you can put your feet up."
+     },
+     {
+      "who": "Kollegin",
+      "de": "Das habe ich voriges Jahr schon getan. Allerdings lag ein Spaten darunter.",
+      "en": "I did that last year. Only there was a spade underneath them."
+     },
+     {
+      "who": "Kollege",
+      "de": "Ein wenig Bewegung an der frischen Luft hat noch niemandem geschadet.",
+      "en": "A little exercise in the fresh air never did anyone any harm."
+     },
+     {
+      "who": "Kollegin",
+      "de": "Sechshundert Quadratmeter, davon gefühlt fünfhundert Kartoffeln. Selten kam ich mir als Gast so unentbehrlich vor.",
+      "en": "Six hundred square metres, five hundred of them potatoes, or so it felt. I’ve seldom felt so indispensable as a guest."
+     },
+     {
+      "who": "Kollege",
+      "de": "Siehst du! Sergej schwärmt bis heute, niemand habe sich je so gründlich bei ihm erholt.",
+      "en": "You see! Sergey still raves that nobody has ever relaxed so thoroughly at his place."
+     },
+     {
+      "who": "Kollegin",
+      "de": "Reizend. Und was genau verbirgt sich da unter der Decke im Kofferraum?",
+      "en": "Charming. And what exactly is hiding under that blanket in the boot?"
+     },
+     {
+      "who": "Kollege",
+      "de": "Nichts, was dich beunruhigen müsste. Zwei Paar Gummistiefel und eine Kleinigkeit mit Stiel.",
+      "en": "Nothing that need worry you. Two pairs of wellies and a little something with a handle."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "die Füße hochlegen",
+      "en": "to put one’s feet up"
+     },
+     {
+      "de": "der Spaten",
+      "en": "spade"
+     },
+     {
+      "de": "unentbehrlich",
+      "en": "indispensable"
+     },
+     {
+      "de": "schwärmen",
+      "en": "to rave, to enthuse"
+     },
+     {
+      "de": "der Gummistiefel",
+      "en": "wellington boot"
+     },
+     {
+      "de": "der Stiel",
+      "en": "handle"
+     }
+    ]
+   }
+  },
+  "saint-petersburg": {
+   "A1": {
+    "title": "Alle für mich",
+    "titleEn": "All for me",
+    "lines": [
+     {
+      "who": "Verkäufer",
+      "de": "Guten Morgen! Wie viele Pyschki möchten Sie?",
+      "en": "Good morning! How many pyshki would you like?"
+     },
+     {
+      "who": "Kundin",
+      "de": "Fünf, bitte. Mit viel Puderzucker!",
+      "en": "Five, please. With lots of icing sugar!"
+     },
+     {
+      "who": "Verkäufer",
+      "de": "Sehr gern. Und wie viele Kaffees?",
+      "en": "With pleasure. And how many coffees?"
+     },
+     {
+      "who": "Kundin",
+      "de": "Einen Kaffee mit Milch, bitte.",
+      "en": "One coffee with milk, please."
+     },
+     {
+      "who": "Verkäufer",
+      "de": "Nur einen? Für wen sind die Pyschki?",
+      "en": "Only one? Who are the pyshki for?"
+     },
+     {
+      "who": "Kundin",
+      "de": "Alle für mich. Sie sind so klein!",
+      "en": "All for me. They’re so small!"
+     }
+    ],
+    "vocab": [
+     {
+      "de": "wie viele",
+      "en": "how many"
+     },
+     {
+      "de": "der Kaffee",
+      "en": "coffee"
+     },
+     {
+      "de": "die Milch",
+      "en": "milk"
+     },
+     {
+      "de": "der Puderzucker",
+      "en": "icing sugar"
+     },
+     {
+      "de": "alle",
+      "en": "all (of them)"
+     },
+     {
+      "de": "klein",
+      "en": "small"
+     }
+    ]
+   },
+   "A2": {
+    "title": "Zimmer mit Newablick",
+    "titleEn": "Room with a view of the Neva",
+    "lines": [
+     {
+      "who": "Tourist",
+      "de": "Moment mal, wo ist denn die Schlossbrücke?",
+      "en": "Hang on, where’s Palace Bridge?"
+     },
+     {
+      "who": "Touristin",
+      "de": "Da oben! Die haben sie gerade hochgeklappt.",
+      "en": "Up there! They’ve just raised it."
+     },
+     {
+      "who": "Tourist",
+      "de": "Aber unser Hotel ist auf der Wassiljewski-Insel!",
+      "en": "But our hotel is on Vasilyevsky Island!"
+     },
+     {
+      "who": "Touristin",
+      "de": "Ich weiß. Wir haben einfach zu lange getanzt.",
+      "en": "I know. We simply danced too long."
+     },
+     {
+      "who": "Tourist",
+      "de": "Und jetzt? Müssen wir etwa schwimmen?",
+      "en": "What now? Do we have to swim?"
+     },
+     {
+      "who": "Touristin",
+      "de": "Nein, warten. Erst dürfen die großen Schiffe durchfahren.",
+      "en": "No, wait. The big ships get to go through first."
+     },
+     {
+      "who": "Tourist",
+      "de": "Na gut. Ich wollte immer ein Zimmer mit Newablick.",
+      "en": "Oh well. I always wanted a room with a view of the Neva."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "die Brücke",
+      "en": "bridge"
+     },
+     {
+      "de": "hochklappen",
+      "en": "to raise, to fold up"
+     },
+     {
+      "de": "die Insel",
+      "en": "island"
+     },
+     {
+      "de": "tanzen",
+      "en": "to dance"
+     },
+     {
+      "de": "schwimmen",
+      "en": "to swim"
+     },
+     {
+      "de": "das Schiff",
+      "en": "ship"
+     }
+    ]
+   },
+   "B1": {
+    "title": "Bohren um halb eins",
+    "titleEn": "Drilling at half past midnight",
+    "lines": [
+     {
+      "who": "Nachbarin",
+      "de": "Entschuldigung, aber wissen Sie eigentlich, wie spät es ist?",
+      "en": "Excuse me, but do you actually know what time it is?"
+     },
+     {
+      "who": "Nachbar",
+      "de": "Vielleicht acht? Draußen ist es doch noch hell.",
+      "en": "Eight, maybe? It’s still light outside."
+     },
+     {
+      "who": "Nachbarin",
+      "de": "Es ist halb eins in der Nacht, und Sie bohren!",
+      "en": "It’s half past midnight, and you’re drilling!"
+     },
+     {
+      "who": "Nachbar",
+      "de": "Oh, das tut mir leid! Das sind also die berühmten Weißen Nächte.",
+      "en": "Oh, I’m so sorry! So these are the famous White Nights."
+     },
+     {
+      "who": "Nachbarin",
+      "de": "Ja. Im Juni wird es kaum dunkel, deshalb schaue ich immer auf die Uhr.",
+      "en": "Yes. It hardly gets dark in June, so I always check the clock."
+     },
+     {
+      "who": "Nachbar",
+      "de": "Ich bin völlig durcheinander, weil ich seit Tagen nicht richtig geschlafen habe.",
+      "en": "I’m completely mixed up because I haven’t slept properly for days."
+     },
+     {
+      "who": "Nachbarin",
+      "de": "Das kenne ich. Aber was gibt es denn da so Dringendes zu bohren?",
+      "en": "I know the feeling. But what’s so urgent that you have to drill?"
+     },
+     {
+      "who": "Nachbar",
+      "de": "Löcher für die Vorhänge! Noch zwei, dann können wir beide schlafen.",
+      "en": "Holes for the curtains! Two more, then we can both sleep."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "bohren",
+      "en": "to drill"
+     },
+     {
+      "de": "hell",
+      "en": "light, bright"
+     },
+     {
+      "de": "deshalb",
+      "en": "so, that’s why"
+     },
+     {
+      "de": "durcheinander",
+      "en": "confused, mixed up"
+     },
+     {
+      "de": "das Loch",
+      "en": "hole"
+     },
+     {
+      "de": "der Vorhang",
+      "en": "curtain"
+     }
+    ]
+   },
+   "B2": {
+    "title": "Elf Jahre Eremitage",
+    "titleEn": "Eleven years in the Hermitage",
+    "lines": [
+     {
+      "who": "Großmutter",
+      "de": "Wenn man jedes Stück nur eine Minute ansähe, bräuchte man angeblich elf Jahre.",
+      "en": "If you looked at every piece for just one minute, it would supposedly take you eleven years."
+     },
+     {
+      "who": "Enkel",
+      "de": "Dann sollten wir uns vielleicht auf ein Stockwerk beschränken, Oma.",
+      "en": "Then perhaps we should stick to one floor, Grandma."
+     },
+     {
+      "who": "Großmutter",
+      "de": "Wozu? Ich bin zweiundachtzig und habe heute nichts anderes vor.",
+      "en": "What for? I’m eighty-two and I’ve got nothing else on today."
+     },
+     {
+      "who": "Enkel",
+      "de": "Mir würden die Impressionisten völlig reichen. Und danach ein Stuhl.",
+      "en": "The Impressionists would be quite enough for me. And then a chair."
+     },
+     {
+      "who": "Großmutter",
+      "de": "Gern, aber vorher müssten wir noch kurz zu Leonardo, Rembrandt und den Ägyptern.",
+      "en": "Happily, but first we’d have to pop in on Leonardo, Rembrandt and the Egyptians."
+     },
+     {
+      "who": "Enkel",
+      "de": "Das nennst du kurz? Wo hängen denn nun die Impressionisten?",
+      "en": "You call that popping in? So where are the Impressionists, then?"
+     },
+     {
+      "who": "Großmutter",
+      "de": "Ganz oben im Generalstabsgebäude, auf der anderen Seite des Platzes.",
+      "en": "Right at the top of the General Staff Building, on the other side of the square."
+     },
+     {
+      "who": "Enkel",
+      "de": "Soll das heißen, ich stehe seit einer Stunde im falschen Gebäude?",
+      "en": "Are you saying I’ve been standing in the wrong building for an hour?"
+     },
+     {
+      "who": "Großmutter",
+      "de": "Nicht im falschen, nur im ersten. Setz dich ruhig, ich hole dich in elf Jahren ab.",
+      "en": "Not the wrong one, just the first one. Have a seat, I’ll pick you up in eleven years."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "angeblich",
+      "en": "supposedly"
+     },
+     {
+      "de": "sich beschränken auf",
+      "en": "to limit oneself to"
+     },
+     {
+      "de": "vorhaben",
+      "en": "to have plans"
+     },
+     {
+      "de": "reichen",
+      "en": "to be enough"
+     },
+     {
+      "de": "das Gebäude",
+      "en": "building"
+     },
+     {
+      "de": "abholen",
+      "en": "to pick up"
+     }
+    ]
+   },
+   "C1": {
+    "title": "Zuständig für Mäuse",
+    "titleEn": "Responsible for mice",
+    "lines": [
+     {
+      "who": "Journalistin",
+      "de": "Stimmt es, dass in der Eremitage Dutzende Katzen leben, sozusagen in fester Anstellung?",
+      "en": "Is it true that dozens of cats live in the Hermitage, in permanent employment, so to speak?"
+     },
+     {
+      "who": "Mitarbeiter",
+      "de": "Im Keller, ja. Seit dem achtzehnten Jahrhundert sind sie mit der Bekämpfung der Mäuse betraut.",
+      "en": "In the basement, yes. They have been entrusted with mouse control since the eighteenth century."
+     },
+     {
+      "who": "Journalistin",
+      "de": "Und das ist mehr als eine liebevoll gepflegte Tradition?",
+      "en": "And that is more than a lovingly maintained tradition?"
+     },
+     {
+      "who": "Mitarbeiter",
+      "de": "Sagen wir so: Allein ihre Anwesenheit dürfte manche Maus zum Umzug bewogen haben.",
+      "en": "Let’s put it this way: their mere presence has probably persuaded many a mouse to move out."
+     },
+     {
+      "who": "Journalistin",
+      "de": "Wer übernimmt die Betreuung der Tiere und die Beantwortung der vielen Anfragen?",
+      "en": "Who takes care of the animals and answers all the enquiries?"
+     },
+     {
+      "who": "Mitarbeiter",
+      "de": "Drei Tierpfleger. Und für die Presse gibt es eine eigens für die Katzen geschaffene Stelle.",
+      "en": "Three keepers. And for the press there is a post created specially for the cats."
+     },
+     {
+      "who": "Journalistin",
+      "de": "Beneidenswert. Freien Zugang zu den Gemälden haben sie dann vermutlich auch?",
+      "en": "Enviable. Then presumably they have free access to the paintings as well?"
+     },
+     {
+      "who": "Mitarbeiter",
+      "de": "Früher ja, heute nicht mehr. Beschwert hat sich keine, jedenfalls nicht auf dem Dienstweg.",
+      "en": "They used to, but not any more. None has complained, at least not through official channels."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "die Anstellung",
+      "en": "employment"
+     },
+     {
+      "de": "die Bekämpfung",
+      "en": "control, combating"
+     },
+     {
+      "de": "betrauen mit",
+      "en": "to entrust with"
+     },
+     {
+      "de": "bewegen zu",
+      "en": "to persuade to"
+     },
+     {
+      "de": "eigens",
+      "en": "specially"
+     },
+     {
+      "de": "der Dienstweg",
+      "en": "official channels"
+     }
+    ]
+   },
+   "C2": {
+    "title": "Das ist doch kein Regen",
+    "titleEn": "You call that rain?",
+    "lines": [
+     {
+      "who": "Besucher",
+      "de": "Könnten wir uns irgendwo unterstellen? Es gießt seit einer Stunde.",
+      "en": "Could we take shelter somewhere? It’s been pouring for an hour."
+     },
+     {
+      "who": "Gastgeberin",
+      "de": "Es gießt? Das ist allenfalls etwas Feuchtigkeit in der Luft. Die gehört hier zum Stadtbild.",
+      "en": "Pouring? That’s a little moisture in the air at most. Here it’s part of the cityscape."
+     },
+     {
+      "who": "Besucher",
+      "de": "Mir läuft das Stadtbild gerade in den Kragen.",
+      "en": "The cityscape is currently running down my collar."
+     },
+     {
+      "who": "Gastgeberin",
+      "de": "Dann schlag ihn hoch wie alle anderen. Einen Schirm trägt hier nur, wer morgen wieder abreist.",
+      "en": "Then turn it up like everyone else. The only people with umbrellas here are the ones leaving tomorrow."
+     },
+     {
+      "who": "Besucher",
+      "de": "Über hundertsiebzig Regentage im Jahr, habe ich gelesen. Du lässt vermutlich keinen einzigen gelten.",
+      "en": "Over a hundred and seventy rainy days a year, I’ve read. I suppose you don’t accept a single one."
+     },
+     {
+      "who": "Gastgeberin",
+      "de": "Doch, einen im letzten Herbst. Da ist sogar meine Nachbarin etwas schneller gegangen.",
+      "en": "Oh, I do: one last autumn. Even my neighbour walked a little faster that day."
+     },
+     {
+      "who": "Besucher",
+      "de": "Und was läuft dir da über die Stirn, wenn es kein Regen ist?",
+      "en": "And what’s that running down your forehead, if it isn’t rain?"
+     },
+     {
+      "who": "Gastgeberin",
+      "de": "Rührung. Bei so schönem Wetter bekommt nicht jeder Gast meine Stadt zu sehen.",
+      "en": "Emotion. Not every guest gets to see my city in such fine weather."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "sich unterstellen",
+      "en": "to take shelter"
+     },
+     {
+      "de": "allenfalls",
+      "en": "at most"
+     },
+     {
+      "de": "das Stadtbild",
+      "en": "cityscape"
+     },
+     {
+      "de": "den Kragen hochschlagen",
+      "en": "to turn up one’s collar"
+     },
+     {
+      "de": "etwas gelten lassen",
+      "en": "to accept something (as valid)"
+     },
+     {
+      "de": "die Rührung",
+      "en": "emotion, being moved"
+     }
+    ]
+   }
+  },
+  "kazan": {
+   "A1": {
+    "title": "Es klebt!",
+    "titleEn": "It’s sticky!",
+    "lines": [
+     {
+      "who": "Reisender",
+      "de": "Was isst du da?",
+      "en": "What are you eating?"
+     },
+     {
+      "who": "Reisende",
+      "de": "Tschak-Tschak. Das ist Teig mit Honig.",
+      "en": "Chak-chak. It’s dough with honey."
+     },
+     {
+      "who": "Reisender",
+      "de": "Sieht gut aus! Kann ich ein Stück haben?",
+      "en": "Looks good! Can I have a piece?"
+     },
+     {
+      "who": "Reisende",
+      "de": "Klar. Aber pass auf, es klebt!",
+      "en": "Sure. But watch out, it’s sticky!"
+     },
+     {
+      "who": "Reisender",
+      "de": "Mmh, süß! Wo ist denn der Stadtplan?",
+      "en": "Mmm, sweet! Where’s the city map?"
+     },
+     {
+      "who": "Reisende",
+      "de": "Hier. Er klebt an meiner Hand!",
+      "en": "Here. It’s stuck to my hand!"
+     }
+    ],
+    "vocab": [
+     {
+      "de": "der Teig",
+      "en": "dough"
+     },
+     {
+      "de": "der Honig",
+      "en": "honey"
+     },
+     {
+      "de": "das Stück",
+      "en": "piece"
+     },
+     {
+      "de": "kleben",
+      "en": "to stick, to be sticky"
+     },
+     {
+      "de": "süß",
+      "en": "sweet"
+     },
+     {
+      "de": "der Stadtplan",
+      "en": "city map"
+     }
+    ]
+   },
+   "A2": {
+    "title": "Das schiefe Foto",
+    "titleEn": "The crooked photo",
+    "lines": [
+     {
+      "who": "Freundin",
+      "de": "Die Moschee und die Kathedrale haben wir schon fotografiert.",
+      "en": "We’ve already photographed the mosque and the cathedral."
+     },
+     {
+      "who": "Freund",
+      "de": "Jetzt fehlt noch der Sujumbike-Turm. Stell dich bitte davor!",
+      "en": "Now just the Söyembikä Tower. Please stand in front of it!"
+     },
+     {
+      "who": "Freundin",
+      "de": "So? Oder soll ich mehr nach links gehen?",
+      "en": "Like this? Or should I go further to the left?"
+     },
+     {
+      "who": "Freund",
+      "de": "Gut so! Ach, das Bild ist wieder schief geworden.",
+      "en": "That’s good! Oh, the picture’s come out crooked again."
+     },
+     {
+      "who": "Freundin",
+      "de": "Das liegt nicht an dir. Der Turm ist schief!",
+      "en": "It’s not your fault. The tower is leaning!"
+     },
+     {
+      "who": "Freund",
+      "de": "Wirklich? Oh nein!",
+      "en": "Really? Oh no!"
+     },
+     {
+      "who": "Freundin",
+      "de": "Wieso? Hast du etwa die anderen Fotos schon gelöscht?",
+      "en": "Why? Don’t tell me you’ve already deleted the other photos?"
+     }
+    ],
+    "vocab": [
+     {
+      "de": "die Moschee",
+      "en": "mosque"
+     },
+     {
+      "de": "die Kathedrale",
+      "en": "cathedral"
+     },
+     {
+      "de": "der Turm",
+      "en": "tower"
+     },
+     {
+      "de": "schief",
+      "en": "crooked, leaning"
+     },
+     {
+      "de": "fotografieren",
+      "en": "to photograph"
+     },
+     {
+      "de": "löschen",
+      "en": "to delete"
+     }
+    ]
+   },
+   "B1": {
+    "title": "Uramy überall",
+    "titleEn": "Uramy everywhere",
+    "lines": [
+     {
+      "who": "Tourist",
+      "de": "Merkwürdig, diese Straße heißt genauso wie die letzte.",
+      "en": "Strange, this street has the same name as the last one."
+     },
+     {
+      "who": "Touristin",
+      "de": "Das kann nicht sein. Wir sind doch dreimal abgebogen.",
+      "en": "That can’t be right. We’ve turned three times."
+     },
+     {
+      "who": "Tourist",
+      "de": "Aber auf dem Schild steht wieder „Uramy“, genau wie vorhin am Hotel.",
+      "en": "But the sign says “Uramy” again, just like at the hotel earlier."
+     },
+     {
+      "who": "Touristin",
+      "de": "Zeig mal. Da steht alles in zwei Sprachen, auf Russisch und auf Tatarisch.",
+      "en": "Let me see. Everything’s in two languages, Russian and Tatar."
+     },
+     {
+      "who": "Tourist",
+      "de": "Und wer war dieser Uramy, nach dem hier alle Straßen heißen?",
+      "en": "And who was this Uramy that all the streets here are named after?"
+     },
+     {
+      "who": "Touristin",
+      "de": "Niemand! Das ist das tatarische Wort, das „Straße“ bedeutet.",
+      "en": "Nobody! It’s the Tatar word that means “street”."
+     },
+     {
+      "who": "Tourist",
+      "de": "Ach, deshalb hat der Taxifahrer vorhin so gelacht.",
+      "en": "Oh, so that’s why the taxi driver laughed so much earlier."
+     },
+     {
+      "who": "Touristin",
+      "de": "Sag nicht, dass du in die Uramy-Straße wolltest!",
+      "en": "Don’t tell me you asked for Uramy Street!"
+     }
+    ],
+    "vocab": [
+     {
+      "de": "merkwürdig",
+      "en": "strange"
+     },
+     {
+      "de": "abbiegen",
+      "en": "to turn (off)"
+     },
+     {
+      "de": "das Schild",
+      "en": "sign"
+     },
+     {
+      "de": "heißen nach",
+      "en": "to be named after"
+     },
+     {
+      "de": "bedeuten",
+      "en": "to mean"
+     },
+     {
+      "de": "lachen",
+      "en": "to laugh"
+     }
+    ]
+   },
+   "B2": {
+    "title": "Eine Frage der Krawatte",
+    "titleEn": "A question of the tie",
+    "lines": [
+     {
+      "who": "Praktikantin",
+      "de": "Messer und Gabel? Würden Sie den Etschpotschmak nicht lieber mit der Hand essen?",
+      "en": "Knife and fork? Wouldn’t you rather eat the echpochmak with your hands?"
+     },
+     {
+      "who": "Chef",
+      "de": "Bei einem Geschäftsessen würde ich schon gern beim Besteck bleiben.",
+      "en": "At a business lunch I’d really prefer to stick to cutlery."
+     },
+     {
+      "who": "Praktikantin",
+      "de": "Das könnten Sie natürlich, nur ist da manchmal heiße Brühe drin.",
+      "en": "You could, of course, only there’s sometimes hot broth inside."
+     },
+     {
+      "who": "Chef",
+      "de": "Das spricht umso mehr für einen Teller und ein scharfes Messer.",
+      "en": "All the more reason for a plate and a sharp knife."
+     },
+     {
+      "who": "Praktikantin",
+      "de": "Die Nomaden sollen ihn früher sogar im Sattel gegessen haben.",
+      "en": "They say nomads even used to eat it in the saddle."
+     },
+     {
+      "who": "Chef",
+      "de": "Die trugen vermutlich auch keine Seidenkrawatte. Sehen Sie, ein sauberer Schnitt genügt.",
+      "en": "They presumably weren’t wearing a silk tie, either. You see, one clean cut is enough."
+     },
+     {
+      "who": "Praktikantin",
+      "de": "Vorsicht! Sie hätten besser oben angefangen, da ist das Loch.",
+      "en": "Careful! You should have started at the top, that’s where the hole is."
+     },
+     {
+      "who": "Chef",
+      "de": "Das sehe ich jetzt auch. Wären Sie so freundlich, mir Ihre Serviette zu geben?",
+      "en": "So I see now. Would you be so kind as to give me your napkin?"
+     },
+     {
+      "who": "Praktikantin",
+      "de": "Gern. Unsere Gastgeber essen alle mit der Hand, und ihre Krawatten sind noch sauber.",
+      "en": "Of course. Our hosts are all eating with their hands, and their ties are still clean."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "das Besteck",
+      "en": "cutlery"
+     },
+     {
+      "de": "die Brühe",
+      "en": "broth"
+     },
+     {
+      "de": "umso mehr",
+      "en": "all the more"
+     },
+     {
+      "de": "der Sattel",
+      "en": "saddle"
+     },
+     {
+      "de": "die Serviette",
+      "en": "napkin"
+     },
+     {
+      "de": "der Gastgeber",
+      "en": "host"
+     }
+    ]
+   },
+   "C1": {
+    "title": "Nur das eine Brett",
+    "titleEn": "Just the one board",
+    "lines": [
+     {
+      "who": "Passant",
+      "de": "Werden diese alten Holzhäuser hier tatsächlich noch von Hand abgeschliffen?",
+      "en": "Are these old wooden houses really still sanded down by hand?"
+     },
+     {
+      "who": "Freiwillige",
+      "de": "Ja. Die meisten stehen nicht unter Denkmalschutz, da kümmert sich sonst kaum jemand um ihre Erhaltung.",
+      "en": "Yes. Most of them aren’t listed, so hardly anyone else looks after their preservation."
+     },
+     {
+      "who": "Passant",
+      "de": "Und die Arbeiten werden ausschließlich von Freiwilligen ausgeführt?",
+      "en": "And the work is done entirely by volunteers?"
+     },
+     {
+      "who": "Freiwillige",
+      "de": "Zum großen Teil. Auf diese Weise sind seit 2016 mehr als ein Dutzend Häuser instand gesetzt worden.",
+      "en": "To a large extent. Since 2016 more than a dozen houses have been restored this way."
+     },
+     {
+      "who": "Passant",
+      "de": "Für mich wäre das nichts. Stundenlanges Streichen stelle ich mir ausgesprochen eintönig vor.",
+      "en": "It wouldn’t be for me. I imagine hours of painting to be extremely monotonous."
+     },
+     {
+      "who": "Freiwillige",
+      "de": "Mag sein. Allerdings bekommt hier auch nicht jeder einfach so einen Pinsel in die Hand.",
+      "en": "Maybe so. Then again, we don’t hand a brush to just anybody here."
+     },
+     {
+      "who": "Passant",
+      "de": "Dürfte ich vielleicht einmal? Nur das eine Brett, zur Probe.",
+      "en": "Might I have a go, perhaps? Just the one board, as a trial."
+     },
+     {
+      "who": "Freiwillige",
+      "de": "Meinetwegen. Unser Projekt heißt übrigens nicht umsonst „Tom Sawyer Fest“.",
+      "en": "If you must. It’s not for nothing, by the way, that our project is called “Tom Sawyer Fest”."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "abschleifen",
+      "en": "to sand down"
+     },
+     {
+      "de": "der Denkmalschutz",
+      "en": "listed status, protection of monuments"
+     },
+     {
+      "de": "instand setzen",
+      "en": "to restore, to repair"
+     },
+     {
+      "de": "eintönig",
+      "en": "monotonous"
+     },
+     {
+      "de": "der Pinsel",
+      "en": "paintbrush"
+     },
+     {
+      "de": "nicht umsonst",
+      "en": "not for nothing"
+     }
+    ]
+   },
+   "C2": {
+    "title": "Nur ein Tässchen",
+    "titleEn": "Just a little cup",
+    "lines": [
+     {
+      "who": "Besucherin",
+      "de": "Wenn noch jemand „nur ein Tässchen“ sagt, laufe ich über.",
+      "en": "If anyone else says “just a little cup”, I’ll overflow."
+     },
+     {
+      "who": "Besucher",
+      "de": "Reiß dich zusammen. Weniger als drei Tassen galten hier schon im neunzehnten Jahrhundert als Beleidigung.",
+      "en": "Pull yourself together. Even in the nineteenth century, fewer than three cups counted as an insult here."
+     },
+     {
+      "who": "Besucherin",
+      "de": "Das weiß ich von Karl Fuchs, dem Arzt aus Herborn. Der brachte es auf fünfundzwanzig.",
+      "en": "I know that from Karl Fuchs, the doctor from Herborn. He managed twenty-five."
+     },
+     {
+      "who": "Besucher",
+      "de": "Und sprach von „Teefolter“. Geblieben ist er trotzdem, bis an sein Lebensende.",
+      "en": "And spoke of “tea torture”. He stayed all the same, to the end of his days."
+     },
+     {
+      "who": "Besucherin",
+      "de": "Vermutlich kam er einfach nicht mehr vom Stuhl hoch.",
+      "en": "Presumably he simply couldn’t get up from his chair any more."
+     },
+     {
+      "who": "Besucher",
+      "de": "Dann lass deinen Tee doch unauffällig kalt werden.",
+      "en": "Then just let your tea quietly go cold."
+     },
+     {
+      "who": "Besucherin",
+      "de": "Habe ich versucht. Man hat ihn mir voller Mitgefühl weggenommen und durch heißen ersetzt.",
+      "en": "I tried that. They took it away, full of sympathy, and replaced it with hot."
+     },
+     {
+      "who": "Besucher",
+      "de": "Also verabschieden wir uns. Das kostet erfahrungsgemäß nur zwei weitere Tassen und ein halbes Blech Kuchen.",
+      "en": "So let’s say goodbye. In my experience that only costs two more cups and half a tray of cake."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "sich zusammenreißen",
+      "en": "to pull oneself together"
+     },
+     {
+      "de": "die Beleidigung",
+      "en": "insult"
+     },
+     {
+      "de": "es bringen auf",
+      "en": "to manage, to reach (a number)"
+     },
+     {
+      "de": "unauffällig",
+      "en": "discreetly"
+     },
+     {
+      "de": "das Mitgefühl",
+      "en": "sympathy"
+     },
+     {
+      "de": "erfahrungsgemäß",
+      "en": "in my experience"
+     }
+    ]
+   }
+  },
+  "yekaterinburg": {
+   "A1": {
+    "title": "Papa ist in Europa",
+    "titleEn": "Dad is in Europe",
+    "lines": [
+     {
+      "who": "Mutter",
+      "de": "Stopp! Siehst du die Linie hier?",
+      "en": "Stop! Can you see this line?"
+     },
+     {
+      "who": "Sohn",
+      "de": "Ja. Was ist das?",
+      "en": "Yes. What is it?"
+     },
+     {
+      "who": "Mutter",
+      "de": "Links ist Europa, rechts ist Asien.",
+      "en": "On the left is Europe, on the right is Asia."
+     },
+     {
+      "who": "Sohn",
+      "de": "Cool! Ein Fuß hier, ein Fuß dort!",
+      "en": "Cool! One foot here, one foot there!"
+     },
+     {
+      "who": "Mutter",
+      "de": "Super, ein Foto! Und wo ist Papa?",
+      "en": "Great, a photo! And where’s Dad?"
+     },
+     {
+      "who": "Sohn",
+      "de": "Noch in Europa. Er sucht einen Parkplatz.",
+      "en": "Still in Europe. He’s looking for a parking space."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "die Linie",
+      "en": "line"
+     },
+     {
+      "de": "links",
+      "en": "on the left"
+     },
+     {
+      "de": "rechts",
+      "en": "on the right"
+     },
+     {
+      "de": "der Fuß",
+      "en": "foot"
+     },
+     {
+      "de": "suchen",
+      "en": "to look for"
+     },
+     {
+      "de": "der Parkplatz",
+      "en": "parking space"
+     }
+    ]
+   },
+   "A2": {
+    "title": "Neun Kilometer bis zum Anfang",
+    "titleEn": "Nine kilometres to the start",
+    "lines": [
+     {
+      "who": "Urlauber",
+      "de": "Wir laufen schon drei Stunden. Wann kommen wir endlich an?",
+      "en": "We’ve been walking for three hours. When will we finally get there?"
+     },
+     {
+      "who": "Urlauberin",
+      "de": "Bald. Wir müssen nur der roten Linie folgen.",
+      "en": "Soon. We just have to follow the red line."
+     },
+     {
+      "who": "Urlauber",
+      "de": "Wir sind abgebogen, weitergegangen, wieder abgebogen … Meine Füße tun weh!",
+      "en": "We’ve turned, walked on, turned again … My feet hurt!"
+     },
+     {
+      "who": "Urlauberin",
+      "de": "Schau, da vorne an dem Denkmal hört sie auf.",
+      "en": "Look, it ends over there by that monument."
+     },
+     {
+      "who": "Urlauber",
+      "de": "Moment! Hier haben wir doch heute Morgen angefangen!",
+      "en": "Hang on! This is where we started this morning!"
+     },
+     {
+      "who": "Urlauberin",
+      "de": "Natürlich. Die rote Linie geht im Kreis.",
+      "en": "Of course. The red line goes in a circle."
+     },
+     {
+      "who": "Urlauber",
+      "de": "Also neun Kilometer gelaufen und null Meter weit gekommen!",
+      "en": "So we’ve walked nine kilometres and got zero metres further!"
+     }
+    ],
+    "vocab": [
+     {
+      "de": "ankommen",
+      "en": "to arrive"
+     },
+     {
+      "de": "folgen",
+      "en": "to follow"
+     },
+     {
+      "de": "abbiegen",
+      "en": "to turn off"
+     },
+     {
+      "de": "wehtun",
+      "en": "to hurt"
+     },
+     {
+      "de": "das Denkmal",
+      "en": "monument"
+     },
+     {
+      "de": "aufhören",
+      "en": "to stop, to end"
+     }
+    ]
+   },
+   "B1": {
+    "title": "Eine Piyya, bitte",
+    "titleEn": "One piyya, please",
+    "lines": [
+     {
+      "who": "Freund",
+      "de": "Warum hüpfst du denn auf diesen Steinen herum?",
+      "en": "Why are you hopping about on those stones?"
+     },
+     {
+      "who": "Freundin",
+      "de": "Das ist eine Tastatur! Man tippt einen Wunsch und springt zum Schluss auf „Enter“.",
+      "en": "It’s a keyboard! You type a wish and jump on “Enter” at the end."
+     },
+     {
+      "who": "Freund",
+      "de": "Und dann geht er in Erfüllung? Was wünschst du dir?",
+      "en": "And then it comes true? What are you wishing for?"
+     },
+     {
+      "who": "Freundin",
+      "de": "Eine Pizza. Ich habe keine Lust, bis heute Abend zu hungern.",
+      "en": "A pizza. I don’t feel like going hungry until this evening."
+     },
+     {
+      "who": "Freund",
+      "de": "Dann solltest du richtig schreiben. Du hast gerade „Piyya“ getippt.",
+      "en": "Then you should spell it right. You’ve just typed “piyya”."
+     },
+     {
+      "who": "Freundin",
+      "de": "Mist! Hier liegt das Y dort, wo bei uns das Z ist.",
+      "en": "Damn! The Y here is where the Z is on ours."
+     },
+     {
+      "who": "Freund",
+      "de": "Vergiss nicht, alles zu löschen, bevor du auf „Enter“ springst!",
+      "en": "Don’t forget to delete everything before you jump on “Enter”!"
+     },
+     {
+      "who": "Freundin",
+      "de": "Zu spät! Jetzt bin ich gespannt, was uns der Kellner bringt.",
+      "en": "Too late! Now I’m curious to see what the waiter brings us."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "hüpfen",
+      "en": "to hop"
+     },
+     {
+      "de": "die Tastatur",
+      "en": "keyboard"
+     },
+     {
+      "de": "in Erfüllung gehen",
+      "en": "to come true"
+     },
+     {
+      "de": "Lust haben",
+      "en": "to feel like (doing)"
+     },
+     {
+      "de": "löschen",
+      "en": "to delete"
+     },
+     {
+      "de": "gespannt sein",
+      "en": "to be curious, to be excited"
+     }
+    ]
+   },
+   "B2": {
+    "title": "Talent zum Suchen",
+    "titleEn": "A talent for searching",
+    "lines": [
+     {
+      "who": "Schwester",
+      "de": "Der grüne Stein im Schaufenster wäre doch ein schönes Andenken an den Ural.",
+      "en": "That green stone in the window would make a lovely souvenir of the Urals."
+     },
+     {
+      "who": "Bruder",
+      "de": "Einen Stein im Laden zu kaufen, wäre mir ehrlich gesagt zu einfach.",
+      "en": "To be honest, buying a stone in a shop would be too easy for me."
+     },
+     {
+      "who": "Schwester",
+      "de": "Mir nicht. Ich hätte ihn in fünf Minuten, und zwar mit Quittung.",
+      "en": "Not for me. I’d have it in five minutes, and with a receipt."
+     },
+     {
+      "who": "Bruder",
+      "de": "Es gibt Touren zu alten Steinbrüchen, bei denen man selbst suchen darf.",
+      "en": "There are tours to old quarries where you’re allowed to search for yourself."
+     },
+     {
+      "who": "Schwester",
+      "de": "Du würdest also stundenlang im Schlamm wühlen, nur um Schotter nach Hause zu tragen?",
+      "en": "So you’d dig around in the mud for hours just to carry gravel home?"
+     },
+     {
+      "who": "Bruder",
+      "de": "Und wenn ich einen Smaragd fände? Dafür ist die Gegend schließlich bekannt.",
+      "en": "And what if I found an emerald? The area is known for them, after all."
+     },
+     {
+      "who": "Schwester",
+      "de": "Den dürftest du weder verkaufen noch behalten. Den müsstest du beim Staat abliefern.",
+      "en": "You wouldn’t be allowed to sell it or keep it. You’d have to hand it in to the state."
+     },
+     {
+      "who": "Bruder",
+      "de": "Dann wäre es also am besten, wenn ich gar nichts Wertvolles fände?",
+      "en": "So it would be best if I didn’t find anything valuable at all?"
+     },
+     {
+      "who": "Schwester",
+      "de": "Genau. Und dafür hast du wirklich Talent.",
+      "en": "Exactly. And that’s something you have a real talent for."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "das Andenken",
+      "en": "souvenir"
+     },
+     {
+      "de": "die Quittung",
+      "en": "receipt"
+     },
+     {
+      "de": "der Steinbruch",
+      "en": "quarry"
+     },
+     {
+      "de": "der Schotter",
+      "en": "gravel"
+     },
+     {
+      "de": "der Smaragd",
+      "en": "emerald"
+     },
+     {
+      "de": "abliefern",
+      "en": "to hand in"
+     }
+    ]
+   },
+   "C1": {
+    "title": "Eine Nacht Arbeit",
+    "titleEn": "One night’s work",
+    "lines": [
+     {
+      "who": "Studentin",
+      "de": "Kaum zu glauben, dass dieser elegante Bau ursprünglich nur als Wasserturm einer Fabrik diente.",
+      "en": "Hard to believe that this elegant building originally served merely as a water tower for a factory."
+     },
+     {
+      "who": "Stadtführer",
+      "de": "Der Entwurf für den Weißen Turm soll sogar in einer einzigen Nacht entstanden sein.",
+      "en": "The design for the White Tower is even said to have been produced in a single night."
+     },
+     {
+      "who": "Studentin",
+      "de": "Das tröstet mich ungemein. Und er wurde ohne Änderungen umgesetzt?",
+      "en": "I find that immensely comforting. And it was built without any changes?"
+     },
+     {
+      "who": "Stadtführer",
+      "de": "Keineswegs. Aus Misstrauen gegenüber dem damals neuen Stahlbeton wurden zwei zusätzliche Stützen eingefügt.",
+      "en": "By no means. Out of distrust of reinforced concrete, which was new at the time, two extra supports were added."
+     },
+     {
+      "who": "Studentin",
+      "de": "Worüber der Architekt vermutlich nicht gerade begeistert war.",
+      "en": "Which the architect was presumably not exactly thrilled about."
+     },
+     {
+      "who": "Stadtführer",
+      "de": "Er äußerte sich dazu recht kritisch. Der Wasserbehälter folgte übrigens dem System eines deutschen Ingenieurs.",
+      "en": "He was rather critical of it. The water tank, by the way, followed a German engineer’s system."
+     },
+     {
+      "who": "Studentin",
+      "de": "Selbst bei einem Meisterwerk des Konstruktivismus wollten also am Ende alle mitreden?",
+      "en": "So even with a masterpiece of Constructivism, everyone wanted a say in the end?"
+     },
+     {
+      "who": "Stadtführer",
+      "de": "So ist es. Aber das mit der einen Nacht behalten Sie vor Ihren Professoren bitte für sich.",
+      "en": "That’s right. But please keep the bit about the single night from your professors."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "der Entwurf",
+      "en": "design, draft"
+     },
+     {
+      "de": "umsetzen",
+      "en": "to put into practice, to build"
+     },
+     {
+      "de": "das Misstrauen",
+      "en": "distrust"
+     },
+     {
+      "de": "der Stahlbeton",
+      "en": "reinforced concrete"
+     },
+     {
+      "de": "die Stütze",
+      "en": "support"
+     },
+     {
+      "de": "mitreden",
+      "en": "to have a say"
+     }
+    ]
+   },
+   "C2": {
+    "title": "Garantiert echt",
+    "titleEn": "Guaranteed genuine",
+    "lines": [
+     {
+      "who": "Kundin",
+      "de": "Echter Ural-Malachit, sagt der Verkäufer. Und er hat dabei kaum geblinzelt.",
+      "en": "Genuine Ural malachite, the shop assistant says. And he barely blinked."
+     },
+     {
+      "who": "Begleiter",
+      "de": "Echt ist das Kästchen bestimmt. Nur dürfte der Ural in diesem Fall im Kongo liegen.",
+      "en": "I’m sure the box is genuine. It’s just that in this case the Urals are probably in the Congo."
+     },
+     {
+      "who": "Kundin",
+      "de": "Du gönnst einem auch gar nichts. Und wenn die Herrin des Kupferbergs die Hand im Spiel hatte?",
+      "en": "You never let anyone enjoy anything. And what if the Mistress of the Copper Mountain had a hand in it?"
+     },
+     {
+      "who": "Begleiter",
+      "de": "Bei Baschow verschenkt sie ihr Malachitkästchen. Von einer Ladenkasse steht da kein Wort.",
+      "en": "In Bazhov’s tale she gives her malachite box away. There’s not a word about a till."
+     },
+     {
+      "who": "Kundin",
+      "de": "Fühl doch mal, wie schwer es ist. Massiver Stein!",
+      "en": "Just feel how heavy it is. Solid stone!"
+     },
+     {
+      "who": "Begleiter",
+      "de": "Hauchdünn furniert. Die großen Prunkvasen in den Museen tragen ihren Malachit auch nur als Kleid.",
+      "en": "Wafer-thin veneer. The great showpiece vases in museums only wear their malachite as a dress, too."
+     },
+     {
+      "who": "Kundin",
+      "de": "Fassen wir zusammen: afrikanischer Stein, dünn aufgeklebt, dazu ein Märchen. Du rätst mir also ab?",
+      "en": "So, to sum up: African stone, thinly glued on, plus a fairy tale. You’re advising against it, then?"
+     },
+     {
+      "who": "Begleiter",
+      "de": "Im Gegenteil. Das Märchen allein ist den Preis wert, und das stammt garantiert von hier.",
+      "en": "On the contrary. The fairy tale alone is worth the price, and that’s guaranteed to be from here."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "blinzeln",
+      "en": "to blink"
+     },
+     {
+      "de": "jemandem etwas gönnen",
+      "en": "not to begrudge someone something"
+     },
+     {
+      "de": "die Hand im Spiel haben",
+      "en": "to have a hand in it"
+     },
+     {
+      "de": "hauchdünn",
+      "en": "wafer-thin"
+     },
+     {
+      "de": "furnieren",
+      "en": "to veneer"
+     },
+     {
+      "de": "abraten",
+      "en": "to advise against"
+     }
+    ]
+   }
+  },
+  "irkutsk": {
+   "A1": {
+    "title": "Vier Posen, bitte",
+    "titleEn": "Four poses, please",
+    "lines": [
+     {
+      "who": "Gast",
+      "de": "Auf der Karte steht „Posy“. Was ist das?",
+      "en": "The menu says “pozy”. What’s that?"
+     },
+     {
+      "who": "Kellnerin",
+      "de": "Das sind Teigtaschen mit Fleisch.",
+      "en": "They’re dumplings with meat."
+     },
+     {
+      "who": "Gast",
+      "de": "Ach so! Keine Posen für ein Foto?",
+      "en": "Oh, I see! Not poses for a photo?"
+     },
+     {
+      "who": "Kellnerin",
+      "de": "Nein! Man isst sie. Mit den Händen!",
+      "en": "No! You eat them. With your hands!"
+     },
+     {
+      "who": "Gast",
+      "de": "Gut, dann vier Stück und einen Tee.",
+      "en": "Good, then four of them and a tea."
+     },
+     {
+      "who": "Kellnerin",
+      "de": "Gern. Und jetzt bitte lächeln!",
+      "en": "Certainly. And now smile, please!"
+     }
+    ],
+    "vocab": [
+     {
+      "de": "die Karte",
+      "en": "menu"
+     },
+     {
+      "de": "die Teigtasche",
+      "en": "dumpling"
+     },
+     {
+      "de": "das Fleisch",
+      "en": "meat"
+     },
+     {
+      "de": "das Foto",
+      "en": "photo"
+     },
+     {
+      "de": "die Hand",
+      "en": "hand"
+     },
+     {
+      "de": "lächeln",
+      "en": "to smile"
+     }
+    ]
+   },
+   "A2": {
+    "title": "Einmal Baikalsee und zurück",
+    "titleEn": "To Lake Baikal and back",
+    "lines": [
+     {
+      "who": "Nachbarin",
+      "de": "Bist du gestern mit dem Zug zum Baikalsee gefahren?",
+      "en": "Did you take the train to Lake Baikal yesterday?"
+     },
+     {
+      "who": "Nachbar",
+      "de": "Nein, mit dem Bus. Nach Listwjanka fährt kein Zug.",
+      "en": "No, the bus. There’s no train to Listvyanka."
+     },
+     {
+      "who": "Nachbarin",
+      "de": "Aber im Sommer ist das Schiff doch viel schöner!",
+      "en": "But in summer the boat is much nicer!"
+     },
+     {
+      "who": "Nachbar",
+      "de": "Stimmt. Der Bus ist billiger und leider sehr bequem.",
+      "en": "True. The bus is cheaper and, unfortunately, very comfortable."
+     },
+     {
+      "who": "Nachbarin",
+      "de": "Wieso leider? Wie hat dir der See denn gefallen?",
+      "en": "Why unfortunately? How did you like the lake?"
+     },
+     {
+      "who": "Nachbar",
+      "de": "Keine Ahnung. Ich bin eingeschlafen und wieder zurückgefahren.",
+      "en": "No idea. I fell asleep and rode all the way back."
+     },
+     {
+      "who": "Nachbarin",
+      "de": "Dann nimm morgen das Schiff. Da ist es kälter!",
+      "en": "Then take the boat tomorrow. It’s colder on there!"
+     }
+    ],
+    "vocab": [
+     {
+      "de": "der Zug",
+      "en": "train"
+     },
+     {
+      "de": "der See",
+      "en": "lake"
+     },
+     {
+      "de": "das Schiff",
+      "en": "boat, ship"
+     },
+     {
+      "de": "bequem",
+      "en": "comfortable"
+     },
+     {
+      "de": "einschlafen",
+      "en": "to fall asleep"
+     },
+     {
+      "de": "zurückfahren",
+      "en": "to go back"
+     }
+    ]
+   },
+   "B1": {
+    "title": "Der See singt",
+    "titleEn": "The lake is singing",
+    "lines": [
+     {
+      "who": "Touristin",
+      "de": "Hast du das gehört? Das klang wie ein Laserschwert!",
+      "en": "Did you hear that? It sounded like a lightsaber!"
+     },
+     {
+      "who": "Guide",
+      "de": "Das war nur das Eis. Im Winter singt der Baikalsee gern ein bisschen.",
+      "en": "That was just the ice. Lake Baikal likes to sing a little in winter."
+     },
+     {
+      "who": "Touristin",
+      "de": "Singen nennst du das? Ich möchte sofort zurück nach Irkutsk!",
+      "en": "You call that singing? I want to go back to Irkutsk right now!"
+     },
+     {
+      "who": "Guide",
+      "de": "Keine Angst. Das Eis, auf dem wir stehen, ist fast einen Meter dick.",
+      "en": "Don’t worry. The ice we’re standing on is almost a metre thick."
+     },
+     {
+      "who": "Touristin",
+      "de": "Aber warum kann ich dann die Steine auf dem Grund sehen?",
+      "en": "Then why can I see the stones on the bottom?"
+     },
+     {
+      "who": "Guide",
+      "de": "Weil das Wasser so sauber ist. Deshalb ist auch das Eis klar wie Glas.",
+      "en": "Because the water is so clean. That’s why the ice is as clear as glass, too."
+     },
+     {
+      "who": "Touristin",
+      "de": "Und dieses tiefe Brummen eben? War das auch der See?",
+      "en": "And that deep rumbling just now? Was that the lake as well?"
+     },
+     {
+      "who": "Guide",
+      "de": "Nein, das war mein Magen. Zeit, etwas zu essen!",
+      "en": "No, that was my stomach. Time to eat something!"
+     }
+    ],
+    "vocab": [
+     {
+      "de": "klingen",
+      "en": "to sound"
+     },
+     {
+      "de": "dick",
+      "en": "thick"
+     },
+     {
+      "de": "der Grund",
+      "en": "bottom (of a lake)"
+     },
+     {
+      "de": "sauber",
+      "en": "clean"
+     },
+     {
+      "de": "das Brummen",
+      "en": "rumbling, humming"
+     },
+     {
+      "de": "der Magen",
+      "en": "stomach"
+     }
+    ]
+   },
+   "B2": {
+    "title": "Treffen wir uns in der Mitte",
+    "titleEn": "Let’s meet in the middle",
+    "lines": [
+     {
+      "who": "Partnerin",
+      "de": "Ich würde am liebsten im Winter auf die Insel Olchon fahren, mitten über den See.",
+      "en": "I’d love to go to Olkhon Island in winter, right across the lake."
+     },
+     {
+      "who": "Partner",
+      "de": "Und ich im Sommer, mit der Fähre und ohne drei Paar Socken.",
+      "en": "And I’d go in summer, by ferry and without three pairs of socks."
+     },
+     {
+      "who": "Partnerin",
+      "de": "Im Sommer müssten wir womöglich stundenlang auf die Fähre warten.",
+      "en": "In summer we might have to wait for the ferry for hours."
+     },
+     {
+      "who": "Partner",
+      "de": "Dafür würde mir im Winter beim Fotografieren der Finger abfrieren.",
+      "en": "But in winter my finger would freeze off when I took photos."
+     },
+     {
+      "who": "Partnerin",
+      "de": "Dann treffen wir uns doch in der Mitte. Wie wäre es mit April?",
+      "en": "Then let’s meet in the middle. How about April?"
+     },
+     {
+      "who": "Partner",
+      "de": "Klingt vernünftig. Da wäre es weder zu kalt noch zu voll.",
+      "en": "Sounds sensible. It would be neither too cold nor too crowded."
+     },
+     {
+      "who": "Partnerin",
+      "de": "Moment, hier steht: Das Eis trägt dann oft nicht mehr, und die Fähre fährt noch nicht.",
+      "en": "Hang on, it says here: by then the ice often won’t hold, and the ferry isn’t running yet."
+     },
+     {
+      "who": "Partner",
+      "de": "Wir hätten also genau den Monat gefunden, in dem man am schlechtesten hinkommt?",
+      "en": "So we’ve managed to find the very month when it’s hardest to get there?"
+     },
+     {
+      "who": "Partnerin",
+      "de": "So ist das mit Kompromissen. Es sei denn, du fährst gern Luftkissenboot.",
+      "en": "That’s compromises for you. Unless you like travelling by hovercraft."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "womöglich",
+      "en": "possibly"
+     },
+     {
+      "de": "die Fähre",
+      "en": "ferry"
+     },
+     {
+      "de": "abfrieren",
+      "en": "to freeze off"
+     },
+     {
+      "de": "vernünftig",
+      "en": "sensible"
+     },
+     {
+      "de": "tragen",
+      "en": "to hold, to bear weight"
+     },
+     {
+      "de": "das Luftkissenboot",
+      "en": "hovercraft"
+     }
+    ]
+   },
+   "C1": {
+    "title": "Ein Zentimeter in anderthalb Jahren",
+    "titleEn": "A centimetre in eighteen months",
+    "lines": [
+     {
+      "who": "Besucher",
+      "de": "Täusche ich mich, oder versinkt dieses Holzhaus mitsamt seinen geschnitzten Fensterrahmen im Gehweg?",
+      "en": "Am I mistaken, or is this wooden house sinking into the pavement, carved window frames and all?"
+     },
+     {
+      "who": "Denkmalpflegerin",
+      "de": "Genau genommen wächst eher die Straße. Ihr Niveau hat sich über Generationen hinweg immer weiter erhöht.",
+      "en": "Strictly speaking, it’s more the street that is growing. Its level has kept rising over generations."
+     },
+     {
+      "who": "Besucher",
+      "de": "Dann blickt man aus dem Wohnzimmer irgendwann auf die Schuhe der Passanten?",
+      "en": "So at some point you look out of the living room at the shoes of passers-by?"
+     },
+     {
+      "who": "Denkmalpflegerin",
+      "de": "Stellenweise durchaus. Im Internet kursiert sogar die Zahl von einem Zentimeter in anderthalb Jahren.",
+      "en": "In places, certainly. There’s even a figure doing the rounds online: a centimetre every eighteen months."
+     },
+     {
+      "who": "Besucher",
+      "de": "Und was wird zur Rettung dieser hölzernen Spitzenarbeit unternommen?",
+      "en": "And what is being done to save this wooden lacework?"
+     },
+     {
+      "who": "Denkmalpflegerin",
+      "de": "Einige Häuser werden von Privatleuten saniert: Fundament und Dach erneuert, die Fensterrahmen nach historischem Vorbild wiederhergestellt.",
+      "en": "Some houses are being renovated by private owners: foundations and roof replaced, window frames restored to the historical pattern."
+     },
+     {
+      "who": "Besucher",
+      "de": "Bei so viel Neuem fragt man sich, was vom alten Haus eigentlich übrig bleibt.",
+      "en": "With so much that’s new, you wonder what is actually left of the old house."
+     },
+     {
+      "who": "Denkmalpflegerin",
+      "de": "Die Seele, sagen die einen. Die Adresse, sagen die anderen. Unter Schutz steht vorsichtshalber beides.",
+      "en": "The soul, say some. The address, say others. To be on the safe side, both are protected."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "versinken",
+      "en": "to sink"
+     },
+     {
+      "de": "schnitzen",
+      "en": "to carve"
+     },
+     {
+      "de": "kursieren",
+      "en": "to circulate, to do the rounds"
+     },
+     {
+      "de": "sanieren",
+      "en": "to renovate"
+     },
+     {
+      "de": "wiederherstellen",
+      "en": "to restore"
+     },
+     {
+      "de": "vorsichtshalber",
+      "en": "to be on the safe side"
+     }
+    ]
+   },
+   "C2": {
+    "title": "Anteilig verjüngt",
+    "titleEn": "Pro rata rejuvenation",
+    "lines": [
+     {
+      "who": "Urlauber",
+      "de": "Ein Bad im Baikal schenkt einem fünfundzwanzig Lebensjahre, heißt es. Worauf wartest du noch?",
+      "en": "They say a swim in Lake Baikal gives you an extra twenty-five years. What are you waiting for?"
+     },
+     {
+      "who": "Urlauberin",
+      "de": "Auf jemanden, der mir hinterher davon erzählt, ohne mit den Zähnen zu klappern.",
+      "en": "For someone to tell me about it afterwards without their teeth chattering."
+     },
+     {
+      "who": "Urlauber",
+      "de": "Der steht vor dir. Ich war schließlich gerade drin.",
+      "en": "He’s standing in front of you. I’ve just been in, after all."
+     },
+     {
+      "who": "Urlauberin",
+      "de": "Du hast einen großen Zeh hineingehalten und dabei geschrien wie am Spieß.",
+      "en": "You dipped in one big toe and screamed blue murder."
+     },
+     {
+      "who": "Urlauber",
+      "de": "Das zählt anteilig. Nach Hautfläche gerechnet macht ein Zeh immer noch gut drei Wochen.",
+      "en": "That counts pro rata. Going by skin area, one toe still comes to a good three weeks."
+     },
+     {
+      "who": "Urlauberin",
+      "de": "Abzüglich der zwei, die du jetzt mit Schnupfen im Bett liegen wirst.",
+      "en": "Minus the two you’re now going to spend in bed with a cold."
+     },
+     {
+      "who": "Urlauber",
+      "de": "Unterm Strich bleibt eine Woche. Die verbringe ich dann selbstverständlich hier am See.",
+      "en": "The bottom line is one week. Which I shall of course spend here by the lake."
+     },
+     {
+      "who": "Urlauberin",
+      "de": "Dann halt gleich noch den anderen Zeh hinein, und wir buchen vierzehn Tage.",
+      "en": "Then stick the other toe in while you’re at it, and we’ll book a fortnight."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "mit den Zähnen klappern",
+      "en": "to have chattering teeth"
+     },
+     {
+      "de": "schreien wie am Spieß",
+      "en": "to scream blue murder"
+     },
+     {
+      "de": "anteilig",
+      "en": "pro rata"
+     },
+     {
+      "de": "abzüglich",
+      "en": "minus, less"
+     },
+     {
+      "de": "unterm Strich",
+      "en": "the bottom line, all in all"
+     },
+     {
+      "de": "selbstverständlich",
+      "en": "of course"
+     }
+    ]
+   }
+  },
+  "vladivostok": {
+   "A1": {
+    "title": "Sie haben Augen!",
+    "titleEn": "They have eyes!",
+    "lines": [
+     {
+      "who": "Kundin",
+      "de": "Sind die Jakobsmuscheln heute frisch?",
+      "en": "Are the scallops fresh today?"
+     },
+     {
+      "who": "Verkäufer",
+      "de": "Sehr frisch! Sie leben noch.",
+      "en": "Very fresh! They’re still alive."
+     },
+     {
+      "who": "Kundin",
+      "de": "Gut. Ich möchte vier, bitte.",
+      "en": "Good. I’d like four, please."
+     },
+     {
+      "who": "Verkäufer",
+      "de": "Nur vier? Sie sind heute billig!",
+      "en": "Only four? They’re cheap today!"
+     },
+     {
+      "who": "Kundin",
+      "de": "Hm. Was sind diese kleinen Punkte hier?",
+      "en": "Hmm. What are these little dots here?"
+     },
+     {
+      "who": "Verkäufer",
+      "de": "Das sind Augen. Die schauen Sie an!",
+      "en": "Those are eyes. They’re looking at you!"
+     }
+    ],
+    "vocab": [
+     {
+      "de": "die Jakobsmuschel",
+      "en": "scallop"
+     },
+     {
+      "de": "frisch",
+      "en": "fresh"
+     },
+     {
+      "de": "leben",
+      "en": "to live, to be alive"
+     },
+     {
+      "de": "billig",
+      "en": "cheap"
+     },
+     {
+      "de": "der Punkt",
+      "en": "dot"
+     },
+     {
+      "de": "das Auge",
+      "en": "eye"
+     }
+    ]
+   },
+   "A2": {
+    "title": "Kilometer 9288",
+    "titleEn": "Kilometre 9288",
+    "lines": [
+     {
+      "who": "Reisende",
+      "de": "Da ist die Säule! Kilometer 9288, wir haben es geschafft!",
+      "en": "There’s the post! Kilometre 9288, we’ve made it!"
+     },
+     {
+      "who": "Reisender",
+      "de": "Endlich! Ich habe im Zug kaum geschlafen.",
+      "en": "At last! I hardly slept on the train."
+     },
+     {
+      "who": "Reisende",
+      "de": "Du Armer! Wo bist du denn eingestiegen?",
+      "en": "Poor you! Where did you get on?"
+     },
+     {
+      "who": "Reisender",
+      "de": "Gestern Abend in Chabarowsk. Und du?",
+      "en": "Yesterday evening in Khabarovsk. How about you?"
+     },
+     {
+      "who": "Reisende",
+      "de": "In Moskau.",
+      "en": "In Moscow."
+     },
+     {
+      "who": "Reisender",
+      "de": "Oh. Dann mache ich lieber ein Foto von dir.",
+      "en": "Oh. Then I’d better take a photo of you."
+     },
+     {
+      "who": "Reisende",
+      "de": "Danke. Und danach trägst du meinen Koffer!",
+      "en": "Thanks. And after that you can carry my suitcase!"
+     }
+    ],
+    "vocab": [
+     {
+      "de": "die Säule",
+      "en": "post, column"
+     },
+     {
+      "de": "schaffen",
+      "en": "to manage, to make it"
+     },
+     {
+      "de": "einsteigen",
+      "en": "to get on"
+     },
+     {
+      "de": "gestern Abend",
+      "en": "yesterday evening"
+     },
+     {
+      "de": "tragen",
+      "en": "to carry"
+     },
+     {
+      "de": "der Koffer",
+      "en": "suitcase"
+     }
+    ]
+   },
+   "B1": {
+    "title": "Ein Bild von einer Brücke",
+    "titleEn": "A picture of a bridge",
+    "lines": [
+     {
+      "who": "Sohn",
+      "de": "Schau mal, Mama, das ist die berühmte Goldene Brücke!",
+      "en": "Look, Mum, that’s the famous Golden Bridge!"
+     },
+     {
+      "who": "Mutter",
+      "de": "Ich sehe nur Grau. Ist deine Kamera kaputt?",
+      "en": "All I can see is grey. Is your camera broken?"
+     },
+     {
+      "who": "Sohn",
+      "de": "Nein, das ist der Nebel, der im Juni oft vom Meer kommt.",
+      "en": "No, that’s the fog that often comes in from the sea in June."
+     },
+     {
+      "who": "Mutter",
+      "de": "Und du steigst auf den Berg, obwohl man nichts sieht?",
+      "en": "And you climb the hill although you can’t see anything?"
+     },
+     {
+      "who": "Sohn",
+      "de": "Ja, weil man von hier oben den besten Blick auf die Brücke hat.",
+      "en": "Yes, because you get the best view of the bridge from up here."
+     },
+     {
+      "who": "Mutter",
+      "de": "Aha. Und woher weißt du, dass sie noch da ist?",
+      "en": "I see. And how do you know it’s still there?"
+     },
+     {
+      "who": "Sohn",
+      "de": "Ich höre die Autos, die darüberfahren.",
+      "en": "I can hear the cars driving across it."
+     },
+     {
+      "who": "Mutter",
+      "de": "Schick mir trotzdem ein Foto. So ordentlich sah es bei dir noch nie aus.",
+      "en": "Send me a photo anyway. It’s never looked so tidy where you are."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "der Nebel",
+      "en": "fog"
+     },
+     {
+      "de": "obwohl",
+      "en": "although"
+     },
+     {
+      "de": "der Blick",
+      "en": "view"
+     },
+     {
+      "de": "darüberfahren",
+      "en": "to drive across"
+     },
+     {
+      "de": "trotzdem",
+      "en": "anyway, nevertheless"
+     },
+     {
+      "de": "ordentlich",
+      "en": "tidy"
+     }
+    ]
+   },
+   "B2": {
+    "title": "Tausendundeine Stufe",
+    "titleEn": "A thousand and one steps",
+    "lines": [
+     {
+      "who": "Ehemann",
+      "de": "Wir könnten auch die Treppe nehmen, statt auf die Standseilbahn zu warten.",
+      "en": "We could take the stairs instead of waiting for the funicular."
+     },
+     {
+      "who": "Ehefrau",
+      "de": "Die Leute hier nennen sie „Tausendundeine Stufe“. Das sollte dir zu denken geben.",
+      "en": "People here call them “A Thousand and One Steps”. That ought to make you think."
+     },
+     {
+      "who": "Ehemann",
+      "de": "In Wirklichkeit sind es nur dreihundertachtundsechzig. Das habe ich nachgelesen.",
+      "en": "In reality there are only three hundred and sixty-eight. I looked it up."
+     },
+     {
+      "who": "Ehefrau",
+      "de": "Und ich habe nachgelesen, dass die Bahn nur anderthalb Minuten braucht.",
+      "en": "And I’ve read that the funicular only takes a minute and a half."
+     },
+     {
+      "who": "Ehemann",
+      "de": "Zu Fuß hätten wir dafür sowohl Bewegung als auch Aussicht.",
+      "en": "But on foot we’d get both exercise and a view."
+     },
+     {
+      "who": "Ehefrau",
+      "de": "Ich hätte vor allem Seitenstechen. Geh du ruhig, wir treffen uns oben.",
+      "en": "What I’d mostly get is a stitch. You go ahead, we’ll meet at the top."
+     },
+     {
+      "who": "Ehemann",
+      "de": "Abgemacht. Und wer zuerst oben ist, bestellt schon mal die Königskrabbe!",
+      "en": "Deal. And whoever gets to the top first orders the king crab!"
+     },
+     {
+      "who": "Ehefrau",
+      "de": "Warte! Hier hängt ein Zettel: „Wegen Wartung geschlossen.“ Das hättest du auch nachlesen können.",
+      "en": "Wait! There’s a notice here: “Closed for maintenance.” You could have looked that up, too."
+     },
+     {
+      "who": "Ehemann",
+      "de": "Dann zähl einfach mit. Ab Stufe dreihundertneunundsechzig trage ich dich.",
+      "en": "Then just count along. From step three hundred and sixty-nine on, I’ll carry you."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "die Standseilbahn",
+      "en": "funicular"
+     },
+     {
+      "de": "die Stufe",
+      "en": "step"
+     },
+     {
+      "de": "nachlesen",
+      "en": "to look up, to read up on"
+     },
+     {
+      "de": "das Seitenstechen",
+      "en": "stitch (in the side)"
+     },
+     {
+      "de": "der Zettel",
+      "en": "note, notice"
+     },
+     {
+      "de": "die Wartung",
+      "en": "maintenance"
+     }
+    ]
+   },
+   "C1": {
+    "title": "Rekord mit Verfallsdatum",
+    "titleEn": "A record with a use-by date",
+    "lines": [
+     {
+      "who": "Reisender",
+      "de": "In meinem Reiseführer steht, keine Schrägseilbrücke der Welt habe eine größere Spannweite als die Russki-Brücke.",
+      "en": "My guidebook says that no cable-stayed bridge in the world has a longer span than the Russky Bridge."
+     },
+     {
+      "who": "Ingenieurin",
+      "de": "Dann stammt er spätestens aus dem Sommer 2025. Inzwischen wird sie von chinesischen Brücken übertroffen.",
+      "en": "Then it dates from summer 2025 at the latest. The bridge has since been surpassed by Chinese ones."
+     },
+     {
+      "who": "Reisender",
+      "de": "Das klingt bei Ihnen fast nach einer persönlichen Kränkung.",
+      "en": "You make that sound almost like a personal slight."
+     },
+     {
+      "who": "Ingenieurin",
+      "de": "1104 Meter, errichtet in einem Klima zwischen minus einunddreißig und plus siebenunddreißig Grad: Da darf man gekränkt sein.",
+      "en": "1,104 metres, built in a climate between minus thirty-one and plus thirty-seven degrees: one is allowed to feel slighted."
+     },
+     {
+      "who": "Reisender",
+      "de": "Weshalb wurde nicht einfach ein Pfeiler in die Mitte gestellt?",
+      "en": "Why didn’t they simply put a pillar in the middle?"
+     },
+     {
+      "who": "Ingenieurin",
+      "de": "Wegen der bis zu fünfzig Meter tiefen Fahrrinne, die für die Schifffahrt freizuhalten war.",
+      "en": "Because of the shipping channel, up to fifty metres deep, which had to be kept clear."
+     },
+     {
+      "who": "Reisender",
+      "de": "Gut, dann korrigiere ich meinen Reiseführer handschriftlich: „ehemals größte Spannweite der Welt“.",
+      "en": "Fine, then I’ll correct my guidebook by hand: “formerly the longest span in the world”."
+     },
+     {
+      "who": "Ingenieurin",
+      "de": "Schreiben Sie lieber: „dreizehn Jahre lang unübertroffen“. Das ist genauso wahr und klingt deutlich besser.",
+      "en": "Write this instead: “unsurpassed for thirteen years”. That’s just as true and sounds a good deal better."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "die Schrägseilbrücke",
+      "en": "cable-stayed bridge"
+     },
+     {
+      "de": "die Spannweite",
+      "en": "span"
+     },
+     {
+      "de": "übertreffen",
+      "en": "to surpass"
+     },
+     {
+      "de": "die Kränkung",
+      "en": "slight, hurt feelings"
+     },
+     {
+      "de": "die Fahrrinne",
+      "en": "shipping channel"
+     },
+     {
+      "de": "unübertroffen",
+      "en": "unsurpassed"
+     }
+    ]
+   },
+   "C2": {
+    "title": "Nur ganz kurz",
+    "titleEn": "Just a quick one",
+    "lines": [
+     {
+      "who": "Schwester",
+      "de": "Ich bin’s, nur ganz kurz. Störe ich?",
+      "en": "It’s me, just a quick one. Am I disturbing you?"
+     },
+     {
+      "who": "Bruder",
+      "de": "Aber nein. Um zwei Uhr nachts freut man sich über jede Stimme.",
+      "en": "Not at all. At two in the morning one is glad of any voice."
+     },
+     {
+      "who": "Schwester",
+      "de": "Ach, bei euch in Wladiwostok ist es schon so spät? In Moskau mache ich gerade erst Abendessen.",
+      "en": "Oh, is it that late in Vladivostok already? In Moscow I’m only just making dinner."
+     },
+     {
+      "who": "Bruder",
+      "de": "Seit drei Jahren trennen uns sieben Stunden. Auf die ist wenigstens Verlass.",
+      "en": "There have been seven hours between us for three years. At least they’re reliable."
+     },
+     {
+      "who": "Schwester",
+      "de": "Du klingst müde. Schläfst du auch genug?",
+      "en": "You sound tired. Are you getting enough sleep?"
+     },
+     {
+      "who": "Bruder",
+      "de": "Mit Unterbrechungen. Was ist denn so dringend?",
+      "en": "With interruptions. What’s so urgent, then?"
+     },
+     {
+      "who": "Schwester",
+      "de": "Dringend ist gar nichts. Ich wollte nur wissen, ob man Reis vor dem Kochen wäscht.",
+      "en": "Nothing’s urgent. I just wanted to know whether you wash rice before cooking it."
+     },
+     {
+      "who": "Bruder",
+      "de": "Ja. Und morgen rufe ich dich zurück, gleich nach dem Frühstück. Nach meinem, versteht sich.",
+      "en": "Yes. And tomorrow I’ll ring you back, straight after breakfast. After mine, that is."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "stören",
+      "en": "to disturb"
+     },
+     {
+      "de": "trennen",
+      "en": "to separate"
+     },
+     {
+      "de": "Verlass sein auf",
+      "en": "to be able to rely on"
+     },
+     {
+      "de": "die Unterbrechung",
+      "en": "interruption"
+     },
+     {
+      "de": "dringend",
+      "en": "urgent"
+     },
+     {
+      "de": "versteht sich",
+      "en": "of course, needless to say"
+     }
+    ]
+   }
+  }
+ },
+ "facts": [
+  {
+   "city": "moscow",
+   "level": "A1",
+   "claim": "GUM’s own ice cream is a well-known speciality of the store.",
+   "source": "https://moskvichmag.ru/?p=69594"
+  },
+  {
+   "city": "moscow",
+   "level": "A1",
+   "claim": "The ice cream is sold in winter too: at New Year people queue for it.",
+   "source": "https://vm.ru/moscow/309333-novyj-god-v-gume"
+  },
+  {
+   "city": "moscow",
+   "level": "A1",
+   "claim": "GUM faces Red Square.",
+   "source": "https://en.wikipedia.org/wiki/GUM_(department_store)"
+  },
+  {
+   "city": "moscow",
+   "level": "A2",
+   "claim": "There are two completely separate metro stations called Arbatskaya, on two different lines; the one on the Arbatsko-Pokrovskaya line has chandeliers.",
+   "source": "https://en.wikipedia.org/wiki/Arbatskaya_(Arbatsko%E2%80%93Pokrovskaya_line)"
+  },
+  {
+   "city": "moscow",
+   "level": "A2",
+   "claim": "The pillars of Arbatskaya on the Filyovskaya line are faced with pinkish marble.",
+   "source": "https://en.wikipedia.org/wiki/Arbatskaya_(Filyovskaya_line)"
+  },
+  {
+   "city": "moscow",
+   "level": "A2",
+   "claim": "On the metro map the Arbatsko-Pokrovskaya line is dark blue and the Filyovskaya line light blue.",
+   "source": "https://en.wikivoyage.org/wiki/Moscow"
+  },
+  {
+   "city": "moscow",
+   "level": "B1",
+   "claim": "A male voice announces stations on trains towards the centre, a female voice on trains away from it; on the Circle line the male voice is used on clockwise trains.",
+   "source": "https://en.wikipedia.org/wiki/Moscow_Metro"
+  },
+  {
+   "city": "moscow",
+   "level": "B2",
+   "claim": "Gorky Park’s winter ice rink has more than two kilometres of ice paths (2.3 km in the 2026–27 season); skates can be hired.",
+   "source": "https://travelto.ru/blog/katok-v-parke-gorkogo/"
+  },
+  {
+   "city": "moscow",
+   "level": "B2",
+   "claim": "“Morning in a Pine Forest” hangs in the Tretyakov Gallery; Shishkin painted the forest and Konstantin Savitsky the bears; Shishkin doubted his own skill with animals.",
+   "source": "https://en.wikipedia.org/wiki/Morning_in_a_Pine_Forest"
+  },
+  {
+   "city": "moscow",
+   "level": "B2",
+   "claim": "The painting is reproduced on the wrapper of the “Mishka kosolapy” sweets; it is shown in the gallery’s historic building.",
+   "source": "https://ru.wikipedia.org/wiki/%D0%A3%D1%82%D1%80%D0%BE_%D0%B2_%D1%81%D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D0%BE%D0%BC_%D0%BB%D0%B5%D1%81%D1%83"
+  },
+  {
+   "city": "moscow",
+   "level": "C1",
+   "claim": "Seven high-rises known as the Seven Sisters; the Red Gate building stands by Krasnye Vorota metro station. The ground was frozen for the escalator tunnels, the frame was deliberately erected tilted, was still not level after the thaw, was corrected with hot water and then tilted slightly to the opposite side.",
+   "source": "https://en.wikipedia.org/wiki/Seven_Sisters_(Moscow)"
+  },
+  {
+   "city": "moscow",
+   "level": "C2",
+   "claim": "On Friday evenings in summer there are heavy jams on the roads out of Moscow.",
+   "source": "https://en.wikivoyage.org/wiki/Moscow"
+  },
+  {
+   "city": "moscow",
+   "level": "C2",
+   "claim": "Moscow’s ring motorway (MKAD) runs mostly along the city border.",
+   "source": "https://en.wikipedia.org/wiki/Moscow_Ring_Road"
+  },
+  {
+   "city": "moscow",
+   "level": "C2",
+   "claim": "Dacha plots are usually not larger than 600 square metres, potatoes are a typical crop and much of the work is done by hand with a spade.",
+   "source": "https://en.wikipedia.org/wiki/Dacha"
+  },
+  {
+   "city": "saint-petersburg",
+   "level": "A1",
+   "claim": "The Pyshechnaya on Bolshaya Konyushennaya street serves pyshki dusted with icing sugar, with coffee with milk.",
+   "source": "https://kudago.com/spb/place/pyshki-bolsh-konyush-25/"
+  },
+  {
+   "city": "saint-petersburg",
+   "level": "A1",
+   "claim": "It has been open since 1958; pyshki are a St Petersburg speciality.",
+   "source": "https://visit-petersburg.ru/en/leisure/restorany/pyshechnaya-na-bolshoy-konyushennoy/"
+  },
+  {
+   "city": "saint-petersburg",
+   "level": "A2",
+   "claim": "Palace Bridge leads to Vasilyevsky Island and is drawn at night.",
+   "source": "https://en.wikipedia.org/wiki/Palace_Bridge"
+  },
+  {
+   "city": "saint-petersburg",
+   "level": "A2",
+   "claim": "In the shipping season most of the big bridges are raised for several hours at night so that ships can pass; anyone staying on Vasilyevsky Island may be stuck.",
+   "source": "https://en.wikivoyage.org/wiki/Saint_Petersburg"
+  },
+  {
+   "city": "saint-petersburg",
+   "level": "B1",
+   "claim": "The White Nights last more than 50 days, until mid-July; at their height evening twilight practically merges into morning.",
+   "source": "https://en.wikipedia.org/wiki/Climate_of_Saint_Petersburg"
+  },
+  {
+   "city": "saint-petersburg",
+   "level": "B2",
+   "claim": "One minute per exhibit would take more than eleven years (popular estimate; other sources give six to ten, hence “angeblich”).",
+   "source": "https://kudago.com/spb/place/ermitazh/"
+  },
+  {
+   "city": "saint-petersburg",
+   "level": "B2",
+   "claim": "The Impressionists hang on the top (fourth) floor of the General Staff Building on Palace Square, opposite the Winter Palace; the Hermitage also has Egyptian antiquities, Rembrandts and two Madonnas attributed to Leonardo.",
+   "source": "https://en.wikipedia.org/wiki/Hermitage_Museum"
+  },
+  {
+   "city": "saint-petersburg",
+   "level": "C1",
+   "claim": "The cats live in the museum’s basement, have been there since the 18th century to control the mice, have three caretakers and a press secretary dedicated to them; in earlier times they roamed the galleries. Counts vary between about 50 and 74, hence “Dutzende”.",
+   "source": "https://en.wikipedia.org/wiki/Hermitage_cats"
+  },
+  {
+   "city": "saint-petersburg",
+   "level": "C2",
+   "claim": "St Petersburg has an average of 173 rainy days a year.",
+   "source": "https://en.wikipedia.org/wiki/Climate_of_Saint_Petersburg"
+  },
+  {
+   "city": "kazan",
+   "level": "A1",
+   "claim": "Chak-chak is fried dough drenched in hot honey, popular in Tatarstan and produced in Kazan.",
+   "source": "https://en.wikipedia.org/wiki/Chak-chak"
+  },
+  {
+   "city": "kazan",
+   "level": "A2",
+   "claim": "The Kul Sharif mosque, the Annunciation Cathedral and the Söyembikä Tower all stand in the Kazan Kremlin.",
+   "source": "https://en.wikipedia.org/wiki/Kazan_Kremlin"
+  },
+  {
+   "city": "kazan",
+   "level": "A2",
+   "claim": "The Söyembikä Tower leans visibly; its spire is about two metres off the vertical (heritage office, 2021). The English Wikipedia says the tower was straightened in the 1990s; the more recent figure is followed here.",
+   "source": "https://ru.wikipedia.org/wiki/%D0%91%D0%B0%D1%88%D0%BD%D1%8F_%D0%A1%D1%8E%D1%8E%D0%BC%D0%B1%D0%B8%D0%BA%D0%B5"
+  },
+  {
+   "city": "kazan",
+   "level": "B1",
+   "claim": "Kazan has bilingual street signs in Russian and Tatar.",
+   "source": "https://en.wikipedia.org/wiki/Interfaith_relations_in_Kazan,_Russia"
+  },
+  {
+   "city": "kazan",
+   "level": "B1",
+   "claim": "Bauman Street is called Бауман урамы in Tatar; “uramy” stands for “street”.",
+   "source": "https://ru.wikipedia.org/wiki/%D0%A3%D0%BB%D0%B8%D1%86%D0%B0_%D0%91%D0%B0%D1%83%D0%BC%D0%B0%D0%BD%D0%B0_(%D0%9A%D0%B0%D0%B7%D0%B0%D0%BD%D1%8C)"
+  },
+  {
+   "city": "kazan",
+   "level": "B2",
+   "claim": "Echpochmak is a triangular pastry with meat, onion and potato; broth used to be poured in through an opening on top, today it is often made without the opening and the broth served separately, hence “manchmal”.",
+   "source": "https://en.wikipedia.org/wiki/Uchpuchmak"
+  },
+  {
+   "city": "kazan",
+   "level": "B2",
+   "claim": "Nomads are said to have eaten it with their hands in the saddle.",
+   "source": "https://news.ru/society/dva-tradicionnyh-recepta-echpochmakov-sytnyh-i-vkusnyh-treugolnyh-pirozhkov"
+  },
+  {
+   "city": "kazan",
+   "level": "C1",
+   "claim": "Tom Sawyer Fest is named after Mark Twain’s hero who got others to paint his fence; volunteers restore old houses, most without protected status; Kazan joined in 2016 and 15 houses are listed there.",
+   "source": "https://ru.wikipedia.org/wiki/%D0%A2%D0%BE%D0%BC_%D0%A1%D0%BE%D0%B9%D0%B5%D1%80_%D0%A4%D0%B5%D1%81%D1%82"
+  },
+  {
+   "city": "kazan",
+   "level": "C2",
+   "claim": "Karl Fuchs wrote that one offended the hosts by drinking fewer than three cups, and that he had suffered this “tea torture” with up to 25 cups inside him; a guest’s cup that has gone cold is taken away and replaced with a hot one.",
+   "source": "https://weekend.rambler.ru/read/49603829-tatarskoe-chaepitie-popoyka-karla-fuksa-i-vospominaniya-ob-ebike"
+  },
+  {
+   "city": "kazan",
+   "level": "C2",
+   "claim": "Karl Fuchs, physician, was born in Herborn (today in Hesse) in 1776 and died in Kazan in 1846.",
+   "source": "https://ru.wikipedia.org/wiki/%D0%A4%D1%83%D0%BA%D1%81,_%D0%9A%D0%B0%D1%80%D0%BB_%D0%A4%D1%91%D0%B4%D0%BE%D1%80%D0%BE%D0%B2%D0%B8%D1%87"
+  },
+  {
+   "city": "yekaterinburg",
+   "level": "A1",
+   "claim": "At the Europe–Asia obelisk near Yekaterinburg a line divides the monument, and visitors stand with one foot on each continent.",
+   "source": "https://www.travelallrussia.com/sights/europe-asia-obelisk-ekaterinburg-russia"
+  },
+  {
+   "city": "yekaterinburg",
+   "level": "A2",
+   "claim": "A red line painted on the pavement leads past the sights; it is now about nine kilometres long, is circular and starts and ends at the monument to the city’s founders; the shorter original route took two and a half to three hours.",
+   "source": "https://www.eanews.ru/ekaterinburg/20220607144000/krasnaya-liniya-ekaterinburga-stala-dlinnee-na-tri-kilometra-karta"
+  },
+  {
+   "city": "yekaterinburg",
+   "level": "B1",
+   "claim": "The Keyboard Monument on the bank of the Iset is a concrete keyboard with a QWERTY/Cyrillic layout; it was restored in 2025.",
+   "source": "https://en.wikipedia.org/wiki/Keyboard_monument"
+  },
+  {
+   "city": "yekaterinburg",
+   "level": "B1",
+   "claim": "Locals believe a wish comes true if you type it by jumping from key to key and then jump on Enter.",
+   "source": "https://tonkosti.ru/%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B8%D0%BA_%D0%BA%D0%BB%D0%B0%D0%B2%D0%B8%D0%B0%D1%82%D1%83%D1%80%D0%B5_%D0%B2_%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B1%D1%83%D1%80%D0%B3%D0%B5"
+  },
+  {
+   "city": "yekaterinburg",
+   "level": "B2",
+   "claim": "Tours from Yekaterinburg go to old quarries near Sysert where participants look for minerals themselves.",
+   "source": "https://www.sputnik8.com/ru/ekaterinburg/activities/66652-ekskursiya-po-samotsvetnoy-chashe-syserti"
+  },
+  {
+   "city": "yekaterinburg",
+   "level": "B2",
+   "claim": "Emeralds are mined at Malysheva, 90 km from Yekaterinburg; emeralds found there have to be handed over to the state.",
+   "source": "https://www.e1.ru/text/entertainment/2012/07/01/50512151/"
+  },
+  {
+   "city": "yekaterinburg",
+   "level": "C1",
+   "claim": "The White Tower, a Constructivist monument, was built in 1929–1931 as a water tower for the Uralmash plant.",
+   "source": "https://en.wikipedia.org/wiki/White_Tower_(Yekaterinburg)"
+  },
+  {
+   "city": "yekaterinburg",
+   "level": "C1",
+   "claim": "The architect Moisei Reischer recalled drawing the design in one night; two supports were added because the engineers did not know the new reinforced concrete well, which he criticised; the tank followed the system of the German engineer Otto Intze.",
+   "source": "https://ru.wikipedia.org/wiki/%D0%91%D0%B5%D0%BB%D0%B0%D1%8F_%D0%B1%D0%B0%D1%88%D0%BD%D1%8F_(%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B1%D1%83%D1%80%D0%B3)"
+  },
+  {
+   "city": "yekaterinburg",
+   "level": "C2",
+   "claim": "Almost all malachite boxes sold in Yekaterinburg are made from stone mined in the Congo; Ural malachite ran out in Soviet times.",
+   "source": "https://tonkosti.ru/%D0%96%D1%83%D1%80%D0%BD%D0%B0%D0%BB/%D0%A7%D1%82%D0%BE_%D0%BF%D1%80%D0%B8%D0%B2%D0%B5%D0%B7%D1%82%D0%B8_%D0%B2_%D0%BF%D0%BE%D0%B4%D0%B0%D1%80%D0%BE%D0%BA_%D0%B8%D0%B7_%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B1%D1%83%D1%80%D0%B3%D0%B0"
+  },
+  {
+   "city": "yekaterinburg",
+   "level": "C2",
+   "claim": "In Bazhov’s Ural tales the Mistress of the Copper Mountain gives Stepan a malachite casket.",
+   "source": "https://en.wikipedia.org/wiki/The_Malachite_Box"
+  },
+  {
+   "city": "yekaterinburg",
+   "level": "C2",
+   "claim": "For larger objects such as the great vases malachite could only be used as a veneer.",
+   "source": "https://artsandculture.google.com/asset/malachite-vase/ygHiJlzwE5f08g"
+  },
+  {
+   "city": "irkutsk",
+   "level": "A1",
+   "claim": "Pozy (buuzy) are steamed dumplings with meat, popular in Buryatia and Irkutsk Oblast among other places, and traditionally eaten with the hands.",
+   "source": "https://ru.wikipedia.org/wiki/%D0%91%D1%83%D1%83%D0%B7%D1%8B"
+  },
+  {
+   "city": "irkutsk",
+   "level": "A1",
+   "claim": "In Irkutsk they are sold as cheap, tasty fast food in several cafés.",
+   "source": "https://en.wikivoyage.org/wiki/Irkutsk"
+  },
+  {
+   "city": "irkutsk",
+   "level": "A2",
+   "claim": "Minibuses run from Irkutsk to Listvyanka on Lake Baikal; in summer there are also boats, which cost more but have better views; the railway runs to Port Baikal on the opposite bank of the Angara.",
+   "source": "https://en.wikivoyage.org/wiki/Listvyanka"
+  },
+  {
+   "city": "irkutsk",
+   "level": "B1",
+   "claim": "Baikal’s ice makes eerie sounds that remind people of science-fiction weapons.",
+   "source": "https://www.rbth.com/lifestyle/334477-sound-baikal-ice-cracking/amp"
+  },
+  {
+   "city": "irkutsk",
+   "level": "B1",
+   "claim": "The ice reaches an average thickness of 0.5 to 1.4 metres; Baikal is one of the clearest lakes in the world.",
+   "source": "https://en.wikipedia.org/wiki/Lake_Baikal"
+  },
+  {
+   "city": "irkutsk",
+   "level": "B1",
+   "claim": "The ice is so clear because the water of the lake is very clear.",
+   "source": "https://russiatrek.org/blog/?p=14819"
+  },
+  {
+   "city": "irkutsk",
+   "level": "B1",
+   "claim": "In shallow water the bottom can be seen through transparent, snow-free ice.",
+   "source": "https://znanierussia.ru/articles/%D0%9B%D1%91%D0%B4_%D0%91%D0%B0%D0%B9%D0%BA%D0%B0%D0%BB%D0%B0"
+  },
+  {
+   "city": "irkutsk",
+   "level": "B2",
+   "claim": "In winter an ice road replaces the ferry to Olkhon; in summer drivers may queue for hours; between the seasons people are carried by hovercraft.",
+   "source": "https://ru.wikipedia.org/wiki/%D0%9E%D0%BB%D1%8C%D1%85%D0%BE%D0%BD"
+  },
+  {
+   "city": "irkutsk",
+   "level": "B2",
+   "claim": "Between the seasons, April included, tourists are carried only by hovercraft; the ferry runs from about the end of April.",
+   "source": "https://make-trip.ru/baikal/olkhon-kak-dobratsa"
+  },
+  {
+   "city": "irkutsk",
+   "level": "C1",
+   "claim": "In places the old wooden houses of Irkutsk appear to be sinking as the street level rises, according to this blog by a centimetre every 18 months.",
+   "source": "https://trans-siberian.co.uk/blog/irkutsk-architechtural-influences/"
+  },
+  {
+   "city": "irkutsk",
+   "level": "C1",
+   "claim": "Many old wooden houses have ornate, hand-carved decorations.",
+   "source": "https://en.wikipedia.org/wiki/Irkutsk"
+  },
+  {
+   "city": "irkutsk",
+   "level": "C1",
+   "claim": "In 2026 three listed wooden houses were restored by private investors; in one of them foundations, roof and cladding were replaced and the historic window surrounds restored.",
+   "source": "https://runews24.ru/irkutsk/22/06/2026/derevyannoe-zodchestvo-odna-iz-vizitnyix-kartochek-goroda-mer-irkutska-ruslan-bolotov-soobshhil-o-zavershenii-restavraczii-trex-pamyatnikov-arxitekturyi-za-schet-chastnyix-investorov"
+  },
+  {
+   "city": "irkutsk",
+   "level": "C2",
+   "claim": "Locals say that swimming in Lake Baikal gives you 25 extra years of life. The toe arithmetic is the speakers’ own joke.",
+   "source": "https://russianlife.com/magazine/may-1997/the-blue-pearl-of-siberia/"
+  },
+  {
+   "city": "irkutsk",
+   "level": "C2",
+   "claim": "Locals say that swimming in Lake Baikal gives you 25 extra years of life. The toe arithmetic is the speakers’ own joke.",
+   "source": "https://expatiperro.blogspot.com/2009/09/lake-baikal-or-how-to-add-50-years-to.html"
+  },
+  {
+   "city": "vladivostok",
+   "level": "A1",
+   "claim": "Scallops are sold at the markets of Vladivostok.",
+   "source": "https://visit-primorye.ru/en/news/gde-kupit-moreprodukty-vo-vladivostoke"
+  },
+  {
+   "city": "vladivostok",
+   "level": "A1",
+   "claim": "Live scallops are served in the city; they are one of the locals’ favourite foods.",
+   "source": "https://www.rbth.com/russian-kitchen/328648-vladivostok-must-eat-dishes"
+  },
+  {
+   "city": "vladivostok",
+   "level": "A1",
+   "claim": "All scallops have a ring of numerous simple eyes around the edge of the mantle.",
+   "source": "https://en.wikipedia.org/wiki/Scallop"
+  },
+  {
+   "city": "vladivostok",
+   "level": "A2",
+   "claim": "The marker for kilometre 9288 stands at Vladivostok station, at the end of the Trans-Siberian Railway.",
+   "source": "https://en.wikipedia.org/wiki/Vladivostok_railway_station"
+  },
+  {
+   "city": "vladivostok",
+   "level": "A2",
+   "claim": "The line runs from Moscow through Khabarovsk (kilometre 8523) to Vladivostok.",
+   "source": "https://en.wikipedia.org/wiki/Trans-Siberian_Railway"
+  },
+  {
+   "city": "vladivostok",
+   "level": "B1",
+   "claim": "June brings thick fog to Vladivostok, and the bridges may not be visible from the viewpoints.",
+   "source": "https://www.vladivostok.travel/en/todo/summer-in-vladivostok/"
+  },
+  {
+   "city": "vladivostok",
+   "level": "B1",
+   "claim": "The first half of summer is cool and overcast with drizzle and fog.",
+   "source": "https://ru.wikipedia.org/wiki/%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%B2%D0%BE%D1%81%D1%82%D0%BE%D0%BA"
+  },
+  {
+   "city": "vladivostok",
+   "level": "B2",
+   "claim": "The staircase beside the funicular is nicknamed “1001 steps” but has only 368; the ride takes one and a half minutes; the funicular closes every year for maintenance.",
+   "source": "https://ru.wikipedia.org/wiki/%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%B2%D0%BE%D1%81%D1%82%D0%BE%D0%BA%D1%81%D0%BA%D0%B8%D0%B9_%D1%84%D1%83%D0%BD%D0%B8%D0%BA%D1%83%D0%BB%D1%91%D1%80"
+  },
+  {
+   "city": "vladivostok",
+   "level": "B2",
+   "claim": "King crab is one of the dishes to try in Vladivostok.",
+   "source": "https://www.rbth.com/russian-kitchen/328648-vladivostok-must-eat-dishes"
+  },
+  {
+   "city": "vladivostok",
+   "level": "C1",
+   "claim": "The Russky Bridge opened in 2012 with a central span of 1,104 metres; the site has temperatures from −31 to +37 °C and a navigable channel up to 50 metres deep.",
+   "source": "https://en.wikipedia.org/wiki/Russky_Bridge"
+  },
+  {
+   "city": "vladivostok",
+   "level": "C1",
+   "claim": "It held the record for cable-stayed bridges until the Changtai Yangtze River Bridge in China (1,176 metres) opened on 9 September 2025; a further Chinese bridge has been longer since 2026.",
+   "source": "https://en.wikipedia.org/wiki/List_of_longest_cable-stayed_bridge_spans"
+  },
+  {
+   "city": "vladivostok",
+   "level": "C2",
+   "claim": "Vladivostok is seven hours ahead of Moscow (UTC+10, MSK+7): 2 a.m. there is 7 p.m. in Moscow, and 9 a.m. there is 2 a.m. in Moscow.",
+   "source": "https://en.wikipedia.org/wiki/Vladivostok"
+  }
+ ],
+ "plan": [
+  {
+   "city": "moscow",
+   "level": "A1",
+   "situation": "GUM department store on Red Square: a customer buys ice cream in the middle of winter",
+   "skill": "ordering, simple questions, present tense"
+  },
+  {
+   "city": "moscow",
+   "level": "A2",
+   "situation": "Two friends on the phone wait for each other at two different metro stations, both called Arbatskaya",
+   "skill": "Perfekt, mit + dative, separable verbs, describing a place"
+  },
+  {
+   "city": "moscow",
+   "level": "B1",
+   "situation": "In the Moscow metro an exchange student shows a visitor how the announcer’s voice gives away the direction",
+   "skill": "wenn/deshalb, relative clauses, explaining a rule"
+  },
+  {
+   "city": "moscow",
+   "level": "B2",
+   "situation": "Father and daughter: Tretyakov Gallery or skating in Gorky Park",
+   "skill": "polite disagreement, making a deal, Konjunktiv II"
+  },
+  {
+   "city": "moscow",
+   "level": "C1",
+   "situation": "A guide explains why one of Moscow’s seven post-war towers was built at a slant",
+   "skill": "passive, participles, Nominalstil, reported speech"
+  },
+  {
+   "city": "moscow",
+   "level": "C2",
+   "situation": "Two German colleagues in the Friday traffic jam on the Moscow ring road, on the way to “relax” at a dacha",
+   "skill": "irony, understatement, idioms"
+  },
+  {
+   "city": "saint-petersburg",
+   "level": "A1",
+   "situation": "The old doughnut café: a customer orders five pyshki and only one coffee",
+   "skill": "numbers, ordering, für + accusative"
+  },
+  {
+   "city": "saint-petersburg",
+   "level": "A2",
+   "situation": "Two travellers come back at night and find the bridge to their hotel raised",
+   "skill": "Perfekt, modal verbs müssen/dürfen, separable verbs"
+  },
+  {
+   "city": "saint-petersburg",
+   "level": "B1",
+   "situation": "A neighbour rings the bell because someone new to the city is drilling in the middle of a White Night",
+   "skill": "giving reasons with weil/deshalb, complaining and apologising"
+  },
+  {
+   "city": "saint-petersburg",
+   "level": "B2",
+   "situation": "A tireless grandmother and her worn-out grandson in the Hermitage: one floor or everything?",
+   "skill": "Konjunktiv II, unreal conditions, negotiating"
+  },
+  {
+   "city": "saint-petersburg",
+   "level": "C1",
+   "situation": "A journalist interviews a member of the Hermitage staff about the museum’s cats",
+   "skill": "Nominalstil, participles, dürfte for probability, dry humour"
+  },
+  {
+   "city": "saint-petersburg",
+   "level": "C2",
+   "situation": "A long-time Petersburg resident refuses to admit to a soaked visitor that it is raining",
+   "skill": "irony, understatement, implied meaning"
+  },
+  {
+   "city": "kazan",
+   "level": "A1",
+   "situation": "Two travellers share a box of chak-chak and then need their map",
+   "skill": "asking for something, simple adjectives"
+  },
+  {
+   "city": "kazan",
+   "level": "A2",
+   "situation": "Two friends take photos in the Kazan Kremlin, and one tower refuses to stand straight",
+   "skill": "Perfekt, places and directions, modal verb sollen"
+  },
+  {
+   "city": "kazan",
+   "level": "B1",
+   "situation": "Two tourists puzzle over the bilingual street signs",
+   "skill": "relative clauses, indirect speech with dass, deshalb"
+  },
+  {
+   "city": "kazan",
+   "level": "B2",
+   "situation": "Business lunch: an intern tries to save her boss’s tie from a Tatar pastry",
+   "skill": "polite disagreement, Konjunktiv II, sollen for hearsay"
+  },
+  {
+   "city": "kazan",
+   "level": "C1",
+   "situation": "A volunteer restoring an old wooden house in Kazan recruits a passer-by the way Tom Sawyer would",
+   "skill": "passive in several tenses, Nominalstil, implied trick"
+  },
+  {
+   "city": "kazan",
+   "level": "C2",
+   "situation": "Two German guests whisper at a generous Tatar tea table",
+   "skill": "irony, implied meaning, affectionate exaggeration"
+  },
+  {
+   "city": "yekaterinburg",
+   "level": "A1",
+   "situation": "Mother and son at the Europe–Asia monument outside the city",
+   "skill": "simple questions, places, links/rechts"
+  },
+  {
+   "city": "yekaterinburg",
+   "level": "A2",
+   "situation": "Two holidaymakers follow the painted red line through the city centre",
+   "skill": "separable verbs, Perfekt with sein, dative after folgen"
+  },
+  {
+   "city": "yekaterinburg",
+   "level": "B1",
+   "situation": "Two German travellers at the giant concrete keyboard by the river: a wish with a typing mistake",
+   "skill": "zu + infinitive, bevor, giving advice"
+  },
+  {
+   "city": "yekaterinburg",
+   "level": "B2",
+   "situation": "Brother and sister: buy a Ural stone in the shop or go and find one?",
+   "skill": "Konjunktiv II, weder … noch, teasing disagreement"
+  },
+  {
+   "city": "yekaterinburg",
+   "level": "C1",
+   "situation": "An architecture student on a tour of the White Tower, a Constructivist water tower",
+   "skill": "Nominalstil, passive, sollen for reports, nuance"
+  },
+  {
+   "city": "yekaterinburg",
+   "level": "C2",
+   "situation": "Two friends in a souvenir shop examine a “genuine” malachite box",
+   "skill": "irony, idioms, deflating a sales pitch"
+  },
+  {
+   "city": "irkutsk",
+   "level": "A1",
+   "situation": "A guest in a snack bar misunderstands the name of the Buryat dumplings",
+   "skill": "asking about a dish, ordering, numbers"
+  },
+  {
+   "city": "irkutsk",
+   "level": "A2",
+   "situation": "Two neighbours compare ways to Lake Baikal, although one of them never saw it",
+   "skill": "Perfekt with sein, mit + dative, comparison"
+  },
+  {
+   "city": "irkutsk",
+   "level": "B1",
+   "situation": "On the frozen lake a nervous visitor asks her guide about strange noises and glass-clear ice",
+   "skill": "weil/deshalb, relative clauses, describing sounds"
+  },
+  {
+   "city": "irkutsk",
+   "level": "B2",
+   "situation": "A couple in Irkutsk plan a trip to Olkhon Island and find the worst possible compromise",
+   "skill": "Konjunktiv II, weder … noch, looking for a compromise"
+  },
+  {
+   "city": "irkutsk",
+   "level": "C1",
+   "situation": "A visitor and a conservationist in front of a carved wooden house that seems to sink into the street",
+   "skill": "passive, Nominalstil, weighing words precisely"
+  },
+  {
+   "city": "irkutsk",
+   "level": "C2",
+   "situation": "A couple work out how many extra years one toe in Lake Baikal is worth",
+   "skill": "irony, idioms, mock-official language"
+  },
+  {
+   "city": "vladivostok",
+   "level": "A1",
+   "situation": "At a seafood stall a customer looks at her scallops, and they look back",
+   "skill": "buying food, numbers, simple questions"
+  },
+  {
+   "city": "vladivostok",
+   "level": "A2",
+   "situation": "Two passengers at the last kilometre post of the Trans-Siberian Railway, one of them much more tired than the other",
+   "skill": "Perfekt, big numbers, separable verbs"
+  },
+  {
+   "city": "vladivostok",
+   "level": "B1",
+   "situation": "Video call: a son shows his mother a bridge that has vanished in the summer fog",
+   "skill": "obwohl/weil/trotzdem, relative clauses"
+  },
+  {
+   "city": "vladivostok",
+   "level": "B2",
+   "situation": "A couple at the foot of the hill: funicular or stairs?",
+   "skill": "weighing up, sowohl … als auch, Konjunktiv II of the past"
+  },
+  {
+   "city": "vladivostok",
+   "level": "C1",
+   "situation": "A traveller with an old guidebook meets an engineer who is proud of the Russky Bridge",
+   "skill": "passive, extended participles, reported speech, positive framing"
+  },
+  {
+   "city": "vladivostok",
+   "level": "C2",
+   "situation": "Night-time phone call between a sister in Moscow and a brother in Vladivostok",
+   "skill": "implied meaning, politeness as a weapon, irony"
+  }
+ ]
+}

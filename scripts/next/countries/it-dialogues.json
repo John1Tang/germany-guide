@@ -407,6 +407,2106 @@
      }
     ]
    }
+  },
+  "milano": {
+   "A1": {
+    "title": "Der falsche Negroni",
+    "titleEn": "The wrong Negroni",
+    "lines": [
+     {
+      "who": "Gast",
+      "de": "Guten Abend! Was ist ein Negroni Sbagliato?",
+      "en": "Good evening! What is a Negroni Sbagliato?"
+     },
+     {
+      "who": "Kellnerin",
+      "de": "Ein Negroni aus Mailand. Sbagliato heißt „falsch“.",
+      "en": "A Negroni from Milan. Sbagliato means “wrong”."
+     },
+     {
+      "who": "Gast",
+      "de": "Falsch? Was ist denn falsch?",
+      "en": "Wrong? What’s wrong with it?"
+     },
+     {
+      "who": "Kellnerin",
+      "de": "Da ist Sekt drin und kein Gin.",
+      "en": "There’s sparkling wine in it and no gin."
+     },
+     {
+      "who": "Gast",
+      "de": "Gut, den nehme ich. Und die Oliven?",
+      "en": "Fine, I’ll have that. And the olives?"
+     },
+     {
+      "who": "Kellnerin",
+      "de": "Die gehören dazu. Und die sind richtig!",
+      "en": "They come with it. And they’re right!"
+     }
+    ],
+    "vocab": [
+     {
+      "de": "falsch",
+      "en": "wrong"
+     },
+     {
+      "de": "der Sekt",
+      "en": "sparkling wine"
+     },
+     {
+      "de": "der Gin",
+      "en": "gin"
+     },
+     {
+      "de": "nehmen",
+      "en": "to take, to have"
+     },
+     {
+      "de": "die Olive",
+      "en": "olive"
+     },
+     {
+      "de": "dazugehören",
+      "en": "to be part of it, to come with it"
+     }
+    ]
+   },
+   "A2": {
+    "title": "Kein Abendmahl",
+    "titleEn": "No Last Supper",
+    "lines": [
+     {
+      "who": "Tochter",
+      "de": "Papa, hast du die Karten für Leonardos Abendmahl gekauft?",
+      "en": "Dad, did you buy the tickets for Leonardo’s Last Supper?"
+     },
+     {
+      "who": "Vater",
+      "de": "Ich habe es heute Morgen versucht. Alles ist ausverkauft!",
+      "en": "I tried this morning. Everything is sold out!"
+     },
+     {
+      "who": "Tochter",
+      "de": "Heute erst? Das muss man doch lange vorher buchen!",
+      "en": "Only today? You have to book that long in advance!"
+     },
+     {
+      "who": "Vater",
+      "de": "Das habe ich nicht gewusst. Können wir nicht einfach hingehen?",
+      "en": "I didn’t know that. Can’t we just go there?"
+     },
+     {
+      "who": "Tochter",
+      "de": "Nein. Nur kleine Gruppen dürfen hinein, für fünfzehn Minuten.",
+      "en": "No. Only small groups are allowed in, for fifteen minutes."
+     },
+     {
+      "who": "Vater",
+      "de": "Schade. Dann lade ich dich heute Abend zum Essen ein.",
+      "en": "Pity. Then I’ll take you out to dinner tonight."
+     },
+     {
+      "who": "Tochter",
+      "de": "Also kein Abendmahl, aber ein Abendessen. Einverstanden!",
+      "en": "So no Last Supper, but supper. Agreed!"
+     }
+    ],
+    "vocab": [
+     {
+      "de": "das Abendmahl",
+      "en": "the Last Supper"
+     },
+     {
+      "de": "versuchen",
+      "en": "to try"
+     },
+     {
+      "de": "ausverkauft",
+      "en": "sold out"
+     },
+     {
+      "de": "vorher",
+      "en": "beforehand"
+     },
+     {
+      "de": "einladen",
+      "en": "to invite, to treat"
+     },
+     {
+      "de": "das Abendessen",
+      "en": "dinner, supper"
+     }
+    ]
+   },
+   "B1": {
+    "title": "Dreimal auf der Ferse",
+    "titleEn": "Three times on one heel",
+    "lines": [
+     {
+      "who": "Enkel",
+      "de": "Oma, worauf wartest du? Da ist doch nur der Fußboden.",
+      "en": "Grandma, what are you waiting for? There’s nothing there but the floor."
+     },
+     {
+      "who": "Großmutter",
+      "de": "Nein, da ist der Stier. Sobald er frei ist, drehe ich mich.",
+      "en": "No, there’s the bull. As soon as he’s free, I’m going to spin."
+     },
+     {
+      "who": "Enkel",
+      "de": "Auf dem Mosaik? Wozu soll das denn gut sein?",
+      "en": "On the mosaic? What’s that supposed to be good for?"
+     },
+     {
+      "who": "Großmutter",
+      "de": "Man dreht sich dreimal auf der Ferse, weil das Glück bringt.",
+      "en": "You spin round three times on your heel because it brings luck."
+     },
+     {
+      "who": "Enkel",
+      "de": "Deshalb bekommt der Stier immer wieder ein Loch, obwohl man ihn repariert.",
+      "en": "That’s why the bull keeps getting a hole, even though they repair him."
+     },
+     {
+      "who": "Großmutter",
+      "de": "Ich wiege fast nichts. Halt mal meine Handtasche und zähl mit!",
+      "en": "I weigh next to nothing. Hold my handbag and count!"
+     },
+     {
+      "who": "Enkel",
+      "de": "Eins, zwei, drei … Vorsicht, Oma! Ist dir schwindlig?",
+      "en": "One, two, three … Careful, Grandma! Are you dizzy?"
+     },
+     {
+      "who": "Großmutter",
+      "de": "Ein bisschen. Aber du hast mich aufgefangen. Siehst du, es wirkt schon!",
+      "en": "A little. But you caught me. You see, it’s working already!"
+     }
+    ],
+    "vocab": [
+     {
+      "de": "der Stier",
+      "en": "bull"
+     },
+     {
+      "de": "sich drehen",
+      "en": "to turn, to spin"
+     },
+     {
+      "de": "die Ferse",
+      "en": "heel"
+     },
+     {
+      "de": "das Loch",
+      "en": "hole"
+     },
+     {
+      "de": "schwindlig",
+      "en": "dizzy"
+     },
+     {
+      "de": "auffangen",
+      "en": "to catch (someone falling)"
+     }
+    ]
+   },
+   "B2": {
+    "title": "Umweg über San Francisco",
+    "titleEn": "A detour via San Francisco",
+    "lines": [
+     {
+      "who": "Assistent",
+      "de": "Mit der Metro wären wir in zehn Minuten beim Kunden.",
+      "en": "On the metro we’d be at the client’s in ten minutes."
+     },
+     {
+      "who": "Chefin",
+      "de": "Und hätten von Mailand nur einen Tunnel gesehen. Wir nehmen die alte Straßenbahn.",
+      "en": "And all we’d have seen of Milan would be a tunnel. We’re taking the old tram."
+     },
+     {
+      "who": "Assistent",
+      "de": "Die gelbe da? Die sieht aus, als müsste man sie anschieben.",
+      "en": "That yellow one? It looks as if you’d have to give it a push."
+     },
+     {
+      "who": "Chefin",
+      "de": "Von wegen. Diese Wagen wurden um 1930 gebaut und sind bis heute im Einsatz.",
+      "en": "Not at all. These cars were built around 1930 and are still in service today."
+     },
+     {
+      "who": "Assistent",
+      "de": "Schön, aber wenn wir zu spät kämen, wäre der Auftrag weg.",
+      "en": "Lovely, but if we were late, we’d lose the contract."
+     },
+     {
+      "who": "Chefin",
+      "de": "Entweder sitze ich gleich auf so einem Holzsitz, oder Sie präsentieren allein.",
+      "en": "Either I’m on one of those wooden seats in a minute, or you’re presenting on your own."
+     },
+     {
+      "who": "Assistent",
+      "de": "Moment, so eine kenne ich doch. Damit bin ich in San Francisco gefahren!",
+      "en": "Hang on, I know that kind. I rode on one in San Francisco!"
+     },
+     {
+      "who": "Chefin",
+      "de": "Eben. Ein paar davon wurden dorthin verkauft, und die Touristen lieben sie.",
+      "en": "Exactly. Some of them were sold there, and the tourists love them."
+     },
+     {
+      "who": "Assistent",
+      "de": "Dann sagen wir dem Kunden einfach, wir seien in San Francisco aufgehalten worden.",
+      "en": "Then let’s just tell the client we were held up in San Francisco."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "anschieben",
+      "en": "to push (to get it going)"
+     },
+     {
+      "de": "von wegen",
+      "en": "not at all, no way"
+     },
+     {
+      "de": "der Einsatz",
+      "en": "service, use"
+     },
+     {
+      "de": "der Auftrag",
+      "en": "contract, order"
+     },
+     {
+      "de": "der Holzsitz",
+      "en": "wooden seat"
+     },
+     {
+      "de": "aufhalten",
+      "en": "to hold up, to delay"
+     }
+    ]
+   },
+   "C1": {
+    "title": "Drei Buchstaben für den Marmor",
+    "titleEn": "Three letters for the marble",
+    "lines": [
+     {
+      "who": "Bruder",
+      "de": "Du arbeitest am Mailänder Dom, also komme ich als dein Bruder doch sicher gratis aufs Dach.",
+      "en": "You work on Milan Cathedral, so as your brother I’m sure to get onto the roof for free."
+     },
+     {
+      "who": "Steinmetzin",
+      "de": "Gratis reiste hier nur der Marmor, und zwar dank dreier Buchstaben: A, U und F.",
+      "en": "The only thing that travelled free here was the marble, thanks to three letters: A, U and F."
+     },
+     {
+      "who": "Bruder",
+      "de": "Klingt wie ein geheimer Türcode. Und der funktioniert bei euch am Einlass bis heute?",
+      "en": "Sounds like a secret door code. And it still works at your entrance today?"
+     },
+     {
+      "who": "Steinmetzin",
+      "de": "„Ad usum fabricae“, für den Gebrauch der Bauhütte. So gekennzeichnete Boote durften zollfrei bis nach Mailand fahren.",
+      "en": "“Ad usum fabricae”, for the use of the cathedral works. Boats marked that way could travel to Milan duty-free."
+     },
+     {
+      "who": "Bruder",
+      "de": "Und deshalb sagen die Italiener „a ufo“, wenn sie etwas umsonst bekommen?",
+      "en": "And that’s why Italians say “a ufo” when they get something for nothing?"
+     },
+     {
+      "who": "Steinmetzin",
+      "de": "So wird es gern erzählt, auch wenn diese Herleitung in der Forschung inzwischen umstritten ist.",
+      "en": "So the story goes, even if scholars now dispute that derivation."
+     },
+     {
+      "who": "Bruder",
+      "de": "Mir genügt das als Rechtsgrundlage. Hast du mal einen Filzstift?",
+      "en": "That’s legal basis enough for me. Got a marker pen?"
+     },
+     {
+      "who": "Steinmetzin",
+      "de": "Nur zu. Aber alles, was mit der Aufschrift AUF bei uns ankommt, wird anschließend mit dem Meißel bearbeitet.",
+      "en": "Go ahead. But everything that reaches us marked AUF then gets worked over with a chisel."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "die Bauhütte",
+      "en": "cathedral works, masons’ lodge"
+     },
+     {
+      "de": "kennzeichnen",
+      "en": "to mark"
+     },
+     {
+      "de": "zollfrei",
+      "en": "duty-free"
+     },
+     {
+      "de": "die Herleitung",
+      "en": "derivation"
+     },
+     {
+      "de": "umstritten",
+      "en": "disputed"
+     },
+     {
+      "de": "der Meißel",
+      "en": "chisel"
+     }
+    ]
+   },
+   "C2": {
+    "title": "Ein Kommentar zum Sitzen",
+    "titleEn": "A comment on sitting",
+    "lines": [
+     {
+      "who": "Architektin",
+      "de": "„Business casual“ stand auf der Einladung. Du siehst aus, als kämst du zur Testamentseröffnung.",
+      "en": "The invitation said “business casual”. You look as if you’re here for the reading of a will."
+     },
+     {
+      "who": "Fotograf",
+      "de": "Beim Fuorisalone ist Schwarz keine Farbe, sondern eine Mitgliedschaft.",
+      "en": "At the Fuorisalone, black isn’t a colour, it’s a membership."
+     },
+     {
+      "who": "Architektin",
+      "de": "Und die Turnschuhe sollen vermutlich sagen, dass du es nicht nötig hast.",
+      "en": "And the trainers are presumably meant to say that you don’t need to try."
+     },
+     {
+      "who": "Fotograf",
+      "de": "Die haben mehr gekostet als der Anzug. Lässigkeit will schließlich erarbeitet sein.",
+      "en": "They cost more than the suit. Casualness takes work, after all."
+     },
+     {
+      "who": "Architektin",
+      "de": "Wo darf man sich hier eigentlich hinsetzen, ohne ein Statement zu beschädigen?",
+      "en": "Where can one actually sit down here without damaging a statement?"
+     },
+     {
+      "who": "Fotograf",
+      "de": "Auf keinen Fall auf den Stuhl da. Der ist, glaube ich, ein Kommentar zum Sitzen.",
+      "en": "Certainly not on that chair. I believe it’s a comment on sitting."
+     },
+     {
+      "who": "Architektin",
+      "de": "Zu spät, meine Jacke hängt schon darüber, und zwei Leute fotografieren sie gerade.",
+      "en": "Too late, my jacket is already hanging over it, and two people are photographing it."
+     },
+     {
+      "who": "Fotograf",
+      "de": "Dann lass sie bloß hängen. Bis Sonntag hat sie einen Preis und einen Katalogtext.",
+      "en": "Then whatever you do, leave it there. By Sunday it’ll have a prize and a catalogue entry."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "die Testamentseröffnung",
+      "en": "reading of a will"
+     },
+     {
+      "de": "die Mitgliedschaft",
+      "en": "membership"
+     },
+     {
+      "de": "es nicht nötig haben",
+      "en": "to be above that, not to need to"
+     },
+     {
+      "de": "die Lässigkeit",
+      "en": "casualness"
+     },
+     {
+      "de": "erarbeiten",
+      "en": "to work for, to earn"
+     }
+    ]
+   }
+  },
+  "firenze": {
+   "A1": {
+    "title": "Eine Kugel Architekt",
+    "titleEn": "A scoop of architect",
+    "lines": [
+     {
+      "who": "Kundin",
+      "de": "Zwei Kugeln im Becher, bitte: Schokolade und … Buontalenti?",
+      "en": "Two scoops in a cup, please: chocolate and … Buontalenti?"
+     },
+     {
+      "who": "Verkäufer",
+      "de": "Gern. Kennen Sie Buontalenti?",
+      "en": "Sure. Do you know Buontalenti?"
+     },
+     {
+      "who": "Kundin",
+      "de": "Nein. Ist das eine Frucht?",
+      "en": "No. Is it a fruit?"
+     },
+     {
+      "who": "Verkäufer",
+      "de": "Nein, ein Architekt aus Florenz! Möchten Sie probieren?",
+      "en": "No, an architect from Florence! Would you like to try some?"
+     },
+     {
+      "who": "Kundin",
+      "de": "Mmh! Milch, Sahne, Ei … Der Architekt ist süß!",
+      "en": "Mmm! Milk, cream, egg … The architect is sweet!"
+     },
+     {
+      "who": "Verkäufer",
+      "de": "Ja, aber er schmilzt schnell. Hier, eine Serviette!",
+      "en": "Yes, but he melts fast. Here, a napkin!"
+     }
+    ],
+    "vocab": [
+     {
+      "de": "die Kugel",
+      "en": "scoop"
+     },
+     {
+      "de": "der Becher",
+      "en": "cup, tub"
+     },
+     {
+      "de": "der Architekt",
+      "en": "architect"
+     },
+     {
+      "de": "probieren",
+      "en": "to try, to taste"
+     },
+     {
+      "de": "süß",
+      "en": "sweet"
+     },
+     {
+      "de": "schmelzen",
+      "en": "to melt"
+     }
+    ]
+   },
+   "A2": {
+    "title": "Was riecht hier so?",
+    "titleEn": "What’s that smell?",
+    "lines": [
+     {
+      "who": "Kunde",
+      "de": "Kann ich die braune Jacke mal anprobieren?",
+      "en": "Can I try on the brown jacket?"
+     },
+     {
+      "who": "Verkäuferin",
+      "de": "Natürlich. Der Spiegel hängt hier neben dem Stand.",
+      "en": "Of course. The mirror is hanging here next to the stall."
+     },
+     {
+      "who": "Kunde",
+      "de": "Sie passt gut zu meiner Hose. Ist das echtes Leder?",
+      "en": "It goes well with my trousers. Is it real leather?"
+     },
+     {
+      "who": "Verkäuferin",
+      "de": "Ja, fühlen Sie mal! Das Leder ist ganz weich.",
+      "en": "Yes, feel it! The leather is really soft."
+     },
+     {
+      "who": "Kunde",
+      "de": "Stimmt. Aber es riecht ein bisschen nach Suppe …",
+      "en": "True. But it smells a bit like soup …"
+     },
+     {
+      "who": "Verkäuferin",
+      "de": "Das ist Lampredotto von nebenan, Kuhmagen im Brötchen.",
+      "en": "That’s lampredotto from next door, cow’s stomach in a roll."
+     },
+     {
+      "who": "Kunde",
+      "de": "Also beides von der Kuh? Dann nehme ich auch beides!",
+      "en": "So both from the cow? Then I’ll take both!"
+     }
+    ],
+    "vocab": [
+     {
+      "de": "anprobieren",
+      "en": "to try on"
+     },
+     {
+      "de": "der Spiegel",
+      "en": "mirror"
+     },
+     {
+      "de": "das Leder",
+      "en": "leather"
+     },
+     {
+      "de": "weich",
+      "en": "soft"
+     },
+     {
+      "de": "riechen",
+      "en": "to smell"
+     },
+     {
+      "de": "das Brötchen",
+      "en": "bread roll"
+     }
+    ]
+   },
+   "B1": {
+    "title": "Der Briefkasten antwortet",
+    "titleEn": "The letterbox answers",
+    "lines": [
+     {
+      "who": "Gast",
+      "de": "Hallo? Ist das hier ein Briefkasten, oder wohnt da jemand?",
+      "en": "Hello? Is this a letterbox, or does somebody live in there?"
+     },
+     {
+      "who": "Kellnerin",
+      "de": "Weder noch. Das ist ein Fenster, durch das wir Wein verkaufen.",
+      "en": "Neither. This is a window that we sell wine through."
+     },
+     {
+      "who": "Gast",
+      "de": "Und wer hat sich so ein winziges Fenster ausgedacht?",
+      "en": "And who came up with such a tiny window?"
+     },
+     {
+      "who": "Kellnerin",
+      "de": "Die reichen Familien, die hier früher ihren eigenen Wein verkauft haben.",
+      "en": "The rich families who used to sell their own wine here."
+     },
+     {
+      "who": "Gast",
+      "de": "Praktisch! So mussten sie die Kunden gar nicht ins Haus lassen.",
+      "en": "Handy! That way they didn’t have to let the customers into the house at all."
+     },
+     {
+      "who": "Kellnerin",
+      "de": "Genau. Deshalb war so ein Fenster auch während der Pest nützlich.",
+      "en": "Exactly. That’s why a window like this was useful during the plague, too."
+     },
+     {
+      "who": "Gast",
+      "de": "Dann nehme ich ein Glas Rotwein. Bekomme ich Sie auch mal zu sehen?",
+      "en": "Then I’ll have a glass of red wine. Do I ever get to see you, too?"
+     },
+     {
+      "who": "Kellnerin",
+      "de": "Leider nein. Aber die Hand, die gleich kommt, gehört wirklich mir.",
+      "en": "I’m afraid not. But the hand that’s about to appear really is mine."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "der Briefkasten",
+      "en": "letterbox"
+     },
+     {
+      "de": "winzig",
+      "en": "tiny"
+     },
+     {
+      "de": "sich etwas ausdenken",
+      "en": "to think something up"
+     },
+     {
+      "de": "die Pest",
+      "en": "plague"
+     },
+     {
+      "de": "nützlich",
+      "en": "useful"
+     },
+     {
+      "de": "gehören",
+      "en": "to belong to"
+     }
+    ]
+   },
+   "B2": {
+    "title": "Neunundvierzig Stufen",
+    "titleEn": "Forty-nine steps",
+    "lines": [
+     {
+      "who": "Freundin",
+      "de": "Ich habe für morgen um neun die Kuppel gebucht. Für uns beide.",
+      "en": "I’ve booked the dome for tomorrow at nine. For both of us."
+     },
+     {
+      "who": "Freund",
+      "de": "463 Stufen ohne Aufzug? Du hättest mich wenigstens vorwarnen können.",
+      "en": "463 steps and no lift? You could at least have warned me."
+     },
+     {
+      "who": "Freundin",
+      "de": "Dann hättest du wieder über dein Knie gejammert.",
+      "en": "Then you’d have complained about your knee again."
+     },
+     {
+      "who": "Freund",
+      "de": "Außerdem ist die Kuppel das Schönste an Florenz, und ausgerechnet die sieht man von oben nicht.",
+      "en": "Besides, the dome is the best thing about Florence, and that’s the one thing you can’t see from up there."
+     },
+     {
+      "who": "Freundin",
+      "de": "Was würdest du denn vorschlagen? Den ganzen Vormittag im Café sitzen?",
+      "en": "So what would you suggest? Sitting in a café all morning?"
+     },
+     {
+      "who": "Freund",
+      "de": "Den Glockenturm nebenan. Von dort hätte ich die Kuppel direkt vor mir.",
+      "en": "The bell tower next door. From there I’d have the dome right in front of me."
+     },
+     {
+      "who": "Freundin",
+      "de": "Der hat 414 Stufen. Dein Knie spart also genau neunundvierzig.",
+      "en": "That has 414 steps. So your knee saves exactly forty-nine."
+     },
+     {
+      "who": "Freund",
+      "de": "Das reicht ihm. Und wenn du oben auf der Kuppel stündest, könnte ich dich fotografieren.",
+      "en": "That’s enough for it. And if you were standing up on the dome, I could take your picture."
+     },
+     {
+      "who": "Freundin",
+      "de": "Einverstanden. Aber zieh etwas Rotes an, damit ich weiß, wem ich zuwinke.",
+      "en": "Agreed. But wear something red, so I know who I’m waving to."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "die Kuppel",
+      "en": "dome"
+     },
+     {
+      "de": "vorwarnen",
+      "en": "to warn in advance"
+     },
+     {
+      "de": "jammern",
+      "en": "to moan, to complain"
+     },
+     {
+      "de": "ausgerechnet",
+      "en": "of all things"
+     },
+     {
+      "de": "der Glockenturm",
+      "en": "bell tower"
+     },
+     {
+      "de": "zuwinken",
+      "en": "to wave to"
+     }
+    ]
+   },
+   "C1": {
+    "title": "Der kranke Baumeister",
+    "titleEn": "The ailing master builder",
+    "lines": [
+     {
+      "who": "Statiker",
+      "de": "Seit Montag habe ich einen gleichberechtigten Co-Leiter. Gleiches Gehalt, keine Ahnung vom Projekt.",
+      "en": "Since Monday I’ve had a co-manager with equal say. Same salary, no idea about the project."
+     },
+     {
+      "who": "Bauleiterin",
+      "de": "Damit bist du in Florenz in bester Gesellschaft. Brunelleschi bekam für die Kuppel Ghiberti zur Seite gestellt.",
+      "en": "That puts you in the best of company in Florence. For the dome, Brunelleschi had Ghiberti assigned to him."
+     },
+     {
+      "who": "Statiker",
+      "de": "Ausgerechnet bei einem Gewölbe, das ohne tragendes Gerüst gemauert werden sollte?",
+      "en": "For a vault that was to be built without any supporting framework, of all things?"
+     },
+     {
+      "who": "Bauleiterin",
+      "de": "Bei genau dem. Der Legende nach legte sich Brunelleschi mit Bauchschmerzen ins Bett und überließ Ghiberti die Baustelle.",
+      "en": "That very one. Legend has it that Brunelleschi took to his bed with stomach pains and left the site to Ghiberti."
+     },
+     {
+      "who": "Statiker",
+      "de": "Und der stand dann da, ohne Pläne und ohne die geringste Erklärung?",
+      "en": "And there he stood, without plans and without the slightest explanation?"
+     },
+     {
+      "who": "Bauleiterin",
+      "de": "So stellt es Vasari dar. Nach der wundersamen Genesung sei Brunelleschis Unersetzlichkeit unstrittig gewesen.",
+      "en": "That’s how Vasari tells it. After the miraculous recovery, he says, nobody disputed that Brunelleschi was irreplaceable."
+     },
+     {
+      "who": "Statiker",
+      "de": "Du, mir ist seit heute Morgen auch ganz komisch. Vermutlich etwas Architektonisches.",
+      "en": "You know, I’ve been feeling a bit funny since this morning too. Probably something architectural."
+     },
+     {
+      "who": "Bauleiterin",
+      "de": "Gute Besserung. Aber Vorsicht: Ghiberti soll sein Gehalt noch drei Jahre lang weiter bezogen haben.",
+      "en": "Get well soon. But be warned: Ghiberti is said to have gone on drawing his salary for another three years."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "gleichberechtigt",
+      "en": "with equal rights, equal"
+     },
+     {
+      "de": "das Gewölbe",
+      "en": "vault"
+     },
+     {
+      "de": "das Gerüst",
+      "en": "scaffolding, framework"
+     },
+     {
+      "de": "die Genesung",
+      "en": "recovery"
+     },
+     {
+      "de": "unstrittig",
+      "en": "undisputed"
+     },
+     {
+      "de": "ein Gehalt beziehen",
+      "en": "to draw a salary"
+     }
+    ]
+   },
+   "C2": {
+    "title": "Davids Doppelgänger",
+    "titleEn": "David’s doubles",
+    "lines": [
+     {
+      "who": "Ehemann",
+      "de": "Zweihundert Fotos vom David, und du sagst mir erst jetzt, dass das eine Kopie ist?",
+      "en": "Two hundred photos of David, and only now do you tell me it’s a copy?"
+     },
+     {
+      "who": "Ehefrau",
+      "de": "Du warst so glücklich. Und der Taube auf seinem Kopf war es auch egal.",
+      "en": "You were so happy. And the pigeon on his head didn’t mind either."
+     },
+     {
+      "who": "Ehemann",
+      "de": "Der echte steht also seit 1873 im Museum, und draußen vertritt ihn ein Doppelgänger.",
+      "en": "So the real one has been in a museum since 1873, and a double stands in for him outside."
+     },
+     {
+      "who": "Ehefrau",
+      "de": "Sogar zwei. Der andere steht oben am Piazzale Michelangelo, in Bronze und mit der besseren Aussicht.",
+      "en": "Two, in fact. The other one is up at Piazzale Michelangelo, in bronze and with the better view."
+     },
+     {
+      "who": "Ehemann",
+      "de": "Na ja, im Museum hätten wir wahrscheinlich nur Hinterköpfe fotografiert.",
+      "en": "Oh well, in the museum we’d probably only have photographed the backs of people’s heads."
+     },
+     {
+      "who": "Ehefrau",
+      "de": "Falls es dich tröstet: Eigentlich sollte er hoch oben am Dom stehen, wo ihn kaum jemand gesehen hätte.",
+      "en": "If it’s any comfort: he was meant to stand high up on the cathedral, where hardly anyone would have seen him."
+     },
+     {
+      "who": "Ehemann",
+      "de": "Wir schreiben einfach „David, Florenz“ darunter. Gelogen ist das ja nicht.",
+      "en": "We’ll simply write “David, Florence” underneath. It’s not exactly a lie."
+     },
+     {
+      "who": "Ehefrau",
+      "de": "Genau wie bei deinem Profilbild. Das bist ja irgendwie auch du.",
+      "en": "Just like your profile picture. That’s you too, in a way."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "der Doppelgänger",
+      "en": "double, lookalike"
+     },
+     {
+      "de": "vertreten",
+      "en": "to stand in for"
+     },
+     {
+      "de": "der Hinterkopf",
+      "en": "back of the head"
+     },
+     {
+      "de": "trösten",
+      "en": "to comfort"
+     },
+     {
+      "de": "das Profilbild",
+      "en": "profile picture"
+     }
+    ]
+   }
+  },
+  "venezia": {
+   "A1": {
+    "title": "Das ist kein Boot",
+    "titleEn": "That’s not a boat",
+    "lines": [
+     {
+      "who": "Touristin",
+      "de": "Entschuldigung, fährt dieses Boot zum Lido?",
+      "en": "Excuse me, does this boat go to the Lido?"
+     },
+     {
+      "who": "Mitarbeiter",
+      "de": "Welches Boot? Hier ist kein Boot.",
+      "en": "What boat? There’s no boat here."
+     },
+     {
+      "who": "Touristin",
+      "de": "Doch, ich stehe auf dem Boot!",
+      "en": "Yes, there is. I’m standing on it!"
+     },
+     {
+      "who": "Mitarbeiter",
+      "de": "Nein, das ist die Haltestelle. Sie schwimmt.",
+      "en": "No, that’s the stop. It floats."
+     },
+     {
+      "who": "Touristin",
+      "de": "Oh! Und wann kommt die Linie 1?",
+      "en": "Oh! And when does line 1 come?"
+     },
+     {
+      "who": "Mitarbeiter",
+      "de": "Da ist sie. Jetzt bitte ins richtige Boot!",
+      "en": "Here it is. Now into the real boat, please!"
+     }
+    ],
+    "vocab": [
+     {
+      "de": "das Boot",
+      "en": "boat"
+     },
+     {
+      "de": "stehen",
+      "en": "to stand"
+     },
+     {
+      "de": "die Haltestelle",
+      "en": "stop"
+     },
+     {
+      "de": "schwimmen",
+      "en": "to float, to swim"
+     },
+     {
+      "de": "die Linie",
+      "en": "line"
+     },
+     {
+      "de": "richtig",
+      "en": "right, real"
+     }
+    ]
+   },
+   "A2": {
+    "title": "Nur fünf Minuten",
+    "titleEn": "Only five minutes",
+    "lines": [
+     {
+      "who": "Rezeptionistin",
+      "de": "Guten Tag! Sind Sie schon am Bahnhof angekommen?",
+      "en": "Hello! Have you arrived at the station yet?"
+     },
+     {
+      "who": "Gast",
+      "de": "Vor einer Stunde! Sie haben „fünf Minuten zu Fuß“ geschrieben.",
+      "en": "An hour ago! You wrote “five minutes on foot”."
+     },
+     {
+      "who": "Rezeptionistin",
+      "de": "Ja, ohne Koffer. Über wie viele Brücken sind Sie gegangen?",
+      "en": "Yes, without a suitcase. How many bridges have you crossed?"
+     },
+     {
+      "who": "Gast",
+      "de": "Sechs! Und ich habe den Koffer jedes Mal getragen.",
+      "en": "Six! And I carried the suitcase every time."
+     },
+     {
+      "who": "Rezeptionistin",
+      "de": "Bleiben Sie stehen! Ich sehe Sie vom Fenster aus.",
+      "en": "Stop there! I can see you from the window."
+     },
+     {
+      "who": "Gast",
+      "de": "Und ich sehe das Hotel! Aber da ist ein Kanal …",
+      "en": "And I can see the hotel! But there’s a canal …"
+     },
+     {
+      "who": "Rezeptionistin",
+      "de": "Genau. Heben Sie den Koffer hoch: noch eine Brücke!",
+      "en": "Exactly. Pick up your suitcase: one more bridge!"
+     }
+    ],
+    "vocab": [
+     {
+      "de": "ankommen",
+      "en": "to arrive"
+     },
+     {
+      "de": "der Koffer",
+      "en": "suitcase"
+     },
+     {
+      "de": "die Brücke",
+      "en": "bridge"
+     },
+     {
+      "de": "tragen",
+      "en": "to carry"
+     },
+     {
+      "de": "stehen bleiben",
+      "en": "to stop, to stand still"
+     },
+     {
+      "de": "hochheben",
+      "en": "to lift up"
+     }
+    ]
+   },
+   "B1": {
+    "title": "Zu wenig Hochwasser",
+    "titleEn": "Not enough high water",
+    "lines": [
+     {
+      "who": "Urlauberin",
+      "de": "Ich habe extra Gummistiefel gekauft, und draußen ist alles trocken!",
+      "en": "I bought wellies specially, and everything outside is dry!"
+     },
+     {
+      "who": "Vermieter",
+      "de": "Seien Sie froh! Die Flut ist hoch, deshalb ist die große Sperre geschlossen.",
+      "en": "Be glad! The tide is high, so the big barrier is closed."
+     },
+     {
+      "who": "Urlauberin",
+      "de": "Und wann kann ich endlich durchs Wasser laufen?",
+      "en": "So when can I finally walk through the water?"
+     },
+     {
+      "who": "Vermieter",
+      "de": "Wenn die Flut etwas niedriger ist. Dann bleibt die Sperre nämlich offen.",
+      "en": "When the tide is a bit lower. Then the barrier stays open, you see."
+     },
+     {
+      "who": "Urlauberin",
+      "de": "Moment. Bei weniger Wasser wird der Markusplatz nass, obwohl es die Sperre gibt?",
+      "en": "Wait. With less water St Mark’s Square gets wet, even though there’s the barrier?"
+     },
+     {
+      "who": "Vermieter",
+      "de": "Ja, weil er so tief liegt. Manchmal stellt man dann Stege auf.",
+      "en": "Yes, because it lies so low. Sometimes they put up walkways then."
+     },
+     {
+      "who": "Urlauberin",
+      "de": "Dann wünsche ich mir für morgen schlechtes Wetter, aber nur ein bisschen.",
+      "en": "Then I’m wishing for bad weather tomorrow, but only a little."
+     },
+     {
+      "who": "Vermieter",
+      "de": "Sagen Sie das bitte leise. Meine Nachbarin hat einen Laden am Markusplatz.",
+      "en": "Please say that quietly. My neighbour has a shop on St Mark’s Square."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "der Gummistiefel",
+      "en": "wellington boot"
+     },
+     {
+      "de": "die Flut",
+      "en": "high tide"
+     },
+     {
+      "de": "die Sperre",
+      "en": "barrier"
+     },
+     {
+      "de": "niedrig",
+      "en": "low"
+     },
+     {
+      "de": "der Steg",
+      "en": "walkway"
+     },
+     {
+      "de": "aufstellen",
+      "en": "to put up"
+     }
+    ]
+   },
+   "B2": {
+    "title": "Eine Frage auf dem Wasser",
+    "titleEn": "A question on the water",
+    "lines": [
+     {
+      "who": "Freund",
+      "de": "Nachher fahren wir Gondel, nur wir beide. Keine Widerrede!",
+      "en": "Later on we’re taking a gondola, just the two of us. No arguments!"
+     },
+     {
+      "who": "Freundin",
+      "de": "Für das Geld könnten wir richtig schön essen gehen. Das Traghetto wäre viel billiger.",
+      "en": "For that money we could go out for a really nice meal. The traghetto would be much cheaper."
+     },
+     {
+      "who": "Freund",
+      "de": "Das ist doch bloß eine Fähre! In drei Minuten wären wir drüben.",
+      "en": "But that’s just a ferry! We’d be across in three minutes."
+     },
+     {
+      "who": "Freundin",
+      "de": "Auf dem Canal Grande, in einer großen Gondel. Was würde dir denn fehlen?",
+      "en": "On the Grand Canal, in a big gondola. What would be missing?"
+     },
+     {
+      "who": "Freund",
+      "de": "Ruhe. Romantik. Und vor allem bräuchte ich Platz, um mich hinzuknien.",
+      "en": "Quiet. Romance. And above all I’d need room to kneel down."
+     },
+     {
+      "who": "Freundin",
+      "de": "Warum solltest du dich denn in einem Boot … Oh.",
+      "en": "Why on earth would you want to kneel down in a boat … Oh."
+     },
+     {
+      "who": "Freund",
+      "de": "Vergiss bitte sofort, was ich gerade gesagt habe.",
+      "en": "Please forget what I just said, right now."
+     },
+     {
+      "who": "Freundin",
+      "de": "Zu spät. Aber du könntest mich auch auf dem Traghetto fragen, zwischen den Einkaufstaschen.",
+      "en": "Too late. But you could just as well ask me on the traghetto, among the shopping bags."
+     },
+     {
+      "who": "Freund",
+      "de": "Und falls du dort Nein sagst, sind wir wenigstens gleich am anderen Ufer.",
+      "en": "And if you say no there, at least we’ll be on the other bank in no time."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "die Widerrede",
+      "en": "argument, contradiction"
+     },
+     {
+      "de": "die Fähre",
+      "en": "ferry"
+     },
+     {
+      "de": "drüben",
+      "en": "over there, across"
+     },
+     {
+      "de": "sich hinknien",
+      "en": "to kneel down"
+     },
+     {
+      "de": "das Ufer",
+      "en": "bank, shore"
+     }
+    ]
+   },
+   "C1": {
+    "title": "Schimpfen mit trockenen Füßen",
+    "titleEn": "Grumbling with dry feet",
+    "lines": [
+     {
+      "who": "Hafenlogistiker",
+      "de": "Schon wieder! Wegen der hochgefahrenen Barriere wartet mein Frachter seit Stunden vor der Lagune.",
+      "en": "Not again! With the barrier up, my freighter has been waiting outside the lagoon for hours."
+     },
+     {
+      "who": "Meeresbiologin",
+      "de": "Jede Schließung nimmt den Salzwiesen den Schlamm, den sonst die Flut bringt. Dein Frachter kann warten.",
+      "en": "Every closure deprives the salt marshes of the mud the tide would otherwise bring. Your freighter can wait."
+     },
+     {
+      "who": "Hafenlogistiker",
+      "de": "Du wünschst der Stadt also ernsthaft Hochwasser, damit dein Gras wächst?",
+      "en": "So you seriously wish floods on the city so that your grass can grow?"
+     },
+     {
+      "who": "Meeresbiologin",
+      "de": "Nur weniger Schließungen. Knapp ein Drittel wäre laut einer Studie aus Padua vermeidbar gewesen.",
+      "en": "Just fewer closures. According to a study from Padua, almost a third could have been avoided."
+     },
+     {
+      "who": "Hafenlogistiker",
+      "de": "Da sind wir uns ausnahmsweise einig, wenn auch aus völlig entgegengesetzten Gründen.",
+      "en": "For once we agree on something, even if for completely opposite reasons."
+     },
+     {
+      "who": "Meeresbiologin",
+      "de": "Andererseits säßen wir ohne die Barriere jetzt weder im Trockenen noch vor so einem Risotto.",
+      "en": "On the other hand, without the barrier we’d be neither dry nor sitting in front of a risotto like this."
+     },
+     {
+      "who": "Hafenlogistiker",
+      "de": "Eben. Je zuverlässiger das Ding funktioniert, desto bequemer lässt es sich darüber schimpfen.",
+      "en": "Exactly. The more reliably the thing works, the more comfortably one can grumble about it."
+     },
+     {
+      "who": "Meeresbiologin",
+      "de": "Dann bestell noch eine Flasche. Solange die Tore oben sind, kommt dein Frachter ohnehin nicht herein.",
+      "en": "Then order another bottle. As long as the gates are up, your freighter isn’t coming in anyway."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "der Frachter",
+      "en": "freighter"
+     },
+     {
+      "de": "die Salzwiese",
+      "en": "salt marsh"
+     },
+     {
+      "de": "der Schlamm",
+      "en": "mud"
+     },
+     {
+      "de": "vermeidbar",
+      "en": "avoidable"
+     },
+     {
+      "de": "entgegengesetzt",
+      "en": "opposite"
+     },
+     {
+      "de": "ohnehin",
+      "en": "anyway"
+     }
+    ]
+   },
+   "C2": {
+    "title": "Immer geradeaus",
+    "titleEn": "Straight ahead",
+    "lines": [
+     {
+      "who": "Tourist",
+      "de": "Verzeihung, zur Rialtobrücke? Das Schild dort zeigt freundlicherweise in beide Richtungen.",
+      "en": "Excuse me, the Rialto Bridge? That sign is kind enough to point in both directions."
+     },
+     {
+      "who": "Stadtführerin",
+      "de": "Dann hat es recht. Sie gehen einfach immer geradeaus.",
+      "en": "Then it’s right. You just keep going straight ahead."
+     },
+     {
+      "who": "Tourist",
+      "de": "Geradeaus steht eine Wand. Davor ist, genau genommen, noch ein Kanal.",
+      "en": "Straight ahead there’s a wall. And before that, strictly speaking, a canal."
+     },
+     {
+      "who": "Stadtführerin",
+      "de": "Ach, das bisschen Kanal. Erst links, dann unter dem Haus durch, danach wieder geradeaus.",
+      "en": "Oh, that little bit of canal. First left, then through under the house, then straight ahead again."
+     },
+     {
+      "who": "Tourist",
+      "de": "Ihr Geradeaus hat mehr Kurven als bei uns in Tirol eine Passstraße.",
+      "en": "Your “straight ahead” has more bends than a mountain pass back home in Tyrol."
+     },
+     {
+      "who": "Stadtführerin",
+      "de": "Geradeaus heißt bei uns: nicht umkehren. Alles andere ergibt sich.",
+      "en": "Here, straight ahead means: don’t turn back. The rest sorts itself out."
+     },
+     {
+      "who": "Tourist",
+      "de": "Dasselbe hat mir vor zwanzig Minuten schon eine Dame gesagt. An genau dieser Ecke.",
+      "en": "A lady told me the very same thing twenty minutes ago. On this very corner."
+     },
+     {
+      "who": "Stadtführerin",
+      "de": "Das war ich. Sie machen sich übrigens: Vorhin kamen Sie noch von der anderen Seite.",
+      "en": "That was me. You’re coming along nicely, by the way: earlier you came from the other side."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "genau genommen",
+      "en": "strictly speaking"
+     },
+     {
+      "de": "die Passstraße",
+      "en": "mountain pass road"
+     },
+     {
+      "de": "umkehren",
+      "en": "to turn back"
+     },
+     {
+      "de": "sich ergeben",
+      "en": "to work itself out"
+     },
+     {
+      "de": "sich machen",
+      "en": "to be coming along nicely"
+     }
+    ]
+   }
+  },
+  "napoli": {
+   "A1": {
+    "title": "Pizza ohne Teller",
+    "titleEn": "Pizza without a plate",
+    "lines": [
+     {
+      "who": "Touristin",
+      "de": "Wo ist denn mein Teller?",
+      "en": "Where’s my plate?"
+     },
+     {
+      "who": "Freund",
+      "de": "Kein Teller! Das ist Pizza a portafoglio.",
+      "en": "No plate! This is pizza a portafoglio."
+     },
+     {
+      "who": "Touristin",
+      "de": "Und Messer und Gabel?",
+      "en": "And a knife and fork?"
+     },
+     {
+      "who": "Freund",
+      "de": "Brauchen wir auch nicht. Falte die Pizza zweimal!",
+      "en": "We don’t need those either. Fold the pizza twice!"
+     },
+     {
+      "who": "Touristin",
+      "de": "Jetzt ist sie so klein wie ein Portemonnaie.",
+      "en": "Now it’s as small as a wallet."
+     },
+     {
+      "who": "Freund",
+      "de": "Genau! „Portafoglio“ heißt Portemonnaie. Meins ist jetzt leer.",
+      "en": "Exactly! “Portafoglio” means wallet. Mine is empty now."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "der Teller",
+      "en": "plate"
+     },
+     {
+      "de": "brauchen",
+      "en": "to need"
+     },
+     {
+      "de": "das Messer",
+      "en": "knife"
+     },
+     {
+      "de": "die Gabel",
+      "en": "fork"
+     },
+     {
+      "de": "falten",
+      "en": "to fold"
+     },
+     {
+      "de": "das Portemonnaie",
+      "en": "wallet, purse"
+     }
+    ]
+   },
+   "A2": {
+    "title": "Pompeji hat Ampeln",
+    "titleEn": "Pompeii has traffic lights",
+    "lines": [
+     {
+      "who": "Reisende",
+      "de": "Steig schnell aus! Auf dem Schild steht „Pompei“.",
+      "en": "Get off, quick! The sign says “Pompei”."
+     },
+     {
+      "who": "Reisender",
+      "de": "Komisch. Hier gibt es Ampeln und eine Apotheke.",
+      "en": "Strange. There are traffic lights here, and a pharmacy."
+     },
+     {
+      "who": "Reisende",
+      "de": "Für zweitausend Jahre sieht die Stadt sehr neu aus.",
+      "en": "For a town that’s two thousand years old, it looks very new."
+     },
+     {
+      "who": "Reisender",
+      "de": "Wir sind in Neapel in den falschen Zug eingestiegen!",
+      "en": "We got on the wrong train in Naples!"
+     },
+     {
+      "who": "Reisende",
+      "de": "Wieso? Pompeji ist doch Pompeji.",
+      "en": "Why? Pompeii is Pompeii, isn’t it?"
+     },
+     {
+      "who": "Reisender",
+      "de": "Nein. Die Linie nach Sorrent hält direkt an den Ruinen.",
+      "en": "No. The Sorrento line stops right at the ruins."
+     },
+     {
+      "who": "Reisende",
+      "de": "Egal, wir gehen zu Fuß. Die laufen uns nicht weg.",
+      "en": "Never mind, we’ll walk. They’re not going to run away."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "aussteigen",
+      "en": "to get off"
+     },
+     {
+      "de": "das Schild",
+      "en": "sign"
+     },
+     {
+      "de": "die Ampel",
+      "en": "traffic light"
+     },
+     {
+      "de": "einsteigen",
+      "en": "to get on"
+     },
+     {
+      "de": "die Ruine",
+      "en": "ruin"
+     },
+     {
+      "de": "weglaufen",
+      "en": "to run away"
+     }
+    ]
+   },
+   "B1": {
+    "title": "Kaffee für Fremde",
+    "titleEn": "Coffee for strangers",
+    "lines": [
+     {
+      "who": "Kundin",
+      "de": "Stimmt es, dass man hier einen Kaffee für Fremde bezahlen kann?",
+      "en": "Is it true that you can pay for a stranger’s coffee here?"
+     },
+     {
+      "who": "Barista",
+      "de": "Ja, bei uns geht das noch. Das nennt man „caffè sospeso“.",
+      "en": "Yes, at our place you still can. It’s called “caffè sospeso”."
+     },
+     {
+      "who": "Kundin",
+      "de": "Und wer trinkt dann den Kaffee, den ich bezahle?",
+      "en": "And who drinks the coffee that I pay for?"
+     },
+     {
+      "who": "Barista",
+      "de": "Jemand, der kein Geld hat. Er fragt einfach, ob einer da ist.",
+      "en": "Someone who has no money. They just ask whether there’s one waiting."
+     },
+     {
+      "who": "Kundin",
+      "de": "Schön! Dann zahle ich zwei und trinke einen. Heute ist mein Glückstag!",
+      "en": "Lovely! Then I’ll pay for two and drink one. Today is my lucky day!"
+     },
+     {
+      "who": "Barista",
+      "de": "Das ist nett von Ihnen. Das macht dann … Suchen Sie etwas?",
+      "en": "That’s kind of you. That comes to … Are you looking for something?"
+     },
+     {
+      "who": "Kundin",
+      "de": "Meine Tasche! Ich glaube, ich habe sie im Hotel vergessen.",
+      "en": "My bag! I think I’ve left it at the hotel."
+     },
+     {
+      "who": "Barista",
+      "de": "Kein Problem. Gestern hat jemand einen Kaffee bezahlt, den er nicht getrunken hat.",
+      "en": "No problem. Yesterday someone paid for a coffee that they didn’t drink."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "der Fremde",
+      "en": "stranger"
+     },
+     {
+      "de": "bezahlen",
+      "en": "to pay (for)"
+     },
+     {
+      "de": "nennen",
+      "en": "to call"
+     },
+     {
+      "de": "der Glückstag",
+      "en": "lucky day"
+     },
+     {
+      "de": "nett",
+      "en": "kind, nice"
+     },
+     {
+      "de": "vergessen",
+      "en": "to forget, to leave behind"
+     }
+    ]
+   },
+   "B2": {
+    "title": "Hilfe am Zebrastreifen",
+    "titleEn": "Help at the zebra crossing",
+    "lines": [
+     {
+      "who": "Besucher",
+      "de": "Wenn das so weitergeht, stehe ich morgen noch am Corso Umberto.",
+      "en": "If this goes on, I’ll still be standing on Corso Umberto tomorrow."
+     },
+     {
+      "who": "Kollegin",
+      "de": "Du wartest auf eine große Lücke. Die käme vielleicht nachts um vier.",
+      "en": "You’re waiting for a big gap. That might come at four in the morning."
+     },
+     {
+      "who": "Besucher",
+      "de": "Und was wäre, wenn mich jemand übersehen würde?",
+      "en": "And what if somebody didn’t see me?"
+     },
+     {
+      "who": "Kollegin",
+      "de": "Die Fahrer passen auf. Trotzdem würde ich an deiner Stelle einfach mit den Einheimischen mitgehen.",
+      "en": "The drivers do watch out. Still, if I were you, I’d simply go along with the locals."
+     },
+     {
+      "who": "Besucher",
+      "de": "Gut, dann gehe ich mit der alten Dame da. Sie braucht bestimmt Hilfe.",
+      "en": "Right, then I’ll go with that old lady. I’m sure she needs help."
+     },
+     {
+      "who": "Kollegin",
+      "de": "Das ist aber nett von dir. Ich komme gleich nach.",
+      "en": "That’s kind of you. I’ll be right behind you."
+     },
+     {
+      "who": "Besucher",
+      "de": "Geschafft! Ich hätte nie gedacht, dass das so einfach ist.",
+      "en": "Made it! I’d never have thought it was that easy."
+     },
+     {
+      "who": "Kollegin",
+      "de": "Und die alte Dame? Hast du sie gut hinübergebracht?",
+      "en": "And the old lady? Did you get her across all right?"
+     },
+     {
+      "who": "Besucher",
+      "de": "Eher umgekehrt. Sie hat sich bei mir eingehakt und mir drüben ein Bonbon geschenkt.",
+      "en": "It was more the other way round. She took my arm and gave me a sweet on the other side."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "die Lücke",
+      "en": "gap"
+     },
+     {
+      "de": "übersehen",
+      "en": "to fail to see"
+     },
+     {
+      "de": "der Einheimische",
+      "en": "local"
+     },
+     {
+      "de": "an deiner Stelle",
+      "en": "if I were you, in your place"
+     },
+     {
+      "de": "umgekehrt",
+      "en": "the other way round"
+     },
+     {
+      "de": "sich einhaken",
+      "en": "to take someone’s arm"
+     }
+    ]
+   },
+   "C1": {
+    "title": "Mietminderung wegen Hausgeist",
+    "titleEn": "Rent reduction due to a ghost",
+    "lines": [
+     {
+      "who": "Mieter",
+      "de": "Seit meinem Einzug verschwinden Löffel, und im Schrank liegen plötzlich Münzen. Ich verlange eine Mietminderung.",
+      "en": "Since I moved in, spoons have been vanishing, and coins keep turning up in the cupboard. I demand a rent reduction."
+     },
+     {
+      "who": "Vermieterin",
+      "de": "Wegen der Münzen? Das ist der Munaciello, der kleine Mönch. Der gehört in Neapel zur Altbausubstanz.",
+      "en": "Because of the coins? That’s the munaciello, the little monk. In Naples he comes with the period features."
+     },
+     {
+      "who": "Mieter",
+      "de": "Und durch welche Öffnung soll dieser Herr bitte in meine Küche gelangen?",
+      "en": "And through what opening, may I ask, is this gentleman supposed to get into my kitchen?"
+     },
+     {
+      "who": "Vermieterin",
+      "de": "Durch den zugemauerten Brunnenschacht. Darunter liegen Zisternen, angelegt in ehemaligen Tuffsteinbrüchen.",
+      "en": "Through the walled-up well shaft. Below it there are cisterns, laid out in former tuff quarries."
+     },
+     {
+      "who": "Mieter",
+      "de": "Das heißt, mein Haus steht auf dem Loch, aus dem es gebaut wurde?",
+      "en": "You mean my house is standing on the hole it was built from?"
+     },
+     {
+      "who": "Vermieterin",
+      "de": "Das war hier durchaus üblich. Einer Theorie zufolge stiegen unbezahlte Brunnenarbeiter durch die Schächte in die Wohnungen.",
+      "en": "That was quite usual here. According to one theory, unpaid well workers climbed up the shafts into people’s homes."
+     },
+     {
+      "who": "Mieter",
+      "de": "Also kein Geist, sondern eine offene Handwerkerrechnung. Das beruhigt mich nicht im Geringsten.",
+      "en": "So not a ghost, but an unpaid workman’s bill. That doesn’t reassure me in the slightest."
+     },
+     {
+      "who": "Vermieterin",
+      "de": "Über seine Geschenke soll man übrigens schweigen, sonst verschwinden sie. Haben Sie die Münzen noch?",
+      "en": "By the way, you’re supposed to keep quiet about his gifts, or they vanish. Do you still have the coins?"
+     }
+    ],
+    "vocab": [
+     {
+      "de": "die Mietminderung",
+      "en": "rent reduction"
+     },
+     {
+      "de": "der Einzug",
+      "en": "moving in"
+     },
+     {
+      "de": "der Brunnenschacht",
+      "en": "well shaft"
+     },
+     {
+      "de": "die Zisterne",
+      "en": "cistern"
+     },
+     {
+      "de": "der Tuffsteinbruch",
+      "en": "tuff quarry"
+     },
+     {
+      "de": "schweigen",
+      "en": "to keep quiet"
+     }
+    ]
+   },
+   "C2": {
+    "title": "Rein wissenschaftliches Interesse",
+    "titleEn": "Purely scientific interest",
+    "lines": [
+     {
+      "who": "Physikerin",
+      "de": "Du hast dir ein rotes Horn gekauft? Du, der Mann der reproduzierbaren Ergebnisse?",
+      "en": "You bought yourself a red horn? You, the man of reproducible results?"
+     },
+     {
+      "who": "Physiker",
+      "de": "Rein wissenschaftliches Interesse. Außerdem ist morgen mein Vortrag, aber das hat damit nichts zu tun.",
+      "en": "Purely scientific interest. Besides, my talk is tomorrow, but that has nothing to do with it."
+     },
+     {
+      "who": "Physikerin",
+      "de": "Dann weißt du sicher auch, dass es nur wirkt, wenn man es geschenkt bekommt.",
+      "en": "Then I’m sure you also know that it only works if somebody gives it to you."
+     },
+     {
+      "who": "Physiker",
+      "de": "Unsinn, es wirkt überhaupt nicht. Würdest du es mir trotzdem kurz überreichen?",
+      "en": "Nonsense, it doesn’t work at all. Would you hand it to me for a moment all the same?"
+     },
+     {
+      "who": "Physikerin",
+      "de": "Handgemacht müsste es übrigens auch sein. Auf deinem klebt ein Strichcode.",
+      "en": "It ought to be handmade too, by the way. Yours has a barcode on it."
+     },
+     {
+      "who": "Physiker",
+      "de": "Deshalb habe ich ja drei. Statistisch gesehen ist eins davon bestimmt in Ordnung.",
+      "en": "That’s why I’ve got three. Statistically speaking, one of them is bound to be all right."
+     },
+     {
+      "who": "Physikerin",
+      "de": "Zum Glück bin ich nicht abergläubisch. Das bringt nämlich Unglück.",
+      "en": "Luckily I’m not superstitious. It’s bad luck, you know."
+     },
+     {
+      "who": "Physiker",
+      "de": "Natürlich nicht. Das Zimmer hast du nur getauscht, weil dir die Siebzehn typografisch nicht gefiel.",
+      "en": "Of course not. You only swapped rooms because you didn’t care for the number seventeen typographically."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "reproduzierbar",
+      "en": "reproducible"
+     },
+     {
+      "de": "der Vortrag",
+      "en": "talk, lecture"
+     },
+     {
+      "de": "überreichen",
+      "en": "to hand over, to present"
+     },
+     {
+      "de": "der Strichcode",
+      "en": "barcode"
+     },
+     {
+      "de": "abergläubisch",
+      "en": "superstitious"
+     },
+     {
+      "de": "tauschen",
+      "en": "to swap"
+     }
+    ]
+   }
+  },
+  "palermo": {
+   "A1": {
+    "title": "Er oder sie?",
+    "titleEn": "He or she?",
+    "lines": [
+     {
+      "who": "Kunde",
+      "de": "Guten Tag! Einen Arancino, bitte.",
+      "en": "Hello! An arancino, please."
+     },
+     {
+      "who": "Verkäuferin",
+      "de": "Einen was? Das kenne ich nicht.",
+      "en": "A what? I don’t know that."
+     },
+     {
+      "who": "Kunde",
+      "de": "Na, die Reiskugel da vorne!",
+      "en": "Well, that rice ball at the front!"
+     },
+     {
+      "who": "Verkäuferin",
+      "de": "Ach so! In Palermo heißt das Arancina.",
+      "en": "Oh, I see! In Palermo that’s called an arancina."
+     },
+     {
+      "who": "Kunde",
+      "de": "Also gut. Eine Arancina, bitte!",
+      "en": "All right then. An arancina, please!"
+     },
+     {
+      "who": "Verkäuferin",
+      "de": "Sehr gern! So schmeckt sie auch besser.",
+      "en": "With pleasure! She tastes better that way, too."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "die Reiskugel",
+      "en": "rice ball"
+     },
+     {
+      "de": "kennen",
+      "en": "to know"
+     },
+     {
+      "de": "heißen",
+      "en": "to be called"
+     },
+     {
+      "de": "schmecken",
+      "en": "to taste"
+     },
+     {
+      "de": "besser",
+      "en": "better"
+     }
+    ]
+   },
+   "A2": {
+    "title": "Der Bus kommt gleich",
+    "titleEn": "The bus is coming any minute",
+    "lines": [
+     {
+      "who": "Freund",
+      "de": "Ich habe in die App geschaut: Der Bus kommt gleich.",
+      "en": "I’ve checked the app: the bus is coming any minute."
+     },
+     {
+      "who": "Freundin",
+      "de": "Das hast du vor zwanzig Minuten auch schon gesagt.",
+      "en": "You said that twenty minutes ago, too."
+     },
+     {
+      "who": "Freund",
+      "de": "Vielleicht steht er im Stau. Wollen wir ein Taxi nehmen?",
+      "en": "Maybe it’s stuck in traffic. Shall we take a taxi?"
+     },
+     {
+      "who": "Freundin",
+      "de": "Nein, komm, wir gehen zu Fuß durch die Via Maqueda!",
+      "en": "No, come on, let’s walk along Via Maqueda!"
+     },
+     {
+      "who": "Freund",
+      "de": "Bis zum Teatro Massimo? Mit meinen neuen Schuhen?",
+      "en": "As far as the Teatro Massimo? In my new shoes?"
+     },
+     {
+      "who": "Freundin",
+      "de": "Das ist eine Fußgängerzone. Da gibt es keinen Stau.",
+      "en": "It’s a pedestrian street. There are no traffic jams there."
+     },
+     {
+      "who": "Freund",
+      "de": "Endlich da! Und der Bus kommt immer noch „gleich“.",
+      "en": "Here at last! And the bus is still coming “any minute”."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "gleich",
+      "en": "in a minute, any minute"
+     },
+     {
+      "de": "der Stau",
+      "en": "traffic jam"
+     },
+     {
+      "de": "das Taxi",
+      "en": "taxi"
+     },
+     {
+      "de": "zu Fuß gehen",
+      "en": "to walk"
+     },
+     {
+      "de": "der Schuh",
+      "en": "shoe"
+     },
+     {
+      "de": "die Fußgängerzone",
+      "en": "pedestrian zone"
+     }
+    ]
+   },
+   "B1": {
+    "title": "Süßer als die erste Liebe",
+    "titleEn": "Sweeter than first love",
+    "lines": [
+     {
+      "who": "Urlauberin",
+      "de": "Der ganze Ballarò-Markt hört Sie, aber ich verstehe kein Wort!",
+      "en": "The whole of Ballarò market can hear you, but I don’t understand a word!"
+     },
+     {
+      "who": "Händler",
+      "de": "Ich rufe, dass meine Erdbeeren süßer sind als die erste Liebe.",
+      "en": "I’m calling out that my strawberries are sweeter than first love."
+     },
+     {
+      "who": "Urlauberin",
+      "de": "Und warum singen Sie das, statt einfach ein Schild aufzustellen?",
+      "en": "And why do you sing it instead of simply putting up a sign?"
+     },
+     {
+      "who": "Händler",
+      "de": "Weil ein Schild niemanden zum Lachen bringt. In Stuttgart durfte ich das leider nie.",
+      "en": "Because a sign doesn’t make anyone laugh. In Stuttgart I was never allowed to, sadly."
+     },
+     {
+      "who": "Urlauberin",
+      "de": "Ich hätte Lust, das auch mal zu versuchen.",
+      "en": "I’d love to have a go at that myself."
+     },
+     {
+      "who": "Händler",
+      "de": "Dann stellen Sie sich hierher! Wichtig ist, keine Angst zu haben.",
+      "en": "Then come and stand here! The important thing is not to be afraid."
+     },
+     {
+      "who": "Urlauberin",
+      "de": "Erdbeeren! Süüüße Erdbeeren! … Oh nein, jetzt kommen wirklich Leute!",
+      "en": "Strawberries! Sweeeet strawberries! … Oh no, now people are actually coming!"
+     },
+     {
+      "who": "Händler",
+      "de": "Prima, machen Sie weiter! Ich gehe in Ruhe einen Kaffee trinken.",
+      "en": "Great, carry on! I’m off to have a coffee in peace."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "rufen",
+      "en": "to call out"
+     },
+     {
+      "de": "die Erdbeere",
+      "en": "strawberry"
+     },
+     {
+      "de": "das Schild",
+      "en": "sign"
+     },
+     {
+      "de": "Lust haben",
+      "en": "to feel like (doing)"
+     },
+     {
+      "de": "die Angst",
+      "en": "fear"
+     },
+     {
+      "de": "weitermachen",
+      "en": "to carry on"
+     }
+    ]
+   },
+   "B2": {
+    "title": "Oper zum Frühstück",
+    "titleEn": "Opera for breakfast",
+    "lines": [
+     {
+      "who": "Urlauber",
+      "de": "Das sieht köstlich aus, aber ich würde morgens lieber etwas Leichtes essen.",
+      "en": "That looks delicious, but I’d rather have something light in the morning."
+     },
+     {
+      "who": "Gastgeberin",
+      "de": "Die Iris ist doch leicht! Nur Teig, Ricotta und Schokolade.",
+      "en": "But the iris is light! Just dough, ricotta and chocolate."
+     },
+     {
+      "who": "Urlauber",
+      "de": "Und das Ganze wurde, wenn ich mich nicht irre, frittiert.",
+      "en": "And the whole thing was, if I’m not mistaken, deep-fried."
+     },
+     {
+      "who": "Gastgeberin",
+      "de": "Sonst wäre sie auch nicht halb so berühmt.",
+      "en": "Otherwise it wouldn’t be half as famous."
+     },
+     {
+      "who": "Urlauber",
+      "de": "Könnte ich vielleicht trotzdem ein bisschen Obst bekommen?",
+      "en": "Could I perhaps have a bit of fruit all the same?"
+     },
+     {
+      "who": "Gastgeberin",
+      "de": "Selbstverständlich. Ich hätte nur nicht gedacht, dass Sie etwas gegen Opern haben.",
+      "en": "Of course. I just wouldn’t have thought you had something against opera."
+     },
+     {
+      "who": "Urlauber",
+      "de": "Gegen Opern? Ich dachte, wir reden übers Frühstück.",
+      "en": "Against opera? I thought we were talking about breakfast."
+     },
+     {
+      "who": "Gastgeberin",
+      "de": "„Iris“ von Mascagni! Dafür soll ein Konditor in Palermo das Gebäck 1901 erfunden haben.",
+      "en": "“Iris” by Mascagni! A pastry cook in Palermo is said to have invented the pastry for it in 1901."
+     },
+     {
+      "who": "Urlauber",
+      "de": "Ach, das ist Kultur! Wenn die Oper drei Akte hat, hätte ich gern drei.",
+      "en": "Oh, it’s culture! If the opera has three acts, I’d like three, please."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "köstlich",
+      "en": "delicious"
+     },
+     {
+      "de": "der Teig",
+      "en": "dough"
+     },
+     {
+      "de": "frittieren",
+      "en": "to deep-fry"
+     },
+     {
+      "de": "selbstverständlich",
+      "en": "of course"
+     },
+     {
+      "de": "der Konditor",
+      "en": "pastry cook"
+     },
+     {
+      "de": "der Akt",
+      "en": "act"
+     }
+    ]
+   },
+   "C1": {
+    "title": "Ein Stein, vier Fassungen",
+    "titleEn": "One stone, four versions",
+    "lines": [
+     {
+      "who": "Lektor",
+      "de": "Im Zisa-Palast ist also ein Grabstein von 1149 mit vier Übersetzungen desselben Textes ausgestellt?",
+      "en": "So on display in the Zisa palace there’s a tombstone from 1149 with four translations of the same text?"
+     },
+     {
+      "who": "Übersetzerin",
+      "de": "Eben nicht. Es sind vier Fassungen: Latein, Griechisch, Arabisch und Arabisch in hebräischer Schrift.",
+      "en": "No, that’s just it. They’re four versions: Latin, Greek, Arabic, and Arabic in Hebrew script."
+     },
+     {
+      "who": "Lektor",
+      "de": "Und worin bestehen die Abweichungen? Doch wohl kaum im Namen der Verstorbenen.",
+      "en": "And where do they differ? Hardly in the name of the deceased, surely."
+     },
+     {
+      "who": "Übersetzerin",
+      "de": "Nein, Anna bleibt Anna. Aber jede Fassung folgt der Zeitrechnung der jeweils angesprochenen Gemeinschaft.",
+      "en": "No, Anna is still Anna. But each version follows the calendar of the community it addresses."
+     },
+     {
+      "who": "Lektor",
+      "de": "Auf einem einzigen Stein stehen demnach vier verschiedene Jahreszahlen, und alle stimmen?",
+      "en": "So there are four different years on a single stone, and all of them are correct?"
+     },
+     {
+      "who": "Übersetzerin",
+      "de": "Genau. Und im arabischen Text wird der Papst zum Imam von Rom.",
+      "en": "Exactly. And in the Arabic text the Pope becomes the Imam of Rome."
+     },
+     {
+      "who": "Lektor",
+      "de": "So viel Freiheit hätte ich dir gnadenlos gestrichen.",
+      "en": "I’d have struck out that much freedom without mercy."
+     },
+     {
+      "who": "Übersetzerin",
+      "de": "Zum Glück hatte Annas Sohn keinen Lektor. Nur einen Steinmetz und erstaunlich viel Taktgefühl.",
+      "en": "Luckily Anna’s son had no editor. Just a stonemason and a remarkable amount of tact."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "die Fassung",
+      "en": "version"
+     },
+     {
+      "de": "die Abweichung",
+      "en": "difference, deviation"
+     },
+     {
+      "de": "die Verstorbene",
+      "en": "the deceased (woman)"
+     },
+     {
+      "de": "die Zeitrechnung",
+      "en": "calendar, system of counting years"
+     },
+     {
+      "de": "gnadenlos",
+      "en": "merciless(ly)"
+     },
+     {
+      "de": "das Taktgefühl",
+      "en": "tact"
+     }
+    ]
+   },
+   "C2": {
+    "title": "Ein Herz für Rebellen",
+    "titleEn": "A soft spot for rebels",
+    "lines": [
+     {
+      "who": "Nichte",
+      "de": "Zum vierten Mal Orlando gegen Rinaldo, Onkel Werner? Du weißt doch, wie es ausgeht.",
+      "en": "Orlando against Rinaldo for the fourth time, Uncle Werner? You know how it ends."
+     },
+     {
+      "who": "Onkel",
+      "de": "Bei deinen Krimis weißt du auch, wer der Mörder ist, und schaust trotzdem bis nachts um drei.",
+      "en": "With your crime series you know who the murderer is too, and you still watch until three in the morning."
+     },
+     {
+      "who": "Nichte",
+      "de": "Und du hältst bestimmt zu Orlando, dem Pflichtbewussten, der dem Kaiser jeden Wunsch erfüllt.",
+      "en": "And I bet you’re for Orlando, the dutiful one, who grants the emperor’s every wish."
+     },
+     {
+      "who": "Onkel",
+      "de": "Um Himmels willen! In Palermo hält man zu Rinaldo. Der lässt sich nicht alles gefallen.",
+      "en": "Heaven forbid! In Palermo people side with Rinaldo. He doesn’t put up with everything."
+     },
+     {
+      "who": "Nichte",
+      "de": "Er hängt an einer Eisenstange, Onkel. Weniger Handlungsspielraum hat nur ein Beamter.",
+      "en": "He’s hanging from an iron rod, Uncle. Only a civil servant has less room for manoeuvre."
+     },
+     {
+      "who": "Onkel",
+      "de": "Vierzig Jahre Katasteramt, mein Kind. Meinst du, ich hätte dort die Puppen tanzen lassen?",
+      "en": "Forty years at the land registry, my dear. Do you think it was all singing and dancing there?"
+     },
+     {
+      "who": "Nichte",
+      "de": "Und deshalb brüllst du hier bei jedem Schwerthieb, dass sich die Leute umdrehen.",
+      "en": "And that’s why you roar at every stroke of the sword here, so that people turn round."
+     },
+     {
+      "who": "Onkel",
+      "de": "Rinaldo zieht einfach sein Schwert. Ich hätte dafür erst einen Antrag stellen müssen.",
+      "en": "Rinaldo simply draws his sword. I’d have had to put in a request first."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "pflichtbewusst",
+      "en": "dutiful"
+     },
+     {
+      "de": "sich nichts gefallen lassen",
+      "en": "not to put up with things"
+     },
+     {
+      "de": "der Handlungsspielraum",
+      "en": "room for manoeuvre"
+     },
+     {
+      "de": "die Puppen tanzen lassen",
+      "en": "to live it up, literally: to make the puppets dance"
+     },
+     {
+      "de": "der Schwerthieb",
+      "en": "stroke of a sword"
+     },
+     {
+      "de": "einen Antrag stellen",
+      "en": "to put in a request"
+     }
+    ]
+   }
   }
  },
  "facts": [
@@ -505,6 +2605,330 @@
    "level": "C2",
    "claim": "Cream is not used in most Italian carbonara recipes.",
    "source": "https://en.wikipedia.org/wiki/Carbonara"
+  },
+  {
+   "city": "milano",
+   "level": "A1",
+   "claim": "The Negroni Sbagliato was created at Bar Basso in Milan (1972, Mirko Stocchetto); spumante replaces the gin.",
+   "source": "https://it.wikipedia.org/wiki/Negroni_sbagliato"
+  },
+  {
+   "city": "milano",
+   "level": "A1",
+   "claim": "Bar Basso is credited with the negroni sbagliato, a “wrong” negroni with spumante instead of gin.",
+   "source": "https://www.timeout.com/milan/bars-and-pubs/bar-basso"
+  },
+  {
+   "city": "milano",
+   "level": "A1",
+   "claim": "At a traditional Milan aperitivo a few bar snacks such as crisps and olives come with the drink.",
+   "source": "https://www.walksdevour.com/blog/milan-aperitivo/"
+  },
+  {
+   "city": "milano",
+   "level": "A2",
+   "claim": "Leonardo’s Last Supper is in Milan (Santa Maria delle Grazie); visitors have to book ahead and may stay 15 minutes.",
+   "source": "https://en.wikipedia.org/wiki/The_Last_Supper_(Leonardo)"
+  },
+  {
+   "city": "milano",
+   "level": "A2",
+   "claim": "Visits last 15 minutes with a limited number of people at a time (40 in late 2026); admissions are released for several months at a time.",
+   "source": "https://cenacolovinciano.org/en/"
+  },
+  {
+   "city": "milano",
+   "level": "B1",
+   "claim": "Tradition in the Galleria: spinning round three times with a heel on the bull of the Turin coat of arms brings luck; this has worn a hole in the mosaic, restored in 2017 and again in 2026.",
+   "source": "https://en.wikipedia.org/wiki/Galleria_Vittorio_Emanuele_II"
+  },
+  {
+   "city": "milano",
+   "level": "B2",
+   "claim": "The Milan trams of type 1928 (Class 1500) were delivered in 1929–1930; about 135 are still in service, painted white and yellow; many cars were sold to San Francisco, where they run as museum cars.",
+   "source": "https://en.wikipedia.org/wiki/ATM_Class_1500"
+  },
+  {
+   "city": "milano",
+   "level": "B2",
+   "claim": "The oldest Milan trams still have little wooden seats.",
+   "source": "https://in-lombardia.it/en/visiting-lombardy/shopping-and-experiences-lombardy/trams-in-milan"
+  },
+  {
+   "city": "milano",
+   "level": "B2",
+   "claim": "Milan Peter Witt cars run on San Francisco’s F-Market line.",
+   "source": "https://nycsubway.org/wiki/Milan,_Italy_Trams"
+  },
+  {
+   "city": "milano",
+   "level": "C1",
+   "claim": "The Veneranda Fabbrica still works Candoglia marble for the cathedral; marble travelled to Milan by water free of duty, the boatmen showing A.U.F. for “ad usum fabricae”.",
+   "source": "https://it.wikipedia.org/wiki/Veneranda_Fabbrica_del_Duomo_di_Milano"
+  },
+  {
+   "city": "milano",
+   "level": "C1",
+   "claim": "Popular tradition derives the Italian expression “a ufo” (free of charge) from AUF; scholars partly dispute this.",
+   "source": "https://www.milanofree.it/tradizioni/storia/duomo-di-milano-origini-del-cantiere-1386-veneranda-fabbrica-e-marmo-di-candoglia.html"
+  },
+  {
+   "city": "milano",
+   "level": "C2",
+   "claim": "The Fuorisalone fills Milan with design events every April alongside the Salone del Mobile furniture fair.",
+   "source": "https://it.wikipedia.org/wiki/Fuorisalone"
+  },
+  {
+   "city": "firenze",
+   "level": "A1",
+   "claim": "Buontalenti is a Florentine ice-cream flavour of cream, milk, egg and sugar, named after Bernardo Buontalenti, above all an architect, who lived in Florence.",
+   "source": "https://www.lanazione.it/cultura-e-spettacoli/gelato-gusto-buontalenti-c52e6aa2"
+  },
+  {
+   "city": "firenze",
+   "level": "A2",
+   "claim": "San Lorenzo is Florence’s largest outdoor market, with leather goods as its headline category, in the streets round the Mercato Centrale.",
+   "source": "https://www.florencetourism.org/san-lorenzo-market-florence/"
+  },
+  {
+   "city": "firenze",
+   "level": "A2",
+   "claim": "Lampredotto is sold in the Mercato Centrale.",
+   "source": "https://www.italia.it/en/tuscany/florence/mercato-centrale-florence"
+  },
+  {
+   "city": "firenze",
+   "level": "A2",
+   "claim": "Lampredotto, the most common Florentine street food, is made from one of the four stomachs of cattle, cooked in broth and mostly eaten in a roll.",
+   "source": "https://it.wikipedia.org/wiki/Lampredotto"
+  },
+  {
+   "city": "firenze",
+   "level": "B1",
+   "claim": "Buchette del vino are small openings (about 30 by 15 cm) in the walls of Florentine palaces through which aristocratic families sold their own wine; some became letterboxes; during plagues they were used as a low-contagion way of selling; some are open again today.",
+   "source": "https://en.wikipedia.org/wiki/Wine_window"
+  },
+  {
+   "city": "firenze",
+   "level": "B2",
+   "claim": "The dome has 463 steps, the bell tower 414, neither has a lift; the dome needs a booked time slot.",
+   "source": "https://tickets.duomo.firenze.it/en/product/tickets/brunelleschi-pass/3006/13344"
+  },
+  {
+   "city": "firenze",
+   "level": "B2",
+   "claim": "The bell tower gives a close view of the dome.",
+   "source": "https://www.ourescapeclause.com/climbing-the-dome-vs-bell-tower-in-florence/"
+  },
+  {
+   "city": "firenze",
+   "level": "C1",
+   "claim": "Vasari: Ghiberti was given to Brunelleschi as partner at an equal salary; Brunelleschi feigned illness (colic) so that Ghiberti had to manage alone; he then became sole overseer, while Ghiberti kept his salary for three more years.",
+   "source": "https://www.webexhibits.org/arrowintheeye/brunelleschi2.html"
+  },
+  {
+   "city": "firenze",
+   "level": "C1",
+   "claim": "The dome was built without centring; Ghiberti was coadjutor with equal pay until Brunelleschi took sole charge in 1423.",
+   "source": "https://en.wikipedia.org/wiki/Florence_Cathedral"
+  },
+  {
+   "city": "firenze",
+   "level": "C1",
+   "claim": "Brunelleschi left no plans or diagrams of how the dome was built.",
+   "source": "https://en.wikipedia.org/wiki/Filippo_Brunelleschi"
+  },
+  {
+   "city": "firenze",
+   "level": "C2",
+   "claim": "The original David has been in the Galleria dell’Accademia since 1873; a replica has stood in Piazza della Signoria since 1910; a bronze cast stands at Piazzale Michelangelo; the statue was first meant for a place high on the cathedral.",
+   "source": "https://en.wikipedia.org/wiki/David_(Michelangelo)"
+  },
+  {
+   "city": "venezia",
+   "level": "A1",
+   "claim": "Many vaporetto stops are floating platforms (pontili, pontoons).",
+   "source": "https://europeforvisitors.com/venice/actv/station-types.htm"
+  },
+  {
+   "city": "venezia",
+   "level": "A1",
+   "claim": "Vaporetto line 1 runs from Piazzale Roma along the Grand Canal to the Lido.",
+   "source": "https://en.wikipedia.org/wiki/Vaporetto"
+  },
+  {
+   "city": "venezia",
+   "level": "A2",
+   "claim": "Venice has more than 400 bridges with steps, over which luggage has to be carried; there are porters for this at the station.",
+   "source": "https://europeforvisitors.com/venice/articles/porters.htm"
+  },
+  {
+   "city": "venezia",
+   "level": "B1",
+   "claim": "The MOSE barrier is raised for higher tides only; St Mark’s Square and the area by the Rialto are among the lowest points and already flood at tides well below that level; raised walkways (passerelle) are used in the city.",
+   "source": "https://www.ilpost.it/2026/02/11/mose-venezia-molto-attivo/"
+  },
+  {
+   "city": "venezia",
+   "level": "B1",
+   "claim": "The city puts up gangways on the main walking routes during floods.",
+   "source": "https://en.wikipedia.org/wiki/Acqua_alta"
+  },
+  {
+   "city": "venezia",
+   "level": "B2",
+   "claim": "Traghetti are large gondolas that ferry passengers across the Grand Canal, a ride of three or four minutes, used by Venetians in daily life.",
+   "source": "https://www.europeforvisitors.com/venice/articles/traghetto.htm"
+  },
+  {
+   "city": "venezia",
+   "level": "B2",
+   "claim": "A traghetto crossing costs a tiny fraction of a private gondola ride.",
+   "source": "https://www.euronews.com/2025/08/21/remove-stops-from-google-maps-venetians-angered-after-tourists-discover-2-gondola-ferries"
+  },
+  {
+   "city": "venezia",
+   "level": "C1",
+   "claim": "While MOSE is raised, ships on their way to Porto Marghera are held up for some hours, to the annoyance of port operators.",
+   "source": "https://www.ilpost.it/2026/02/11/mose-venezia-molto-attivo/"
+  },
+  {
+   "city": "venezia",
+   "level": "C1",
+   "claim": "Study from the University of Padua: closures reduce the sediment reaching the salt marshes; about 30 % of the 69 closures from 2020 to 2023 could have been avoided without risk to the city.",
+   "source": "https://www.unipd.it/news/una-gestione-piu-selettiva-del-mose"
+  },
+  {
+   "city": "venezia",
+   "level": "C2",
+   "claim": "In Venice “sempre dritto” (straight ahead) is often heard but should not be taken literally; some direction signs carry arrows pointing two ways, and both routes can be right.",
+   "source": "https://europeforvisitors.com/venice/articles/finding-your-way-in-venice.htm"
+  },
+  {
+   "city": "napoli",
+   "level": "A1",
+   "claim": "Pizza a portafoglio is a smaller Neapolitan street pizza folded in half and in half again; the name means “wallet pizza”.",
+   "source": "https://en.pizzadixit.com/neapolitan-pizza-a-portafoglio/"
+  },
+  {
+   "city": "napoli",
+   "level": "A2",
+   "claim": "The station at the main entrance of the excavations, Pompei Scavi–Villa dei Misteri, is on the Circumvesuviana line Naples–Sorrento.",
+   "source": "https://en.wikipedia.org/wiki/Pompei_Scavi%E2%80%93Villa_dei_Misteri_railway_station"
+  },
+  {
+   "city": "napoli",
+   "level": "A2",
+   "claim": "There is another Circumvesuviana station, Pompei Santuario, on the Poggiomarino line, five to ten minutes on foot from the amphitheatre side of the site.",
+   "source": "https://www.european-traveler.com/italy/transportation-to-the-pompeii-excavations-near-naples/"
+  },
+  {
+   "city": "napoli",
+   "level": "B1",
+   "claim": "Caffè sospeso began in the working-class cafés of Naples: someone who has had good luck pays for two coffees and drinks one; a person in need can later ask whether there is one waiting. The custom has become rarer.",
+   "source": "https://en.wikipedia.org/wiki/Caff%C3%A8_sospeso"
+  },
+  {
+   "city": "napoli",
+   "level": "B2",
+   "claim": "It is wise to follow the locals when crossing the street in Naples; drivers there are very attentive. Corso Umberto I is one of the few big multi-lane roads in the old centre.",
+   "source": "https://en.wikivoyage.org/wiki/Naples"
+  },
+  {
+   "city": "napoli",
+   "level": "C1",
+   "claim": "Buildings in Naples were built of tuff quarried underground, often directly beneath the same building; exhausted quarries were connected to the water system or used as cisterns; well workers (pozzari) used the private well shafts to get into homes.",
+   "source": "https://it.wikipedia.org/wiki/Sottosuolo_di_Napoli"
+  },
+  {
+   "city": "napoli",
+   "level": "C1",
+   "claim": "The munaciello (little monk) hides objects and leaves coins; one theory sees him as a well worker who, unpaid, climbed into houses through the wells; anyone who boasts of his gifts loses them again.",
+   "source": "https://it.wikipedia.org/wiki/Munaciello"
+  },
+  {
+   "city": "napoli",
+   "level": "C2",
+   "claim": "The red Neapolitan horn (curniciello) must be received as a gift, never bought for oneself, and should be made by hand.",
+   "source": "https://www.napolike.it/corno-napoletano-portafortuna-storia-origini"
+  },
+  {
+   "city": "napoli",
+   "level": "C2",
+   "claim": "In Italy 17 is considered an unlucky number.",
+   "source": "https://en.wikipedia.org/wiki/Heptadecaphobia"
+  },
+  {
+   "city": "palermo",
+   "level": "A1",
+   "claim": "In Palermo the fried rice ball is the feminine arancina, in Catania and Messina the masculine arancinu.",
+   "source": "https://it.wikipedia.org/wiki/Arancino"
+  },
+  {
+   "city": "palermo",
+   "level": "A2",
+   "claim": "Via Maqueda runs perfectly straight from near the central station to Piazza Verdi near the Teatro Massimo.",
+   "source": "https://en.wikipedia.org/wiki/Via_Maqueda"
+  },
+  {
+   "city": "palermo",
+   "level": "A2",
+   "claim": "Via Maqueda has been closed to traffic between the Teatro Massimo and the Quattro Canti since 2014 (daytime) and pedestrianised on to the station square since 2019.",
+   "source": "https://it.wikipedia.org/wiki/Via_Maqueda"
+  },
+  {
+   "city": "palermo",
+   "level": "A2",
+   "claim": "Via Maqueda is a long pedestrian area leading from the central station to the Teatro Massimo.",
+   "source": "https://wonderfulitaly.eu/en/magazine/art-and-culture/via-maqueda-and-quattro-canti-660"
+  },
+  {
+   "city": "palermo",
+   "level": "B1",
+   "claim": "At the Ballarò market in Palermo the stallholders’ calls and songs (abbanniata) advertise the goods, often as funny rhymes meant to make people laugh; the source describes a strawberry seller.",
+   "source": "https://italysegreta.com/palermos-ballaro-market/"
+  },
+  {
+   "city": "palermo",
+   "level": "B2",
+   "claim": "The iris, a deep-fried pastry filled with ricotta and chocolate, was made by the Palermo pastry cook Antonio Lo Verso in 1901 for Mascagni’s opera Iris and eaten there for breakfast.",
+   "source": "https://en.wikipedia.org/wiki/Iris_(pastry)"
+  },
+  {
+   "city": "palermo",
+   "level": "B2",
+   "claim": "The invention for the opera season at the Teatro Massimo in 1901 as told in Palermo.",
+   "source": "https://www.balarm.it/news/ha-il-nome-di-un-fiore-e-fritta-e-ha-120-anni-come-nacque-l-amore-tra-l-iris-e-palermo-153681"
+  },
+  {
+   "city": "palermo",
+   "level": "B2",
+   "claim": "Mascagni’s opera Iris has three acts.",
+   "source": "https://en.wikipedia.org/wiki/Iris_(opera)"
+  },
+  {
+   "city": "palermo",
+   "level": "C1",
+   "claim": "The tombstone of Anna, mother of the priest Grisandus (1149), is written in Latin, Greek, Arabic and Judaeo-Arabic; the versions are not simple translations: each counts the years in its own way, and the Arabic text calls the Pope the Imam of Rome.",
+   "source": "https://squarekufic.com/2018/03/30/the-tombstone-for-anna-the-symbol-of-a-medieval-melting-pot/"
+  },
+  {
+   "city": "palermo",
+   "level": "C1",
+   "claim": "The four-language stone is on display in the museum of Islamic art inside the Zisa palace in Palermo.",
+   "source": "https://www.balarm.it/news/e-custodita-dentro-un-castello-antichissimo-i-misteri-della-lapide-quadrilingue-di-palermo-142334"
+  },
+  {
+   "city": "palermo",
+   "level": "C2",
+   "claim": "In Palermo Orlando, who carries out the emperor’s will, is less popular than his cousin Rinaldo; the audience identifies with Rinaldo’s rebellion.",
+   "source": "https://sigecweb.beniculturali.it/sigec/item/print/ICCD16265826"
+  },
+  {
+   "city": "palermo",
+   "level": "C2",
+   "claim": "The puppets hang from a main metal rod; those of the Palermo school can draw and sheathe their swords.",
+   "source": "https://en.wikipedia.org/wiki/Opera_dei_Pupi"
   }
  ],
  "plan": [
@@ -543,6 +2967,186 @@
    "level": "C2",
    "situation": "Two long-time German residents on cream in carbonara and invented traditions",
    "skill": "irony, idioms, implied meaning"
+  },
+  {
+   "city": "milano",
+   "level": "A1",
+   "situation": "Bar at aperitivo time: a guest asks about the city’s own “wrong” drink and what comes with it",
+   "skill": "asking what something is, ordering (den nehme ich)"
+  },
+  {
+   "city": "milano",
+   "level": "A2",
+   "situation": "Father and daughter: he has not booked Leonardo’s Last Supper, she knows why that fails",
+   "skill": "Perfekt, modal verbs, einladen"
+  },
+  {
+   "city": "milano",
+   "level": "B1",
+   "situation": "Galleria Vittorio Emanuele: a grandmother insists on the lucky spin, her grandson worries about the mosaic (and her)",
+   "skill": "giving reasons with weil, deshalb, obwohl; sobald"
+  },
+  {
+   "city": "milano",
+   "level": "B2",
+   "situation": "A boss insists on the 1928-type tram, her assistant fears for the appointment",
+   "skill": "comparing with würde/wäre, als müsste, entweder … oder, passive"
+  },
+  {
+   "city": "milano",
+   "level": "C1",
+   "situation": "A stonemason at the cathedral works and her brother, who wants to get onto the roof for nothing",
+   "skill": "participles as attributes, nominal phrases, distancing (so wird es gern erzählt)"
+  },
+  {
+   "city": "milano",
+   "level": "C2",
+   "situation": "Two design people at a Fuorisalone aperitivo, judging clothes and chairs",
+   "skill": "irony, implied meaning, als + Konjunktiv II"
+  },
+  {
+   "city": "firenze",
+   "level": "A1",
+   "situation": "Ice-cream counter: an unknown flavour turns out to be a person",
+   "skill": "ordering, asking what something is, möchte"
+  },
+  {
+   "city": "firenze",
+   "level": "A2",
+   "situation": "San Lorenzo market: trying on a leather jacket next to a lampredotto stand",
+   "skill": "adjectives, dative with neben/zu/nach/von, separable verb anprobieren"
+  },
+  {
+   "city": "firenze",
+   "level": "B1",
+   "situation": "Wine window: a passer-by outside, the waitress inside, visible only as a hand",
+   "skill": "relative clauses, also with a preposition; deshalb"
+  },
+  {
+   "city": "firenze",
+   "level": "B2",
+   "situation": "A couple with one booking and one bad knee settle on climbing two different towers",
+   "skill": "Konjunktiv II present and past, making a counter-proposal"
+  },
+  {
+   "city": "firenze",
+   "level": "C1",
+   "situation": "Two construction people on a trip: an unwanted co-manager, and how Brunelleschi got rid of his",
+   "skill": "reported speech (sei gewesen, soll … haben), nominal phrases, participles"
+  },
+  {
+   "city": "firenze",
+   "level": "C2",
+   "situation": "A husband finds out that his 200 photos show the copy on Piazza della Signoria",
+   "skill": "irony, implied meaning, modal particles"
+  },
+  {
+   "city": "venezia",
+   "level": "A1",
+   "situation": "Vaporetto stop: a passenger is already standing on the “boat”, which is the floating stop",
+   "skill": "simple questions, kein, zum"
+  },
+  {
+   "city": "venezia",
+   "level": "A2",
+   "situation": "On the phone: the guest is dragging a suitcase over bridges, the receptionist is already watching from the window",
+   "skill": "Perfekt with haben and sein, imperatives, separable verbs"
+  },
+  {
+   "city": "venezia",
+   "level": "B1",
+   "situation": "A holidaymaker is disappointed that Venice is dry; her landlord explains when the square floods and when it doesn’t",
+   "skill": "weil, deshalb, obwohl, wenn; sich etwas wünschen"
+  },
+  {
+   "city": "venezia",
+   "level": "B2",
+   "situation": "Gondola or ferry gondola? He has a reason he does not want to give away",
+   "skill": "weighing up with Konjunktiv II, um … zu, reading between the lines"
+  },
+  {
+   "city": "venezia",
+   "level": "C1",
+   "situation": "Port logistics against marine biology: two critics of the MOSE barrier over dinner, kept dry by it",
+   "skill": "two-part connectors (weder … noch, je … desto), nominal phrases, participles"
+  },
+  {
+   "city": "venezia",
+   "level": "C2",
+   "situation": "A lost Tyrolean and a Venetian guide for whom “straight ahead” is an attitude",
+   "skill": "implied meaning, dry humour, idiomatic sich machen / sich ergeben"
+  },
+  {
+   "city": "napoli",
+   "level": "A1",
+   "situation": "In the street with a pizza a portafoglio: how do you eat it?",
+   "skill": "kein, imperative, wo ist …?"
+  },
+  {
+   "city": "napoli",
+   "level": "A2",
+   "situation": "Two travellers from Naples have got off in the modern town of Pompei",
+   "skill": "Perfekt with sein, separable verbs, in + accusative"
+  },
+  {
+   "city": "napoli",
+   "level": "B1",
+   "situation": "Coffee bar: a customer wants to treat a stranger and ends up being the stranger",
+   "skill": "relative clauses, indirect questions with ob"
+  },
+  {
+   "city": "napoli",
+   "level": "B2",
+   "situation": "A nervous visitor, a colleague who lives in Naples, and an old lady at the crossing",
+   "skill": "Konjunktiv II for advice and worries, an deiner Stelle"
+  },
+  {
+   "city": "napoli",
+   "level": "C1",
+   "situation": "A tenant complains about a household spirit; the landlady explains what lies under Neapolitan houses",
+   "skill": "participles, nominal style in a formal complaint, einer Theorie zufolge"
+  },
+  {
+   "city": "napoli",
+   "level": "C2",
+   "situation": "Two physicists at a conference, neither of them superstitious, of course",
+   "skill": "irony, saying the opposite, implied meaning"
+  },
+  {
+   "city": "palermo",
+   "level": "A1",
+   "situation": "Snack counter: the rice ball is feminine in Palermo, and the shop assistant insists",
+   "skill": "ordering, einen/eine, the gender of nouns"
+  },
+  {
+   "city": "palermo",
+   "level": "A2",
+   "situation": "At the central station: waiting for the bus or walking to the opera house",
+   "skill": "Perfekt, dative after mit/zu, vor + time"
+  },
+  {
+   "city": "palermo",
+   "level": "B1",
+   "situation": "Ballarò market: a holidaymaker learns to call out from a stallholder who used to work in Stuttgart",
+   "skill": "zu + infinitive, statt … zu, weil, comparative"
+  },
+  {
+   "city": "palermo",
+   "level": "B2",
+   "situation": "Bed and breakfast: a health-conscious guest, a proud host and a fried pastry named after an opera",
+   "skill": "polite disagreement, Konjunktiv II, passive, soll + Perfekt"
+  },
+  {
+   "city": "palermo",
+   "level": "C1",
+   "situation": "An editor and a translator argue about a twelfth-century text that was “translated” very freely",
+   "skill": "participial attributes, nominal phrases, precise description"
+  },
+  {
+   "city": "palermo",
+   "level": "C2",
+   "situation": "Puppet theatre: a retired civil servant and his niece on why he cheers for the rebel",
+   "skill": "idioms and wordplay (die Puppen tanzen lassen), implied meaning"
   }
  ]
 }
