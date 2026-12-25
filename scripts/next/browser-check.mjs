@@ -369,7 +369,7 @@ async function families(tab) {
       ok(`${at}: section opens with its cards and link`, city.open && (!has || city.cards > 0) && city.link && city.sw <= w, JSON.stringify(city));
       await tab.ev(click('#topic-family .family-link a'));
       await tab.arrive('index.html#topic-names');
-      const list = () => tab.ev(`(()=>{const d=document.getElementById(location.hash.slice(1));const n=d?d.querySelector('.name-ranks li'):null;const r=d&&d.getBoundingClientRect();
+      const list = () => tab.ev(`(()=>{const d=document.getElementById(location.hash.slice(1));const n=d?d.querySelector('${FAMILY[id].popular.names.length ? '.name-ranks li' : '.speak-text'}'):null;const r=d&&d.getBoundingClientRect();
         return {open:!!d&&d.open,name:!!n&&n.checkVisibility(),top:r?Math.round(r.top):null,sw:document.documentElement.scrollWidth}})()`);
       await until(async () => (await list()).open, 'the list to open', 3000).catch(() => {});
       const home = await list();
@@ -446,6 +446,7 @@ async function world(tab) {
     await tab.size(w, h, w < 600);
     await tab.go(join(dir, 'world.html'));
     await tab.ev('localStorage.clear()');
+    await tab.go(join(dir, 'world.html')); // the counts are drawn at load
     await until(() => tab.ev('!!window.GG_WORLD'), 'the World script');
     const m = await tab.ev(`(()=>{const shown=e=>e.getClientRects().length>0&&e.checkVisibility();
       const inside=(e,p)=>{const a=e.getBoundingClientRect(),b=p.getBoundingClientRect();return a.left>=b.left-1&&a.right<=b.right+1};

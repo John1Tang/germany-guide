@@ -1036,7 +1036,7 @@ function checkCredits(C, photos) {
     if (!line) { fail(mdName, `no line for ${base}`); continue; }
     const text = unescaped(line).replace(/_/g, ' ');
     for (const [what, v] of [['author', author], ['licence', licence], ['licence address', address], ['Commons page', page]]) {
-      if (v && !text.includes(unescaped(v).replace(/_/g, ' ').replace(/\|/g, ' ').trim())) fail(mdName, `line for ${base} lacks the ${what}`);
+      if (v && !text.includes(unescaped(v).replace(/_/g, ' ').replace(/\|/g, '/').replace(/\[/g, '(').replace(/\]/g, ')').trim())) fail(mdName, `line for ${base} lacks the ${what}`);
     }
   }
 }
