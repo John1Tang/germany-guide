@@ -206,6 +206,16 @@
   "file": "life",
   "path": [
    "birmingham",
+   "people",
+   "img"
+  ],
+  "old": "images/uk/people/birmingham.jpg",
+  "new": "next/photos/uk/birmingham-people.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "birmingham",
    "politics",
    "img"
   ],
@@ -241,6 +251,16 @@
   ],
   "old": "images/uk/housing/brighton.jpg",
   "new": "next/photos/uk/brighton-housing.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "brighton",
+   "people",
+   "img"
+  ],
+  "old": "images/uk/people/brighton.jpg",
+  "new": "next/photos/uk/brighton-people.jpg"
  },
  {
   "file": "life",
@@ -651,6 +671,16 @@
   ],
   "old": "images/uk/housing/manchester.jpg",
   "new": "next/photos/uk/manchester-housing.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "manchester",
+   "people",
+   "img"
+  ],
+  "old": "images/uk/people/manchester.jpg",
+  "new": "next/photos/uk/manchester-people.jpg"
  },
  {
   "file": "life",

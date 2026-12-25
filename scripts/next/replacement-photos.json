@@ -47100,6 +47100,184 @@
     "file:File:Annadale Terrace, Belfast - geograph.org.uk - 1756758.jpg"
    ],
    "deep": false
+  },
+  "uk:life/birmingham/people": {
+   "key": "uk:life/birmingham/people",
+   "cc": "uk",
+   "status": "repeated",
+   "shows": "the street photo again",
+   "sources": [
+    "file:File:04 Night view of BirminghamUK - New Street.jpg"
+   ],
+   "uses": [
+    {
+     "file": "life",
+     "path": [
+      "birmingham",
+      "people",
+      "img"
+     ],
+     "old": "images/uk/people/birmingham.jpg",
+     "role": "life",
+     "itemEn": "",
+     "sid": "",
+     "kind": "cities",
+     "place": "Birmingham",
+     "placeDe": "Birmingham",
+     "pid": "birmingham",
+     "item": "people",
+     "years": ""
+    }
+   ],
+   "candidates": [
+    {
+     "title": "File:04 Night view of BirminghamUK - New Street.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:04_Night_view_of_BirminghamUK_-_New_Street.jpg",
+     "author": "Marek Ślusarczyk ( Tupungato ) Photo gallery",
+     "licence": "CC BY 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+     "width": 1260,
+     "height": 840,
+     "bytes": 982399,
+     "mime": "image/jpeg",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/29/04_Night_view_of_BirminghamUK_-_New_Street.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "gps": null,
+     "description": "Evening view of New Street shopping area in Birmingham , UK. Pedestrianized street.",
+     "categories": [
+      "March 2010 in Birmingham",
+      "New Street, Birmingham",
+      "Night in Birmingham",
+      "Pedestrianised streets in England"
+     ],
+     "how": "picked by hand from Commons",
+     "confidence": "high",
+     "doubts": [],
+     "thumbBytes": 982399
+    }
+   ],
+   "refused": {},
+   "sources_done": [
+    "file:File:04 Night view of BirminghamUK - New Street.jpg"
+   ],
+   "deep": false
+  },
+  "uk:life/manchester/people": {
+   "key": "uk:life/manchester/people",
+   "cc": "uk",
+   "status": "repeated",
+   "shows": "the street photo again",
+   "sources": [
+    "file:File:Market Street (1).jpg"
+   ],
+   "uses": [
+    {
+     "file": "life",
+     "path": [
+      "manchester",
+      "people",
+      "img"
+     ],
+     "old": "images/uk/people/manchester.jpg",
+     "role": "life",
+     "itemEn": "",
+     "sid": "",
+     "kind": "cities",
+     "place": "Manchester",
+     "placeDe": "Manchester",
+     "pid": "manchester",
+     "item": "people",
+     "years": ""
+    }
+   ],
+   "candidates": [
+    {
+     "title": "File:Market Street (1).jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Market_Street_(1).jpg",
+     "author": "Vanbasten 23",
+     "licence": "CC BY-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "width": 4000,
+     "height": 3000,
+     "bytes": 4025302,
+     "mime": "image/jpeg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Market_Street_%281%29.jpg/1280px-Market_Street_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "gps": {
+      "lat": 53.482117,
+      "lon": -2.240044
+     },
+     "description": "Market Street",
+     "categories": [
+      "Market Street, Manchester"
+     ],
+     "how": "picked by hand from Commons",
+     "confidence": "high",
+     "doubts": [],
+     "thumbBytes": 411848
+    }
+   ],
+   "refused": {},
+   "sources_done": [
+    "file:File:Market Street (1).jpg"
+   ],
+   "deep": false
+  },
+  "uk:life/brighton/people": {
+   "key": "uk:life/brighton/people",
+   "cc": "uk",
+   "status": "repeated",
+   "shows": "the street photo again",
+   "sources": [
+    "file:File:Kensington Gardens, Brighton.jpg"
+   ],
+   "uses": [
+    {
+     "file": "life",
+     "path": [
+      "brighton",
+      "people",
+      "img"
+     ],
+     "old": "images/uk/people/brighton.jpg",
+     "role": "life",
+     "itemEn": "",
+     "sid": "",
+     "kind": "cities",
+     "place": "Brighton",
+     "placeDe": "Brighton",
+     "pid": "brighton",
+     "item": "people",
+     "years": ""
+    }
+   ],
+   "candidates": [
+    {
+     "title": "File:Kensington Gardens, Brighton.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Kensington_Gardens,_Brighton.jpg",
+     "author": "Antiquary",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+     "width": 4608,
+     "height": 3456,
+     "bytes": 4915022,
+     "mime": "image/jpeg",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Kensington_Gardens%2C_Brighton.jpg/1280px-Kensington_Gardens%2C_Brighton.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "gps": null,
+     "description": "Kensington Gardens, in the North Laine district of Brighton, East Sussex.",
+     "categories": [
+      "Kensington Gardens, Brighton",
+      "Shops in Brighton, East Sussex"
+     ],
+     "how": "picked by hand from Commons",
+     "confidence": "high",
+     "doubts": [],
+     "thumbBytes": 392410
+    }
+   ],
+   "refused": {},
+   "sources_done": [
+    "file:File:Kensington Gardens, Brighton.jpg"
+   ],
+   "deep": false
   }
  },
  "review": {
@@ -48876,9 +49054,6 @@
   "uk:life/birmingham/housing": {
    "ok": "File:Terraced housing on Coldbath Lane - geograph.org.uk - 5798357.jpg"
   },
-  "uk:life/birmingham/people": {
-   "ok": "File:04 Night view of BirminghamUK - New Street.jpg"
-  },
   "uk:life/manchester/politics": {
    "ok": "File:Manchester's epicentre - geograph.org.uk - 5363709.jpg"
   },
@@ -48890,9 +49065,6 @@
   },
   "uk:life/manchester/housing": {
    "ok": "File:Platt Lane in Rusholme.jpg"
-  },
-  "uk:life/manchester/people": {
-   "ok": "File:Market Street (1).jpg"
   },
   "uk:life/liverpool/politics": {
    "ok": "File:Liverpool Townhall (7684898060).jpg"
@@ -48978,9 +49150,6 @@
   "uk:life/brighton/housing": {
    "ok": "File:11–14 Richmond Terrace, Brighton (NHLE Code 1380823) (January 2012).jpg"
   },
-  "uk:life/brighton/people": {
-   "ok": "File:Kensington Gardens, Brighton.jpg"
-  },
   "uk:life/bristol/politics": {
    "ok": "File:Brandon, Bristol, UK - panoramio.jpg"
   },
@@ -49046,6 +49215,15 @@
   },
   "uk:life/belfast/housing": {
    "ok": "File:Annadale Terrace, Belfast - geograph.org.uk - 1756758.jpg"
+  },
+  "uk:life/manchester/people": {
+   "ok": "File:Market Street (1).jpg"
+  },
+  "uk:life/brighton/people": {
+   "ok": "File:Kensington Gardens, Brighton.jpg"
+  },
+  "uk:life/birmingham/people": {
+   "ok": "File:04 Night view of BirminghamUK - New Street.jpg"
   }
  }
 }

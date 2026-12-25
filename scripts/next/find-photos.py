@@ -417,10 +417,12 @@ life/birmingham/politics|the street photo again|Council House, Victoria Square, 
 life/birmingham/culture|the street photo again|Birmingham Hippodrome.jpg
 life/birmingham/education|the street photo again|Aston Webb buildings in snow, The University of Birmingham, Dec 2009.jpg
 life/birmingham/housing|the street photo again|Terraced housing on Coldbath Lane - geograph.org.uk - 5798357.jpg
+life/birmingham/people|the street photo again|04 Night view of BirminghamUK - New Street.jpg
 life/manchester/politics|the street photo again|Manchester's epicentre - geograph.org.uk - 5363709.jpg
 life/manchester/culture|the street photo again|Palace Theatre, Manchester, September 2017.jpg
 life/manchester/education|the street photo again|Old Quadrangle, Manchester 1.jpg
 life/manchester/housing|the street photo again|Platt Lane in Rusholme.jpg
+life/manchester/people|the street photo again|Market Street (1).jpg
 life/liverpool/politics|the street photo again|Liverpool Townhall (7684898060).jpg
 life/liverpool/culture|the street photo again|Empire Theatre, Liverpool 2018.jpg
 life/liverpool/education|the street photo again|Victoria Gallery and Museum University of Liverpool.jpg
@@ -449,6 +451,7 @@ life/brighton/politics|the street photo again|Hove Town Hall, Norton Road-Tisbur
 life/brighton/culture|the street photo again|Theatre Royal, New Road, Brighton (NHLE Code 1380103) (May 2020) (3).JPG
 life/brighton/education|the street photo again|Falmer House, University of Sussex, Falmer (NHLE Code 1381044) (April 2013) (1).JPG
 life/brighton/housing|the street photo again|11–14 Richmond Terrace, Brighton (NHLE Code 1380823) (January 2012).jpg
+life/brighton/people|the street photo again|Kensington Gardens, Brighton.jpg
 life/bristol/politics|the street photo again|Brandon, Bristol, UK - panoramio.jpg
 life/bristol/culture|the street photo again|Bristol Old Vic old and new exterior.jpg
 life/bristol/education|the street photo again|University of bristol tower after cleaning arp.jpg
@@ -1108,6 +1111,7 @@ def atomic_json(path, data):
 
 # Commons "author" fields that are a sentence, a link or a mail note: the name to print instead
 AUTHORS = {
+    "File:04 Night view of BirminghamUK - New Street.jpg": "Marek Ślusarczyk (Tupungato)",
     "File:-2021-11-25 A dish of Pan haggerty, Trimingham, Norfolk (2).JPG": "Kolforn",
     "File:Cambridge Arts Theatre, St Edward's Passage 2.JPG": "SlimVirgin (uploader)",
     "File:StormontGeneral.jpg": "robertpaulyoung (Flickr)",

@@ -314,8 +314,9 @@ def attribution_rows():
 
 def table_row(path, title, page, licence, url, author, changes="none"):
     cell = lambda text: str(text).replace("|", "/").replace("[", "(").replace("]", ")")
+    link = lambda address: address.replace("(", "%28").replace(")", "%29")
     return "| `{}` | [{}]({}) | [{}]({}){} | {} |".format(
-        path, cell(title), page.replace("(", "%28").replace(")", "%29"), cell(licence), url or page,
+        path, cell(title), link(page), cell(licence), link(url or page),
         "" if changes == "none" else "; " + changes, cell(author))
 
 
