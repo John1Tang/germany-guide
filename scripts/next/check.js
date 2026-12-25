@@ -11,6 +11,7 @@ const crypto = require('crypto');
 const zlib = require('zlib');
 const { spawnSync } = require('child_process');
 const { majorRank } = require('./lib/labels');
+const families = require('./lib/check-families');
 
 const REPO = path.resolve(__dirname, '..', '..');
 const HOME = path.join(REPO, 'next'); // where the pages live for resolving ../ links
@@ -629,10 +630,12 @@ function checkGraticule(C, n, doc, svg) {
 /* ---------- corrections: proven again from the raw data ---------- */
 function rawPack(config) {
   const out = {};
-  for (const k of ['data', 'life', 'famous']) {
+  const family = families.familyFile(config.cc);
+  for (const k of ['data', 'life', 'famous', 'family']) {
+    const file = config.files[k] || family[0];
     const window = {};
-    vm.runInNewContext(fs.readFileSync(path.join(REPO, config.files[k]), 'utf8'), { window });
-    out[k] = JSON.parse(JSON.stringify(window[config.globals[k]]));
+    vm.runInNewContext(fs.readFileSync(path.join(REPO, file), 'utf8'), { window });
+    out[k] = JSON.parse(JSON.stringify(window[config.globals[k] || family[1]]));
   }
   return out;
 }
@@ -685,7 +688,7 @@ function checkDialogueFile(cc, speakerEn) {
   const cities = object(json.cities);
   if (!Object.keys(cities).length) return fail(name, 'not valid JSON with "cities"');
   let known = {};
-  try { known = rawPack(require(path.join(CONFIGS, `${cc}.js`))).data.cities; } catch (e) { fail(name, `city list not readable: ${e.message}`); }
+  try { known = rawPack({ ...require(path.join(CONFIGS, `${cc}.js`)), cc }).data.cities; } catch (e) { fail(name, `city list not readable: ${e.message}`); }
   const text = (where, o, key) => { if (typeof o[key] !== 'string' || !o[key].trim()) fail(where, `"${key}" is missing`); };
   const straight = (where, o, keys) => { for (const key of keys) if (/["']/.test(o[key] || '')) fail(where, `straight quote in "${key}"`); };
   // the loader's roles: js/app.js SPEAKER_EN plus lib/speakers.js, so MORE_SPEAKERS above cannot drift from it
@@ -821,7 +824,7 @@ function checkCorrections(C, loaded) {
   const fixes = readList(`${C.cc}-corrections.json`).map((c, i) => ({ ...c, w: `${C.cc}-corrections.json [${i}] ${c.path.join('.')}` }));
   const photos = readList(`${C.cc}-photos.json`).map((c, i) => ({ ...c, photo: true, w: `${C.cc}-photos.json [${i}] ${c.path.join('.')}` }));
   const list = fixes.concat(photos);
-  const pack = { data: loaded.DATA, life: loaded.LIFE, famous: loaded.FAMOUS };
+  const pack = { data: loaded.DATA, life: loaded.LIFE, famous: loaded.FAMOUS, family: loaded.FAMILY };
   const current = JSON.stringify(pack);
   const own = ownDialogues(C.cc);
   const replaced = []; // long lines of the dialogues the own ones replace
@@ -1497,6 +1500,9 @@ function checkFamous(C, n, t, F, strs, speak, tvocab) {
   flush();
 }
 
+// the page helpers lib/check-families.js works with
+const FAMILY_HELPERS = { fail, all, one, visible, norm, speakIn, german };
+
 /* ---------- place pages ---------- */
 const stateKey = (C, id) => (C.cc === 'de' ? '' : `${C.cc}/`) + `state-${id}`;
 const cityKey = (C, slug) => (C.cc === 'de' ? '' : `${C.cc}/`) + slug;
@@ -1567,10 +1573,12 @@ function checkCity(C, page, slug) {
   const life = C.LIFE[slug], famous = C.FAMOUS[slug];
   checkOwnPhotos(C, page, [city, life, famous]);
   checkRepeats(C, page, one(doc, 'details#topic-street'));
-  const want = ['sights', 'food', 'street'].concat(life ? ['culture', 'politics', 'people', 'housing', 'education'] : [], famous ? ['famous'] : []);
+  const want = ['sights', 'food', 'street'].concat(life ? ['culture', 'politics', 'people', 'housing', 'education'] : [], ['family'], famous ? ['famous'] : []);
   checkDetails(n, doc, want);
   checkItems(C, n, doc, city);
   checkCityTopics(C, n, doc, city, life || {}, famous);
+  families.checkCityFamilies(FAMILY_HELPERS, C, n, doc, slug, (t, vocab) => vocabList(`${n} #topic-${t}`,
+    all(one(doc, `details#topic-${t}`), 'ul.topic-vocab').flatMap((u) => children(u, 'li.vocab-item')), vocab || []));
   // whole-page safety net: each string appears at least as often as the data holds it
   const need = new Map();
   const add = (s) => { s = norm(s); if (s) need.set(s, (need.get(s) || 0) + 1); };
@@ -1623,7 +1631,8 @@ function checkHome(C, page) {
   const { doc, name: n } = page;
   const { DATA, route } = C;
   if (attr(one(doc, 'body'), 'data-page') !== 'home') fail(n, 'body needs data-page="home"');
-  inOrder(n, doc, ['header.site-header', 'nav.breadcrumb', 'section#start-card', 'section.map-section', 'section.cities', 'nav.countries']);
+  inOrder(n, doc, ['header.site-header', 'nav.breadcrumb', 'section#start-card', 'section.map-section', 'section.cities', 'section.family-names', 'nav.countries']);
+  families.checkHomeFamilies(FAMILY_HELPERS, C, n, doc);
   const crumbs = children(one(one(doc, 'nav.breadcrumb[aria-label]'), 'ol'), 'li');
   if (crumbs.length !== 2 || attr(one(crumbs[0], 'a'), 'href') !== `${C.up}world.html` || attr(crumbs[1], 'aria-current') !== 'page') fail(n, `breadcrumb needs a link to ${C.up}world.html, then this country`);
   else {
@@ -1736,14 +1745,14 @@ function checkCountry(cc, shared, speakerEn) {
     if (!fs.existsSync(configFile)) return fail(cc, `missing config ${configFile}`);
     loaded = require('./lib/data.js').loadCountry(cc, { countriesDir: CONFIGS });
   } catch (e) { return fail(cc, `cannot load data: ${e.message}`); }
-  const { config, DATA, LIFE, FAMOUS } = loaded;
+  const { config, DATA, LIFE, FAMOUS, FAMILY } = loaded;
   const up = cc === 'de' ? '' : '../';
   const C = {
-    cc, config, DATA, LIFE, FAMOUS, up, speakerEn,
+    cc, config, DATA, LIFE, FAMOUS, FAMILY, up, speakerEn,
     dir: cc === 'de' ? '' : cc,
     homeOf: (id) => up + (id === 'de' ? 'index.html' : `${id}/index.html`),
     disputed: new Set(Object.keys(DATA.states).filter((id) => /umstritten/i.test(DATA.states[id].name))),
-    dataText: JSON.stringify([DATA, LIFE, FAMOUS]),
+    dataText: JSON.stringify([DATA, LIFE, FAMOUS, FAMILY]),
     manifest: {},
   };
   C.foreign = new Set(COUNTRIES.filter((id) => id !== cc).map(C.homeOf).concat(`${up}world.html`));

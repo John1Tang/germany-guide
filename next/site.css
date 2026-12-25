@@ -399,3 +399,16 @@ html:not(.js) :is(button[data-action], .level-picker, .conv-tools, .field-filter
   .bar, .bar > span, .edu-path > li::before { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   .topic > summary::after { content: none; }
 }
+
+/* ---------- family names ---------- */
+.family { padding-block: 1rem; border-top: 1px solid var(--line); }
+.topic .family h3 { margin-top: 0; }
+.family-source, .chart-unit { font-size: .85rem; color: var(--soft); }
+.family-source a { overflow-wrap: anywhere; }
+.family-link a, .family-places a { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 0 .3rem; min-height: 44px; }
+.family-places a { margin-right: .75rem; }
+.family-names { margin-top: 3rem; }
+.family-names > * { max-width: 45rem; margin-inline: auto; }
+.name-ranks { margin: 1rem 0; padding: 0; list-style: none; }
+.name-ranks > li { padding-block: .75rem; border-top: 1px solid var(--line); }
+.topic .name-ranks h3 { margin-top: 0; }

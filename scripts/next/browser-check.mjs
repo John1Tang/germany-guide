@@ -337,6 +337,41 @@ async function flow(tab, cityFile, stateFile) {
   await tab.cdp('Page.removeScriptToEvaluateOnNewDocument', { identifier: block.identifier });
 }
 
+// Family names: open the city's section, follow its link, land on the opened list of common names.
+// One city per list the country has, preferably one that shows family cards.
+async function families(tab) {
+  const { DATA, FAMILY } = require('./lib/data.js').loadCountry(cc);
+  const lists = new Map();
+  for (const id of Object.keys(DATA.cities).filter((c) => FAMILY[c])) {
+    const key = JSON.stringify(FAMILY[id].popular);
+    const has = FAMILY[id].powerful.some((p) => p.source);
+    if (!lists.has(key) || (has && !lists.get(key).has)) lists.set(key, { id, has });
+  }
+  if (!lists.size) return;
+  tab.errors.length = 0;
+  for (const [w, h] of [[1024, 768], [375, 812]]) {
+    await tab.size(w, h, w < 600);
+    for (const { id, has } of lists.values()) {
+      const file = join(SITE, sub, id + '.html');
+      if (!existsSync(file)) continue;
+      const at = `family ${id} ${w}px`;
+      await tab.go(file);
+      await tab.ev(click('#topic-family > summary'));
+      const city = await tab.ev(`(()=>{const t=document.querySelector('#topic-family');const a=t.querySelector('.family-link a');
+        return {open:t.open,cards:[...t.querySelectorAll('article.family')].filter(e=>e.checkVisibility()).length,link:!!a&&a.checkVisibility()&&a.offsetHeight>=44,sw:document.documentElement.scrollWidth}})()`);
+      ok(`${at}: section opens with its cards and link`, city.open && (!has || city.cards > 0) && city.link && city.sw <= w, JSON.stringify(city));
+      await tab.ev(click('#topic-family .family-link a'));
+      await tab.arrive('index.html#topic-names');
+      const list = () => tab.ev(`(()=>{const d=document.getElementById(location.hash.slice(1));const n=d?d.querySelector('.name-ranks li'):null;const r=d&&d.getBoundingClientRect();
+        return {open:!!d&&d.open,name:!!n&&n.checkVisibility(),top:r?Math.round(r.top):null,sw:document.documentElement.scrollWidth}})()`);
+      await until(async () => (await list()).open, 'the list to open', 3000).catch(() => {});
+      const home = await list();
+      ok(`${at}: the link lands on the opened list`, home.open && home.name && home.top !== null && home.top < h && home.sw <= w, JSON.stringify(home));
+    }
+  }
+  ok('family: no page errors', tab.errors.length === 0, tab.errors.slice(0, 2).join(' | '));
+}
+
 // The tap and hide modes, which the user's englishSupport() may or may not use yet: forced in a temp copy.
 async function modes(tab, cityFile) {
   const src = readFileSync(join(NEXT, 'site.js'), 'utf8');
@@ -488,7 +523,7 @@ try {
     const stateFile = todo.find((p) => p.startsWith('state-'));
     const tab = tabs[0] || await newTab();
     if (cityFile && existsSync(join(NEXT, sub, 'index.html'))) {
-      for (const [name, run] of [['flow', () => flow(tab, cityFile, stateFile)], ['modes', () => modes(tab, cityFile)]]) {
+      for (const [name, run] of [['flow', () => flow(tab, cityFile, stateFile)], ['modes', () => modes(tab, cityFile)], ['family', () => families(tab)]]) {
         try { await run(); } catch (e) { ok(`${name}: test completed`, false, e.message); }
       }
     } else console.log('flow and mode tests skipped: they need index.html and one city page');

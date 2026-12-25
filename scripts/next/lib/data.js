@@ -2,7 +2,7 @@
 // Shared loader: build.js and check.js both read a country's data through loadCountry(),
 // so the corrections in countries/<cc>-corrections.json apply to both.
 //
-//   loadCountry(cc, opts?) -> { config, DATA, LIFE, FAMOUS }   fresh copies on every call
+//   loadCountry(cc, opts?) -> { config, DATA, LIFE, FAMOUS, FAMILY }   fresh copies on every call
 // countries/<cc>-photos.json (replacement photos) is applied after the corrections.
 // countries/<cc>-dialogues.json (a city's own dialogues) comes last and replaces DATA.cities[id].conversations[level].
 //
@@ -15,6 +15,7 @@ const fs = require('fs');
 const path = require('path');
 const vm = require('vm');
 const SPEAKERS = require('./speakers');
+const { familySource } = require('./families');
 
 const ROOT = path.resolve(__dirname, '..', '..', '..');
 const ORDER = ['de', 'cn', 'us', 'es', 'it', 'ru'];
@@ -69,7 +70,7 @@ function applyCorrections(pack, list, label) {
   list.forEach((entry, i) => {
     const at = label + ' [' + i + ']' + (entry && Array.isArray(entry.path) ? ' ' + entry.path.join('.') : '');
     const fail = why => { throw new Error(at + ': ' + why); };
-    if (!entry || !has(pack, entry.file)) fail('"file" must be data, life or famous');
+    if (!entry || !has(pack, entry.file)) fail('"file" must be data, life, famous or family');
     if (!Array.isArray(entry.path) || !entry.path.length) fail('"path" must be a non-empty list');
     if (!has(entry, 'old') || !has(entry, 'new')) fail('"old" and "new" are required (old: null if missing)');
     if (!entry.reason) fail('"reason" is required');
@@ -110,7 +111,7 @@ function applyPhotos(pack, list, label, cc, root) {
   list.forEach((entry, i) => {
     const at = label + ' [' + i + ']' + (entry && Array.isArray(entry.path) ? ' ' + entry.path.join('.') : '');
     const fail = why => { throw new Error(at + ': ' + why); };
-    if (!entry || !has(pack, entry.file)) fail('"file" must be data, life or famous');
+    if (!entry || !has(pack, entry.file)) fail('"file" must be data, life, famous or family');
     if (!Array.isArray(entry.path) || !entry.path.length) fail('"path" must be a non-empty list');
     if (!has(entry, 'old') || (entry.old !== null && typeof entry.old !== 'string')) fail('"old" must be a path or null');
     const name = typeof entry.new === 'string' && entry.new.startsWith(prefix) ? entry.new.slice(prefix.length) : '';
@@ -183,7 +184,8 @@ function loadCountry(cc, opts) {
   const pack = {
     data: loadGlobal(config.files.data, config.globals.data),
     life: loadGlobal(config.files.life, config.globals.life),
-    famous: loadGlobal(config.files.famous, config.globals.famous)
+    famous: loadGlobal(config.files.famous, config.globals.famous),
+    family: loadGlobal(...familySource(cc, config))
   };
   const fixes = path.join(countriesDir(opts), cc + '-corrections.json');
   if (fs.existsSync(fixes)) {
@@ -193,7 +195,7 @@ function loadCountry(cc, opts) {
   if (fs.existsSync(photos)) applyPhotos(pack, readJson(photos), cc + '-photos.json', cc, ROOT);
   const dialogues = path.join(countriesDir(opts), cc + '-dialogues.json');
   if (fs.existsSync(dialogues)) applyDialogues(pack.data, readJson(dialogues), cc + '-dialogues.json');
-  return { config, DATA: pack.data, LIFE: pack.life, FAMOUS: pack.famous };
+  return { config, DATA: pack.data, LIFE: pack.life, FAMOUS: pack.famous, FAMILY: pack.family };
 }
 
 module.exports = { loadCountry, listCountries, applyCorrections, applyPhotos, speakerTable, ROOT };

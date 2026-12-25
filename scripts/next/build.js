@@ -15,6 +15,7 @@ const { writeOut, plan, majorRank, addNeighbours, insetFrames } = require('./lib
 const { neighbours } = require('./lib/neighbors');
 const { colourRegions } = require('./lib/colors');
 const S = require('./lib/sections');
+const F = require('./lib/families');
 
 const read = f => fs.readFileSync(path.join(ROOT, f), 'utf8').replace(/\r\n/g, '\n');
 const NEXT = path.join(ROOT, 'next');
@@ -41,7 +42,7 @@ function contentId(file) {
 
 /* ---------- one country's context ---------- */
 function context(cc, opts) {
-  const { config, DATA, LIFE, FAMOUS } = loadCountry(cc, opts);
+  const { config, DATA, LIFE, FAMOUS, FAMILY } = loadCountry(cc, opts);
   const out = opts.out;
   const pageDir = path.join(out, dir(cc));
   const rel = target => path.relative(pageDir, target).split(path.sep).join('/') || '.';
@@ -80,7 +81,7 @@ function context(cc, opts) {
 
   const speakerEn = speakerTable();
   return {
-    cc, config, DATA, LIFE, FAMOUS, out, pageDir, rel, img, newPage, missing, speakerEn,
+    cc, config, DATA, LIFE, FAMOUS, FAMILY, out, pageDir, rel, img, newPage, missing, speakerEn,
     siteName: config.siteName || config.nameEn + ' Guide',
     key: id => cc === 'de' ? id : cc + '/' + id,
     stateKey: id => (cc === 'de' ? '' : cc + '/') + 'state-' + id
@@ -318,6 +319,7 @@ function homePage(ctx, map, order) {
     '<details class="state-list"><summary>' + bi(Object.keys(DATA.states).length + ' ' + (config.regions || config.region).de, (config.regions || config.region).en) + '</summary><ul>' + stateLinks + '</ul></details>' +
     legend(ctx) + '</section>\n' +
     '<section class="cities" aria-labelledby="cities-h"><h2 id="cities-h">' + bi(cityCount + ' Städte', cityCount + ' cities') + '</h2>\n<ul class="city-grid">\n' + cards + '\n</ul></section>\n' +
+    F.commonSection(ctx.FAMILY, order, DATA.cities) +
     '<nav class="countries" aria-labelledby="countries-h"><h2 id="countries-h">' + bi('Länder', 'Countries') + '</h2><ul>' + countries + '</ul></nav>\n' +
     '</main>\n' + footer(ctx);
   return page(ctx, ctx.siteName + ' – Deutsch lernen durch Orte',
@@ -349,7 +351,7 @@ function regionLabel(ctx, state) {
   return state.adminLabelDe && state.adminLabelEn ? [state.adminLabelDe, state.adminLabelEn] : [ctx.config.region.de, ctx.config.region.en];
 }
 
-function cityPage(ctx, id, next) {
+function cityPage(ctx, id, next, lists) {
   const { DATA, LIFE, FAMOUS, img, cc } = ctx;
   const c = DATA.cities[id];
   const sv = c.streetView;
@@ -374,6 +376,9 @@ function cityPage(ctx, id, next) {
       topic('housing', 'Wohnen: Miete & Kauf', 'Housing', S.housing(life.housing || {}, img, cc === 'de')),
       topic('education', 'Bildung: Kita bis Hochschule', 'Education', S.education(life.education || {}, img)));
   }
+  const list = lists.find(l => l.cities.includes(id));
+  topics.push(topic('family', 'Bekannte Familien', 'Notable families', F.cityTopic(ctx.FAMILY[id],
+    list && { href: 'index.html#' + list.anchor, de: 'Häufige Familiennamen: ' + ctx.config.nameDe, en: 'Common family names: ' + ctx.config.nameEn })));
   if (FAMOUS[id]) topics.push(topic('famous', 'Berühmte Menschen', 'Famous people', S.famous(FAMOUS[id], img)));
 
   const body = header(ctx) + '\n<main>\n' +
@@ -425,13 +430,16 @@ function buildCountry(cc, opts) {
   const map = mapSvg(ctx);
   const order = route(map.cities, ctx.config.startCity);
   const files = { 'index.html': homePage(ctx, map, order) };
-  order.forEach((id, i) => { files[id + '.html'] = cityPage(ctx, id, order[i + 1]); });
+  const lists = F.nameLists(ctx.FAMILY, order);
+  order.forEach((id, i) => { files[id + '.html'] = cityPage(ctx, id, order[i + 1], lists); });
   for (const id of Object.keys(ctx.DATA.states)) files[stateFile(id)] = statePage(ctx, id, order);
 
   fs.mkdirSync(ctx.pageDir, { recursive: true });
   for (const [name, html] of Object.entries(files)) fs.writeFileSync(path.join(ctx.pageDir, name), html);
   console.log(cc + ': ' + Object.keys(files).length + ' pages in ' + ctx.pageDir +
     (ctx.missing.size ? '; missing images: ' + [...ctx.missing].join(', ') : ''));
+  const hidden = F.hiddenCount(ctx.FAMILY);
+  if (hidden) console.log(cc + ': ' + hidden + ' notable families without a source are not shown');
 }
 
 function main(argv) {

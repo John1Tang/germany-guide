@@ -261,4 +261,4 @@ function famous(f, img) {
     '<div class="field-filter" role="group" aria-label="Gebiet filtern · Filter by field">' + filter + '</div>\n' + sections;
 }
 
-module.exports = { LEVELS, conversation, item, culture, politics, people, housing, education, famous };
+module.exports = { LEVELS, chart, source, topicVocab, conversation, item, culture, politics, people, housing, education, famous };
