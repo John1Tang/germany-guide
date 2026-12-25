@@ -1,0 +1,370 @@
+[
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "maykop",
+   "food",
+   1,
+   "img"
+  ],
+  "old": "images/ru/food/khinkal.jpg",
+  "new": "next/photos/ru/adygeischer-kaese.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "RU-AD",
+   "food",
+   1,
+   "img"
+  ],
+  "old": "images/ru/food/khinkal.jpg",
+  "new": "next/photos/ru/adygeischer-kaese.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "cherkessk",
+   "food",
+   1,
+   "img"
+  ],
+  "old": "images/ru/food/khinkal.jpg",
+  "new": "next/photos/ru/chytschiny.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "nalchik",
+   "food",
+   1,
+   "img"
+  ],
+  "old": "images/ru/food/khinkal.jpg",
+  "new": "next/photos/ru/chytschiny.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "RU-KC",
+   "food",
+   1,
+   "img"
+  ],
+  "old": "images/ru/food/khinkal.jpg",
+  "new": "next/photos/ru/chytschiny.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "RU-KB",
+   "food",
+   1,
+   "img"
+  ],
+  "old": "images/ru/food/khinkal.jpg",
+  "new": "next/photos/ru/chytschiny.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "makhachkala",
+   "food",
+   2,
+   "img"
+  ],
+  "old": "images/ru/food/mountain-cheeses.jpg",
+  "new": "next/photos/ru/dagestanische-teigtaschen.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "RU-DA",
+   "food",
+   2,
+   "img"
+  ],
+  "old": "images/ru/food/mountain-cheeses.jpg",
+  "new": "next/photos/ru/dagestanische-teigtaschen.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "petrozavodsk",
+   "food",
+   1,
+   "img"
+  ],
+  "old": "images/ru/food/reindeer-meat.jpg",
+  "new": "next/photos/ru/karelische-piroggen.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "RU-KR",
+   "food",
+   1,
+   "img"
+  ],
+  "old": "images/ru/food/reindeer-meat.jpg",
+  "new": "next/photos/ru/karelische-piroggen.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "kaliningrad",
+   "food",
+   2,
+   "img"
+  ],
+  "old": "images/ru/food/amber-coast-honey-sweets.jpg",
+  "new": "next/photos/ru/koenigsberger-marzipan.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "RU-KGD",
+   "food",
+   2,
+   "img"
+  ],
+  "old": "images/ru/food/amber-coast-honey-sweets.jpg",
+  "new": "next/photos/ru/koenigsberger-marzipan.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "vladikavkaz",
+   "food",
+   1,
+   "img"
+  ],
+  "old": "images/ru/food/khinkal.jpg",
+  "new": "next/photos/ru/ossetische-piroggen.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "RU-SE",
+   "food",
+   1,
+   "img"
+  ],
+  "old": "images/ru/food/khinkal.jpg",
+  "new": "next/photos/ru/ossetische-piroggen.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "yekaterinburg",
+   "food",
+   2,
+   "img"
+  ],
+  "old": "images/ru/food/medovik.jpg",
+  "new": "next/photos/ru/medovik.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "RU-SVE",
+   "food",
+   2,
+   "img"
+  ],
+  "old": "images/ru/food/medovik.jpg",
+  "new": "next/photos/ru/medovik.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "maykop",
+   "culture",
+   "img"
+  ],
+  "old": "images/ru/culture/maykop.jpg",
+  "new": "next/photos/ru/maykop-culture.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "ryazan",
+   "culture",
+   "img"
+  ],
+  "old": "images/ru/culture/ryazan.jpg",
+  "new": "next/photos/ru/ryazan-culture.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "smolensk",
+   "culture",
+   "img"
+  ],
+  "old": "images/ru/culture/smolensk.jpg",
+  "new": "next/photos/ru/smolensk-culture.jpg"
+ },
+ {
+  "file": "famous",
+  "path": [
+   "samara",
+   "spans",
+   3,
+   "people",
+   0,
+   "img"
+  ],
+  "old": null,
+  "new": "next/photos/ru/portrait-alexei-tolstoi.jpg"
+ },
+ {
+  "file": "famous",
+  "path": [
+   "syktyvkar",
+   "spans",
+   4,
+   "people",
+   0,
+   "img"
+  ],
+  "old": null,
+  "new": "next/photos/ru/portrait-iwan-kuratow.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "tver",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/ru/sights/tver-2-resurrection-cathedral-city-churches-tver.jpg",
+  "new": "next/photos/ru/auferstehungskathedrale-ru-tve.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "RU-TVE",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/ru/sights/tver-2-resurrection-cathedral-city-churches-tver.jpg",
+  "new": "next/photos/ru/auferstehungskathedrale-ru-tve.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "oryol",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/ru/sights/oryol-2-oryol-churches.jpg",
+  "new": "next/photos/ru/epiphaniaskathedrale-ru-orl.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "RU-ORL",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/ru/sights/oryol-2-oryol-churches.jpg",
+  "new": "next/photos/ru/epiphaniaskathedrale-ru-orl.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "voronezh",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/ru/sights/voronezh-2-central-parks-voronezh.jpg",
+  "new": "next/photos/ru/park-orljonok-ru-vor.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "RU-VOR",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/ru/sights/voronezh-2-central-parks-voronezh.jpg",
+  "new": "next/photos/ru/park-orljonok-ru-vor.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "krasnogorsk",
+   "sights",
+   0,
+   "img"
+  ],
+  "old": "images/ru/sights/krasnogorsk-0-krasnogorsk-crocus-government-area.jpg",
+  "new": "next/photos/ru/regierungsgebaeude-der-oblast-moskau-ru-mow.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "RU-MOW",
+   "sights",
+   0,
+   "img"
+  ],
+  "old": "images/ru/sights/krasnogorsk-0-krasnogorsk-crocus-government-area.jpg",
+  "new": "next/photos/ru/regierungsgebaeude-der-oblast-moskau-ru-mow.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "ivanovo",
+   "sights",
+   1,
+   "img"
+  ],
+  "old": "images/ru/sights/ivanovo-1-ivanovo-constructivist-buildings.jpg",
+  "new": "next/photos/ru/schiffshaus-ru-iva.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "RU-IVA",
+   "sights",
+   1,
+   "img"
+  ],
+  "old": "images/ru/sights/ivanovo-1-ivanovo-constructivist-buildings.jpg",
+  "new": "next/photos/ru/schiffshaus-ru-iva.jpg"
+ }
+]

@@ -1,0 +1,548 @@
+{
+ "cities": {
+  "roma": {
+   "A1": {
+    "title": "Ein Espresso, bitte",
+    "titleEn": "An espresso, please",
+    "lines": [
+     {
+      "who": "Gast",
+      "de": "Guten Tag! Einen Espresso, bitte.",
+      "en": "Hello! An espresso, please."
+     },
+     {
+      "who": "Kellner",
+      "de": "Gern. An der Bar oder am Tisch?",
+      "en": "Sure. At the bar or at a table?"
+     },
+     {
+      "who": "Gast",
+      "de": "Am Tisch, bitte. Was kostet er dort?",
+      "en": "At a table, please. How much is it there?"
+     },
+     {
+      "who": "Kellner",
+      "de": "Am Tisch kostet er oft mehr.",
+      "en": "At a table it often costs more."
+     },
+     {
+      "who": "Gast",
+      "de": "Oh. Dann stehe ich gern!",
+      "en": "Oh. Then I’m happy to stand!"
+     },
+     {
+      "who": "Kellner",
+      "de": "Sehr gut. Hier ist Ihr Espresso.",
+      "en": "Very good. Here is your espresso."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "der Espresso",
+      "en": "espresso"
+     },
+     {
+      "de": "die Bar",
+      "en": "bar, counter"
+     },
+     {
+      "de": "der Tisch",
+      "en": "table"
+     },
+     {
+      "de": "kosten",
+      "en": "to cost"
+     },
+     {
+      "de": "mehr",
+      "en": "more"
+     },
+     {
+      "de": "stehen",
+      "en": "to stand"
+     }
+    ]
+   },
+   "A2": {
+    "title": "Mit der Metro zum Vatikan",
+    "titleEn": "To the Vatican by metro",
+    "lines": [
+     {
+      "who": "Gast",
+      "de": "Entschuldigen Sie, wie komme ich zum Vatikan?",
+      "en": "Excuse me, how do I get to the Vatican?"
+     },
+     {
+      "who": "Mitarbeiterin",
+      "de": "Fahren Sie mit der Metro, zuerst Linie B.",
+      "en": "Take the metro, line B first."
+     },
+     {
+      "who": "Gast",
+      "de": "Und wo muss ich dann umsteigen?",
+      "en": "And where do I have to change then?"
+     },
+     {
+      "who": "Mitarbeiterin",
+      "de": "In Termini. Dort nehmen Sie die A Richtung Battistini.",
+      "en": "At Termini. There you take the A towards Battistini."
+     },
+     {
+      "who": "Gast",
+      "de": "Gut. Und wo steige ich aus?",
+      "en": "Good. And where do I get off?"
+     },
+     {
+      "who": "Mitarbeiterin",
+      "de": "In Ottaviano. Fahrkarten bekommen Sie am Automaten.",
+      "en": "At Ottaviano. You can get tickets from the machine."
+     },
+     {
+      "who": "Gast",
+      "de": "Prima. Umsteigen, aussteigen, ankommen – das schaffe ich!",
+      "en": "Great. Change, get off, arrive – I can manage that!"
+     }
+    ],
+    "vocab": [
+     {
+      "de": "die Metro",
+      "en": "metro, underground"
+     },
+     {
+      "de": "umsteigen",
+      "en": "to change trains"
+     },
+     {
+      "de": "die Richtung",
+      "en": "direction"
+     },
+     {
+      "de": "aussteigen",
+      "en": "to get off"
+     },
+     {
+      "de": "der Automat",
+      "en": "vending machine"
+     },
+     {
+      "de": "ankommen",
+      "en": "to arrive"
+     }
+    ]
+   },
+   "B1": {
+    "title": "Noch eine Flasche",
+    "titleEn": "Yet another bottle",
+    "lines": [
+     {
+      "who": "Reisender",
+      "de": "Ich kaufe mir schnell noch eine Flasche Wasser.",
+      "en": "I am just going to buy another bottle of water."
+     },
+     {
+      "who": "Reisende",
+      "de": "Schon wieder? Du hast heute schon drei gekauft.",
+      "en": "Again? You have already bought three today."
+     },
+     {
+      "who": "Reisender",
+      "de": "Weil es so heiß ist. Ich will nicht umkippen.",
+      "en": "Because it is so hot. I don’t want to keel over."
+     },
+     {
+      "who": "Reisende",
+      "de": "Trink doch am Nasone, dem Brunnen da vorn. Der ist gratis.",
+      "en": "Drink at the nasone, the fountain up ahead. It’s free."
+     },
+     {
+      "who": "Reisender",
+      "de": "Aus einem Straßenbrunnen trinke ich nicht, obwohl ich großen Durst habe.",
+      "en": "I’m not drinking from a street fountain, although I’m very thirsty."
+     },
+     {
+      "who": "Reisende",
+      "de": "Das ist dasselbe Wasser wie in den Wohnungen, deshalb kannst du es trinken.",
+      "en": "It is the same water as in people’s homes, so you can drink it."
+     },
+     {
+      "who": "Reisender",
+      "de": "Und wie komme ich da mit dem Mund ran?",
+      "en": "And how am I supposed to get my mouth to it?"
+     },
+     {
+      "who": "Reisende",
+      "de": "Halt das Rohr unten zu, dann kommt’s oben raus.",
+      "en": "Cover the end of the spout and it comes out the top."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "die Flasche",
+      "en": "bottle"
+     },
+     {
+      "de": "der Brunnen",
+      "en": "fountain"
+     },
+     {
+      "de": "obwohl",
+      "en": "although"
+     },
+     {
+      "de": "deshalb",
+      "en": "so, therefore"
+     },
+     {
+      "de": "zuhalten",
+      "en": "to hold shut, to cover"
+     }
+    ]
+   },
+   "B2": {
+    "title": "Um fünf zum Trevi-Brunnen?",
+    "titleEn": "The Trevi Fountain at five?",
+    "lines": [
+     {
+      "who": "Touristin",
+      "de": "Morgen stehen wir um fünf auf und gehen zum Trevi-Brunnen.",
+      "en": "Tomorrow we get up at five and go to the Trevi Fountain."
+     },
+     {
+      "who": "Tourist",
+      "de": "Um fünf? Ich würde ehrlich gesagt lieber ganz darauf verzichten.",
+      "en": "At five? To be honest, I would rather skip it altogether."
+     },
+     {
+      "who": "Touristin",
+      "de": "Wenn wir früh gingen, hätten wir den Platz vielleicht fast für uns.",
+      "en": "If we went early, we might have the square almost to ourselves."
+     },
+     {
+      "who": "Tourist",
+      "de": "Das könnte sein, aber ich wäre dann kaum ansprechbar.",
+      "en": "Could be, but I would hardly be fit to talk to."
+     },
+     {
+      "who": "Touristin",
+      "de": "Tagsüber müsstest du zwei Euro zahlen, um ans Becken zu kommen.",
+      "en": "During the day you would have to pay two euros to get to the basin."
+     },
+     {
+      "who": "Tourist",
+      "de": "Ich könnte auch einfach vom Platz aus schauen, ganz umsonst.",
+      "en": "I could also just look from the square, completely free."
+     },
+     {
+      "who": "Touristin",
+      "de": "Und deine Münze? Würdest du die etwa über alle Köpfe werfen?",
+      "en": "And your coin? Would you throw it over everyone’s heads?"
+     },
+     {
+      "who": "Tourist",
+      "de": "Nach zweiundzwanzig Uhr soll es auch unten nichts mehr kosten.",
+      "en": "After ten at night it is supposed to be free down there too."
+     },
+     {
+      "who": "Touristin",
+      "de": "Gut. Aber wenn du dort nur gähnst, stehen wir übermorgen um fünf auf.",
+      "en": "Fine. But if all you do there is yawn, we’re getting up at five the day after tomorrow."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "verzichten auf",
+      "en": "to do without, to skip"
+     },
+     {
+      "de": "ansprechbar",
+      "en": "fit to be spoken to"
+     },
+     {
+      "de": "das Becken",
+      "en": "basin"
+     },
+     {
+      "de": "die Münze",
+      "en": "coin"
+     },
+     {
+      "de": "gähnen",
+      "en": "to yawn"
+     }
+    ]
+   },
+   "C1": {
+    "title": "In jedem Loch ein Museum",
+    "titleEn": "A museum in every hole",
+    "lines": [
+     {
+      "who": "Besucher",
+      "de": "Warum wird an der Linie C eigentlich schon so lange gebaut?",
+      "en": "Why has line C been under construction for so long?"
+     },
+     {
+      "who": "Mitarbeiterin",
+      "de": "Weil unter dem Zentrum in fast jedem Loch ein halbes Museum zum Vorschein kommt.",
+      "en": "Because under the centre, half a museum turns up in almost every hole."
+     },
+     {
+      "who": "Besucher",
+      "de": "Das klingt nach einer ausgesprochen eleganten Ausrede für eine Dauerbaustelle.",
+      "en": "That sounds like a remarkably elegant excuse for a never-ending building site."
+     },
+     {
+      "who": "Mitarbeiterin",
+      "de": "Nur teilweise. An der Porta Metronia wurde eine Kaserne aus dem zweiten Jahrhundert freigelegt.",
+      "en": "Only partly. At Porta Metronia, barracks from the second century were uncovered."
+     },
+     {
+      "who": "Besucher",
+      "de": "Und die wurde dann vermutlich abgeräumt, damit endlich die Bahn fahren kann?",
+      "en": "And I suppose they were then cleared away so the trains could finally run?"
+     },
+     {
+      "who": "Mitarbeiterin",
+      "de": "Nein, sie ist in der Station zu sehen. Gebremst haben übrigens auch Geld und Verwaltung.",
+      "en": "No, you can see them in the station. Money and bureaucracy slowed things down too, by the way."
+     },
+     {
+      "who": "Besucher",
+      "de": "Und ab wann hält die Bahn an der Piazza Venezia, wo Hadrians Athenäum gefunden wurde?",
+      "en": "And from when will trains stop at Piazza Venezia, where Hadrian’s Athenaeum was found?"
+     },
+     {
+      "who": "Mitarbeiterin",
+      "de": "Geschätzt 2033, vorausgesetzt, die alten Römer haben dort nicht noch mehr liegen lassen.",
+      "en": "The estimate is 2033, provided the ancient Romans didn’t leave anything else lying around there."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "die Ausrede",
+      "en": "excuse"
+     },
+     {
+      "de": "die Dauerbaustelle",
+      "en": "never-ending building site"
+     },
+     {
+      "de": "freilegen",
+      "en": "to uncover, to excavate"
+     },
+     {
+      "de": "die Verwaltung",
+      "en": "administration, bureaucracy"
+     },
+     {
+      "de": "vorausgesetzt",
+      "en": "provided that"
+     }
+    ]
+   },
+   "C2": {
+    "title": "Sahne im Korb",
+    "titleEn": "Cream in the basket",
+    "lines": [
+     {
+      "who": "Kundin",
+      "de": "Du hast doch nicht ernsthaft Sahne in den Korb gelegt? Für die Carbonara?",
+      "en": "You haven’t seriously put cream in the basket? For the carbonara?"
+     },
+     {
+      "who": "Kunde",
+      "de": "Nach zwanzig Jahren in Rom darf ich mir eine Jugendsünde leisten, finde ich.",
+      "en": "After twenty years in Rome I think I’m entitled to one youthful sin."
+     },
+     {
+      "who": "Kundin",
+      "de": "Sag das laut an der Theke, und wir werden hier nie wieder bedient.",
+      "en": "Say that out loud at the counter and we’ll never get served here again."
+     },
+     {
+      "who": "Kunde",
+      "de": "Dabei hatte das erste in Italien gedruckte Rezept Knoblauch und Gruyère. So viel zur Reinheit.",
+      "en": "And yet the first recipe printed in Italy had garlic and Gruyère. So much for purity."
+     },
+     {
+      "who": "Kundin",
+      "de": "Und ein noch älteres stammt aus Chicago, ich weiß. Behalt es trotzdem für dich.",
+      "en": "And an even older one is from Chicago, I know. Keep it to yourself anyway."
+     },
+     {
+      "who": "Kunde",
+      "de": "Gern, sobald du Gästen nicht mehr erzählst, unser Rezept stamme von den Köhlern der Antike.",
+      "en": "Gladly, as soon as you stop telling guests our recipe comes from the charcoal burners of antiquity."
+     },
+     {
+      "who": "Kundin",
+      "de": "„Antike“ habe ich nie gesagt. Ich sagte „alt“, und Gäste runden eben auf.",
+      "en": "I never said “antiquity”. I said “old”, and guests just round up."
+     },
+     {
+      "who": "Kunde",
+      "de": "Wunderbar. Dann heißt die Sahne ab heute uraltes Familiengeheimnis, und niemand fragt nach.",
+      "en": "Wonderful. Then from today the cream is an age-old family secret, and nobody asks questions."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "die Sahne",
+      "en": "cream"
+     },
+     {
+      "de": "die Jugendsünde",
+      "en": "youthful folly"
+     },
+     {
+      "de": "die Theke",
+      "en": "counter"
+     },
+     {
+      "de": "der Köhler",
+      "en": "charcoal burner"
+     },
+     {
+      "de": "aufrunden",
+      "en": "to round up"
+     }
+    ]
+   }
+  }
+ },
+ "facts": [
+  {
+   "city": "roma",
+   "level": "A1",
+   "claim": "In Italian cafés coffee often costs more at a table than drunk at the bar.",
+   "source": "https://www.thelocal.it/20240112/how-the-price-of-an-espresso-varies-around-italy"
+  },
+  {
+   "city": "roma",
+   "level": "A2",
+   "claim": "Rome metro line A runs to Battistini and meets line B at Termini.",
+   "source": "https://en.wikipedia.org/wiki/Line_A_(Rome_Metro)"
+  },
+  {
+   "city": "roma",
+   "level": "A2",
+   "claim": "Ottaviano – San Pietro – Musei Vaticani is a line A station; the Vatican Museums are nearby.",
+   "source": "https://en.wikipedia.org/wiki/Ottaviano_%E2%80%93_San_Pietro_%E2%80%93_Musei_Vaticani"
+  },
+  {
+   "city": "roma",
+   "level": "A2",
+   "claim": "Metro tickets are sold, among other places, at automatic ticket machines.",
+   "source": "https://www.atac.roma.it/biglietti-e-abbonamenti/bit"
+  },
+  {
+   "city": "roma",
+   "level": "B1",
+   "claim": "Nasoni water is the same supply that goes to households and is safe to drink; it is free.",
+   "source": "https://en.wikipedia.org/wiki/Nasone"
+  },
+  {
+   "city": "roma",
+   "level": "B1",
+   "claim": "Covering the hole at the end of the spout pushes the water up through the top hole (most nasoni have one).",
+   "source": "https://en.wikipedia.org/wiki/Nasone"
+  },
+  {
+   "city": "roma",
+   "level": "B2",
+   "claim": "Non-residents pay 2 euros to enter the area at the basin from 9:00 (Monday and Friday 11:30) to 22:00; the fountain can be seen from outside at any time without a ticket.",
+   "source": "https://fontanaditrevi.roma.it/"
+  },
+  {
+   "city": "roma",
+   "level": "B2",
+   "claim": "After 10 p.m. the barriers are opened and access is free.",
+   "source": "https://en.wikipedia.org/wiki/Trevi_Fountain"
+  },
+  {
+   "city": "roma",
+   "level": "C1",
+   "claim": "Line C sections to Colosseo with Porta Metronia opened on 16 December 2025; remains of a 2nd-century barracks are displayed at Porta Metronia.",
+   "source": "https://en.wikipedia.org/wiki/Line_C_(Rome_Metro)"
+  },
+  {
+   "city": "roma",
+   "level": "C1",
+   "claim": "Budget and administrative suspensions in the 2010s also delayed the central section.",
+   "source": "https://en.wikipedia.org/wiki/Line_C_(Rome_Metro)"
+  },
+  {
+   "city": "roma",
+   "level": "C1",
+   "claim": "Remains of Hadrian’s Athenaeum were found under Piazza Venezia; the station there is estimated for 2033.",
+   "source": "https://en.wikipedia.org/wiki/Line_C_(Rome_Metro)"
+  },
+  {
+   "city": "roma",
+   "level": "C2",
+   "claim": "The first recipe published in Italy (La Cucina Italiana, 1954) used pancetta, garlic and Gruyère.",
+   "source": "https://en.wikipedia.org/wiki/Carbonara"
+  },
+  {
+   "city": "roma",
+   "level": "C2",
+   "claim": "The first recipe published in Italy (La Cucina Italiana, 1954) used pancetta, garlic and Gruyère.",
+   "source": "https://it.wikipedia.org/wiki/Pasta_alla_carbonara"
+  },
+  {
+   "city": "roma",
+   "level": "C2",
+   "claim": "A carbonara recipe was printed in Chicago in 1952, before the first one printed in Italy (1954). Which recipe is the oldest is disputed, so the dialogue does not say.",
+   "source": "https://en.wikipedia.org/wiki/Carbonara"
+  },
+  {
+   "city": "roma",
+   "level": "C2",
+   "claim": "One theory links the name to charcoal workers (carbonari).",
+   "source": "https://en.wikipedia.org/wiki/Carbonara"
+  },
+  {
+   "city": "roma",
+   "level": "C2",
+   "claim": "Cream is not used in most Italian carbonara recipes.",
+   "source": "https://en.wikipedia.org/wiki/Carbonara"
+  }
+ ],
+ "plan": [
+  {
+   "city": "roma",
+   "level": "A1",
+   "situation": "Café: ordering an espresso, at the bar or at a table",
+   "skill": "order, ask a price"
+  },
+  {
+   "city": "roma",
+   "level": "A2",
+   "situation": "Hotel desk: getting to the Vatican by metro, changing, getting off, buying a ticket",
+   "skill": "ask the way, separable verbs, \"mit der Metro\""
+  },
+  {
+   "city": "roma",
+   "level": "B1",
+   "situation": "Two German travellers in the heat: another bottle or the street fountain",
+   "skill": "giving reasons with weil, deshalb, obwohl"
+  },
+  {
+   "city": "roma",
+   "level": "B2",
+   "situation": "Two friends argue about seeing the Trevi Fountain at dawn or not at all",
+   "skill": "disagreeing politely, würde/könnte, conditional sentences"
+  },
+  {
+   "city": "roma",
+   "level": "C1",
+   "situation": "Visitor asks a German-speaking guide why metro line C takes so long",
+   "skill": "passive, cause and consequence, nuance"
+  },
+  {
+   "city": "roma",
+   "level": "C2",
+   "situation": "Two long-time German residents on cream in carbonara and invented traditions",
+   "skill": "irony, idioms, implied meaning"
+  }
+ ]
+}

@@ -1,0 +1,1144 @@
+[
+ {
+  "file": "famous",
+  "path": [
+   "raleigh",
+   "spans",
+   0,
+   "people",
+   0,
+   "img"
+  ],
+  "old": "images/us/famous/andrew-johnson.jpg",
+  "new": "next/photos/us/andrew-johnson.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "madison",
+   "food",
+   1,
+   "img"
+  ],
+  "old": "images/us/food/bratwurst.jpg",
+  "new": "next/photos/us/bratwurst.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-WI",
+   "food",
+   1,
+   "img"
+  ],
+  "old": "images/us/food/bratwurst.jpg",
+  "new": "next/photos/us/bratwurst.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "los-angeles",
+   "food",
+   0,
+   "img"
+  ],
+  "old": "images/us/food/fish-tacos.jpg",
+  "new": "next/photos/us/fish-tacos.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-CA",
+   "food",
+   0,
+   "img"
+  ],
+  "old": "images/us/food/fish-tacos.jpg",
+  "new": "next/photos/us/fish-tacos.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "richmond",
+   "food",
+   1,
+   "img"
+  ],
+  "old": "images/us/food/peanut-soup.jpg",
+  "new": "next/photos/us/peanut-soup.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-VA",
+   "food",
+   1,
+   "img"
+  ],
+  "old": "images/us/food/peanut-soup.jpg",
+  "new": "next/photos/us/peanut-soup.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "honolulu",
+   "food",
+   0,
+   "img"
+  ],
+  "old": "images/us/food/poke-bowl.jpg",
+  "new": "next/photos/us/poke-bowl.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-HI",
+   "food",
+   0,
+   "img"
+  ],
+  "old": "images/us/food/poke-bowl.jpg",
+  "new": "next/photos/us/poke-bowl.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "honolulu",
+   "food",
+   1,
+   "img"
+  ],
+  "old": "images/us/food/shave-ice.jpg",
+  "new": "next/photos/us/shave-ice.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-HI",
+   "food",
+   1,
+   "img"
+  ],
+  "old": "images/us/food/shave-ice.jpg",
+  "new": "next/photos/us/shave-ice.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "carson-city",
+   "food",
+   0,
+   "img"
+  ],
+  "old": "images/us/food/basque-tri-tip.jpg",
+  "new": "next/photos/us/basque-tri-tip.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-NV",
+   "food",
+   0,
+   "img"
+  ],
+  "old": "images/us/food/basque-tri-tip.jpg",
+  "new": "next/photos/us/basque-tri-tip.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "salt-lake-city",
+   "food",
+   0,
+   "img"
+  ],
+  "old": "images/us/food/fry-sauce-burger.jpg",
+  "new": "next/photos/us/fry-sauce-burger.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-UT",
+   "food",
+   0,
+   "img"
+  ],
+  "old": "images/us/food/fry-sauce-burger.jpg",
+  "new": "next/photos/us/fry-sauce-burger.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "salt-lake-city",
+   "food",
+   1,
+   "img"
+  ],
+  "old": "images/us/food/funeral-potatoes.jpg",
+  "new": "next/photos/us/funeral-potatoes.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-UT",
+   "food",
+   1,
+   "img"
+  ],
+  "old": "images/us/food/funeral-potatoes.jpg",
+  "new": "next/photos/us/funeral-potatoes.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "nashville",
+   "food",
+   1,
+   "img"
+  ],
+  "old": "images/us/food/meat-and-three.jpg",
+  "new": "next/photos/us/meat-and-three.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-TN",
+   "food",
+   1,
+   "img"
+  ],
+  "old": "images/us/food/meat-and-three.jpg",
+  "new": "next/photos/us/meat-and-three.jpg"
+ },
+ {
+  "file": "famous",
+  "path": [
+   "tallahassee",
+   "spans",
+   0,
+   "people",
+   0,
+   "img"
+  ],
+  "old": null,
+  "new": "next/photos/us/portrait-cannonball-adderley.jpg"
+ },
+ {
+  "file": "famous",
+  "path": [
+   "washington-dc",
+   "spans",
+   2,
+   "people",
+   0,
+   "img"
+  ],
+  "old": null,
+  "new": "next/photos/us/portrait-charles-r-drew.jpg"
+ },
+ {
+  "file": "famous",
+  "path": [
+   "jefferson-city",
+   "spans",
+   0,
+   "people",
+   0,
+   "img"
+  ],
+  "old": null,
+  "new": "next/photos/us/portrait-chester-himes.jpg"
+ },
+ {
+  "file": "famous",
+  "path": [
+   "little-rock",
+   "spans",
+   0,
+   "people",
+   1,
+   "img"
+  ],
+  "old": null,
+  "new": "next/photos/us/portrait-florence-price.jpg"
+ },
+ {
+  "file": "famous",
+  "path": [
+   "boise",
+   "spans",
+   0,
+   "people",
+   0,
+   "img"
+  ],
+  "old": null,
+  "new": "next/photos/us/portrait-frank-church.jpg"
+ },
+ {
+  "file": "famous",
+  "path": [
+   "helena",
+   "spans",
+   0,
+   "people",
+   0,
+   "img"
+  ],
+  "old": null,
+  "new": "next/photos/us/portrait-gary-cooper.jpg"
+ },
+ {
+  "file": "famous",
+  "path": [
+   "montpelier",
+   "spans",
+   0,
+   "people",
+   0,
+   "img"
+  ],
+  "old": null,
+  "new": "next/photos/us/portrait-george-dewey.jpg"
+ },
+ {
+  "file": "famous",
+  "path": [
+   "des-moines",
+   "spans",
+   0,
+   "people",
+   0,
+   "img"
+  ],
+  "old": null,
+  "new": "next/photos/us/portrait-henry-a-wallace.jpg"
+ },
+ {
+  "file": "famous",
+  "path": [
+   "charleston-wv",
+   "spans",
+   0,
+   "people",
+   0,
+   "img"
+  ],
+  "old": null,
+  "new": "next/photos/us/portrait-jennifer-garner.jpg"
+ },
+ {
+  "file": "famous",
+  "path": [
+   "denver",
+   "spans",
+   0,
+   "people",
+   0,
+   "img"
+  ],
+  "old": null,
+  "new": "next/photos/us/portrait-margaret-brown.jpg"
+ },
+ {
+  "file": "famous",
+  "path": [
+   "pierre",
+   "spans",
+   0,
+   "people",
+   0,
+   "img"
+  ],
+  "old": null,
+  "new": "next/photos/us/portrait-peter-norbeck.jpg"
+ },
+ {
+  "file": "famous",
+  "path": [
+   "harrisburg",
+   "spans",
+   0,
+   "people",
+   0,
+   "img"
+  ],
+  "old": null,
+  "new": "next/photos/us/portrait-simon-cameron.jpg"
+ },
+ {
+  "file": "famous",
+  "path": [
+   "annapolis",
+   "spans",
+   0,
+   "people",
+   0,
+   "img"
+  ],
+  "old": null,
+  "new": "next/photos/us/portrait-william-paca.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "chicago",
+   "sights",
+   1,
+   "img"
+  ],
+  "old": "images/us/sights/art-institute-of-chicago.jpg",
+  "new": "next/photos/us/art-institute-of-chicago-us-il.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "boise",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/us/streets/boise.jpg",
+  "new": "next/photos/us/boise-art-museum-us-id.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "atlanta",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/us/sights/centennial-olympic-park.jpg",
+  "new": "next/photos/us/centennial-olympic-park-us-ga.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "madison",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/us/streets/madison.jpg",
+  "new": "next/photos/us/chazen-museum-of-art-us-wi.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "columbus",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/us/streets/columbus.jpg",
+  "new": "next/photos/us/columbus-museum-of-art-us-oh.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-CA",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/us/sights/regional-museum-in-sacramento.jpg",
+  "new": "next/photos/us/crocker-art-museum-us-ca.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "des-moines",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/us/streets/des-moines.jpg",
+  "new": "next/photos/us/des-moines-art-center-us-ia.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "los-angeles",
+   "sights",
+   1,
+   "img"
+  ],
+  "old": "images/us/sights/getty-center.jpg",
+  "new": "next/photos/us/getty-center-us-ca.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "salem",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/us/streets/salem.jpg",
+  "new": "next/photos/us/hallie-ford-museum-of-art-us-or.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "annapolis",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/us/streets/annapolis.jpg",
+  "new": "next/photos/us/hammondharwood-house-us-md.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "springfield-il",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/us/streets/springfield-il.jpg",
+  "new": "next/photos/us/illinois-state-museum-us-il.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "indianapolis",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/us/streets/indianapolis.jpg",
+  "new": "next/photos/us/indiana-state-museum-us-in.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-IN",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/us/sights/regional-museum-in-indianapolis.jpg",
+  "new": "next/photos/us/indiana-state-museum-us-in.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-NY",
+   "sights",
+   1,
+   "img"
+  ],
+  "old": "images/us/sights/historic-centre-of-albany.jpg",
+  "new": "next/photos/us/innenstadt-von-albany-us-ny.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-MA",
+   "sights",
+   1,
+   "img"
+  ],
+  "old": "images/us/sights/historic-centre-of-boston.jpg",
+  "new": "next/photos/us/innenstadt-von-boston-us-ma.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-OH",
+   "sights",
+   1,
+   "img"
+  ],
+  "old": "images/us/sights/historic-centre-of-columbus.jpg",
+  "new": "next/photos/us/innenstadt-von-columbus-us-oh.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-CO",
+   "sights",
+   1,
+   "img"
+  ],
+  "old": "images/us/sights/historic-centre-of-denver.jpg",
+  "new": "next/photos/us/innenstadt-von-denver-us-co.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-NE",
+   "sights",
+   1,
+   "img"
+  ],
+  "old": "images/us/sights/historic-centre-of-lincoln.jpg",
+  "new": "next/photos/us/innenstadt-von-lincoln-us-ne.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-AL",
+   "sights",
+   1,
+   "img"
+  ],
+  "old": "images/us/sights/historic-centre-of-montgomery.jpg",
+  "new": "next/photos/us/innenstadt-von-montgomery-us-al.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-NC",
+   "sights",
+   1,
+   "img"
+  ],
+  "old": "images/us/sights/historic-centre-of-raleigh.jpg",
+  "new": "next/photos/us/innenstadt-von-raleigh-us-nc.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-IL",
+   "sights",
+   1,
+   "img"
+  ],
+  "old": "images/us/sights/historic-centre-of-springfield.jpg",
+  "new": "next/photos/us/innenstadt-von-springfield-us-il.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "topeka",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/us/streets/topeka.jpg",
+  "new": "next/photos/us/kansas-museum-of-history-us-ks.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-KS",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/us/sights/regional-museum-in-topeka.jpg",
+  "new": "next/photos/us/kansas-museum-of-history-us-ks.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "augusta-me",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/us/streets/augusta-me.jpg",
+  "new": "next/photos/us/maine-state-museum-us-me.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-ME",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/us/sights/regional-museum-in-augusta.jpg",
+  "new": "next/photos/us/maine-state-museum-us-me.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-NH",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/us/sights/regional-museum-in-concord.jpg",
+  "new": "next/photos/us/mcauliffe-shepard-discovery-center-us-nh.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "saint-paul",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/us/streets/saint-paul.jpg",
+  "new": "next/photos/us/minnesota-history-center-us-mn.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "jackson",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/us/streets/jackson.jpg",
+  "new": "next/photos/us/mississippi-museum-of-art-us-ms.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-MS",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/us/sights/regional-museum-in-jackson.jpg",
+  "new": "next/photos/us/mississippi-museum-of-art-us-ms.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "jefferson-city",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/us/streets/jefferson-city.jpg",
+  "new": "next/photos/us/missouri-state-museum-us-mo.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "montgomery",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/us/streets/montgomery.jpg",
+  "new": "next/photos/us/montgomery-museum-of-fine-arts-us-al.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "tallahassee",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/us/streets/tallahassee.jpg",
+  "new": "next/photos/us/museum-of-florida-history-us-fl.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-FL",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/us/sights/regional-museum-in-tallahassee.jpg",
+  "new": "next/photos/us/museum-of-florida-history-us-fl.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "salt-lake-city",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/us/streets/salt-lake-city.jpg",
+  "new": "next/photos/us/natural-history-museum-of-utah-us-ut.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "carson-city",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/us/streets/carson-city.jpg",
+  "new": "next/photos/us/nevada-state-museum-us-nv.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "trenton",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/us/streets/trenton.jpg",
+  "new": "next/photos/us/new-jersey-state-museum-us-nj.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-NJ",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/us/sights/regional-museum-in-trenton.jpg",
+  "new": "next/photos/us/new-jersey-state-museum-us-nj.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "santa-fe",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/us/streets/santa-fe.jpg",
+  "new": "next/photos/us/new-mexico-history-museum-us-nm.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-NM",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/us/sights/regional-museum-in-santa-fe.jpg",
+  "new": "next/photos/us/new-mexico-history-museum-us-nm.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "albany",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/us/streets/albany.jpg",
+  "new": "next/photos/us/new-york-state-museum-us-ny.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-NY",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/us/sights/regional-museum-in-albany.jpg",
+  "new": "next/photos/us/new-york-state-museum-us-ny.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "bismarck",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/us/streets/bismarck.jpg",
+  "new": "next/photos/us/north-dakota-heritage-center-us-nd.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "oklahoma-city",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/us/streets/oklahoma-city.jpg",
+  "new": "next/photos/us/oklahoma-city-museum-of-art-us-ok.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "baton-rouge",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/us/streets/baton-rouge.jpg",
+  "new": "next/photos/us/old-louisiana-state-capitol-us-la.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "olympia",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/us/streets/olympia.jpg",
+  "new": "next/photos/us/percival-landing-park-us-wa.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "providence",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/us/streets/providence.jpg",
+  "new": "next/photos/us/rhode-island-school-of-design-museum-us-ri.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "lincoln",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/us/streets/lincoln.jpg",
+  "new": "next/photos/us/sheldon-museum-of-art-us-ne.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-NE",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/us/sights/regional-museum-in-lincoln.jpg",
+  "new": "next/photos/us/sheldon-museum-of-art-us-ne.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "columbia-sc",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/us/streets/columbia-sc.jpg",
+  "new": "next/photos/us/south-carolina-state-museum-us-sc.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-SC",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/us/sights/regional-museum-in-columbia.jpg",
+  "new": "next/photos/us/south-carolina-state-museum-us-sc.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "nashville",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/us/streets/nashville.jpg",
+  "new": "next/photos/us/tennessee-state-museum-us-tn.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-TN",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/us/sights/regional-museum-in-nashville.jpg",
+  "new": "next/photos/us/tennessee-state-museum-us-tn.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "frankfort",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/us/streets/frankfort.jpg",
+  "new": "next/photos/us/thomas-d-clark-center-for-kentucky-history-us-ky.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "richmond",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/us/streets/richmond.jpg",
+  "new": "next/photos/us/virginia-museum-of-fine-arts-us-va.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "hartford",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/us/streets/hartford.jpg",
+  "new": "next/photos/us/wadsworth-atheneum-us-ct.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "charleston-wv",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/us/streets/charleston-wv.jpg",
+  "new": "next/photos/us/west-virginia-state-museum-us-wv.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-WV",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/us/sights/regional-museum-in-charleston.jpg",
+  "new": "next/photos/us/west-virginia-state-museum-us-wv.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "cheyenne",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/us/streets/cheyenne.jpg",
+  "new": "next/photos/us/wyoming-state-museum-us-wy.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-OK",
+   "sights",
+   1,
+   "img"
+  ],
+  "old": "images/us/sights/historic-centre-of-oklahoma-city.jpg",
+  "new": "next/photos/us/historic-centre-of-oklahoma-city.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "lincoln",
+   "sights",
+   0,
+   "img"
+  ],
+  "old": "images/us/sights/nebraska-state-capitol.jpg",
+  "new": "next/photos/us/nebraska-state-capitol.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-NE",
+   "sights",
+   0,
+   "img"
+  ],
+  "old": "images/us/sights/nebraska-state-capitol.jpg",
+  "new": "next/photos/us/nebraska-state-capitol.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "sacramento",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/us/sights/tower-bridge.jpg",
+  "new": "next/photos/us/tower-bridge.jpg"
+ }
+]

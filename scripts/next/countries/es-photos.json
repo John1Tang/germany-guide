@@ -1,0 +1,1183 @@
+[
+ {
+  "file": "famous",
+  "path": [
+   "palma",
+   "spans",
+   3,
+   "people",
+   0,
+   "img"
+  ],
+  "old": "images/es/famous/joan-miro.jpg",
+  "new": "next/photos/es/joan-miro.jpg"
+ },
+ {
+  "file": "famous",
+  "path": [
+   "barcelona",
+   "spans",
+   1,
+   "people",
+   1,
+   "img"
+  ],
+  "old": "images/es/famous/joan-miro.jpg",
+  "new": "next/photos/es/joan-miro.jpg"
+ },
+ {
+  "file": "famous",
+  "path": [
+   "santander",
+   "spans",
+   4,
+   "people",
+   0,
+   "img"
+  ],
+  "old": "images/es/famous/jose-maria-de-pereda.jpg",
+  "new": "next/photos/es/jose-maria-de-pereda.jpg"
+ },
+ {
+  "file": "famous",
+  "path": [
+   "valencia",
+   "spans",
+   11,
+   "people",
+   0,
+   "img"
+  ],
+  "old": "images/es/famous/santiago-calatrava.jpg",
+  "new": "next/photos/es/santiago-calatrava.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "ES-CT",
+   "food",
+   1,
+   "img"
+  ],
+  "old": "images/es/food/catalan-cream.jpg",
+  "new": "next/photos/es/crema-catalana.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "valencia",
+   "food",
+   1,
+   "img"
+  ],
+  "old": "images/es/food/horchata-valencia.jpg",
+  "new": "next/photos/es/horchata.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "las-palmas",
+   "food",
+   1,
+   "img"
+  ],
+  "old": "images/es/food/mojo-sauce.jpg",
+  "new": "next/photos/es/mojo.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "ES-CN",
+   "food",
+   1,
+   "img"
+  ],
+  "old": "images/es/food/mojo-sauce.jpg",
+  "new": "next/photos/es/mojo.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "valladolid",
+   "food",
+   1,
+   "img"
+  ],
+  "old": "images/es/food/burgos-blood-sausage-valladolid.jpg",
+  "new": "next/photos/es/morcilla-de-burgos.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "barcelona",
+   "food",
+   0,
+   "img"
+  ],
+  "old": "images/es/food/bread-with-tomato.jpg",
+  "new": "next/photos/es/pa-amb-tomaquet.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "ES-CT",
+   "food",
+   0,
+   "img"
+  ],
+  "old": "images/es/food/bread-with-tomato.jpg",
+  "new": "next/photos/es/pa-amb-tomaquet.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "sevilla",
+   "food",
+   2,
+   "img"
+  ],
+  "old": "images/es/food/fried-fish-sevilla.jpg",
+  "new": "next/photos/es/pescaito-frito.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "palma",
+   "food",
+   2,
+   "img"
+  ],
+  "old": "images/es/food/tumbet-palma.jpg",
+  "new": "next/photos/es/tumbet.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "ES-IB",
+   "food",
+   2,
+   "img"
+  ],
+  "old": "images/es/food/tumbet.jpg",
+  "new": "next/photos/es/tumbet.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "valladolid",
+   "food",
+   2,
+   "img"
+  ],
+  "old": "images/es/food/castilian-soup-valladolid.jpg",
+  "new": "next/photos/es/castilian-soup.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "ES-CL",
+   "food",
+   2,
+   "img"
+  ],
+  "old": "images/es/food/castilian-soup.jpg",
+  "new": "next/photos/es/castilian-soup.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "barcelona",
+   "food",
+   1,
+   "img"
+  ],
+  "old": "images/es/food/catalan-cream-barcelona.jpg",
+  "new": "next/photos/es/catalan-cream-barcelona.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "oviedo",
+   "food",
+   2,
+   "img"
+  ],
+  "old": "images/es/food/cider.jpg",
+  "new": "next/photos/es/cider.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "ES-AS",
+   "food",
+   2,
+   "img"
+  ],
+  "old": "images/es/food/cider-es-as.jpg",
+  "new": "next/photos/es/cider.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "valencia",
+   "food",
+   2,
+   "img"
+  ],
+  "old": "images/es/food/fideua-valencia.jpg",
+  "new": "next/photos/es/fideua-valencia.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "melilla",
+   "food",
+   1,
+   "img"
+  ],
+  "old": "images/es/food/fried-fish-melilla.jpg",
+  "new": "next/photos/es/fried-fish-melilla.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "ES-ML",
+   "food",
+   1,
+   "img"
+  ],
+  "old": "images/es/food/fried-fish-es-ml.jpg",
+  "new": "next/photos/es/fried-fish-melilla.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "barcelona",
+   "culture",
+   "img"
+  ],
+  "old": "images/es/culture/barcelona.jpg",
+  "new": "next/photos/es/barcelona-culture.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "barcelona",
+   "education",
+   "img"
+  ],
+  "old": "images/es/education/barcelona.jpg",
+  "new": "next/photos/es/barcelona-education.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "barcelona",
+   "politics",
+   "img"
+  ],
+  "old": "images/es/politics/barcelona.jpg",
+  "new": "next/photos/es/barcelona-politics.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "ceuta",
+   "politics",
+   "img"
+  ],
+  "old": "images/es/politics/ceuta.jpg",
+  "new": "next/photos/es/ceuta-politics.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "las-palmas",
+   "culture",
+   "img"
+  ],
+  "old": "images/es/culture/las-palmas.jpg",
+  "new": "next/photos/es/las-palmas-culture.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "las-palmas",
+   "education",
+   "img"
+  ],
+  "old": "images/es/education/las-palmas.jpg",
+  "new": "next/photos/es/las-palmas-education.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "las-palmas",
+   "politics",
+   "img"
+  ],
+  "old": "images/es/politics/las-palmas.jpg",
+  "new": "next/photos/es/las-palmas-politics.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "logrono",
+   "culture",
+   "img"
+  ],
+  "old": "images/es/culture/logrono.jpg",
+  "new": "next/photos/es/logrono-culture.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "logrono",
+   "education",
+   "img"
+  ],
+  "old": "images/es/education/logrono.jpg",
+  "new": "next/photos/es/logrono-education.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "logrono",
+   "politics",
+   "img"
+  ],
+  "old": "images/es/politics/logrono.jpg",
+  "new": "next/photos/es/logrono-politics.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "madrid",
+   "culture",
+   "img"
+  ],
+  "old": "images/es/culture/madrid.jpg",
+  "new": "next/photos/es/madrid-culture.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "madrid",
+   "education",
+   "img"
+  ],
+  "old": "images/es/education/madrid.jpg",
+  "new": "next/photos/es/madrid-education.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "madrid",
+   "politics",
+   "img"
+  ],
+  "old": "images/es/politics/madrid.jpg",
+  "new": "next/photos/es/madrid-politics.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "melilla",
+   "politics",
+   "img"
+  ],
+  "old": "images/es/politics/melilla.jpg",
+  "new": "next/photos/es/melilla-politics.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "merida",
+   "culture",
+   "img"
+  ],
+  "old": "images/es/culture/merida.jpg",
+  "new": "next/photos/es/merida-culture.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "merida",
+   "politics",
+   "img"
+  ],
+  "old": "images/es/politics/merida.jpg",
+  "new": "next/photos/es/merida-politics.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "murcia",
+   "culture",
+   "img"
+  ],
+  "old": "images/es/culture/murcia.jpg",
+  "new": "next/photos/es/murcia-culture.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "murcia",
+   "education",
+   "img"
+  ],
+  "old": "images/es/education/murcia.jpg",
+  "new": "next/photos/es/murcia-education.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "murcia",
+   "politics",
+   "img"
+  ],
+  "old": "images/es/politics/murcia.jpg",
+  "new": "next/photos/es/murcia-politics.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "oviedo",
+   "culture",
+   "img"
+  ],
+  "old": "images/es/culture/oviedo.jpg",
+  "new": "next/photos/es/oviedo-culture.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "oviedo",
+   "education",
+   "img"
+  ],
+  "old": "images/es/education/oviedo.jpg",
+  "new": "next/photos/es/oviedo-education.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "oviedo",
+   "politics",
+   "img"
+  ],
+  "old": "images/es/politics/oviedo.jpg",
+  "new": "next/photos/es/oviedo-politics.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "palma",
+   "culture",
+   "img"
+  ],
+  "old": "images/es/culture/palma.jpg",
+  "new": "next/photos/es/palma-culture.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "palma",
+   "education",
+   "img"
+  ],
+  "old": "images/es/education/palma.jpg",
+  "new": "next/photos/es/palma-education.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "palma",
+   "politics",
+   "img"
+  ],
+  "old": "images/es/politics/palma.jpg",
+  "new": "next/photos/es/palma-politics.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "pamplona",
+   "culture",
+   "img"
+  ],
+  "old": "images/es/culture/pamplona.jpg",
+  "new": "next/photos/es/pamplona-culture.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "pamplona",
+   "politics",
+   "img"
+  ],
+  "old": "images/es/politics/pamplona.jpg",
+  "new": "next/photos/es/pamplona-politics.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "santander",
+   "culture",
+   "img"
+  ],
+  "old": "images/es/culture/santander.jpg",
+  "new": "next/photos/es/santander-culture.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "santander",
+   "education",
+   "img"
+  ],
+  "old": "images/es/education/santander.jpg",
+  "new": "next/photos/es/santander-education.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "santander",
+   "politics",
+   "img"
+  ],
+  "old": "images/es/politics/santander.jpg",
+  "new": "next/photos/es/santander-politics.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "santiago",
+   "culture",
+   "img"
+  ],
+  "old": "images/es/culture/santiago.jpg",
+  "new": "next/photos/es/santiago-culture.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "santiago",
+   "politics",
+   "img"
+  ],
+  "old": "images/es/politics/santiago.jpg",
+  "new": "next/photos/es/santiago-politics.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "sevilla",
+   "culture",
+   "img"
+  ],
+  "old": "images/es/culture/sevilla.jpg",
+  "new": "next/photos/es/sevilla-culture.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "sevilla",
+   "education",
+   "img"
+  ],
+  "old": "images/es/education/sevilla.jpg",
+  "new": "next/photos/es/sevilla-education.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "sevilla",
+   "politics",
+   "img"
+  ],
+  "old": "images/es/politics/sevilla.jpg",
+  "new": "next/photos/es/sevilla-politics.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "toledo",
+   "culture",
+   "img"
+  ],
+  "old": "images/es/culture/toledo.jpg",
+  "new": "next/photos/es/toledo-culture.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "toledo",
+   "education",
+   "img"
+  ],
+  "old": "images/es/education/toledo.jpg",
+  "new": "next/photos/es/toledo-education.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "toledo",
+   "politics",
+   "img"
+  ],
+  "old": "images/es/politics/toledo.jpg",
+  "new": "next/photos/es/toledo-politics.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "valencia",
+   "culture",
+   "img"
+  ],
+  "old": "images/es/culture/valencia.jpg",
+  "new": "next/photos/es/valencia-culture.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "valencia",
+   "politics",
+   "img"
+  ],
+  "old": "images/es/politics/valencia.jpg",
+  "new": "next/photos/es/valencia-politics.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "valladolid",
+   "culture",
+   "img"
+  ],
+  "old": "images/es/culture/valladolid.jpg",
+  "new": "next/photos/es/valladolid-culture.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "valladolid",
+   "education",
+   "img"
+  ],
+  "old": "images/es/education/valladolid.jpg",
+  "new": "next/photos/es/valladolid-education.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "valladolid",
+   "politics",
+   "img"
+  ],
+  "old": "images/es/politics/valladolid.jpg",
+  "new": "next/photos/es/valladolid-politics.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "vitoria",
+   "culture",
+   "img"
+  ],
+  "old": "images/es/culture/vitoria.jpg",
+  "new": "next/photos/es/vitoria-culture.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "vitoria",
+   "politics",
+   "img"
+  ],
+  "old": "images/es/politics/vitoria.jpg",
+  "new": "next/photos/es/vitoria-politics.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "zaragoza",
+   "culture",
+   "img"
+  ],
+  "old": "images/es/culture/zaragoza.jpg",
+  "new": "next/photos/es/zaragoza-culture.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "zaragoza",
+   "education",
+   "img"
+  ],
+  "old": "images/es/education/zaragoza.jpg",
+  "new": "next/photos/es/zaragoza-education.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "zaragoza",
+   "politics",
+   "img"
+  ],
+  "old": "images/es/politics/zaragoza.jpg",
+  "new": "next/photos/es/zaragoza-politics.jpg"
+ },
+ {
+  "file": "famous",
+  "path": [
+   "logrono",
+   "spans",
+   2,
+   "people",
+   0,
+   "img"
+  ],
+  "old": null,
+  "new": "next/photos/es/portrait-rafael-azcona.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "toledo",
+   "sights",
+   1,
+   "img"
+  ],
+  "old": "images/es/sights/consuegra-windmills.jpg",
+  "new": "next/photos/es/alcazar-von-toledo-es-cm.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "oviedo",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/es/sights/picos-de-europa.jpg",
+  "new": "next/photos/es/campo-de-san-francisco-es-as.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "las-palmas",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/es/sights/maspalomas-dunes.jpg",
+  "new": "next/photos/es/casa-de-colon-es-cn.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "las-palmas",
+   "sights",
+   0,
+   "img"
+  ],
+  "old": "images/es/sights/mount-teide-las-palmas.jpg",
+  "new": "next/photos/es/catedral-de-santa-ana-es-cn.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "santander",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/es/sights/cabarceno-park-santander.jpg",
+  "new": "next/photos/es/centro-botin-es-cb.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "santander",
+   "sights",
+   0,
+   "img"
+  ],
+  "old": "images/es/sights/cave-of-altamira.jpg",
+  "new": "next/photos/es/el-sardinero-es-cb.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "valladolid",
+   "sights",
+   1,
+   "img"
+  ],
+  "old": "images/es/sights/alcazar-of-segovia-valladolid.jpg",
+  "new": "next/photos/es/iglesia-de-san-pablo-es-cl.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "vitoria",
+   "sights",
+   0,
+   "img"
+  ],
+  "old": "images/es/sights/guggenheim-museum-bilbao-vitoria.jpg",
+  "new": "next/photos/es/kathedrale-santa-maria-es-pv.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "pamplona",
+   "sights",
+   1,
+   "img"
+  ],
+  "old": "images/es/sights/palace-of-the-kings-of-navarre-pamplona.jpg",
+  "new": "next/photos/es/kathedrale-von-pamplona-es-nc.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "sevilla",
+   "sights",
+   0,
+   "img"
+  ],
+  "old": "images/es/sights/alhambra.jpg",
+  "new": "next/photos/es/kathedrale-von-sevilla-es-an.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "valladolid",
+   "sights",
+   0,
+   "img"
+  ],
+  "old": "images/es/sights/burgos-cathedral.jpg",
+  "new": "next/photos/es/kathedrale-von-valladolid-es-cl.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "logrono",
+   "sights",
+   0,
+   "img"
+  ],
+  "old": "images/es/sights/wine-museums-of-briones.jpg",
+  "new": "next/photos/es/konkathedrale-santa-maria-de-la-redonda-es-ri.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "palma",
+   "sights",
+   1,
+   "img"
+  ],
+  "old": "images/es/sights/serra-de-tramuntana-palma.jpg",
+  "new": "next/photos/es/la-lonja-es-ib.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "zaragoza",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/es/sights/ordesa-national-park-zaragoza.jpg",
+  "new": "next/photos/es/la-seo-es-ar.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "melilla",
+   "sights",
+   0,
+   "img"
+  ],
+  "old": "images/es/sights/old-melilla-melilla.jpg",
+  "new": "next/photos/es/melilla-la-vieja-es-ml.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "ES-ML",
+   "sights",
+   0,
+   "img"
+  ],
+  "old": "images/es/sights/old-melilla.jpg",
+  "new": "next/photos/es/melilla-la-vieja-es-ml.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "valencia",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/es/sights/central-market-valencia.jpg",
+  "new": "next/photos/es/mercado-central-es-vc.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "ES-VC",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/es/sights/central-market.jpg",
+  "new": "next/photos/es/mercado-central-es-vc.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "santiago",
+   "sights",
+   1,
+   "img"
+  ],
+  "old": "images/es/sights/tower-of-hercules-santiago.jpg",
+  "new": "next/photos/es/monasterio-de-san-martin-pinario-es-ga.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "valladolid",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/es/sights/salamanca-plaza-mayor-valladolid.jpg",
+  "new": "next/photos/es/museo-nacional-de-escultura-es-cl.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "murcia",
+   "sights",
+   1,
+   "img"
+  ],
+  "old": "images/es/sights/roman-theatre-of-cartagena-murcia.jpg",
+  "new": "next/photos/es/museo-salzillo-es-mc.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "santiago",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/es/sights/rias-baixas-santiago.jpg",
+  "new": "next/photos/es/museo-do-pobo-galego-es-ga.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "las-palmas",
+   "sights",
+   1,
+   "img"
+  ],
+  "old": "images/es/sights/roque-nublo-las-palmas.jpg",
+  "new": "next/photos/es/playa-de-las-canteras-es-cn.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "logrono",
+   "sights",
+   1,
+   "img"
+  ],
+  "old": "images/es/sights/san-millan-de-la-cogolla-logrono.jpg",
+  "new": "next/photos/es/puente-de-piedra-es-ri.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "murcia",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/es/sights/mar-menor.jpg",
+  "new": "next/photos/es/real-casino-de-murcia-es-mc.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "ES-GA",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/es/sights/rias-baixas.jpg",
+  "new": "next/photos/es/rias-baixas-es-ga.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "merida",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/es/sights/royal-monastery-of-guadalupe.jpg",
+  "new": "next/photos/es/roemische-bruecke-es-ex.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "merida",
+   "sights",
+   1,
+   "img"
+  ],
+  "old": "images/es/sights/old-town-of-caceres-merida.jpg",
+  "new": "next/photos/es/roemisches-amphitheater-von-merida-es-ex.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "sevilla",
+   "sights",
+   1,
+   "img"
+  ],
+  "old": "images/es/sights/mosque-cathedral-of-cordoba.jpg",
+  "new": "next/photos/es/torre-del-oro-es-an.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "pamplona",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/es/sights/roncesvalles-pamplona.jpg",
+  "new": "next/photos/es/zitadelle-von-pamplona-es-nc.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "palma",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/es/sights/bellver-castle-palma.jpg",
+  "new": "next/photos/es/bellver-castle-palma.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "ceuta",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/es/sights/monte-hacho.jpg",
+  "new": "next/photos/es/monte-hacho.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "ES-CE",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/es/sights/monte-hacho.jpg",
+  "new": "next/photos/es/monte-hacho.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "barcelona",
+   "sights",
+   0,
+   "img"
+  ],
+  "old": "images/es/sights/sagrada-familia.jpg",
+  "new": "next/photos/es/sagrada-familia.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "ES-CT",
+   "sights",
+   0,
+   "img"
+  ],
+  "old": "images/es/sights/sagrada-familia.jpg",
+  "new": "next/photos/es/sagrada-familia.jpg"
+ }
+]

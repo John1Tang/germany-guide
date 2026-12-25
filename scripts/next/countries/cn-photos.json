@@ -1,0 +1,976 @@
+[
+ {
+  "file": "famous",
+  "path": [
+   "hongkong",
+   "spans",
+   0,
+   "people",
+   0,
+   "img"
+  ],
+  "old": "images/cn/famous/bruce-lee.jpg",
+  "new": "next/photos/cn/bruce-lee.jpg"
+ },
+ {
+  "file": "famous",
+  "path": [
+   "hefei",
+   "spans",
+   0,
+   "people",
+   0,
+   "img"
+  ],
+  "old": "images/cn/famous/chen-ning-yang.jpg",
+  "new": "next/photos/cn/chen-ning-yang.jpg"
+ },
+ {
+  "file": "famous",
+  "path": [
+   "chengdu",
+   "spans",
+   0,
+   "people",
+   0,
+   "img"
+  ],
+  "old": "images/cn/famous/du-fu.jpg",
+  "new": "next/photos/cn/du-fu.jpg"
+ },
+ {
+  "file": "famous",
+  "path": [
+   "kunming",
+   "spans",
+   0,
+   "people",
+   0,
+   "img"
+  ],
+  "old": "images/cn/famous/nie-er.jpg",
+  "new": "next/photos/cn/nie-er.jpg"
+ },
+ {
+  "file": "famous",
+  "path": [
+   "lhasa",
+   "spans",
+   0,
+   "people",
+   0,
+   "img"
+  ],
+  "old": "images/cn/famous/songtsen-gampo.jpg",
+  "new": "next/photos/cn/songtsen-gampo.jpg"
+ },
+ {
+  "file": "famous",
+  "path": [
+   "hangzhou",
+   "spans",
+   0,
+   "people",
+   0,
+   "img"
+  ],
+  "old": "images/cn/famous/su-shi.jpg",
+  "new": "next/photos/cn/su-shi.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "macau",
+   "food",
+   2,
+   "img"
+  ],
+  "old": "images/cn/food/african-chicken.jpg",
+  "new": "next/photos/cn/afrikanisches-huhn.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "CN-MO",
+   "food",
+   2,
+   "img"
+  ],
+  "old": "images/cn/food/african-chicken.jpg",
+  "new": "next/photos/cn/afrikanisches-huhn.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "fuzhou",
+   "food",
+   1,
+   "img"
+  ],
+  "old": "images/cn/food/oyster-omelette.jpg",
+  "new": "next/photos/cn/austernomelett.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "CN-FJ",
+   "food",
+   1,
+   "img"
+  ],
+  "old": "images/cn/food/oyster-omelette.jpg",
+  "new": "next/photos/cn/austernomelett.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "taipei",
+   "food",
+   2,
+   "img"
+  ],
+  "old": "images/cn/food/bubble-tea.jpg",
+  "new": "next/photos/cn/bubble-tea.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "lhasa",
+   "food",
+   1,
+   "img"
+  ],
+  "old": "images/cn/food/butter-tea.jpg",
+  "new": "next/photos/cn/buttertee.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "taiyuan",
+   "food",
+   0,
+   "img"
+  ],
+  "old": "images/cn/food/knife-cut-noodles.jpg",
+  "new": "next/photos/cn/daoxiao-nudeln.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "shenyang",
+   "food",
+   1,
+   "img"
+  ],
+  "old": "images/cn/food/sweet-and-sour-pork.jpg",
+  "new": "next/photos/cn/guo-bao-rou.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "CN-LN",
+   "food",
+   1,
+   "img"
+  ],
+  "old": "images/cn/food/sweet-and-sour-pork.jpg",
+  "new": "next/photos/cn/guo-bao-rou.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "harbin",
+   "food",
+   1,
+   "img"
+  ],
+  "old": "images/cn/food/crispy-sweet-sour-pork.jpg",
+  "new": "next/photos/cn/guobaorou.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "CN-HL",
+   "food",
+   1,
+   "img"
+  ],
+  "old": "images/cn/food/crispy-sweet-sour-pork.jpg",
+  "new": "next/photos/cn/guobaorou.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "lanzhou",
+   "food",
+   1,
+   "img"
+  ],
+  "old": "images/cn/food/hand-pulled-noodles.jpg",
+  "new": "next/photos/cn/handgezogene-nudeln.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "beijing",
+   "food",
+   2,
+   "img"
+  ],
+  "old": "images/cn/food/savoury-crepe.jpg",
+  "new": "next/photos/cn/jianbing.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "lanzhou",
+   "food",
+   0,
+   "img"
+  ],
+  "old": "images/cn/food/lanzhou-beef-noodles.jpg",
+  "new": "next/photos/cn/lanzhou-rindfleischnudeln.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "CN-GS",
+   "food",
+   0,
+   "img"
+  ],
+  "old": "images/cn/food/lanzhou-beef-noodles.jpg",
+  "new": "next/photos/cn/lanzhou-rindfleischnudeln.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "wuhan",
+   "food",
+   0,
+   "img"
+  ],
+  "old": "images/cn/food/hot-dry-noodles.jpg",
+  "new": "next/photos/cn/reganmian.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "CN-HB",
+   "food",
+   0,
+   "img"
+  ],
+  "old": "images/cn/food/hot-dry-noodles.jpg",
+  "new": "next/photos/cn/reganmian.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "shanghai",
+   "food",
+   0,
+   "img"
+  ],
+  "old": "images/cn/food/soup-dumplings.jpg",
+  "new": "next/photos/cn/xiaolongbao.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "taipei",
+   "food",
+   1,
+   "img"
+  ],
+  "old": "images/cn/food/soup-dumplings.jpg",
+  "new": "next/photos/cn/xiaolongbao.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "CN-SH",
+   "food",
+   0,
+   "img"
+  ],
+  "old": "images/cn/food/soup-dumplings.jpg",
+  "new": "next/photos/cn/xiaolongbao.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "CN-TW",
+   "food",
+   1,
+   "img"
+  ],
+  "old": "images/cn/food/soup-dumplings.jpg",
+  "new": "next/photos/cn/xiaolongbao.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "fuzhou",
+   "food",
+   0,
+   "img"
+  ],
+  "old": "images/cn/food/buddha-jumps-over-the-wall.jpg",
+  "new": "next/photos/cn/buddha-jumps-over-the-wall.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "shanghai",
+   "food",
+   1,
+   "img"
+  ],
+  "old": "images/cn/food/pan-fried-buns.jpg",
+  "new": "next/photos/cn/pan-fried-buns.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "nanchang",
+   "food",
+   0,
+   "img"
+  ],
+  "old": "images/cn/food/three-cup-chicken-style.jpg",
+  "new": "next/photos/cn/three-cup-chicken-style.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "xining",
+   "food",
+   0,
+   "img"
+  ],
+  "old": "images/cn/food/yak-meat-dishes.jpg",
+  "new": "next/photos/cn/yak-meat-dishes.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "kunming",
+   "food",
+   2,
+   "img"
+  ],
+  "old": "images/cn/food/yunnan-flower-cakes.jpg",
+  "new": "next/photos/cn/yunnan-flower-cakes.jpg"
+ },
+ {
+  "file": "famous",
+  "path": [
+   "zhengzhou",
+   "spans",
+   0,
+   "people",
+   0,
+   "img"
+  ],
+  "old": null,
+  "new": "next/photos/cn/portrait-bai-juyi.jpg"
+ },
+ {
+  "file": "famous",
+  "path": [
+   "xian",
+   "spans",
+   0,
+   "people",
+   0,
+   "img"
+  ],
+  "old": null,
+  "new": "next/photos/cn/portrait-du-mu.jpg"
+ },
+ {
+  "file": "famous",
+  "path": [
+   "haikou",
+   "spans",
+   0,
+   "people",
+   0,
+   "img"
+  ],
+  "old": null,
+  "new": "next/photos/cn/portrait-hai-rui.jpg"
+ },
+ {
+  "file": "famous",
+  "path": [
+   "tianjin",
+   "spans",
+   0,
+   "people",
+   0,
+   "img"
+  ],
+  "old": null,
+  "new": "next/photos/cn/portrait-li-shutong.jpg"
+ },
+ {
+  "file": "famous",
+  "path": [
+   "nanning",
+   "spans",
+   0,
+   "people",
+   0,
+   "img"
+  ],
+  "old": null,
+  "new": "next/photos/cn/portrait-lu-rongting.jpg"
+ },
+ {
+  "file": "famous",
+  "path": [
+   "changchun",
+   "spans",
+   0,
+   "people",
+   0,
+   "img"
+  ],
+  "old": null,
+  "new": "next/photos/cn/portrait-puyi.jpg"
+ },
+ {
+  "file": "famous",
+  "path": [
+   "changsha",
+   "spans",
+   0,
+   "people",
+   0,
+   "img"
+  ],
+  "old": null,
+  "new": "next/photos/cn/portrait-tian-han.jpg"
+ },
+ {
+  "file": "famous",
+  "path": [
+   "guiyang",
+   "spans",
+   0,
+   "people",
+   0,
+   "img"
+  ],
+  "old": null,
+  "new": "next/photos/cn/portrait-wang-yangming.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "guangzhou",
+   "sights",
+   0,
+   "img"
+  ],
+  "old": "images/cn/sights/chen-clan-academy.jpg",
+  "new": "next/photos/cn/ahnentempel-der-familie-chen-cn-gd.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "CN-GD",
+   "sights",
+   0,
+   "img"
+  ],
+  "old": "images/cn/sights/chen-clan-academy.jpg",
+  "new": "next/photos/cn/ahnentempel-der-familie-chen-cn-gd.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "shenzhen",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/cn/sights/shamian-island.jpg",
+  "new": "next/photos/cn/altstadt-nantou-cn-gd.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "taiyuan",
+   "sights",
+   0,
+   "img"
+  ],
+  "old": "images/cn/sights/pingyao-ancient-city.jpg",
+  "new": "next/photos/cn/altstadt-von-pingyao-cn-sx.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "CN-SX",
+   "sights",
+   0,
+   "img"
+  ],
+  "old": "images/cn/sights/pingyao-ancient-city.jpg",
+  "new": "next/photos/cn/altstadt-von-pingyao-cn-sx.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "xining",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/cn/sights/dongguan-mosque.jpg",
+  "new": "next/photos/cn/dongguan-moschee-cn-qh.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "CN-QH",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/cn/sights/dongguan-mosque.jpg",
+  "new": "next/photos/cn/dongguan-moschee-cn-qh.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "wuhan",
+   "sights",
+   1,
+   "img"
+  ],
+  "old": "images/cn/sights/east-lake.jpg",
+  "new": "next/photos/cn/donghu-see-cn-hb.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "CN-HB",
+   "sights",
+   1,
+   "img"
+  ],
+  "old": "images/cn/sights/east-lake.jpg",
+  "new": "next/photos/cn/donghu-see-cn-hb.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "harbin",
+   "sights",
+   1,
+   "img"
+  ],
+  "old": "images/cn/sights/ice-and-snow-world.jpg",
+  "new": "next/photos/cn/eis-und-schneewelt-cn-hl.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "CN-HL",
+   "sights",
+   1,
+   "img"
+  ],
+  "old": "images/cn/sights/ice-and-snow-world.jpg",
+  "new": "next/photos/cn/eis-und-schneewelt-cn-hl.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "shanghai",
+   "sights",
+   3,
+   "img"
+  ],
+  "old": "images/cn/sights/former-french-concession.jpg",
+  "new": "next/photos/cn/franzoesische-konzession-cn-sh.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "CN-SH",
+   "sights",
+   3,
+   "img"
+  ],
+  "old": "images/cn/sights/former-french-concession.jpg",
+  "new": "next/photos/cn/franzoesische-konzession-cn-sh.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "taiyuan",
+   "sights",
+   3,
+   "img"
+  ],
+  "old": null,
+  "new": "next/photos/cn/jinci-tempel-cn-sx.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "hefei",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/cn/sights/jiuhua-mountain.jpg",
+  "new": "next/photos/cn/jiuhua-berge-cn-ah.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "CN-AH",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/cn/sights/jiuhua-mountain.jpg",
+  "new": "next/photos/cn/jiuhua-berge-cn-ah.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "shenzhen",
+   "sights",
+   1,
+   "img"
+  ],
+  "old": "images/cn/sights/canton-tower.jpg",
+  "new": "next/photos/cn/lianhuashan-park-cn-gd.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "macau",
+   "sights",
+   0,
+   "img"
+  ],
+  "old": "images/cn/sights/ruins-of-st-paul-s.jpg",
+  "new": "next/photos/cn/ruinen-von-st-paul-cn-mo.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "CN-MO",
+   "sights",
+   0,
+   "img"
+  ],
+  "old": "images/cn/sights/ruins-of-st-paul-s.jpg",
+  "new": "next/photos/cn/ruinen-von-st-paul-cn-mo.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "shenzhen",
+   "sights",
+   0,
+   "img"
+  ],
+  "old": "images/cn/sights/chen-clan-academy.jpg",
+  "new": "next/photos/cn/themenpark-window-of-the-world-cn-gd.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "urumqi",
+   "sights",
+   3,
+   "img"
+  ],
+  "old": null,
+  "new": "next/photos/cn/xinjiang-museum-cn-xj.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "lanzhou",
+   "sights",
+   3,
+   "img"
+  ],
+  "old": null,
+  "new": "next/photos/cn/zhongshan-bruecke-cn-gs.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "tianjin",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/cn/sights/five-avenues.jpg",
+  "new": "next/photos/cn/five-avenues.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "CN-TJ",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/cn/sights/five-avenues.jpg",
+  "new": "next/photos/cn/five-avenues.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "nanning",
+   "sights",
+   0,
+   "img"
+  ],
+  "old": "images/cn/sights/li-river.jpg",
+  "new": "next/photos/cn/li-river.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "CN-GX",
+   "sights",
+   0,
+   "img"
+  ],
+  "old": "images/cn/sights/li-river.jpg",
+  "new": "next/photos/cn/li-river.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "xian",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/cn/sights/muslim-quarter.jpg",
+  "new": "next/photos/cn/muslim-quarter.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "CN-SN",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/cn/sights/muslim-quarter.jpg",
+  "new": "next/photos/cn/muslim-quarter.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "changsha",
+   "sights",
+   1,
+   "img"
+  ],
+  "old": "images/cn/sights/orange-island.jpg",
+  "new": "next/photos/cn/orange-island.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "CN-HN",
+   "sights",
+   1,
+   "img"
+  ],
+  "old": "images/cn/sights/orange-island.jpg",
+  "new": "next/photos/cn/orange-island.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "harbin",
+   "sights",
+   0,
+   "img"
+  ],
+  "old": "images/cn/sights/saint-sophia-cathedral.jpg",
+  "new": "next/photos/cn/saint-sophia-cathedral.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "CN-HL",
+   "sights",
+   0,
+   "img"
+  ],
+  "old": "images/cn/sights/saint-sophia-cathedral.jpg",
+  "new": "next/photos/cn/saint-sophia-cathedral.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "nanchang",
+   "sights",
+   0,
+   "img"
+  ],
+  "old": "images/cn/sights/tengwang-pavilion.jpg",
+  "new": "next/photos/cn/tengwang-pavilion.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "CN-JX",
+   "sights",
+   0,
+   "img"
+  ],
+  "old": "images/cn/sights/tengwang-pavilion.jpg",
+  "new": "next/photos/cn/tengwang-pavilion.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "hangzhou",
+   "sights",
+   0,
+   "img"
+  ],
+  "old": "images/cn/sights/west-lake.jpg",
+  "new": "next/photos/cn/west-lake.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "CN-ZJ",
+   "sights",
+   0,
+   "img"
+  ],
+  "old": "images/cn/sights/west-lake.jpg",
+  "new": "next/photos/cn/west-lake.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "wuhan",
+   "sights",
+   0,
+   "img"
+  ],
+  "old": "images/cn/sights/yellow-crane-tower.jpg",
+  "new": "next/photos/cn/yellow-crane-tower.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "CN-HB",
+   "sights",
+   0,
+   "img"
+  ],
+  "old": "images/cn/sights/yellow-crane-tower.jpg",
+  "new": "next/photos/cn/yellow-crane-tower.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "hefei",
+   "sights",
+   0,
+   "img"
+  ],
+  "old": "images/cn/sights/yellow-mountain.jpg",
+  "new": "next/photos/cn/yellow-mountain.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "CN-AH",
+   "sights",
+   0,
+   "img"
+  ],
+  "old": "images/cn/sights/yellow-mountain.jpg",
+  "new": "next/photos/cn/yellow-mountain.jpg"
+ }
+]

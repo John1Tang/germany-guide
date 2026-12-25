@@ -1,0 +1,2715 @@
+{
+ "images/us/famous/abraham-lincoln.jpg": [
+  {
+   "h": 315,
+   "src": "img/us/famous-abraham-lincoln-240.webp",
+   "w": 240
+  }
+ ],
+ "images/us/famous/alexander-hamilton.jpg": [
+  {
+   "h": 364,
+   "src": "img/us/famous-alexander-hamilton-240.webp",
+   "w": 240
+  }
+ ],
+ "images/us/famous/antonin-scalia.jpg": [
+  {
+   "h": 300,
+   "src": "img/us/famous-antonin-scalia-240.webp",
+   "w": 240
+  }
+ ],
+ "images/us/famous/barack-obama.jpg": [
+  {
+   "h": 300,
+   "src": "img/us/famous-barack-obama-240.webp",
+   "w": 240
+  }
+ ],
+ "images/us/famous/barbara-jordan.jpg": [
+  {
+   "h": 301,
+   "src": "img/us/famous-barbara-jordan-240.webp",
+   "w": 240
+  }
+ ],
+ "images/us/famous/benjamin-franklin.jpg": [
+  {
+   "h": 302,
+   "src": "img/us/famous-benjamin-franklin-240.webp",
+   "w": 240
+  }
+ ],
+ "images/us/famous/bill-clinton.jpg": [
+  {
+   "h": 320,
+   "src": "img/us/famous-bill-clinton-240.webp",
+   "w": 240
+  }
+ ],
+ "images/us/famous/brigham-young.jpg": [
+  {
+   "h": 321,
+   "src": "img/us/famous-brigham-young-240.webp",
+   "w": 240
+  }
+ ],
+ "images/us/famous/cesar-chavez.jpg": [
+  {
+   "h": 300,
+   "src": "img/us/famous-cesar-chavez-240.webp",
+   "w": 240
+  }
+ ],
+ "images/us/famous/charles-curtis.jpg": [
+  {
+   "h": 317,
+   "src": "img/us/famous-charles-curtis-240.webp",
+   "w": 240
+  }
+ ],
+ "images/us/famous/christa-mcauliffe.jpg": [
+  {
+   "h": 301,
+   "src": "img/us/famous-christa-mcauliffe-240.webp",
+   "w": 240
+  }
+ ],
+ "images/us/famous/dat-so-la-lee.jpg": [
+  {
+   "h": 248,
+   "src": "img/us/famous-dat-so-la-lee-240.webp",
+   "w": 240
+  }
+ ],
+ "images/us/famous/dolly-parton.jpg": [
+  {
+   "h": 308,
+   "src": "img/us/famous-dolly-parton-240.webp",
+   "w": 240
+  }
+ ],
+ "images/us/famous/duke-ellington.jpg": [
+  {
+   "h": 184,
+   "src": "img/us/famous-duke-ellington-240.webp",
+   "w": 240
+  }
+ ],
+ "images/us/famous/eleanor-roosevelt.jpg": [
+  {
+   "h": 188,
+   "src": "img/us/famous-eleanor-roosevelt-240.webp",
+   "w": 240
+  }
+ ],
+ "images/us/famous/elizabeth-peratrovich.jpg": [
+  {
+   "h": 240,
+   "src": "img/us/famous-elizabeth-peratrovich-240.webp",
+   "w": 240
+  }
+ ],
+ "images/us/famous/enrico-fermi.jpg": [
+  {
+   "h": 157,
+   "src": "img/us/famous-enrico-fermi-240.webp",
+   "w": 240
+  }
+ ],
+ "images/us/famous/f-scott-fitzgerald.jpg": [
+  {
+   "h": 320,
+   "src": "img/us/famous-f-scott-fitzgerald-240.webp",
+   "w": 240
+  }
+ ],
+ "images/us/famous/frederick-douglass.jpg": [
+  {
+   "h": 345,
+   "src": "img/us/famous-frederick-douglass-240.webp",
+   "w": 240
+  }
+ ],
+ "images/us/famous/gary-locke.jpg": [
+  {
+   "h": 232,
+   "src": "img/us/famous-gary-locke-175.webp",
+   "w": 175
+  }
+ ],
+ "images/us/famous/georgia-o-keeffe.jpg": [
+  {
+   "h": 294,
+   "src": "img/us/famous-georgia-o-keeffe-240.webp",
+   "w": 240
+  }
+ ],
+ "images/us/famous/hedy-lamarr.jpg": [
+  {
+   "h": 301,
+   "src": "img/us/famous-hedy-lamarr-240.webp",
+   "w": 240
+  }
+ ],
+ "images/us/famous/henry-clay.jpg": [
+  {
+   "h": 306,
+   "src": "img/us/famous-henry-clay-240.webp",
+   "w": 240
+  }
+ ],
+ "images/us/famous/herbert-hoover.jpg": [
+  {
+   "h": 294,
+   "src": "img/us/famous-herbert-hoover-240.webp",
+   "w": 240
+  }
+ ],
+ "images/us/famous/hp-lovecraft.jpg": [
+  {
+   "h": 333,
+   "src": "img/us/famous-hp-lovecraft-240.webp",
+   "w": 240
+  }
+ ],
+ "images/us/famous/huey-long.jpg": [
+  {
+   "h": 198,
+   "src": "img/us/famous-huey-long-240.webp",
+   "w": 240
+  }
+ ],
+ "images/us/famous/james-g-blaine.jpg": [
+  {
+   "h": 288,
+   "src": "img/us/famous-james-g-blaine-240.webp",
+   "w": 240
+  }
+ ],
+ "images/us/famous/james-thurber.jpg": [
+  {
+   "h": 311,
+   "src": "img/us/famous-james-thurber-240.webp",
+   "w": 240
+  }
+ ],
+ "images/us/famous/jane-addams.jpg": [
+  {
+   "h": 352,
+   "src": "img/us/famous-jane-addams-240.webp",
+   "w": 240
+  }
+ ],
+ "images/us/famous/joan-didion.jpg": [
+  {
+   "h": 239,
+   "src": "img/us/famous-joan-didion-240.webp",
+   "w": 240
+  }
+ ],
+ "images/us/famous/john-adams.jpg": [
+  {
+   "h": 291,
+   "src": "img/us/famous-john-adams-240.webp",
+   "w": 240
+  }
+ ],
+ "images/us/famous/john-dickinson.jpg": [
+  {
+   "h": 340,
+   "src": "img/us/famous-john-dickinson-240.webp",
+   "w": 240
+  }
+ ],
+ "images/us/famous/jonas-salk.jpg": [
+  {
+   "h": 300,
+   "src": "img/us/famous-jonas-salk-240.webp",
+   "w": 240
+  }
+ ],
+ "images/us/famous/kurt-cobain.jpg": [
+  {
+   "h": 320,
+   "src": "img/us/famous-kurt-cobain-240.webp",
+   "w": 240
+  }
+ ],
+ "images/us/famous/kurt-vonnegut.jpg": [
+  {
+   "h": 331,
+   "src": "img/us/famous-kurt-vonnegut-240.webp",
+   "w": 240
+  }
+ ],
+ "images/us/famous/lili-uokalani.jpg": [
+  {
+   "h": 315,
+   "src": "img/us/famous-lili-uokalani-240.webp",
+   "w": 240
+  }
+ ],
+ "images/us/famous/louis-armstrong.jpg": [
+  {
+   "h": 177,
+   "src": "img/us/famous-louis-armstrong-240.webp",
+   "w": 240
+  }
+ ],
+ "images/us/famous/maggie-l-walker.jpg": [
+  {
+   "h": 336,
+   "src": "img/us/famous-maggie-l-walker-240.webp",
+   "w": 240
+  }
+ ],
+ "images/us/famous/magic-johnson.jpg": [
+  {
+   "h": 469,
+   "src": "img/us/famous-magic-johnson-240.webp",
+   "w": 240
+  }
+ ],
+ "images/us/famous/mark-twain.jpg": [
+  {
+   "h": 337,
+   "src": "img/us/famous-mark-twain-240.webp",
+   "w": 240
+  }
+ ],
+ "images/us/famous/martin-luther-king-jr.jpg": [
+  {
+   "h": 357,
+   "src": "img/us/famous-martin-luther-king-jr-240.webp",
+   "w": 240
+  }
+ ],
+ "images/us/famous/medgar-evers.jpg": [
+  {
+   "h": 308,
+   "src": "img/us/famous-medgar-evers-240.webp",
+   "w": 240
+  }
+ ],
+ "images/us/famous/nellie-tayloe-ross.jpg": [
+  {
+   "h": 294,
+   "src": "img/us/famous-nellie-tayloe-ross-240.webp",
+   "w": 240
+  }
+ ],
+ "images/us/famous/octavia-e-butler.jpg": [
+  {
+   "h": 184,
+   "src": "img/us/famous-octavia-e-butler-240.webp",
+   "w": 240
+  }
+ ],
+ "images/us/famous/ralph-ellison.jpg": [
+  {
+   "h": 270,
+   "src": "img/us/famous-ralph-ellison-240.webp",
+   "w": 240
+  }
+ ],
+ "images/us/famous/robert-m-la-follette.jpg": [
+  {
+   "h": 315,
+   "src": "img/us/famous-robert-m-la-follette-240.webp",
+   "w": 240
+  }
+ ],
+ "images/us/famous/rosa-parks.jpg": [
+  {
+   "h": 345,
+   "src": "img/us/famous-rosa-parks-240.webp",
+   "w": 240
+  }
+ ],
+ "images/us/famous/sacagawea.jpg": [
+  {
+   "h": 339,
+   "src": "img/us/famous-sacagawea-240.webp",
+   "w": 240
+  }
+ ],
+ "images/us/famous/theodore-roosevelt.jpg": [
+  {
+   "h": 286,
+   "src": "img/us/famous-theodore-roosevelt-240.webp",
+   "w": 240
+  }
+ ],
+ "images/us/famous/willa-cather.jpg": [
+  {
+   "h": 327,
+   "src": "img/us/famous-willa-cather-240.webp",
+   "w": 240
+  }
+ ],
+ "images/us/famous/woodrow-wilson.jpg": [
+  {
+   "h": 299,
+   "src": "img/us/famous-woodrow-wilson-240.webp",
+   "w": 240
+  }
+ ],
+ "images/us/food/alabama-white-barbecue.jpg": [
+  {
+   "h": 319,
+   "src": "img/us/food-alabama-white-barbecue-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/apple-butter-toast.jpg": [
+  {
+   "h": 480,
+   "src": "img/us/food-apple-butter-toast-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/apple-pie.jpg": [
+  {
+   "h": 360,
+   "src": "img/us/food-apple-pie-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/bagel.jpg": [
+  {
+   "h": 331,
+   "src": "img/us/food-bagel-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/baked-idaho-potato.jpg": [
+  {
+   "h": 324,
+   "src": "img/us/food-baked-idaho-potato-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/barbecue-brisket.jpg": [
+  {
+   "h": 360,
+   "src": "img/us/food-barbecue-brisket-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/bierocks.jpg": [
+  {
+   "h": 313,
+   "src": "img/us/food-bierocks-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/bison-burger.jpg": [
+  {
+   "h": 450,
+   "src": "img/us/food-bison-burger-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/boiled-peanuts.jpg": [
+  {
+   "h": 360,
+   "src": "img/us/food-boiled-peanuts-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/bourbon-balls.jpg": [
+  {
+   "h": 393,
+   "src": "img/us/food-bourbon-balls-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/breakfast-tacos.jpg": [
+  {
+   "h": 640,
+   "src": "img/us/food-breakfast-tacos-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/california-burrito.jpg": [
+  {
+   "h": 360,
+   "src": "img/us/food-california-burrito-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/cheese-curds.jpg": [
+  {
+   "h": 360,
+   "src": "img/us/food-cheese-curds-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/chicken-and-waffles.jpg": [
+  {
+   "h": 270,
+   "src": "img/us/food-chicken-and-waffles-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/chicken-fried-steak.jpg": [
+  {
+   "h": 360,
+   "src": "img/us/food-chicken-fried-steak-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/chicken-riggies.jpg": [
+  {
+   "h": 274,
+   "src": "img/us/food-chicken-riggies-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/chislic.jpg": [
+  {
+   "h": 319,
+   "src": "img/us/food-chislic-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/chocolate-gravy-biscuits.jpg": [
+  {
+   "h": 360,
+   "src": "img/us/food-chocolate-gravy-biscuits-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/cider-doughnut.jpg": [
+  {
+   "h": 300,
+   "src": "img/us/food-cider-doughnut-400.webp",
+   "w": 400
+  }
+ ],
+ "images/us/food/cincinnati-chili.jpg": [
+  {
+   "h": 640,
+   "src": "img/us/food-cincinnati-chili-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/clam-chowder.jpg": [
+  {
+   "h": 360,
+   "src": "img/us/food-clam-chowder-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/coffee-milk.jpg": [
+  {
+   "h": 640,
+   "src": "img/us/food-coffee-milk-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/colorado-green-chili.jpg": [
+  {
+   "h": 358,
+   "src": "img/us/food-colorado-green-chili-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/coney-dog.jpg": [
+  {
+   "h": 260,
+   "src": "img/us/food-coney-dog-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/corn-dog.jpg": [
+  {
+   "h": 360,
+   "src": "img/us/food-corn-dog-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/corn-fed-steak.jpg": [
+  {
+   "h": 320,
+   "src": "img/us/food-corn-fed-steak-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/crab-cakes.jpg": [
+  {
+   "h": 480,
+   "src": "img/us/food-crab-cakes-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/crawfish-touff-e.jpg": [
+  {
+   "h": 318,
+   "src": "img/us/food-crawfish-touff-e-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/deep-dish-pizza.jpg": [
+  {
+   "h": 480,
+   "src": "img/us/food-deep-dish-pizza-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/eastern-north-carolina-barbecue.jpg": [
+  {
+   "h": 69,
+   "src": "img/us/food-eastern-north-carolina-barbecue-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/farmers-market-produce.jpg": [
+  {
+   "h": 270,
+   "src": "img/us/food-farmers-market-produce-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/fried-calamari.jpg": [
+  {
+   "h": 480,
+   "src": "img/us/food-fried-calamari-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/fried-catfish.jpg": [
+  {
+   "h": 448,
+   "src": "img/us/food-fried-catfish-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/geoduck-sashimi.jpg": [
+  {
+   "h": 360,
+   "src": "img/us/food-geoduck-sashimi-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/gumbo.jpg": [
+  {
+   "h": 600,
+   "src": "img/us/food-gumbo-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/half-smoke.jpg": [
+  {
+   "h": 360,
+   "src": "img/us/food-half-smoke-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/horseshoe-sandwich.jpg": [
+  {
+   "h": 188,
+   "src": "img/us/food-horseshoe-sandwich-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/hot-brown.jpg": [
+  {
+   "h": 360,
+   "src": "img/us/food-hot-brown-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/hot-tamales.jpg": [
+  {
+   "h": 320,
+   "src": "img/us/food-hot-tamales-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/idaho-finger-steaks.jpg": [
+  {
+   "h": 640,
+   "src": "img/us/food-idaho-finger-steaks-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/iowa-sweet-corn.jpg": [
+  {
+   "h": 316,
+   "src": "img/us/food-iowa-sweet-corn-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/italian-beef-sandwich.jpg": [
+  {
+   "h": 343,
+   "src": "img/us/food-italian-beef-sandwich-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/juicy-lucy.jpg": [
+  {
+   "h": 360,
+   "src": "img/us/food-juicy-lucy-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/kansas-barbecue.jpg": [
+  {
+   "h": 246,
+   "src": "img/us/food-kansas-barbecue-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/key-lime-pie.jpg": [
+  {
+   "h": 640,
+   "src": "img/us/food-key-lime-pie-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/king-crab.jpg": [
+  {
+   "h": 270,
+   "src": "img/us/food-king-crab-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/knoephla-soup.jpg": [
+  {
+   "h": 440,
+   "src": "img/us/food-knoephla-soup-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/korean-barbecue.jpg": [
+  {
+   "h": 320,
+   "src": "img/us/food-korean-barbecue-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/lobster-roll.jpg": [
+  {
+   "h": 360,
+   "src": "img/us/food-lobster-roll-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/loose-meat-sandwich.jpg": [
+  {
+   "h": 360,
+   "src": "img/us/food-loose-meat-sandwich-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/maple-creemee.jpg": [
+  {
+   "h": 640,
+   "src": "img/us/food-maple-creemee-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/maple-syrup-pancakes.jpg": [
+  {
+   "h": 425,
+   "src": "img/us/food-maple-syrup-pancakes-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/mumbo-sauce-wings.jpg": [
+  {
+   "h": 480,
+   "src": "img/us/food-mumbo-sauce-wings-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/nashville-hot-chicken.jpg": [
+  {
+   "h": 360,
+   "src": "img/us/food-nashville-hot-chicken-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/navajo-taco.jpg": [
+  {
+   "h": 360,
+   "src": "img/us/food-navajo-taco-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/new-haven-apizza.jpg": [
+  {
+   "h": 393,
+   "src": "img/us/food-new-haven-apizza-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/new-york-pizza.jpg": [
+  {
+   "h": 365,
+   "src": "img/us/food-new-york-pizza-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/oklahoma-onion-burger.jpg": [
+  {
+   "h": 360,
+   "src": "img/us/food-oklahoma-onion-burger-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/olympia-oysters.jpg": [
+  {
+   "h": 759,
+   "src": "img/us/food-olympia-oysters-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/pacific-salmon.jpg": [
+  {
+   "h": 215,
+   "src": "img/us/food-pacific-salmon-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/pastrami-sandwich.jpg": [
+  {
+   "h": 360,
+   "src": "img/us/food-pastrami-sandwich-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/peach-cobbler.jpg": [
+  {
+   "h": 360,
+   "src": "img/us/food-peach-cobbler-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/pepperoni-roll.jpg": [
+  {
+   "h": 360,
+   "src": "img/us/food-pepperoni-roll-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/picon-punch.jpg": [
+  {
+   "h": 751,
+   "src": "img/us/food-picon-punch-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/pork-tenderloin-sandwich.jpg": [
+  {
+   "h": 360,
+   "src": "img/us/food-pork-tenderloin-sandwich-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/rocky-mountain-oysters.jpg": [
+  {
+   "h": 360,
+   "src": "img/us/food-rocky-mountain-oysters-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/runza.jpg": [
+  {
+   "h": 320,
+   "src": "img/us/food-runza-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/scrapple.jpg": [
+  {
+   "h": 600,
+   "src": "img/us/food-scrapple-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/shoofly-pie.jpg": [
+  {
+   "h": 320,
+   "src": "img/us/food-shoofly-pie-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/shrimp-and-grits.jpg": [
+  {
+   "h": 360,
+   "src": "img/us/food-shrimp-and-grits-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/soft-pretzel.jpg": [
+  {
+   "h": 605,
+   "src": "img/us/food-soft-pretzel-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/sonoran-hot-dog.jpg": [
+  {
+   "h": 319,
+   "src": "img/us/food-sonoran-hot-dog-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/st-louis-style-ribs.jpg": [
+  {
+   "h": 640,
+   "src": "img/us/food-st-louis-style-ribs-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/stacked-enchiladas.jpg": [
+  {
+   "h": 319,
+   "src": "img/us/food-stacked-enchiladas-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/steamed-cheeseburger.jpg": [
+  {
+   "h": 320,
+   "src": "img/us/food-steamed-cheeseburger-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/sugar-cream-pie.jpg": [
+  {
+   "h": 640,
+   "src": "img/us/food-sugar-cream-pie-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/sweet-potato-pie.jpg": [
+  {
+   "h": 360,
+   "src": "img/us/food-sweet-potato-pie-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/taylor-ham-breakfast-sandwich.jpg": [
+  {
+   "h": 369,
+   "src": "img/us/food-taylor-ham-breakfast-sandwich-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/toasted-ravioli.jpg": [
+  {
+   "h": 360,
+   "src": "img/us/food-toasted-ravioli-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/trenton-tomato-pie.jpg": [
+  {
+   "h": 360,
+   "src": "img/us/food-trenton-tomato-pie-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/upper-peninsula-pasty.jpg": [
+  {
+   "h": 705,
+   "src": "img/us/food-upper-peninsula-pasty-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/vermont-cheddar.jpg": [
+  {
+   "h": 343,
+   "src": "img/us/food-vermont-cheddar-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/walleye.jpg": [
+  {
+   "h": 273,
+   "src": "img/us/food-walleye-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/food/whoopie-pie.jpg": [
+  {
+   "h": 640,
+   "src": "img/us/food-whoopie-pie-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/16th-street-mall.jpg": [
+  {
+   "h": 640,
+   "src": "img/us/sights-16th-street-mall-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/alabama-state-capitol.jpg": [
+  {
+   "h": 384,
+   "src": "img/us/sights-alabama-state-capitol-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/alaska-state-capitol.jpg": [
+  {
+   "h": 294,
+   "src": "img/us/sights-alaska-state-capitol-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/arizona-state-capitol.jpg": [
+  {
+   "h": 332,
+   "src": "img/us/sights-arizona-state-capitol-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/arkansas-state-capitol.jpg": [
+  {
+   "h": 193,
+   "src": "img/us/sights-arkansas-state-capitol-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/boston-common.jpg": [
+  {
+   "h": 300,
+   "src": "img/us/sights-boston-common-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/brooklyn-bridge.jpg": [
+  {
+   "h": 314,
+   "src": "img/us/sights-brooklyn-bridge-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/california-state-capitol.jpg": [
+  {
+   "h": 300,
+   "src": "img/us/sights-california-state-capitol-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/camelback-mountain.jpg": [
+  {
+   "h": 360,
+   "src": "img/us/sights-camelback-mountain-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/central-park.jpg": [
+  {
+   "h": 335,
+   "src": "img/us/sights-central-park-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/colorado-state-capitol.jpg": [
+  {
+   "h": 320,
+   "src": "img/us/sights-colorado-state-capitol-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/concord-downtown.jpg": [
+  {
+   "h": 253,
+   "src": "img/us/sights-concord-downtown-313.webp",
+   "w": 313
+  }
+ ],
+ "images/us/sights/connecticut-state-capitol.jpg": [
+  {
+   "h": 360,
+   "src": "img/us/sights-connecticut-state-capitol-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/delaware-state-capitol.jpg": [
+  {
+   "h": 360,
+   "src": "img/us/sights-delaware-state-capitol-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/desert-botanical-garden.jpg": [
+  {
+   "h": 320,
+   "src": "img/us/sights-desert-botanical-garden-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/diamond-head.jpg": [
+  {
+   "h": 320,
+   "src": "img/us/sights-diamond-head-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/empire-state-building.jpg": [
+  {
+   "h": 361,
+   "src": "img/us/sights-empire-state-building-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/faneuil-hall.jpg": [
+  {
+   "h": 693,
+   "src": "img/us/sights-faneuil-hall-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/florida-state-capitol.jpg": [
+  {
+   "h": 680,
+   "src": "img/us/sights-florida-state-capitol-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/freedom-trail.jpg": [
+  {
+   "h": 319,
+   "src": "img/us/sights-freedom-trail-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/georgia-state-capitol.jpg": [
+  {
+   "h": 311,
+   "src": "img/us/sights-georgia-state-capitol-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/griffith-observatory.jpg": [
+  {
+   "h": 320,
+   "src": "img/us/sights-griffith-observatory-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/harvard-yard.jpg": [
+  {
+   "h": 320,
+   "src": "img/us/sights-harvard-yard-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/hawaii-state-capitol.jpg": [
+  {
+   "h": 320,
+   "src": "img/us/sights-hawaii-state-capitol-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/historic-centre-of-austin.jpg": [
+  {
+   "h": 369,
+   "src": "img/us/sights-historic-centre-of-austin-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/historic-centre-of-columbia.jpg": [
+  {
+   "h": 345,
+   "src": "img/us/sights-historic-centre-of-columbia-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/historic-centre-of-indianapolis.jpg": [
+  {
+   "h": 409,
+   "src": "img/us/sights-historic-centre-of-indianapolis-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/historic-centre-of-jefferson-city.jpg": [
+  {
+   "h": 340,
+   "src": "img/us/sights-historic-centre-of-jefferson-city-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/historic-centre-of-lansing.jpg": [
+  {
+   "h": 360,
+   "src": "img/us/sights-historic-centre-of-lansing-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/historic-centre-of-saint-paul.jpg": [
+  {
+   "h": 320,
+   "src": "img/us/sights-historic-centre-of-saint-paul-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/historic-centre-of-washington-d-c.jpg": [
+  {
+   "h": 321,
+   "src": "img/us/sights-historic-centre-of-washington-d-c-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/idaho-state-capitol.jpg": [
+  {
+   "h": 343,
+   "src": "img/us/sights-idaho-state-capitol-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/illinois-state-capitol.jpg": [
+  {
+   "h": 381,
+   "src": "img/us/sights-illinois-state-capitol-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/indiana-state-capitol.jpg": [
+  {
+   "h": 475,
+   "src": "img/us/sights-indiana-state-capitol-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/iowa-state-capitol.jpg": [
+  {
+   "h": 224,
+   "src": "img/us/sights-iowa-state-capitol-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/kalifornien-state-capitol.jpg": [
+  {
+   "h": 300,
+   "src": "img/us/sights-california-state-capitol-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/kansas-state-capitol.jpg": [
+  {
+   "h": 360,
+   "src": "img/us/sights-kansas-state-capitol-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/kentucky-state-capitol.jpg": [
+  {
+   "h": 343,
+   "src": "img/us/sights-kentucky-state-capitol-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/lady-bird-lake.jpg": [
+  {
+   "h": 320,
+   "src": "img/us/sights-lady-bird-lake-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/lincoln-memorial.jpg": [
+  {
+   "h": 207,
+   "src": "img/us/sights-lincoln-memorial-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/louisiana-state-capitol.jpg": [
+  {
+   "h": 519,
+   "src": "img/us/sights-louisiana-state-capitol-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/maine-state-capitol.jpg": [
+  {
+   "h": 640,
+   "src": "img/us/sights-maine-state-capitol-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/maryland-state-capitol.jpg": [
+  {
+   "h": 406,
+   "src": "img/us/sights-maryland-state-capitol-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/massachusetts-state-capitol.jpg": [
+  {
+   "h": 320,
+   "src": "img/us/sights-massachusetts-state-capitol-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/mendenhall-glacier.jpg": [
+  {
+   "h": 320,
+   "src": "img/us/sights-mendenhall-glacier-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/michigan-state-capitol.jpg": [
+  {
+   "h": 285,
+   "src": "img/us/sights-michigan-state-capitol-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/millennium-park.jpg": [
+  {
+   "h": 610,
+   "src": "img/us/sights-millennium-park-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/minnesota-state-capitol.jpg": [
+  {
+   "h": 288,
+   "src": "img/us/sights-minnesota-state-capitol-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/mississippi-state-capitol.jpg": [
+  {
+   "h": 360,
+   "src": "img/us/sights-mississippi-state-capitol-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/missouri-state-capitol.jpg": [
+  {
+   "h": 707,
+   "src": "img/us/sights-missouri-state-capitol-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/mlk-national-historical-park.jpg": [
+  {
+   "h": 360,
+   "src": "img/us/sights-mlk-national-historical-park-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/montana-state-capitol.jpg": [
+  {
+   "h": 314,
+   "src": "img/us/sights-montana-state-capitol-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/mount-roberts-tramway.jpg": [
+  {
+   "h": 410,
+   "src": "img/us/sights-mount-roberts-tramway-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/national-mall.jpg": [
+  {
+   "h": 313,
+   "src": "img/us/sights-national-mall-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/navy-pier.jpg": [
+  {
+   "h": 320,
+   "src": "img/us/sights-navy-pier-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/nevada-state-capitol.jpg": [
+  {
+   "h": 354,
+   "src": "img/us/sights-nevada-state-capitol-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/new-hampshire-state-capitol.jpg": [
+  {
+   "h": 414,
+   "src": "img/us/sights-new-hampshire-state-capitol-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/new-jersey-state-capitol.jpg": [
+  {
+   "h": 290,
+   "src": "img/us/sights-new-jersey-state-capitol-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/new-mexico-state-capitol.jpg": [
+  {
+   "h": 320,
+   "src": "img/us/sights-new-mexico-state-capitol-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/new-york-state-capitol.jpg": [
+  {
+   "h": 773,
+   "src": "img/us/sights-new-york-state-capitol-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/north-carolina-state-capitol.jpg": [
+  {
+   "h": 360,
+   "src": "img/us/sights-north-carolina-state-capitol-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/north-dakota-state-capitol.jpg": [
+  {
+   "h": 332,
+   "src": "img/us/sights-north-dakota-state-capitol-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/ohio-state-capitol.jpg": [
+  {
+   "h": 308,
+   "src": "img/us/sights-ohio-state-capitol-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/oklahoma-state-capitol.jpg": [
+  {
+   "h": 320,
+   "src": "img/us/sights-oklahoma-state-capitol-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/old-sacramento.jpg": [
+  {
+   "h": 270,
+   "src": "img/us/sights-old-sacramento-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/oregon-state-capitol.jpg": [
+  {
+   "h": 364,
+   "src": "img/us/sights-oregon-state-capitol-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/pearl-harbor.jpg": [
+  {
+   "h": 384,
+   "src": "img/us/sights-pearl-harbor-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/pennsylvania-state-capitol.jpg": [
+  {
+   "h": 759,
+   "src": "img/us/sights-pennsylvania-state-capitol-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/red-rocks-amphitheatre.jpg": [
+  {
+   "h": 357,
+   "src": "img/us/sights-red-rocks-amphitheatre-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/rhode-island-state-capitol.jpg": [
+  {
+   "h": 360,
+   "src": "img/us/sights-rhode-island-state-capitol-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/santa-monica-pier.jpg": [
+  {
+   "h": 640,
+   "src": "img/us/sights-santa-monica-pier-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/smithsonian-museums.jpg": [
+  {
+   "h": 748,
+   "src": "img/us/sights-smithsonian-museums-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/south-carolina-state-capitol.jpg": [
+  {
+   "h": 308,
+   "src": "img/us/sights-south-carolina-state-capitol-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/south-congress-avenue.jpg": [
+  {
+   "h": 320,
+   "src": "img/us/sights-south-congress-avenue-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/south-dakota-state-capitol.jpg": [
+  {
+   "h": 273,
+   "src": "img/us/sights-south-dakota-state-capitol-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/statue-of-liberty.jpg": [
+  {
+   "h": 360,
+   "src": "img/us/sights-statue-of-liberty-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/tennessee-state-capitol.jpg": [
+  {
+   "h": 640,
+   "src": "img/us/sights-tennessee-state-capitol-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/texas-state-capitol.jpg": [
+  {
+   "h": 320,
+   "src": "img/us/sights-texas-state-capitol-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/united-states-capitol.jpg": [
+  {
+   "h": 535,
+   "src": "img/us/sights-united-states-capitol-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/utah-state-capitol.jpg": [
+  {
+   "h": 320,
+   "src": "img/us/sights-utah-state-capitol-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/vermont-state-capitol.jpg": [
+  {
+   "h": 343,
+   "src": "img/us/sights-vermont-state-capitol-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/virginia-state-capitol.jpg": [
+  {
+   "h": 480,
+   "src": "img/us/sights-virginia-state-capitol-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/waikiki-beach.jpg": [
+  {
+   "h": 319,
+   "src": "img/us/sights-waikiki-beach-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/washington-state-capitol.jpg": [
+  {
+   "h": 866,
+   "src": "img/us/sights-washington-state-capitol-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/west-virginia-state-capitol.jpg": [
+  {
+   "h": 320,
+   "src": "img/us/sights-west-virginia-state-capitol-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/willis-tower-view.jpg": [
+  {
+   "h": 762,
+   "src": "img/us/sights-willis-tower-view-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/wisconsin-state-capitol.jpg": [
+  {
+   "h": 360,
+   "src": "img/us/sights-wisconsin-state-capitol-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/sights/wyoming-state-capitol.jpg": [
+  {
+   "h": 360,
+   "src": "img/us/sights-wyoming-state-capitol-480.webp",
+   "w": 480
+  }
+ ],
+ "images/us/streets/albany.jpg": [
+  {
+   "h": 360,
+   "src": "img/us/streets-albany-480.webp",
+   "w": 480
+  },
+  {
+   "h": 600,
+   "src": "img/us/streets-albany-800.webp",
+   "w": 800
+  }
+ ],
+ "images/us/streets/annapolis.jpg": [
+  {
+   "h": 360,
+   "src": "img/us/streets-annapolis-480.webp",
+   "w": 480
+  },
+  {
+   "h": 600,
+   "src": "img/us/streets-annapolis-800.webp",
+   "w": 800
+  }
+ ],
+ "images/us/streets/atlanta.jpg": [
+  {
+   "h": 360,
+   "src": "img/us/streets-atlanta-480.webp",
+   "w": 480
+  },
+  {
+   "h": 600,
+   "src": "img/us/streets-atlanta-800.webp",
+   "w": 800
+  }
+ ],
+ "images/us/streets/augusta-me.jpg": [
+  {
+   "h": 640,
+   "src": "img/us/streets-augusta-me-480.webp",
+   "w": 480
+  },
+  {
+   "h": 1067,
+   "src": "img/us/streets-augusta-me-800.webp",
+   "w": 800
+  }
+ ],
+ "images/us/streets/austin.jpg": [
+  {
+   "h": 320,
+   "src": "img/us/streets-austin-480.webp",
+   "w": 480
+  },
+  {
+   "h": 534,
+   "src": "img/us/streets-austin-800.webp",
+   "w": 800
+  }
+ ],
+ "images/us/streets/baton-rouge.jpg": [
+  {
+   "h": 319,
+   "src": "img/us/streets-baton-rouge-480.webp",
+   "w": 480
+  },
+  {
+   "h": 532,
+   "src": "img/us/streets-baton-rouge-800.webp",
+   "w": 800
+  }
+ ],
+ "images/us/streets/bismarck.jpg": [
+  {
+   "h": 267,
+   "src": "img/us/streets-bismarck-480.webp",
+   "w": 480
+  },
+  {
+   "h": 445,
+   "src": "img/us/streets-bismarck-800.webp",
+   "w": 800
+  }
+ ],
+ "images/us/streets/boise.jpg": [
+  {
+   "h": 320,
+   "src": "img/us/streets-boise-480.webp",
+   "w": 480
+  },
+  {
+   "h": 534,
+   "src": "img/us/streets-boise-800.webp",
+   "w": 800
+  }
+ ],
+ "images/us/streets/boston.jpg": [
+  {
+   "h": 300,
+   "src": "img/us/streets-boston-480.webp",
+   "w": 480
+  },
+  {
+   "h": 500,
+   "src": "img/us/streets-boston-800.webp",
+   "w": 800
+  }
+ ],
+ "images/us/streets/carson-city.jpg": [
+  {
+   "h": 360,
+   "src": "img/us/streets-carson-city-480.webp",
+   "w": 480
+  },
+  {
+   "h": 600,
+   "src": "img/us/streets-carson-city-800.webp",
+   "w": 800
+  }
+ ],
+ "images/us/streets/charleston-wv.jpg": [
+  {
+   "h": 640,
+   "src": "img/us/streets-charleston-wv-480.webp",
+   "w": 480
+  },
+  {
+   "h": 1067,
+   "src": "img/us/streets-charleston-wv-800.webp",
+   "w": 800
+  }
+ ],
+ "images/us/streets/cheyenne.jpg": [
+  {
+   "h": 360,
+   "src": "img/us/streets-cheyenne-480.webp",
+   "w": 480
+  },
+  {
+   "h": 600,
+   "src": "img/us/streets-cheyenne-800.webp",
+   "w": 800
+  }
+ ],
+ "images/us/streets/chicago.jpg": [
+  {
+   "h": 321,
+   "src": "img/us/streets-chicago-480.webp",
+   "w": 480
+  },
+  {
+   "h": 535,
+   "src": "img/us/streets-chicago-800.webp",
+   "w": 800
+  }
+ ],
+ "images/us/streets/columbia-sc.jpg": [
+  {
+   "h": 304,
+   "src": "img/us/streets-columbia-sc-480.webp",
+   "w": 480
+  },
+  {
+   "h": 508,
+   "src": "img/us/streets-columbia-sc-800.webp",
+   "w": 800
+  }
+ ],
+ "images/us/streets/columbus.jpg": [
+  {
+   "h": 320,
+   "src": "img/us/streets-columbus-480.webp",
+   "w": 480
+  },
+  {
+   "h": 533,
+   "src": "img/us/streets-columbus-800.webp",
+   "w": 800
+  }
+ ],
+ "images/us/streets/concord.jpg": [
+  {
+   "h": 310,
+   "src": "img/us/streets-concord-480.webp",
+   "w": 480
+  },
+  {
+   "h": 502,
+   "src": "img/us/streets-concord-778.webp",
+   "w": 778
+  }
+ ],
+ "images/us/streets/denver.jpg": [
+  {
+   "h": 480,
+   "src": "img/us/streets-denver-480.webp",
+   "w": 480
+  },
+  {
+   "h": 800,
+   "src": "img/us/streets-denver-800.webp",
+   "w": 800
+  }
+ ],
+ "images/us/streets/des-moines.jpg": [
+  {
+   "h": 320,
+   "src": "img/us/streets-des-moines-480.webp",
+   "w": 480
+  },
+  {
+   "h": 534,
+   "src": "img/us/streets-des-moines-800.webp",
+   "w": 800
+  }
+ ],
+ "images/us/streets/dover.jpg": [
+  {
+   "h": 320,
+   "src": "img/us/streets-dover-480.webp",
+   "w": 480
+  },
+  {
+   "h": 533,
+   "src": "img/us/streets-dover-800.webp",
+   "w": 800
+  }
+ ],
+ "images/us/streets/frankfort.jpg": [
+  {
+   "h": 306,
+   "src": "img/us/streets-frankfort-480.webp",
+   "w": 480
+  },
+  {
+   "h": 510,
+   "src": "img/us/streets-frankfort-800.webp",
+   "w": 800
+  }
+ ],
+ "images/us/streets/harrisburg.jpg": [
+  {
+   "h": 360,
+   "src": "img/us/streets-harrisburg-480.webp",
+   "w": 480
+  },
+  {
+   "h": 600,
+   "src": "img/us/streets-harrisburg-800.webp",
+   "w": 800
+  }
+ ],
+ "images/us/streets/hartford.jpg": [
+  {
+   "h": 374,
+   "src": "img/us/streets-hartford-480.webp",
+   "w": 480
+  },
+  {
+   "h": 623,
+   "src": "img/us/streets-hartford-800.webp",
+   "w": 800
+  }
+ ],
+ "images/us/streets/helena.jpg": [
+  {
+   "h": 332,
+   "src": "img/us/streets-helena-480.webp",
+   "w": 480
+  },
+  {
+   "h": 553,
+   "src": "img/us/streets-helena-800.webp",
+   "w": 800
+  }
+ ],
+ "images/us/streets/honolulu.jpg": [
+  {
+   "h": 360,
+   "src": "img/us/streets-honolulu-480.webp",
+   "w": 480
+  },
+  {
+   "h": 600,
+   "src": "img/us/streets-honolulu-800.webp",
+   "w": 800
+  }
+ ],
+ "images/us/streets/indianapolis.jpg": [
+  {
+   "h": 320,
+   "src": "img/us/streets-indianapolis-480.webp",
+   "w": 480
+  },
+  {
+   "h": 533,
+   "src": "img/us/streets-indianapolis-800.webp",
+   "w": 800
+  }
+ ],
+ "images/us/streets/jackson.jpg": [
+  {
+   "h": 360,
+   "src": "img/us/streets-jackson-480.webp",
+   "w": 480
+  },
+  {
+   "h": 600,
+   "src": "img/us/streets-jackson-800.webp",
+   "w": 800
+  }
+ ],
+ "images/us/streets/jefferson-city.jpg": [
+  {
+   "h": 353,
+   "src": "img/us/streets-jefferson-city-480.webp",
+   "w": 480
+  },
+  {
+   "h": 589,
+   "src": "img/us/streets-jefferson-city-800.webp",
+   "w": 800
+  }
+ ],
+ "images/us/streets/juneau.jpg": [
+  {
+   "h": 320,
+   "src": "img/us/streets-juneau-480.webp",
+   "w": 480
+  },
+  {
+   "h": 533,
+   "src": "img/us/streets-juneau-800.webp",
+   "w": 800
+  }
+ ],
+ "images/us/streets/lansing.jpg": [
+  {
+   "h": 360,
+   "src": "img/us/streets-lansing-480.webp",
+   "w": 480
+  },
+  {
+   "h": 600,
+   "src": "img/us/streets-lansing-800.webp",
+   "w": 800
+  }
+ ],
+ "images/us/streets/lincoln.jpg": [
+  {
+   "h": 360,
+   "src": "img/us/streets-lincoln-480.webp",
+   "w": 480
+  },
+  {
+   "h": 600,
+   "src": "img/us/streets-lincoln-800.webp",
+   "w": 800
+  }
+ ],
+ "images/us/streets/little-rock.jpg": [
+  {
+   "h": 320,
+   "src": "img/us/streets-little-rock-480.webp",
+   "w": 480
+  },
+  {
+   "h": 533,
+   "src": "img/us/streets-little-rock-800.webp",
+   "w": 800
+  }
+ ],
+ "images/us/streets/los-angeles.jpg": [
+  {
+   "h": 552,
+   "src": "img/us/streets-los-angeles-480.webp",
+   "w": 480
+  },
+  {
+   "h": 919,
+   "src": "img/us/streets-los-angeles-800.webp",
+   "w": 800
+  }
+ ],
+ "images/us/streets/madison.jpg": [
+  {
+   "h": 320,
+   "src": "img/us/streets-madison-480.webp",
+   "w": 480
+  },
+  {
+   "h": 533,
+   "src": "img/us/streets-madison-800.webp",
+   "w": 800
+  }
+ ],
+ "images/us/streets/montgomery.jpg": [
+  {
+   "h": 271,
+   "src": "img/us/streets-montgomery-480.webp",
+   "w": 480
+  },
+  {
+   "h": 451,
+   "src": "img/us/streets-montgomery-800.webp",
+   "w": 800
+  }
+ ],
+ "images/us/streets/montpelier.jpg": [
+  {
+   "h": 288,
+   "src": "img/us/streets-montpelier-480.webp",
+   "w": 480
+  },
+  {
+   "h": 480,
+   "src": "img/us/streets-montpelier-800.webp",
+   "w": 800
+  }
+ ],
+ "images/us/streets/nashville.jpg": [
+  {
+   "h": 640,
+   "src": "img/us/streets-nashville-480.webp",
+   "w": 480
+  },
+  {
+   "h": 1067,
+   "src": "img/us/streets-nashville-800.webp",
+   "w": 800
+  }
+ ],
+ "images/us/streets/new-york.jpg": [
+  {
+   "h": 318,
+   "src": "img/us/streets-new-york-480.webp",
+   "w": 480
+  },
+  {
+   "h": 529,
+   "src": "img/us/streets-new-york-800.webp",
+   "w": 800
+  }
+ ],
+ "images/us/streets/oklahoma-city.jpg": [
+  {
+   "h": 320,
+   "src": "img/us/streets-oklahoma-city-480.webp",
+   "w": 480
+  },
+  {
+   "h": 533,
+   "src": "img/us/streets-oklahoma-city-800.webp",
+   "w": 800
+  }
+ ],
+ "images/us/streets/olympia.jpg": [
+  {
+   "h": 360,
+   "src": "img/us/streets-olympia-480.webp",
+   "w": 480
+  },
+  {
+   "h": 600,
+   "src": "img/us/streets-olympia-800.webp",
+   "w": 800
+  }
+ ],
+ "images/us/streets/phoenix.jpg": [
+  {
+   "h": 316,
+   "src": "img/us/streets-phoenix-480.webp",
+   "w": 480
+  },
+  {
+   "h": 526,
+   "src": "img/us/streets-phoenix-800.webp",
+   "w": 800
+  }
+ ],
+ "images/us/streets/pierre.jpg": [
+  {
+   "h": 360,
+   "src": "img/us/streets-pierre-480.webp",
+   "w": 480
+  },
+  {
+   "h": 600,
+   "src": "img/us/streets-pierre-800.webp",
+   "w": 800
+  }
+ ],
+ "images/us/streets/providence.jpg": [
+  {
+   "h": 320,
+   "src": "img/us/streets-providence-480.webp",
+   "w": 480
+  },
+  {
+   "h": 534,
+   "src": "img/us/streets-providence-800.webp",
+   "w": 800
+  }
+ ],
+ "images/us/streets/raleigh.jpg": [
+  {
+   "h": 319,
+   "src": "img/us/streets-raleigh-480.webp",
+   "w": 480
+  },
+  {
+   "h": 531,
+   "src": "img/us/streets-raleigh-800.webp",
+   "w": 800
+  }
+ ],
+ "images/us/streets/richmond.jpg": [
+  {
+   "h": 360,
+   "src": "img/us/streets-richmond-480.webp",
+   "w": 480
+  },
+  {
+   "h": 600,
+   "src": "img/us/streets-richmond-800.webp",
+   "w": 800
+  }
+ ],
+ "images/us/streets/sacramento.jpg": [
+  {
+   "h": 360,
+   "src": "img/us/streets-sacramento-480.webp",
+   "w": 480
+  },
+  {
+   "h": 600,
+   "src": "img/us/streets-sacramento-800.webp",
+   "w": 800
+  }
+ ],
+ "images/us/streets/saint-paul.jpg": [
+  {
+   "h": 320,
+   "src": "img/us/streets-saint-paul-480.webp",
+   "w": 480
+  },
+  {
+   "h": 533,
+   "src": "img/us/streets-saint-paul-800.webp",
+   "w": 800
+  }
+ ],
+ "images/us/streets/salem.jpg": [
+  {
+   "h": 325,
+   "src": "img/us/streets-salem-480.webp",
+   "w": 480
+  },
+  {
+   "h": 541,
+   "src": "img/us/streets-salem-800.webp",
+   "w": 800
+  }
+ ],
+ "images/us/streets/salt-lake-city.jpg": [
+  {
+   "h": 320,
+   "src": "img/us/streets-salt-lake-city-480.webp",
+   "w": 480
+  },
+  {
+   "h": 533,
+   "src": "img/us/streets-salt-lake-city-800.webp",
+   "w": 800
+  }
+ ],
+ "images/us/streets/santa-fe.jpg": [
+  {
+   "h": 322,
+   "src": "img/us/streets-santa-fe-480.webp",
+   "w": 480
+  },
+  {
+   "h": 537,
+   "src": "img/us/streets-santa-fe-800.webp",
+   "w": 800
+  }
+ ],
+ "images/us/streets/springfield-il.jpg": [
+  {
+   "h": 360,
+   "src": "img/us/streets-springfield-il-480.webp",
+   "w": 480
+  },
+  {
+   "h": 600,
+   "src": "img/us/streets-springfield-il-800.webp",
+   "w": 800
+  }
+ ],
+ "images/us/streets/tallahassee.jpg": [
+  {
+   "h": 360,
+   "src": "img/us/streets-tallahassee-480.webp",
+   "w": 480
+  },
+  {
+   "h": 600,
+   "src": "img/us/streets-tallahassee-800.webp",
+   "w": 800
+  }
+ ],
+ "images/us/streets/topeka.jpg": [
+  {
+   "h": 360,
+   "src": "img/us/streets-topeka-480.webp",
+   "w": 480
+  },
+  {
+   "h": 600,
+   "src": "img/us/streets-topeka-800.webp",
+   "w": 800
+  }
+ ],
+ "images/us/streets/trenton.jpg": [
+  {
+   "h": 356,
+   "src": "img/us/streets-trenton-480.webp",
+   "w": 480
+  },
+  {
+   "h": 593,
+   "src": "img/us/streets-trenton-800.webp",
+   "w": 800
+  }
+ ],
+ "images/us/streets/washington-dc.jpg": [
+  {
+   "h": 360,
+   "src": "img/us/streets-washington-dc-480.webp",
+   "w": 480
+  },
+  {
+   "h": 600,
+   "src": "img/us/streets-washington-dc-800.webp",
+   "w": 800
+  }
+ ],
+ "next/photos/us/andrew-johnson.jpg": [
+  {
+   "h": 320,
+   "src": "img/us/new-andrew-johnson-240.webp",
+   "w": 240
+  }
+ ],
+ "next/photos/us/art-institute-of-chicago-us-il.jpg": [
+  {
+   "h": 270,
+   "src": "img/us/new-art-institute-of-chicago-us-il-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/us/basque-tri-tip.jpg": [
+  {
+   "h": 270,
+   "src": "img/us/new-basque-tri-tip-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/us/boise-art-museum-us-id.jpg": [
+  {
+   "h": 189,
+   "src": "img/us/new-boise-art-museum-us-id-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/us/bratwurst.jpg": [
+  {
+   "h": 320,
+   "src": "img/us/new-bratwurst-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/us/centennial-olympic-park-us-ga.jpg": [
+  {
+   "h": 360,
+   "src": "img/us/new-centennial-olympic-park-us-ga-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/us/chazen-museum-of-art-us-wi.jpg": [
+  {
+   "h": 263,
+   "src": "img/us/new-chazen-museum-of-art-us-wi-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/us/columbus-museum-of-art-us-oh.jpg": [
+  {
+   "h": 258,
+   "src": "img/us/new-columbus-museum-of-art-us-oh-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/us/crocker-art-museum-us-ca.jpg": [
+  {
+   "h": 360,
+   "src": "img/us/new-crocker-art-museum-us-ca-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/us/des-moines-art-center-us-ia.jpg": [
+  {
+   "h": 360,
+   "src": "img/us/new-des-moines-art-center-us-ia-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/us/fish-tacos.jpg": [
+  {
+   "h": 320,
+   "src": "img/us/new-fish-tacos-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/us/fry-sauce-burger.jpg": [
+  {
+   "h": 360,
+   "src": "img/us/new-fry-sauce-burger-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/us/funeral-potatoes.jpg": [
+  {
+   "h": 320,
+   "src": "img/us/new-funeral-potatoes-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/us/getty-center-us-ca.jpg": [
+  {
+   "h": 216,
+   "src": "img/us/new-getty-center-us-ca-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/us/hallie-ford-museum-of-art-us-or.jpg": [
+  {
+   "h": 360,
+   "src": "img/us/new-hallie-ford-museum-of-art-us-or-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/us/hammondharwood-house-us-md.jpg": [
+  {
+   "h": 334,
+   "src": "img/us/new-hammondharwood-house-us-md-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/us/historic-centre-of-oklahoma-city.jpg": [
+  {
+   "h": 360,
+   "src": "img/us/new-historic-centre-of-oklahoma-city-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/us/illinois-state-museum-us-il.jpg": [
+  {
+   "h": 360,
+   "src": "img/us/new-illinois-state-museum-us-il-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/us/indiana-state-museum-us-in.jpg": [
+  {
+   "h": 318,
+   "src": "img/us/new-indiana-state-museum-us-in-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/us/innenstadt-von-albany-us-ny.jpg": [
+  {
+   "h": 321,
+   "src": "img/us/new-innenstadt-von-albany-us-ny-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/us/innenstadt-von-boston-us-ma.jpg": [
+  {
+   "h": 291,
+   "src": "img/us/new-innenstadt-von-boston-us-ma-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/us/innenstadt-von-columbus-us-oh.jpg": [
+  {
+   "h": 270,
+   "src": "img/us/new-innenstadt-von-columbus-us-oh-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/us/innenstadt-von-denver-us-co.jpg": [
+  {
+   "h": 117,
+   "src": "img/us/new-innenstadt-von-denver-us-co-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/us/innenstadt-von-lincoln-us-ne.jpg": [
+  {
+   "h": 360,
+   "src": "img/us/new-innenstadt-von-lincoln-us-ne-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/us/innenstadt-von-montgomery-us-al.jpg": [
+  {
+   "h": 154,
+   "src": "img/us/new-innenstadt-von-montgomery-us-al-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/us/innenstadt-von-raleigh-us-nc.jpg": [
+  {
+   "h": 270,
+   "src": "img/us/new-innenstadt-von-raleigh-us-nc-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/us/innenstadt-von-springfield-us-il.jpg": [
+  {
+   "h": 419,
+   "src": "img/us/new-innenstadt-von-springfield-us-il-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/us/kansas-museum-of-history-us-ks.jpg": [
+  {
+   "h": 363,
+   "src": "img/us/new-kansas-museum-of-history-us-ks-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/us/maine-state-museum-us-me.jpg": [
+  {
+   "h": 358,
+   "src": "img/us/new-maine-state-museum-us-me-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/us/mcauliffe-shepard-discovery-center-us-nh.jpg": [
+  {
+   "h": 358,
+   "src": "img/us/new-mcauliffe-shepard-discovery-center-us-nh-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/us/meat-and-three.jpg": [
+  {
+   "h": 387,
+   "src": "img/us/new-meat-and-three-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/us/minnesota-history-center-us-mn.jpg": [
+  {
+   "h": 320,
+   "src": "img/us/new-minnesota-history-center-us-mn-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/us/mississippi-museum-of-art-us-ms.jpg": [
+  {
+   "h": 320,
+   "src": "img/us/new-mississippi-museum-of-art-us-ms-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/us/missouri-state-museum-us-mo.jpg": [
+  {
+   "h": 335,
+   "src": "img/us/new-missouri-state-museum-us-mo-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/us/montgomery-museum-of-fine-arts-us-al.jpg": [
+  {
+   "h": 319,
+   "src": "img/us/new-montgomery-museum-of-fine-arts-us-al-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/us/museum-of-florida-history-us-fl.jpg": [
+  {
+   "h": 360,
+   "src": "img/us/new-museum-of-florida-history-us-fl-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/us/natural-history-museum-of-utah-us-ut.jpg": [
+  {
+   "h": 153,
+   "src": "img/us/new-natural-history-museum-of-utah-us-ut-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/us/nebraska-state-capitol.jpg": [
+  {
+   "h": 360,
+   "src": "img/us/new-nebraska-state-capitol-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/us/nevada-state-museum-us-nv.jpg": [
+  {
+   "h": 320,
+   "src": "img/us/new-nevada-state-museum-us-nv-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/us/new-jersey-state-museum-us-nj.jpg": [
+  {
+   "h": 270,
+   "src": "img/us/new-new-jersey-state-museum-us-nj-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/us/new-mexico-history-museum-us-nm.jpg": [
+  {
+   "h": 640,
+   "src": "img/us/new-new-mexico-history-museum-us-nm-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/us/new-york-state-museum-us-ny.jpg": [
+  {
+   "h": 321,
+   "src": "img/us/new-new-york-state-museum-us-ny-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/us/north-dakota-heritage-center-us-nd.jpg": [
+  {
+   "h": 323,
+   "src": "img/us/new-north-dakota-heritage-center-us-nd-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/us/oklahoma-city-museum-of-art-us-ok.jpg": [
+  {
+   "h": 320,
+   "src": "img/us/new-oklahoma-city-museum-of-art-us-ok-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/us/old-louisiana-state-capitol-us-la.jpg": [
+  {
+   "h": 315,
+   "src": "img/us/new-old-louisiana-state-capitol-us-la-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/us/peanut-soup.jpg": [
+  {
+   "h": 376,
+   "src": "img/us/new-peanut-soup-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/us/percival-landing-park-us-wa.jpg": [
+  {
+   "h": 360,
+   "src": "img/us/new-percival-landing-park-us-wa-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/us/poke-bowl.jpg": [
+  {
+   "h": 334,
+   "src": "img/us/new-poke-bowl-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/us/portrait-cannonball-adderley.jpg": [
+  {
+   "h": 261,
+   "src": "img/us/new-portrait-cannonball-adderley-240.webp",
+   "w": 240
+  }
+ ],
+ "next/photos/us/portrait-charles-r-drew.jpg": [
+  {
+   "h": 302,
+   "src": "img/us/new-portrait-charles-r-drew-240.webp",
+   "w": 240
+  }
+ ],
+ "next/photos/us/portrait-chester-himes.jpg": [
+  {
+   "h": 364,
+   "src": "img/us/new-portrait-chester-himes-240.webp",
+   "w": 240
+  }
+ ],
+ "next/photos/us/portrait-florence-price.jpg": [
+  {
+   "h": 306,
+   "src": "img/us/new-portrait-florence-price-240.webp",
+   "w": 240
+  }
+ ],
+ "next/photos/us/portrait-frank-church.jpg": [
+  {
+   "h": 325,
+   "src": "img/us/new-portrait-frank-church-240.webp",
+   "w": 240
+  }
+ ],
+ "next/photos/us/portrait-gary-cooper.jpg": [
+  {
+   "h": 320,
+   "src": "img/us/new-portrait-gary-cooper-240.webp",
+   "w": 240
+  }
+ ],
+ "next/photos/us/portrait-george-dewey.jpg": [
+  {
+   "h": 320,
+   "src": "img/us/new-portrait-george-dewey-240.webp",
+   "w": 240
+  }
+ ],
+ "next/photos/us/portrait-henry-a-wallace.jpg": [
+  {
+   "h": 287,
+   "src": "img/us/new-portrait-henry-a-wallace-240.webp",
+   "w": 240
+  }
+ ],
+ "next/photos/us/portrait-jennifer-garner.jpg": [
+  {
+   "h": 319,
+   "src": "img/us/new-portrait-jennifer-garner-240.webp",
+   "w": 240
+  }
+ ],
+ "next/photos/us/portrait-margaret-brown.jpg": [
+  {
+   "h": 369,
+   "src": "img/us/new-portrait-margaret-brown-240.webp",
+   "w": 240
+  }
+ ],
+ "next/photos/us/portrait-peter-norbeck.jpg": [
+  {
+   "h": 294,
+   "src": "img/us/new-portrait-peter-norbeck-240.webp",
+   "w": 240
+  }
+ ],
+ "next/photos/us/portrait-simon-cameron.jpg": [
+  {
+   "h": 320,
+   "src": "img/us/new-portrait-simon-cameron-240.webp",
+   "w": 240
+  }
+ ],
+ "next/photos/us/portrait-william-paca.jpg": [
+  {
+   "h": 292,
+   "src": "img/us/new-portrait-william-paca-240.webp",
+   "w": 240
+  }
+ ],
+ "next/photos/us/rhode-island-school-of-design-museum-us-ri.jpg": [
+  {
+   "h": 360,
+   "src": "img/us/new-rhode-island-school-of-design-museum-us-ri-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/us/shave-ice.jpg": [
+  {
+   "h": 640,
+   "src": "img/us/new-shave-ice-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/us/sheldon-museum-of-art-us-ne.jpg": [
+  {
+   "h": 303,
+   "src": "img/us/new-sheldon-museum-of-art-us-ne-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/us/south-carolina-state-museum-us-sc.jpg": [
+  {
+   "h": 360,
+   "src": "img/us/new-south-carolina-state-museum-us-sc-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/us/tennessee-state-museum-us-tn.jpg": [
+  {
+   "h": 375,
+   "src": "img/us/new-tennessee-state-museum-us-tn-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/us/thomas-d-clark-center-for-kentucky-history-us-ky.jpg": [
+  {
+   "h": 270,
+   "src": "img/us/new-thomas-d-clark-center-for-kentucky-history-us-ky-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/us/tower-bridge.jpg": [
+  {
+   "h": 391,
+   "src": "img/us/new-tower-bridge-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/us/virginia-museum-of-fine-arts-us-va.jpg": [
+  {
+   "h": 259,
+   "src": "img/us/new-virginia-museum-of-fine-arts-us-va-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/us/wadsworth-atheneum-us-ct.jpg": [
+  {
+   "h": 360,
+   "src": "img/us/new-wadsworth-atheneum-us-ct-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/us/west-virginia-state-museum-us-wv.jpg": [
+  {
+   "h": 360,
+   "src": "img/us/new-west-virginia-state-museum-us-wv-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/us/wyoming-state-museum-us-wy.jpg": [
+  {
+   "h": 360,
+   "src": "img/us/new-wyoming-state-museum-us-wy-480.webp",
+   "w": 480
+  }
+ ]
+}

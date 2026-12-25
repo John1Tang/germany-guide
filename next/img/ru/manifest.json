@@ -1,0 +1,6370 @@
+{
+ "images/ru/culture/abakan.jpg": [
+  {
+   "h": 1066,
+   "src": "img/ru/culture-abakan-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/culture/arkhangelsk.jpg": [
+  {
+   "h": 531,
+   "src": "img/ru/culture-arkhangelsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/culture/astrakhan.jpg": [
+  {
+   "h": 449,
+   "src": "img/ru/culture-astrakhan-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/culture/barnaul.jpg": [
+  {
+   "h": 536,
+   "src": "img/ru/culture-barnaul-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/culture/belgorod.jpg": [
+  {
+   "h": 536,
+   "src": "img/ru/culture-belgorod-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/culture/birobidzhan.jpg": [
+  {
+   "h": 450,
+   "src": "img/ru/culture-birobidzhan-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/culture/blagoveshchensk.jpg": [
+  {
+   "h": 636,
+   "src": "img/ru/culture-blagoveshchensk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/culture/bryansk.jpg": [
+  {
+   "h": 450,
+   "src": "img/ru/culture-bryansk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/culture/cheboksary.jpg": [
+  {
+   "h": 482,
+   "src": "img/ru/culture-cheboksary-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/culture/chelyabinsk.jpg": [
+  {
+   "h": 1067,
+   "src": "img/ru/culture-chelyabinsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/culture/cherkessk.jpg": [
+  {
+   "h": 405,
+   "src": "img/ru/culture-cherkessk-604.webp",
+   "w": 604
+  }
+ ],
+ "images/ru/culture/chita.jpg": [
+  {
+   "h": 452,
+   "src": "img/ru/culture-chita-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/culture/elista.jpg": [
+  {
+   "h": 533,
+   "src": "img/ru/culture-elista-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/culture/gatchina.jpg": [
+  {
+   "h": 576,
+   "src": "img/ru/culture-gatchina-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/culture/gorno-altaysk.jpg": [
+  {
+   "h": 1292,
+   "src": "img/ru/culture-gorno-altaysk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/culture/grozny.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/culture-grozny-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/culture/irkutsk.jpg": [
+  {
+   "h": 536,
+   "src": "img/ru/culture-irkutsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/culture/ivanovo.jpg": [
+  {
+   "h": 450,
+   "src": "img/ru/culture-ivanovo-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/culture/izhevsk.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/culture-izhevsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/culture/kaluga.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/culture-kaluga-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/culture/kazan.jpg": [
+  {
+   "h": 369,
+   "src": "img/ru/culture-kazan-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/culture/kemerovo.jpg": [
+  {
+   "h": 488,
+   "src": "img/ru/culture-kemerovo-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/culture/khabarovsk.jpg": [
+  {
+   "h": 468,
+   "src": "img/ru/culture-khabarovsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/culture/khanty-mansiysk.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/culture-khanty-mansiysk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/culture/kirov.jpg": [
+  {
+   "h": 497,
+   "src": "img/ru/culture-kirov-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/culture/kostroma.jpg": [
+  {
+   "h": 184,
+   "src": "img/ru/culture-kostroma-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/culture/krasnodar.jpg": [
+  {
+   "h": 530,
+   "src": "img/ru/culture-krasnodar-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/culture/krasnogorsk.jpg": [
+  {
+   "h": 533,
+   "src": "img/ru/culture-krasnogorsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/culture/krasnoyarsk.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/culture-krasnoyarsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/culture/kurgan.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/culture-kurgan-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/culture/kursk.jpg": [
+  {
+   "h": 924,
+   "src": "img/ru/culture-kursk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/culture/kyzyl.jpg": [
+  {
+   "h": 572,
+   "src": "img/ru/culture-kyzyl-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/culture/lipetsk.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/culture-lipetsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/culture/magadan.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/culture-magadan-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/culture/makhachkala.jpg": [
+  {
+   "h": 529,
+   "src": "img/ru/culture-makhachkala-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/culture/moscow.jpg": [
+  {
+   "h": 270,
+   "src": "img/ru/culture-moscow-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/culture/murmansk.jpg": [
+  {
+   "h": 1067,
+   "src": "img/ru/culture-murmansk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/culture/nalchik.jpg": [
+  {
+   "h": 1209,
+   "src": "img/ru/culture-nalchik-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/culture/naryan-mar.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/culture-naryan-mar-480.webp",
+   "w": 480
+  },
+  {
+   "h": 450,
+   "src": "img/ru/culture-naryan-mar-600.webp",
+   "w": 600
+  }
+ ],
+ "images/ru/culture/nizhny-novgorod.jpg": [
+  {
+   "h": 533,
+   "src": "img/ru/culture-nizhny-novgorod-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/culture/novosibirsk.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/culture-novosibirsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/culture/omsk.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/culture-omsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/culture/orenburg.jpg": [
+  {
+   "h": 393,
+   "src": "img/ru/culture-orenburg-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/culture/oryol.jpg": [
+  {
+   "h": 449,
+   "src": "img/ru/culture-oryol-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/culture/penza.jpg": [
+  {
+   "h": 533,
+   "src": "img/ru/culture-penza-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/culture/perm.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/culture-perm-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/culture/petropavlovsk-kamchatsky.jpg": [
+  {
+   "h": 450,
+   "src": "img/ru/culture-petropavlovsk-kamchatsky-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/culture/petrozavodsk.jpg": [
+  {
+   "h": 533,
+   "src": "img/ru/culture-petrozavodsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/culture/pskov.jpg": [
+  {
+   "h": 450,
+   "src": "img/ru/culture-pskov-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/culture/rostov-on-don.jpg": [
+  {
+   "h": 270,
+   "src": "img/ru/culture-rostov-on-don-480.webp",
+   "w": 480
+  },
+  {
+   "h": 450,
+   "src": "img/ru/culture-rostov-on-don-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/culture/saint-petersburg.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/culture-saint-petersburg-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/culture/samara.jpg": [
+  {
+   "h": 533,
+   "src": "img/ru/culture-samara-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/culture/saransk.jpg": [
+  {
+   "h": 604,
+   "src": "img/ru/culture-saransk-453.webp",
+   "w": 453
+  }
+ ],
+ "images/ru/culture/saratov.jpg": [
+  {
+   "h": 526,
+   "src": "img/ru/culture-saratov-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/culture/sevastopol.jpg": [
+  {
+   "h": 390,
+   "src": "img/ru/culture-sevastopol-550.webp",
+   "w": 550
+  }
+ ],
+ "images/ru/culture/simferopol.jpg": [
+  {
+   "h": 450,
+   "src": "img/ru/culture-simferopol-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/culture/stavropol.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/culture-stavropol-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/culture/syktyvkar.jpg": [
+  {
+   "h": 534,
+   "src": "img/ru/culture-syktyvkar-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/culture/tambov.jpg": [
+  {
+   "h": 534,
+   "src": "img/ru/culture-tambov-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/culture/tomsk.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/culture-tomsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/culture/tula.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/culture-tula-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/culture/tver.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/culture-tver-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/culture/tyumen.jpg": [
+  {
+   "h": 536,
+   "src": "img/ru/culture-tyumen-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/culture/ufa.jpg": [
+  {
+   "h": 536,
+   "src": "img/ru/culture-ufa-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/culture/ulan-ude.jpg": [
+  {
+   "h": 448,
+   "src": "img/ru/culture-ulan-ude-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/culture/ulyanovsk.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/culture-ulyanovsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/culture/veliky-novgorod.jpg": [
+  {
+   "h": 1422,
+   "src": "img/ru/culture-veliky-novgorod-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/culture/vladimir.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/culture-vladimir-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/culture/vladivostok.jpg": [
+  {
+   "h": 450,
+   "src": "img/ru/culture-vladivostok-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/culture/volgograd.jpg": [
+  {
+   "h": 459,
+   "src": "img/ru/culture-volgograd-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/culture/vologda.jpg": [
+  {
+   "h": 599,
+   "src": "img/ru/culture-vologda-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/culture/voronezh.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/culture-voronezh-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/culture/yakutsk.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/culture-yakutsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/culture/yaroslavl.jpg": [
+  {
+   "h": 450,
+   "src": "img/ru/culture-yaroslavl-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/culture/yekaterinburg.jpg": [
+  {
+   "h": 396,
+   "src": "img/ru/culture-yekaterinburg-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/culture/yoshkar-ola.jpg": [
+  {
+   "h": 451,
+   "src": "img/ru/culture-yoshkar-ola-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/culture/yuzhno-sakhalinsk.jpg": [
+  {
+   "h": 1067,
+   "src": "img/ru/culture-yuzhno-sakhalinsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/education/abakan.jpg": [
+  {
+   "h": 450,
+   "src": "img/ru/education-abakan-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/education/arkhangelsk.jpg": [
+  {
+   "h": 599,
+   "src": "img/ru/education-arkhangelsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/education/astrakhan.jpg": [
+  {
+   "h": 551,
+   "src": "img/ru/education-astrakhan-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/education/barnaul.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/education-barnaul-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/education/belgorod.jpg": [
+  {
+   "h": 311,
+   "src": "img/ru/education-belgorod-450.webp",
+   "w": 450
+  }
+ ],
+ "images/ru/education/birobidzhan.jpg": [
+  {
+   "h": 533,
+   "src": "img/ru/education-birobidzhan-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/education/blagoveshchensk.jpg": [
+  {
+   "h": 532,
+   "src": "img/ru/education-blagoveshchensk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/education/bryansk.jpg": [
+  {
+   "h": 450,
+   "src": "img/ru/education-bryansk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/education/cheboksary.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/education-cheboksary-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/education/chelyabinsk.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/education-chelyabinsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/education/chita.jpg": [
+  {
+   "h": 495,
+   "src": "img/ru/education-chita-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/education/elista.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/education-elista-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/education/gatchina.jpg": [
+  {
+   "h": 468,
+   "src": "img/ru/education-gatchina-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/education/grozny.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/education-grozny-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/education/irkutsk.jpg": [
+  {
+   "h": 829,
+   "src": "img/ru/education-irkutsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/education/ivanovo.jpg": [
+  {
+   "h": 531,
+   "src": "img/ru/education-ivanovo-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/education/izhevsk.jpg": [
+  {
+   "h": 674,
+   "src": "img/ru/education-izhevsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/education/kaliningrad.jpg": [
+  {
+   "h": 450,
+   "src": "img/ru/education-kaliningrad-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/education/kaluga.jpg": [
+  {
+   "h": 480,
+   "src": "img/ru/education-kaluga-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/education/kazan.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/education-kazan-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/education/kemerovo.jpg": [
+  {
+   "h": 363,
+   "src": "img/ru/education-kemerovo-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/education/khabarovsk.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/education-khabarovsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/education/khanty-mansiysk.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/education-khanty-mansiysk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/education/kirov.jpg": [
+  {
+   "h": 400,
+   "src": "img/ru/education-kirov-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/education/kostroma.jpg": [
+  {
+   "h": 533,
+   "src": "img/ru/education-kostroma-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/education/krasnodar.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/education-krasnodar-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/education/krasnoyarsk.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/education-krasnoyarsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/education/kurgan.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/education-kurgan-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/education/kursk.jpg": [
+  {
+   "h": 533,
+   "src": "img/ru/education-kursk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/education/kyzyl.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/education-kyzyl-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/education/lipetsk.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/education-lipetsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/education/magas.jpg": [
+  {
+   "h": 982,
+   "src": "img/ru/education-magas-659.webp",
+   "w": 659
+  }
+ ],
+ "images/ru/education/makhachkala.jpg": [
+  {
+   "h": 491,
+   "src": "img/ru/education-makhachkala-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/education/maykop.jpg": [
+  {
+   "h": 596,
+   "src": "img/ru/education-maykop-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/education/moscow.jpg": [
+  {
+   "h": 457,
+   "src": "img/ru/education-moscow-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/education/murmansk.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/education-murmansk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/education/nalchik.jpg": [
+  {
+   "h": 533,
+   "src": "img/ru/education-nalchik-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/education/naryan-mar.jpg": [
+  {
+   "h": 531,
+   "src": "img/ru/education-naryan-mar-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/education/nizhny-novgorod.jpg": [
+  {
+   "h": 536,
+   "src": "img/ru/education-nizhny-novgorod-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/education/novosibirsk.jpg": [
+  {
+   "h": 1067,
+   "src": "img/ru/education-novosibirsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/education/omsk.jpg": [
+  {
+   "h": 445,
+   "src": "img/ru/education-omsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/education/orenburg.jpg": [
+  {
+   "h": 485,
+   "src": "img/ru/education-orenburg-537.webp",
+   "w": 537
+  }
+ ],
+ "images/ru/education/oryol.jpg": [
+  {
+   "h": 449,
+   "src": "img/ru/education-oryol-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/education/penza.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/education-penza-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/education/perm.jpg": [
+  {
+   "h": 479,
+   "src": "img/ru/education-perm-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/education/petrozavodsk.jpg": [
+  {
+   "h": 400,
+   "src": "img/ru/education-petrozavodsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/education/pskov.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/education-pskov-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/education/rostov-on-don.jpg": [
+  {
+   "h": 533,
+   "src": "img/ru/education-rostov-on-don-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/education/ryazan.jpg": [
+  {
+   "h": 476,
+   "src": "img/ru/education-ryazan-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/education/saint-petersburg.jpg": [
+  {
+   "h": 530,
+   "src": "img/ru/education-saint-petersburg-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/education/salekhard.jpg": [
+  {
+   "h": 800,
+   "src": "img/ru/education-salekhard-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/education/samara.jpg": [
+  {
+   "h": 1072,
+   "src": "img/ru/education-samara-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/education/saransk.jpg": [
+  {
+   "h": 450,
+   "src": "img/ru/education-saransk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/education/saratov.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/education-saratov-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/education/sevastopol.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/education-sevastopol-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/education/simferopol.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/education-simferopol-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/education/smolensk.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/education-smolensk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/education/stavropol.jpg": [
+  {
+   "h": 701,
+   "src": "img/ru/education-stavropol-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/education/syktyvkar.jpg": [
+  {
+   "h": 603,
+   "src": "img/ru/education-syktyvkar-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/education/tambov.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/education-tambov-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/education/tomsk.jpg": [
+  {
+   "h": 518,
+   "src": "img/ru/education-tomsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/education/tula.jpg": [
+  {
+   "h": 515,
+   "src": "img/ru/education-tula-773.webp",
+   "w": 773
+  }
+ ],
+ "images/ru/education/tver.jpg": [
+  {
+   "h": 450,
+   "src": "img/ru/education-tver-600.webp",
+   "w": 600
+  }
+ ],
+ "images/ru/education/tyumen.jpg": [
+  {
+   "h": 536,
+   "src": "img/ru/education-tyumen-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/education/ufa.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/education-ufa-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/education/ulan-ude.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/education-ulan-ude-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/education/ulyanovsk.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/education-ulyanovsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/education/veliky-novgorod.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/education-veliky-novgorod-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/education/vladikavkaz.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/education-vladikavkaz-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/education/vladimir.jpg": [
+  {
+   "h": 298,
+   "src": "img/ru/education-vladimir-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/education/vladivostok.jpg": [
+  {
+   "h": 402,
+   "src": "img/ru/education-vladivostok-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/education/volgograd.jpg": [
+  {
+   "h": 535,
+   "src": "img/ru/education-volgograd-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/education/vologda.jpg": [
+  {
+   "h": 1067,
+   "src": "img/ru/education-vologda-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/education/voronezh.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/education-voronezh-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/education/yakutsk.jpg": [
+  {
+   "h": 510,
+   "src": "img/ru/education-yakutsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/education/yaroslavl.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/education-yaroslavl-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/education/yekaterinburg.jpg": [
+  {
+   "h": 450,
+   "src": "img/ru/education-yekaterinburg-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/education/yoshkar-ola.jpg": [
+  {
+   "h": 449,
+   "src": "img/ru/education-yoshkar-ola-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/education/yuzhno-sakhalinsk.jpg": [
+  {
+   "h": 602,
+   "src": "img/ru/education-yuzhno-sakhalinsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/famous/alexander-grin.jpg": [
+  {
+   "h": 165,
+   "src": "img/ru/famous-alexander-grin-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/alexander-pushkin.jpg": [
+  {
+   "h": 280,
+   "src": "img/ru/famous-alexander-pushkin-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/andrei-rublev.jpg": [
+  {
+   "h": 347,
+   "src": "img/ru/famous-andrei-rublev-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/andrei-sakharov.jpg": [
+  {
+   "h": 161,
+   "src": "img/ru/famous-andrei-sakharov-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/andrey-kolmogorov.jpg": [
+  {
+   "h": 333,
+   "src": "img/ru/famous-andrey-kolmogorov-230.webp",
+   "w": 230
+  }
+ ],
+ "images/ru/famous/anna-akhmatova.jpg": [
+  {
+   "h": 290,
+   "src": "img/ru/famous-anna-akhmatova-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/anton-chekhov-sakhalin-journey.jpg": [
+  {
+   "h": 293,
+   "src": "img/ru/famous-anton-chekhov-sakhalin-journey-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/boris-yeltsin.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/famous-boris-yeltsin-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/catherine-the-great.jpg": [
+  {
+   "h": 286,
+   "src": "img/ru/famous-catherine-the-great-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/david-bergelson.jpg": [
+  {
+   "h": 303,
+   "src": "img/ru/famous-david-bergelson-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/dmitri-mendeleev.jpg": [
+  {
+   "h": 305,
+   "src": "img/ru/famous-dmitri-mendeleev-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/dmitri-shostakovich.jpg": [
+  {
+   "h": 480,
+   "src": "img/ru/famous-dmitri-shostakovich-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/dmitry-mendeleev.jpg": [
+  {
+   "h": 305,
+   "src": "img/ru/famous-dmitri-mendeleev-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/elias-l-nnrot.jpg": [
+  {
+   "h": 313,
+   "src": "img/ru/famous-elias-l-nnrot-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/fyodor-chaliapin.jpg": [
+  {
+   "h": 290,
+   "src": "img/ru/famous-fyodor-chaliapin-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/fyodor-dostoevsky.jpg": [
+  {
+   "h": 299,
+   "src": "img/ru/famous-fyodor-dostoevsky-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/fyodor-tyutchev.jpg": [
+  {
+   "h": 293,
+   "src": "img/ru/famous-fyodor-tyutchev-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/fyodor-volkov.jpg": [
+  {
+   "h": 316,
+   "src": "img/ru/famous-fyodor-volkov-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/gabdulla-tukay.jpg": [
+  {
+   "h": 338,
+   "src": "img/ru/famous-gabdulla-tukay-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/gavriil-ilizarov.jpg": [
+  {
+   "h": 365,
+   "src": "img/ru/famous-gavriil-ilizarov-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/georgy-sviridov.jpg": [
+  {
+   "h": 371,
+   "src": "img/ru/famous-georgy-sviridov-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/grigory-potanin.jpg": [
+  {
+   "h": 295,
+   "src": "img/ru/famous-grigory-potanin-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/igor-kurchatov.jpg": [
+  {
+   "h": 226,
+   "src": "img/ru/famous-igor-kurchatov-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/immanuel-kant.jpg": [
+  {
+   "h": 313,
+   "src": "img/ru/famous-immanuel-kant-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/ismail-gasprinsky.jpg": [
+  {
+   "h": 322,
+   "src": "img/ru/famous-ismail-gasprinsky-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/ivan-bunin-region-link.jpg": [
+  {
+   "h": 300,
+   "src": "img/ru/famous-ivan-bunin-region-link-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/ivan-bunin.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/famous-ivan-bunin-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/ivan-papanin.jpg": [
+  {
+   "h": 346,
+   "src": "img/ru/famous-ivan-papanin-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/ivan-pavlov.jpg": [
+  {
+   "h": 164,
+   "src": "img/ru/famous-ivan-pavlov-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/ivan-poddubny.jpg": [
+  {
+   "h": 159,
+   "src": "img/ru/famous-ivan-poddubny-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/ivan-polzunov.jpg": [
+  {
+   "h": 180,
+   "src": "img/ru/famous-ivan-polzunov-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/ivan-susanin.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/famous-ivan-susanin-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/ivan-turgenev.jpg": [
+  {
+   "h": 363,
+   "src": "img/ru/famous-ivan-turgenev-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/kaisyn-kuliev.jpg": [
+  {
+   "h": 252,
+   "src": "img/ru/famous-kaisyn-kuliev-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/khalimat-bayramukova.jpg": [
+  {
+   "h": 354,
+   "src": "img/ru/famous-khalimat-bayramukova-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/konstantin-ivanov.jpg": [
+  {
+   "h": 330,
+   "src": "img/ru/famous-konstantin-ivanov-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/konstantin-tsiolkovsky.jpg": [
+  {
+   "h": 393,
+   "src": "img/ru/famous-konstantin-tsiolkovsky-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/kosta-khetagurov.jpg": [
+  {
+   "h": 243,
+   "src": "img/ru/famous-kosta-khetagurov-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/kunta-haji.jpg": [
+  {
+   "h": 290,
+   "src": "img/ru/famous-kunta-haji-215.webp",
+   "w": 215
+  }
+ ],
+ "images/ru/famous/leo-tolstoy.jpg": [
+  {
+   "h": 291,
+   "src": "img/ru/famous-leo-tolstoy-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/maxim-gorky.jpg": [
+  {
+   "h": 350,
+   "src": "img/ru/famous-maxim-gorky-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/mikhail-evdokimov.jpg": [
+  {
+   "h": 310,
+   "src": "img/ru/famous-mikhail-evdokimov-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/mikhail-glinka.jpg": [
+  {
+   "h": 338,
+   "src": "img/ru/famous-mikhail-glinka-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/mikhail-kalashnikov.jpg": [
+  {
+   "h": 361,
+   "src": "img/ru/famous-mikhail-kalashnikov-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/mikhail-lavrentyev.jpg": [
+  {
+   "h": 286,
+   "src": "img/ru/famous-mikhail-lavrentyev-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/mikhail-lermontov-caucasus-link.jpg": [
+  {
+   "h": 293,
+   "src": "img/ru/famous-mikhail-lermontov-caucasus-link-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/mikhail-lomonosov.jpg": [
+  {
+   "h": 332,
+   "src": "img/ru/famous-mikhail-lomonosov-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/mikhail-sholokhov.jpg": [
+  {
+   "h": 327,
+   "src": "img/ru/famous-mikhail-sholokhov-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/musa-jalil.jpg": [
+  {
+   "h": 376,
+   "src": "img/ru/famous-musa-jalil-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/mustai-karim.jpg": [
+  {
+   "h": 339,
+   "src": "img/ru/famous-mustai-karim-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/nikolai-katanov.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/famous-nikolai-katanov-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/nikolai-lobachevsky.jpg": [
+  {
+   "h": 312,
+   "src": "img/ru/famous-nikolai-lobachevsky-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/nikolai-muravyov-amursky.jpg": [
+  {
+   "h": 304,
+   "src": "img/ru/famous-nikolai-muravyov-amursky-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/nikolai-slichenko.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/famous-nikolai-slichenko-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/nikolay-kamov.jpg": [
+  {
+   "h": 340,
+   "src": "img/ru/famous-nikolay-kamov-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/paul-i-of-russia.jpg": [
+  {
+   "h": 329,
+   "src": "img/ru/famous-paul-i-of-russia-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/pavel-bazhov.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/famous-pavel-bazhov-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/pavel-nakhimov.jpg": [
+  {
+   "h": 267,
+   "src": "img/ru/famous-pavel-nakhimov-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/peter-the-great.jpg": [
+  {
+   "h": 268,
+   "src": "img/ru/famous-peter-the-great-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/platon-oyunsky.jpg": [
+  {
+   "h": 336,
+   "src": "img/ru/famous-platon-oyunsky-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/princess-olga.jpg": [
+  {
+   "h": 277,
+   "src": "img/ru/famous-princess-olga-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/pyotr-stolypin.jpg": [
+  {
+   "h": 335,
+   "src": "img/ru/famous-pyotr-stolypin-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/rasul-gamzatov.jpg": [
+  {
+   "h": 160,
+   "src": "img/ru/famous-rasul-gamzatov-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/salchak-toka.jpg": [
+  {
+   "h": 353,
+   "src": "img/ru/famous-salchak-toka-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/sergei-aksakov.jpg": [
+  {
+   "h": 402,
+   "src": "img/ru/famous-sergei-aksakov-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/sergei-diaghilev.jpg": [
+  {
+   "h": 296,
+   "src": "img/ru/famous-sergei-diaghilev-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/sergei-yesenin.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/famous-sergei-yesenin-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/sergey-volkonsky.jpg": [
+  {
+   "h": 271,
+   "src": "img/ru/famous-sergey-volkonsky-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/sofya-kovalevskaya.jpg": [
+  {
+   "h": 250,
+   "src": "img/ru/famous-sofya-kovalevskaya-200.webp",
+   "w": 200
+  }
+ ],
+ "images/ru/famous/stepan-erzya.jpg": [
+  {
+   "h": 252,
+   "src": "img/ru/famous-stepan-erzya-185.webp",
+   "w": 185
+  }
+ ],
+ "images/ru/famous/svetlana-khorkina.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/famous-svetlana-khorkina-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/valentin-rasputin.jpg": [
+  {
+   "h": 262,
+   "src": "img/ru/famous-valentin-rasputin-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/varlam-shalamov.jpg": [
+  {
+   "h": 345,
+   "src": "img/ru/famous-varlam-shalamov-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/vasily-chuikov.jpg": [
+  {
+   "h": 343,
+   "src": "img/ru/famous-vasily-chuikov-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/vasily-tatishchev.jpg": [
+  {
+   "h": 302,
+   "src": "img/ru/famous-vasily-tatishchev-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/viktor-astafyev.jpg": [
+  {
+   "h": 368,
+   "src": "img/ru/famous-viktor-astafyev-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/vitus-bering-kamchatka-expeditions.jpg": [
+  {
+   "h": 207,
+   "src": "img/ru/famous-vitus-bering-kamchatka-expeditions-186.webp",
+   "w": 186
+  }
+ ],
+ "images/ru/famous/vladimir-arsenyev.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/famous-vladimir-arsenyev-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/vladimir-lenin.jpg": [
+  {
+   "h": 326,
+   "src": "img/ru/famous-vladimir-lenin-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/vladimir-shukhov.jpg": [
+  {
+   "h": 362,
+   "src": "img/ru/famous-vladimir-shukhov-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/vsevolod-meyerhold.jpg": [
+  {
+   "h": 334,
+   "src": "img/ru/famous-vsevolod-meyerhold-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/wassily-kandinsky.jpg": [
+  {
+   "h": 332,
+   "src": "img/ru/famous-wassily-kandinsky-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/yaroslav-the-wise.jpg": [
+  {
+   "h": 312,
+   "src": "img/ru/famous-yaroslav-the-wise-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/yevgeny-mravinsky.jpg": [
+  {
+   "h": 398,
+   "src": "img/ru/famous-yevgeny-mravinsky-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/famous/yuri-gagarin.jpg": [
+  {
+   "h": 300,
+   "src": "img/ru/famous-yuri-gagarin-240.webp",
+   "w": 240
+  }
+ ],
+ "images/ru/food/adyghe-cheese.jpg": [
+  {
+   "h": 564,
+   "src": "img/ru/food-adyghe-cheese-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/food/baikal-fish.jpg": [
+  {
+   "h": 335,
+   "src": "img/ru/food-baikal-fish-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/food/baltic-fish.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/food-baltic-fish-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/food/beef-stroganoff.jpg": [
+  {
+   "h": 362,
+   "src": "img/ru/food-beef-stroganoff-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/food/bering-seafood.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/food-bering-seafood-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/food/berries-and-pine-nuts.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/food-berries-and-pine-nuts-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/food/beshbarmak.jpg": [
+  {
+   "h": 349,
+   "src": "img/ru/food-beshbarmak-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/food/black-sea-fish.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/food-black-sea-fish-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/food/black-sea-seafood.jpg": [
+  {
+   "h": 597,
+   "src": "img/ru/food-black-sea-seafood-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/food/bliny.jpg": [
+  {
+   "h": 348,
+   "src": "img/ru/food-bliny-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/food/buuzy.jpg": [
+  {
+   "h": 344,
+   "src": "img/ru/food-buuzy-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/food/chak-chak.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/food-chak-chak-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/food/chebureki.jpg": [
+  {
+   "h": 640,
+   "src": "img/ru/food-chebureki-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/food/cloudberries.jpg": [
+  {
+   "h": 433,
+   "src": "img/ru/food-cloudberries-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/food/cod-and-sea-fish.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/food-cod-and-sea-fish-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/food/dried-meat.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/food-dried-meat-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/food/echpochmak.jpg": [
+  {
+   "h": 398,
+   "src": "img/ru/food-echpochmak-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/food/flatbread.jpg": [
+  {
+   "h": 640,
+   "src": "img/ru/food-flatbread-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/food/galnash.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/food-galnash-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/food/indigirka-salad.jpg": [
+  {
+   "h": 640,
+   "src": "img/ru/food-indigirka-salad-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/food/kamchatka-crab.jpg": [
+  {
+   "h": 319,
+   "src": "img/ru/food-kamchatka-crab-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/food/katyk.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/food-katyk-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/food/khinkal.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/food-khinkal-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/food/kimchi-influenced-dishes.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/food-kimchi-influenced-dishes-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/food/kimchi-sides.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/food-kimchi-sides-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/food/konigsberger-klopse.jpg": [
+  {
+   "h": 417,
+   "src": "img/ru/food-konigsberger-klopse-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/food/kumis-fermented-milk.jpg": [
+  {
+   "h": 370,
+   "src": "img/ru/food-kumis-fermented-milk-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/food/kystyby.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/food-kystyby-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/food/market-snacks.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/food-market-snacks-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/food/milk-tea.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/food-milk-tea-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/food/mushrooms-and-berries.jpg": [
+  {
+   "h": 640,
+   "src": "img/ru/food-mushrooms-and-berries-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/food/olivier-salad.jpg": [
+  {
+   "h": 352,
+   "src": "img/ru/food-olivier-salad-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/food/omul.jpg": [
+  {
+   "h": 335,
+   "src": "img/ru/food-baikal-fish-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/food/pacific-crab.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/food-pacific-crab-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/food/peninsula-berries.jpg": [
+  {
+   "h": 640,
+   "src": "img/ru/food-peninsula-berries-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/food/pirozhki.jpg": [
+  {
+   "h": 482,
+   "src": "img/ru/food-pirozhki-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/food/reindeer-meat.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/food-reindeer-meat-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/food/reindeer.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/food-reindeer-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/food/salmon.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/food-salmon-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/food/salted-milk-tea.jpg": [
+  {
+   "h": 390,
+   "src": "img/ru/food-salted-milk-tea-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/food/sea-fish.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/food-sea-fish-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/food/seafood-pelmeni.jpg": [
+  {
+   "h": 270,
+   "src": "img/ru/food-seafood-pelmeni-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/food/seafood.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/food-seafood-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/food/shashlik.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/food-shashlik-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/food/siberian-pelmeni.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/food-siberian-pelmeni-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/food/smoked-baltic-fish.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/food-smoked-baltic-fish-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/food/stroganina.jpg": [
+  {
+   "h": 270,
+   "src": "img/ru/food-stroganina-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/food/taiga-mushrooms.jpg": [
+  {
+   "h": 631,
+   "src": "img/ru/food-taiga-mushrooms-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/food/tundra-berries.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/food-tundra-berries-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/food/ukha.jpg": [
+  {
+   "h": 323,
+   "src": "img/ru/food-ukha-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/food/ural-pelmeni.jpg": [
+  {
+   "h": 319,
+   "src": "img/ru/food-ural-pelmeni-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/food/wild-berries.jpg": [
+  {
+   "h": 312,
+   "src": "img/ru/food-wild-berries-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/housing/abakan.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/housing-abakan-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/housing/arkhangelsk.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/housing-arkhangelsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/housing/astrakhan.jpg": [
+  {
+   "h": 533,
+   "src": "img/ru/housing-astrakhan-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/housing/barnaul.jpg": [
+  {
+   "h": 536,
+   "src": "img/ru/housing-barnaul-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/housing/belgorod.jpg": [
+  {
+   "h": 1067,
+   "src": "img/ru/housing-belgorod-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/housing/birobidzhan.jpg": [
+  {
+   "h": 460,
+   "src": "img/ru/housing-birobidzhan-600.webp",
+   "w": 600
+  }
+ ],
+ "images/ru/housing/blagoveshchensk.jpg": [
+  {
+   "h": 728,
+   "src": "img/ru/housing-blagoveshchensk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/housing/bryansk.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/housing-bryansk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/housing/cheboksary.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/housing-cheboksary-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/housing/chelyabinsk.jpg": [
+  {
+   "h": 511,
+   "src": "img/ru/housing-chelyabinsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/housing/chita.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/housing-chita-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/housing/elista.jpg": [
+  {
+   "h": 533,
+   "src": "img/ru/housing-elista-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/housing/gatchina.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/housing-gatchina-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/housing/gorno-altaysk.jpg": [
+  {
+   "h": 497,
+   "src": "img/ru/housing-gorno-altaysk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/housing/grozny.jpg": [
+  {
+   "h": 601,
+   "src": "img/ru/housing-grozny-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/housing/ivanovo.jpg": [
+  {
+   "h": 532,
+   "src": "img/ru/housing-ivanovo-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/housing/izhevsk.jpg": [
+  {
+   "h": 576,
+   "src": "img/ru/housing-izhevsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/housing/kaliningrad.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/housing-kaliningrad-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/housing/kazan.jpg": [
+  {
+   "h": 532,
+   "src": "img/ru/housing-kazan-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/housing/kemerovo.jpg": [
+  {
+   "h": 563,
+   "src": "img/ru/housing-kemerovo-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/housing/khabarovsk.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/housing-khabarovsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/housing/kirov.jpg": [
+  {
+   "h": 1067,
+   "src": "img/ru/housing-kirov-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/housing/kostroma.jpg": [
+  {
+   "h": 533,
+   "src": "img/ru/housing-kostroma-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/housing/krasnodar.jpg": [
+  {
+   "h": 533,
+   "src": "img/ru/housing-krasnodar-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/housing/krasnogorsk.jpg": [
+  {
+   "h": 450,
+   "src": "img/ru/housing-krasnogorsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/housing/krasnoyarsk.jpg": [
+  {
+   "h": 533,
+   "src": "img/ru/housing-krasnoyarsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/housing/kurgan.jpg": [
+  {
+   "h": 533,
+   "src": "img/ru/housing-kurgan-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/housing/kursk.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/housing-kursk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/housing/lipetsk.jpg": [
+  {
+   "h": 534,
+   "src": "img/ru/housing-lipetsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/housing/magadan.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/housing-magadan-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/housing/makhachkala.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/housing-makhachkala-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/housing/maykop.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/housing-maykop-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/housing/moscow.jpg": [
+  {
+   "h": 366,
+   "src": "img/ru/housing-moscow-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/housing/murmansk.jpg": [
+  {
+   "h": 935,
+   "src": "img/ru/housing-murmansk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/housing/nizhny-novgorod.jpg": [
+  {
+   "h": 607,
+   "src": "img/ru/housing-nizhny-novgorod-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/housing/novosibirsk.jpg": [
+  {
+   "h": 553,
+   "src": "img/ru/housing-novosibirsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/housing/omsk.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/housing-omsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/housing/orenburg.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/housing-orenburg-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/housing/oryol.jpg": [
+  {
+   "h": 403,
+   "src": "img/ru/housing-oryol-604.webp",
+   "w": 604
+  }
+ ],
+ "images/ru/housing/penza.jpg": [
+  {
+   "h": 530,
+   "src": "img/ru/housing-penza-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/housing/perm.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/housing-perm-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/housing/petropavlovsk-kamchatsky.jpg": [
+  {
+   "h": 450,
+   "src": "img/ru/housing-petropavlovsk-kamchatsky-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/housing/petrozavodsk.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/housing-petrozavodsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/housing/pskov.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/housing-pskov-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/housing/rostov-on-don.jpg": [
+  {
+   "h": 541,
+   "src": "img/ru/housing-rostov-on-don-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/housing/ryazan.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/housing-ryazan-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/housing/saint-petersburg.jpg": [
+  {
+   "h": 530,
+   "src": "img/ru/housing-saint-petersburg-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/housing/salekhard.jpg": [
+  {
+   "h": 800,
+   "src": "img/ru/housing-salekhard-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/housing/samara.jpg": [
+  {
+   "h": 859,
+   "src": "img/ru/housing-samara-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/housing/saransk.jpg": [
+  {
+   "h": 594,
+   "src": "img/ru/housing-saransk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/housing/saratov.jpg": [
+  {
+   "h": 1394,
+   "src": "img/ru/housing-saratov-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/housing/sevastopol.jpg": [
+  {
+   "h": 536,
+   "src": "img/ru/housing-sevastopol-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/housing/simferopol.jpg": [
+  {
+   "h": 450,
+   "src": "img/ru/housing-simferopol-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/housing/smolensk.jpg": [
+  {
+   "h": 450,
+   "src": "img/ru/housing-smolensk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/housing/syktyvkar.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/housing-syktyvkar-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/housing/tambov.jpg": [
+  {
+   "h": 533,
+   "src": "img/ru/housing-tambov-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/housing/tomsk.jpg": [
+  {
+   "h": 533,
+   "src": "img/ru/housing-tomsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/housing/tula.jpg": [
+  {
+   "h": 534,
+   "src": "img/ru/housing-tula-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/housing/tver.jpg": [
+  {
+   "h": 450,
+   "src": "img/ru/housing-tver-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/housing/tyumen.jpg": [
+  {
+   "h": 512,
+   "src": "img/ru/housing-tyumen-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/housing/ufa.jpg": [
+  {
+   "h": 533,
+   "src": "img/ru/housing-ufa-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/housing/ulan-ude.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/housing-ulan-ude-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/housing/ulyanovsk.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/housing-ulyanovsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/housing/veliky-novgorod.jpg": [
+  {
+   "h": 369,
+   "src": "img/ru/housing-veliky-novgorod-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/housing/vladikavkaz.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/housing-vladikavkaz-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/housing/vladimir.jpg": [
+  {
+   "h": 533,
+   "src": "img/ru/housing-vladimir-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/housing/vladivostok.jpg": [
+  {
+   "h": 533,
+   "src": "img/ru/housing-vladivostok-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/housing/volgograd.jpg": [
+  {
+   "h": 1067,
+   "src": "img/ru/housing-volgograd-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/housing/vologda.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/housing-vologda-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/housing/voronezh.jpg": [
+  {
+   "h": 533,
+   "src": "img/ru/housing-voronezh-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/housing/yakutsk.jpg": [
+  {
+   "h": 549,
+   "src": "img/ru/housing-yakutsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/housing/yekaterinburg.jpg": [
+  {
+   "h": 635,
+   "src": "img/ru/housing-yekaterinburg-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/housing/yoshkar-ola.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/housing-yoshkar-ola-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/housing/yuzhno-sakhalinsk.jpg": [
+  {
+   "h": 536,
+   "src": "img/ru/housing-yuzhno-sakhalinsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/people/anadyr.jpg": [
+  {
+   "h": 504,
+   "src": "img/ru/people-anadyr-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/people/astrakhan.jpg": [
+  {
+   "h": 701,
+   "src": "img/ru/people-astrakhan-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/people/barnaul.jpg": [
+  {
+   "h": 530,
+   "src": "img/ru/people-barnaul-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/people/birobidzhan.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/people-birobidzhan-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/people/blagoveshchensk.jpg": [
+  {
+   "h": 530,
+   "src": "img/ru/people-blagoveshchensk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/people/bryansk.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/people-bryansk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/people/chelyabinsk.jpg": [
+  {
+   "h": 452,
+   "src": "img/ru/people-chelyabinsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/people/cherkessk.jpg": [
+  {
+   "h": 1067,
+   "src": "img/ru/people-cherkessk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/people/chita.jpg": [
+  {
+   "h": 530,
+   "src": "img/ru/people-chita-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/people/elista.jpg": [
+  {
+   "h": 569,
+   "src": "img/ru/people-elista-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/people/gorno-altaysk.jpg": [
+  {
+   "h": 114,
+   "src": "img/ru/people-gorno-altaysk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/people/grozny.jpg": [
+  {
+   "h": 533,
+   "src": "img/ru/people-grozny-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/people/irkutsk.jpg": [
+  {
+   "h": 532,
+   "src": "img/ru/people-irkutsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/people/ivanovo.jpg": [
+  {
+   "h": 536,
+   "src": "img/ru/people-ivanovo-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/people/izhevsk.jpg": [
+  {
+   "h": 1067,
+   "src": "img/ru/people-izhevsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/people/kaluga.jpg": [
+  {
+   "h": 500,
+   "src": "img/ru/people-kaluga-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/people/kazan.jpg": [
+  {
+   "h": 527,
+   "src": "img/ru/people-kazan-737.webp",
+   "w": 737
+  }
+ ],
+ "images/ru/people/kemerovo.jpg": [
+  {
+   "h": 335,
+   "src": "img/ru/people-kemerovo-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/people/khabarovsk.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/people-khabarovsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/people/kirov.jpg": [
+  {
+   "h": 640,
+   "src": "img/ru/people-kirov-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/people/krasnodar.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/people-krasnodar-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/people/krasnogorsk.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/people-krasnogorsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/people/krasnoyarsk.jpg": [
+  {
+   "h": 533,
+   "src": "img/ru/people-krasnoyarsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/people/kurgan.jpg": [
+  {
+   "h": 533,
+   "src": "img/ru/people-kurgan-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/people/kursk.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/people-kursk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/people/kyzyl.jpg": [
+  {
+   "h": 449,
+   "src": "img/ru/people-kyzyl-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/people/magas.jpg": [
+  {
+   "h": 253,
+   "src": "img/ru/people-magas-384.webp",
+   "w": 384
+  }
+ ],
+ "images/ru/people/makhachkala.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/people-makhachkala-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/people/maykop.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/people-maykop-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/people/moscow.jpg": [
+  {
+   "h": 533,
+   "src": "img/ru/people-moscow-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/people/murmansk.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/people-murmansk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/people/nalchik.jpg": [
+  {
+   "h": 802,
+   "src": "img/ru/people-nalchik-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/people/nizhny-novgorod.jpg": [
+  {
+   "h": 519,
+   "src": "img/ru/people-nizhny-novgorod-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/people/novosibirsk.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/people-novosibirsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/people/omsk.jpg": [
+  {
+   "h": 1201,
+   "src": "img/ru/people-omsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/people/orenburg.jpg": [
+  {
+   "h": 1200,
+   "src": "img/ru/people-orenburg-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/people/oryol.jpg": [
+  {
+   "h": 524,
+   "src": "img/ru/people-oryol-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/people/penza.jpg": [
+  {
+   "h": 530,
+   "src": "img/ru/people-penza-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/people/petropavlovsk-kamchatsky.jpg": [
+  {
+   "h": 450,
+   "src": "img/ru/people-petropavlovsk-kamchatsky-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/people/petrozavodsk.jpg": [
+  {
+   "h": 552,
+   "src": "img/ru/people-petrozavodsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/people/rostov-on-don.jpg": [
+  {
+   "h": 450,
+   "src": "img/ru/people-rostov-on-don-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/people/ryazan.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/people-ryazan-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/people/saint-petersburg.jpg": [
+  {
+   "h": 341,
+   "src": "img/ru/people-saint-petersburg-520.webp",
+   "w": 520
+  }
+ ],
+ "images/ru/people/salekhard.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/people-salekhard-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/people/samara.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/people-samara-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/people/saransk.jpg": [
+  {
+   "h": 533,
+   "src": "img/ru/people-saransk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/people/saratov.jpg": [
+  {
+   "h": 649,
+   "src": "img/ru/people-saratov-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/people/sevastopol.jpg": [
+  {
+   "h": 444,
+   "src": "img/ru/people-sevastopol-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/people/simferopol.jpg": [
+  {
+   "h": 480,
+   "src": "img/ru/people-simferopol-480.webp",
+   "w": 480
+  },
+  {
+   "h": 800,
+   "src": "img/ru/people-simferopol-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/people/smolensk.jpg": [
+  {
+   "h": 971,
+   "src": "img/ru/people-smolensk-650.webp",
+   "w": 650
+  }
+ ],
+ "images/ru/people/syktyvkar.jpg": [
+  {
+   "h": 418,
+   "src": "img/ru/people-syktyvkar-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/people/tambov.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/people-tambov-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/people/tomsk.jpg": [
+  {
+   "h": 530,
+   "src": "img/ru/people-tomsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/people/tula.jpg": [
+  {
+   "h": 349,
+   "src": "img/ru/people-tula-700.webp",
+   "w": 700
+  }
+ ],
+ "images/ru/people/tver.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/people-tver-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/people/tyumen.jpg": [
+  {
+   "h": 550,
+   "src": "img/ru/people-tyumen-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/people/ufa.jpg": [
+  {
+   "h": 298,
+   "src": "img/ru/people-ufa-480.webp",
+   "w": 480
+  },
+  {
+   "h": 498,
+   "src": "img/ru/people-ufa-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/people/ulan-ude.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/people-ulan-ude-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/people/ulyanovsk.jpg": [
+  {
+   "h": 451,
+   "src": "img/ru/people-ulyanovsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/people/veliky-novgorod.jpg": [
+  {
+   "h": 532,
+   "src": "img/ru/people-veliky-novgorod-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/people/vladivostok.jpg": [
+  {
+   "h": 536,
+   "src": "img/ru/people-vladivostok-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/people/volgograd.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/people-volgograd-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/people/voronezh.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/people-voronezh-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/people/yaroslavl.jpg": [
+  {
+   "h": 531,
+   "src": "img/ru/people-yaroslavl-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/people/yoshkar-ola.jpg": [
+  {
+   "h": 533,
+   "src": "img/ru/people-yoshkar-ola-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/people/yuzhno-sakhalinsk.jpg": [
+  {
+   "h": 532,
+   "src": "img/ru/people-yuzhno-sakhalinsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/politics/abakan.jpg": [
+  {
+   "h": 450,
+   "src": "img/ru/politics-abakan-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/politics/anadyr.jpg": [
+  {
+   "h": 508,
+   "src": "img/ru/politics-anadyr-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/politics/arkhangelsk.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/politics-arkhangelsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/politics/belgorod.jpg": [
+  {
+   "h": 508,
+   "src": "img/ru/politics-belgorod-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/politics/birobidzhan.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/politics-birobidzhan-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/politics/blagoveshchensk.jpg": [
+  {
+   "h": 530,
+   "src": "img/ru/politics-blagoveshchensk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/politics/bryansk.jpg": [
+  {
+   "h": 421,
+   "src": "img/ru/politics-bryansk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/politics/cheboksary.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/politics-cheboksary-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/politics/chelyabinsk.jpg": [
+  {
+   "h": 935,
+   "src": "img/ru/politics-chelyabinsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/politics/chita.jpg": [
+  {
+   "h": 493,
+   "src": "img/ru/politics-chita-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/politics/elista.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/politics-elista-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/politics/gatchina.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/politics-gatchina-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/politics/gorno-altaysk.jpg": [
+  {
+   "h": 533,
+   "src": "img/ru/politics-gorno-altaysk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/politics/irkutsk.jpg": [
+  {
+   "h": 533,
+   "src": "img/ru/politics-irkutsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/politics/izhevsk.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/politics-izhevsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/politics/kaliningrad.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/politics-kaliningrad-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/politics/kaluga.jpg": [
+  {
+   "h": 450,
+   "src": "img/ru/politics-kaluga-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/politics/kazan.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/politics-kazan-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/politics/kemerovo.jpg": [
+  {
+   "h": 532,
+   "src": "img/ru/politics-kemerovo-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/politics/khabarovsk.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/politics-khabarovsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/politics/kirov.jpg": [
+  {
+   "h": 400,
+   "src": "img/ru/politics-kirov-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/politics/kostroma.jpg": [
+  {
+   "h": 533,
+   "src": "img/ru/politics-kostroma-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/politics/krasnodar.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/politics-krasnodar-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/politics/krasnogorsk.jpg": [
+  {
+   "h": 533,
+   "src": "img/ru/politics-krasnogorsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/politics/krasnoyarsk.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/politics-krasnoyarsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/politics/kursk.jpg": [
+  {
+   "h": 558,
+   "src": "img/ru/politics-kursk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/politics/lipetsk.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/politics-lipetsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/politics/makhachkala.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/politics-makhachkala-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/politics/moscow.jpg": [
+  {
+   "h": 533,
+   "src": "img/ru/politics-moscow-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/politics/murmansk.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/politics-murmansk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/politics/nalchik.jpg": [
+  {
+   "h": 450,
+   "src": "img/ru/politics-nalchik-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/politics/naryan-mar.jpg": [
+  {
+   "h": 397,
+   "src": "img/ru/politics-naryan-mar-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/politics/nizhny-novgorod.jpg": [
+  {
+   "h": 536,
+   "src": "img/ru/politics-nizhny-novgorod-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/politics/novosibirsk.jpg": [
+  {
+   "h": 450,
+   "src": "img/ru/politics-novosibirsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/politics/orenburg.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/politics-orenburg-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/politics/oryol.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/politics-oryol-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/politics/penza.jpg": [
+  {
+   "h": 534,
+   "src": "img/ru/politics-penza-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/politics/perm.jpg": [
+  {
+   "h": 533,
+   "src": "img/ru/politics-perm-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/politics/petrozavodsk.jpg": [
+  {
+   "h": 500,
+   "src": "img/ru/politics-petrozavodsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/politics/pskov.jpg": [
+  {
+   "h": 450,
+   "src": "img/ru/politics-pskov-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/politics/rostov-on-don.jpg": [
+  {
+   "h": 571,
+   "src": "img/ru/politics-rostov-on-don-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/politics/ryazan.jpg": [
+  {
+   "h": 533,
+   "src": "img/ru/politics-ryazan-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/politics/saint-petersburg.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/politics-saint-petersburg-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/politics/salekhard.jpg": [
+  {
+   "h": 638,
+   "src": "img/ru/politics-salekhard-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/politics/samara.jpg": [
+  {
+   "h": 449,
+   "src": "img/ru/politics-samara-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/politics/saransk.jpg": [
+  {
+   "h": 355,
+   "src": "img/ru/politics-saransk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/politics/saratov.jpg": [
+  {
+   "h": 580,
+   "src": "img/ru/politics-saratov-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/politics/sevastopol.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/politics-sevastopol-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/politics/simferopol.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/politics-simferopol-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/politics/smolensk.jpg": [
+  {
+   "h": 369,
+   "src": "img/ru/politics-smolensk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/politics/stavropol.jpg": [
+  {
+   "h": 478,
+   "src": "img/ru/politics-stavropol-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/politics/syktyvkar.jpg": [
+  {
+   "h": 418,
+   "src": "img/ru/people-syktyvkar-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/politics/tambov.jpg": [
+  {
+   "h": 533,
+   "src": "img/ru/politics-tambov-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/politics/tomsk.jpg": [
+  {
+   "h": 599,
+   "src": "img/ru/politics-tomsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/politics/tula.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/politics-tula-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/politics/tver.jpg": [
+  {
+   "h": 450,
+   "src": "img/ru/politics-tver-600.webp",
+   "w": 600
+  }
+ ],
+ "images/ru/politics/tyumen.jpg": [
+  {
+   "h": 533,
+   "src": "img/ru/politics-tyumen-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/politics/ufa.jpg": [
+  {
+   "h": 472,
+   "src": "img/ru/politics-ufa-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/politics/ulan-ude.jpg": [
+  {
+   "h": 533,
+   "src": "img/ru/politics-ulan-ude-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/politics/ulyanovsk.jpg": [
+  {
+   "h": 279,
+   "src": "img/ru/politics-ulyanovsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/politics/veliky-novgorod.jpg": [
+  {
+   "h": 533,
+   "src": "img/ru/politics-veliky-novgorod-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/politics/vladikavkaz.jpg": [
+  {
+   "h": 533,
+   "src": "img/ru/politics-vladikavkaz-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/politics/vladimir.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/politics-vladimir-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/politics/vladivostok.jpg": [
+  {
+   "h": 901,
+   "src": "img/ru/politics-vladivostok-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/politics/volgograd.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/politics-volgograd-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/politics/vologda.jpg": [
+  {
+   "h": 533,
+   "src": "img/ru/politics-vologda-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/politics/voronezh.jpg": [
+  {
+   "h": 605,
+   "src": "img/ru/politics-voronezh-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/politics/yakutsk.jpg": [
+  {
+   "h": 449,
+   "src": "img/ru/politics-yakutsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/politics/yaroslavl.jpg": [
+  {
+   "h": 534,
+   "src": "img/ru/politics-yaroslavl-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/politics/yekaterinburg.jpg": [
+  {
+   "h": 533,
+   "src": "img/ru/politics-yekaterinburg-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/politics/yoshkar-ola.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/politics-yoshkar-ola-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/politics/yuzhno-sakhalinsk.jpg": [
+  {
+   "h": 536,
+   "src": "img/ru/politics-yuzhno-sakhalinsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/sights/abakan-0-abakan-cathedral-park.jpg": [
+  {
+   "h": 648,
+   "src": "img/ru/sights-abakan-0-abakan-cathedral-park-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/anadyr-0-anadyr-harbour-monuments.jpg": [
+  {
+   "h": 271,
+   "src": "img/ru/sights-anadyr-0-anadyr-harbour-monuments-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/anadyr-1-anadyr-colourful-buildings.jpg": [
+  {
+   "h": 271,
+   "src": "img/ru/sights-anadyr-1-anadyr-colourful-buildings-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/arkhangelsk-0-northern-dvina-embankment.jpg": [
+  {
+   "h": 314,
+   "src": "img/ru/sights-arkhangelsk-0-northern-dvina-embankment-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/arkhangelsk-1-malye-korely.jpg": [
+  {
+   "h": 720,
+   "src": "img/ru/sights-arkhangelsk-1-malye-korely-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/arkhangelsk-2-arkhangelsk-gostiny-dvor.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/sights-arkhangelsk-2-arkhangelsk-gostiny-dvor-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/astrakhan-0-astrakhan-kremlin.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/sights-astrakhan-0-astrakhan-kremlin-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/astrakhan-1-dormition-cathedral-astrakhan.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/sights-astrakhan-1-dormition-cathedral-astrakhan-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/astrakhan-2-astrakhan-volga-embankment.jpg": [
+  {
+   "h": 234,
+   "src": "img/ru/sights-astrakhan-2-astrakhan-volga-embankment-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/barnaul-0-barnaul-ob-embankment.jpg": [
+  {
+   "h": 321,
+   "src": "img/ru/sights-barnaul-0-barnaul-ob-embankment-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/barnaul-1-demidov-square-barnaul.jpg": [
+  {
+   "h": 366,
+   "src": "img/ru/sights-barnaul-1-demidov-square-barnaul-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/barnaul-2-altai-state-museum-barnaul.jpg": [
+  {
+   "h": 321,
+   "src": "img/ru/sights-barnaul-2-altai-state-museum-barnaul-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/belgorod-0-victory-park-belgorod.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/sights-belgorod-0-victory-park-belgorod-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/belgorod-1-transfiguration-cathedral-belgorod.jpg": [
+  {
+   "h": 365,
+   "src": "img/ru/sights-belgorod-1-transfiguration-cathedral-belgorod-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/belgorod-2-belgorod-central-park.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/sights-belgorod-2-belgorod-central-park-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/birobidzhan-0-birobidzhan-menorah.jpg": [
+  {
+   "h": 321,
+   "src": "img/ru/sights-birobidzhan-0-birobidzhan-menorah-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/birobidzhan-1-birobidzhan-synagogue.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/sights-birobidzhan-1-birobidzhan-synagogue-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/blagoveshchensk-0-blagoveshchensk-amur-embankment.jpg": [
+  {
+   "h": 270,
+   "src": "img/ru/sights-blagoveshchensk-0-blagoveshchensk-amur-embankment-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/blagoveshchensk-1-victory-square-blagoveshchensk.jpg": [
+  {
+   "h": 318,
+   "src": "img/ru/sights-blagoveshchensk-1-victory-square-blagoveshchensk-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/blagoveshchensk-2-blagoveshchensk-cathedral.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/sights-blagoveshchensk-2-blagoveshchensk-cathedral-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/bryansk-0-mound-of-immortality-bryansk.jpg": [
+  {
+   "h": 339,
+   "src": "img/ru/sights-bryansk-0-mound-of-immortality-bryansk-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/bryansk-1-pokrovskaya-gora-bryansk.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/sights-bryansk-1-pokrovskaya-gora-bryansk-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/bryansk-2-solovyi-park-bryansk.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/sights-bryansk-2-solovyi-park-bryansk-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/cheboksary-0-cheboksary-bay.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/sights-cheboksary-0-cheboksary-bay-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/cheboksary-2-cheboksary-embankment.jpg": [
+  {
+   "h": 312,
+   "src": "img/ru/sights-cheboksary-2-cheboksary-embankment-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/chelyabinsk-0-south-ural-state-history-museum.jpg": [
+  {
+   "h": 315,
+   "src": "img/ru/sights-chelyabinsk-0-south-ural-state-history-museum-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/chelyabinsk-1-kirovka-pedestrian-street.jpg": [
+  {
+   "h": 242,
+   "src": "img/ru/sights-chelyabinsk-1-kirovka-pedestrian-street-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/cherkessk-0-cherkessk-central-square.jpg": [
+  {
+   "h": 307,
+   "src": "img/ru/sights-cherkessk-0-cherkessk-central-square-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/cherkessk-1-cherkessk-mosque.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/sights-cherkessk-1-cherkessk-mosque-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/cherkessk-2-cherkessk-park.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/sights-cherkessk-2-cherkessk-park-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/chita-0-revolution-square-chita.jpg": [
+  {
+   "h": 177,
+   "src": "img/ru/sights-chita-0-revolution-square-chita-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/chita-1-kazansky-cathedral-chita.jpg": [
+  {
+   "h": 640,
+   "src": "img/ru/sights-chita-1-kazansky-cathedral-chita-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/chita-2-ingoda-embankment.jpg": [
+  {
+   "h": 318,
+   "src": "img/ru/sights-chita-2-ingoda-embankment-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/elista-0-golden-abode-of-buddha-shakyamuni.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/sights-elista-0-golden-abode-of-buddha-shakyamuni-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/elista-1-city-chess-elista.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/sights-elista-1-city-chess-elista-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/elista-2-lenin-square-elista.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/sights-elista-2-lenin-square-elista-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/gatchina-0-gatchina-palace.jpg": [
+  {
+   "h": 302,
+   "src": "img/ru/sights-gatchina-0-gatchina-palace-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/gatchina-1-gatchina-palace-park.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/sights-gatchina-1-gatchina-palace-park-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/gatchina-2-priorat-palace-gatchina.jpg": [
+  {
+   "h": 375,
+   "src": "img/ru/sights-gatchina-2-priorat-palace-gatchina-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/gorno-altaysk-0-anokhin-national-museum.jpg": [
+  {
+   "h": 294,
+   "src": "img/ru/sights-gorno-altaysk-0-anokhin-national-museum-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/gorno-altaysk-1-gorno-altaysk-chapel-church.jpg": [
+  {
+   "h": 327,
+   "src": "img/ru/sights-gorno-altaysk-1-gorno-altaysk-chapel-church-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/gorno-altaysk-2-ulala-river-gorno-altaysk.jpg": [
+  {
+   "h": 208,
+   "src": "img/ru/sights-gorno-altaysk-2-ulala-river-gorno-altaysk-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/grozny-0-akhmad-kadyrov-mosque.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/sights-grozny-0-akhmad-kadyrov-mosque-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/grozny-1-grozny-city-towers.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/sights-grozny-1-grozny-city-towers-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/grozny-2-grozny-avenues.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/sights-grozny-2-grozny-avenues-480.webp",
+   "w": 480
+  },
+  {
+   "h": 600,
+   "src": "img/ru/sights-grozny-2-grozny-avenues-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/sights/irkutsk-0-kazanskaya-church-irkutsk.jpg": [
+  {
+   "h": 662,
+   "src": "img/ru/sights-irkutsk-0-kazanskaya-church-irkutsk-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/irkutsk-1-130-kvartal.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/sights-irkutsk-1-130-kvartal-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/irkutsk-2-angara-embankment.jpg": [
+  {
+   "h": 319,
+   "src": "img/ru/sights-irkutsk-2-angara-embankment-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/ivanovo-0-revolution-square-ivanovo.jpg": [
+  {
+   "h": 302,
+   "src": "img/ru/sights-ivanovo-0-revolution-square-ivanovo-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/ivanovo-2-uvod-embankment-ivanovo.jpg": [
+  {
+   "h": 108,
+   "src": "img/ru/sights-ivanovo-2-uvod-embankment-ivanovo-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/izhevsk-0-kalashnikov-museum-izhevsk.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/sights-izhevsk-0-kalashnikov-museum-izhevsk-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/izhevsk-1-izhevsk-pond.jpg": [
+  {
+   "h": 309,
+   "src": "img/ru/sights-izhevsk-1-izhevsk-pond-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/izhevsk-2-alexander-nevsky-cathedral-izhevsk.jpg": [
+  {
+   "h": 640,
+   "src": "img/ru/sights-izhevsk-2-alexander-nevsky-cathedral-izhevsk-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/kaliningrad-0-k-nigsberg-cathedral.jpg": [
+  {
+   "h": 640,
+   "src": "img/ru/sights-kaliningrad-0-k-nigsberg-cathedral-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/kaliningrad-1-amber-museum.jpg": [
+  {
+   "h": 480,
+   "src": "img/ru/sights-kaliningrad-1-amber-museum-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/kaliningrad-2-fish-village.jpg": [
+  {
+   "h": 336,
+   "src": "img/ru/sights-kaliningrad-2-fish-village-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/kaluga-0-tsiolkovsky-museum-kaluga.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/sights-kaluga-0-tsiolkovsky-museum-kaluga-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/kaluga-1-stone-bridge-kaluga.jpg": [
+  {
+   "h": 361,
+   "src": "img/ru/sights-kaluga-1-stone-bridge-kaluga-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/kaluga-2-kaluga-trinity-cathedral.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/sights-kaluga-2-kaluga-trinity-cathedral-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/kazan-0-kazan-kremlin.jpg": [
+  {
+   "h": 720,
+   "src": "img/ru/sights-kazan-0-kazan-kremlin-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/kazan-1-kul-sharif-mosque.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/sights-kazan-1-kul-sharif-mosque-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/kazan-2-bauman-street.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/sights-kazan-2-bauman-street-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/kemerovo-0-tom-embankment-kemerovo.jpg": [
+  {
+   "h": 319,
+   "src": "img/ru/sights-kemerovo-0-tom-embankment-kemerovo-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/kemerovo-1-miners-memorial-kemerovo.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/sights-kemerovo-1-miners-memorial-kemerovo-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/kemerovo-2-kemerovo-theatre.jpg": [
+  {
+   "h": 293,
+   "src": "img/ru/sights-kemerovo-2-kemerovo-theatre-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/khabarovsk-0-amur-cliff-embankment.jpg": [
+  {
+   "h": 318,
+   "src": "img/ru/sights-khabarovsk-0-amur-cliff-embankment-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/khabarovsk-1-lenin-square-khabarovsk.jpg": [
+  {
+   "h": 321,
+   "src": "img/ru/sights-khabarovsk-1-lenin-square-khabarovsk-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/khabarovsk-2-transfiguration-cathedral-khabarovsk.jpg": [
+  {
+   "h": 764,
+   "src": "img/ru/sights-khabarovsk-2-transfiguration-cathedral-khabarovsk-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/khanty-mansiysk-0-archeopark-khanty-mansiysk.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/sights-khanty-mansiysk-0-archeopark-khanty-mansiysk-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/khanty-mansiysk-1-resurrection-cathedral-khanty-mansiysk.jpg": [
+  {
+   "h": 408,
+   "src": "img/ru/sights-khanty-mansiysk-1-resurrection-cathedral-khanty-mansiysk-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/khanty-mansiysk-2-irtysh-area-khanty-mansiysk.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/sights-khanty-mansiysk-2-irtysh-area-khanty-mansiysk-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/kirov-0-vyatka-embankment-kirov.jpg": [
+  {
+   "h": 640,
+   "src": "img/ru/sights-kirov-0-vyatka-embankment-kirov-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/kirov-1-alexander-garden-kirov.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/sights-kirov-1-alexander-garden-kirov-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/kirov-2-kirov-theatre-square.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/sights-kirov-2-kirov-theatre-square-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/kostroma-0-ipatiev-monastery.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/sights-kostroma-0-ipatiev-monastery-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/kostroma-1-kostroma-fire-tower.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/sights-kostroma-1-kostroma-fire-tower-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/kostroma-2-kostroma-volga-embankment.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/sights-kostroma-2-kostroma-volga-embankment-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/krasnodar-0-krasnodar-park.jpg": [
+  {
+   "h": 319,
+   "src": "img/ru/sights-krasnodar-0-krasnodar-park-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/krasnodar-1-catherine-cathedral-krasnodar.jpg": [
+  {
+   "h": 356,
+   "src": "img/ru/sights-krasnodar-1-catherine-cathedral-krasnodar-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/krasnodar-2-krasnodar-stadium.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/sights-krasnodar-2-krasnodar-stadium-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/krasnogorsk-1-pavshinskaya-poima-krasnogorsk.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/sights-krasnogorsk-1-pavshinskaya-poima-krasnogorsk-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/krasnogorsk-2-znamenskoye-gubailovo.jpg": [
+  {
+   "h": 315,
+   "src": "img/ru/sights-krasnogorsk-2-znamenskoye-gubailovo-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/krasnoyarsk-0-paraskeva-pyatnitsa-chapel.jpg": [
+  {
+   "h": 640,
+   "src": "img/ru/sights-krasnoyarsk-0-paraskeva-pyatnitsa-chapel-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/krasnoyarsk-1-yenisei-embankment.jpg": [
+  {
+   "h": 300,
+   "src": "img/ru/sights-krasnoyarsk-1-yenisei-embankment-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/krasnoyarsk-2-krasnoyarsk-stolby-area.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/sights-krasnoyarsk-2-krasnoyarsk-stolby-area-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/kurgan-0-kurgan-central-square.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/sights-kurgan-0-kurgan-central-square-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/kurgan-2-kurgan-theatre.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/sights-kurgan-2-kurgan-theatre-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/kursk-0-kursk-root-hermitage.jpg": [
+  {
+   "h": 640,
+   "src": "img/ru/sights-kursk-0-kursk-root-hermitage-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/kursk-1-znamensky-cathedral-kursk.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/sights-kursk-1-znamensky-cathedral-kursk-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/kursk-2-tuskar-embankment-kursk.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/sights-kursk-2-tuskar-embankment-kursk-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/kyzyl-0-center-of-asia-obelisk-kyzyl.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/sights-kyzyl-0-center-of-asia-obelisk-kyzyl-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/kyzyl-1-kyzyl-buddhist-temple.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/sights-kyzyl-1-kyzyl-buddhist-temple-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/kyzyl-2-yenisei-confluence-kyzyl.jpg": [
+  {
+   "h": 89,
+   "src": "img/ru/sights-kyzyl-2-yenisei-confluence-kyzyl-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/lipetsk-0-nativity-cathedral-lipetsk.jpg": [
+  {
+   "h": 353,
+   "src": "img/ru/sights-lipetsk-0-nativity-cathedral-lipetsk-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/lipetsk-1-nizhny-park-lipetsk.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/sights-lipetsk-1-nizhny-park-lipetsk-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/lipetsk-2-lipetsk-metallurgy-monuments.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/sights-lipetsk-2-lipetsk-metallurgy-monuments-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/magadan-0-mask-of-sorrow-magadan.jpg": [
+  {
+   "h": 720,
+   "src": "img/ru/sights-magadan-0-mask-of-sorrow-magadan-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/magadan-2-magadan-bay.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/sights-magadan-2-magadan-bay-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/magas-0-magas-tower.jpg": [
+  {
+   "h": 638,
+   "src": "img/ru/sights-magas-0-magas-tower-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/magas-1-magas-memorial-complex.jpg": [
+  {
+   "h": 294,
+   "src": "img/ru/sights-magas-1-magas-memorial-complex-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/magas-2-magas-government-quarter.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/sights-magas-2-magas-government-quarter-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/makhachkala-0-grand-mosque-makhachkala.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/sights-makhachkala-0-grand-mosque-makhachkala-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/makhachkala-1-caspian-embankment-makhachkala.jpg": [
+  {
+   "h": 243,
+   "src": "img/ru/sights-makhachkala-1-caspian-embankment-makhachkala-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/makhachkala-2-derbent-naryn-kala-region.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/sights-makhachkala-2-derbent-naryn-kala-region-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/maykop-0-maykop-mosque.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/sights-maykop-0-maykop-mosque-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/moscow-0-moscow-kremlin.jpg": [
+  {
+   "h": 705,
+   "src": "img/ru/sights-moscow-0-moscow-kremlin-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/moscow-1-red-square.jpg": [
+  {
+   "h": 362,
+   "src": "img/ru/sights-moscow-1-red-square-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/moscow-2-cathedral-of-christ-the-saviour.jpg": [
+  {
+   "h": 611,
+   "src": "img/ru/sights-moscow-2-cathedral-of-christ-the-saviour-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/murmansk-0-alyosha-monument.jpg": [
+  {
+   "h": 640,
+   "src": "img/ru/sights-murmansk-0-alyosha-monument-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/murmansk-1-nuclear-icebreaker-lenin.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/sights-murmansk-1-nuclear-icebreaker-lenin-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/murmansk-2-murmansk-port.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/sights-murmansk-2-murmansk-port-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/nalchik-0-atazhukin-garden-nalchik.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/sights-nalchik-0-atazhukin-garden-nalchik-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/nalchik-1-nalchik-mosque.jpg": [
+  {
+   "h": 406,
+   "src": "img/ru/sights-nalchik-1-nalchik-mosque-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/nalchik-2-nalchik-mountain-backdrop.jpg": [
+  {
+   "h": 270,
+   "src": "img/ru/sights-nalchik-2-nalchik-mountain-backdrop-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/naryan-mar-0-naryan-mar-main-street.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/sights-naryan-mar-0-naryan-mar-main-street-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/naryan-mar-1-pechora-river-naryan-mar.jpg": [
+  {
+   "h": 190,
+   "src": "img/ru/sights-naryan-mar-1-pechora-river-naryan-mar-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/naryan-mar-2-naryan-mar-church-culture.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/culture-naryan-mar-480.webp",
+   "w": 480
+  },
+  {
+   "h": 450,
+   "src": "img/ru/culture-naryan-mar-600.webp",
+   "w": 600
+  }
+ ],
+ "images/ru/sights/nizhny-novgorod-0-nizhny-novgorod-kremlin.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/sights-nizhny-novgorod-0-nizhny-novgorod-kremlin-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/nizhny-novgorod-1-chkalov-stairs.jpg": [
+  {
+   "h": 270,
+   "src": "img/ru/sights-nizhny-novgorod-1-chkalov-stairs-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/nizhny-novgorod-2-fair-strelka-area.jpg": [
+  {
+   "h": 240,
+   "src": "img/ru/sights-nizhny-novgorod-2-fair-strelka-area-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/novosibirsk-0-novosibirsk-opera-and-ballet-theatre.jpg": [
+  {
+   "h": 300,
+   "src": "img/ru/sights-novosibirsk-0-novosibirsk-opera-and-ballet-theatre-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/novosibirsk-1-chapel-of-st-nicholas.jpg": [
+  {
+   "h": 883,
+   "src": "img/ru/sights-novosibirsk-1-chapel-of-st-nicholas-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/novosibirsk-2-novosibirsk-zoo.jpg": [
+  {
+   "h": 264,
+   "src": "img/ru/sights-novosibirsk-2-novosibirsk-zoo-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/omsk-0-omsk-fortress.jpg": [
+  {
+   "h": 645,
+   "src": "img/ru/sights-omsk-0-omsk-fortress-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/omsk-1-irtysh-embankment.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/sights-omsk-1-irtysh-embankment-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/omsk-2-achair-monastery-area.jpg": [
+  {
+   "h": 720,
+   "src": "img/ru/sights-omsk-2-achair-monastery-area-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/orenburg-0-ural-river-bridge-orenburg.jpg": [
+  {
+   "h": 260,
+   "src": "img/ru/sights-orenburg-0-ural-river-bridge-orenburg-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/orenburg-1-orenburg-gostiny-dvor.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/sights-orenburg-1-orenburg-gostiny-dvor-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/orenburg-2-national-village-orenburg.jpg": [
+  {
+   "h": 640,
+   "src": "img/ru/sights-orenburg-2-national-village-orenburg-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/oryol-0-oryol-embankment.jpg": [
+  {
+   "h": 287,
+   "src": "img/ru/sights-oryol-0-oryol-embankment-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/oryol-1-turgenev-museum-oryol.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/sights-oryol-1-turgenev-museum-oryol-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/penza-0-penza-savitsky-gallery.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/sights-penza-0-penza-savitsky-gallery-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/penza-1-penza-military-glory-monument.jpg": [
+  {
+   "h": 343,
+   "src": "img/ru/sights-penza-1-penza-military-glory-monument-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/penza-2-sura-riverfront-penza.jpg": [
+  {
+   "h": 206,
+   "src": "img/ru/sights-penza-2-sura-riverfront-penza-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/perm-0-perm-art-museum.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/sights-perm-0-perm-art-museum-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/perm-1-kama-embankment.jpg": [
+  {
+   "h": 300,
+   "src": "img/ru/sights-perm-1-kama-embankment-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/perm-2-theatre-square-perm.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/sights-perm-2-theatre-square-perm-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/petropavlovsk-kamchatsky-0-avacha-bay.jpg": [
+  {
+   "h": 321,
+   "src": "img/ru/sights-petropavlovsk-kamchatsky-0-avacha-bay-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/petropavlovsk-kamchatsky-1-lenin-square-petropavlovsk.jpg": [
+  {
+   "h": 640,
+   "src": "img/ru/sights-petropavlovsk-kamchatsky-1-lenin-square-petropavlovsk-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/petropavlovsk-kamchatsky-2-koryaksky-avachinsky-view.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/sights-petropavlovsk-kamchatsky-2-koryaksky-avachinsky-view-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/petrozavodsk-0-onega-lake-embankment.jpg": [
+  {
+   "h": 318,
+   "src": "img/ru/sights-petrozavodsk-0-onega-lake-embankment-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/petrozavodsk-1-peter-i-monument-petrozavodsk.jpg": [
+  {
+   "h": 480,
+   "src": "img/ru/sights-petrozavodsk-1-peter-i-monument-petrozavodsk-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/petrozavodsk-2-alexander-nevsky-cathedral-petrozavodsk.jpg": [
+  {
+   "h": 384,
+   "src": "img/ru/sights-petrozavodsk-2-alexander-nevsky-cathedral-petrozavodsk-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/pskov-0-pskov-krom.jpg": [
+  {
+   "h": 270,
+   "src": "img/ru/sights-pskov-0-pskov-krom-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/pskov-1-trinity-cathedral-pskov.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/sights-pskov-1-trinity-cathedral-pskov-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/pskov-2-mirozhsky-monastery.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/sights-pskov-2-mirozhsky-monastery-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/rostov-on-don-0-rostov-on-don-cathedral.jpg": [
+  {
+   "h": 331,
+   "src": "img/ru/sights-rostov-on-don-0-rostov-on-don-cathedral-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/rostov-on-don-1-don-embankment.jpg": [
+  {
+   "h": 270,
+   "src": "img/ru/sights-rostov-on-don-1-don-embankment-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/rostov-on-don-2-gorky-drama-theatre-rostov.jpg": [
+  {
+   "h": 270,
+   "src": "img/ru/culture-rostov-on-don-480.webp",
+   "w": 480
+  },
+  {
+   "h": 450,
+   "src": "img/ru/culture-rostov-on-don-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/sights/ryazan-0-ryazan-kremlin.jpg": [
+  {
+   "h": 421,
+   "src": "img/ru/sights-ryazan-0-ryazan-kremlin-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/ryazan-1-nativity-cathedral-ryazan.jpg": [
+  {
+   "h": 328,
+   "src": "img/ru/sights-ryazan-1-nativity-cathedral-ryazan-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/ryazan-2-oka-embankment-ryazan.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/sights-ryazan-2-oka-embankment-ryazan-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/saint-petersburg-0-hermitage-winter-palace.jpg": [
+  {
+   "h": 331,
+   "src": "img/ru/sights-saint-petersburg-0-hermitage-winter-palace-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/saint-petersburg-1-peter-and-paul-fortress.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/sights-saint-petersburg-1-peter-and-paul-fortress-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/saint-petersburg-2-saint-isaac-s-cathedral.jpg": [
+  {
+   "h": 318,
+   "src": "img/ru/sights-saint-petersburg-2-saint-isaac-s-cathedral-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/salekhard-0-obdorsk-ostrog.jpg": [
+  {
+   "h": 270,
+   "src": "img/ru/sights-salekhard-0-obdorsk-ostrog-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/salekhard-1-arctic-circle-obelisk-salekhard.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/sights-salekhard-1-arctic-circle-obelisk-salekhard-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/salekhard-2-salekhard-ob-area.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/sights-salekhard-2-salekhard-ob-area-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/samara-0-samara-embankment.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/sights-samara-0-samara-embankment-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/samara-1-stalin-s-bunker-samara.jpg": [
+  {
+   "h": 319,
+   "src": "img/ru/sights-samara-1-stalin-s-bunker-samara-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/samara-2-kuibyshev-square-opera.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/sights-samara-2-kuibyshev-square-opera-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/saransk-0-cathedral-of-theodore-ushakov-saransk.jpg": [
+  {
+   "h": 406,
+   "src": "img/ru/sights-saransk-0-cathedral-of-theodore-ushakov-saransk-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/saransk-1-mordovia-arena-area.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/sights-saransk-1-mordovia-arena-area-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/saransk-2-sovietskaya-square-saransk.jpg": [
+  {
+   "h": 544,
+   "src": "img/ru/sights-saransk-2-sovietskaya-square-saransk-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/saratov-0-saratov-conservatory.jpg": [
+  {
+   "h": 371,
+   "src": "img/ru/sights-saratov-0-saratov-conservatory-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/saratov-1-saratov-embankment.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/sights-saratov-1-saratov-embankment-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/saratov-2-saratov-theatre-square.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/sights-saratov-2-saratov-theatre-square-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/sevastopol-0-grafskaya-pier-sevastopol.jpg": [
+  {
+   "h": 346,
+   "src": "img/ru/sights-sevastopol-0-grafskaya-pier-sevastopol-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/sevastopol-1-chersonesus.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/sights-sevastopol-1-chersonesus-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/sevastopol-2-monument-to-scuttled-ships.jpg": [
+  {
+   "h": 640,
+   "src": "img/ru/sights-sevastopol-2-monument-to-scuttled-ships-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/simferopol-0-simferopol-railway-station.jpg": [
+  {
+   "h": 480,
+   "src": "img/ru/people-simferopol-480.webp",
+   "w": 480
+  },
+  {
+   "h": 800,
+   "src": "img/ru/people-simferopol-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/sights/simferopol-1-kebir-jami-mosque.jpg": [
+  {
+   "h": 480,
+   "src": "img/ru/sights-simferopol-1-kebir-jami-mosque-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/simferopol-2-salgir-park-simferopol.jpg": [
+  {
+   "h": 717,
+   "src": "img/ru/sights-simferopol-2-salgir-park-simferopol-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/smolensk-0-smolensk-kremlin-walls.jpg": [
+  {
+   "h": 678,
+   "src": "img/ru/sights-smolensk-0-smolensk-kremlin-walls-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/smolensk-1-assumption-cathedral-smolensk.jpg": [
+  {
+   "h": 723,
+   "src": "img/ru/sights-smolensk-1-assumption-cathedral-smolensk-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/smolensk-2-lopatinsky-garden.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/sights-smolensk-2-lopatinsky-garden-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/stavropol-1-stavropol-cathedral.jpg": [
+  {
+   "h": 270,
+   "src": "img/ru/sights-stavropol-1-stavropol-cathedral-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/stavropol-2-central-park-stavropol.jpg": [
+  {
+   "h": 640,
+   "src": "img/ru/sights-stavropol-2-central-park-stavropol-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/syktyvkar-0-stefanovskaya-church-syktyvkar.jpg": [
+  {
+   "h": 317,
+   "src": "img/ru/sights-syktyvkar-0-stefanovskaya-church-syktyvkar-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/syktyvkar-1-sysola-embankment.jpg": [
+  {
+   "h": 217,
+   "src": "img/ru/sights-syktyvkar-1-sysola-embankment-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/syktyvkar-2-komi-national-museum.jpg": [
+  {
+   "h": 449,
+   "src": "img/ru/sights-syktyvkar-2-komi-national-museum-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/tambov-1-tambov-drama-theatre.jpg": [
+  {
+   "h": 344,
+   "src": "img/ru/sights-tambov-1-tambov-drama-theatre-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/tambov-2-tambov-churches.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/sights-tambov-2-tambov-churches-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/tomsk-0-tomsk-wooden-architecture.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/sights-tomsk-0-tomsk-wooden-architecture-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/tomsk-1-voskresenskaya-hill.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/sights-tomsk-1-voskresenskaya-hill-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/tomsk-2-tom-river-embankment.jpg": [
+  {
+   "h": 318,
+   "src": "img/ru/sights-tomsk-2-tom-river-embankment-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/tula-0-tula-kremlin.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/sights-tula-0-tula-kremlin-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/tula-1-tula-arms-museum.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/sights-tula-1-tula-arms-museum-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/tula-2-tula-gingerbread-museum.jpg": [
+  {
+   "h": 318,
+   "src": "img/ru/sights-tula-2-tula-gingerbread-museum-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/tver-0-tver-volga-embankment.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/sights-tver-0-tver-volga-embankment-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/tver-1-tver-imperial-palace.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/sights-tver-1-tver-imperial-palace-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/tyumen-0-bridge-of-lovers-tyumen.jpg": [
+  {
+   "h": 321,
+   "src": "img/ru/sights-tyumen-0-bridge-of-lovers-tyumen-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/tyumen-1-trinity-monastery-tyumen.jpg": [
+  {
+   "h": 319,
+   "src": "img/ru/sights-tyumen-1-trinity-monastery-tyumen-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/tyumen-2-tura-embankment-tyumen.jpg": [
+  {
+   "h": 717,
+   "src": "img/ru/sights-tyumen-2-tura-embankment-tyumen-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/ufa-0-salavat-yulaev-monument.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/sights-ufa-0-salavat-yulaev-monument-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/ufa-1-lala-tulpan-mosque.jpg": [
+  {
+   "h": 722,
+   "src": "img/ru/sights-ufa-1-lala-tulpan-mosque-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/ufa-2-congress-hall-ufa.jpg": [
+  {
+   "h": 321,
+   "src": "img/ru/sights-ufa-2-congress-hall-ufa-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/ulan-ude-0-ulan-ude-lenin-head.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/sights-ulan-ude-0-ulan-ude-lenin-head-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/ulan-ude-1-ivolginsky-datsan.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/sights-ulan-ude-1-ivolginsky-datsan-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/ulan-ude-2-ethnographic-museum-of-transbaikalia.jpg": [
+  {
+   "h": 335,
+   "src": "img/ru/sights-ulan-ude-2-ethnographic-museum-of-transbaikalia-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/ulyanovsk-0-lenin-memorial-ulyanovsk.jpg": [
+  {
+   "h": 189,
+   "src": "img/ru/sights-ulyanovsk-0-lenin-memorial-ulyanovsk-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/ulyanovsk-1-ulyanovsk-volga-embankment.jpg": [
+  {
+   "h": 158,
+   "src": "img/ru/sights-ulyanovsk-1-ulyanovsk-volga-embankment-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/ulyanovsk-2-simbirsk-old-town-area.jpg": [
+  {
+   "h": 290,
+   "src": "img/ru/sights-ulyanovsk-2-simbirsk-old-town-area-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/veliky-novgorod-0-novgorod-detinets.jpg": [
+  {
+   "h": 239,
+   "src": "img/ru/sights-veliky-novgorod-0-novgorod-detinets-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/veliky-novgorod-1-saint-sophia-cathedral-novgorod.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/sights-veliky-novgorod-1-saint-sophia-cathedral-novgorod-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/veliky-novgorod-2-yaroslav-s-court.jpg": [
+  {
+   "h": 321,
+   "src": "img/ru/sights-veliky-novgorod-2-yaroslav-s-court-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/vladikavkaz-0-prospekt-mira-vladikavkaz.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/sights-vladikavkaz-0-prospekt-mira-vladikavkaz-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/vladikavkaz-1-mukhtarov-mosque-vladikavkaz.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/sights-vladikavkaz-1-mukhtarov-mosque-vladikavkaz-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/vladikavkaz-2-terek-embankment-vladikavkaz.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/sights-vladikavkaz-2-terek-embankment-vladikavkaz-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/vladimir-0-dormition-cathedral-vladimir.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/sights-vladimir-0-dormition-cathedral-vladimir-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/vladimir-1-golden-gate-vladimir.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/sights-vladimir-1-golden-gate-vladimir-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/vladimir-2-cathedral-of-saint-demetrius.jpg": [
+  {
+   "h": 642,
+   "src": "img/ru/sights-vladimir-2-cathedral-of-saint-demetrius-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/vladivostok-0-russky-bridge.jpg": [
+  {
+   "h": 160,
+   "src": "img/ru/sights-vladivostok-0-russky-bridge-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/vladivostok-1-golden-horn-bridge.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/sights-vladivostok-1-golden-horn-bridge-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/vladivostok-2-vladivostok-railway-station.jpg": [
+  {
+   "h": 330,
+   "src": "img/ru/sights-vladivostok-2-vladivostok-railway-station-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/volgograd-0-the-motherland-calls.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/sights-volgograd-0-the-motherland-calls-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/volgograd-1-mamayev-kurgan.jpg": [
+  {
+   "h": 720,
+   "src": "img/ru/sights-volgograd-1-mamayev-kurgan-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/volgograd-2-volga-embankment-volgograd.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/sights-volgograd-2-volga-embankment-volgograd-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/vologda-0-vologda-kremlin.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/sights-vologda-0-vologda-kremlin-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/vologda-1-saint-sophia-cathedral-vologda.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/sights-vologda-1-saint-sophia-cathedral-vologda-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/vologda-2-vologda-embankment.jpg": [
+  {
+   "h": 346,
+   "src": "img/ru/sights-vologda-2-vologda-embankment-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/voronezh-0-annunciation-cathedral-voronezh.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/sights-voronezh-0-annunciation-cathedral-voronezh-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/voronezh-1-goto-predestinatsia.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/sights-voronezh-1-goto-predestinatsia-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/yakutsk-0-permafrost-kingdom.jpg": [
+  {
+   "h": 640,
+   "src": "img/ru/sights-yakutsk-0-permafrost-kingdom-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/yakutsk-1-lena-embankment-yakutsk.jpg": [
+  {
+   "h": 270,
+   "src": "img/ru/sights-yakutsk-1-lena-embankment-yakutsk-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/yakutsk-2-mammoth-museum-yakutsk.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/sights-yakutsk-2-mammoth-museum-yakutsk-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/yaroslavl-0-spaso-preobrazhensky-monastery-yaroslavl.jpg": [
+  {
+   "h": 725,
+   "src": "img/ru/sights-yaroslavl-0-spaso-preobrazhensky-monastery-yaroslavl-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/yaroslavl-1-church-of-elijah-the-prophet.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/sights-yaroslavl-1-church-of-elijah-the-prophet-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/yaroslavl-2-yaroslavl-volga-embankment.jpg": [
+  {
+   "h": 318,
+   "src": "img/ru/sights-yaroslavl-2-yaroslavl-volga-embankment-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/yekaterinburg-0-church-on-the-blood.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/sights-yekaterinburg-0-church-on-the-blood-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/yekaterinburg-1-sevastyanov-house.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/sights-yekaterinburg-1-sevastyanov-house-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/yekaterinburg-2-vysotsky-business-center-viewpoint.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/sights-yekaterinburg-2-vysotsky-business-center-viewpoint-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/yoshkar-ola-0-yoshkar-ola-embankment-replicas.jpg": [
+  {
+   "h": 629,
+   "src": "img/ru/sights-yoshkar-ola-0-yoshkar-ola-embankment-replicas-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/yoshkar-ola-1-annunciation-tower-yoshkar-ola.jpg": [
+  {
+   "h": 338,
+   "src": "img/ru/sights-yoshkar-ola-1-annunciation-tower-yoshkar-ola-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/yoshkar-ola-2-yoshkar-ola-square-theatre.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/sights-yoshkar-ola-2-yoshkar-ola-square-theatre-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/yuzhno-sakhalinsk-0-gorky-park-yuzhno-sakhalinsk.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/sights-yuzhno-sakhalinsk-0-gorky-park-yuzhno-sakhalinsk-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/yuzhno-sakhalinsk-1-chekhov-sakhalin-museum-area.jpg": [
+  {
+   "h": 362,
+   "src": "img/ru/sights-yuzhno-sakhalinsk-1-chekhov-sakhalin-museum-area-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/sights/yuzhno-sakhalinsk-2-mountain-viewpoint-yuzhno-sakhalinsk.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/sights-yuzhno-sakhalinsk-2-mountain-viewpoint-yuzhno-sakhalinsk-480.webp",
+   "w": 480
+  }
+ ],
+ "images/ru/streets/abakan.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/streets-abakan-480.webp",
+   "w": 480
+  },
+  {
+   "h": 534,
+   "src": "img/ru/streets-abakan-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/anadyr.jpg": [
+  {
+   "h": 851,
+   "src": "img/ru/streets-anadyr-480.webp",
+   "w": 480
+  },
+  {
+   "h": 1418,
+   "src": "img/ru/streets-anadyr-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/arkhangelsk.jpg": [
+  {
+   "h": 318,
+   "src": "img/ru/streets-arkhangelsk-480.webp",
+   "w": 480
+  },
+  {
+   "h": 530,
+   "src": "img/ru/streets-arkhangelsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/astrakhan.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/streets-astrakhan-480.webp",
+   "w": 480
+  },
+  {
+   "h": 533,
+   "src": "img/ru/streets-astrakhan-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/barnaul.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/streets-barnaul-480.webp",
+   "w": 480
+  },
+  {
+   "h": 450,
+   "src": "img/ru/streets-barnaul-600.webp",
+   "w": 600
+  }
+ ],
+ "images/ru/streets/belgorod.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/streets-belgorod-480.webp",
+   "w": 480
+  },
+  {
+   "h": 600,
+   "src": "img/ru/streets-belgorod-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/birobidzhan.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/streets-birobidzhan-480.webp",
+   "w": 480
+  },
+  {
+   "h": 600,
+   "src": "img/ru/streets-birobidzhan-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/blagoveshchensk.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/streets-blagoveshchensk-480.webp",
+   "w": 480
+  },
+  {
+   "h": 600,
+   "src": "img/ru/streets-blagoveshchensk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/bryansk.jpg": [
+  {
+   "h": 291,
+   "src": "img/ru/streets-bryansk-480.webp",
+   "w": 480
+  },
+  {
+   "h": 486,
+   "src": "img/ru/streets-bryansk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/cheboksary.jpg": [
+  {
+   "h": 308,
+   "src": "img/ru/streets-cheboksary-480.webp",
+   "w": 480
+  },
+  {
+   "h": 513,
+   "src": "img/ru/streets-cheboksary-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/chelyabinsk.jpg": [
+  {
+   "h": 318,
+   "src": "img/ru/streets-chelyabinsk-480.webp",
+   "w": 480
+  },
+  {
+   "h": 530,
+   "src": "img/ru/streets-chelyabinsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/cherkessk.jpg": [
+  {
+   "h": 270,
+   "src": "img/ru/streets-cherkessk-480.webp",
+   "w": 480
+  },
+  {
+   "h": 450,
+   "src": "img/ru/streets-cherkessk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/chita.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/streets-chita-480.webp",
+   "w": 480
+  },
+  {
+   "h": 600,
+   "src": "img/ru/streets-chita-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/elista.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/streets-elista-480.webp",
+   "w": 480
+  },
+  {
+   "h": 600,
+   "src": "img/ru/streets-elista-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/gatchina.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/streets-gatchina-480.webp",
+   "w": 480
+  },
+  {
+   "h": 600,
+   "src": "img/ru/streets-gatchina-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/gorno-altaysk.jpg": [
+  {
+   "h": 271,
+   "src": "img/ru/streets-gorno-altaysk-480.webp",
+   "w": 480
+  },
+  {
+   "h": 451,
+   "src": "img/ru/streets-gorno-altaysk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/grozny.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/sights-grozny-2-grozny-avenues-480.webp",
+   "w": 480
+  },
+  {
+   "h": 600,
+   "src": "img/ru/sights-grozny-2-grozny-avenues-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/irkutsk.jpg": [
+  {
+   "h": 319,
+   "src": "img/ru/streets-irkutsk-480.webp",
+   "w": 480
+  },
+  {
+   "h": 532,
+   "src": "img/ru/streets-irkutsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/ivanovo.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/streets-ivanovo-480.webp",
+   "w": 480
+  },
+  {
+   "h": 600,
+   "src": "img/ru/streets-ivanovo-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/izhevsk.jpg": [
+  {
+   "h": 330,
+   "src": "img/ru/streets-izhevsk-480.webp",
+   "w": 480
+  },
+  {
+   "h": 549,
+   "src": "img/ru/streets-izhevsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/kaliningrad.jpg": [
+  {
+   "h": 640,
+   "src": "img/ru/streets-kaliningrad-480.webp",
+   "w": 480
+  },
+  {
+   "h": 800,
+   "src": "img/ru/streets-kaliningrad-600.webp",
+   "w": 600
+  }
+ ],
+ "images/ru/streets/kaluga.jpg": [
+  {
+   "h": 315,
+   "src": "img/ru/streets-kaluga-480.webp",
+   "w": 480
+  },
+  {
+   "h": 524,
+   "src": "img/ru/streets-kaluga-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/kazan.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/streets-kazan-480.webp",
+   "w": 480
+  },
+  {
+   "h": 533,
+   "src": "img/ru/streets-kazan-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/kemerovo.jpg": [
+  {
+   "h": 213,
+   "src": "img/ru/streets-kemerovo-480.webp",
+   "w": 480
+  },
+  {
+   "h": 355,
+   "src": "img/ru/streets-kemerovo-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/khabarovsk.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/streets-khabarovsk-480.webp",
+   "w": 480
+  },
+  {
+   "h": 533,
+   "src": "img/ru/streets-khabarovsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/khanty-mansiysk.jpg": [
+  {
+   "h": 640,
+   "src": "img/ru/streets-khanty-mansiysk-480.webp",
+   "w": 480
+  },
+  {
+   "h": 1067,
+   "src": "img/ru/streets-khanty-mansiysk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/kirov.jpg": [
+  {
+   "h": 270,
+   "src": "img/ru/streets-kirov-480.webp",
+   "w": 480
+  },
+  {
+   "h": 450,
+   "src": "img/ru/streets-kirov-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/kostroma.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/streets-kostroma-480.webp",
+   "w": 480
+  },
+  {
+   "h": 533,
+   "src": "img/ru/streets-kostroma-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/krasnodar.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/streets-krasnodar-480.webp",
+   "w": 480
+  },
+  {
+   "h": 600,
+   "src": "img/ru/streets-krasnodar-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/krasnogorsk.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/streets-krasnogorsk-480.webp",
+   "w": 480
+  },
+  {
+   "h": 600,
+   "src": "img/ru/streets-krasnogorsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/krasnoyarsk.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/streets-krasnoyarsk-480.webp",
+   "w": 480
+  },
+  {
+   "h": 600,
+   "src": "img/ru/streets-krasnoyarsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/kurgan.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/streets-kurgan-480.webp",
+   "w": 480
+  },
+  {
+   "h": 600,
+   "src": "img/ru/streets-kurgan-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/kursk.jpg": [
+  {
+   "h": 283,
+   "src": "img/ru/streets-kursk-480.webp",
+   "w": 480
+  },
+  {
+   "h": 472,
+   "src": "img/ru/streets-kursk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/kyzyl.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/streets-kyzyl-480.webp",
+   "w": 480
+  },
+  {
+   "h": 600,
+   "src": "img/ru/streets-kyzyl-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/lipetsk.jpg": [
+  {
+   "h": 270,
+   "src": "img/ru/streets-lipetsk-480.webp",
+   "w": 480
+  },
+  {
+   "h": 450,
+   "src": "img/ru/streets-lipetsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/magadan.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/streets-magadan-480.webp",
+   "w": 480
+  },
+  {
+   "h": 600,
+   "src": "img/ru/streets-magadan-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/makhachkala.jpg": [
+  {
+   "h": 235,
+   "src": "img/ru/streets-makhachkala-480.webp",
+   "w": 480
+  },
+  {
+   "h": 391,
+   "src": "img/ru/streets-makhachkala-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/maykop.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/streets-maykop-480.webp",
+   "w": 480
+  },
+  {
+   "h": 533,
+   "src": "img/ru/streets-maykop-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/moscow.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/streets-moscow-480.webp",
+   "w": 480
+  },
+  {
+   "h": 533,
+   "src": "img/ru/streets-moscow-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/murmansk.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/streets-murmansk-480.webp",
+   "w": 480
+  },
+  {
+   "h": 533,
+   "src": "img/ru/streets-murmansk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/nalchik.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/streets-nalchik-480.webp",
+   "w": 480
+  },
+  {
+   "h": 600,
+   "src": "img/ru/streets-nalchik-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/naryan-mar.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/streets-naryan-mar-480.webp",
+   "w": 480
+  },
+  {
+   "h": 600,
+   "src": "img/ru/streets-naryan-mar-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/nizhny-novgorod.jpg": [
+  {
+   "h": 270,
+   "src": "img/ru/streets-nizhny-novgorod-480.webp",
+   "w": 480
+  },
+  {
+   "h": 450,
+   "src": "img/ru/streets-nizhny-novgorod-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/novosibirsk.jpg": [
+  {
+   "h": 271,
+   "src": "img/ru/streets-novosibirsk-480.webp",
+   "w": 480
+  },
+  {
+   "h": 452,
+   "src": "img/ru/streets-novosibirsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/omsk.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/streets-omsk-480.webp",
+   "w": 480
+  },
+  {
+   "h": 600,
+   "src": "img/ru/streets-omsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/orenburg.jpg": [
+  {
+   "h": 327,
+   "src": "img/ru/streets-orenburg-480.webp",
+   "w": 480
+  },
+  {
+   "h": 545,
+   "src": "img/ru/streets-orenburg-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/oryol.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/streets-oryol-480.webp",
+   "w": 480
+  },
+  {
+   "h": 600,
+   "src": "img/ru/streets-oryol-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/penza.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/streets-penza-480.webp",
+   "w": 480
+  },
+  {
+   "h": 600,
+   "src": "img/ru/streets-penza-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/perm.jpg": [
+  {
+   "h": 318,
+   "src": "img/ru/streets-perm-480.webp",
+   "w": 480
+  },
+  {
+   "h": 531,
+   "src": "img/ru/streets-perm-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/petropavlovsk-kamchatsky.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/streets-petropavlovsk-kamchatsky-480.webp",
+   "w": 480
+  },
+  {
+   "h": 600,
+   "src": "img/ru/streets-petropavlovsk-kamchatsky-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/petrozavodsk.jpg": [
+  {
+   "h": 300,
+   "src": "img/ru/streets-petrozavodsk-480.webp",
+   "w": 480
+  },
+  {
+   "h": 500,
+   "src": "img/ru/streets-petrozavodsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/pskov.jpg": [
+  {
+   "h": 314,
+   "src": "img/ru/streets-pskov-480.webp",
+   "w": 480
+  },
+  {
+   "h": 523,
+   "src": "img/ru/streets-pskov-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/rostov-on-don.jpg": [
+  {
+   "h": 300,
+   "src": "img/ru/streets-rostov-on-don-480.webp",
+   "w": 480
+  },
+  {
+   "h": 500,
+   "src": "img/ru/streets-rostov-on-don-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/ryazan.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/streets-ryazan-480.webp",
+   "w": 480
+  },
+  {
+   "h": 533,
+   "src": "img/ru/streets-ryazan-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/saint-petersburg.jpg": [
+  {
+   "h": 318,
+   "src": "img/ru/streets-saint-petersburg-480.webp",
+   "w": 480
+  },
+  {
+   "h": 530,
+   "src": "img/ru/streets-saint-petersburg-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/salekhard.jpg": [
+  {
+   "h": 386,
+   "src": "img/ru/streets-salekhard-480.webp",
+   "w": 480
+  },
+  {
+   "h": 643,
+   "src": "img/ru/streets-salekhard-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/samara.jpg": [
+  {
+   "h": 287,
+   "src": "img/ru/streets-samara-480.webp",
+   "w": 480
+  },
+  {
+   "h": 478,
+   "src": "img/ru/streets-samara-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/saransk.jpg": [
+  {
+   "h": 270,
+   "src": "img/ru/streets-saransk-480.webp",
+   "w": 480
+  },
+  {
+   "h": 450,
+   "src": "img/ru/streets-saransk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/saratov.jpg": [
+  {
+   "h": 319,
+   "src": "img/ru/streets-saratov-480.webp",
+   "w": 480
+  },
+  {
+   "h": 532,
+   "src": "img/ru/streets-saratov-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/sevastopol.jpg": [
+  {
+   "h": 318,
+   "src": "img/ru/streets-sevastopol-480.webp",
+   "w": 480
+  },
+  {
+   "h": 530,
+   "src": "img/ru/streets-sevastopol-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/simferopol.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/streets-simferopol-480.webp",
+   "w": 480
+  },
+  {
+   "h": 600,
+   "src": "img/ru/streets-simferopol-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/smolensk.jpg": [
+  {
+   "h": 270,
+   "src": "img/ru/streets-smolensk-480.webp",
+   "w": 480
+  },
+  {
+   "h": 450,
+   "src": "img/ru/streets-smolensk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/stavropol.jpg": [
+  {
+   "h": 272,
+   "src": "img/ru/streets-stavropol-480.webp",
+   "w": 480
+  },
+  {
+   "h": 452,
+   "src": "img/ru/streets-stavropol-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/syktyvkar.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/streets-syktyvkar-480.webp",
+   "w": 480
+  },
+  {
+   "h": 533,
+   "src": "img/ru/streets-syktyvkar-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/tambov.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/streets-tambov-480.webp",
+   "w": 480
+  },
+  {
+   "h": 533,
+   "src": "img/ru/streets-tambov-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/tomsk.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/streets-tomsk-480.webp",
+   "w": 480
+  },
+  {
+   "h": 600,
+   "src": "img/ru/streets-tomsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/tula.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/streets-tula-480.webp",
+   "w": 480
+  },
+  {
+   "h": 533,
+   "src": "img/ru/streets-tula-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/tver.jpg": [
+  {
+   "h": 270,
+   "src": "img/ru/streets-tver-480.webp",
+   "w": 480
+  },
+  {
+   "h": 450,
+   "src": "img/ru/streets-tver-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/tyumen.jpg": [
+  {
+   "h": 321,
+   "src": "img/ru/streets-tyumen-480.webp",
+   "w": 480
+  },
+  {
+   "h": 536,
+   "src": "img/ru/streets-tyumen-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/ufa.jpg": [
+  {
+   "h": 298,
+   "src": "img/ru/people-ufa-480.webp",
+   "w": 480
+  },
+  {
+   "h": 498,
+   "src": "img/ru/people-ufa-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/ulan-ude.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/streets-ulan-ude-480.webp",
+   "w": 480
+  },
+  {
+   "h": 600,
+   "src": "img/ru/streets-ulan-ude-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/ulyanovsk.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/streets-ulyanovsk-480.webp",
+   "w": 480
+  },
+  {
+   "h": 600,
+   "src": "img/ru/streets-ulyanovsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/veliky-novgorod.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/streets-veliky-novgorod-480.webp",
+   "w": 480
+  },
+  {
+   "h": 600,
+   "src": "img/ru/streets-veliky-novgorod-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/vladikavkaz.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/streets-vladikavkaz-480.webp",
+   "w": 480
+  },
+  {
+   "h": 533,
+   "src": "img/ru/streets-vladikavkaz-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/vladimir.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/streets-vladimir-480.webp",
+   "w": 480
+  },
+  {
+   "h": 600,
+   "src": "img/ru/streets-vladimir-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/vladivostok.jpg": [
+  {
+   "h": 244,
+   "src": "img/ru/streets-vladivostok-480.webp",
+   "w": 480
+  },
+  {
+   "h": 407,
+   "src": "img/ru/streets-vladivostok-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/volgograd.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/streets-volgograd-480.webp",
+   "w": 480
+  },
+  {
+   "h": 600,
+   "src": "img/ru/streets-volgograd-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/vologda.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/streets-vologda-480.webp",
+   "w": 480
+  },
+  {
+   "h": 600,
+   "src": "img/ru/streets-vologda-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/voronezh.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/streets-voronezh-480.webp",
+   "w": 480
+  },
+  {
+   "h": 533,
+   "src": "img/ru/streets-voronezh-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/yakutsk.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/streets-yakutsk-480.webp",
+   "w": 480
+  },
+  {
+   "h": 600,
+   "src": "img/ru/streets-yakutsk-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/yaroslavl.jpg": [
+  {
+   "h": 318,
+   "src": "img/ru/streets-yaroslavl-480.webp",
+   "w": 480
+  },
+  {
+   "h": 530,
+   "src": "img/ru/streets-yaroslavl-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/yekaterinburg.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/streets-yekaterinburg-480.webp",
+   "w": 480
+  },
+  {
+   "h": 600,
+   "src": "img/ru/streets-yekaterinburg-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/yoshkar-ola.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/streets-yoshkar-ola-480.webp",
+   "w": 480
+  },
+  {
+   "h": 600,
+   "src": "img/ru/streets-yoshkar-ola-800.webp",
+   "w": 800
+  }
+ ],
+ "images/ru/streets/yuzhno-sakhalinsk.jpg": [
+  {
+   "h": 318,
+   "src": "img/ru/streets-yuzhno-sakhalinsk-480.webp",
+   "w": 480
+  },
+  {
+   "h": 531,
+   "src": "img/ru/streets-yuzhno-sakhalinsk-800.webp",
+   "w": 800
+  }
+ ],
+ "next/photos/ru/adygeischer-kaese.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/new-adygeischer-kaese-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/ru/auferstehungskathedrale-ru-tve.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/new-auferstehungskathedrale-ru-tve-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/ru/chytschiny.jpg": [
+  {
+   "h": 247,
+   "src": "img/ru/new-chytschiny-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/ru/dagestanische-teigtaschen.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/new-dagestanische-teigtaschen-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/ru/epiphaniaskathedrale-ru-orl.jpg": [
+  {
+   "h": 682,
+   "src": "img/ru/new-epiphaniaskathedrale-ru-orl-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/ru/karelische-piroggen.jpg": [
+  {
+   "h": 369,
+   "src": "img/ru/new-karelische-piroggen-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/ru/koenigsberger-marzipan.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/new-koenigsberger-marzipan-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/ru/maykop-culture.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/new-maykop-culture-800.webp",
+   "w": 800
+  }
+ ],
+ "next/photos/ru/medovik.jpg": [
+  {
+   "h": 484,
+   "src": "img/ru/new-medovik-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/ru/ossetische-piroggen.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/new-ossetische-piroggen-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/ru/park-orljonok-ru-vor.jpg": [
+  {
+   "h": 360,
+   "src": "img/ru/new-park-orljonok-ru-vor-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/ru/portrait-alexei-tolstoi.jpg": [
+  {
+   "h": 333,
+   "src": "img/ru/new-portrait-alexei-tolstoi-240.webp",
+   "w": 240
+  }
+ ],
+ "next/photos/ru/portrait-iwan-kuratow.jpg": [
+  {
+   "h": 171,
+   "src": "img/ru/new-portrait-iwan-kuratow-240.webp",
+   "w": 240
+  }
+ ],
+ "next/photos/ru/regierungsgebaeude-der-oblast-moskau-ru-mow.jpg": [
+  {
+   "h": 261,
+   "src": "img/ru/new-regierungsgebaeude-der-oblast-moskau-ru-mow-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/ru/ryazan-culture.jpg": [
+  {
+   "h": 533,
+   "src": "img/ru/new-ryazan-culture-800.webp",
+   "w": 800
+  }
+ ],
+ "next/photos/ru/schiffshaus-ru-iva.jpg": [
+  {
+   "h": 320,
+   "src": "img/ru/new-schiffshaus-ru-iva-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/ru/smolensk-culture.jpg": [
+  {
+   "h": 600,
+   "src": "img/ru/new-smolensk-culture-800.webp",
+   "w": 800
+  }
+ ]
+}

@@ -1,0 +1,857 @@
+[
+ {
+  "file": "next/photos/es/joan-miro.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Joan_Miro,_Barcelona_1935_June_13.jpg",
+  "title": "File:Portrait of Joan Miro, Barcelona 1935 June 13.jpg",
+  "author": "Carl Van Vechten",
+  "licence": "Public domain",
+  "licenceUrl": "",
+  "changes": "none"
+ },
+ {
+  "file": "next/photos/es/jose-maria-de-pereda.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:1916-03-11,_La_Esfera,_Jos%C3%A9_Mar%C3%ADa_de_Pereda,_Zen%C3%B3n_Quintana.jpg",
+  "title": "File:1916-03-11, La Esfera, José María de Pereda, Zenón Quintana.jpg",
+  "author": "Zenón Quintana",
+  "licence": "Public domain",
+  "licenceUrl": "",
+  "changes": "none"
+ },
+ {
+  "file": "next/photos/es/santiago-calatrava.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Santiago_Calatrava_(cropped).jpg",
+  "title": "File:Santiago Calatrava (cropped).jpg",
+  "author": "Wilson Center",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "changes": "none"
+ },
+ {
+  "file": "next/photos/es/crema-catalana.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cazuelita_con_crema_catalana._Postre.jpg",
+  "title": "File:Cazuelita con crema catalana. Postre.jpg",
+  "author": "Juan Emilio Prades Bel",
+  "licence": "CC BY 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/horchata.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Horchata_de_chufa_2.jpg",
+  "title": "File:Horchata de chufa 2.jpg",
+  "author": "Photocapy",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/mojo.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Visita_a_Har%C3%ADa_(09-2021)_04.jpg",
+  "title": "File:Visita a Haría (09-2021) 04.jpg",
+  "author": "MiguelAlanCS",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/morcilla-de-burgos.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Morcilla_de_Burgos_(4006205518).jpg",
+  "title": "File:Morcilla de Burgos (4006205518).jpg",
+  "author": "Javier Lastras from España/Spain",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "changes": "none"
+ },
+ {
+  "file": "next/photos/es/pa-amb-tomaquet.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pa_amb_tom%C3%A0quet_-_001.jpg",
+  "title": "File:Pa amb tomàquet - 001.jpg",
+  "author": "Mutari",
+  "licence": "Public domain",
+  "licenceUrl": "",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/pescaito-frito.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Frito_gaditano-_2009.jpg",
+  "title": "File:Frito gaditano- 2009.jpg",
+  "author": "Tamorlan",
+  "licence": "CC BY 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/tumbet.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tombet.jpg",
+  "title": "File:Tombet.jpg",
+  "author": "Paucabot",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/castilian-soup.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sopa_castelhana.JPG",
+  "title": "File:Sopa castelhana.JPG",
+  "author": "Adriao",
+  "licence": "CC BY 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/catalan-cream-barcelona.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Creme_catalane.jpg",
+  "title": "File:Creme catalane.jpg",
+  "author": "Popo le Chien",
+  "licence": "CC0",
+  "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/cider.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Botellas_Sidra_de_Asturias_DOP.jpg",
+  "title": "File:Botellas Sidra de Asturias DOP.jpg",
+  "author": "CONSEJO REGULADOR DOP SIDRA DE ASTURIAS",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/fideua-valencia.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Fideua_-_xurde.jpg",
+  "title": "File:Fideua - xurde.jpg",
+  "author": "Jorge Díaz from Madrid, Spain",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/fried-fish-melilla.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pescado_frito_diverso.jpg",
+  "title": "File:Pescado frito diverso.jpg",
+  "author": "Tamorlan",
+  "licence": "CC BY 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/barcelona-culture.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Th%C3%A9%C3%A2tre_Liceu_Barcelone_3.jpg",
+  "title": "File:Théâtre Liceu Barcelone 3.jpg",
+  "author": "Chabe01",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/barcelona-education.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Universitat_P1380066.jpg",
+  "title": "File:Universitat P1380066.jpg",
+  "author": "pere prlpz",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/barcelona-politics.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Palau_Parl_Cat.jpg",
+  "title": "File:Palau Parl Cat.jpg",
+  "author": "Canaan",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/ceuta-politics.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ayuntamiento,_Ceuta,_Espa%C3%B1a,_2015-12-10,_DD_01.JPG",
+  "title": "File:Ayuntamiento, Ceuta, España, 2015-12-10, DD 01.JPG",
+  "author": "Diego Delso",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/las-palmas-culture.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Teatro_P%C3%A9rez_Gald%C3%B3s_2014.jpg",
+  "title": "File:Teatro Pérez Galdós 2014.jpg",
+  "author": "Koppchen",
+  "licence": "CC BY 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/las-palmas-education.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:ULPGC_Colegio_Universitario_de_Las_Palmas-CULP-Gran_Canaria.jpg",
+  "title": "File:ULPGC Colegio Universitario de Las Palmas-CULP-Gran Canaria.jpg",
+  "author": "Pepelopex",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/las-palmas-politics.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Plaza_mayor_de_santa_ana_01.JPG",
+  "title": "File:Plaza mayor de santa ana 01.JPG",
+  "author": "sailko",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/logrono-culture.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Teatro_Breton_de_los_Herreros.JPG",
+  "title": "File:Teatro Breton de los Herreros.JPG",
+  "author": "carlosmarina",
+  "licence": "Public domain",
+  "licenceUrl": "",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/logrono-education.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Rectorado_(University_Headquarters)_of_Universidad_de_La_Rioja_in_Logro%C3%B1o.jpg",
+  "title": "File:Rectorado (University Headquarters) of Universidad de La Rioja in Logroño.jpg",
+  "author": "jynus",
+  "licence": "CC BY 2.5",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.5",
+  "changes": "none"
+ },
+ {
+  "file": "next/photos/es/logrono-politics.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Logro%C3%B1o_-_Parlamento_de_La_Rioja_1.jpg",
+  "title": "File:Logroño - Parlamento de La Rioja 1.jpg",
+  "author": "Zarateman",
+  "licence": "CC0",
+  "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/madrid-culture.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Museo_del_Prado_2016_(25185969599).jpg",
+  "title": "File:Museo del Prado 2016 (25185969599).jpg",
+  "author": "Emilio J. Rodríguez Posada",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/madrid-education.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Rectorado_de_la_Universidad_Complutense_de_Madrid.jpg",
+  "title": "File:Rectorado de la Universidad Complutense de Madrid.jpg",
+  "author": "Carlos Delgado",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/madrid-politics.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pleno_de_la_Asamblea_8_octubre.jpg",
+  "title": "File:Pleno de la Asamblea 8 octubre.jpg",
+  "author": "D.Sinova / Comunidad de Madrid",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/melilla-politics.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:PALACIO_ASAMBLEA_MELILLA.jpg",
+  "title": "File:PALACIO ASAMBLEA MELILLA.jpg",
+  "author": "Erisgp",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/merida-culture.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Museo_Nacional_de_Arte_Romano_2019An002.jpg",
+  "title": "File:Museo Nacional de Arte Romano 2019An002.jpg",
+  "author": "Anual",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/merida-politics.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:El_Pleno_de_la_Asamblea_de_Extremadura.jpg",
+  "title": "File:El Pleno de la Asamblea de Extremadura.jpg",
+  "author": "psoe extremadura",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/murcia-culture.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Murcia_-_Teatro_de_Romea_01.jpg",
+  "title": "File:Murcia - Teatro de Romea 01.jpg",
+  "author": "Zarateman",
+  "licence": "CC0",
+  "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/murcia-education.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Murcia_University.jpg",
+  "title": "File:Murcia University.jpg",
+  "author": "unknown",
+  "licence": "Public domain",
+  "licenceUrl": "",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/murcia-politics.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Murcia_Ayto.jpg",
+  "title": "File:Murcia Ayto.jpg",
+  "author": "unknown",
+  "licence": "Public domain",
+  "licenceUrl": "",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/oviedo-culture.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:11._Teatro_Campoamor_(36104135806).jpg",
+  "title": "File:11. Teatro Campoamor (36104135806).jpg",
+  "author": "vicenmiranda from Oviedo, España",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/oviedo-education.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Claustru_vieyu_de_la_Universid%C3%A1_d%27Uvi%C3%A9u.jpg",
+  "title": "File:Claustru vieyu de la Universidá d'Uviéu.jpg",
+  "author": "Vicenç Salvador Torres Guerola",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/oviedo-politics.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Edificiu_Xunta_Xeneral_d%27Asturies.JPG",
+  "title": "File:Edificiu Xunta Xeneral d'Asturies.JPG",
+  "author": "Denis Soria",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/palma-culture.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Teatre.Principal.de.Palma.jpg",
+  "title": "File:Teatre.Principal.de.Palma.jpg",
+  "author": "Paucabot",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/palma-education.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:2015-07-11-Edifici-Sa-Riera-Universitat-de-les-Illes-Balears-Palma-de-Mallorca.jpg",
+  "title": "File:2015-07-11-Edifici-Sa-Riera-Universitat-de-les-Illes-Balears-Palma-de-Mallorca.jpg",
+  "author": "Gunnar Klack",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/palma-politics.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:SalaPlensParlamentBalear2.jpg",
+  "title": "File:SalaPlensParlamentBalear2.jpg",
+  "author": "Mainzer1992",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "changes": "none"
+ },
+ {
+  "file": "next/photos/es/pamplona-culture.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Teatro-Gayarre-17-2-4v.jpg",
+  "title": "File:Teatro-Gayarre-17-2-4v.jpg",
+  "author": "Stegop",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "changes": "none"
+ },
+ {
+  "file": "next/photos/es/pamplona-politics.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Palacio_de_Navarra_(Avda_Carlos_III).jpg",
+  "title": "File:Palacio de Navarra (Avda Carlos III).jpg",
+  "author": "Jialxv",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/santander-culture.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Santander_-_Palacio_de_Festivales_de_Cantabria_(engendro_tambi%C3%A9n_conocido_como_%22el_perro_panza_arriba%22).jpg",
+  "title": "File:Santander - Palacio de Festivales de Cantabria (engendro también conocido como \"el perro panza arriba\").jpg",
+  "author": "Zarateman",
+  "licence": "CC0",
+  "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "changes": "none"
+ },
+ {
+  "file": "next/photos/es/santander-education.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Santander.Universidad.Pabellon.de.Gobierno.jpg",
+  "title": "File:Santander.Universidad.Pabellon.de.Gobierno.jpg",
+  "author": "Year of the dragon",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/santander-politics.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Intervenci%C3%B3n_de_Buruaga_en_el_pleno_del_Parlamento_de_Cantabria_(49127212927).jpg",
+  "title": "File:Intervención de Buruaga en el pleno del Parlamento de Cantabria (49127212927).jpg",
+  "author": "Partido Popular de Cantabria",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/santiago-culture.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Santiago_Cidade_da_Cultura_01-06.JPG",
+  "title": "File:Santiago Cidade da Cultura 01-06.JPG",
+  "author": "P.Lameiro",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/santiago-politics.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Parlamento_galicia-Praza_Publica.jpg",
+  "title": "File:Parlamento galicia-Praza Publica.jpg",
+  "author": "Merixo",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "changes": "none"
+ },
+ {
+  "file": "next/photos/es/sevilla-culture.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Teatro_de_la_Maestranza.jpg",
+  "title": "File:Teatro de la Maestranza.jpg",
+  "author": "CarlosVdeHabsburgo",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/sevilla-education.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Rectorado_universidad_de_sevilla_2024An001.jpg",
+  "title": "File:Rectorado universidad de sevilla 2024An001.jpg",
+  "author": "Anual",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/sevilla-politics.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Parlement_Andalousie_-_S%C3%A9ville_(ES61)_-_2023-04-24_-_1.jpg",
+  "title": "File:Parlement Andalousie - Séville (ES61) - 2023-04-24 - 1.jpg",
+  "author": "Chabe01",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/toledo-culture.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Teatro_Rojas_-_01.jpg",
+  "title": "File:Teatro Rojas - 01.jpg",
+  "author": "Carlos Delgado",
+  "licence": "CC BY-SA 3.0 es",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/toledo-education.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Neomud%C3%A9jar_(45982797325).jpg",
+  "title": "File:Neomudéjar (45982797325).jpg",
+  "author": "Miguel Angel Masegosa Martínez",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/toledo-politics.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pleno_de_las_Cortes_regionales_(31219588138).jpg",
+  "title": "File:Pleno de las Cortes regionales (31219588138).jpg",
+  "author": "Gobierno de Castilla-La Mancha",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/valencia-culture.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Teatro_Principal_en_la_calle_de_las_Barcas_n%C3%BAmero_15_de_Valencia.jpg",
+  "title": "File:Teatro Principal en la calle de las Barcas número 15 de Valencia.jpg",
+  "author": "Juan Mayordomo",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/valencia-politics.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:25.12.2021_in_Valencia._19.jpg",
+  "title": "File:25.12.2021 in Valencia. 19.jpg",
+  "author": "Holger Uwe Schmitt",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/valladolid-culture.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:143-180911valladolid.jpg",
+  "title": "File:143-180911valladolid.jpg",
+  "author": "Marlene VD",
+  "licence": "CC BY-SA 3.0 es",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/valladolid-education.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Valladolid_Santa_Cruz_20080.jpg",
+  "title": "File:Valladolid Santa Cruz 20080.jpg",
+  "author": "Luis Fernández García",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/valladolid-politics.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hemiciclo_de_las_Cortes_de_Castilla_y_Le%C3%B3n.jpg",
+  "title": "File:Hemiciclo de las Cortes de Castilla y León.jpg",
+  "author": "Rastrojo ( D • ES )",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/vitoria-culture.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Gasteizko_Principal_Antzokia_2008_9_11.jpg",
+  "title": "File:Gasteizko Principal Antzokia 2008 9 11.jpg",
+  "author": "Unai Fdz. de Betoño",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/vitoria-politics.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Vitoria_-_Parlamento_Vasco_01.jpg",
+  "title": "File:Vitoria - Parlamento Vasco 01.jpg",
+  "author": "Basotxerri",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/zaragoza-culture.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:WLM14ES_-_11072010_111344_ZGZ_8651_-_.jpg",
+  "title": "File:WLM14ES - 11072010 111344 ZGZ 8651 - .jpg",
+  "author": "Turol Jones, un artista de cojones from Villanueva del Cascajal, República Independiente de Mi Casa",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "changes": "none"
+ },
+ {
+  "file": "next/photos/es/zaragoza-education.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Edificio_de_las_Antiguas_Facultades_de_Medicina_y_Ciencias_de_la_Universidad_de_Zaragoza_-_PC251503.jpg",
+  "title": "File:Edificio de las Antiguas Facultades de Medicina y Ciencias de la Universidad de Zaragoza - PC251503.jpg",
+  "author": "FRANCIS RAHER",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/zaragoza-politics.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:E-Zaragoza-Aljaferia-1.jpg",
+  "title": "File:E-Zaragoza-Aljaferia-1.jpg",
+  "author": "SchiDD",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/portrait-rafael-azcona.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Rafaelazcona2006ur.jpg",
+  "title": "File:Rafaelazcona2006ur.jpg",
+  "author": "Urcomunicacion",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/alcazar-von-toledo-es-cm.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Alc%C3%A1zar_de_Toledo_-_01.jpg",
+  "title": "File:Alcázar de Toledo - 01.jpg",
+  "author": "Carlos Delgado",
+  "licence": "CC BY-SA 3.0 es",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/campo-de-san-francisco-es-as.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:P1010265.JPG",
+  "title": "File:P1010265.JPG",
+  "author": "yo",
+  "licence": "CC BY 2.5",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.5",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/casa-de-colon-es-cn.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:GranCanaria.JPG",
+  "title": "File:GranCanaria.JPG",
+  "author": "Vwpolonia75 (Jens K. Müller)",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/catedral-de-santa-ana-es-cn.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Catedral_Santa_Ana.jpg",
+  "title": "File:Catedral Santa Ana.jpg",
+  "author": "Alejandroclemente",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/centro-botin-es-cb.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Centro_Bot%C3%ADn_(37578627575).jpg",
+  "title": "File:Centro Botín (37578627575).jpg",
+  "author": "Angel de los Rios from Valladolid, Spain",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/el-sardinero-es-cb.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Santander.Gran.Casino.jpg",
+  "title": "File:Santander.Gran.Casino.jpg",
+  "author": "Josep Panadero",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/iglesia-de-san-pablo-es-cl.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Church_of_San_Pablo_2023_-_Main_Fa%C3%A7ade.jpg",
+  "title": "File:Church of San Pablo 2023 - Main Façade.jpg",
+  "author": "Fernando Pascullo",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/kathedrale-santa-maria-es-pv.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Gasteiz_2021_-_main_fa%C3%A7ade.jpg",
+  "title": "File:Gasteiz 2021 - main façade.jpg",
+  "author": "Fernando",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/kathedrale-von-pamplona-es-nc.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pamplona_2022_-_west_facade_front.jpg",
+  "title": "File:Pamplona 2022 - west facade front.jpg",
+  "author": "Fernando",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/kathedrale-von-sevilla-es-an.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:CATEDRAL_DE_SEVILLA.jpg",
+  "title": "File:CATEDRAL DE SEVILLA.jpg",
+  "author": "PEPE GADEIRAS",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/kathedrale-von-valladolid-es-cl.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Valladolid_Cathedral_2023_-_Main_Fa%C3%A7ade_with_Sunstar.jpg",
+  "title": "File:Valladolid Cathedral 2023 - Main Façade with Sunstar.jpg",
+  "author": "Fernando Pascullo",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/konkathedrale-santa-maria-de-la-redonda-es-ri.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Logro%C3%B1o_2021_-_main_fa%C3%A7ade.jpg",
+  "title": "File:Logroño 2021 - main façade.jpg",
+  "author": "Fernando",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/la-lonja-es-ib.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Lonja,_Palma_de_Mallorca,_Espa%C3%B1a,_2022-10-06,_DD_22-24_HDR.jpg",
+  "title": "File:Lonja, Palma de Mallorca, España, 2022-10-06, DD 22-24 HDR.jpg",
+  "author": "Diego Delso",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/la-seo-es-ar.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:La_Seo-Zaragoza_-_P1410404.jpg",
+  "title": "File:La Seo-Zaragoza - P1410404.jpg",
+  "author": "FRANCIS RAHER",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/melilla-la-vieja-es-ml.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Frente_de_La_Marina.jpg",
+  "title": "File:Frente de La Marina.jpg",
+  "author": "TonioMora",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/mercado-central-es-vc.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%D0%A4%D0%B0%D1%81%D0%B0%D0%B4_%D1%86%D0%B5%D0%BD%D1%82%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B3%D0%BE_%D1%80%D1%8B%D0%BD%D0%BA%D0%B0_%D0%92%D0%B0%D0%BB%D0%B5%D0%BD%D1%81%D0%B8%D0%B8.jpg",
+  "title": "File:Фасад центрального рынка Валенсии.jpg",
+  "author": "Лука Флорио",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "changes": "none"
+ },
+ {
+  "file": "next/photos/es/monasterio-de-san-martin-pinario-es-ga.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Exterior_of_the_Monastery_of_Saint_Martin_Pinero_2021.jpg",
+  "title": "File:Exterior of the Monastery of Saint Martin Pinero 2021.jpg",
+  "author": "Fernando",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/museo-nacional-de-escultura-es-cl.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Colegio_de_San_Gregorio_en_Valladolid.jpg",
+  "title": "File:Colegio de San Gregorio en Valladolid.jpg",
+  "author": "xavi lópez",
+  "licence": "CC BY-SA 3.0 es",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/museo-salzillo-es-mc.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Museo_Salzillo_(Murcia).jpg",
+  "title": "File:Museo Salzillo (Murcia).jpg",
+  "author": "Morini33",
+  "licence": "CC BY-SA 3.0 es",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/museo-do-pobo-galego-es-ga.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Entrada_Museo_do_pobo_Galego.jpg",
+  "title": "File:Entrada Museo do pobo Galego.jpg",
+  "author": "The original uploader was Lansbricae at Galician Wikipedia .",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/playa-de-las-canteras-es-cn.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Canteras_5335_Pan_(46886275114).jpg",
+  "title": "File:Canteras 5335 Pan (46886275114).jpg",
+  "author": "Bengt Nyman from Vaxholm, Sweden",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/puente-de-piedra-es-ri.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Puente_de_Piedra_Logrono.jpg",
+  "title": "File:Puente de Piedra Logrono.jpg",
+  "author": "Jynus",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/real-casino-de-murcia-es-mc.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Casino_de_Murcia.jpg",
+  "title": "File:Casino de Murcia.jpg",
+  "author": "Morini33",
+  "licence": "CC BY-SA 3.0 es",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/rias-baixas-es-ga.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Panoramica_bueu_1.jpg",
+  "title": "File:Panoramica bueu 1.jpg",
+  "author": "No machine-readable author provided. Triart3d assumed (based on copyright claims).",
+  "licence": "Public domain",
+  "licenceUrl": "",
+  "changes": "none"
+ },
+ {
+  "file": "next/photos/es/roemische-bruecke-es-ex.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Roman_Bridge_of_M%C3%A9rida_2023.jpg",
+  "title": "File:Roman Bridge of Mérida 2023.jpg",
+  "author": "Fernando",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/roemisches-amphitheater-von-merida-es-ex.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:VR_Merida_02-Amphitheatre.jpg",
+  "title": "File:VR Merida 02-Amphitheatre.jpg",
+  "author": "VonRalph",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/torre-del-oro-es-an.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Torre_del_Oro,_Guadalquivir,_Sevilla.jpg",
+  "title": "File:Torre del Oro, Guadalquivir, Sevilla.jpg",
+  "author": "Martinvl",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/zitadelle-von-pamplona-es-nc.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ciudadela_de_Pamplona.JPG",
+  "title": "File:Ciudadela de Pamplona.JPG",
+  "author": "Jorab",
+  "licence": "Public domain",
+  "licenceUrl": "",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/bellver-castle-palma.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Castillo_de_Bellver_(Palma_de_Mallorca)_--_06.jpg",
+  "title": "File:Castillo de Bellver (Palma de Mallorca) -- 06.jpg",
+  "author": "Fedoce1 (Fernando Domínguez Cerejido)",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/monte-hacho.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Monte_Hacho.JPG",
+  "title": "File:Monte Hacho.JPG",
+  "author": "The original uploader was Jguk 2 at English Wikipedia .",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "changes": "resized"
+ },
+ {
+  "file": "next/photos/es/sagrada-familia.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:SF_maig_2026.jpg",
+  "title": "File:SF maig 2026.jpg",
+  "author": "Canaan",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "changes": "resized"
+ }
+]

@@ -1,0 +1,4133 @@
+{
+ "images/culture/berlin.jpg": [
+  {
+   "h": 480,
+   "src": "img/de/culture-berlin-640.webp",
+   "w": 640
+  }
+ ],
+ "images/culture/bremen.jpg": [
+  {
+   "h": 1066,
+   "src": "img/de/culture-bremen-800.webp",
+   "w": 800
+  }
+ ],
+ "images/culture/cologne.jpg": [
+  {
+   "h": 1422,
+   "src": "img/de/culture-cologne-800.webp",
+   "w": 800
+  }
+ ],
+ "images/culture/dresden.jpg": [
+  {
+   "h": 533,
+   "src": "img/de/culture-dresden-800.webp",
+   "w": 800
+  }
+ ],
+ "images/culture/duesseldorf.jpg": [
+  {
+   "h": 600,
+   "src": "img/de/culture-duesseldorf-800.webp",
+   "w": 800
+  }
+ ],
+ "images/culture/erfurt.jpg": [
+  {
+   "h": 1066,
+   "src": "img/de/culture-erfurt-800.webp",
+   "w": 800
+  }
+ ],
+ "images/culture/frankfurt.jpg": [
+  {
+   "h": 412,
+   "src": "img/de/culture-frankfurt-800.webp",
+   "w": 800
+  }
+ ],
+ "images/culture/hamburg.jpg": [
+  {
+   "h": 1422,
+   "src": "img/de/culture-hamburg-800.webp",
+   "w": 800
+  }
+ ],
+ "images/culture/hanover.jpg": [
+  {
+   "h": 600,
+   "src": "img/de/culture-hanover-800.webp",
+   "w": 800
+  }
+ ],
+ "images/culture/kiel.jpg": [
+  {
+   "h": 1038,
+   "src": "img/de/culture-kiel-800.webp",
+   "w": 800
+  }
+ ],
+ "images/culture/leipzig.jpg": [
+  {
+   "h": 470,
+   "src": "img/de/culture-leipzig-800.webp",
+   "w": 800
+  }
+ ],
+ "images/culture/magdeburg.jpg": [
+  {
+   "h": 533,
+   "src": "img/de/culture-magdeburg-800.webp",
+   "w": 800
+  }
+ ],
+ "images/culture/mainz.jpg": [
+  {
+   "h": 595,
+   "src": "img/de/culture-mainz-800.webp",
+   "w": 800
+  }
+ ],
+ "images/culture/munich.jpg": [
+  {
+   "h": 788,
+   "src": "img/de/culture-munich-800.webp",
+   "w": 800
+  }
+ ],
+ "images/culture/nuremberg.jpg": [
+  {
+   "h": 522,
+   "src": "img/de/culture-nuremberg-800.webp",
+   "w": 800
+  }
+ ],
+ "images/culture/potsdam.jpg": [
+  {
+   "h": 531,
+   "src": "img/de/culture-potsdam-800.webp",
+   "w": 800
+  }
+ ],
+ "images/culture/saarbruecken.jpg": [
+  {
+   "h": 485,
+   "src": "img/de/culture-saarbruecken-800.webp",
+   "w": 800
+  }
+ ],
+ "images/culture/schwerin.jpg": [
+  {
+   "h": 411,
+   "src": "img/de/culture-schwerin-800.webp",
+   "w": 800
+  }
+ ],
+ "images/culture/stuttgart.jpg": [
+  {
+   "h": 480,
+   "src": "img/de/culture-stuttgart-640.webp",
+   "w": 640
+  }
+ ],
+ "images/education/berlin.jpg": [
+  {
+   "h": 347,
+   "src": "img/de/education-berlin-800.webp",
+   "w": 800
+  }
+ ],
+ "images/education/bremen.jpg": [
+  {
+   "h": 531,
+   "src": "img/de/education-bremen-800.webp",
+   "w": 800
+  }
+ ],
+ "images/education/cologne.jpg": [
+  {
+   "h": 450,
+   "src": "img/de/education-cologne-800.webp",
+   "w": 800
+  }
+ ],
+ "images/education/dresden.jpg": [
+  {
+   "h": 609,
+   "src": "img/de/education-dresden-800.webp",
+   "w": 800
+  }
+ ],
+ "images/education/duesseldorf.jpg": [
+  {
+   "h": 450,
+   "src": "img/de/education-duesseldorf-800.webp",
+   "w": 800
+  }
+ ],
+ "images/education/erfurt.jpg": [
+  {
+   "h": 600,
+   "src": "img/de/education-erfurt-800.webp",
+   "w": 800
+  }
+ ],
+ "images/education/frankfurt.jpg": [
+  {
+   "h": 600,
+   "src": "img/de/education-frankfurt-800.webp",
+   "w": 800
+  }
+ ],
+ "images/education/hamburg.jpg": [
+  {
+   "h": 1200,
+   "src": "img/de/education-hamburg-800.webp",
+   "w": 800
+  }
+ ],
+ "images/education/hanover.jpg": [
+  {
+   "h": 450,
+   "src": "img/de/education-hanover-800.webp",
+   "w": 800
+  }
+ ],
+ "images/education/kiel.jpg": [
+  {
+   "h": 600,
+   "src": "img/de/education-kiel-800.webp",
+   "w": 800
+  }
+ ],
+ "images/education/leipzig.jpg": [
+  {
+   "h": 781,
+   "src": "img/de/education-leipzig-800.webp",
+   "w": 800
+  }
+ ],
+ "images/education/magdeburg.jpg": [
+  {
+   "h": 445,
+   "src": "img/de/education-magdeburg-800.webp",
+   "w": 800
+  }
+ ],
+ "images/education/mainz.jpg": [
+  {
+   "h": 432,
+   "src": "img/de/education-mainz-800.webp",
+   "w": 800
+  }
+ ],
+ "images/education/munich.jpg": [
+  {
+   "h": 450,
+   "src": "img/de/education-munich-800.webp",
+   "w": 800
+  }
+ ],
+ "images/education/nuremberg.jpg": [
+  {
+   "h": 675,
+   "src": "img/de/education-nuremberg-800.webp",
+   "w": 800
+  }
+ ],
+ "images/education/potsdam.jpg": [
+  {
+   "h": 535,
+   "src": "img/de/education-potsdam-800.webp",
+   "w": 800
+  }
+ ],
+ "images/education/saarbruecken.jpg": [
+  {
+   "h": 409,
+   "src": "img/de/education-saarbruecken-800.webp",
+   "w": 800
+  }
+ ],
+ "images/education/schwerin.jpg": [
+  {
+   "h": 533,
+   "src": "img/de/education-schwerin-800.webp",
+   "w": 800
+  }
+ ],
+ "images/education/stuttgart.jpg": [
+  {
+   "h": 534,
+   "src": "img/de/education-stuttgart-800.webp",
+   "w": 800
+  }
+ ],
+ "images/famous/berlin/albert-einstein.jpg": [
+  {
+   "h": 315,
+   "src": "img/de/famous-berlin-albert-einstein-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/berlin/alexander-von-humboldt.jpg": [
+  {
+   "h": 324,
+   "src": "img/de/famous-berlin-alexander-von-humboldt-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/berlin/angela-merkel.jpg": [
+  {
+   "h": 180,
+   "src": "img/de/famous-berlin-angela-merkel-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/berlin/bertolt-brecht.jpg": [
+  {
+   "h": 348,
+   "src": "img/de/famous-berlin-bertolt-brecht-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/berlin/carl-philipp-emanuel-bach.jpg": [
+  {
+   "h": 320,
+   "src": "img/de/famous-berlin-carl-philipp-emanuel-bach-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/berlin/carl-von-clausewitz.jpg": [
+  {
+   "h": 304,
+   "src": "img/de/famous-berlin-carl-von-clausewitz-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/berlin/christa-wolf.jpg": [
+  {
+   "h": 346,
+   "src": "img/de/famous-berlin-christa-wolf-228.webp",
+   "w": 228
+  }
+ ],
+ "images/famous/berlin/daniel-barenboim.jpg": [
+  {
+   "h": 317,
+   "src": "img/de/famous-berlin-daniel-barenboim-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/berlin/felix-mendelssohn-bartholdy.jpg": [
+  {
+   "h": 309,
+   "src": "img/de/famous-berlin-felix-mendelssohn-bartholdy-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/berlin/frank-walter-steinmeier.jpg": [
+  {
+   "h": 216,
+   "src": "img/de/famous-berlin-frank-walter-steinmeier-197.webp",
+   "w": 197
+  }
+ ],
+ "images/famous/berlin/friedrich-ii-preussen.jpg": [
+  {
+   "h": 291,
+   "src": "img/de/famous-berlin-friedrich-ii-preussen-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/berlin/georg-simmel.jpg": [
+  {
+   "h": 348,
+   "src": "img/de/famous-berlin-georg-simmel-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/berlin/georg-wenzeslaus-von-knobelsdorff.jpg": [
+  {
+   "h": 310,
+   "src": "img/de/famous-berlin-georg-wenzeslaus-von-knobelsdorff-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/berlin/gottfried-wilhelm-leibniz.jpg": [
+  {
+   "h": 296,
+   "src": "img/de/famous-berlin-gottfried-wilhelm-leibniz-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/berlin/helmuth-von-moltke-d-ae.jpg": [
+  {
+   "h": 331,
+   "src": "img/de/famous-berlin-helmuth-von-moltke-d-ae-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/berlin/herta-mueller.jpg": [
+  {
+   "h": 298,
+   "src": "img/de/famous-berlin-herta-mueller-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/berlin/joachim-gauck.jpg": [
+  {
+   "h": 320,
+   "src": "img/de/famous-berlin-joachim-gauck-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/berlin/kaethe-kollwitz.jpg": [
+  {
+   "h": 402,
+   "src": "img/de/famous-berlin-kaethe-kollwitz-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/berlin/karl-friedrich-schinkel.jpg": [
+  {
+   "h": 238,
+   "src": "img/de/famous-berlin-karl-friedrich-schinkel-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/berlin/klaus-wowereit.jpg": [
+  {
+   "h": 759,
+   "src": "img/de/famous-berlin-klaus-wowereit-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/berlin/konrad-zuse.jpg": [
+  {
+   "h": 320,
+   "src": "img/de/famous-berlin-konrad-zuse-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/berlin/kurfuerst-friedrich-wilhelm.jpg": [
+  {
+   "h": 315,
+   "src": "img/de/famous-berlin-kurfuerst-friedrich-wilhelm-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/berlin/kurfuerst-joachim-ii.jpg": [
+  {
+   "h": 329,
+   "src": "img/de/famous-berlin-kurfuerst-joachim-ii-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/berlin/lise-meitner.jpg": [
+  {
+   "h": 324,
+   "src": "img/de/famous-berlin-lise-meitner-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/berlin/marlene-dietrich.jpg": [
+  {
+   "h": 297,
+   "src": "img/de/famous-berlin-marlene-dietrich-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/berlin/max-liebermann.jpg": [
+  {
+   "h": 312,
+   "src": "img/de/famous-berlin-max-liebermann-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/berlin/moses-mendelssohn.jpg": [
+  {
+   "h": 280,
+   "src": "img/de/famous-berlin-moses-mendelssohn-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/berlin/nina-hagen.jpg": [
+  {
+   "h": 360,
+   "src": "img/de/famous-berlin-nina-hagen-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/berlin/olaf-scholz.jpg": [
+  {
+   "h": 219,
+   "src": "img/de/famous-berlin-olaf-scholz-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/berlin/otto-von-bismarck.jpg": [
+  {
+   "h": 345,
+   "src": "img/de/famous-berlin-otto-von-bismarck-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/berlin/robert-koch.jpg": [
+  {
+   "h": 350,
+   "src": "img/de/famous-berlin-robert-koch-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/berlin/rosa-luxemburg.jpg": [
+  {
+   "h": 361,
+   "src": "img/de/famous-berlin-rosa-luxemburg-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/berlin/sophie-charlotte-von-hannover.jpg": [
+  {
+   "h": 312,
+   "src": "img/de/famous-berlin-sophie-charlotte-von-hannover-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/berlin/walther-rathenau.jpg": [
+  {
+   "h": 335,
+   "src": "img/de/famous-berlin-walther-rathenau-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/berlin/wilhelm-von-humboldt.jpg": [
+  {
+   "h": 301,
+   "src": "img/de/famous-berlin-wilhelm-von-humboldt-223.webp",
+   "w": 223
+  }
+ ],
+ "images/famous/berlin/willy-brandt.jpg": [
+  {
+   "h": 320,
+   "src": "img/de/famous-berlin-willy-brandt-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/berlin/wolf-biermann.jpg": [
+  {
+   "h": 308,
+   "src": "img/de/famous-berlin-wolf-biermann-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/bremen/borgward-carl-f-w.jpg": [
+  {
+   "h": 268,
+   "src": "img/de/famous-bremen-borgward-carl-f-w-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/bremen/focke-henrich.jpg": [
+  {
+   "h": 307,
+   "src": "img/de/famous-bremen-focke-henrich-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/bremen/hans-koschnick.jpg": [
+  {
+   "h": 363,
+   "src": "img/de/famous-bremen-hans-koschnick-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/bremen/johann-smidt.jpg": [
+  {
+   "h": 266,
+   "src": "img/de/famous-bremen-johann-smidt-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/bremen/ludwig-quidde.jpg": [
+  {
+   "h": 320,
+   "src": "img/de/famous-bremen-ludwig-quidde-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/bremen/paula-modersohn-becker.jpg": [
+  {
+   "h": 288,
+   "src": "img/de/famous-bremen-paula-modersohn-becker-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/bremen/wilhelm-olbers.jpg": [
+  {
+   "h": 320,
+   "src": "img/de/famous-bremen-wilhelm-olbers-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/cologne/adolph-kolping.jpg": [
+  {
+   "h": 280,
+   "src": "img/de/famous-cologne-adolph-kolping-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/cologne/agrippina-die-juengere.jpg": [
+  {
+   "h": 180,
+   "src": "img/de/famous-cologne-agrippina-die-juengere-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/cologne/albertus-magnus.jpg": [
+  {
+   "h": 411,
+   "src": "img/de/famous-cologne-albertus-magnus-227.webp",
+   "w": 227
+  }
+ ],
+ "images/famous/cologne/heinrich-boell.jpg": [
+  {
+   "h": 296,
+   "src": "img/de/famous-cologne-heinrich-boell-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/cologne/hella-von-sinnen.jpg": [
+  {
+   "h": 160,
+   "src": "img/de/famous-cologne-hella-von-sinnen-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/cologne/jacques-offenbach.jpg": [
+  {
+   "h": 320,
+   "src": "img/de/famous-cologne-jacques-offenbach-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/cologne/konrad-adenauer.jpg": [
+  {
+   "h": 348,
+   "src": "img/de/famous-cologne-konrad-adenauer-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/cologne/kurt-alder.jpg": [
+  {
+   "h": 300,
+   "src": "img/de/famous-cologne-kurt-alder-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/cologne/marietta-slomka.jpg": [
+  {
+   "h": 360,
+   "src": "img/de/famous-cologne-marietta-slomka-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/cologne/max-bruch.jpg": [
+  {
+   "h": 266,
+   "src": "img/de/famous-cologne-max-bruch-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/cologne/nikolaus-august-otto.jpg": [
+  {
+   "h": 264,
+   "src": "img/de/famous-cologne-nikolaus-august-otto-183.webp",
+   "w": 183
+  }
+ ],
+ "images/famous/cologne/vitellius.jpg": [
+  {
+   "h": 282,
+   "src": "img/de/famous-cologne-vitellius-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/cologne/willy-millowitsch.jpg": [
+  {
+   "h": 240,
+   "src": "img/de/famous-cologne-willy-millowitsch-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/dresden/august-der-starke.jpg": [
+  {
+   "h": 353,
+   "src": "img/de/famous-dresden-august-der-starke-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/dresden/carl-gustav-carus.jpg": [
+  {
+   "h": 334,
+   "src": "img/de/famous-dresden-carl-gustav-carus-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/dresden/carl-maria-von-weber.jpg": [
+  {
+   "h": 326,
+   "src": "img/de/famous-dresden-carl-maria-von-weber-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/dresden/caspar-david-friedrich.jpg": [
+  {
+   "h": 308,
+   "src": "img/de/famous-dresden-caspar-david-friedrich-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/dresden/erich-kaestner.jpg": [
+  {
+   "h": 399,
+   "src": "img/de/famous-dresden-erich-kaestner-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/dresden/gerhard-richter.jpg": [
+  {
+   "h": 300,
+   "src": "img/de/famous-dresden-gerhard-richter-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/dresden/gottfried-semper.jpg": [
+  {
+   "h": 314,
+   "src": "img/de/famous-dresden-gottfried-semper-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/dresden/maria-antonia-von-bayern.jpg": [
+  {
+   "h": 310,
+   "src": "img/de/famous-dresden-maria-antonia-von-bayern-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/dresden/maria-reiche.jpg": [
+  {
+   "h": 329,
+   "src": "img/de/famous-dresden-maria-reiche-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/dresden/matthaeus-daniel-poeppelmann.jpg": [
+  {
+   "h": 330,
+   "src": "img/de/famous-dresden-matthaeus-daniel-poeppelmann-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/dresden/moritz-von-sachsen.jpg": [
+  {
+   "h": 305,
+   "src": "img/de/famous-dresden-moritz-von-sachsen-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/dresden/otto-dix.jpg": [
+  {
+   "h": 290,
+   "src": "img/de/famous-dresden-otto-dix-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/dresden/stanislaw-tillich.jpg": [
+  {
+   "h": 160,
+   "src": "img/de/famous-dresden-stanislaw-tillich-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/duesseldorf/clara-schumann.jpg": [
+  {
+   "h": 344,
+   "src": "img/de/famous-duesseldorf-clara-schumann-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/duesseldorf/elector-carl-theodor-zeitweise.jpg": [
+  {
+   "h": 320,
+   "src": "img/de/famous-duesseldorf-elector-carl-theodor-zeitweise-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/duesseldorf/felix-mendelssohn-niederrheinische-musikfeste.jpg": [
+  {
+   "h": 309,
+   "src": "img/de/famous-berlin-felix-mendelssohn-bartholdy-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/duesseldorf/fritz-henkel.jpg": [
+  {
+   "h": 348,
+   "src": "img/de/famous-duesseldorf-fritz-henkel-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/duesseldorf/heinrich-heine.jpg": [
+  {
+   "h": 290,
+   "src": "img/de/famous-duesseldorf-heinrich-heine-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/duesseldorf/jan-wellem-johann-wilhelm.jpg": [
+  {
+   "h": 300,
+   "src": "img/de/famous-duesseldorf-jan-wellem-johann-wilhelm-239.webp",
+   "w": 239
+  }
+ ],
+ "images/famous/duesseldorf/joseph-beuys.jpg": [
+  {
+   "h": 338,
+   "src": "img/de/famous-duesseldorf-joseph-beuys-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/duesseldorf/paul-klee.jpg": [
+  {
+   "h": 332,
+   "src": "img/de/famous-duesseldorf-paul-klee-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/duesseldorf/robert-schumann.jpg": [
+  {
+   "h": 240,
+   "src": "img/de/famous-duesseldorf-robert-schumann-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/duesseldorf/wilhelm-von-schadow.jpg": [
+  {
+   "h": 290,
+   "src": "img/de/famous-duesseldorf-wilhelm-von-schadow-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/erfurt/adam-ries.jpg": [
+  {
+   "h": 368,
+   "src": "img/de/famous-erfurt-adam-ries-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/erfurt/bodo-ramelow.jpg": [
+  {
+   "h": 160,
+   "src": "img/de/famous-erfurt-bodo-ramelow-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/erfurt/justus-jonas.jpg": [
+  {
+   "h": 318,
+   "src": "img/de/famous-erfurt-justus-jonas-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/erfurt/martin-luther.jpg": [
+  {
+   "h": 258,
+   "src": "img/de/famous-erfurt-martin-luther-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/erfurt/max-weber.jpg": [
+  {
+   "h": 320,
+   "src": "img/de/famous-erfurt-max-weber-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/erfurt/yvonne-catterfeld.jpg": [
+  {
+   "h": 342,
+   "src": "img/de/famous-erfurt-yvonne-catterfeld-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/frankfurt/anne-frank.jpg": [
+  {
+   "h": 390,
+   "src": "img/de/famous-frankfurt-anne-frank-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/frankfurt/bettina-von-arnim.jpg": [
+  {
+   "h": 326,
+   "src": "img/de/famous-frankfurt-bettina-von-arnim-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/frankfurt/christine-lagarde.jpg": [
+  {
+   "h": 160,
+   "src": "img/de/famous-frankfurt-christine-lagarde-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/frankfurt/friedrich-i-barbarossa.jpg": [
+  {
+   "h": 393,
+   "src": "img/de/famous-frankfurt-friedrich-i-barbarossa-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/frankfurt/friedrich-stoltze.jpg": [
+  {
+   "h": 294,
+   "src": "img/de/famous-frankfurt-friedrich-stoltze-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/frankfurt/heinrich-von-gagern.jpg": [
+  {
+   "h": 281,
+   "src": "img/de/famous-frankfurt-heinrich-von-gagern-191.webp",
+   "w": 191
+  }
+ ],
+ "images/famous/frankfurt/johann-wolfgang-von-goethe.jpg": [
+  {
+   "h": 296,
+   "src": "img/de/famous-frankfurt-johann-wolfgang-von-goethe-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/frankfurt/karl-der-grosse-synode-pfalz.jpg": [
+  {
+   "h": 444,
+   "src": "img/de/famous-frankfurt-karl-der-grosse-synode-pfalz-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/frankfurt/ludwig-der-fromme.jpg": [
+  {
+   "h": 450,
+   "src": "img/de/famous-frankfurt-ludwig-der-fromme-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/frankfurt/ludwig-erhard.jpg": [
+  {
+   "h": 353,
+   "src": "img/de/famous-frankfurt-ludwig-erhard-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/frankfurt/marcel-reich-ranicki.jpg": [
+  {
+   "h": 360,
+   "src": "img/de/famous-frankfurt-marcel-reich-ranicki-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/frankfurt/mario-draghi.jpg": [
+  {
+   "h": 304,
+   "src": "img/de/famous-frankfurt-mario-draghi-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/frankfurt/max-horkheimer.jpg": [
+  {
+   "h": 279,
+   "src": "img/de/famous-frankfurt-max-horkheimer-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/frankfurt/mayer-amschel-rothschild.jpg": [
+  {
+   "h": 345,
+   "src": "img/de/famous-frankfurt-mayer-amschel-rothschild-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/frankfurt/otto-hahn.jpg": [
+  {
+   "h": 320,
+   "src": "img/de/famous-frankfurt-otto-hahn-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/frankfurt/paul-ehrlich.jpg": [
+  {
+   "h": 320,
+   "src": "img/de/famous-frankfurt-paul-ehrlich-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/frankfurt/philipp-jakob-spener.jpg": [
+  {
+   "h": 324,
+   "src": "img/de/famous-frankfurt-philipp-jakob-spener-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/frankfurt/theodor-adorno.jpg": [
+  {
+   "h": 319,
+   "src": "img/de/famous-frankfurt-theodor-adorno-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/hamburg/aby-warburg.jpg": [
+  {
+   "h": 314,
+   "src": "img/de/famous-hamburg-aby-warburg-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/hamburg/ansgar.jpg": [
+  {
+   "h": 492,
+   "src": "img/de/famous-hamburg-ansgar-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/hamburg/barthold-heinrich-brockes.jpg": [
+  {
+   "h": 373,
+   "src": "img/de/famous-hamburg-barthold-heinrich-brockes-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/hamburg/bugenhagen-johannes.jpg": [
+  {
+   "h": 285,
+   "src": "img/de/famous-hamburg-bugenhagen-johannes-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/hamburg/carl-hagenbeck.jpg": [
+  {
+   "h": 147,
+   "src": "img/de/famous-hamburg-carl-hagenbeck-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/hamburg/carl-von-ossietzky.jpg": [
+  {
+   "h": 268,
+   "src": "img/de/famous-hamburg-carl-von-ossietzky-183.webp",
+   "w": 183
+  }
+ ],
+ "images/famous/hamburg/friedrich-gottlieb-klopstock.jpg": [
+  {
+   "h": 295,
+   "src": "img/de/famous-hamburg-friedrich-gottlieb-klopstock-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/hamburg/georg-philipp-telemann.jpg": [
+  {
+   "h": 396,
+   "src": "img/de/famous-hamburg-georg-philipp-telemann-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/hamburg/hans-albers.jpg": [
+  {
+   "h": 325,
+   "src": "img/de/famous-hamburg-hans-albers-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/hamburg/heinrich-heine-aufenthalt.jpg": [
+  {
+   "h": 290,
+   "src": "img/de/famous-duesseldorf-heinrich-heine-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/hamburg/heinrich-hertz.jpg": [
+  {
+   "h": 278,
+   "src": "img/de/famous-hamburg-heinrich-hertz-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/hamburg/helmut-schmidt.jpg": [
+  {
+   "h": 324,
+   "src": "img/de/famous-hamburg-helmut-schmidt-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/hamburg/jan-philipp-reemtsma.jpg": [
+  {
+   "h": 360,
+   "src": "img/de/famous-hamburg-jan-philipp-reemtsma-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/hamburg/johannes-brahms.jpg": [
+  {
+   "h": 314,
+   "src": "img/de/famous-hamburg-johannes-brahms-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/hamburg/kirsten-boie.jpg": [
+  {
+   "h": 180,
+   "src": "img/de/famous-hamburg-kirsten-boie-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/hamburg/werner-von-melle.jpg": [
+  {
+   "h": 304,
+   "src": "img/de/famous-hamburg-werner-von-melle-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/hamburg/wolfgang-borchert.jpg": [
+  {
+   "h": 183,
+   "src": "img/de/famous-hamburg-wolfgang-borchert-153.webp",
+   "w": 153
+  }
+ ],
+ "images/famous/hanover/caroline-herschel.jpg": [
+  {
+   "h": 296,
+   "src": "img/de/famous-hanover-caroline-herschel-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/hanover/christian-wulff.jpg": [
+  {
+   "h": 252,
+   "src": "img/de/famous-hanover-christian-wulff-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/hanover/georg-i-grossbritannien.jpg": [
+  {
+   "h": 340,
+   "src": "img/de/famous-hanover-georg-i-grossbritannien-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/hanover/gerhard-schroeder.jpg": [
+  {
+   "h": 160,
+   "src": "img/de/famous-hanover-gerhard-schroeder-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/hanover/gottfried-wilhelm-leibniz.jpg": [
+  {
+   "h": 296,
+   "src": "img/de/famous-berlin-gottfried-wilhelm-leibniz-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/hanover/heinrich-der-loewe.jpg": [
+  {
+   "h": 323,
+   "src": "img/de/famous-hanover-heinrich-der-loewe-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/hanover/hermann-loens.jpg": [
+  {
+   "h": 338,
+   "src": "img/de/famous-hanover-hermann-loens-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/hanover/karl-jatho.jpg": [
+  {
+   "h": 298,
+   "src": "img/de/famous-hanover-karl-jatho-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/hanover/koenig-ernst-august-i.jpg": [
+  {
+   "h": 436,
+   "src": "img/de/famous-hanover-koenig-ernst-august-i-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/hanover/rudolf-augstein.jpg": [
+  {
+   "h": 324,
+   "src": "img/de/famous-hanover-rudolf-augstein-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/hanover/wilhelm-busch.jpg": [
+  {
+   "h": 240,
+   "src": "img/de/famous-hanover-wilhelm-busch-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/hanover/william-herschel.jpg": [
+  {
+   "h": 218,
+   "src": "img/de/famous-hanover-william-herschel-183.webp",
+   "w": 183
+  }
+ ],
+ "images/famous/kiel/adolf-iv-von-holstein.jpg": [
+  {
+   "h": 364,
+   "src": "img/de/famous-kiel-adolf-iv-von-holstein-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/kiel/christian-i-daenemark.jpg": [
+  {
+   "h": 280,
+   "src": "img/de/famous-kiel-christian-i-daenemark-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/kiel/detlev-von-liliencron.jpg": [
+  {
+   "h": 350,
+   "src": "img/de/famous-kiel-detlev-von-liliencron-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/kiel/ernst-barlach.jpg": [
+  {
+   "h": 279,
+   "src": "img/de/famous-kiel-ernst-barlach-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/kiel/feridun-zaimoglu.jpg": [
+  {
+   "h": 360,
+   "src": "img/de/famous-kiel-feridun-zaimoglu-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/kiel/heinrich-hertz.jpg": [
+  {
+   "h": 278,
+   "src": "img/de/famous-hamburg-heinrich-hertz-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/kiel/karl-doenitz.jpg": [
+  {
+   "h": 352,
+   "src": "img/de/famous-kiel-karl-doenitz-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/kiel/max-planck.jpg": [
+  {
+   "h": 298,
+   "src": "img/de/famous-kiel-max-planck-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/kiel/norbert-gansel.jpg": [
+  {
+   "h": 310,
+   "src": "img/de/famous-kiel-norbert-gansel-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/kiel/theodor-storm.jpg": [
+  {
+   "h": 374,
+   "src": "img/de/famous-kiel-theodor-storm-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/leipzig/angela-merkel-physikstudium.jpg": [
+  {
+   "h": 180,
+   "src": "img/de/famous-berlin-angela-merkel-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/leipzig/clara-schumann.jpg": [
+  {
+   "h": 344,
+   "src": "img/de/famous-duesseldorf-clara-schumann-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/leipzig/felix-mendelssohn-bartholdy.jpg": [
+  {
+   "h": 309,
+   "src": "img/de/famous-berlin-felix-mendelssohn-bartholdy-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/leipzig/gottfried-wilhelm-leibniz.jpg": [
+  {
+   "h": 296,
+   "src": "img/de/famous-berlin-gottfried-wilhelm-leibniz-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/leipzig/johann-sebastian-bach.jpg": [
+  {
+   "h": 312,
+   "src": "img/de/famous-leipzig-johann-sebastian-bach-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/leipzig/johann-tetzel.jpg": [
+  {
+   "h": 262,
+   "src": "img/de/famous-leipzig-johann-tetzel-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/leipzig/johann-wolfgang-von-goethe-studium.jpg": [
+  {
+   "h": 287,
+   "src": "img/de/famous-leipzig-johann-wolfgang-von-goethe-studium-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/leipzig/karl-liebknecht.jpg": [
+  {
+   "h": 310,
+   "src": "img/de/famous-leipzig-karl-liebknecht-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/leipzig/kurt-masur.jpg": [
+  {
+   "h": 310,
+   "src": "img/de/famous-leipzig-kurt-masur-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/leipzig/martin-luther-leipziger-disputation.jpg": [
+  {
+   "h": 258,
+   "src": "img/de/famous-erfurt-martin-luther-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/leipzig/richard-wagner.jpg": [
+  {
+   "h": 332,
+   "src": "img/de/famous-leipzig-richard-wagner-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/leipzig/till-lindemann.jpg": [
+  {
+   "h": 272,
+   "src": "img/de/famous-leipzig-till-lindemann-224.webp",
+   "w": 224
+  }
+ ],
+ "images/famous/leipzig/werner-heisenberg.jpg": [
+  {
+   "h": 305,
+   "src": "img/de/famous-leipzig-werner-heisenberg-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/leipzig/wilhelm-wundt.jpg": [
+  {
+   "h": 174,
+   "src": "img/de/famous-leipzig-wilhelm-wundt-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/magdeburg/bruno-taut.jpg": [
+  {
+   "h": 316,
+   "src": "img/de/famous-magdeburg-bruno-taut-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/magdeburg/erich-ollenhauer.jpg": [
+  {
+   "h": 332,
+   "src": "img/de/famous-magdeburg-erich-ollenhauer-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/magdeburg/friedrich-wilhelm-von-steuben.jpg": [
+  {
+   "h": 289,
+   "src": "img/de/famous-magdeburg-friedrich-wilhelm-von-steuben-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/magdeburg/georg-philipp-telemann.jpg": [
+  {
+   "h": 396,
+   "src": "img/de/famous-hamburg-georg-philipp-telemann-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/magdeburg/otto-von-guericke.jpg": [
+  {
+   "h": 366,
+   "src": "img/de/famous-magdeburg-otto-von-guericke-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/mainz/franz-josef-jung.jpg": [
+  {
+   "h": 308,
+   "src": "img/de/famous-mainz-franz-josef-jung-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/mainz/georg-forster.jpg": [
+  {
+   "h": 306,
+   "src": "img/de/famous-mainz-georg-forster-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/mainz/johannes-gutenberg.jpg": [
+  {
+   "h": 305,
+   "src": "img/de/famous-mainz-johannes-gutenberg-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/mainz/nero-claudius-drusus.jpg": [
+  {
+   "h": 300,
+   "src": "img/de/famous-mainz-nero-claudius-drusus-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/munich/benjamin-thompson-rumford.jpg": [
+  {
+   "h": 301,
+   "src": "img/de/famous-munich-benjamin-thompson-rumford-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/munich/christiane-nuesslein-volhard.jpg": [
+  {
+   "h": 160,
+   "src": "img/de/famous-munich-christiane-nuesslein-volhard-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/munich/cosmas-damian-asam.jpg": [
+  {
+   "h": 325,
+   "src": "img/de/famous-munich-cosmas-damian-asam-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/munich/dieter-reiter.jpg": [
+  {
+   "h": 339,
+   "src": "img/de/famous-munich-dieter-reiter-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/munich/elector-max-iii-joseph.jpg": [
+  {
+   "h": 380,
+   "src": "img/de/famous-munich-elector-max-iii-joseph-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/munich/franz-josef-strauss.jpg": [
+  {
+   "h": 303,
+   "src": "img/de/famous-munich-franz-josef-strauss-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/munich/hans-scholl.jpg": [
+  {
+   "h": 245,
+   "src": "img/de/famous-munich-hans-scholl-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/munich/heinrich-der-loewe.jpg": [
+  {
+   "h": 323,
+   "src": "img/de/famous-hanover-heinrich-der-loewe-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/munich/joseph-ratzinger-benedikt-xvi.jpg": [
+  {
+   "h": 333,
+   "src": "img/de/famous-munich-joseph-ratzinger-benedikt-xvi-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/munich/joseph-von-fraunhofer.jpg": [
+  {
+   "h": 300,
+   "src": "img/de/famous-munich-joseph-von-fraunhofer-200.webp",
+   "w": 200
+  }
+ ],
+ "images/famous/munich/koenig-ludwig-i.jpg": [
+  {
+   "h": 342,
+   "src": "img/de/famous-munich-koenig-ludwig-i-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/munich/lion-feuchtwanger.jpg": [
+  {
+   "h": 318,
+   "src": "img/de/famous-munich-lion-feuchtwanger-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/munich/ludwig-ii.jpg": [
+  {
+   "h": 363,
+   "src": "img/de/famous-munich-ludwig-ii-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/munich/ludwig-iv-hrr.jpg": [
+  {
+   "h": 333,
+   "src": "img/de/famous-munich-ludwig-iv-hrr-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/munich/markus-soeder.jpg": [
+  {
+   "h": 304,
+   "src": "img/de/famous-munich-markus-soeder-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/munich/orlando-di-lasso.jpg": [
+  {
+   "h": 278,
+   "src": "img/de/famous-munich-orlando-di-lasso-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/munich/richard-wagner.jpg": [
+  {
+   "h": 332,
+   "src": "img/de/famous-leipzig-richard-wagner-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/munich/sophie-scholl.jpg": [
+  {
+   "h": 287,
+   "src": "img/de/famous-munich-sophie-scholl-210.webp",
+   "w": 210
+  }
+ ],
+ "images/famous/munich/therese-of-saxe-hildburghausen.jpg": [
+  {
+   "h": 298,
+   "src": "img/de/famous-munich-therese-of-saxe-hildburghausen-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/munich/thomas-mann.jpg": [
+  {
+   "h": 360,
+   "src": "img/de/famous-munich-thomas-mann-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/munich/wassily-kandinsky.jpg": [
+  {
+   "h": 315,
+   "src": "img/de/famous-munich-wassily-kandinsky-197.webp",
+   "w": 197
+  }
+ ],
+ "images/famous/munich/werner-heisenberg.jpg": [
+  {
+   "h": 348,
+   "src": "img/de/famous-munich-werner-heisenberg-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/munich/wilhelm-v-bayern.jpg": [
+  {
+   "h": 330,
+   "src": "img/de/famous-munich-wilhelm-v-bayern-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/nuremberg/friedrich-ii-hrr.jpg": [
+  {
+   "h": 331,
+   "src": "img/de/famous-nuremberg-friedrich-ii-hrr-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/nuremberg/hans-sachs.jpg": [
+  {
+   "h": 269,
+   "src": "img/de/famous-nuremberg-hans-sachs-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/nuremberg/hermann-kesten.jpg": [
+  {
+   "h": 339,
+   "src": "img/de/famous-nuremberg-hermann-kesten-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/nuremberg/johannes-regiomontanus.jpg": [
+  {
+   "h": 392,
+   "src": "img/de/famous-nuremberg-johannes-regiomontanus-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/nuremberg/kaete-strobel.jpg": [
+  {
+   "h": 227,
+   "src": "img/de/famous-nuremberg-kaete-strobel-159.webp",
+   "w": 159
+  }
+ ],
+ "images/famous/nuremberg/ludwig-feuerbach.jpg": [
+  {
+   "h": 308,
+   "src": "img/de/famous-nuremberg-ludwig-feuerbach-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/nuremberg/martin-behaim.jpg": [
+  {
+   "h": 199,
+   "src": "img/de/famous-nuremberg-martin-behaim-128.webp",
+   "w": 128
+  }
+ ],
+ "images/famous/nuremberg/max-grundig.jpg": [
+  {
+   "h": 360,
+   "src": "img/de/famous-nuremberg-max-grundig-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/nuremberg/peter-henlein.jpg": [
+  {
+   "h": 320,
+   "src": "img/de/famous-nuremberg-peter-henlein-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/nuremberg/sigmund-schuckert.jpg": [
+  {
+   "h": 300,
+   "src": "img/de/famous-nuremberg-sigmund-schuckert-233.webp",
+   "w": 233
+  }
+ ],
+ "images/famous/nuremberg/veit-stoss.jpg": [
+  {
+   "h": 304,
+   "src": "img/de/famous-nuremberg-veit-stoss-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/nuremberg/willibald-pirckheimer.jpg": [
+  {
+   "h": 379,
+   "src": "img/de/famous-nuremberg-willibald-pirckheimer-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/potsdam/albert-einstein.jpg": [
+  {
+   "h": 315,
+   "src": "img/de/famous-berlin-albert-einstein-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/potsdam/alexander-von-humboldt.jpg": [
+  {
+   "h": 324,
+   "src": "img/de/famous-berlin-alexander-von-humboldt-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/potsdam/carl-philipp-emanuel-bach.jpg": [
+  {
+   "h": 320,
+   "src": "img/de/famous-berlin-carl-philipp-emanuel-bach-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/potsdam/friedrich-ii.jpg": [
+  {
+   "h": 291,
+   "src": "img/de/famous-berlin-friedrich-ii-preussen-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/potsdam/georg-wenzeslaus-von-knobelsdorff.jpg": [
+  {
+   "h": 310,
+   "src": "img/de/famous-berlin-georg-wenzeslaus-von-knobelsdorff-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/potsdam/guenther-jauch.jpg": [
+  {
+   "h": 320,
+   "src": "img/de/famous-potsdam-guenther-jauch-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/potsdam/hermann-von-helmholtz.jpg": [
+  {
+   "h": 312,
+   "src": "img/de/famous-potsdam-hermann-von-helmholtz-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/potsdam/kaiser-wilhelm-ii.jpg": [
+  {
+   "h": 346,
+   "src": "img/de/famous-potsdam-kaiser-wilhelm-ii-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/potsdam/karl-friedrich-schinkel.jpg": [
+  {
+   "h": 238,
+   "src": "img/de/famous-berlin-karl-friedrich-schinkel-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/potsdam/peter-joseph-lenne.jpg": [
+  {
+   "h": 274,
+   "src": "img/de/famous-potsdam-peter-joseph-lenne-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/potsdam/voltaire.jpg": [
+  {
+   "h": 350,
+   "src": "img/de/famous-potsdam-voltaire-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/saarbruecken/friedrich-joachim-stengel.jpg": [
+  {
+   "h": 305,
+   "src": "img/de/famous-saarbruecken-friedrich-joachim-stengel-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/saarbruecken/max-ophuels.jpg": [
+  {
+   "h": 319,
+   "src": "img/de/famous-saarbruecken-max-ophuels-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/saarbruecken/oskar-lafontaine.jpg": [
+  {
+   "h": 153,
+   "src": "img/de/famous-saarbruecken-oskar-lafontaine-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/saarbruecken/peter-altmaier.jpg": [
+  {
+   "h": 314,
+   "src": "img/de/famous-saarbruecken-peter-altmaier-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/saarbruecken/wilhelm-heinrich-von-nassau-saarbruecken.jpg": [
+  {
+   "h": 317,
+   "src": "img/de/famous-saarbruecken-wilhelm-heinrich-von-nassau-saarbruecken-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/saarbruecken/wolfgang-staudte.jpg": [
+  {
+   "h": 238,
+   "src": "img/de/famous-saarbruecken-wolfgang-staudte-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/schwerin/franziska-ellmenreich.jpg": [
+  {
+   "h": 360,
+   "src": "img/de/famous-schwerin-franziska-ellmenreich-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/schwerin/georg-adolf-demmler.jpg": [
+  {
+   "h": 289,
+   "src": "img/de/famous-schwerin-georg-adolf-demmler-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/schwerin/heinrich-der-loewe.jpg": [
+  {
+   "h": 323,
+   "src": "img/de/famous-hanover-heinrich-der-loewe-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/schwerin/herzog-friedrich-franz-i.jpg": [
+  {
+   "h": 202,
+   "src": "img/de/famous-schwerin-herzog-friedrich-franz-i-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/schwerin/herzog-heinrich-v.jpg": [
+  {
+   "h": 326,
+   "src": "img/de/famous-schwerin-herzog-heinrich-v-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/schwerin/katrin-sass.jpg": [
+  {
+   "h": 313,
+   "src": "img/de/famous-schwerin-katrin-sass-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/schwerin/ludwig-boelkow.jpg": [
+  {
+   "h": 326,
+   "src": "img/de/famous-schwerin-ludwig-boelkow-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/schwerin/manuela-schwesig.jpg": [
+  {
+   "h": 360,
+   "src": "img/de/famous-schwerin-manuela-schwesig-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/schwerin/oliver-riedel.jpg": [
+  {
+   "h": 262,
+   "src": "img/de/famous-schwerin-oliver-riedel-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/stuttgart/claus-von-stauffenberg.jpg": [
+  {
+   "h": 320,
+   "src": "img/de/famous-stuttgart-claus-von-stauffenberg-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/stuttgart/ferdinand-porsche.jpg": [
+  {
+   "h": 328,
+   "src": "img/de/famous-stuttgart-ferdinand-porsche-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/stuttgart/fred-uhlman.jpg": [
+  {
+   "h": 346,
+   "src": "img/de/famous-stuttgart-fred-uhlman-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/stuttgart/friedrich-schiller-aufenthalt.jpg": [
+  {
+   "h": 328,
+   "src": "img/de/famous-stuttgart-friedrich-schiller-aufenthalt-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/stuttgart/fritz-bauer.jpg": [
+  {
+   "h": 329,
+   "src": "img/de/famous-stuttgart-fritz-bauer-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/stuttgart/georg-wilhelm-friedrich-hegel.jpg": [
+  {
+   "h": 304,
+   "src": "img/de/famous-stuttgart-georg-wilhelm-friedrich-hegel-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/stuttgart/gottlieb-daimler.jpg": [
+  {
+   "h": 304,
+   "src": "img/de/famous-stuttgart-gottlieb-daimler-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/stuttgart/johannes-reuchlin.jpg": [
+  {
+   "h": 310,
+   "src": "img/de/famous-stuttgart-johannes-reuchlin-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/stuttgart/koenig-wilhelm-i-wuerttemberg.jpg": [
+  {
+   "h": 270,
+   "src": "img/de/famous-stuttgart-koenig-wilhelm-i-wuerttemberg-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/stuttgart/richard-von-weizsaecker.jpg": [
+  {
+   "h": 170,
+   "src": "img/de/famous-stuttgart-richard-von-weizsaecker-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/stuttgart/robert-bosch.jpg": [
+  {
+   "h": 340,
+   "src": "img/de/famous-stuttgart-robert-bosch-240.webp",
+   "w": 240
+  }
+ ],
+ "images/famous/stuttgart/theodor-heuss.jpg": [
+  {
+   "h": 320,
+   "src": "img/de/famous-stuttgart-theodor-heuss-240.webp",
+   "w": 240
+  }
+ ],
+ "images/food/altbier.jpg": [
+  {
+   "h": 1400,
+   "src": "img/de/food-altbier-480.webp",
+   "w": 480
+  }
+ ],
+ "images/food/apfelwein.jpg": [
+  {
+   "h": 449,
+   "src": "img/de/food-apfelwein-480.webp",
+   "w": 480
+  }
+ ],
+ "images/food/baumkuchen.jpg": [
+  {
+   "h": 577,
+   "src": "img/de/food-baumkuchen-480.webp",
+   "w": 480
+  }
+ ],
+ "images/food/beelitzer-spargel.jpg": [
+  {
+   "h": 717,
+   "src": "img/de/food-beelitzer-spargel-480.webp",
+   "w": 480
+  }
+ ],
+ "images/food/berliner-pfannkuchen.jpg": [
+  {
+   "h": 209,
+   "src": "img/de/food-berliner-pfannkuchen-480.webp",
+   "w": 480
+  }
+ ],
+ "images/food/boetel-mit-lehm-und-stroh.jpg": [
+  {
+   "h": 270,
+   "src": "img/de/food-boetel-mit-lehm-und-stroh-480.webp",
+   "w": 480
+  }
+ ],
+ "images/food/braunschweiger-mettwurst.jpg": [
+  {
+   "h": 360,
+   "src": "img/de/food-braunschweiger-mettwurst-480.webp",
+   "w": 480
+  }
+ ],
+ "images/food/bremer-klaben.jpg": [
+  {
+   "h": 320,
+   "src": "img/de/food-bremer-klaben-480.webp",
+   "w": 480
+  }
+ ],
+ "images/food/bremer-knipp.jpg": [
+  {
+   "h": 287,
+   "src": "img/de/food-bremer-knipp-480.webp",
+   "w": 480
+  }
+ ],
+ "images/food/brezn.jpg": [
+  {
+   "h": 480,
+   "src": "img/de/food-brezn-480.webp",
+   "w": 480
+  }
+ ],
+ "images/food/bulette.jpg": [
+  {
+   "h": 363,
+   "src": "img/de/food-bulette-480.webp",
+   "w": 480
+  }
+ ],
+ "images/food/currywurst.jpg": [
+  {
+   "h": 270,
+   "src": "img/de/food-currywurst-480.webp",
+   "w": 480
+  }
+ ],
+ "images/food/dibbelabbes.jpg": [
+  {
+   "h": 293,
+   "src": "img/de/food-dibbelabbes-480.webp",
+   "w": 480
+  }
+ ],
+ "images/food/doener-kebab.jpg": [
+  {
+   "h": 216,
+   "src": "img/de/food-doener-kebab-480.webp",
+   "w": 480
+  }
+ ],
+ "images/food/dresdner-stollen.jpg": [
+  {
+   "h": 339,
+   "src": "img/de/food-dresdner-stollen-480.webp",
+   "w": 480
+  }
+ ],
+ "images/food/eierschecke.jpg": [
+  {
+   "h": 343,
+   "src": "img/de/food-eierschecke-480.webp",
+   "w": 480
+  }
+ ],
+ "images/food/fischbroetchen.jpg": [
+  {
+   "h": 360,
+   "src": "img/de/food-fischbroetchen-480.webp",
+   "w": 480
+  }
+ ],
+ "images/food/frankfurter-gruene-sosse.jpg": [
+  {
+   "h": 320,
+   "src": "img/de/food-frankfurter-gruene-sosse-480.webp",
+   "w": 480
+  }
+ ],
+ "images/food/frankfurter-wuerstchen.jpg": [
+  {
+   "h": 333,
+   "src": "img/de/food-frankfurter-wuerstchen-480.webp",
+   "w": 480
+  }
+ ],
+ "images/food/franzbroetchen.jpg": [
+  {
+   "h": 320,
+   "src": "img/de/food-franzbroetchen-480.webp",
+   "w": 480
+  }
+ ],
+ "images/food/friesischer-tee.jpg": [
+  {
+   "h": 360,
+   "src": "img/de/food-friesischer-tee-480.webp",
+   "w": 480
+  }
+ ],
+ "images/food/gefillde.jpg": [
+  {
+   "h": 376,
+   "src": "img/de/food-gefillde-480.webp",
+   "w": 480
+  }
+ ],
+ "images/food/gose.jpg": [
+  {
+   "h": 794,
+   "src": "img/de/food-gose-480.webp",
+   "w": 480
+  }
+ ],
+ "images/food/gruenkohl-mit-bregenwurst.jpg": [
+  {
+   "h": 360,
+   "src": "img/de/food-gruenkohl-mit-bregenwurst-480.webp",
+   "w": 480
+  }
+ ],
+ "images/food/gruenkohl-mit-pinkel.jpg": [
+  {
+   "h": 360,
+   "src": "img/de/food-gruenkohl-mit-pinkel-480.webp",
+   "w": 480
+  }
+ ],
+ "images/food/halloren-kugeln.jpg": [
+  {
+   "h": 548,
+   "src": "img/de/food-halloren-kugeln-480.webp",
+   "w": 480
+  }
+ ],
+ "images/food/halve-hahn.jpg": [
+  {
+   "h": 320,
+   "src": "img/de/food-halve-hahn-480.webp",
+   "w": 480
+  }
+ ],
+ "images/food/handkaes-mit-musik.jpg": [
+  {
+   "h": 320,
+   "src": "img/de/food-handkaes-mit-musik-480.webp",
+   "w": 480
+  }
+ ],
+ "images/food/harzer-kaese.jpg": [
+  {
+   "h": 334,
+   "src": "img/de/food-harzer-kaese-480.webp",
+   "w": 480
+  }
+ ],
+ "images/food/heidschnuckenbraten.jpg": [
+  {
+   "h": 320,
+   "src": "img/de/food-heidschnuckenbraten-480.webp",
+   "w": 480
+  }
+ ],
+ "images/food/himmel-un-aeaed.jpg": [
+  {
+   "h": 436,
+   "src": "img/de/food-himmel-un-aeaed-480.webp",
+   "w": 480
+  }
+ ],
+ "images/food/kaesespaetzle.jpg": [
+  {
+   "h": 360,
+   "src": "img/de/food-kaesespaetzle-480.webp",
+   "w": 480
+  }
+ ],
+ "images/food/kieler-sprotten.jpg": [
+  {
+   "h": 359,
+   "src": "img/de/food-kieler-sprotten-480.webp",
+   "w": 480
+  }
+ ],
+ "images/food/koelsch.jpg": [
+  {
+   "h": 1405,
+   "src": "img/de/food-koelsch-480.webp",
+   "w": 480
+  }
+ ],
+ "images/food/koelsche-kaviar.jpg": [
+  {
+   "h": 344,
+   "src": "img/de/food-koelsche-kaviar-480.webp",
+   "w": 480
+  }
+ ],
+ "images/food/kohl-und-pinkel.jpg": [
+  {
+   "h": 360,
+   "src": "img/de/food-gruenkohl-mit-pinkel-480.webp",
+   "w": 480
+  }
+ ],
+ "images/food/labskaus.jpg": [
+  {
+   "h": 464,
+   "src": "img/de/food-labskaus-480.webp",
+   "w": 480
+  }
+ ],
+ "images/food/leipziger-allerlei.jpg": [
+  {
+   "h": 360,
+   "src": "img/de/food-leipziger-allerlei-480.webp",
+   "w": 480
+  }
+ ],
+ "images/food/leipziger-lerche.jpg": [
+  {
+   "h": 359,
+   "src": "img/de/food-leipziger-lerche-480.webp",
+   "w": 480
+  }
+ ],
+ "images/food/linsen-mit-spaetzle.jpg": [
+  {
+   "h": 278,
+   "src": "img/de/food-linsen-mit-spaetzle-480.webp",
+   "w": 480
+  }
+ ],
+ "images/food/luebecker-marzipan.jpg": [
+  {
+   "h": 360,
+   "src": "img/de/food-luebecker-marzipan-480.webp",
+   "w": 480
+  }
+ ],
+ "images/food/lyonnaiser.jpg": [
+  {
+   "h": 319,
+   "src": "img/de/food-lyonnaiser-480.webp",
+   "w": 480
+  }
+ ],
+ "images/food/mainzer-spundekaes.jpg": [
+  {
+   "h": 276,
+   "src": "img/de/food-mainzer-spundekaes-480.webp",
+   "w": 480
+  }
+ ],
+ "images/food/maultaschen.jpg": [
+  {
+   "h": 270,
+   "src": "img/de/food-maultaschen-480.webp",
+   "w": 480
+  }
+ ],
+ "images/food/mecklenburger-rippenbraten.jpg": [
+  {
+   "h": 313,
+   "src": "img/de/food-mecklenburger-rippenbraten-480.webp",
+   "w": 480
+  }
+ ],
+ "images/food/nuernberger-lebkuchen.jpg": [
+  {
+   "h": 360,
+   "src": "img/de/food-nuernberger-lebkuchen-480.webp",
+   "w": 480
+  }
+ ],
+ "images/food/nuernberger-rostbratwurst.jpg": [
+  {
+   "h": 320,
+   "src": "img/de/food-nuernberger-rostbratwurst-480.webp",
+   "w": 480
+  }
+ ],
+ "images/food/obatzda.jpg": [
+  {
+   "h": 339,
+   "src": "img/de/food-obatzda-480.webp",
+   "w": 480
+  }
+ ],
+ "images/food/pfaelzer-saumagen.jpg": [
+  {
+   "h": 360,
+   "src": "img/de/food-pfaelzer-saumagen-480.webp",
+   "w": 480
+  }
+ ],
+ "images/food/quarkkaeulchen.jpg": [
+  {
+   "h": 327,
+   "src": "img/de/food-quarkkaeulchen-480.webp",
+   "w": 480
+  }
+ ],
+ "images/food/rheinhessen-wein.jpg": [
+  {
+   "h": 361,
+   "src": "img/de/food-rheinhessen-wein-480.webp",
+   "w": 480
+  }
+ ],
+ "images/food/riesling.jpg": [
+  {
+   "h": 640,
+   "src": "img/de/food-riesling-480.webp",
+   "w": 480
+  }
+ ],
+ "images/food/rote-gruetze.jpg": [
+  {
+   "h": 360,
+   "src": "img/de/food-rote-gruetze-480.webp",
+   "w": 480
+  }
+ ],
+ "images/food/salzwedeler-baumkuchen.jpg": [
+  {
+   "h": 360,
+   "src": "img/de/food-salzwedeler-baumkuchen-480.webp",
+   "w": 480
+  }
+ ],
+ "images/food/sanddorn.jpg": [
+  {
+   "h": 640,
+   "src": "img/de/food-sanddorn-480.webp",
+   "w": 480
+  }
+ ],
+ "images/food/schaeufele.jpg": [
+  {
+   "h": 358,
+   "src": "img/de/food-schaeufele-480.webp",
+   "w": 480
+  }
+ ],
+ "images/food/schwarzwaelder-kirschtorte.jpg": [
+  {
+   "h": 392,
+   "src": "img/de/food-schwarzwaelder-kirschtorte-480.webp",
+   "w": 480
+  }
+ ],
+ "images/food/schweinshaxe.jpg": [
+  {
+   "h": 365,
+   "src": "img/de/food-schweinshaxe-480.webp",
+   "w": 480
+  }
+ ],
+ "images/food/schwenker.jpg": [
+  {
+   "h": 567,
+   "src": "img/de/food-schwenker-480.webp",
+   "w": 480
+  }
+ ],
+ "images/food/spaetzle-and-kaesespaetzle.jpg": [
+  {
+   "h": 360,
+   "src": "img/de/food-kaesespaetzle-480.webp",
+   "w": 480
+  }
+ ],
+ "images/food/spreewaelder-gurken.jpg": [
+  {
+   "h": 855,
+   "src": "img/de/food-spreewaelder-gurken-480.webp",
+   "w": 480
+  }
+ ],
+ "images/food/spreewaelder-leinoel.jpg": [
+  {
+   "h": 437,
+   "src": "img/de/food-spreewaelder-leinoel-480.webp",
+   "w": 480
+  }
+ ],
+ "images/food/thueringer-kloesse.jpg": [
+  {
+   "h": 360,
+   "src": "img/de/food-thueringer-kloesse-480.webp",
+   "w": 480
+  }
+ ],
+ "images/food/thueringer-rostbratwurst.jpg": [
+  {
+   "h": 360,
+   "src": "img/de/food-thueringer-rostbratwurst-480.webp",
+   "w": 480
+  }
+ ],
+ "images/food/weisswurst.jpg": [
+  {
+   "h": 480,
+   "src": "img/de/food-weisswurst-480.webp",
+   "w": 480
+  }
+ ],
+ "images/housing/berlin.jpg": [
+  {
+   "h": 600,
+   "src": "img/de/housing-berlin-800.webp",
+   "w": 800
+  }
+ ],
+ "images/housing/bremen.jpg": [
+  {
+   "h": 786,
+   "src": "img/de/housing-bremen-800.webp",
+   "w": 800
+  }
+ ],
+ "images/housing/cologne.jpg": [
+  {
+   "h": 600,
+   "src": "img/de/housing-cologne-800.webp",
+   "w": 800
+  }
+ ],
+ "images/housing/dresden.jpg": [
+  {
+   "h": 531,
+   "src": "img/de/housing-dresden-800.webp",
+   "w": 800
+  }
+ ],
+ "images/housing/duesseldorf.jpg": [
+  {
+   "h": 667,
+   "src": "img/de/housing-duesseldorf-800.webp",
+   "w": 800
+  }
+ ],
+ "images/housing/erfurt.jpg": [
+  {
+   "h": 600,
+   "src": "img/de/housing-erfurt-800.webp",
+   "w": 800
+  }
+ ],
+ "images/housing/frankfurt.jpg": [
+  {
+   "h": 671,
+   "src": "img/de/housing-frankfurt-800.webp",
+   "w": 800
+  }
+ ],
+ "images/housing/hamburg.jpg": [
+  {
+   "h": 602,
+   "src": "img/de/housing-hamburg-800.webp",
+   "w": 800
+  }
+ ],
+ "images/housing/hanover.jpg": [
+  {
+   "h": 533,
+   "src": "img/de/housing-hanover-800.webp",
+   "w": 800
+  }
+ ],
+ "images/housing/kiel.jpg": [
+  {
+   "h": 600,
+   "src": "img/de/housing-kiel-800.webp",
+   "w": 800
+  }
+ ],
+ "images/housing/leipzig.jpg": [
+  {
+   "h": 600,
+   "src": "img/de/housing-leipzig-800.webp",
+   "w": 800
+  }
+ ],
+ "images/housing/magdeburg.jpg": [
+  {
+   "h": 523,
+   "src": "img/de/housing-magdeburg-800.webp",
+   "w": 800
+  }
+ ],
+ "images/housing/mainz.jpg": [
+  {
+   "h": 600,
+   "src": "img/de/housing-mainz-800.webp",
+   "w": 800
+  }
+ ],
+ "images/housing/munich.jpg": [
+  {
+   "h": 855,
+   "src": "img/de/housing-munich-800.webp",
+   "w": 800
+  }
+ ],
+ "images/housing/nuremberg.jpg": [
+  {
+   "h": 533,
+   "src": "img/de/housing-nuremberg-800.webp",
+   "w": 800
+  }
+ ],
+ "images/housing/potsdam.jpg": [
+  {
+   "h": 323,
+   "src": "img/de/housing-potsdam-800.webp",
+   "w": 800
+  }
+ ],
+ "images/housing/saarbruecken.jpg": [
+  {
+   "h": 600,
+   "src": "img/de/housing-saarbruecken-800.webp",
+   "w": 800
+  }
+ ],
+ "images/housing/schwerin.jpg": [
+  {
+   "h": 784,
+   "src": "img/de/housing-schwerin-800.webp",
+   "w": 800
+  }
+ ],
+ "images/housing/stuttgart.jpg": [
+  {
+   "h": 593,
+   "src": "img/de/housing-stuttgart-800.webp",
+   "w": 800
+  }
+ ],
+ "images/people/berlin.jpg": [
+  {
+   "h": 1054,
+   "src": "img/de/people-berlin-800.webp",
+   "w": 800
+  }
+ ],
+ "images/people/bremen.jpg": [
+  {
+   "h": 955,
+   "src": "img/de/people-bremen-800.webp",
+   "w": 800
+  }
+ ],
+ "images/people/cologne.jpg": [
+  {
+   "h": 1066,
+   "src": "img/de/people-cologne-800.webp",
+   "w": 800
+  }
+ ],
+ "images/people/dresden.jpg": [
+  {
+   "h": 449,
+   "src": "img/de/people-dresden-800.webp",
+   "w": 800
+  }
+ ],
+ "images/people/duesseldorf.jpg": [
+  {
+   "h": 500,
+   "src": "img/de/people-duesseldorf-800.webp",
+   "w": 800
+  }
+ ],
+ "images/people/erfurt.jpg": [
+  {
+   "h": 530,
+   "src": "img/de/people-erfurt-800.webp",
+   "w": 800
+  }
+ ],
+ "images/people/frankfurt.jpg": [
+  {
+   "h": 532,
+   "src": "img/de/people-frankfurt-800.webp",
+   "w": 800
+  }
+ ],
+ "images/people/hamburg.jpg": [
+  {
+   "h": 522,
+   "src": "img/de/people-hamburg-800.webp",
+   "w": 800
+  }
+ ],
+ "images/people/hanover.jpg": [
+  {
+   "h": 450,
+   "src": "img/de/people-hanover-800.webp",
+   "w": 800
+  }
+ ],
+ "images/people/kiel.jpg": [
+  {
+   "h": 533,
+   "src": "img/de/people-kiel-800.webp",
+   "w": 800
+  }
+ ],
+ "images/people/leipzig.jpg": [
+  {
+   "h": 600,
+   "src": "img/de/people-leipzig-800.webp",
+   "w": 800
+  }
+ ],
+ "images/people/magdeburg.jpg": [
+  {
+   "h": 394,
+   "src": "img/de/people-magdeburg-800.webp",
+   "w": 800
+  }
+ ],
+ "images/people/mainz.jpg": [
+  {
+   "h": 533,
+   "src": "img/de/people-mainz-800.webp",
+   "w": 800
+  }
+ ],
+ "images/people/munich.jpg": [
+  {
+   "h": 600,
+   "src": "img/de/people-munich-800.webp",
+   "w": 800
+  }
+ ],
+ "images/people/nuremberg.jpg": [
+  {
+   "h": 1200,
+   "src": "img/de/people-nuremberg-800.webp",
+   "w": 800
+  }
+ ],
+ "images/people/potsdam.jpg": [
+  {
+   "h": 600,
+   "src": "img/de/people-potsdam-800.webp",
+   "w": 800
+  }
+ ],
+ "images/people/saarbruecken.jpg": [
+  {
+   "h": 1066,
+   "src": "img/de/people-saarbruecken-800.webp",
+   "w": 800
+  }
+ ],
+ "images/people/schwerin.jpg": [
+  {
+   "h": 505,
+   "src": "img/de/people-schwerin-800.webp",
+   "w": 800
+  }
+ ],
+ "images/people/stuttgart.jpg": [
+  {
+   "h": 535,
+   "src": "img/de/people-stuttgart-800.webp",
+   "w": 800
+  }
+ ],
+ "images/politics/berlin.jpg": [
+  {
+   "h": 533,
+   "src": "img/de/politics-berlin-800.webp",
+   "w": 800
+  }
+ ],
+ "images/politics/bremen.jpg": [
+  {
+   "h": 600,
+   "src": "img/de/politics-bremen-800.webp",
+   "w": 800
+  }
+ ],
+ "images/politics/cologne.jpg": [
+  {
+   "h": 999,
+   "src": "img/de/politics-cologne-800.webp",
+   "w": 800
+  }
+ ],
+ "images/politics/dresden.jpg": [
+  {
+   "h": 585,
+   "src": "img/de/politics-dresden-800.webp",
+   "w": 800
+  }
+ ],
+ "images/politics/duesseldorf.jpg": [
+  {
+   "h": 531,
+   "src": "img/de/politics-duesseldorf-800.webp",
+   "w": 800
+  }
+ ],
+ "images/politics/erfurt.jpg": [
+  {
+   "h": 938,
+   "src": "img/de/politics-erfurt-800.webp",
+   "w": 800
+  }
+ ],
+ "images/politics/frankfurt.jpg": [
+  {
+   "h": 533,
+   "src": "img/de/politics-frankfurt-800.webp",
+   "w": 800
+  }
+ ],
+ "images/politics/hamburg.jpg": [
+  {
+   "h": 533,
+   "src": "img/de/politics-hamburg-800.webp",
+   "w": 800
+  }
+ ],
+ "images/politics/hanover.jpg": [
+  {
+   "h": 585,
+   "src": "img/de/politics-hanover-800.webp",
+   "w": 800
+  }
+ ],
+ "images/politics/kiel.jpg": [
+  {
+   "h": 496,
+   "src": "img/de/politics-kiel-800.webp",
+   "w": 800
+  }
+ ],
+ "images/politics/leipzig.jpg": [
+  {
+   "h": 511,
+   "src": "img/de/politics-leipzig-682.webp",
+   "w": 682
+  }
+ ],
+ "images/politics/magdeburg.jpg": [
+  {
+   "h": 556,
+   "src": "img/de/politics-magdeburg-800.webp",
+   "w": 800
+  }
+ ],
+ "images/politics/mainz.jpg": [
+  {
+   "h": 600,
+   "src": "img/de/politics-mainz-800.webp",
+   "w": 800
+  }
+ ],
+ "images/politics/munich.jpg": [
+  {
+   "h": 552,
+   "src": "img/de/politics-munich-800.webp",
+   "w": 800
+  }
+ ],
+ "images/politics/nuremberg.jpg": [
+  {
+   "h": 455,
+   "src": "img/de/politics-nuremberg-800.webp",
+   "w": 800
+  }
+ ],
+ "images/politics/potsdam.jpg": [
+  {
+   "h": 600,
+   "src": "img/de/politics-potsdam-800.webp",
+   "w": 800
+  }
+ ],
+ "images/politics/saarbruecken.jpg": [
+  {
+   "h": 533,
+   "src": "img/de/politics-saarbruecken-800.webp",
+   "w": 800
+  }
+ ],
+ "images/politics/schwerin.jpg": [
+  {
+   "h": 417,
+   "src": "img/de/politics-schwerin-800.webp",
+   "w": 800
+  }
+ ],
+ "images/politics/stuttgart.jpg": [
+  {
+   "h": 619,
+   "src": "img/de/politics-stuttgart-800.webp",
+   "w": 800
+  }
+ ],
+ "images/sights/albrecht-duerer-haus.jpg": [
+  {
+   "h": 712,
+   "src": "img/de/sights-albrecht-duerer-haus-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/altstadt-cologne.jpg": [
+  {
+   "h": 320,
+   "src": "img/de/sights-altstadt-cologne-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/altstadt-nuremberg.jpg": [
+  {
+   "h": 640,
+   "src": "img/de/sights-altstadt-nuremberg-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/augustinerstrasse.jpg": [
+  {
+   "h": 640,
+   "src": "img/de/sights-augustinerstrasse-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/bauhaus-dessau.jpg": [
+  {
+   "h": 374,
+   "src": "img/de/sights-bauhaus-dessau-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/bergpark-wilhelmshoehe.jpg": [
+  {
+   "h": 320,
+   "src": "img/de/sights-bergpark-wilhelmshoehe-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/bodensee.jpg": [
+  {
+   "h": 320,
+   "src": "img/de/sights-bodensee-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/boettcherstrasse.jpg": [
+  {
+   "h": 300,
+   "src": "img/de/sights-boettcherstrasse-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/brandenburger-tor.jpg": [
+  {
+   "h": 367,
+   "src": "img/de/sights-brandenburger-tor-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/bremer-stadtmusikanten.jpg": [
+  {
+   "h": 853,
+   "src": "img/de/sights-bremer-stadtmusikanten-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/bruehlsche-terrasse.jpg": [
+  {
+   "h": 346,
+   "src": "img/de/sights-bruehlsche-terrasse-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/christkindlesmarkt.jpg": [
+  {
+   "h": 320,
+   "src": "img/de/sights-christkindlesmarkt-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/deutsche-maerchenstrasse.jpg": [
+  {
+   "h": 360,
+   "src": "img/de/sights-deutsche-maerchenstrasse-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/dom-zu-speyer.jpg": [
+  {
+   "h": 720,
+   "src": "img/de/sights-dom-zu-speyer-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/domplatz-erfurt.jpg": [
+  {
+   "h": 320,
+   "src": "img/de/sights-domplatz-erfurt-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/east-side-gallery.jpg": [
+  {
+   "h": 360,
+   "src": "img/de/sights-east-side-gallery-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/elbphilharmonie.jpg": [
+  {
+   "h": 320,
+   "src": "img/de/sights-elbphilharmonie-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/englischer-garten.jpg": [
+  {
+   "h": 320,
+   "src": "img/de/sights-englischer-garten-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/erfurter-dom-and-kraemerbruecke.jpg": [
+  {
+   "h": 320,
+   "src": "img/de/sights-erfurter-dom-and-kraemerbruecke-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/erfurter-dom.jpg": [
+  {
+   "h": 320,
+   "src": "img/de/sights-erfurter-dom-and-kraemerbruecke-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/fernsehturm-berlin.jpg": [
+  {
+   "h": 720,
+   "src": "img/de/sights-fernsehturm-berlin-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/fernsehturm-stuttgart.jpg": [
+  {
+   "h": 740,
+   "src": "img/de/sights-fernsehturm-stuttgart-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/filmpark-babelsberg.jpg": [
+  {
+   "h": 270,
+   "src": "img/de/sights-filmpark-babelsberg-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/fischmarkt.jpg": [
+  {
+   "h": 360,
+   "src": "img/de/sights-fischmarkt-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/frauenkirche-dresden.jpg": [
+  {
+   "h": 360,
+   "src": "img/de/sights-frauenkirche-dresden-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/fuerstenzug.jpg": [
+  {
+   "h": 320,
+   "src": "img/de/sights-fuerstenzug-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/gruene-zitadelle.jpg": [
+  {
+   "h": 320,
+   "src": "img/de/sights-gruene-zitadelle-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/gutenberg-museum.jpg": [
+  {
+   "h": 640,
+   "src": "img/de/sights-gutenberg-museum-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/hamburger-hafen.jpg": [
+  {
+   "h": 207,
+   "src": "img/de/sights-hamburger-hafen-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/harz.jpg": [
+  {
+   "h": 320,
+   "src": "img/de/sights-harz-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/heidelberger-schloss.jpg": [
+  {
+   "h": 320,
+   "src": "img/de/sights-heidelberger-schloss-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/hermannsdenkmal.jpg": [
+  {
+   "h": 544,
+   "src": "img/de/sights-hermannsdenkmal-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/herrenhaeuser-gaerten.jpg": [
+  {
+   "h": 365,
+   "src": "img/de/sights-herrenhaeuser-gaerten-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/hohenzollernbruecke.jpg": [
+  {
+   "h": 334,
+   "src": "img/de/sights-hohenzollernbruecke-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/hollaendisches-viertel.jpg": [
+  {
+   "h": 300,
+   "src": "img/de/sights-hollaendisches-viertel-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/holstenstrasse.jpg": [
+  {
+   "h": 320,
+   "src": "img/de/sights-holstenstrasse-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/holstentor.jpg": [
+  {
+   "h": 522,
+   "src": "img/de/sights-holstentor-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/jahrtausendturm.jpg": [
+  {
+   "h": 320,
+   "src": "img/de/sights-jahrtausendturm-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/kaiserburg.jpg": [
+  {
+   "h": 359,
+   "src": "img/de/sights-kaiserburg-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/kaiserdom-st-bartholomaeus.jpg": [
+  {
+   "h": 776,
+   "src": "img/de/sights-kaiserdom-st-bartholomaeus-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/kieler-woche.jpg": [
+  {
+   "h": 220,
+   "src": "img/de/sights-kieler-woche-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/kiellinie.jpg": [
+  {
+   "h": 196,
+   "src": "img/de/sights-kiellinie-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/koelner-dom.jpg": [
+  {
+   "h": 320,
+   "src": "img/de/sights-koelner-dom-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/kraemerbruecke.jpg": [
+  {
+   "h": 729,
+   "src": "img/de/sights-kraemerbruecke-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/kreidefelsen-auf-ruegen.jpg": [
+  {
+   "h": 621,
+   "src": "img/de/sights-kreidefelsen-auf-ruegen-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/laboe-marine-ehrenmal.jpg": [
+  {
+   "h": 322,
+   "src": "img/de/sights-laboe-marine-ehrenmal-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/landungsbruecken.jpg": [
+  {
+   "h": 270,
+   "src": "img/de/sights-landungsbruecken-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/ludwigskirche-saarbruecken.jpg": [
+  {
+   "h": 320,
+   "src": "img/de/sights-ludwigskirche-saarbruecken-480.webp",
+   "w": 480
+  },
+  {
+   "h": 534,
+   "src": "img/de/sights-ludwigskirche-saarbruecken-800.webp",
+   "w": 800
+  }
+ ],
+ "images/sights/ludwigskirche.jpg": [
+  {
+   "h": 320,
+   "src": "img/de/sights-ludwigskirche-saarbruecken-480.webp",
+   "w": 480
+  },
+  {
+   "h": 534,
+   "src": "img/de/sights-ludwigskirche-saarbruecken-800.webp",
+   "w": 800
+  }
+ ],
+ "images/sights/luebecker-altstadt.jpg": [
+  {
+   "h": 288,
+   "src": "img/de/sights-luebecker-altstadt-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/lueneburger-heide.jpg": [
+  {
+   "h": 270,
+   "src": "img/de/sights-lueneburger-heide-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/lutherstadt-wittenberg.jpg": [
+  {
+   "h": 720,
+   "src": "img/de/sights-lutherstadt-wittenberg-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/magdeburger-dom.jpg": [
+  {
+   "h": 720,
+   "src": "img/de/sights-magdeburger-dom-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/magdeburger-reiter.jpg": [
+  {
+   "h": 720,
+   "src": "img/de/sights-magdeburger-reiter-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/mainzer-dom.jpg": [
+  {
+   "h": 320,
+   "src": "img/de/sights-mainzer-dom-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/mainzer-fastnacht.jpg": [
+  {
+   "h": 320,
+   "src": "img/de/sights-mainzer-fastnacht-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/marienplatz-and-neues-rathaus.jpg": [
+  {
+   "h": 710,
+   "src": "img/de/sights-marienplatz-and-neues-rathaus-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/markt-and-altes-rathaus.jpg": [
+  {
+   "h": 320,
+   "src": "img/de/sights-markt-and-altes-rathaus-480.webp",
+   "w": 480
+  },
+  {
+   "h": 533,
+   "src": "img/de/sights-markt-and-altes-rathaus-800.webp",
+   "w": 800
+  }
+ ],
+ "images/sights/maschsee.jpg": [
+  {
+   "h": 321,
+   "src": "img/de/sights-maschsee-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/medienhafen.jpg": [
+  {
+   "h": 321,
+   "src": "img/de/sights-medienhafen-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/mercedes-benz-museum-and-porsche-museum.jpg": [
+  {
+   "h": 270,
+   "src": "img/de/sights-mercedes-benz-museum-and-porsche-museum-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/mercedes-benz-museum.jpg": [
+  {
+   "h": 270,
+   "src": "img/de/sights-mercedes-benz-museum-and-porsche-museum-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/miniatur-wunderland.jpg": [
+  {
+   "h": 334,
+   "src": "img/de/sights-miniatur-wunderland-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/moseltal.jpg": [
+  {
+   "h": 320,
+   "src": "img/de/sights-moseltal-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/muenchen.jpg": [
+  {
+   "h": 635,
+   "src": "img/de/sights-muenchen-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/mueritz.jpg": [
+  {
+   "h": 360,
+   "src": "img/de/sights-mueritz-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/museumsinsel.jpg": [
+  {
+   "h": 318,
+   "src": "img/de/sights-museumsinsel-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/museumsufer.jpg": [
+  {
+   "h": 720,
+   "src": "img/de/sights-museumsufer-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/neues-palais.jpg": [
+  {
+   "h": 320,
+   "src": "img/de/sights-neues-palais-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/neues-rathaus-hanover.jpg": [
+  {
+   "h": 320,
+   "src": "img/de/sights-neues-rathaus-hanover-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/oberes-mittelrheintal.jpg": [
+  {
+   "h": 332,
+   "src": "img/de/sights-oberes-mittelrheintal-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/park-sanssouci.jpg": [
+  {
+   "h": 360,
+   "src": "img/de/sights-park-sanssouci-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/pfaffenteich.jpg": [
+  {
+   "h": 285,
+   "src": "img/de/sights-pfaffenteich-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/porsche-museum.jpg": [
+  {
+   "h": 283,
+   "src": "img/de/sights-porsche-museum-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/porta-nigra.jpg": [
+  {
+   "h": 352,
+   "src": "img/de/sights-porta-nigra-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/quedlinburg.jpg": [
+  {
+   "h": 640,
+   "src": "img/de/sights-quedlinburg-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/rathaus-und-roland.jpg": [
+  {
+   "h": 640,
+   "src": "img/de/sights-rathaus-und-roland-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/reichstagsgebaeude.jpg": [
+  {
+   "h": 248,
+   "src": "img/de/sights-reichstagsgebaeude-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/rheingau.jpg": [
+  {
+   "h": 360,
+   "src": "img/de/sights-rheingau-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/rheinturm.jpg": [
+  {
+   "h": 720,
+   "src": "img/de/sights-rheinturm-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/rheinuferpromenade.jpg": [
+  {
+   "h": 320,
+   "src": "img/de/sights-rheinuferpromenade-480.webp",
+   "w": 480
+  },
+  {
+   "h": 533,
+   "src": "img/de/sights-rheinuferpromenade-800.webp",
+   "w": 800
+  }
+ ],
+ "images/sights/roemer.jpg": [
+  {
+   "h": 320,
+   "src": "img/de/sights-roemer-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/roemerberg-and-roemer.jpg": [
+  {
+   "h": 798,
+   "src": "img/de/sights-roemerberg-and-roemer-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/roter-faden.jpg": [
+  {
+   "h": 358,
+   "src": "img/de/sights-roter-faden-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/rothenburg-ob-der-tauber.jpg": [
+  {
+   "h": 319,
+   "src": "img/de/sights-rothenburg-ob-der-tauber-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/saarbruecker-schloss.jpg": [
+  {
+   "h": 320,
+   "src": "img/de/sights-saarbruecker-schloss-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/saarschleife.jpg": [
+  {
+   "h": 321,
+   "src": "img/de/sights-saarschleife-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/saechsische-schweiz.jpg": [
+  {
+   "h": 320,
+   "src": "img/de/sights-saechsische-schweiz-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/schloss-cecilienhof.jpg": [
+  {
+   "h": 322,
+   "src": "img/de/sights-schloss-cecilienhof-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/schloss-neuschwanstein.jpg": [
+  {
+   "h": 314,
+   "src": "img/de/sights-schloss-neuschwanstein-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/schloss-nymphenburg.jpg": [
+  {
+   "h": 320,
+   "src": "img/de/sights-schloss-nymphenburg-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/schloss-sanssouci.jpg": [
+  {
+   "h": 320,
+   "src": "img/de/sights-schloss-sanssouci-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/schlossgarten-schwerin.jpg": [
+  {
+   "h": 722,
+   "src": "img/de/sights-schlossgarten-schwerin-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/schlossplatz-stuttgart.jpg": [
+  {
+   "h": 790,
+   "src": "img/de/sights-schlossplatz-stuttgart-480.webp",
+   "w": 480
+  },
+  {
+   "h": 1317,
+   "src": "img/de/sights-schlossplatz-stuttgart-800.webp",
+   "w": 800
+  }
+ ],
+ "images/sights/schnoorviertel.jpg": [
+  {
+   "h": 768,
+   "src": "img/de/sights-schnoorviertel-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/schokoladenmuseum.jpg": [
+  {
+   "h": 258,
+   "src": "img/de/sights-schokoladenmuseum-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/schwarzwald.jpg": [
+  {
+   "h": 320,
+   "src": "img/de/sights-schwarzwald-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/schweriner-dom.jpg": [
+  {
+   "h": 385,
+   "src": "img/de/sights-schweriner-dom-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/schweriner-schloss.jpg": [
+  {
+   "h": 320,
+   "src": "img/de/sights-schweriner-schloss-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/semperoper.jpg": [
+  {
+   "h": 204,
+   "src": "img/de/sights-semperoper-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/speicherstadt.jpg": [
+  {
+   "h": 300,
+   "src": "img/de/sights-speicherstadt-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/spreewald.jpg": [
+  {
+   "h": 270,
+   "src": "img/de/sights-spreewald-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/stralsund-und-wismar.jpg": [
+  {
+   "h": 599,
+   "src": "img/de/sights-stralsund-und-wismar-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/sylt.jpg": [
+  {
+   "h": 320,
+   "src": "img/de/sights-sylt-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/thomaskirche.jpg": [
+  {
+   "h": 640,
+   "src": "img/de/sights-thomaskirche-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/thueringer-wald.jpg": [
+  {
+   "h": 360,
+   "src": "img/de/sights-thueringer-wald-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/universum-bremen.jpg": [
+  {
+   "h": 320,
+   "src": "img/de/sights-universum-bremen-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/viktualienmarkt.jpg": [
+  {
+   "h": 320,
+   "src": "img/de/sights-viktualienmarkt-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/voelkerschlachtdenkmal.jpg": [
+  {
+   "h": 641,
+   "src": "img/de/sights-voelkerschlachtdenkmal-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/voelklinger-huette.jpg": [
+  {
+   "h": 240,
+   "src": "img/de/sights-voelklinger-huette-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/wartburg.jpg": [
+  {
+   "h": 713,
+   "src": "img/de/sights-wartburg-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/wattenmeer.jpg": [
+  {
+   "h": 208,
+   "src": "img/de/sights-wattenmeer-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/weimar.jpg": [
+  {
+   "h": 931,
+   "src": "img/de/sights-weimar-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/wilhelma.jpg": [
+  {
+   "h": 360,
+   "src": "img/de/sights-wilhelma-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/zeche-zollverein.jpg": [
+  {
+   "h": 320,
+   "src": "img/de/sights-zeche-zollverein-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/zitadelle-petersberg.jpg": [
+  {
+   "h": 360,
+   "src": "img/de/sights-zitadelle-petersberg-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/zoo-leipzig.jpg": [
+  {
+   "h": 360,
+   "src": "img/de/sights-zoo-leipzig-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/zugspitze.jpg": [
+  {
+   "h": 320,
+   "src": "img/de/sights-zugspitze-480.webp",
+   "w": 480
+  }
+ ],
+ "images/sights/zwinger.jpg": [
+  {
+   "h": 360,
+   "src": "img/de/sights-zwinger-480.webp",
+   "w": 480
+  }
+ ],
+ "images/streets/berlin.jpg": [
+  {
+   "h": 367,
+   "src": "img/de/streets-berlin-480.webp",
+   "w": 480
+  },
+  {
+   "h": 611,
+   "src": "img/de/streets-berlin-800.webp",
+   "w": 800
+  }
+ ],
+ "images/streets/bremen.jpg": [
+  {
+   "h": 360,
+   "src": "img/de/streets-bremen-480.webp",
+   "w": 480
+  },
+  {
+   "h": 600,
+   "src": "img/de/streets-bremen-800.webp",
+   "w": 800
+  }
+ ],
+ "images/streets/cologne.jpg": [
+  {
+   "h": 578,
+   "src": "img/de/streets-cologne-480.webp",
+   "w": 480
+  },
+  {
+   "h": 964,
+   "src": "img/de/streets-cologne-800.webp",
+   "w": 800
+  }
+ ],
+ "images/streets/dresden.jpg": [
+  {
+   "h": 480,
+   "src": "img/de/streets-dresden-480.webp",
+   "w": 480
+  },
+  {
+   "h": 800,
+   "src": "img/de/streets-dresden-800.webp",
+   "w": 800
+  }
+ ],
+ "images/streets/duesseldorf.jpg": [
+  {
+   "h": 320,
+   "src": "img/de/sights-rheinuferpromenade-480.webp",
+   "w": 480
+  },
+  {
+   "h": 533,
+   "src": "img/de/sights-rheinuferpromenade-800.webp",
+   "w": 800
+  }
+ ],
+ "images/streets/erfurt.jpg": [
+  {
+   "h": 318,
+   "src": "img/de/streets-erfurt-480.webp",
+   "w": 480
+  },
+  {
+   "h": 530,
+   "src": "img/de/streets-erfurt-800.webp",
+   "w": 800
+  }
+ ],
+ "images/streets/frankfurt.jpg": [
+  {
+   "h": 270,
+   "src": "img/de/streets-frankfurt-480.webp",
+   "w": 480
+  },
+  {
+   "h": 450,
+   "src": "img/de/streets-frankfurt-800.webp",
+   "w": 800
+  }
+ ],
+ "images/streets/hamburg.jpg": [
+  {
+   "h": 320,
+   "src": "img/de/streets-hamburg-480.webp",
+   "w": 480
+  },
+  {
+   "h": 533,
+   "src": "img/de/streets-hamburg-800.webp",
+   "w": 800
+  }
+ ],
+ "images/streets/hanover.jpg": [
+  {
+   "h": 297,
+   "src": "img/de/streets-hanover-480.webp",
+   "w": 480
+  },
+  {
+   "h": 495,
+   "src": "img/de/streets-hanover-800.webp",
+   "w": 800
+  }
+ ],
+ "images/streets/kiel.jpg": [
+  {
+   "h": 210,
+   "src": "img/de/streets-kiel-480.webp",
+   "w": 480
+  },
+  {
+   "h": 350,
+   "src": "img/de/streets-kiel-800.webp",
+   "w": 800
+  }
+ ],
+ "images/streets/leipzig.jpg": [
+  {
+   "h": 320,
+   "src": "img/de/sights-markt-and-altes-rathaus-480.webp",
+   "w": 480
+  },
+  {
+   "h": 533,
+   "src": "img/de/sights-markt-and-altes-rathaus-800.webp",
+   "w": 800
+  }
+ ],
+ "images/streets/magdeburg.jpg": [
+  {
+   "h": 320,
+   "src": "img/de/streets-magdeburg-480.webp",
+   "w": 480
+  },
+  {
+   "h": 533,
+   "src": "img/de/streets-magdeburg-800.webp",
+   "w": 800
+  }
+ ],
+ "images/streets/mainz.jpg": [
+  {
+   "h": 720,
+   "src": "img/de/streets-mainz-480.webp",
+   "w": 480
+  },
+  {
+   "h": 1200,
+   "src": "img/de/streets-mainz-800.webp",
+   "w": 800
+  }
+ ],
+ "images/streets/munich.jpg": [
+  {
+   "h": 360,
+   "src": "img/de/streets-munich-480.webp",
+   "w": 480
+  },
+  {
+   "h": 600,
+   "src": "img/de/streets-munich-800.webp",
+   "w": 800
+  }
+ ],
+ "images/streets/nuremberg.jpg": [
+  {
+   "h": 748,
+   "src": "img/de/streets-nuremberg-480.webp",
+   "w": 480
+  },
+  {
+   "h": 1247,
+   "src": "img/de/streets-nuremberg-800.webp",
+   "w": 800
+  }
+ ],
+ "images/streets/potsdam.jpg": [
+  {
+   "h": 233,
+   "src": "img/de/streets-potsdam-480.webp",
+   "w": 480
+  },
+  {
+   "h": 388,
+   "src": "img/de/streets-potsdam-800.webp",
+   "w": 800
+  }
+ ],
+ "images/streets/saarbruecken.jpg": [
+  {
+   "h": 320,
+   "src": "img/de/sights-ludwigskirche-saarbruecken-480.webp",
+   "w": 480
+  },
+  {
+   "h": 534,
+   "src": "img/de/sights-ludwigskirche-saarbruecken-800.webp",
+   "w": 800
+  }
+ ],
+ "images/streets/schwerin.jpg": [
+  {
+   "h": 360,
+   "src": "img/de/streets-schwerin-480.webp",
+   "w": 480
+  },
+  {
+   "h": 600,
+   "src": "img/de/streets-schwerin-800.webp",
+   "w": 800
+  }
+ ],
+ "images/streets/stuttgart.jpg": [
+  {
+   "h": 790,
+   "src": "img/de/sights-schlossplatz-stuttgart-480.webp",
+   "w": 480
+  },
+  {
+   "h": 1317,
+   "src": "img/de/sights-schlossplatz-stuttgart-800.webp",
+   "w": 800
+  }
+ ],
+ "next/photos/de/alt-saarbruecken.jpg": [
+  {
+   "h": 360,
+   "src": "img/de/new-alt-saarbruecken-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/de/altstadt-duesseldorf.jpg": [
+  {
+   "h": 300,
+   "src": "img/de/new-altstadt-duesseldorf-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/de/cologne-anno-ii.jpg": [
+  {
+   "h": 338,
+   "src": "img/de/new-cologne-anno-ii-240.webp",
+   "w": 240
+  }
+ ],
+ "next/photos/de/dresden-manfred-von-ardenne.jpg": [
+  {
+   "h": 351,
+   "src": "img/de/new-dresden-manfred-von-ardenne-240.webp",
+   "w": 240
+  }
+ ],
+ "next/photos/de/frauenkirche-de-by.jpg": [
+  {
+   "h": 299,
+   "src": "img/de/new-frauenkirche-de-by-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/de/hamburg-philipp-otto-runge.jpg": [
+  {
+   "h": 285,
+   "src": "img/de/new-hamburg-philipp-otto-runge-240.webp",
+   "w": 240
+  }
+ ],
+ "next/photos/de/hanover-kurt-schwitters.jpg": [
+  {
+   "h": 351,
+   "src": "img/de/new-hanover-kurt-schwitters-240.webp",
+   "w": 240
+  }
+ ],
+ "next/photos/de/kiel-herzog-friedrich-iii-gottorf.jpg": [
+  {
+   "h": 305,
+   "src": "img/de/new-kiel-herzog-friedrich-iii-gottorf-240.webp",
+   "w": 240
+  }
+ ],
+ "next/photos/de/main-tower-de-he.jpg": [
+  {
+   "h": 923,
+   "src": "img/de/new-main-tower-de-he-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/de/mainz-anna-seghers.jpg": [
+  {
+   "h": 294,
+   "src": "img/de/new-mainz-anna-seghers-240.webp",
+   "w": 240
+  }
+ ],
+ "next/photos/de/portrait-albrecht-duerer.jpg": [
+  {
+   "h": 338,
+   "src": "img/de/new-portrait-albrecht-duerer-240.webp",
+   "w": 240
+  }
+ ],
+ "next/photos/de/portrait-ansgar.jpg": [
+  {
+   "h": 569,
+   "src": "img/de/new-portrait-ansgar-240.webp",
+   "w": 240
+  }
+ ],
+ "next/photos/de/portrait-bonifatius.jpg": [
+  {
+   "h": 360,
+   "src": "img/de/new-portrait-bonifatius-240.webp",
+   "w": 240
+  }
+ ],
+ "next/photos/de/portrait-elisabeth-von-lothringen.jpg": [
+  {
+   "h": 264,
+   "src": "img/de/new-portrait-elisabeth-von-lothringen-240.webp",
+   "w": 240
+  }
+ ],
+ "next/photos/de/portrait-ernst-reuter.jpg": [
+  {
+   "h": 354,
+   "src": "img/de/new-portrait-ernst-reuter-240.webp",
+   "w": 240
+  }
+ ],
+ "next/photos/de/portrait-ferdinand-von-bayern-kurfuerst-erzbischof.jpg": [
+  {
+   "h": 433,
+   "src": "img/de/new-portrait-ferdinand-von-bayern-kurfuerst-erzbischof-240.webp",
+   "w": 240
+  }
+ ],
+ "next/photos/de/portrait-friedrich-i-wuerttemberg.jpg": [
+  {
+   "h": 285,
+   "src": "img/de/new-portrait-friedrich-i-wuerttemberg-240.webp",
+   "w": 240
+  }
+ ],
+ "next/photos/de/portrait-georg-kaiser.jpg": [
+  {
+   "h": 330,
+   "src": "img/de/new-portrait-georg-kaiser-240.webp",
+   "w": 240
+  }
+ ],
+ "next/photos/de/portrait-heino.jpg": [
+  {
+   "h": 361,
+   "src": "img/de/new-portrait-heino-240.webp",
+   "w": 240
+  }
+ ],
+ "next/photos/de/portrait-james-last.jpg": [
+  {
+   "h": 360,
+   "src": "img/de/new-portrait-james-last-240.webp",
+   "w": 240
+  }
+ ],
+ "next/photos/de/portrait-johannes-hoffmann.jpg": [
+  {
+   "h": 320,
+   "src": "img/de/new-portrait-johannes-hoffmann-240.webp",
+   "w": 240
+  }
+ ],
+ "next/photos/de/portrait-johannes-rau.jpg": [
+  {
+   "h": 382,
+   "src": "img/de/new-portrait-johannes-rau-240.webp",
+   "w": 240
+  }
+ ],
+ "next/photos/de/portrait-karl-iv-hrr.jpg": [
+  {
+   "h": 357,
+   "src": "img/de/new-portrait-karl-iv-hrr-240.webp",
+   "w": 240
+  }
+ ],
+ "next/photos/de/portrait-karl-valentin.jpg": [
+  {
+   "h": 368,
+   "src": "img/de/new-portrait-karl-valentin-240.webp",
+   "w": 240
+  }
+ ],
+ "next/photos/de/portrait-mariele-millowitsch.jpg": [
+  {
+   "h": 358,
+   "src": "img/de/new-portrait-mariele-millowitsch-240.webp",
+   "w": 240
+  }
+ ],
+ "next/photos/de/portrait-maximilian-i-bayern.jpg": [
+  {
+   "h": 337,
+   "src": "img/de/new-portrait-maximilian-i-bayern-240.webp",
+   "w": 240
+  }
+ ],
+ "next/photos/de/portrait-michael-mueller.jpg": [
+  {
+   "h": 320,
+   "src": "img/de/new-portrait-michael-mueller-240.webp",
+   "w": 240
+  }
+ ],
+ "next/photos/de/portrait-olaf-scholz.jpg": [
+  {
+   "h": 280,
+   "src": "img/de/new-portrait-olaf-scholz-240.webp",
+   "w": 240
+  }
+ ],
+ "next/photos/de/portrait-otto-der-reiche.jpg": [
+  {
+   "h": 360,
+   "src": "img/de/new-portrait-otto-der-reiche-240.webp",
+   "w": 240
+  }
+ ],
+ "next/photos/de/portrait-peter-cornelius.jpg": [
+  {
+   "h": 234,
+   "src": "img/de/new-portrait-peter-cornelius-240.webp",
+   "w": 240
+  }
+ ],
+ "next/photos/de/portrait-theodor-von-cramer-klett.jpg": [
+  {
+   "h": 273,
+   "src": "img/de/new-portrait-theodor-von-cramer-klett-240.webp",
+   "w": 240
+  }
+ ],
+ "next/photos/de/portrait-ulrich-von-wuerttemberg.jpg": [
+  {
+   "h": 317,
+   "src": "img/de/new-portrait-ulrich-von-wuerttemberg-240.webp",
+   "w": 240
+  }
+ ],
+ "next/photos/de/portrait-wilhelm-kaisen.jpg": [
+  {
+   "h": 281,
+   "src": "img/de/new-portrait-wilhelm-kaisen-240.webp",
+   "w": 240
+  }
+ ],
+ "next/photos/de/potsdam-friedrich-wilhelm-grosser-kurfuerst.jpg": [
+  {
+   "h": 315,
+   "src": "img/de/new-potsdam-friedrich-wilhelm-grosser-kurfuerst-240.webp",
+   "w": 240
+  }
+ ],
+ "next/photos/de/schwerin-friedrich-franz-ii.jpg": [
+  {
+   "h": 303,
+   "src": "img/de/new-schwerin-friedrich-franz-ii-240.webp",
+   "w": 240
+  }
+ ],
+ "next/photos/de/schwerin-niklot.jpg": [
+  {
+   "h": 333,
+   "src": "img/de/new-schwerin-niklot-240.webp",
+   "w": 240
+  }
+ ]
+}

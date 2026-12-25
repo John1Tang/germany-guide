@@ -1,0 +1,2150 @@
+{
+ "images/it/famous/alessandro-scarlatti.jpg": [
+  {
+   "h": 311,
+   "src": "img/it/famous-alessandro-scarlatti-240.webp",
+   "w": 240
+  }
+ ],
+ "images/it/famous/alessandro-volta.jpg": [
+  {
+   "h": 348,
+   "src": "img/it/famous-alessandro-volta-240.webp",
+   "w": 240
+  }
+ ],
+ "images/it/famous/amedeo-avogadro.jpg": [
+  {
+   "h": 290,
+   "src": "img/it/famous-amedeo-avogadro-240.webp",
+   "w": 240
+  }
+ ],
+ "images/it/famous/anselm-of-canterbury.jpg": [
+  {
+   "h": 327,
+   "src": "img/it/famous-anselm-of-canterbury-240.webp",
+   "w": 240
+  }
+ ],
+ "images/it/famous/antonio-vivaldi.jpg": [
+  {
+   "h": 300,
+   "src": "img/it/famous-antonio-vivaldi-240.webp",
+   "w": 240
+  }
+ ],
+ "images/it/famous/bettino-craxi.jpg": [
+  {
+   "h": 354,
+   "src": "img/it/famous-bettino-craxi-240.webp",
+   "w": 240
+  }
+ ],
+ "images/it/famous/camillo-benso-di-cavour.jpg": [
+  {
+   "h": 296,
+   "src": "img/it/famous-camillo-benso-di-cavour-240.webp",
+   "w": 240
+  }
+ ],
+ "images/it/famous/chiara-lubich.jpg": [
+  {
+   "h": 350,
+   "src": "img/it/famous-chiara-lubich-240.webp",
+   "w": 240
+  }
+ ],
+ "images/it/famous/christopher-columbus.jpg": [
+  {
+   "h": 289,
+   "src": "img/it/famous-christopher-columbus-240.webp",
+   "w": 240
+  }
+ ],
+ "images/it/famous/corrado-alvaro.jpg": [
+  {
+   "h": 267,
+   "src": "img/it/famous-corrado-alvaro-240.webp",
+   "w": 240
+  }
+ ],
+ "images/it/famous/dante-alighieri.jpg": [
+  {
+   "h": 330,
+   "src": "img/it/famous-dante-alighieri-240.webp",
+   "w": 240
+  }
+ ],
+ "images/it/famous/eleonora-d-arborea.jpg": [
+  {
+   "h": 336,
+   "src": "img/it/famous-eleonora-d-arborea-240.webp",
+   "w": 240
+  }
+ ],
+ "images/it/famous/eugenio-montale.jpg": [
+  {
+   "h": 318,
+   "src": "img/it/famous-eugenio-montale-240.webp",
+   "w": 240
+  }
+ ],
+ "images/it/famous/francesco-jovine.jpg": [
+  {
+   "h": 261,
+   "src": "img/it/famous-francesco-jovine-190.webp",
+   "w": 190
+  }
+ ],
+ "images/it/famous/francesco-mario-pagano.jpg": [
+  {
+   "h": 294,
+   "src": "img/it/famous-francesco-mario-pagano-240.webp",
+   "w": 240
+  }
+ ],
+ "images/it/famous/franco-corelli.jpg": [
+  {
+   "h": 335,
+   "src": "img/it/famous-franco-corelli-240.webp",
+   "w": 240
+  }
+ ],
+ "images/it/famous/galileo-galilei.jpg": [
+  {
+   "h": 295,
+   "src": "img/it/famous-galileo-galilei-240.webp",
+   "w": 240
+  }
+ ],
+ "images/it/famous/giambattista-vico.jpg": [
+  {
+   "h": 296,
+   "src": "img/it/famous-giambattista-vico-240.webp",
+   "w": 240
+  }
+ ],
+ "images/it/famous/giuseppe-garibaldi.jpg": [
+  {
+   "h": 294,
+   "src": "img/it/famous-giuseppe-garibaldi-240.webp",
+   "w": 240
+  }
+ ],
+ "images/it/famous/giuseppe-mazzini.jpg": [
+  {
+   "h": 349,
+   "src": "img/it/famous-giuseppe-mazzini-240.webp",
+   "w": 240
+  }
+ ],
+ "images/it/famous/giuseppe-verdi.jpg": [
+  {
+   "h": 297,
+   "src": "img/it/famous-giuseppe-verdi-240.webp",
+   "w": 240
+  }
+ ],
+ "images/it/famous/grazia-deledda.jpg": [
+  {
+   "h": 185,
+   "src": "img/it/famous-grazia-deledda-240.webp",
+   "w": 240
+  }
+ ],
+ "images/it/famous/guglielmo-marconi.jpg": [
+  {
+   "h": 300,
+   "src": "img/it/famous-guglielmo-marconi-240.webp",
+   "w": 240
+  }
+ ],
+ "images/it/famous/leonardo-da-vinci.jpg": [
+  {
+   "h": 345,
+   "src": "img/it/famous-leonardo-da-vinci-240.webp",
+   "w": 240
+  }
+ ],
+ "images/it/famous/lorenzo-de-medici.jpg": [
+  {
+   "h": 338,
+   "src": "img/it/famous-lorenzo-de-medici-240.webp",
+   "w": 240
+  }
+ ],
+ "images/it/famous/luigi-galvani.jpg": [
+  {
+   "h": 329,
+   "src": "img/it/famous-luigi-galvani-240.webp",
+   "w": 240
+  }
+ ],
+ "images/it/famous/marco-polo.jpg": [
+  {
+   "h": 301,
+   "src": "img/it/famous-marco-polo-240.webp",
+   "w": 240
+  }
+ ],
+ "images/it/famous/michelangelo.jpg": [
+  {
+   "h": 325,
+   "src": "img/it/famous-michelangelo-240.webp",
+   "w": 240
+  }
+ ],
+ "images/it/famous/mimmo-rotella.jpg": [
+  {
+   "h": 308,
+   "src": "img/it/famous-mimmo-rotella-240.webp",
+   "w": 240
+  }
+ ],
+ "images/it/famous/niccolo-paganini.jpg": [
+  {
+   "h": 320,
+   "src": "img/it/famous-niccolo-paganini-240.webp",
+   "w": 240
+  }
+ ],
+ "images/it/famous/pietro-perugino.jpg": [
+  {
+   "h": 317,
+   "src": "img/it/famous-pietro-perugino-240.webp",
+   "w": 240
+  }
+ ],
+ "images/it/famous/pope-innocent-v.jpg": [
+  {
+   "h": 272,
+   "src": "img/it/famous-pope-innocent-v-200.webp",
+   "w": 200
+  }
+ ],
+ "images/it/famous/renato-caccioppoli.jpg": [
+  {
+   "h": 252,
+   "src": "img/it/famous-renato-caccioppoli-240.webp",
+   "w": 240
+  }
+ ],
+ "images/it/famous/rocco-scotellaro.jpg": [
+  {
+   "h": 314,
+   "src": "img/it/famous-rocco-scotellaro-240.webp",
+   "w": 240
+  }
+ ],
+ "images/it/famous/sandro-botticelli.jpg": [
+  {
+   "h": 366,
+   "src": "img/it/famous-sandro-botticelli-240.webp",
+   "w": 240
+  }
+ ],
+ "images/it/famous/stanislao-cannizzaro.jpg": [
+  {
+   "h": 325,
+   "src": "img/it/famous-stanislao-cannizzaro-240.webp",
+   "w": 240
+  }
+ ],
+ "images/it/famous/titian.jpg": [
+  {
+   "h": 298,
+   "src": "img/it/famous-titian-240.webp",
+   "w": 240
+  }
+ ],
+ "images/it/famous/toto.jpg": [
+  {
+   "h": 300,
+   "src": "img/it/famous-toto-240.webp",
+   "w": 240
+  }
+ ],
+ "images/it/famous/umberto-eco.jpg": [
+  {
+   "h": 361,
+   "src": "img/it/famous-umberto-eco-240.webp",
+   "w": 240
+  }
+ ],
+ "images/it/famous/umberto-saba.jpg": [
+  {
+   "h": 256,
+   "src": "img/it/famous-umberto-saba-240.webp",
+   "w": 240
+  }
+ ],
+ "images/it/famous/vincenzo-cuoco.jpg": [
+  {
+   "h": 319,
+   "src": "img/it/famous-vincenzo-cuoco-237.webp",
+   "w": 237
+  }
+ ],
+ "images/it/famous/vito-volterra.jpg": [
+  {
+   "h": 306,
+   "src": "img/it/famous-vito-volterra-240.webp",
+   "w": 240
+  }
+ ],
+ "images/it/food/arancini.jpg": [
+  {
+   "h": 360,
+   "src": "img/it/food-arancini-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/arrosticini-laquila.jpg": [
+  {
+   "h": 360,
+   "src": "img/it/food-arrosticini-laquila-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/arrosticini.jpg": [
+  {
+   "h": 641,
+   "src": "img/it/food-arrosticini-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/baci-perugina-perugia.jpg": [
+  {
+   "h": 360,
+   "src": "img/it/food-baci-perugina-perugia-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/bagna-cauda-torino.jpg": [
+  {
+   "h": 360,
+   "src": "img/it/food-bagna-cauda-torino-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/bagna-cauda.jpg": [
+  {
+   "h": 723,
+   "src": "img/it/food-bagna-cauda-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/burrata-bari.jpg": [
+  {
+   "h": 640,
+   "src": "img/it/food-burrata-bari-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/burrata.jpg": [
+  {
+   "h": 360,
+   "src": "img/it/food-burrata-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/cacio-e-pepe.jpg": [
+  {
+   "h": 270,
+   "src": "img/it/food-cacio-e-pepe-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/canederli-dumplings-trento.jpg": [
+  {
+   "h": 360,
+   "src": "img/it/food-canederli-dumplings-trento-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/canederli-dumplings.jpg": [
+  {
+   "h": 360,
+   "src": "img/it/food-canederli-dumplings-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/cannoli-palermo.jpg": [
+  {
+   "h": 384,
+   "src": "img/it/food-cannoli-palermo-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/cannoli.jpg": [
+  {
+   "h": 360,
+   "src": "img/it/food-cannoli-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/cantucci-firenze.jpg": [
+  {
+   "h": 312,
+   "src": "img/it/food-cantucci-firenze-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/cantucci.jpg": [
+  {
+   "h": 195,
+   "src": "img/it/food-cantucci-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/carbonara.jpg": [
+  {
+   "h": 320,
+   "src": "img/it/food-carbonara-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/cavatelli-campobasso.jpg": [
+  {
+   "h": 535,
+   "src": "img/it/food-cavatelli-campobasso-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/cavatelli.jpg": [
+  {
+   "h": 318,
+   "src": "img/it/food-cavatelli-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/cicchetti-venezia.jpg": [
+  {
+   "h": 360,
+   "src": "img/it/food-cicchetti-venezia-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/cicchetti.jpg": [
+  {
+   "h": 360,
+   "src": "img/it/food-cicchetti-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/cruschi-peppers-potenza.jpg": [
+  {
+   "h": 600,
+   "src": "img/it/food-cruschi-peppers-potenza-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/cruschi-peppers.jpg": [
+  {
+   "h": 372,
+   "src": "img/it/food-cruschi-peppers-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/cuttlefish-ink-risotto.jpg": [
+  {
+   "h": 338,
+   "src": "img/it/food-cuttlefish-ink-risotto-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/farinata.jpg": [
+  {
+   "h": 320,
+   "src": "img/it/food-farinata-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/fileja-pasta-catanzaro.jpg": [
+  {
+   "h": 320,
+   "src": "img/it/food-fileja-pasta-catanzaro-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/fileja-pasta.jpg": [
+  {
+   "h": 360,
+   "src": "img/it/food-fileja-pasta-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/fish-stew-ancona.jpg": [
+  {
+   "h": 361,
+   "src": "img/it/food-fish-stew-ancona-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/florentine-steak.jpg": [
+  {
+   "h": 360,
+   "src": "img/it/food-florentine-steak-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/fondue-aosta.jpg": [
+  {
+   "h": 480,
+   "src": "img/it/food-fondue-aosta-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/fondue.jpg": [
+  {
+   "h": 335,
+   "src": "img/it/food-fondue-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/fontina-cheese-aosta.jpg": [
+  {
+   "h": 270,
+   "src": "img/it/food-fontina-cheese-aosta-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/fontina-cheese.jpg": [
+  {
+   "h": 362,
+   "src": "img/it/food-fontina-cheese-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/genoese-pesto.jpg": [
+  {
+   "h": 378,
+   "src": "img/it/food-genoese-pesto-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/gianduiotto.jpg": [
+  {
+   "h": 258,
+   "src": "img/it/food-gianduiotto-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/gubana-trieste.jpg": [
+  {
+   "h": 360,
+   "src": "img/it/food-gubana-trieste-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/gubana.jpg": [
+  {
+   "h": 360,
+   "src": "img/it/food-gubana-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/guitar-spaghetti-laquila.jpg": [
+  {
+   "h": 363,
+   "src": "img/it/food-guitar-spaghetti-laquila-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/guitar-spaghetti.jpg": [
+  {
+   "h": 320,
+   "src": "img/it/food-guitar-spaghetti-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/jota-stew-trieste.jpg": [
+  {
+   "h": 360,
+   "src": "img/it/food-jota-stew-trieste-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/jota-stew.jpg": [
+  {
+   "h": 360,
+   "src": "img/it/food-jota-stew-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/lucanica-sausage-potenza.jpg": [
+  {
+   "h": 340,
+   "src": "img/it/food-lucanica-sausage-potenza-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/lucanica-sausage.jpg": [
+  {
+   "h": 253,
+   "src": "img/it/food-lucanica-sausage-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/milanese-cutlet-milano.jpg": [
+  {
+   "h": 360,
+   "src": "img/it/food-milanese-cutlet-milano-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/milanese-cutlet.jpg": [
+  {
+   "h": 350,
+   "src": "img/it/food-milanese-cutlet-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/nduja-catanzaro.jpg": [
+  {
+   "h": 320,
+   "src": "img/it/food-nduja-catanzaro-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/nduja.jpg": [
+  {
+   "h": 326,
+   "src": "img/it/food-nduja-333.webp",
+   "w": 333
+  }
+ ],
+ "images/it/food/neapolitan-pizza.jpg": [
+  {
+   "h": 360,
+   "src": "img/it/food-neapolitan-pizza-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/orecchiette-bari.jpg": [
+  {
+   "h": 359,
+   "src": "img/it/food-orecchiette-bari-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/orecchiette.jpg": [
+  {
+   "h": 360,
+   "src": "img/it/food-orecchiette-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/pane-carasau-cagliari.jpg": [
+  {
+   "h": 240,
+   "src": "img/it/food-pane-carasau-cagliari-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/pane-carasau.jpg": [
+  {
+   "h": 639,
+   "src": "img/it/food-pane-carasau-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/panettone.jpg": [
+  {
+   "h": 320,
+   "src": "img/it/food-panettone-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/panzerotti-bari.jpg": [
+  {
+   "h": 360,
+   "src": "img/it/food-panzerotti-bari-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/panzerotti.jpg": [
+  {
+   "h": 360,
+   "src": "img/it/food-panzerotti-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/parmesan-bologna.jpg": [
+  {
+   "h": 360,
+   "src": "img/it/food-parmesan-bologna-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/parmesan.jpg": [
+  {
+   "h": 720,
+   "src": "img/it/food-parmesan-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/pasta-alla-norma.jpg": [
+  {
+   "h": 345,
+   "src": "img/it/food-pasta-alla-norma-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/pasta-with-cruschi-potenza.jpg": [
+  {
+   "h": 320,
+   "src": "img/it/food-pasta-with-cruschi-potenza-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/pasta-with-cruschi.jpg": [
+  {
+   "h": 380,
+   "src": "img/it/food-pasta-with-cruschi-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/polenta-concia.jpg": [
+  {
+   "h": 347,
+   "src": "img/it/food-polenta-concia-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/ribollita.jpg": [
+  {
+   "h": 360,
+   "src": "img/it/food-ribollita-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/san-daniele-ham-trieste.jpg": [
+  {
+   "h": 360,
+   "src": "img/it/food-san-daniele-ham-trieste-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/san-daniele-ham.jpg": [
+  {
+   "h": 387,
+   "src": "img/it/food-san-daniele-ham-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/scamorza-campobasso.jpg": [
+  {
+   "h": 361,
+   "src": "img/it/food-scamorza-campobasso-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/scamorza.jpg": [
+  {
+   "h": 353,
+   "src": "img/it/food-scamorza-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/seadas-cagliari.jpg": [
+  {
+   "h": 476,
+   "src": "img/it/food-seadas-cagliari-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/seadas.jpg": [
+  {
+   "h": 339,
+   "src": "img/it/food-seadas-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/sfogliatella-napoli.jpg": [
+  {
+   "h": 360,
+   "src": "img/it/food-sfogliatella-napoli-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/sfogliatella.jpg": [
+  {
+   "h": 319,
+   "src": "img/it/food-sfogliatella-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/spaghetti-with-clams.jpg": [
+  {
+   "h": 320,
+   "src": "img/it/food-spaghetti-with-clams-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/strangozzi-perugia.jpg": [
+  {
+   "h": 360,
+   "src": "img/it/food-strangozzi-perugia-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/strudel-trento.jpg": [
+  {
+   "h": 281,
+   "src": "img/it/food-strudel-trento-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/sulmona-sugared-almonds-laquila.jpg": [
+  {
+   "h": 360,
+   "src": "img/it/food-sulmona-sugared-almonds-laquila-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/sulmona-sugared-almonds.jpg": [
+  {
+   "h": 300,
+   "src": "img/it/food-sulmona-sugared-almonds-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/suppli-roma.jpg": [
+  {
+   "h": 320,
+   "src": "img/it/food-suppli-roma-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/suppli.jpg": [
+  {
+   "h": 360,
+   "src": "img/it/food-suppli-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/tagliatelle-with-ragu-bologna.jpg": [
+  {
+   "h": 360,
+   "src": "img/it/food-tagliatelle-with-ragu-bologna-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/tagliatelle-with-ragu.jpg": [
+  {
+   "h": 360,
+   "src": "img/it/food-tagliatelle-with-ragu-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/tajarin-pasta-torino.jpg": [
+  {
+   "h": 206,
+   "src": "img/it/food-tajarin-pasta-torino-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/tajarin-pasta.jpg": [
+  {
+   "h": 320,
+   "src": "img/it/food-tajarin-pasta-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/tiramisu.jpg": [
+  {
+   "h": 311,
+   "src": "img/it/food-tiramisu-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/torta-al-testo-perugia.jpg": [
+  {
+   "h": 270,
+   "src": "img/it/food-torta-al-testo-perugia-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/torta-al-testo.jpg": [
+  {
+   "h": 360,
+   "src": "img/it/food-torta-al-testo-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/tortellini.jpg": [
+  {
+   "h": 320,
+   "src": "img/it/food-tortellini-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/vincisgrassi-ancona.jpg": [
+  {
+   "h": 640,
+   "src": "img/it/food-vincisgrassi-ancona-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/food/vincisgrassi.jpg": [
+  {
+   "h": 320,
+   "src": "img/it/food-vincisgrassi-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/sights/amalfi-coast-napoli.jpg": [
+  {
+   "h": 360,
+   "src": "img/it/sights-amalfi-coast-napoli-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/sights/amalfi-coast.jpg": [
+  {
+   "h": 319,
+   "src": "img/it/sights-amalfi-coast-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/sights/aquarium-of-genoa.jpg": [
+  {
+   "h": 354,
+   "src": "img/it/sights-aquarium-of-genoa-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/sights/assisi.jpg": [
+  {
+   "h": 720,
+   "src": "img/it/sights-assisi-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/sights/basilica-of-collemaggio-laquila.jpg": [
+  {
+   "h": 640,
+   "src": "img/it/sights-basilica-of-collemaggio-laquila-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/sights/basilica-of-collemaggio.jpg": [
+  {
+   "h": 320,
+   "src": "img/it/sights-basilica-of-collemaggio-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/sights/buonconsiglio-castle-trento.jpg": [
+  {
+   "h": 360,
+   "src": "img/it/sights-buonconsiglio-castle-trento-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/sights/buonconsiglio-castle.jpg": [
+  {
+   "h": 323,
+   "src": "img/it/sights-buonconsiglio-castle-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/sights/castel-dell-ovo-napoli.jpg": [
+  {
+   "h": 273,
+   "src": "img/it/sights-castel-dell-ovo-napoli-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/sights/castel-dell-ovo.jpg": [
+  {
+   "h": 299,
+   "src": "img/it/sights-castel-dell-ovo-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/sights/cinque-terre-genova.jpg": [
+  {
+   "h": 320,
+   "src": "img/it/sights-cinque-terre-genova-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/sights/cinque-terre.jpg": [
+  {
+   "h": 270,
+   "src": "img/it/sights-cinque-terre-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/sights/colosseum.jpg": [
+  {
+   "h": 302,
+   "src": "img/it/sights-colosseum-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/sights/doge-s-palace-venezia.jpg": [
+  {
+   "h": 529,
+   "src": "img/it/sights-doge-s-palace-venezia-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/sights/doge-s-palace.jpg": [
+  {
+   "h": 294,
+   "src": "img/it/sights-doge-s-palace-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/sights/dolomites-trento.jpg": [
+  {
+   "h": 320,
+   "src": "img/it/sights-dolomites-trento-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/sights/fenis-castle-aosta.jpg": [
+  {
+   "h": 300,
+   "src": "img/it/sights-fenis-castle-aosta-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/sights/fenis-castle.jpg": [
+  {
+   "h": 320,
+   "src": "img/it/sights-fenis-castle-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/sights/florence-cathedral.jpg": [
+  {
+   "h": 424,
+   "src": "img/it/sights-florence-cathedral-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/sights/fontana-luminosa.jpg": [
+  {
+   "h": 589,
+   "src": "img/it/sights-fontana-luminosa-330.webp",
+   "w": 330
+  }
+ ],
+ "images/it/sights/fontana-maggiore-perugia.jpg": [
+  {
+   "h": 360,
+   "src": "img/it/sights-fontana-maggiore-perugia-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/sights/fontana-maggiore.jpg": [
+  {
+   "h": 578,
+   "src": "img/it/sights-fontana-maggiore-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/sights/galleria-vittorio-emanuele-ii-milano.jpg": [
+  {
+   "h": 360,
+   "src": "img/it/sights-galleria-vittorio-emanuele-ii-milano-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/sights/galleria-vittorio-emanuele-ii.jpg": [
+  {
+   "h": 736,
+   "src": "img/it/sights-galleria-vittorio-emanuele-ii-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/sights/gran-sasso.jpg": [
+  {
+   "h": 319,
+   "src": "img/it/sights-gran-sasso-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/sights/historic-centre-of-urbino.jpg": [
+  {
+   "h": 334,
+   "src": "img/it/sights-historic-centre-of-urbino-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/sights/langhe.jpg": [
+  {
+   "h": 382,
+   "src": "img/it/sights-langhe-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/sights/melfi-castle-potenza.jpg": [
+  {
+   "h": 639,
+   "src": "img/it/sights-melfi-castle-potenza-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/sights/melfi-castle.jpg": [
+  {
+   "h": 304,
+   "src": "img/it/sights-melfi-castle-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/sights/milan-cathedral.jpg": [
+  {
+   "h": 594,
+   "src": "img/it/sights-milan-cathedral-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/sights/miramare-castle-trieste.jpg": [
+  {
+   "h": 223,
+   "src": "img/it/sights-miramare-castle-trieste-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/sights/miramare-castle.jpg": [
+  {
+   "h": 406,
+   "src": "img/it/sights-miramare-castle-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/sights/mole-antonelliana.jpg": [
+  {
+   "h": 468,
+   "src": "img/it/sights-mole-antonelliana-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/sights/monforte-castle.jpg": [
+  {
+   "h": 360,
+   "src": "img/it/sights-monforte-castle-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/sights/mont-blanc.jpg": [
+  {
+   "h": 319,
+   "src": "img/it/sights-mont-blanc-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/sights/old-town-of-campobasso-campobasso.jpg": [
+  {
+   "h": 320,
+   "src": "img/it/sights-old-town-of-campobasso-campobasso-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/sights/old-town-of-campobasso.jpg": [
+  {
+   "h": 287,
+   "src": "img/it/sights-old-town-of-campobasso-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/sights/palatine-chapel-palermo.jpg": [
+  {
+   "h": 320,
+   "src": "img/it/sights-palatine-chapel-palermo-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/sights/palermo-cathedral-palermo.jpg": [
+  {
+   "h": 722,
+   "src": "img/it/sights-palermo-cathedral-palermo-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/sights/palermo-cathedral.jpg": [
+  {
+   "h": 320,
+   "src": "img/it/sights-palermo-cathedral-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/sights/pantheon.jpg": [
+  {
+   "h": 411,
+   "src": "img/it/sights-pantheon-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/sights/passetto.jpg": [
+  {
+   "h": 694,
+   "src": "img/it/sights-passetto-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/sights/piazza-della-signoria.jpg": [
+  {
+   "h": 306,
+   "src": "img/it/sights-piazza-della-signoria-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/sights/piazza-maggiore-bologna.jpg": [
+  {
+   "h": 175,
+   "src": "img/it/sights-piazza-maggiore-bologna-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/sights/piazza-maggiore.jpg": [
+  {
+   "h": 262,
+   "src": "img/it/sights-piazza-maggiore-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/sights/piazza-unita-d-italia-trieste.jpg": [
+  {
+   "h": 124,
+   "src": "img/it/sights-piazza-unita-d-italia-trieste-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/sights/piazza-unita-d-italia.jpg": [
+  {
+   "h": 294,
+   "src": "img/it/sights-piazza-unita-d-italia-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/sights/poetto-beach.jpg": [
+  {
+   "h": 360,
+   "src": "img/it/sights-poetto-beach-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/sights/pompeii.jpg": [
+  {
+   "h": 320,
+   "src": "img/it/sights-pompeii-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/sights/ponte-vecchio.jpg": [
+  {
+   "h": 318,
+   "src": "img/it/sights-ponte-vecchio-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/sights/potenza-cathedral.jpg": [
+  {
+   "h": 303,
+   "src": "img/it/sights-potenza-cathedral-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/sights/ravenna-mosaics-bologna.jpg": [
+  {
+   "h": 475,
+   "src": "img/it/sights-ravenna-mosaics-bologna-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/sights/ravenna-mosaics.jpg": [
+  {
+   "h": 360,
+   "src": "img/it/sights-ravenna-mosaics-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/sights/riace-bronzes-catanzaro.jpg": [
+  {
+   "h": 711,
+   "src": "img/it/sights-riace-bronzes-catanzaro-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/sights/riace-bronzes.jpg": [
+  {
+   "h": 679,
+   "src": "img/it/sights-riace-bronzes-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/sights/rialto-bridge-venezia.jpg": [
+  {
+   "h": 214,
+   "src": "img/it/sights-rialto-bridge-venezia-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/sights/rialto-bridge.jpg": [
+  {
+   "h": 319,
+   "src": "img/it/sights-rialto-bridge-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/sights/risiera-di-san-sabba-trieste.jpg": [
+  {
+   "h": 360,
+   "src": "img/it/sights-risiera-di-san-sabba-trieste-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/sights/risiera-di-san-sabba.jpg": [
+  {
+   "h": 360,
+   "src": "img/it/sights-risiera-di-san-sabba-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/sights/rocca-paolina-perugia.jpg": [
+  {
+   "h": 640,
+   "src": "img/it/sights-rocca-paolina-perugia-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/sights/rocca-paolina.jpg": [
+  {
+   "h": 360,
+   "src": "img/it/sights-rocca-paolina-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/sights/roman-forum.jpg": [
+  {
+   "h": 336,
+   "src": "img/it/sights-roman-forum-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/sights/roman-theatre-of-aosta.jpg": [
+  {
+   "h": 348,
+   "src": "img/it/sights-roman-theatre-of-aosta-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/sights/santa-maria-delle-grazie-milano.jpg": [
+  {
+   "h": 259,
+   "src": "img/it/sights-santa-maria-delle-grazie-milano-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/sights/sassi-of-matera-potenza.jpg": [
+  {
+   "h": 234,
+   "src": "img/it/sights-sassi-of-matera-potenza-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/sights/sassi-of-matera.jpg": [
+  {
+   "h": 276,
+   "src": "img/it/sights-sassi-of-matera-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/sights/st-mark-s-square.jpg": [
+  {
+   "h": 236,
+   "src": "img/it/sights-st-mark-s-square-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/sights/su-nuraxi-cagliari.jpg": [
+  {
+   "h": 300,
+   "src": "img/it/sights-su-nuraxi-cagliari-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/sights/su-nuraxi.jpg": [
+  {
+   "h": 320,
+   "src": "img/it/sights-su-nuraxi-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/sights/trevi-fountain.jpg": [
+  {
+   "h": 291,
+   "src": "img/it/sights-trevi-fountain-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/sights/tropea-catanzaro.jpg": [
+  {
+   "h": 320,
+   "src": "img/it/sights-tropea-catanzaro-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/sights/tropea.jpg": [
+  {
+   "h": 320,
+   "src": "img/it/sights-tropea-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/sights/trulli-of-alberobello.jpg": [
+  {
+   "h": 320,
+   "src": "img/it/sights-trulli-of-alberobello-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/sights/valley-of-the-temples.jpg": [
+  {
+   "h": 360,
+   "src": "img/it/sights-valley-of-the-temples-480.webp",
+   "w": 480
+  }
+ ],
+ "images/it/streets/aosta.jpg": [
+  {
+   "h": 329,
+   "src": "img/it/streets-aosta-480.webp",
+   "w": 480
+  },
+  {
+   "h": 548,
+   "src": "img/it/streets-aosta-800.webp",
+   "w": 800
+  }
+ ],
+ "images/it/streets/bari.jpg": [
+  {
+   "h": 298,
+   "src": "img/it/streets-bari-480.webp",
+   "w": 480
+  },
+  {
+   "h": 498,
+   "src": "img/it/streets-bari-800.webp",
+   "w": 800
+  }
+ ],
+ "images/it/streets/bologna.jpg": [
+  {
+   "h": 320,
+   "src": "img/it/streets-bologna-480.webp",
+   "w": 480
+  },
+  {
+   "h": 533,
+   "src": "img/it/streets-bologna-800.webp",
+   "w": 800
+  }
+ ],
+ "images/it/streets/cagliari.jpg": [
+  {
+   "h": 288,
+   "src": "img/it/streets-cagliari-480.webp",
+   "w": 480
+  },
+  {
+   "h": 481,
+   "src": "img/it/streets-cagliari-800.webp",
+   "w": 800
+  }
+ ],
+ "images/it/streets/campobasso.jpg": [
+  {
+   "h": 360,
+   "src": "img/it/streets-campobasso-480.webp",
+   "w": 480
+  },
+  {
+   "h": 450,
+   "src": "img/it/streets-campobasso-600.webp",
+   "w": 600
+  }
+ ],
+ "images/it/streets/catanzaro.jpg": [
+  {
+   "h": 360,
+   "src": "img/it/streets-catanzaro-480.webp",
+   "w": 480
+  },
+  {
+   "h": 600,
+   "src": "img/it/streets-catanzaro-800.webp",
+   "w": 800
+  }
+ ],
+ "images/it/streets/firenze.jpg": [
+  {
+   "h": 320,
+   "src": "img/it/streets-firenze-480.webp",
+   "w": 480
+  },
+  {
+   "h": 532,
+   "src": "img/it/streets-firenze-800.webp",
+   "w": 800
+  }
+ ],
+ "images/it/streets/genova.jpg": [
+  {
+   "h": 429,
+   "src": "img/it/streets-genova-480.webp",
+   "w": 480
+  },
+  {
+   "h": 716,
+   "src": "img/it/streets-genova-800.webp",
+   "w": 800
+  }
+ ],
+ "images/it/streets/laquila.jpg": [
+  {
+   "h": 640,
+   "src": "img/it/streets-laquila-480.webp",
+   "w": 480
+  },
+  {
+   "h": 1066,
+   "src": "img/it/streets-laquila-800.webp",
+   "w": 800
+  }
+ ],
+ "images/it/streets/milano.jpg": [
+  {
+   "h": 530,
+   "src": "img/it/streets-milano-480.webp",
+   "w": 480
+  },
+  {
+   "h": 883,
+   "src": "img/it/streets-milano-800.webp",
+   "w": 800
+  }
+ ],
+ "images/it/streets/napoli.jpg": [
+  {
+   "h": 714,
+   "src": "img/it/streets-napoli-480.webp",
+   "w": 480
+  },
+  {
+   "h": 1191,
+   "src": "img/it/streets-napoli-800.webp",
+   "w": 800
+  }
+ ],
+ "images/it/streets/palermo.jpg": [
+  {
+   "h": 659,
+   "src": "img/it/streets-palermo-480.webp",
+   "w": 480
+  },
+  {
+   "h": 1098,
+   "src": "img/it/streets-palermo-800.webp",
+   "w": 800
+  }
+ ],
+ "images/it/streets/perugia.jpg": [
+  {
+   "h": 289,
+   "src": "img/it/streets-perugia-448.webp",
+   "w": 448
+  }
+ ],
+ "images/it/streets/roma.jpg": [
+  {
+   "h": 360,
+   "src": "img/it/streets-roma-480.webp",
+   "w": 480
+  },
+  {
+   "h": 600,
+   "src": "img/it/streets-roma-800.webp",
+   "w": 800
+  }
+ ],
+ "images/it/streets/torino.jpg": [
+  {
+   "h": 315,
+   "src": "img/it/streets-torino-480.webp",
+   "w": 480
+  },
+  {
+   "h": 524,
+   "src": "img/it/streets-torino-800.webp",
+   "w": 800
+  }
+ ],
+ "images/it/streets/trento.jpg": [
+  {
+   "h": 467,
+   "src": "img/it/streets-trento-480.webp",
+   "w": 480
+  },
+  {
+   "h": 779,
+   "src": "img/it/streets-trento-800.webp",
+   "w": 800
+  }
+ ],
+ "images/it/streets/trieste.jpg": [
+  {
+   "h": 320,
+   "src": "img/it/streets-trieste-480.webp",
+   "w": 480
+  },
+  {
+   "h": 532,
+   "src": "img/it/streets-trieste-800.webp",
+   "w": 800
+  }
+ ],
+ "images/it/streets/venezia.jpg": [
+  {
+   "h": 308,
+   "src": "img/it/streets-venezia-480.webp",
+   "w": 480
+  },
+  {
+   "h": 514,
+   "src": "img/it/streets-venezia-800.webp",
+   "w": 800
+  }
+ ],
+ "next/photos/it/alcide-de-gasperi.jpg": [
+  {
+   "h": 309,
+   "src": "img/it/new-alcide-de-gasperi-240.webp",
+   "w": 240
+  }
+ ],
+ "next/photos/it/aldo-moro.jpg": [
+  {
+   "h": 341,
+   "src": "img/it/new-aldo-moro-240.webp",
+   "w": 240
+  }
+ ],
+ "next/photos/it/ancona-cathedral.jpg": [
+  {
+   "h": 360,
+   "src": "img/it/new-ancona-cathedral-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/it/ancona-culture.jpg": [
+  {
+   "h": 600,
+   "src": "img/it/new-ancona-culture-800.webp",
+   "w": 800
+  }
+ ],
+ "next/photos/it/ancona-education.jpg": [
+  {
+   "h": 600,
+   "src": "img/it/new-ancona-education-800.webp",
+   "w": 800
+  }
+ ],
+ "next/photos/it/aosta-culture.jpg": [
+  {
+   "h": 600,
+   "src": "img/it/new-aosta-culture-800.webp",
+   "w": 800
+  }
+ ],
+ "next/photos/it/aosta-education.jpg": [
+  {
+   "h": 600,
+   "src": "img/it/new-aosta-education-800.webp",
+   "w": 800
+  }
+ ],
+ "next/photos/it/aosta-politics.jpg": [
+  {
+   "h": 600,
+   "src": "img/it/new-aosta-politics-800.webp",
+   "w": 800
+  }
+ ],
+ "next/photos/it/bari-culture.jpg": [
+  {
+   "h": 533,
+   "src": "img/it/new-bari-culture-800.webp",
+   "w": 800
+  }
+ ],
+ "next/photos/it/bari-education.jpg": [
+  {
+   "h": 600,
+   "src": "img/it/new-bari-education-800.webp",
+   "w": 800
+  }
+ ],
+ "next/photos/it/basilika-san-nicola-it-75.jpg": [
+  {
+   "h": 407,
+   "src": "img/it/new-basilika-san-nicola-it-75-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/it/bologna-culture.jpg": [
+  {
+   "h": 616,
+   "src": "img/it/new-bologna-culture-800.webp",
+   "w": 800
+  }
+ ],
+ "next/photos/it/bologna-politics.jpg": [
+  {
+   "h": 600,
+   "src": "img/it/new-bologna-politics-800.webp",
+   "w": 800
+  }
+ ],
+ "next/photos/it/brodetto.jpg": [
+  {
+   "h": 385,
+   "src": "img/it/new-brodetto-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/it/cagliari-education.jpg": [
+  {
+   "h": 600,
+   "src": "img/it/new-cagliari-education-800.webp",
+   "w": 800
+  }
+ ],
+ "next/photos/it/cagliari-politics.jpg": [
+  {
+   "h": 533,
+   "src": "img/it/new-cagliari-politics-800.webp",
+   "w": 800
+  }
+ ],
+ "next/photos/it/castello-bastions.jpg": [
+  {
+   "h": 319,
+   "src": "img/it/new-castello-bastions-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/it/castello-svevo.jpg": [
+  {
+   "h": 320,
+   "src": "img/it/new-castello-svevo-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/it/cathedral-square.jpg": [
+  {
+   "h": 188,
+   "src": "img/it/new-cathedral-square-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/it/claudio-magris.jpg": [
+  {
+   "h": 323,
+   "src": "img/it/new-claudio-magris-240.webp",
+   "w": 240
+  }
+ ],
+ "next/photos/it/dolomites.jpg": [
+  {
+   "h": 320,
+   "src": "img/it/new-dolomites-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/it/farinata-genova.jpg": [
+  {
+   "h": 320,
+   "src": "img/it/new-farinata-genova-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/it/firenze-culture.jpg": [
+  {
+   "h": 533,
+   "src": "img/it/new-firenze-culture-800.webp",
+   "w": 800
+  }
+ ],
+ "next/photos/it/firenze-education.jpg": [
+  {
+   "h": 600,
+   "src": "img/it/new-firenze-education-800.webp",
+   "w": 800
+  }
+ ],
+ "next/photos/it/firenze-politics.jpg": [
+  {
+   "h": 862,
+   "src": "img/it/new-firenze-politics-800.webp",
+   "w": 800
+  }
+ ],
+ "next/photos/it/focaccia.jpg": [
+  {
+   "h": 318,
+   "src": "img/it/new-focaccia-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/it/gae-aulenti.jpg": [
+  {
+   "h": 240,
+   "src": "img/it/new-gae-aulenti-240.webp",
+   "w": 240
+  }
+ ],
+ "next/photos/it/genova-culture.jpg": [
+  {
+   "h": 533,
+   "src": "img/it/new-genova-culture-800.webp",
+   "w": 800
+  }
+ ],
+ "next/photos/it/genova-education.jpg": [
+  {
+   "h": 1067,
+   "src": "img/it/new-genova-education-800.webp",
+   "w": 800
+  }
+ ],
+ "next/photos/it/genova-politics.jpg": [
+  {
+   "h": 600,
+   "src": "img/it/new-genova-politics-800.webp",
+   "w": 800
+  }
+ ],
+ "next/photos/it/italo-svevo.jpg": [
+  {
+   "h": 311,
+   "src": "img/it/new-italo-svevo-240.webp",
+   "w": 240
+  }
+ ],
+ "next/photos/it/karl-heinrich-ulrichs.jpg": [
+  {
+   "h": 293,
+   "src": "img/it/new-karl-heinrich-ulrichs-240.webp",
+   "w": 240
+  }
+ ],
+ "next/photos/it/langhe-torino.jpg": [
+  {
+   "h": 320,
+   "src": "img/it/new-langhe-torino-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/it/laquila-culture.jpg": [
+  {
+   "h": 600,
+   "src": "img/it/new-laquila-culture-800.webp",
+   "w": 800
+  }
+ ],
+ "next/photos/it/laquila-politics.jpg": [
+  {
+   "h": 581,
+   "src": "img/it/new-laquila-politics-800.webp",
+   "w": 800
+  }
+ ],
+ "next/photos/it/milano-culture.jpg": [
+  {
+   "h": 416,
+   "src": "img/it/new-milano-culture-800.webp",
+   "w": 800
+  }
+ ],
+ "next/photos/it/milano-education.jpg": [
+  {
+   "h": 637,
+   "src": "img/it/new-milano-education-800.webp",
+   "w": 800
+  }
+ ],
+ "next/photos/it/milano-politics.jpg": [
+  {
+   "h": 533,
+   "src": "img/it/new-milano-politics-800.webp",
+   "w": 800
+  }
+ ],
+ "next/photos/it/napoli-culture.jpg": [
+  {
+   "h": 512,
+   "src": "img/it/new-napoli-culture-800.webp",
+   "w": 800
+  }
+ ],
+ "next/photos/it/napoli-education.jpg": [
+  {
+   "h": 546,
+   "src": "img/it/new-napoli-education-800.webp",
+   "w": 800
+  }
+ ],
+ "next/photos/it/napoli-politics.jpg": [
+  {
+   "h": 534,
+   "src": "img/it/new-napoli-politics-800.webp",
+   "w": 800
+  }
+ ],
+ "next/photos/it/palatine-chapel.jpg": [
+  {
+   "h": 331,
+   "src": "img/it/new-palatine-chapel-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/it/palermo-culture.jpg": [
+  {
+   "h": 533,
+   "src": "img/it/new-palermo-culture-800.webp",
+   "w": 800
+  }
+ ],
+ "next/photos/it/palermo-education.jpg": [
+  {
+   "h": 1200,
+   "src": "img/it/new-palermo-education-800.webp",
+   "w": 800
+  }
+ ],
+ "next/photos/it/palermo-politics.jpg": [
+  {
+   "h": 533,
+   "src": "img/it/new-palermo-politics-800.webp",
+   "w": 800
+  }
+ ],
+ "next/photos/it/perugia-culture.jpg": [
+  {
+   "h": 530,
+   "src": "img/it/new-perugia-culture-800.webp",
+   "w": 800
+  }
+ ],
+ "next/photos/it/perugia-education.jpg": [
+  {
+   "h": 532,
+   "src": "img/it/new-perugia-education-800.webp",
+   "w": 800
+  }
+ ],
+ "next/photos/it/perugia-politics.jpg": [
+  {
+   "h": 674,
+   "src": "img/it/new-perugia-politics-800.webp",
+   "w": 800
+  }
+ ],
+ "next/photos/it/porceddu.jpg": [
+  {
+   "h": 320,
+   "src": "img/it/new-porceddu-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/it/portrait-enrico-fermi.jpg": [
+  {
+   "h": 297,
+   "src": "img/it/new-portrait-enrico-fermi-240.webp",
+   "w": 240
+  }
+ ],
+ "next/photos/it/portrait-giovanni-falcone.jpg": [
+  {
+   "h": 252,
+   "src": "img/it/new-portrait-giovanni-falcone-240.webp",
+   "w": 240
+  }
+ ],
+ "next/photos/it/portrait-primo-levi.jpg": [
+  {
+   "h": 367,
+   "src": "img/it/new-portrait-primo-levi-240.webp",
+   "w": 240
+  }
+ ],
+ "next/photos/it/portrait-sophia-loren.jpg": [
+  {
+   "h": 302,
+   "src": "img/it/new-portrait-sophia-loren-240.webp",
+   "w": 240
+  }
+ ],
+ "next/photos/it/potenza-culture.jpg": [
+  {
+   "h": 600,
+   "src": "img/it/new-potenza-culture-800.webp",
+   "w": 800
+  }
+ ],
+ "next/photos/it/potenza-politics.jpg": [
+  {
+   "h": 533,
+   "src": "img/it/new-potenza-politics-800.webp",
+   "w": 800
+  }
+ ],
+ "next/photos/it/risotto-alla-milanese.jpg": [
+  {
+   "h": 360,
+   "src": "img/it/new-risotto-alla-milanese-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/it/roma-culture.jpg": [
+  {
+   "h": 600,
+   "src": "img/it/new-roma-culture-800.webp",
+   "w": 800
+  }
+ ],
+ "next/photos/it/roma-politics.jpg": [
+  {
+   "h": 668,
+   "src": "img/it/new-roma-politics-800.webp",
+   "w": 800
+  }
+ ],
+ "next/photos/it/saepinum-it-67.jpg": [
+  {
+   "h": 360,
+   "src": "img/it/new-saepinum-it-67-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/it/speck.jpg": [
+  {
+   "h": 390,
+   "src": "img/it/new-speck-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/it/street-piazza-del-plebiscito-it-57.jpg": [
+  {
+   "h": 360,
+   "src": "img/it/new-street-piazza-del-plebiscito-it-57-480.webp",
+   "w": 480
+  },
+  {
+   "h": 600,
+   "src": "img/it/new-street-piazza-del-plebiscito-it-57-800.webp",
+   "w": 800
+  }
+ ],
+ "next/photos/it/strudel.jpg": [
+  {
+   "h": 360,
+   "src": "img/it/new-strudel-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/it/torino-culture.jpg": [
+  {
+   "h": 533,
+   "src": "img/it/new-torino-culture-800.webp",
+   "w": 800
+  }
+ ],
+ "next/photos/it/torino-education.jpg": [
+  {
+   "h": 598,
+   "src": "img/it/new-torino-education-800.webp",
+   "w": 800
+  }
+ ],
+ "next/photos/it/torino-politics.jpg": [
+  {
+   "h": 532,
+   "src": "img/it/new-torino-politics-800.webp",
+   "w": 800
+  }
+ ],
+ "next/photos/it/trento-culture.jpg": [
+  {
+   "h": 1067,
+   "src": "img/it/new-trento-culture-800.webp",
+   "w": 800
+  }
+ ],
+ "next/photos/it/trento-education.jpg": [
+  {
+   "h": 533,
+   "src": "img/it/new-trento-education-800.webp",
+   "w": 800
+  }
+ ],
+ "next/photos/it/trento-politics.jpg": [
+  {
+   "h": 531,
+   "src": "img/it/new-trento-politics-800.webp",
+   "w": 800
+  }
+ ],
+ "next/photos/it/trieste-culture.jpg": [
+  {
+   "h": 600,
+   "src": "img/it/new-trieste-culture-800.webp",
+   "w": 800
+  }
+ ],
+ "next/photos/it/trieste-politics.jpg": [
+  {
+   "h": 569,
+   "src": "img/it/new-trieste-politics-800.webp",
+   "w": 800
+  }
+ ],
+ "next/photos/it/valley-of-the-temples-palermo.jpg": [
+  {
+   "h": 342,
+   "src": "img/it/new-valley-of-the-temples-palermo-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/it/venezia-culture.jpg": [
+  {
+   "h": 760,
+   "src": "img/it/new-venezia-culture-800.webp",
+   "w": 800
+  }
+ ],
+ "next/photos/it/venezia-education.jpg": [
+  {
+   "h": 789,
+   "src": "img/it/new-venezia-education-800.webp",
+   "w": 800
+  }
+ ],
+ "next/photos/it/venezia-politics.jpg": [
+  {
+   "h": 969,
+   "src": "img/it/new-venezia-politics-800.webp",
+   "w": 800
+  }
+ ]
+}

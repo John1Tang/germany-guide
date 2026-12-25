@@ -1,0 +1,491 @@
+[
+ {
+  "file": "famous",
+  "path": [
+   "cologne",
+   "spans",
+   19,
+   "people",
+   0,
+   "img"
+  ],
+  "old": "images/famous/cologne/anno-ii.jpg",
+  "new": "next/photos/de/cologne-anno-ii.jpg"
+ },
+ {
+  "file": "famous",
+  "path": [
+   "dresden",
+   "spans",
+   15,
+   "people",
+   0,
+   "img"
+  ],
+  "old": "images/famous/dresden/manfred-von-ardenne.jpg",
+  "new": "next/photos/de/dresden-manfred-von-ardenne.jpg"
+ },
+ {
+  "file": "famous",
+  "path": [
+   "hamburg",
+   "spans",
+   19,
+   "people",
+   1,
+   "img"
+  ],
+  "old": "images/famous/hamburg/philipp-otto-runge.jpg",
+  "new": "next/photos/de/hamburg-philipp-otto-runge.jpg"
+ },
+ {
+  "file": "famous",
+  "path": [
+   "hanover",
+   "spans",
+   15,
+   "people",
+   0,
+   "img"
+  ],
+  "old": "images/famous/hanover/kurt-schwitters.jpg",
+  "new": "next/photos/de/hanover-kurt-schwitters.jpg"
+ },
+ {
+  "file": "famous",
+  "path": [
+   "kiel",
+   "spans",
+   7,
+   "people",
+   0,
+   "img"
+  ],
+  "old": "images/famous/kiel/herzog-friedrich-iii-gottorf.jpg",
+  "new": "next/photos/de/kiel-herzog-friedrich-iii-gottorf.jpg"
+ },
+ {
+  "file": "famous",
+  "path": [
+   "mainz",
+   "spans",
+   38,
+   "people",
+   0,
+   "img"
+  ],
+  "old": "images/famous/mainz/anna-seghers.jpg",
+  "new": "next/photos/de/mainz-anna-seghers.jpg"
+ },
+ {
+  "file": "famous",
+  "path": [
+   "potsdam",
+   "spans",
+   13,
+   "people",
+   0,
+   "img"
+  ],
+  "old": "images/famous/potsdam/friedrich-wilhelm-grosser-kurfuerst.jpg",
+  "new": "next/photos/de/potsdam-friedrich-wilhelm-grosser-kurfuerst.jpg"
+ },
+ {
+  "file": "famous",
+  "path": [
+   "schwerin",
+   "spans",
+   14,
+   "people",
+   0,
+   "img"
+  ],
+  "old": "images/famous/schwerin/friedrich-franz-ii.jpg",
+  "new": "next/photos/de/schwerin-friedrich-franz-ii.jpg"
+ },
+ {
+  "file": "famous",
+  "path": [
+   "schwerin",
+   "spans",
+   0,
+   "people",
+   1,
+   "img"
+  ],
+  "old": "images/famous/schwerin/niklot.jpg",
+  "new": "next/photos/de/schwerin-niklot.jpg"
+ },
+ {
+  "file": "famous",
+  "path": [
+   "nuremberg",
+   "spans",
+   8,
+   "people",
+   1,
+   "img"
+  ],
+  "old": "images/famous/nuremberg/albrecht-duerer.jpg",
+  "new": "next/photos/de/portrait-albrecht-duerer.jpg"
+ },
+ {
+  "file": "famous",
+  "path": [
+   "bremen",
+   "spans",
+   1,
+   "people",
+   0,
+   "img"
+  ],
+  "old": "images/famous/bremen/ansgar.jpg",
+  "new": "next/photos/de/portrait-ansgar.jpg"
+ },
+ {
+  "file": "famous",
+  "path": [
+   "mainz",
+   "spans",
+   14,
+   "people",
+   0,
+   "img"
+  ],
+  "old": "images/famous/mainz/bonifatius.jpg",
+  "new": "next/photos/de/portrait-bonifatius.jpg"
+ },
+ {
+  "file": "famous",
+  "path": [
+   "erfurt",
+   "spans",
+   0,
+   "people",
+   0,
+   "img"
+  ],
+  "old": "images/famous/erfurt/bonifatius.jpg",
+  "new": "next/photos/de/portrait-bonifatius.jpg"
+ },
+ {
+  "file": "famous",
+  "path": [
+   "saarbruecken",
+   "spans",
+   9,
+   "people",
+   0,
+   "img"
+  ],
+  "old": "images/famous/saarbruecken/elisabeth-von-lothringen.jpg",
+  "new": "next/photos/de/portrait-elisabeth-von-lothringen.jpg"
+ },
+ {
+  "file": "famous",
+  "path": [
+   "magdeburg",
+   "spans",
+   22,
+   "people",
+   2,
+   "img"
+  ],
+  "old": "images/famous/magdeburg/ernst-reuter.jpg",
+  "new": "next/photos/de/portrait-ernst-reuter.jpg"
+ },
+ {
+  "file": "famous",
+  "path": [
+   "cologne",
+   "spans",
+   30,
+   "people",
+   0,
+   "img"
+  ],
+  "old": "images/famous/cologne/ferdinand-von-bayern-kurfuerst-erzbischof.jpg",
+  "new": "next/photos/de/portrait-ferdinand-von-bayern-kurfuerst-erzbischof.jpg"
+ },
+ {
+  "file": "famous",
+  "path": [
+   "stuttgart",
+   "spans",
+   12,
+   "people",
+   0,
+   "img"
+  ],
+  "old": "images/famous/stuttgart/friedrich-i-wuerttemberg.jpg",
+  "new": "next/photos/de/portrait-friedrich-i-wuerttemberg.jpg"
+ },
+ {
+  "file": "famous",
+  "path": [
+   "magdeburg",
+   "spans",
+   22,
+   "people",
+   0,
+   "img"
+  ],
+  "old": "images/famous/magdeburg/georg-kaiser.jpg",
+  "new": "next/photos/de/portrait-georg-kaiser.jpg"
+ },
+ {
+  "file": "famous",
+  "path": [
+   "duesseldorf",
+   "spans",
+   14,
+   "people",
+   1,
+   "img"
+  ],
+  "old": "images/famous/duesseldorf/heino.jpg",
+  "new": "next/photos/de/portrait-heino.jpg"
+ },
+ {
+  "file": "famous",
+  "path": [
+   "bremen",
+   "spans",
+   23,
+   "people",
+   3,
+   "img"
+  ],
+  "old": "images/famous/bremen/james-last.jpg",
+  "new": "next/photos/de/portrait-james-last.jpg"
+ },
+ {
+  "file": "famous",
+  "path": [
+   "saarbruecken",
+   "spans",
+   19,
+   "people",
+   1,
+   "img"
+  ],
+  "old": "images/famous/saarbruecken/johannes-hoffmann.jpg",
+  "new": "next/photos/de/portrait-johannes-hoffmann.jpg"
+ },
+ {
+  "file": "famous",
+  "path": [
+   "duesseldorf",
+   "spans",
+   14,
+   "people",
+   3,
+   "img"
+  ],
+  "old": "images/famous/duesseldorf/johannes-rau.jpg",
+  "new": "next/photos/de/portrait-johannes-rau.jpg"
+ },
+ {
+  "file": "famous",
+  "path": [
+   "nuremberg",
+   "spans",
+   5,
+   "people",
+   0,
+   "img"
+  ],
+  "old": null,
+  "new": "next/photos/de/portrait-karl-iv-hrr.jpg"
+ },
+ {
+  "file": "famous",
+  "path": [
+   "munich",
+   "spans",
+   14,
+   "people",
+   1,
+   "img"
+  ],
+  "old": "images/famous/munich/karl-valentin.jpg",
+  "new": "next/photos/de/portrait-karl-valentin.jpg"
+ },
+ {
+  "file": "famous",
+  "path": [
+   "cologne",
+   "spans",
+   38,
+   "people",
+   2,
+   "img"
+  ],
+  "old": null,
+  "new": "next/photos/de/portrait-mariele-millowitsch.jpg"
+ },
+ {
+  "file": "famous",
+  "path": [
+   "munich",
+   "spans",
+   8,
+   "people",
+   1,
+   "img"
+  ],
+  "old": "images/famous/munich/maximilian-i-bayern.jpg",
+  "new": "next/photos/de/portrait-maximilian-i-bayern.jpg"
+ },
+ {
+  "file": "famous",
+  "path": [
+   "berlin",
+   "spans",
+   16,
+   "people",
+   5,
+   "img"
+  ],
+  "old": null,
+  "new": "next/photos/de/portrait-michael-mueller.jpg"
+ },
+ {
+  "file": "famous",
+  "path": [
+   "hamburg",
+   "spans",
+   24,
+   "people",
+   2,
+   "img"
+  ],
+  "old": null,
+  "new": "next/photos/de/portrait-olaf-scholz.jpg"
+ },
+ {
+  "file": "famous",
+  "path": [
+   "leipzig",
+   "spans",
+   2,
+   "people",
+   0,
+   "img"
+  ],
+  "old": "images/famous/leipzig/otto-der-reiche.jpg",
+  "new": "next/photos/de/portrait-otto-der-reiche.jpg"
+ },
+ {
+  "file": "famous",
+  "path": [
+   "mainz",
+   "spans",
+   37,
+   "people",
+   0,
+   "img"
+  ],
+  "old": "images/famous/mainz/peter-cornelius.jpg",
+  "new": "next/photos/de/portrait-peter-cornelius.jpg"
+ },
+ {
+  "file": "famous",
+  "path": [
+   "nuremberg",
+   "spans",
+   16,
+   "people",
+   0,
+   "img"
+  ],
+  "old": "images/famous/nuremberg/theodor-von-cramer-klett.jpg",
+  "new": "next/photos/de/portrait-theodor-von-cramer-klett.jpg"
+ },
+ {
+  "file": "famous",
+  "path": [
+   "stuttgart",
+   "spans",
+   10,
+   "people",
+   1,
+   "img"
+  ],
+  "old": "images/famous/stuttgart/ulrich-von-wuerttemberg.jpg",
+  "new": "next/photos/de/portrait-ulrich-von-wuerttemberg.jpg"
+ },
+ {
+  "file": "famous",
+  "path": [
+   "bremen",
+   "spans",
+   23,
+   "people",
+   2,
+   "img"
+  ],
+  "old": "images/famous/bremen/wilhelm-kaisen.jpg",
+  "new": "next/photos/de/portrait-wilhelm-kaisen.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "munich",
+   "sights",
+   1,
+   "img"
+  ],
+  "old": "images/sights/frauenkirche-munich.jpg",
+  "new": "next/photos/de/frauenkirche-de-by.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "frankfurt",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/sights/main-tower.jpg",
+  "new": "next/photos/de/main-tower-de-he.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "saarbruecken",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/sights/alt-saarbruecken.jpg",
+  "new": "next/photos/de/alt-saarbruecken.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "duesseldorf",
+   "sights",
+   0,
+   "img"
+  ],
+  "old": "images/sights/altstadt-duesseldorf.jpg",
+  "new": "next/photos/de/altstadt-duesseldorf.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "DE-NW",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/sights/duesseldorfer-altstadt.jpg",
+  "new": "next/photos/de/altstadt-duesseldorf.jpg"
+ }
+]

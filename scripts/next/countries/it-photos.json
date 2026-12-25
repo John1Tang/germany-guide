@@ -1,0 +1,927 @@
+[
+ {
+  "file": "famous",
+  "path": [
+   "trento",
+   "spans",
+   3,
+   "people",
+   0,
+   "img"
+  ],
+  "old": "images/it/famous/alcide-de-gasperi.jpg",
+  "new": "next/photos/it/alcide-de-gasperi.jpg"
+ },
+ {
+  "file": "famous",
+  "path": [
+   "bari",
+   "spans",
+   10,
+   "people",
+   0,
+   "img"
+  ],
+  "old": "images/it/famous/aldo-moro.jpg",
+  "new": "next/photos/it/aldo-moro.jpg"
+ },
+ {
+  "file": "famous",
+  "path": [
+   "trieste",
+   "spans",
+   1,
+   "people",
+   0,
+   "img"
+  ],
+  "old": "images/it/famous/claudio-magris.jpg",
+  "new": "next/photos/it/claudio-magris.jpg"
+ },
+ {
+  "file": "famous",
+  "path": [
+   "milano",
+   "spans",
+   9,
+   "people",
+   1,
+   "img"
+  ],
+  "old": "images/it/famous/gae-aulenti.jpg",
+  "new": "next/photos/it/gae-aulenti.jpg"
+ },
+ {
+  "file": "famous",
+  "path": [
+   "trieste",
+   "spans",
+   0,
+   "people",
+   0,
+   "img"
+  ],
+  "old": "images/it/famous/italo-svevo.jpg",
+  "new": "next/photos/it/italo-svevo.jpg"
+ },
+ {
+  "file": "famous",
+  "path": [
+   "laquila",
+   "spans",
+   11,
+   "people",
+   0,
+   "img"
+  ],
+  "old": "images/it/famous/karl-heinrich-ulrichs.jpg",
+  "new": "next/photos/it/karl-heinrich-ulrichs.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "IT-57",
+   "food",
+   1,
+   "img"
+  ],
+  "old": "images/it/food/fish-stew.jpg",
+  "new": "next/photos/it/brodetto.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "genova",
+   "food",
+   1,
+   "img"
+  ],
+  "old": "images/it/food/focaccia.jpg",
+  "new": "next/photos/it/focaccia.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "IT-42",
+   "food",
+   1,
+   "img"
+  ],
+  "old": "images/it/food/focaccia.jpg",
+  "new": "next/photos/it/focaccia.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "cagliari",
+   "food",
+   0,
+   "img"
+  ],
+  "old": "images/it/food/roast-suckling-pig.jpg",
+  "new": "next/photos/it/porceddu.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "IT-88",
+   "food",
+   0,
+   "img"
+  ],
+  "old": "images/it/food/roast-suckling-pig.jpg",
+  "new": "next/photos/it/porceddu.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "milano",
+   "food",
+   0,
+   "img"
+  ],
+  "old": "images/it/food/milanese-risotto.jpg",
+  "new": "next/photos/it/risotto-alla-milanese.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "IT-25",
+   "food",
+   0,
+   "img"
+  ],
+  "old": "images/it/food/milanese-risotto.jpg",
+  "new": "next/photos/it/risotto-alla-milanese.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "trento",
+   "food",
+   1,
+   "img"
+  ],
+  "old": "images/it/food/south-tyrolean-speck.jpg",
+  "new": "next/photos/it/speck.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "IT-32",
+   "food",
+   1,
+   "img"
+  ],
+  "old": "images/it/food/south-tyrolean-speck.jpg",
+  "new": "next/photos/it/speck.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "genova",
+   "food",
+   2,
+   "img"
+  ],
+  "old": "images/it/food/farinata-genova.jpg",
+  "new": "next/photos/it/farinata-genova.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "IT-32",
+   "food",
+   2,
+   "img"
+  ],
+  "old": "images/it/food/strudel.jpg",
+  "new": "next/photos/it/strudel.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "ancona",
+   "culture",
+   "img"
+  ],
+  "old": "images/it/culture/ancona.jpg",
+  "new": "next/photos/it/ancona-culture.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "ancona",
+   "education",
+   "img"
+  ],
+  "old": "images/it/education/ancona.jpg",
+  "new": "next/photos/it/ancona-education.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "aosta",
+   "culture",
+   "img"
+  ],
+  "old": "images/it/culture/aosta.jpg",
+  "new": "next/photos/it/aosta-culture.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "aosta",
+   "education",
+   "img"
+  ],
+  "old": "images/it/education/aosta.jpg",
+  "new": "next/photos/it/aosta-education.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "aosta",
+   "politics",
+   "img"
+  ],
+  "old": "images/it/politics/aosta.jpg",
+  "new": "next/photos/it/aosta-politics.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "bari",
+   "culture",
+   "img"
+  ],
+  "old": "images/it/culture/bari.jpg",
+  "new": "next/photos/it/bari-culture.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "bari",
+   "education",
+   "img"
+  ],
+  "old": "images/it/education/bari.jpg",
+  "new": "next/photos/it/bari-education.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "bologna",
+   "culture",
+   "img"
+  ],
+  "old": "images/it/culture/bologna.jpg",
+  "new": "next/photos/it/bologna-culture.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "bologna",
+   "politics",
+   "img"
+  ],
+  "old": "images/it/politics/bologna.jpg",
+  "new": "next/photos/it/bologna-politics.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "cagliari",
+   "education",
+   "img"
+  ],
+  "old": "images/it/education/cagliari.jpg",
+  "new": "next/photos/it/cagliari-education.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "cagliari",
+   "politics",
+   "img"
+  ],
+  "old": "images/it/politics/cagliari.jpg",
+  "new": "next/photos/it/cagliari-politics.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "firenze",
+   "culture",
+   "img"
+  ],
+  "old": "images/it/culture/firenze.jpg",
+  "new": "next/photos/it/firenze-culture.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "firenze",
+   "education",
+   "img"
+  ],
+  "old": "images/it/education/firenze.jpg",
+  "new": "next/photos/it/firenze-education.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "firenze",
+   "politics",
+   "img"
+  ],
+  "old": "images/it/politics/firenze.jpg",
+  "new": "next/photos/it/firenze-politics.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "genova",
+   "culture",
+   "img"
+  ],
+  "old": "images/it/culture/genova.jpg",
+  "new": "next/photos/it/genova-culture.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "genova",
+   "education",
+   "img"
+  ],
+  "old": "images/it/education/genova.jpg",
+  "new": "next/photos/it/genova-education.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "genova",
+   "politics",
+   "img"
+  ],
+  "old": "images/it/politics/genova.jpg",
+  "new": "next/photos/it/genova-politics.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "laquila",
+   "culture",
+   "img"
+  ],
+  "old": "images/it/culture/laquila.jpg",
+  "new": "next/photos/it/laquila-culture.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "laquila",
+   "politics",
+   "img"
+  ],
+  "old": "images/it/politics/laquila.jpg",
+  "new": "next/photos/it/laquila-politics.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "milano",
+   "culture",
+   "img"
+  ],
+  "old": "images/it/culture/milano.jpg",
+  "new": "next/photos/it/milano-culture.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "milano",
+   "education",
+   "img"
+  ],
+  "old": "images/it/education/milano.jpg",
+  "new": "next/photos/it/milano-education.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "milano",
+   "politics",
+   "img"
+  ],
+  "old": "images/it/politics/milano.jpg",
+  "new": "next/photos/it/milano-politics.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "napoli",
+   "culture",
+   "img"
+  ],
+  "old": "images/it/culture/napoli.jpg",
+  "new": "next/photos/it/napoli-culture.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "napoli",
+   "education",
+   "img"
+  ],
+  "old": "images/it/education/napoli.jpg",
+  "new": "next/photos/it/napoli-education.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "napoli",
+   "politics",
+   "img"
+  ],
+  "old": "images/it/politics/napoli.jpg",
+  "new": "next/photos/it/napoli-politics.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "palermo",
+   "culture",
+   "img"
+  ],
+  "old": "images/it/culture/palermo.jpg",
+  "new": "next/photos/it/palermo-culture.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "palermo",
+   "education",
+   "img"
+  ],
+  "old": "images/it/education/palermo.jpg",
+  "new": "next/photos/it/palermo-education.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "palermo",
+   "politics",
+   "img"
+  ],
+  "old": "images/it/politics/palermo.jpg",
+  "new": "next/photos/it/palermo-politics.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "perugia",
+   "culture",
+   "img"
+  ],
+  "old": "images/it/culture/perugia.jpg",
+  "new": "next/photos/it/perugia-culture.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "perugia",
+   "education",
+   "img"
+  ],
+  "old": "images/it/education/perugia.jpg",
+  "new": "next/photos/it/perugia-education.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "perugia",
+   "politics",
+   "img"
+  ],
+  "old": "images/it/politics/perugia.jpg",
+  "new": "next/photos/it/perugia-politics.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "potenza",
+   "culture",
+   "img"
+  ],
+  "old": "images/it/culture/potenza.jpg",
+  "new": "next/photos/it/potenza-culture.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "potenza",
+   "politics",
+   "img"
+  ],
+  "old": "images/it/politics/potenza.jpg",
+  "new": "next/photos/it/potenza-politics.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "roma",
+   "culture",
+   "img"
+  ],
+  "old": "images/it/culture/roma.jpg",
+  "new": "next/photos/it/roma-culture.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "roma",
+   "politics",
+   "img"
+  ],
+  "old": "images/it/politics/roma.jpg",
+  "new": "next/photos/it/roma-politics.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "torino",
+   "culture",
+   "img"
+  ],
+  "old": "images/it/culture/torino.jpg",
+  "new": "next/photos/it/torino-culture.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "torino",
+   "education",
+   "img"
+  ],
+  "old": "images/it/education/torino.jpg",
+  "new": "next/photos/it/torino-education.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "torino",
+   "politics",
+   "img"
+  ],
+  "old": "images/it/politics/torino.jpg",
+  "new": "next/photos/it/torino-politics.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "trento",
+   "culture",
+   "img"
+  ],
+  "old": "images/it/culture/trento.jpg",
+  "new": "next/photos/it/trento-culture.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "trento",
+   "education",
+   "img"
+  ],
+  "old": "images/it/education/trento.jpg",
+  "new": "next/photos/it/trento-education.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "trento",
+   "politics",
+   "img"
+  ],
+  "old": "images/it/politics/trento.jpg",
+  "new": "next/photos/it/trento-politics.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "trieste",
+   "culture",
+   "img"
+  ],
+  "old": "images/it/culture/trieste.jpg",
+  "new": "next/photos/it/trieste-culture.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "trieste",
+   "politics",
+   "img"
+  ],
+  "old": "images/it/politics/trieste.jpg",
+  "new": "next/photos/it/trieste-politics.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "venezia",
+   "culture",
+   "img"
+  ],
+  "old": "images/it/culture/venezia.jpg",
+  "new": "next/photos/it/venezia-culture.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "venezia",
+   "education",
+   "img"
+  ],
+  "old": "images/it/education/venezia.jpg",
+  "new": "next/photos/it/venezia-education.jpg"
+ },
+ {
+  "file": "life",
+  "path": [
+   "venezia",
+   "politics",
+   "img"
+  ],
+  "old": "images/it/politics/venezia.jpg",
+  "new": "next/photos/it/venezia-politics.jpg"
+ },
+ {
+  "file": "famous",
+  "path": [
+   "roma",
+   "spans",
+   9,
+   "people",
+   0,
+   "img"
+  ],
+  "old": "images/it/famous/enrico-fermi.jpg",
+  "new": "next/photos/it/portrait-enrico-fermi.jpg"
+ },
+ {
+  "file": "famous",
+  "path": [
+   "palermo",
+   "spans",
+   5,
+   "people",
+   0,
+   "img"
+  ],
+  "old": "images/it/famous/giovanni-falcone.jpg",
+  "new": "next/photos/it/portrait-giovanni-falcone.jpg"
+ },
+ {
+  "file": "famous",
+  "path": [
+   "torino",
+   "spans",
+   3,
+   "people",
+   0,
+   "img"
+  ],
+  "old": "images/it/famous/primo-levi.jpg",
+  "new": "next/photos/it/portrait-primo-levi.jpg"
+ },
+ {
+  "file": "famous",
+  "path": [
+   "roma",
+   "spans",
+   9,
+   "people",
+   1,
+   "img"
+  ],
+  "old": "images/it/famous/sophia-loren.jpg",
+  "new": "next/photos/it/portrait-sophia-loren.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "bari",
+   "sights",
+   0,
+   "img"
+  ],
+  "old": "images/it/sights/basilica-of-saint-nicholas.jpg",
+  "new": "next/photos/it/basilika-san-nicola-it-75.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "IT-75",
+   "sights",
+   0,
+   "img"
+  ],
+  "old": "images/it/sights/basilica-of-saint-nicholas.jpg",
+  "new": "next/photos/it/basilika-san-nicola-it-75.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "campobasso",
+   "sights",
+   1,
+   "img"
+  ],
+  "old": "images/it/sights/saepinum.jpg",
+  "new": "next/photos/it/saepinum-it-67.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "IT-67",
+   "sights",
+   1,
+   "img"
+  ],
+  "old": "images/it/sights/saepinum.jpg",
+  "new": "next/photos/it/saepinum-it-67.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "ancona",
+   "sights",
+   0,
+   "img"
+  ],
+  "old": "images/it/sights/ancona-cathedral.jpg",
+  "new": "next/photos/it/ancona-cathedral.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "IT-57",
+   "sights",
+   0,
+   "img"
+  ],
+  "old": "images/it/sights/ancona-cathedral.jpg",
+  "new": "next/photos/it/ancona-cathedral.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "cagliari",
+   "sights",
+   0,
+   "img"
+  ],
+  "old": "images/it/sights/castello-bastions-cagliari.jpg",
+  "new": "next/photos/it/castello-bastions.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "IT-88",
+   "sights",
+   0,
+   "img"
+  ],
+  "old": "images/it/sights/castello-bastions.jpg",
+  "new": "next/photos/it/castello-bastions.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "bari",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/it/sights/castello-svevo.jpg",
+  "new": "next/photos/it/castello-svevo.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "IT-75",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/it/sights/castello-svevo.jpg",
+  "new": "next/photos/it/castello-svevo.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "trento",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/it/sights/cathedral-square.jpg",
+  "new": "next/photos/it/cathedral-square.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "IT-32",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/it/sights/cathedral-square.jpg",
+  "new": "next/photos/it/cathedral-square.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "IT-32",
+   "sights",
+   1,
+   "img"
+  ],
+  "old": "images/it/sights/dolomites.jpg",
+  "new": "next/photos/it/dolomites.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "torino",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/it/sights/langhe-torino.jpg",
+  "new": "next/photos/it/langhe-torino.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "IT-82",
+   "sights",
+   1,
+   "img"
+  ],
+  "old": "images/it/sights/palatine-chapel.jpg",
+  "new": "next/photos/it/palatine-chapel.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "palermo",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": "images/it/sights/valley-of-the-temples-palermo.jpg",
+  "new": "next/photos/it/valley-of-the-temples-palermo.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "cities",
+   "ancona",
+   "streetView",
+   "img"
+  ],
+  "old": "images/it/streets/ancona.jpg",
+  "new": "next/photos/it/street-piazza-del-plebiscito-it-57.jpg"
+ }
+]

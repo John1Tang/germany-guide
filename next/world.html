@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Welt – Germany Guide</title>
+<meta name="description" content="Learn German through places: spin the globe and pick one of six countries with 232 cities.">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="world.css">
+<script src="../js/world-geojson.js" defer></script>
+<script src="site.js" defer></script>
+<script src="world.js" defer></script>
+</head>
+<body data-page="world">
+<header class="site-header"><a class="site-name" href="index.html">Germany Guide</a>
+<div class="level-picker" role="group" aria-label="Sprachniveau · Language level"><button class="level-btn" type="button" data-level="A1" aria-pressed="true" title="A1 · Anfänger · Beginner">A1</button><button class="level-btn" type="button" data-level="A2" aria-pressed="false" title="A2 · Grundlagen · Elementary">A2</button><button class="level-btn" type="button" data-level="B1" aria-pressed="false" title="B1 · Mittelstufe · Intermediate">B1</button><button class="level-btn" type="button" data-level="B2" aria-pressed="false" title="B2 · Gute Mittelstufe · Upper intermediate">B2</button><button class="level-btn" type="button" data-level="C1" aria-pressed="false" title="C1 · Fortgeschritten · Advanced">C1</button><button class="level-btn" type="button" data-level="C2" aria-pressed="false" title="C2 · Annähernd muttersprachlich · Proficient">C2</button></div></header>
+<main>
+<section class="w-hero">
+<div class="w-intro">
+<h1><span lang="de">Wohin heute?</span> <span class="en-label" lang="en">· Where to today?</span></h1>
+<p class="w-lead"><span lang="de">232 Städte in sechs Ländern – auf Deutsch.</span> <span class="en-label" lang="en">232 cities in six countries, in German.</span></p>
+</div>
+<div id="globe" class="w-globe">
+<div class="w-labels" aria-hidden="true"></div>
+<span class="w-cross" aria-hidden="true"></span>
+<p class="w-hint"><span lang="de">Ziehen zum Drehen</span> <span class="en-label" lang="en">· Drag to spin</span></p>
+<div class="w-controls" role="group" aria-label="Globus · Globe">
+<button type="button" data-w="zoom-in" aria-label="Vergrößern · Zoom in">+</button>
+<button type="button" data-w="zoom-out" aria-label="Verkleinern · Zoom out">−</button>
+<button type="button" data-w="spin" aria-pressed="false" aria-label="Drehung anhalten · Pause spinning"><svg class="w-i-pause" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 2h3.5v12H3zM9.5 2H13v12H9.5z" fill="currentColor"/></svg><svg class="w-i-play" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M4 2l10 6-10 6z" fill="currentColor"/></svg></button>
+</div>
+</div>
+<ul class="w-countries">
+<li><button class="w-country" type="button" data-cc="de" aria-pressed="false"><span class="w-cname" lang="de">Deutschland</span> <span class="w-cname-en" lang="en">Germany</span> <span class="w-progress" aria-hidden="true">0/19</span><span class="w-bar" aria-hidden="true"><span></span></span><span class="w-sr w-progress-sr">0 von 19 Städten fertig · 0 of 19 cities done</span></button></li>
+<li><button class="w-country" type="button" data-cc="cn" aria-pressed="false"><span class="w-cname" lang="de">China</span> <span class="w-progress" aria-hidden="true">0/35</span><span class="w-bar" aria-hidden="true"><span></span></span><span class="w-sr w-progress-sr">0 von 35 Städten fertig · 0 of 35 cities done</span></button></li>
+<li><button class="w-country" type="button" data-cc="us" aria-pressed="false"><span class="w-cname" lang="de">USA</span> <span class="w-progress" aria-hidden="true">0/54</span><span class="w-bar" aria-hidden="true"><span></span></span><span class="w-sr w-progress-sr">0 von 54 Städten fertig · 0 of 54 cities done</span></button></li>
+<li><button class="w-country" type="button" data-cc="es" aria-pressed="false"><span class="w-cname" lang="de">Spanien</span> <span class="w-cname-en" lang="en">Spain</span> <span class="w-progress" aria-hidden="true">0/19</span><span class="w-bar" aria-hidden="true"><span></span></span><span class="w-sr w-progress-sr">0 von 19 Städten fertig · 0 of 19 cities done</span></button></li>
+<li><button class="w-country" type="button" data-cc="it" aria-pressed="false"><span class="w-cname" lang="de">Italien</span> <span class="w-cname-en" lang="en">Italy</span> <span class="w-progress" aria-hidden="true">0/20</span><span class="w-bar" aria-hidden="true"><span></span></span><span class="w-sr w-progress-sr">0 von 20 Städten fertig · 0 of 20 cities done</span></button></li>
+<li><button class="w-country" type="button" data-cc="ru" aria-pressed="false"><span class="w-cname" lang="de">Russland</span> <span class="w-cname-en" lang="en">Russia</span> <span class="w-progress" aria-hidden="true">0/85</span><span class="w-bar" aria-hidden="true"><span></span></span><span class="w-sr w-progress-sr">0 von 85 Städten fertig · 0 of 85 cities done</span></button></li>
+</ul>
+<div class="w-panel">
+<div id="w-invite">
+<h2><span lang="de">Kleines Spiel</span> <span class="en-label" lang="en">· Quick game</span></h2>
+<p><span lang="de">Wo liegt Spanien? Finden Sie sechs Länder auf dem Globus.</span> <span class="en-label" lang="en">Where is Spain? Find six countries on the globe.</span></p>
+<button class="w-primary" type="button" data-w="play"><span lang="de">Spielen</span> <span class="en-label" lang="en">· Play</span></button>
+</div>
+<article class="w-card" data-cc="de" aria-labelledby="w-h-de">
+<h2 id="w-h-de"><span lang="de">Deutschland</span> <span class="en-label" lang="en">· Germany</span></h2>
+<button class="w-close" type="button" data-w="close" aria-label="Schließen · Close">×</button>
+<div class="speakable"><p class="speak-text" lang="de">Guten Tag! Willkommen in Deutschland.</p><button type="button" data-action="play-text" aria-label="Anhören · Listen"></button></div>
+<p class="w-greet-en" lang="en">Good day! Welcome to Germany.</p>
+<p class="w-meta"><span lang="de">19 Städte · 0 fertig</span><br><span class="en-label" lang="en">19 cities · 0 done</span></p>
+<a class="w-open" href="index.html"><span lang="de">Deutschland öffnen</span> <span class="en-label" lang="en">· Open Germany</span></a>
+</article>
+<article class="w-card" data-cc="cn" aria-labelledby="w-h-cn">
+<h2 id="w-h-cn"><span lang="de">China</span></h2>
+<button class="w-close" type="button" data-w="close" aria-label="Schließen · Close">×</button>
+<div class="speakable"><p class="speak-text" lang="de">Hallo! Willkommen in China.</p><button type="button" data-action="play-text" aria-label="Anhören · Listen"></button></div>
+<p class="w-greet-en" lang="en">Hello! Welcome to China.</p>
+<p class="w-meta"><span lang="de">35 Städte · 0 fertig</span><br><span class="en-label" lang="en">35 cities · 0 done</span></p>
+<a class="w-open" href="cn/index.html"><span lang="de">China öffnen</span> <span class="en-label" lang="en">· Open China</span></a>
+</article>
+<article class="w-card" data-cc="us" aria-labelledby="w-h-us">
+<h2 id="w-h-us"><span lang="de">USA</span></h2>
+<button class="w-close" type="button" data-w="close" aria-label="Schließen · Close">×</button>
+<div class="speakable"><p class="speak-text" lang="de">Hallo! Willkommen in den USA.</p><button type="button" data-action="play-text" aria-label="Anhören · Listen"></button></div>
+<p class="w-greet-en" lang="en">Hello! Welcome to the USA.</p>
+<p class="w-meta"><span lang="de">54 Städte · 0 fertig</span><br><span class="en-label" lang="en">54 cities · 0 done</span></p>
+<a class="w-open" href="us/index.html"><span lang="de">Die USA öffnen</span> <span class="en-label" lang="en">· Open the USA</span></a>
+</article>
+<article class="w-card" data-cc="es" aria-labelledby="w-h-es">
+<h2 id="w-h-es"><span lang="de">Spanien</span> <span class="en-label" lang="en">· Spain</span></h2>
+<button class="w-close" type="button" data-w="close" aria-label="Schließen · Close">×</button>
+<div class="speakable"><p class="speak-text" lang="de">Hallo! Willkommen in Spanien.</p><button type="button" data-action="play-text" aria-label="Anhören · Listen"></button></div>
+<p class="w-greet-en" lang="en">Hello! Welcome to Spain.</p>
+<p class="w-meta"><span lang="de">19 Städte · 0 fertig</span><br><span class="en-label" lang="en">19 cities · 0 done</span></p>
+<a class="w-open" href="es/index.html"><span lang="de">Spanien öffnen</span> <span class="en-label" lang="en">· Open Spain</span></a>
+</article>
+<article class="w-card" data-cc="it" aria-labelledby="w-h-it">
+<h2 id="w-h-it"><span lang="de">Italien</span> <span class="en-label" lang="en">· Italy</span></h2>
+<button class="w-close" type="button" data-w="close" aria-label="Schließen · Close">×</button>
+<div class="speakable"><p class="speak-text" lang="de">Hallo! Willkommen in Italien.</p><button type="button" data-action="play-text" aria-label="Anhören · Listen"></button></div>
+<p class="w-greet-en" lang="en">Hello! Welcome to Italy.</p>
+<p class="w-meta"><span lang="de">20 Städte · 0 fertig</span><br><span class="en-label" lang="en">20 cities · 0 done</span></p>
+<a class="w-open" href="it/index.html"><span lang="de">Italien öffnen</span> <span class="en-label" lang="en">· Open Italy</span></a>
+</article>
+<article class="w-card" data-cc="ru" aria-labelledby="w-h-ru">
+<h2 id="w-h-ru"><span lang="de">Russland</span> <span class="en-label" lang="en">· Russia</span></h2>
+<button class="w-close" type="button" data-w="close" aria-label="Schließen · Close">×</button>
+<div class="speakable"><p class="speak-text" lang="de">Hallo! Willkommen in Russland.</p><button type="button" data-action="play-text" aria-label="Anhören · Listen"></button></div>
+<p class="w-greet-en" lang="en">Hello! Welcome to Russia.</p>
+<p class="w-meta"><span lang="de">85 Städte · 0 fertig</span><br><span class="en-label" lang="en">85 cities · 0 done</span></p>
+<a class="w-open" href="ru/index.html"><span lang="de">Russland öffnen</span> <span class="en-label" lang="en">· Open Russia</span></a>
+</article>
+<div id="w-game" hidden></div>
+</div>
+<p class="w-status w-sr" role="status"></p>
+</section>
+<p id="speech-status" role="status"></p>
+</main>
+<footer class="site-footer"><p><span lang="de">Grenzen: Natural Earth (gemeinfrei), 1:110 Mio., vereinfacht. Manche Grenzen sind umstritten.</span> <span lang="en">Boundaries: Natural Earth (public domain), 1:110 million, simplified. Some boundaries are disputed.</span></p><p><a class="old-version" href="../index.html#country=world"><span lang="de">Bisherige Version</span> <span class="en-label" lang="en">· Previous version</span></a></p></footer>
+</body>
+</html>
