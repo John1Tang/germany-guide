@@ -86017,5 +86017,691 @@
   "new": "Usually good in the cities, even in rush hour. In the countryside you often need a car.",
   "reason": "Old answer (you can get everywhere by public transport) is untrue for a whole region",
   "source": null
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-AL",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": null,
+  "new": "next/photos/us/montgomery-museum-of-fine-arts-us-al.jpg",
+  "reason": "photo missing on the state page: same photo as on the montgomery page",
+  "source": "https://commons.wikimedia.org/wiki/File:Montgomery_Museum_of_Fine_Arts_01.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-AR",
+   "sights",
+   1,
+   "img"
+  ],
+  "old": null,
+  "new": "images/us/streets/little-rock.jpg",
+  "reason": "photo missing on the state page: same photo as on the little-rock page",
+  "source": "https://commons.wikimedia.org/wiki/File:Downtown_Little_Rock.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-CT",
+   "sights",
+   1,
+   "img"
+  ],
+  "old": null,
+  "new": "images/us/streets/hartford.jpg",
+  "reason": "photo missing on the state page: same photo as on the hartford page",
+  "source": "https://commons.wikimedia.org/wiki/File:Ann_Street_Historic_District_Hartford_CT.JPG"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-CT",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": null,
+  "new": "next/photos/us/wadsworth-atheneum-us-ct.jpg",
+  "reason": "photo missing on the state page: same photo as on the hartford page",
+  "source": "https://commons.wikimedia.org/wiki/File:Wadsworth_Atheneum,_Hartford,_Connecticut.JPG"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-DE",
+   "sights",
+   1,
+   "img"
+  ],
+  "old": null,
+  "new": "images/us/streets/dover.jpg",
+  "reason": "photo missing on the state page: same photo as on the dover page",
+  "source": "https://commons.wikimedia.org/wiki/File:Dover_Green_Historic_District.JPG"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-FL",
+   "sights",
+   1,
+   "img"
+  ],
+  "old": null,
+  "new": "images/us/streets/tallahassee.jpg",
+  "reason": "photo missing on the state page: same photo as on the tallahassee page",
+  "source": "https://commons.wikimedia.org/wiki/File:South%20Adams%20Street%2C%20downtown%20Tallahassee.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-ID",
+   "sights",
+   1,
+   "img"
+  ],
+  "old": null,
+  "new": "images/us/streets/boise.jpg",
+  "reason": "photo missing on the state page: same photo as on the boise page",
+  "source": "https://commons.wikimedia.org/wiki/File:Downtown_Boise.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-ID",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": null,
+  "new": "next/photos/us/boise-art-museum-us-id.jpg",
+  "reason": "photo missing on the state page: same photo as on the boise page",
+  "source": "https://commons.wikimedia.org/wiki/File:Boise_Art_Museum_Entrance.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-IL",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": null,
+  "new": "next/photos/us/illinois-state-museum-us-il.jpg",
+  "reason": "photo missing on the state page: same photo as on the springfield-il page",
+  "source": "https://commons.wikimedia.org/wiki/File:Illinois_State_Museum_%287515765048%29.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-IA",
+   "sights",
+   1,
+   "img"
+  ],
+  "old": null,
+  "new": "images/us/streets/des-moines.jpg",
+  "reason": "photo missing on the state page: same photo as on the des-moines page",
+  "source": "https://commons.wikimedia.org/wiki/File:4th_Street_Downtown_Des_Moines.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-IA",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": null,
+  "new": "next/photos/us/des-moines-art-center-us-ia.jpg",
+  "reason": "photo missing on the state page: same photo as on the des-moines page",
+  "source": "https://commons.wikimedia.org/wiki/File:Des_Moines_Art_Center.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-KS",
+   "sights",
+   1,
+   "img"
+  ],
+  "old": null,
+  "new": "images/us/streets/topeka.jpg",
+  "reason": "photo missing on the state page: same photo as on the topeka page",
+  "source": "https://commons.wikimedia.org/wiki/File:Kansas%20Avenue%2C%20Topeka%2C%20KS.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-KY",
+   "sights",
+   1,
+   "img"
+  ],
+  "old": null,
+  "new": "images/us/streets/frankfort.jpg",
+  "reason": "photo missing on the state page: same photo as on the frankfort page",
+  "source": "https://commons.wikimedia.org/wiki/File:St._Clair_St%2C_Frankfort_Kentucky%2C_Central_Frankfort_Historic_District.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-KY",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": null,
+  "new": "next/photos/us/thomas-d-clark-center-for-kentucky-history-us-ky.jpg",
+  "reason": "photo missing on the state page: same photo as on the frankfort page",
+  "source": "https://commons.wikimedia.org/wiki/File:The_fa%C3%A7ade_of_the_Thomas_D._Clark_Center_for_Kentucky_History_in_Frankfort,_Kentucky.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-LA",
+   "sights",
+   1,
+   "img"
+  ],
+  "old": null,
+  "new": "images/us/streets/baton-rouge.jpg",
+  "reason": "photo missing on the state page: same photo as on the baton-rouge page",
+  "source": "https://commons.wikimedia.org/wiki/File:Downtown_Baton_Rouge,_Louisiana,_10_Feb_2022_-_29.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-LA",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": null,
+  "new": "next/photos/us/old-louisiana-state-capitol-us-la.jpg",
+  "reason": "photo missing on the state page: same photo as on the baton-rouge page",
+  "source": "https://commons.wikimedia.org/wiki/File:Old_Louisiana_state_capitol,_west_side.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-ME",
+   "sights",
+   1,
+   "img"
+  ],
+  "old": null,
+  "new": "images/us/streets/augusta-me.jpg",
+  "reason": "photo missing on the state page: same photo as on the augusta-me page",
+  "source": "https://commons.wikimedia.org/wiki/File:188_Water_Street%2C_Augusta_ME.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-MD",
+   "sights",
+   1,
+   "img"
+  ],
+  "old": null,
+  "new": "images/us/streets/annapolis.jpg",
+  "reason": "photo missing on the state page: same photo as on the annapolis page",
+  "source": "https://commons.wikimedia.org/wiki/File:2016-08-17%2011%2032%2013%20View%20west%20along%20Main%20Street%20between%20Conduit%20Street%20and%20Maryland%20State%20Route%20450%20%28Church%20Circle%29%20in%20Annapolis%2C%20Anne%20Arundel%20County%2C%20Maryland.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-MD",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": null,
+  "new": "next/photos/us/hammondharwood-house-us-md.jpg",
+  "reason": "photo missing on the state page: same photo as on the annapolis page",
+  "source": "https://commons.wikimedia.org/wiki/File:Hammond-Harwood_House_HABS_MD,2-ANNA,18-3.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-MN",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": null,
+  "new": "next/photos/us/minnesota-history-center-us-mn.jpg",
+  "reason": "photo missing on the state page: same photo as on the saint-paul page",
+  "source": "https://commons.wikimedia.org/wiki/File:MinnesotaHistoryCenterEntrance.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-MS",
+   "sights",
+   1,
+   "img"
+  ],
+  "old": null,
+  "new": "images/us/streets/jackson.jpg",
+  "reason": "photo missing on the state page: same photo as on the jackson page",
+  "source": "https://commons.wikimedia.org/wiki/File:West_Capitol_Street_Historic_District_%284%29.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-MO",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": null,
+  "new": "next/photos/us/missouri-state-museum-us-mo.jpg",
+  "reason": "photo missing on the state page: same photo as on the jefferson-city page",
+  "source": "https://commons.wikimedia.org/wiki/File:Missouri_State_Museum_Entrance.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-MT",
+   "sights",
+   1,
+   "img"
+  ],
+  "old": null,
+  "new": "images/us/streets/helena.jpg",
+  "reason": "photo missing on the state page: same photo as on the helena page",
+  "source": "https://commons.wikimedia.org/wiki/File:1900s_Helena%2C_Montana_-_Main_street.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-NV",
+   "sights",
+   1,
+   "img"
+  ],
+  "old": null,
+  "new": "images/us/streets/carson-city.jpg",
+  "reason": "photo missing on the state page: same photo as on the carson-city page",
+  "source": "https://commons.wikimedia.org/wiki/File:2015-11-01_11_41_46_View_north_along_Carson_Street_%28U.S._Route_395_Business%29_at_Musser_Street_in_downtown_Carson_City%2C_Nevada.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-NV",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": null,
+  "new": "next/photos/us/nevada-state-museum-us-nv.jpg",
+  "reason": "photo missing on the state page: same photo as on the carson-city page",
+  "source": "https://commons.wikimedia.org/wiki/File:Nevada_State_Museum.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-NJ",
+   "sights",
+   1,
+   "img"
+  ],
+  "old": null,
+  "new": "images/us/streets/trenton.jpg",
+  "reason": "photo missing on the state page: same photo as on the trenton page",
+  "source": "https://commons.wikimedia.org/wiki/File:2016-02-23%2012%2018%2047%20Buildings%20at%20the%20intersection%20of%20South%20Broad%20Street%20%28U.S.%20Route%20206%29%20and%20Market%20Street%20in%20the%20Mill%20Hill%20section%20of%20Trenton%2C%20New%20Jersey.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-NM",
+   "sights",
+   1,
+   "img"
+  ],
+  "old": null,
+  "new": "images/us/streets/santa-fe.jpg",
+  "reason": "photo missing on the state page: same photo as on the santa-fe page",
+  "source": "https://commons.wikimedia.org/wiki/File:Santa%20Fe%20downtown.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-ND",
+   "sights",
+   1,
+   "img"
+  ],
+  "old": null,
+  "new": "images/us/streets/bismarck.jpg",
+  "reason": "photo missing on the state page: same photo as on the bismarck page",
+  "source": "https://commons.wikimedia.org/wiki/File:BismarckND_DowntownHistoricDistrict.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-ND",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": null,
+  "new": "next/photos/us/north-dakota-heritage-center-us-nd.jpg",
+  "reason": "photo missing on the state page: same photo as on the bismarck page",
+  "source": "https://commons.wikimedia.org/wiki/File:ND-heritage-center.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-OH",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": null,
+  "new": "next/photos/us/columbus-museum-of-art-us-oh.jpg",
+  "reason": "photo missing on the state page: same photo as on the columbus page",
+  "source": "https://commons.wikimedia.org/wiki/File:Columbus_Museum_of_Art.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-OK",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": null,
+  "new": "next/photos/us/oklahoma-city-museum-of-art-us-ok.jpg",
+  "reason": "photo missing on the state page: same photo as on the oklahoma-city page",
+  "source": "https://commons.wikimedia.org/wiki/File:Oklahoma_City_May_2016_31_%28Oklahoma_City_Museum_of_Art%29.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-OR",
+   "sights",
+   1,
+   "img"
+  ],
+  "old": null,
+  "new": "images/us/streets/salem.jpg",
+  "reason": "photo missing on the state page: same photo as on the salem page",
+  "source": "https://commons.wikimedia.org/wiki/File:Salem%20Oregon%20downtown%20State%20Street%20buildings.JPG"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-OR",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": null,
+  "new": "next/photos/us/hallie-ford-museum-of-art-us-or.jpg",
+  "reason": "photo missing on the state page: same photo as on the salem page",
+  "source": "https://commons.wikimedia.org/wiki/File:Hallie_Ford_Museum_of_Art_front_sign.JPG"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-PA",
+   "sights",
+   1,
+   "img"
+  ],
+  "old": null,
+  "new": "images/us/streets/harrisburg.jpg",
+  "reason": "photo missing on the state page: same photo as on the harrisburg page",
+  "source": "https://commons.wikimedia.org/wiki/File:Harrisburg_Market_Square_and_City_Government_Center.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-RI",
+   "sights",
+   1,
+   "img"
+  ],
+  "old": null,
+  "new": "images/us/streets/providence.jpg",
+  "reason": "photo missing on the state page: same photo as on the providence page",
+  "source": "https://commons.wikimedia.org/wiki/File:Weybosset_Street_view%2C_Providence%2C_Rhode_Island_%286x4%29.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-RI",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": null,
+  "new": "next/photos/us/rhode-island-school-of-design-museum-us-ri.jpg",
+  "reason": "photo missing on the state page: same photo as on the providence page",
+  "source": "https://commons.wikimedia.org/wiki/File:RISDEntranceJune07.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-SD",
+   "sights",
+   1,
+   "img"
+  ],
+  "old": null,
+  "new": "images/us/streets/pierre.jpg",
+  "reason": "photo missing on the state page: same photo as on the pierre page",
+  "source": "https://commons.wikimedia.org/wiki/File:Pierre%2C%20South%20Dakota%20%282022%29.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-TN",
+   "sights",
+   1,
+   "img"
+  ],
+  "old": null,
+  "new": "images/us/streets/nashville.jpg",
+  "reason": "photo missing on the state page: same photo as on the nashville page",
+  "source": "https://commons.wikimedia.org/wiki/File:New_Year%27s_Eve_downtown_Nashville_TN_31_December_2024_01.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-UT",
+   "sights",
+   1,
+   "img"
+  ],
+  "old": null,
+  "new": "images/us/streets/salt-lake-city.jpg",
+  "reason": "photo missing on the state page: same photo as on the salt-lake-city page",
+  "source": "https://commons.wikimedia.org/wiki/File:Salt_Lake_City_-_July_16,_2011.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-UT",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": null,
+  "new": "next/photos/us/natural-history-museum-of-utah-us-ut.jpg",
+  "reason": "photo missing on the state page: same photo as on the salt-lake-city page",
+  "source": "https://commons.wikimedia.org/wiki/File:Natural_History_Museum_of_Utah.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-VT",
+   "sights",
+   1,
+   "img"
+  ],
+  "old": null,
+  "new": "images/us/streets/montpelier.jpg",
+  "reason": "photo missing on the state page: same photo as on the montpelier page",
+  "source": "https://commons.wikimedia.org/wiki/File:Montpelier_Fire_Department_Main_Street_downtown_Montpelier_VT_August_2017.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-VA",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": null,
+  "new": "next/photos/us/virginia-museum-of-fine-arts-us-va.jpg",
+  "reason": "photo missing on the state page: same photo as on the richmond page",
+  "source": "https://commons.wikimedia.org/wiki/File:E201001_0049_03.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-WA",
+   "sights",
+   1,
+   "img"
+  ],
+  "old": null,
+  "new": "images/us/streets/olympia.jpg",
+  "reason": "photo missing on the state page: same photo as on the olympia page",
+  "source": "https://commons.wikimedia.org/wiki/File:Olympia%2C_WA_-_Olympia_National_Bank_Building_01.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-WA",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": null,
+  "new": "next/photos/us/percival-landing-park-us-wa.jpg",
+  "reason": "photo missing on the state page: same photo as on the olympia page",
+  "source": "https://commons.wikimedia.org/wiki/File:WA-Olympia-2012.10.05-181610-IMG_0020.JPG"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-WV",
+   "sights",
+   1,
+   "img"
+  ],
+  "old": null,
+  "new": "images/us/streets/charleston-wv.jpg",
+  "reason": "photo missing on the state page: same photo as on the charleston-wv page",
+  "source": "https://commons.wikimedia.org/wiki/File:Village_Place_233_Capitol_Street_downtown_Charleston_WV_July_2022.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-WI",
+   "sights",
+   1,
+   "img"
+  ],
+  "old": null,
+  "new": "images/us/streets/madison.jpg",
+  "reason": "photo missing on the state page: same photo as on the madison page",
+  "source": "https://commons.wikimedia.org/wiki/File:Madison%20August%202022%20089%20%28State%20Street%29.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-WI",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": null,
+  "new": "next/photos/us/chazen-museum-of-art-us-wi.jpg",
+  "reason": "photo missing on the state page: same photo as on the madison page",
+  "source": "https://commons.wikimedia.org/wiki/File:Chazen_Museum_of_Art_-_exterior.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-WY",
+   "sights",
+   1,
+   "img"
+  ],
+  "old": null,
+  "new": "images/us/streets/cheyenne.jpg",
+  "reason": "photo missing on the state page: same photo as on the cheyenne page",
+  "source": "https://commons.wikimedia.org/wiki/File:Downtown%20Cheyenne.jpg"
+ },
+ {
+  "file": "data",
+  "path": [
+   "states",
+   "US-WY",
+   "sights",
+   2,
+   "img"
+  ],
+  "old": null,
+  "new": "next/photos/us/wyoming-state-museum-us-wy.jpg",
+  "reason": "photo missing on the state page: same photo as on the cheyenne page",
+  "source": "https://commons.wikimedia.org/wiki/File:Wyoming_State_Museum.jpg"
  }
 ]
