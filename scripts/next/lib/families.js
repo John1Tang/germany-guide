@@ -4,7 +4,7 @@
 // note on purpose. Functions take a country's family data and cities.
 const { domainToUnicode } = require('url');
 const { esc, bi, pair } = require('./html');
-const { chart, source, topicVocab } = require('./sections');
+const { chart, source, textSources, topicVocab } = require('./sections');
 
 // Where a country's family data is: a config may name it (files.family, globals.family), else by convention.
 function familySource(cc, config) {
@@ -13,7 +13,7 @@ function familySource(cc, config) {
 }
 
 // A notable family is shown only with a source.
-const sourced = p => /^https?:\/\/\S+$/.test(p.source || '');
+const sourced = p => [p.source, ...(p.sources || []).map(s => s.url)].some(u => /^https?:\/\/\S+$/.test(u || ''));
 const hiddenCount = family => Object.values(family).reduce((n, f) => n + (f.powerful || []).filter(p => !sourced(p)).length, 0);
 
 /* ---------- source labels ---------- */
@@ -65,14 +65,16 @@ const NO_FAMILIES = ['Für diese Stadt haben wir noch keine Familie mit guter Qu
   'We have not yet found a well-sourced family for this city.'];
 
 // link: { href, de, en } of the country's list for this city. The data's leads are not shown: they are one
-// template per country with the city's name filled in.
-function cityTopic(fam, link) {
+// template per country with the city's name filled in. allSources (config.sourced): show every one of a
+// family's `sources`, not only its `source`.
+function cityTopic(fam, link, allSources) {
   if (!fam) return pair(...NO_SECTION);
   const shown = (fam.powerful || []).filter(sourced);
   const more = link ? '<p class="family-link"><a href="' + esc(link.href) + '">' + bi(link.de, link.en) + '</a></p>' : '';
   if (!shown.length) return pair(fam.powerfulUnavailableDe || NO_FAMILIES[0], fam.powerfulUnavailableEn || NO_FAMILIES[1]) + more;
   const cards = shown.map(p => '<article class="family"><h3>' + marked(p.name) + '</h3>' +
-    pair(p.originDe, p.originEn) + pair(p.aboutDe, p.aboutEn) + sourceLine(p) + '</article>').join('\n');
+    pair(p.originDe, p.originEn) + pair(p.aboutDe, p.aboutEn) +
+    (allSources && p.sources && p.sources.length ? textSources(p.sources) : sourceLine(p)) + '</article>').join('\n');
   return cards + (shown.length < 5 ? pair(fam.powerfulNoteDe, fam.powerfulNoteEn) : '') + topicVocab(fam.vocab) + more;
 }
 
@@ -92,7 +94,7 @@ function nameLists(family, order) {
   return out;
 }
 
-const UNITS = { '': null, 'Tel.-Einträge': 'telephone entries', Personen: 'people', Familien: 'families' };
+const UNITS = { '': null, 'Tel.-Einträge': 'telephone entries', Personen: 'people', Familien: 'families', Geburten: 'births' };
 const NO_RANKING = ['Eine belegte Top-10-Rangliste für diesen Ort liegt hier nicht vor.', 'A sourced top-10 ranking for this place is not available here.'];
 const rankName = (n, name) => (n.rank != null ? n.rank + '. ' : '') + name;
 

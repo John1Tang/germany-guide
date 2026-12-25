@@ -64,10 +64,19 @@
       place: ['Im Nordwesten Europas, auf Inseln vor dem Festland', 'In north-western Europe, on islands off the mainland'],
       greet: [['Hallo! Willkommen im Vereinigten Königreich.', 'Hello! Welcome to the United Kingdom.'],
         ['Schön, dass Sie hier sind! Nehmen Sie am besten einen Schirm mit.', 'Lovely to have you here! You had better take an umbrella with you.'],
-        ['In der Warteschlange kommt man leicht ins Gespräch, meistens über das Wetter.', 'It is easy to get talking in a queue, mostly about the weather.']] }
+        ['In der Warteschlange kommt man leicht ins Gespräch, meistens über das Wetter.', 'It is easy to get talking in a queue, mostly about the weather.']] },
+    // view: east of the middle, so that Italy's name clears the zoom buttons on a narrow phone
+    { cc: 'fr', id: 'FRA', de: 'Frankreich', en: 'France', total: 20, view: [4, 46.5, 2.5], label: [2.5, 46.8], at: [-1, -0.5, -7, 0],
+      in: 'Frankreich liegt in Westeuropa, zwischen Atlantik und Mittelmeer.', inEn: 'France is in Western Europe, between the Atlantic and the Mediterranean.',
+      place: ['In Westeuropa, zwischen Atlantik und Mittelmeer', 'In Western Europe, between the Atlantic and the Mediterranean'],
+      greet: [['Hallo! Willkommen in Frankreich.', 'Hello! Welcome to France.'],
+        ['Schön, dass Sie da sind! Möchten Sie zuerst ins Café oder auf den Markt?', 'Lovely that you are here! Would you like to go to a café first, or to the market?'],
+        ['Wer beim Betreten eines Ladens „Bonjour“ sagt, hat den ersten Schritt schon getan.', 'If you say “Bonjour” as you walk into a shop, you have already taken the first step.']] }
   ];
   var BY = {};
   LIST.forEach(function (c) { BY[c.cc] = c; });
+  // the number of countries as a word, in German and English
+  var WORDS = { 7: ['sieben', 'seven'], 8: ['acht', 'eight'], 9: ['neun', 'nine'], 10: ['zehn', 'ten'], 11: ['elf', 'eleven'], 12: ['zwölf', 'twelve'] }[LIST.length];
 
   /* ---------- small helpers ---------- */
   var RAD = Math.PI / 180;
@@ -2135,6 +2144,13 @@
     draw(); // setting the size cleared the canvas
   }
 
+  // tail: where to look, if there is a globe
+  function inviteText(tail) {
+    var p = $('p', invite);
+    $('[lang=de]', p).textContent = 'Wo liegt Spanien? Finden Sie ' + WORDS[0] + ' Länder' + tail[0] + '.';
+    $('[lang=en]', p).textContent = 'Where is Spain? Find ' + WORDS[1] + ' countries' + tail[1] + '.';
+  }
+
   function start() {
     greetings();
     progress();
@@ -2147,11 +2163,11 @@
     if (window.GG_WORLD_GEOJSON) startRenderer();
     if (!renderer) {
       hero.classList.add('w-noglobe');
-      $('[lang=de]', $('p', invite)).textContent = 'Wo liegt Spanien? Finden Sie sieben Länder.';
-      $('[lang=en]', $('p', invite)).textContent = 'Where is Spain? Find seven countries.';
+      inviteText(['', '']);
       return;
     }
 
+    inviteText([' auf dem Globus', ' on the globe']);
     makeLabels();
     globeEl.setAttribute('tabindex', '0');
     globeEl.setAttribute('role', 'application');

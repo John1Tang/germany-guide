@@ -5,7 +5,8 @@
 //   loadCountry(cc, opts?) -> { config, DATA, LIFE, FAMOUS, FAMILY }   fresh copies on every call
 // countries/<cc>-photos.json (replacement photos) is applied after the corrections.
 // A correction with "drop": true removes an item; drops run after everything else (see applyCorrections).
-// countries/<cc>-dialogues.json (a city's own dialogues) comes last and replaces DATA.cities[id].conversations[level].
+// countries/<cc>-dialogues.json (a city's own dialogues, and in "states" a region's) comes last and replaces
+// DATA.cities[id].conversations[level] and DATA.states[id].conversations[level].
 //
 //   speakerTable()           -> { role: English gloss }          every speaker a dialogue may use
 //
@@ -19,7 +20,7 @@ const SPEAKERS = require('./speakers');
 const { familySource } = require('./families');
 
 const ROOT = path.resolve(__dirname, '..', '..', '..');
-const ORDER = ['de', 'cn', 'us', 'es', 'it', 'ru', 'uk'];
+const ORDER = ['de', 'cn', 'us', 'es', 'it', 'ru', 'uk', 'fr'];
 const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
 
 function countriesDir(opts) {
@@ -227,12 +228,16 @@ function applyDialogues(data, json, label) {
     return o[key];
   };
   if (!isObject(json) || !isObject(json.cities)) fail('', 'missing "cities"');
-  for (const [id, levels] of Object.entries(json.cities)) {
-    if (!has(data.cities, id)) fail('cities.' + id, 'unknown city');
-    if (!isObject(levels)) fail('cities.' + id, 'expected levels A1 to C2');
-    for (const level of LEVELS) if (!has(levels, level)) fail('cities.' + id + '.' + level, 'level is missing');
+  if (has(json, 'states') && !isObject(json.states)) fail('states', 'expected regions');
+  const places = [['cities', 'unknown city'], ['states', 'unknown state']]
+    .flatMap(([kind, unknown]) => Object.entries(json[kind] || {}).map(([id, levels]) => ({ kind, unknown, id, levels })));
+  for (const { kind, unknown, id, levels } of places) {
+    const key = kind + '.' + id;
+    if (!has(data[kind], id)) fail(key, unknown);
+    if (!isObject(levels)) fail(key, 'expected levels A1 to C2');
+    for (const level of LEVELS) if (!has(levels, level)) fail(key + '.' + level, 'level is missing');
     for (const [level, d] of Object.entries(levels)) {
-      const at = 'cities.' + id + '.' + level;
+      const at = key + '.' + level;
       if (!LEVELS.includes(level)) fail(at, 'unknown level');
       const own = { title: text(d, 'title', at), titleEn: text(d, 'titleEn', at) };
       own.lines = list(d, 'lines', at).map((l, i) => {
@@ -242,9 +247,9 @@ function applyDialogues(data, json, label) {
         return { who, de: text(l, 'de', line), en: text(l, 'en', line) };
       });
       own.vocab = list(d, 'vocab', at).map((v, i) => ({ de: text(v, 'de', at + '.vocab[' + i + ']'), en: text(v, 'en', at + '.vocab[' + i + ']') }));
-      const city = data.cities[id];
-      city.conversations = city.conversations || {};
-      city.conversations[level] = own;
+      const place = data[kind][id];
+      place.conversations = place.conversations || {};
+      place.conversations[level] = own;
     }
   }
 }

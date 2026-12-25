@@ -38,5 +38,7 @@ module.exports = {
   'Hafenlogistiker': 'port logistics specialist', 'Meeresbiologin': 'marine biologist', 'Barista': 'barista', 'Mieter': 'tenant',
   'Vermieterin': 'landlady', 'Physikerin': 'physicist', 'Physiker': 'physicist', 'Händler': 'trader',
   'Urlauber': 'holidaymaker', 'Lektor': 'editor', 'Übersetzerin': 'translator', 'Freiwillige': 'volunteer',
-  'Begleiter': 'companion', 'Guide': 'guide', 'Denkmalpflegerin': 'heritage conservator'
+  'Begleiter': 'companion', 'Guide': 'guide', 'Denkmalpflegerin': 'heritage conservator',
+  'Dachdeckerin': 'roofer', 'Dolmetscherin': 'interpreter', 'Lotse': 'river pilot', 'Enkelin': 'granddaughter',
+  'Bekannter': 'acquaintance', 'Student': 'student', 'Tante': 'aunt', 'Rentner': 'pensioner', 'Kumpel': 'mate'
 };

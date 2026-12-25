@@ -16,7 +16,7 @@ const families = require('./lib/check-families');
 const REPO = path.resolve(__dirname, '..', '..');
 const HOME = path.join(REPO, 'next'); // where the pages live for resolving ../ links
 const CONFIGS = path.resolve(process.env.GG_COUNTRIES_DIR || path.join(__dirname, 'countries'));
-const COUNTRIES = ['de', 'cn', 'us', 'es', 'it', 'ru', 'uk'];
+const COUNTRIES = ['de', 'cn', 'us', 'es', 'it', 'ru', 'uk', 'fr'];
 const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
 const FIELDS = {
   science: ['Wissenschaft / Mathematik', 'Science / mathematics'],
@@ -34,6 +34,8 @@ const SCOPES = {
   'Macao SAR residential': ['Wohnimmobilien in der Sonderverwaltungszone Macau', 'Macao SAR residential'],
   'Kiel-Meimersdorf': ['Kiel-Meimersdorf', 'Kiel-Meimersdorf'],
   Trentino: ['Trentino', 'Trentino'],
+  france: ['Wert für ganz Frankreich', 'figure for all of France'],
+  agglomeration: ['Wert für den ganzen Großraum', 'figure for the whole metropolitan area'],
 };
 // speakers today's SPEAKER_EN does not know; a first name stands for itself and gets no gloss
 const MORE_SPEAKERS = {
@@ -67,6 +69,8 @@ const MORE_SPEAKERS = {
   'Vermieterin': 'landlady', 'Physikerin': 'physicist', 'Physiker': 'physicist', 'Händler': 'trader',
   'Urlauber': 'holidaymaker', 'Lektor': 'editor', 'Übersetzerin': 'translator', 'Freiwillige': 'volunteer',
   'Begleiter': 'companion', 'Guide': 'guide', 'Denkmalpflegerin': 'heritage conservator',
+  'Dachdeckerin': 'roofer', 'Dolmetscherin': 'interpreter', 'Lotse': 'river pilot', 'Enkelin': 'granddaughter',
+  'Bekannter': 'acquaintance', 'Student': 'student', 'Tante': 'aunt', 'Rentner': 'pensioner', 'Kumpel': 'mate',
 };
 // English that must not be left in German text: units as the data may spell them
 const ENGLISH_UNIT = /\/mo\b|\/month\b|\bthsd\b/;
@@ -270,10 +274,13 @@ function eq(where, el, str) {
 const headingIs = (h, de) => { const t = visible(h); return t === norm(de) || t.startsWith(norm(de) + ' '); };
 
 /* ---------- route: recomputed from today's map ---------- */
-function mapPositions(svgId) {
-  const html = fs.readFileSync(path.join(REPO, 'index.html'), 'utf8');
+// the file the country's map is in: today's page, or the SVG file its config names
+const mapSource = (config) => fs.readFileSync(path.join(REPO, config.svgFile || 'index.html'), 'utf8');
+function mapPositions(config) {
+  const svgId = config.svg;
+  const html = mapSource(config);
   const at = html.indexOf(`id="${svgId}"`);
-  if (at < 0) throw new Error(`index.html has no svg ${svgId}`);
+  if (at < 0) throw new Error(`${config.svgFile || 'index.html'} has no svg ${svgId}`);
   const svg = html.slice(html.lastIndexOf('<svg', at), html.indexOf('</svg>', at));
   const pos = new Map();
   for (const m of svg.matchAll(/<g\b[^>]*\bdata-city="([^"]+)"[^>]*>([\s\S]*?)<\/g>/g)) {
@@ -411,7 +418,7 @@ function checkFills(C, n, svg) {
     if (!fill) return fail(n, `map region ${p.attrs['data-state']} has no fill of site.css (data-f="${p.attrs['data-f']}")`);
     fillOf.set(p.attrs['data-state'], fill);
   }
-  const html = fs.readFileSync(path.join(REPO, 'index.html'), 'utf8');
+  const html = mapSource(C.config);
   const at = html.indexOf(`id="${C.config.svg}"`);
   const today = html.slice(at, html.indexOf('</svg>', at));
   const around = [...today.matchAll(/<rect\b[^>]*fill="(#[0-9a-f]{6})"/gi)].map((m) => ['the sea', m[1], 10])
@@ -438,9 +445,71 @@ function checkFills(C, n, svg) {
   }
 }
 
+/* ---------- city dots and their regions ---------- */
+// For a map from a file (svgFile) the dots come from the same coordinates as the projection check's, which
+// therefore cannot catch a city put in the wrong place: each dot must lie inside its own region's outline
+// (holes count as outside), or within 3 units of it (coast towns).
+const DOT_TOLERANCE = 3;
+function checkDots(C) {
+  const pos = mapPositions(C.config);
+  const rings = new Map(); // region id -> rings of [x, y]
+  for (const m of mapSource(C.config).matchAll(/<path\b[^>]*>/g)) {
+    const id = (/\sdata-state="([^"]+)"/.exec(m[0]) || [])[1];
+    const d = (/\sd="([^"]+)"/.exec(m[0]) || [])[1];
+    if (!id || !d) continue;
+    if (/[^MLZ\d\s.,-]/.test(d)) return fail(`${C.cc} map`, `outline of ${id} has other commands than M, L and Z`);
+    if (!rings.has(id)) rings.set(id, []);
+    for (const part of d.split('M').slice(1)) {
+      const n = (part.match(/-?\d+(?:\.\d+)?/g) || []).map(Number);
+      rings.get(id).push(Array.from({ length: n.length >> 1 }, (x, i) => [n[2 * i], n[2 * i + 1]]));
+    }
+  }
+  for (const [slug, city] of Object.entries(C.DATA.cities)) {
+    const p = pos.get(slug), outline = rings.get(city.state);
+    if (!p) continue; // computeRoute() has said so
+    if (!outline) { fail(`${C.cc} ${slug}`, `the map has no outline of its region ${city.state}`); continue; }
+    const [x, y] = p;
+    let inside = false, near = Infinity;
+    for (const ring of outline) {
+      ring.forEach(([x1, y1], i) => {
+        const [x2, y2] = ring[(i + 1) % ring.length];
+        if ((y1 > y) !== (y2 > y) && x < x1 + ((y - y1) / (y2 - y1)) * (x2 - x1)) inside = !inside;
+        const dx = x2 - x1, dy = y2 - y1;
+        const t = Math.max(0, Math.min(1, ((x - x1) * dx + (y - y1) * dy) / (dx * dx + dy * dy || 1)));
+        near = Math.min(near, Math.hypot(x - x1 - t * dx, y - y1 - t * dy));
+      });
+    }
+    if (!inside && near > DOT_TOLERANCE) fail(`${C.cc} ${slug}`, `dot is ${near.toFixed(1)} units outside its region ${city.state}`);
+  }
+}
+
+/* ---------- empty photo slots ---------- */
+// Not a failure, but it must be seen: a slot nobody filled passes every other check. A sourced country has
+// no photo in the population and housing topics.
+function reportEmptySlots(C) {
+  const empty = new Map(); // place or person list -> slot names
+  const slot = (place, name, img) => {
+    if (img) return;
+    if (!empty.has(place)) empty.set(place, []);
+    empty.get(place).push(name);
+  };
+  const items = (place, p) => ['sights', 'food'].forEach((t) => array(p[t]).forEach((it, i) => slot(place, `${t}[${i}]`, it.img)));
+  for (const [id, st] of Object.entries(C.DATA.states)) items(id, st);
+  const topics = ['culture', 'politics', 'education'].concat(C.config.sourced ? [] : ['people', 'housing']);
+  for (const [slug, city] of Object.entries(C.DATA.cities)) {
+    items(slug, city);
+    slot(slug, 'street', (city.streetView || {}).img);
+    for (const t of topics) slot(slug, t, ((C.LIFE[slug] || {})[t] || {}).img);
+    for (const sp of array((C.FAMOUS[slug] || {}).spans)) for (const p of array(sp.people)) slot(slug, `portrait ${p.name}`, p.img);
+  }
+  const slots = [...empty.values()].reduce((n, l) => n + l.length, 0);
+  console.log(`${C.cc} empty photo slots: ${slots} in ${empty.size} places`);
+  if (C.config.sourced) for (const [place, names] of empty) console.log(`  ${place}: ${names.join(', ')}`);
+}
+
 /* ---------- the map's credit line ---------- */
 // The projection each scripts/build_*_map.py uses (Germany's is documented in docs/02-map.md).
-const PROJECTION = { de: 'lambert', cn: 'albers', us: 'albers', es: 'albers', it: 'albers', ru: 'albers', uk: 'albers' };
+const PROJECTION = { de: 'lambert', cn: 'albers', us: 'albers', es: 'albers', it: 'albers', ru: 'albers', uk: 'albers', fr: 'lambert' };
 function checkMapCredit(C, n, doc) {
   const text = visible(one(one(doc, 'section.map-section'), 'p.map-credit'));
   const words = { lambert: [/Lambert/g, 'Lambert'], albers: [/Albers/g, 'Albers'] };
@@ -449,7 +518,7 @@ function checkMapCredit(C, n, doc) {
     const got = (text.match(re) || []).length;
     if (got !== want) fail(n, `map credit names the ${label} projection ${got} times, want ${want} (the map is ${PROJECTION[C.cc]})`);
   }
-  const html = fs.readFileSync(path.join(REPO, 'index.html'), 'utf8');
+  const html = mapSource(C.config);
   const today = html.slice(html.indexOf(`id="${C.config.svg}"`));
   const lakes = /<g class="lakes"[^>]*>\s*<path\b/.test(today.slice(0, today.indexOf('</svg>')));
   if (lakes !== /Seen\b|lakes\b/.test(text)) fail(n, lakes ? 'map credit does not name the lakes' : 'map credit names lakes, but the map draws none');
@@ -517,7 +586,7 @@ function checkGraticule(C, n, doc, svg) {
     return fail(`${C.cc} latitude/longitude`, `config has no ${what} yet (map lines and numbers unchecked)`);
   }
   const w = `${n} latitude/longitude`;
-  const dots = mapPositions(C.config.svg);
+  const dots = mapPositions(C.config);
 
   /* the projection, proven with every city's real coordinates against its dot on today's map */
   const errors = g.areas.map(() => []);
@@ -648,6 +717,7 @@ function readList(name) {
   try { return JSON.parse(fs.readFileSync(file, 'utf8').replace(/^\ufeff/, '')); } catch (e) { fail(name, 'not valid JSON'); return []; }
 }
 const isImage = (v) => typeof v === 'string' && /\.(jpe?g|png|webp)$/i.test(v);
+const imagesIn = (v) => (isImage(v) ? [v] : v && typeof v === 'object' ? Object.values(v).flatMap(imagesIn) : []);
 /* ---------- the cities' own dialogues ---------- */
 const LINE_LIMITS = { A1: [6, 8], A2: [7, 10], B1: [8, 14], B2: [9, 16], C1: [8, 18], C2: [8, 18] }; // [lines, words per line]
 const REPEAT_LIMIT = 5; // percent of an own-dialogue city's lines that other cities may also have
@@ -660,7 +730,11 @@ const OWN_CITIES = {
   it: ['roma', 'milano', 'firenze', 'venezia', 'napoli', 'palermo'],
   ru: ['moscow', 'saint-petersburg', 'kazan', 'yekaterinburg', 'irkutsk', 'vladivostok'],
   uk: ['london', 'edinburgh', 'manchester', 'cardiff', 'belfast'],
+  fr: ['paris', 'lyon', 'marseille', 'toulouse', 'nice', 'nantes', 'montpellier', 'strasbourg', 'bordeaux', 'lille', 'rennes', 'dijon',
+    'orleans', 'rouen', 'ajaccio', 'basse-terre', 'fort-de-france', 'cayenne', 'saint-denis', 'mamoudzou'],
 };
+// the countries in which every region must have its own dialogues too
+const OWN_ALL_STATES = ['fr'];
 const object = (v) => (v && typeof v === 'object' && !Array.isArray(v) ? v : {});
 const array = (v) => (Array.isArray(v) ? v : []);
 const words = (s) => String(s || '').split(/\s+/).filter((w) => /[\p{L}\d]/u.test(w)).length;
@@ -676,9 +750,10 @@ function dialogueFile(cc) {
   }
   return dialogueFiles.get(cc);
 }
-// every city/level of a dialogue file
-const ownDialogues = (cc) => Object.entries(object((dialogueFile(cc) || {}).cities))
-  .flatMap(([city, levels]) => Object.entries(object(levels)).map(([level, d]) => ({ cc, city, level, d: object(d) })));
+// every city/level and region/level of a dialogue file; `group` is the DATA key
+const ownDialogues = (cc) => [['cities', 'city'], ['states', 'state']].flatMap(([group, kind]) =>
+  Object.entries(object((dialogueFile(cc) || {})[group]))
+    .flatMap(([id, levels]) => Object.entries(object(levels)).map(([level, d]) => ({ cc, group, kind, id, level, d: object(d) }))));
 
 // The files themselves, before the loader sees them.
 function checkDialogueFile(cc, speakerEn) {
@@ -688,15 +763,19 @@ function checkDialogueFile(cc, speakerEn) {
     if ((OWN_CITIES[cc] || []).length) fail(name, 'file is missing');
     return;
   }
-  const cities = object(json.cities);
-  if (!Object.keys(cities).length) return fail(name, 'not valid JSON with "cities"');
-  let known = {};
-  try { known = rawPack({ ...require(path.join(CONFIGS, `${cc}.js`)), cc }).data.cities; } catch (e) { fail(name, `city list not readable: ${e.message}`); }
+  const own = { city: object(json.cities), state: object(json.states) };
+  if (!Object.keys(own.city).length) return fail(name, 'not valid JSON with "cities"');
+  let known = { city: {}, state: {} };
+  try {
+    const data = rawPack({ ...require(path.join(CONFIGS, `${cc}.js`)), cc }).data;
+    known = { city: data.cities, state: data.states };
+  } catch (e) { fail(name, `city list not readable: ${e.message}`); }
   const text = (where, o, key) => { if (typeof o[key] !== 'string' || !o[key].trim()) fail(where, `"${key}" is missing`); };
   const straight = (where, o, keys) => { for (const key of keys) if (/["']/.test(o[key] || '')) fail(where, `straight quote in "${key}"`); };
   // the loader's roles: js/app.js SPEAKER_EN plus lib/speakers.js, so MORE_SPEAKERS above cannot drift from it
   const loaderRoles = require('./lib/data.js').speakerTable();
-  for (const city of OWN_CITIES[cc] || []) if (!Object.prototype.hasOwnProperty.call(cities, city)) fail(`${name} ${city}`, 'main city is missing');
+  for (const city of OWN_CITIES[cc] || []) if (!Object.prototype.hasOwnProperty.call(own.city, city)) fail(`${name} ${city}`, 'main city is missing');
+  if (OWN_ALL_STATES.includes(cc)) for (const id of Object.keys(known.state)) if (!Object.prototype.hasOwnProperty.call(own.state, id)) fail(`${name} ${id}`, 'region is missing');
 
   // lines of all other own dialogues, of every country
   const elsewhere = new Map();
@@ -704,19 +783,21 @@ function checkDialogueFile(cc, speakerEn) {
     for (const l of array(x.d.lines)) {
       const de = norm(object(l).de);
       if (!elsewhere.has(de)) elsewhere.set(de, new Set());
-      elsewhere.get(de).add(`${x.cc} ${x.city} ${x.level}`);
+      elsewhere.get(de).add(`${x.cc} ${x.id} ${x.level}`);
     }
   }
-  for (const [city, levels] of Object.entries(cities)) {
-    if (!Object.prototype.hasOwnProperty.call(known, city)) fail(`${name} ${city}`, 'unknown city');
-    for (const lv of LEVELS) if (!object(levels)[lv]) fail(`${name} ${city} ${lv}`, 'level is missing');
-    for (const lv of Object.keys(object(levels))) if (!LEVELS.includes(lv)) fail(`${name} ${city} ${lv}`, 'unknown level');
-    for (const lv of LEVELS) if (!array(json.plan).some((p) => object(p).city === city && object(p).level === lv)) fail(`${name} ${city} ${lv}`, 'no plan entry');
-    if (!array(json.facts).some((f) => object(f).city === city)) fail(`${name} ${city}`, 'no fact for this city');
+  for (const kind of ['city', 'state']) {
+    for (const [id, levels] of Object.entries(own[kind])) {
+      if (!Object.prototype.hasOwnProperty.call(known[kind], id)) fail(`${name} ${id}`, `unknown ${kind}`);
+      for (const lv of LEVELS) if (!object(levels)[lv]) fail(`${name} ${id} ${lv}`, 'level is missing');
+      for (const lv of Object.keys(object(levels))) if (!LEVELS.includes(lv)) fail(`${name} ${id} ${lv}`, 'unknown level');
+      for (const lv of LEVELS) if (!array(json.plan).some((p) => object(p)[kind] === id && object(p).level === lv)) fail(`${name} ${id} ${lv}`, 'no plan entry');
+      if (!array(json.facts).some((f) => object(f)[kind] === id)) fail(`${name} ${id}`, `no fact for this ${kind}`);
+    }
   }
-  for (const { city, level, d } of ownDialogues(cc)) {
+  for (const { id, level, d } of ownDialogues(cc)) {
     if (!LINE_LIMITS[level]) continue;
-    const w = `${name} ${city} ${level}`;
+    const w = `${name} ${id} ${level}`;
     const [count, longest] = LINE_LIMITS[level];
     text(w, d, 'title');
     text(w, d, 'titleEn');
@@ -734,7 +815,7 @@ function checkDialogueFile(cc, speakerEn) {
       const n = words(l.de);
       if (n > longest) fail(lw, `${n} words, limit ${longest}`);
       // as in the drafts' lint: greetings of one or two words may come again
-      const others = [...(elsewhere.get(norm(l.de)) || [])].filter((o) => o !== `${cc} ${city} ${level}`);
+      const others = [...(elsewhere.get(norm(l.de)) || [])].filter((o) => o !== `${cc} ${id} ${level}`);
       if (n > 2 && others.length) fail(lw, `the same line is in the own dialogue ${others[0]}: "${norm(l.de).slice(0, 60)}"`);
     });
     const vocab = array(d.vocab);
@@ -749,21 +830,22 @@ function checkDialogueFile(cc, speakerEn) {
     const f = object(raw), w = `${name} facts[${i}]`;
     if (typeof f.claim !== 'string' || !f.claim.trim()) fail(w, '"claim" is missing');
     if (!/^https:\/\/\S+$/.test(f.source || '')) fail(w, `source is not an https URL: ${JSON.stringify(f.source)}`);
-    if (!Object.prototype.hasOwnProperty.call(cities, f.city) || !Object.prototype.hasOwnProperty.call(known, f.city)) fail(w, `unknown city ${JSON.stringify(f.city)}`);
-    else if (!LEVELS.includes(f.level) || !object(cities[f.city])[f.level]) fail(w, `unknown level ${JSON.stringify(f.level)} of ${f.city}`);
+    const kind = 'state' in f ? 'state' : 'city', id = f[kind];
+    if (!Object.prototype.hasOwnProperty.call(own[kind], id) || !Object.prototype.hasOwnProperty.call(known[kind], id)) fail(w, `unknown ${kind} ${JSON.stringify(id)}`);
+    else if (!LEVELS.includes(f.level) || !object(own[kind][id])[f.level]) fail(w, `unknown level ${JSON.stringify(f.level)} of ${id}`);
   });
 }
 
 // What the loader gave must be what the file says.
 function checkDialoguesApplied(C) {
-  for (const { cc, city, level, d } of ownDialogues(C.cc)) {
+  for (const { cc, group, id, level, d } of ownDialogues(C.cc)) {
     const want = {
       title: d.title, titleEn: d.titleEn,
       lines: array(d.lines).map((l) => ({ who: l.who, de: l.de, en: l.en })),
       vocab: array(d.vocab).map((v) => ({ de: v.de, en: v.en })),
     };
-    const got = at(C.DATA.cities, [city, 'conversations', level]);
-    if (JSON.stringify(got) !== JSON.stringify(want)) fail(`${cc}-dialogues.json ${city} ${level}`, 'dialogue is not applied by the loader');
+    const got = at(C.DATA[group], [id, 'conversations', level]);
+    if (JSON.stringify(got) !== JSON.stringify(want)) fail(`${cc}-dialogues.json ${id} ${level}`, 'dialogue is not applied by the loader');
   }
 }
 
@@ -779,16 +861,16 @@ function allData() {
 }
 
 // An own title is used once in its country. The main cities' lines (the start city, the cities the map names
-// first, the cities with own dialogues) are counted against the cities of all seven countries.
+// first, the cities with own dialogues, the regions with own ones) are counted against the places of all countries.
 function checkDialogueRepeats(C) {
-  const own = new Set(ownDialogues(C.cc).map((x) => x.city));
+  const own = new Set(ownDialogues(C.cc).map((x) => x.id)); // city slugs and region ids never collide
   const titles = new Map();
   for (const [kind, list] of [['city', C.DATA.cities], ['state', C.DATA.states]]) {
     for (const [id, place] of Object.entries(list)) {
       for (const [lv, c] of Object.entries(place.conversations || {})) {
         const t = norm(c.title);
         if (!titles.has(t)) titles.set(t, []);
-        titles.get(t).push({ who: `${kind} ${id} ${lv}`, own: kind === 'city' && own.has(id) });
+        titles.get(t).push({ who: `${kind} ${id} ${lv}`, own: own.has(id) });
       }
     }
   }
@@ -799,18 +881,21 @@ function checkDialogueRepeats(C) {
   const where = new Map(); // line -> the cities that have it
   const linesOf = (city) => Object.values(city.conversations || {}).flatMap((c) => c.lines.map((l) => norm(l.de)));
   for (const [cc, data] of allData()) {
-    for (const [id, city] of Object.entries(data.cities)) {
+    // the cities, and the regions that have dialogues of their own
+    const regions = ownDialogues(cc).filter((x) => x.kind === 'state' && data.states[x.id]).map((x) => [x.id, data.states[x.id]]);
+    for (const [id, city] of Object.entries(data.cities).concat([...new Map(regions)])) {
       for (const line of linesOf(city)) {
         if (!where.has(line)) where.set(line, new Set());
         where.get(line).add(`${cc}/${id}`);
       }
     }
   }
-  const main = Object.keys(C.DATA.cities).filter((id) => own.has(id) || id === C.config.startCity || majorRank(C.cc, id) < Infinity);
+  const main = Object.keys(C.DATA.cities).filter((id) => own.has(id) || id === C.config.startCity || majorRank(C.cc, id) < Infinity)
+    .concat(Object.keys(C.DATA.states).filter((id) => own.has(id)));
   let repeated = 0, total = 0;
   const each = [];
   for (const id of main) {
-    const lines = linesOf(C.DATA.cities[id]);
+    const lines = linesOf(C.DATA.cities[id] || C.DATA.states[id]);
     const n = lines.filter((line) => [...(where.get(line) || [])].some((x) => x !== `${C.cc}/${id}`)).length;
     repeated += n;
     total += lines.length;
@@ -819,7 +904,7 @@ function checkDialogueRepeats(C) {
     each.push(`${id} ${n}/${lines.length}`);
     if (share > REPEAT_LIMIT) fail(`${C.cc} ${id}`, `${n} of ${lines.length} lines (${share.toFixed(1)} %) are also in other cities, limit ${REPEAT_LIMIT} %`);
   }
-  console.log(`${C.cc} repeated lines: ${repeated}/${total} (${((100 * repeated) / (total || 1)).toFixed(1)} %) of ${main.length} main cities' lines are also in other cities; own dialogues: ${each.join(', ') || 'none'}`);
+  console.log(`${C.cc} repeated lines: ${repeated}/${total} (${((100 * repeated) / (total || 1)).toFixed(1)} %) of ${main.length} main places' lines are also in other places; own dialogues: ${each.join(', ') || 'none'}`);
 }
 
 // The drops of a corrections file, worked out from the raw data: names are checked there, each item is found
@@ -865,7 +950,7 @@ function checkCorrections(C, loaded) {
     const now = rawPack(loaded.config);
     const applied = []; // value entries to find in what the loader gave
     // an own dialogue replaces whatever a correction did to that conversation
-    const overridden = (c) => c.file === 'data' && c.path[0] === 'cities' && c.path[2] === 'conversations' && own.some((x) => x.city === c.path[1] && x.level === c.path[3]);
+    const overridden = (c) => c.file === 'data' && c.path[2] === 'conversations' && own.some((x) => x.group === c.path[0] && x.id === c.path[1] && x.level === c.path[3]);
     const key = (c) => `${c.file}\n${c.path.join('\n')}\n`;
     list.forEach((c, i) => {
       const before = at(now[c.file], c.path);
@@ -893,8 +978,8 @@ function checkCorrections(C, loaded) {
         }
       }
     }
-    for (const { city, level } of own) {
-      for (const l of array(object(at(now.data, ['cities', city, 'conversations', level])).lines)) {
+    for (const { group, id, level } of own) {
+      for (const l of array(object(at(now.data, [group, id, 'conversations', level])).lines)) {
         if (l.de.length >= 30 && !current.includes(JSON.stringify(l.de).slice(1, -1))) replaced.push(norm(l.de));
       }
     }
@@ -910,9 +995,13 @@ function checkCorrections(C, loaded) {
   C.goneImages = new Map(gone.filter((c) => isImage(c.old)).map((c) => c.old).concat(lost.filter(isImage))
     .map((v) => [path.resolve(REPO, v), v]));
   C.replaced = new Set(photos.map((c) => path.resolve(REPO, String(c.new))));
-  if (photos.length) checkCredits(C, photos);
+  // photos the data takes from next/photos/<cc>/ itself, not through the overlay, are credited the same way
+  const inData = [...new Set(imagesIn(pack))].filter((v) => v.startsWith(`next/photos/${C.cc}/`) && !photos.some((c) => c.new === v))
+    .map((v) => ({ new: v, w: `${C.cc} data` }));
+  if (photos.length || inData.length) checkCredits(C, photos.concat(inData));
 }
-// every replacement photo: the file, and author, licence and Commons page in both credit files
+// every photo of next/photos/<cc>/: the file, and author, licence (with its address unless public domain)
+// and Commons page in both credit files
 function checkCredits(C, photos) {
   const folder = `next/photos/${C.cc}/`;
   let credits = [];
@@ -939,11 +1028,14 @@ function checkCredits(C, photos) {
     if (!author) fail(c.w, `credit for ${base} has no author`);
     if (!licence) fail(c.w, `credit for ${base} has no licence`);
     else if (!/^(public domain|pd\b|cc0|cc[ -]by([ -]sa)?\b(?![ -](nc|nd)))/i.test(licence.trim())) fail(c.w, `licence "${licence}" is not PD, CC0, CC BY or CC BY-SA`);
+    const free = /^(public domain|pd\b|cc0)/i.test(String(licence || '').trim());
+    const address = free ? '' : pick(credit, 'licenceUrl', 'licenseUrl');
+    if (licence && !free && !/^https?:\/\/\S+$/.test(address || '')) fail(c.w, `credit for ${base} has no licence address`);
     if (!page) fail(c.w, `credit for ${base} has no Commons file page`);
     const line = md.find((l) => l.includes(c.new));
     if (!line) { fail(mdName, `no line for ${base}`); continue; }
     const text = unescaped(line).replace(/_/g, ' ');
-    for (const [what, v] of [['author', author], ['licence', licence], ['Commons page', page]]) {
+    for (const [what, v] of [['author', author], ['licence', licence], ['licence address', address], ['Commons page', page]]) {
       if (v && !text.includes(unescaped(v).replace(/_/g, ' ').replace(/\|/g, ' ').trim())) fail(mdName, `line for ${base} lacks the ${what}`);
     }
   }
@@ -1045,6 +1137,8 @@ function checkGeneric(C, page) {
     if (k.text !== undefined && /^\s*null\s*$/.test(k.text) && el.tag !== 'script') fail(name, `text "null" in <${el.tag}>`);
   }
   const bodyText = visible(body);
+  if (C.cc === 'fr' && bodyText.includes('Bundeswert')) fail(name, '"Bundeswert" on a French page: give the source the scope "france" or "city"');
+  if (C.cc === 'fr' && /Kaltmiete/i.test(bodyText)) fail(name, '"Kaltmiete" on a French page: French rents are not German cold rents');
   for (const s of C.gone) if (bodyText.includes(s)) fail(name, `text replaced by a correction or an own dialogue is still there: "${s.slice(0, 70)}"`);
   checkRefs(C, page);
 }
@@ -1089,12 +1183,13 @@ function checkRefs(C, { name, doc, ids }) {
       if (ref.startsWith('#')) { if (!ids.has(hash)) fail(name, `${a}="${ref}" has no matching id`); continue; }
       const file = locate(ref, C.dir);
       if (isLink && file === path.join(REPO, 'index.html')) {
+        if (C.config && C.config.noOldSite) fail(name, `link to today's site, which does not have this country: ${ref}`);
         let p = el.parent;
         while (p && !matches(p, 'footer.site-footer')) p = p.parent;
         if (!p) fail(name, `link to today's site outside the footer: ${ref}`);
         if (hash !== `country=${C.cc}`) fail(name, `link to today's site should be #country=${C.cc}: ${ref}`);
       }
-      if (!exists(file)) {
+      if (!exists(file) && !(C.noPhotos && isLink && file === path.join(NEXT, 'img', C.cc, 'ATTRIBUTION.md'))) {
         const other = isLink && C.foreign.has(ref.split('#')[0]);
         if (other && !strict) warn(`${C.cc}: link target not built yet: ${ref}`);
         else fail(name, `${a} target does not exist: ${ref}`);
@@ -1173,6 +1268,23 @@ function vocabList(where, items, vocab, extra) {
     if (!one(li, 'span.de[lang=de]')) fail(where, 'vocab item without span.de[lang=de]');
     if (extra) extra(li);
     else if ('hidden' in li.attrs) fail(where, 'topic vocab item is hidden');
+  }
+}
+
+// config.sourced: a factual text shows the pages it rests on, in the data's order
+function checkTextSources(C, where, el, list) {
+  if (!C.config.sourced) return;
+  const wanted = array(list).map(object);
+  if (!wanted.some((s) => /^https:\/\/\S+$/.test(s.url || ''))) return fail(where, 'no https source in the data');
+  // a region's head also holds its note with that note's own line
+  const lines = all(el, 'p.text-source').filter((p) => p.parent === el || !matches(p.parent, 'div.state-note'));
+  if (lines.length !== 1) return fail(where, `${lines.length} source lines (p.text-source), want 1`);
+  const links = all(lines[0], 'a').map((a) => a.attrs.href);
+  if (links.join(' ') !== wanted.map((s) => s.url).join(' ')) fail(where, `source links are [${links.join(' ').slice(0, 120)}], data gives [${wanted.map((s) => s.url).join(' ').slice(0, 120)}]`);
+  for (const s of wanted) {
+    if (!norm(s.name)) fail(where, `source without a name: ${s.url}`);
+    has(where, lines[0], s.name);
+    if (s.year) has(where, lines[0], `(${s.year})`);
   }
 }
 
@@ -1290,6 +1402,7 @@ function checkItems(C, n, doc, place, again) {
       has(w, a, it.en);
       speakIn(w, a, 'de', it.noteDe);
       speakIn(w, a, 'en', it.note);
+      checkTextSources(C, w, a, it.sources);
       hasImg(C, w, a, it.img, it === again);
     });
   }
@@ -1321,15 +1434,29 @@ function checkCityTopics(C, n, doc, city, life, famous) {
   const strs = (t, ...list) => list.forEach((s) => has(W(t), T(t), s));
   const tvocab = (t, vocab) => vocabList(W(t), all(T(t), 'ul.topic-vocab').flatMap((u) => children(u, 'li.vocab-item')), vocab || []);
 
+  // config.sourced: no figure may fall back to the wording written for German states
+  const needs = (t, o, keys) => {
+    if (C.config.sourced) for (const k of keys) if (o[k] === undefined || o[k] === null || o[k] === '') fail(W(t), `"${k}" is missing`);
+  };
+  const po = life.politics || {}, pp = life.people || {}, ho = life.housing || {};
+  needs('politics', po, ['electionLabelDe', 'electionLabelEn', 'electionSrcName', 'electionSrcUrl', 'chartNoteDe', 'chartNoteEn',
+    'srcNoteDe', 'srcNoteEn', 'electionScope']);
+  if (C.config.sourced && !array(po.results).length) fail(W('politics'), '"results" is missing');
+  if (pp.localPct != null) needs('people', pp, ['localLabelDe', 'localLabelEn', 'foreignLabelDe', 'foreignLabelEn']);
+  if (ho.rentColdPerSqm != null) needs('housing', ho, ['rentLabelDe', 'rentLabelEn']);
+  if (ho.buyAptPerSqm || ho.buyPerSqm) needs('housing', ho, ['buyLabelDe', 'buyLabelEn']);
+
   const sv = city.streetView || {};
   strs('street', sv.title, sv.titleEn);
   both('street', sv.briefingDe, sv.briefing);
+  checkTextSources(C, W('street'), T('street'), sv.sources);
   hasImg(C, W('street'), T('street'), sv.img, true);
 
   const c = life.culture || {};
   both('culture', c.leadDe, c.leadEn);
   both('culture', c.mainstreamDe, c.mainstreamEn);
   both('culture', c.subDe, c.subEn);
+  checkTextSources(C, W('culture'), T('culture'), c.sources);
   hasImg(C, W('culture'), T('culture'), c.img);
   tvocab('culture', c.vocab);
 
@@ -1337,6 +1464,7 @@ function checkCityTopics(C, n, doc, city, life, famous) {
   const p = life.politics || {};
   both('politics', p.rulesDe, p.rulesEn);
   both('politics', p.leaningDe, p.leaningEn);
+  checkTextSources(C, W('politics'), T('politics'), p.sources);
   strs('politics', p.electionLabelDe, p.electionLabelEn);
   hasImg(C, W('politics'), T('politics'), p.img);
   if (p.mode === 'diagram' && p.structure && p.structure.length) {
@@ -1359,6 +1487,7 @@ function checkCityTopics(C, n, doc, city, life, famous) {
   const pe = life.people || {};
   strs('people', textOr(pe.titleDe, 'Bevölkerung (Staatsangehörigkeit)'), textOr(pe.titleEn, 'Population by nationality'));
   both('people', pe.leadDe, pe.leadEn);
+  checkTextSources(C, W('people'), T('people'), pe.sources);
   hasImg(C, W('people'), T('people'), pe.img);
   const groups = pe.groups || [];
   const groupRows = [groups.map((g) => [g.de, g.en, g.pct]), ' %'];
@@ -1388,10 +1517,12 @@ function checkCityTopics(C, n, doc, city, life, famous) {
 
   checkHousing(C, W('housing'), T('housing'), life.housing || {}, strs, both);
   tvocab('housing', (life.housing || {}).vocab);
+  checkTextSources(C, W('housing'), T('housing'), (life.housing || {}).sources);
 
   const e = life.education || {};
   both('education', e.leadDe, e.leadEn);
   both('education', e.noteDe, e.noteEn);
+  checkTextSources(C, W('education'), T('education'), e.sources);
   hasImg(C, W('education'), T('education'), e.img);
   const steps = children(one(T('education'), 'ol.edu-path'), 'li');
   if (steps.length !== (e.path || []).length) fail(W('education'), `ol.edu-path has ${steps.length} steps, data has ${(e.path || []).length}`);
@@ -1449,7 +1580,8 @@ function checkHousing(C, w, sec, h, strs, both) {
       unitHeading(w, sec, 'Kaufpreise', 'Purchase prices', textOr(h.buyUnit, '€/m²'));
       charts(w, sec, [rent, [buy, buyUnit]]);
       sources(w, sec, [h.rentSrc, h.buySrc]);
-      if (!h.buyHousePerSqm) note('Ein Haus-Kaufpreis €/m² ist in dieser Quelle für die Stadt nicht ausgewiesen.', 'A house purchase price €/m² is not given for this city in this source.');
+      if (!h.buyHousePerSqm && !h.noHouseNote) note('Ein Haus-Kaufpreis €/m² ist in dieser Quelle für die Stadt nicht ausgewiesen.', 'A house purchase price €/m² is not given for this city in this source.');
+      if (h.noHouseNote && /Ein Haus-Kaufpreis|A house purchase price/.test(visible(sec))) fail(w, 'the data says noHouseNote, but the house-price sentence is shown');
     } else if (C.cc === 'de' && !h.skipNationalCompare) {
       charts(w, sec, [rent,
         [[['Stadt Angebotsmiete', 'City asking rent', h.rentColdPerSqm], ['Deutschland Angebotsmiete', 'Germany asking rent', h.nationalRentPerSqm || 0]], ' €'],
@@ -1500,7 +1632,7 @@ function checkYears(where, person, meta) {
 }
 function checkFamous(C, n, t, F, strs, speak, tvocab) {
   const w = `${n} #topic-famous`;
-  strs('famous', F.cityDe, F.cityEn, String(F.startYear));
+  strs('famous', ...[F.cityDe, F.cityEn].filter(Boolean), String(F.startYear));
   speak('famous', 'de', F.leadDe); speak('famous', 'en', F.leadEn);
   tvocab('famous', F.vocab);
   const got = all(one(t, 'div.field-filter'), 'button[data-action=field]').map((b) => b.attrs['data-field']).join();
@@ -1546,6 +1678,8 @@ function checkFamous(C, n, t, F, strs, speak, tvocab) {
       hasImg(C, pw, a, person.img);
       if (!one(a, 'img') && !one(a, '.placeholder')) fail(pw, 'no portrait and no placeholder');
       hasLink(pw, a, person.source);
+      checkTextSources(C, pw, a, person.sources);
+      if (C.config.sourced && person.source !== object(array(person.sources)[0]).url) fail(pw, '"source" is not the first of its "sources"');
     }
   }
   // Empty periods: today's site merges neighbours into one range; a list of the single periods shows the same figures.
@@ -1566,7 +1700,7 @@ function checkFamous(C, n, t, F, strs, speak, tvocab) {
 }
 
 // the page helpers lib/check-families.js works with
-const FAMILY_HELPERS = { fail, all, one, visible, norm, speakIn, german };
+const FAMILY_HELPERS = { fail, all, one, visible, norm, speakIn, german, checkTextSources };
 
 /* ---------- place pages ---------- */
 const stateKey = (C, id) => (C.cc === 'de' ? '' : `${C.cc}/`) + `state-${id}`;
@@ -1617,6 +1751,7 @@ function checkHead(C, page, place, img) {
   else if (img && meant(C, photo.attrs.src) !== path.resolve(REPO, img)) fail(n, `place photo is ${photo.attrs.src}, want ${img}`);
   eq(`${n} p.tagline`, one(head, 'p.tagline[lang=de]'), place.taglineDe);
   eq(`${n} p.tagline-en`, one(head, 'p.tagline-en'), place.tagline);
+  checkTextSources(C, `${n} tagline`, head, place.taglineSources);
 }
 const worldCrumb = (C) => [`${C.up}world.html`, 'Welt', 'World'];
 
@@ -1673,6 +1808,7 @@ function checkState(C, page, id) {
   if ((C.config.cityStates || []).includes(id)) { has(n, main, 'Stadtstaat'); has(n, main, 'city-state'); }
   has(`${n} state note`, main, st.noteDe);
   has(`${n} state note`, main, st.noteEn);
+  if (st.noteDe || st.noteEn) checkTextSources(C, `${n} state note`, one(main, 'div.state-note'), st.noteSources);
   checkConversations(C, n, doc, st);
   const cities = C.route.filter((s) => C.DATA.cities[s].state === id);
   if (cities.length) checkNext(C, page, `${cities[0]}.html`, C.DATA.cities[cities[0]].name, C.DATA.cities[cities[0]].nameEn);
@@ -1776,7 +1912,8 @@ function checkHome(C, page) {
   if (!navRefs.has(`${C.up}world.html`)) fail(n, `nav.countries lacks ${C.up}world.html`);
   const old = `${C.up}../index.html#country=${C.cc}`;
   const quiet = all(doc, 'a').filter((a) => href(a) === old);
-  if (quiet.length !== 1) fail(n, `footer needs exactly one link ${old}, found ${quiet.length}`);
+  const links_ = C.config.noOldSite ? 0 : 1;
+  if (quiet.length !== links_) fail(n, `footer needs ${links_ ? 'exactly one' : 'no'} link ${old}, found ${quiet.length}`);
   const text = visible(one(doc, 'main'));
   for (const marker of ['Neue Version', 'New version', 'aktuelle Version', 'current version']) {
     if (text.includes(marker)) fail(n, `"${marker}" marker still on the home page`);
@@ -1819,14 +1956,18 @@ function checkCountry(cc, shared, speakerEn) {
     disputed: new Set(Object.keys(DATA.states).filter((id) => /umstritten/i.test(DATA.states[id].name))),
     dataText: JSON.stringify([DATA, LIFE, FAMOUS, FAMILY]),
     manifest: {},
+    // a trial build (--dir) of a country whose data names no photo yet has no manifest and no credit list
+    noPhotos: dirAt >= 0 && !imagesIn([DATA, LIFE, FAMOUS, FAMILY]).length,
   };
   C.foreign = new Set(COUNTRIES.filter((id) => id !== cc).map(C.homeOf).concat(`${up}world.html`));
-  C.route = computeRoute(Object.keys(DATA.cities), mapPositions(config.svg), config.startCity);
+  C.route = computeRoute(Object.keys(DATA.cities), mapPositions(config), config.startCity);
   checkCorrections(C, loaded);
   checkDialoguesApplied(C);
   checkDialogueRepeats(C);
+  if (config.svgFile) checkDots(C);
+  reportEmptySlots(C);
   const manifestRel = [`img/${cc}/manifest.json`].concat(cc === 'de' ? ['img/manifest.json'] : []).find((f) => fs.existsSync(path.join(NEXT, f)));
-  if (!manifestRel) fail(cc, `photo manifest next/img/${cc}/manifest.json is missing`);
+  if (!manifestRel) { if (!C.noPhotos) fail(cc, `photo manifest next/img/${cc}/manifest.json is missing`); }
   else {
     try { C.manifest = JSON.parse(fs.readFileSync(path.join(NEXT, manifestRel), 'utf8')); } catch (e) { fail(manifestRel, 'not valid JSON'); }
     for (const [key, list] of Object.entries(C.manifest)) {
@@ -1877,6 +2018,55 @@ function listFiles(dir) {
   }
   return out;
 }
+// The World page's figures (typed in world.html, listed in world.js) must be the data's.
+const NUMBER_WORDS = { 6: ['sechs', 'six'], 7: ['sieben', 'seven'], 8: ['acht', 'eight'], 9: ['neun', 'nine'], 10: ['zehn', 'ten'], 11: ['elf', 'eleven'], 12: ['zwölf', 'twelve'] };
+const COUNTRY_COUNT = new RegExp(`(?<![\\p{L}\\d])(\\d+|${Object.values(NUMBER_WORDS).flat().join('|')})\\s+(Länder|countries)`, 'giu');
+function checkWorldCounts(doc) {
+  const name = relName('world.html');
+  const cities = new Map([...allData()].map(([cc, data]) => [cc, Object.keys(data.cities).length]));
+  if (cities.size !== COUNTRIES.length) return; // allData() has said why
+  const sum = [...cities.values()].reduce((a, b) => a + b, 0);
+  const [de, en] = NUMBER_WORDS[COUNTRIES.length] || [];
+  if (!de) return fail(name, `no number word for ${COUNTRIES.length} countries`);
+  const code = String(readFile('world.js') || '');
+  const countryCounts = (where, text) => [...text.matchAll(COUNTRY_COUNT)].map((m) => {
+    const german = m[2].toLowerCase() === 'länder';
+    if (![german ? de : en, String(COUNTRIES.length)].includes(m[1].toLowerCase())) fail(where, `"${m[0]}", but there are ${COUNTRIES.length} countries`);
+    return german;
+  });
+  // "19 Städte", "19 cities" and the progress "0/19"
+  const cityCounts = (where, text, want) => [...text.matchAll(/(\d+)\s+(?:Städten?|cities)(?!\p{L})|\d\/(\d+)/gu)].map((m) => {
+    if (+(m[1] || m[2]) !== want) fail(where, `"${m[0]}" but the data has ${want} cities`);
+    return m;
+  });
+
+  const meta = attr(one(doc, 'meta[name=description]'), 'content') || '';
+  for (const [where, text, languages] of [[`${name} meta description`, meta, [false]],
+    [`${name} p.w-lead`, visible(one(doc, 'p.w-lead')), [true, false]], [`${name} #w-invite`, visible(one(doc, '#w-invite')), [true, false]]]) {
+    const found = countryCounts(where, text);
+    for (const german of languages) if (!found.includes(german)) fail(where, `the number of countries is missing (${german ? `${de} Länder` : `${en} countries`})`);
+    if (!where.endsWith('#w-invite') && !cityCounts(where, text, sum).length) fail(where, `the number of cities (${sum}) is missing`);
+  }
+  countryCounts(relName('world.js'), code);
+  cityCounts(relName('world.js'), code, sum);
+
+  for (const cc of COUNTRIES) {
+    const n = cities.get(cc);
+    const button = `button.w-country[data-cc=${cc}]`, card = `article.w-card[data-cc=${cc}]`;
+    // element by element: the text of the whole button runs "0/19" into the next figure
+    for (const [what, box, part] of [['progress', button, 'span.w-progress'], ['progress text', button, 'span.w-progress-sr'], ['card', card, 'p.w-meta']]) {
+      const el = one(doc, box); // a missing one is reported above
+      if (el && !cityCounts(`${name} ${what} ${cc}`, visible(one(el, part)), n).length) fail(`${name} ${what} ${cc}`, `its number of cities (${n}) is missing`);
+    }
+  }
+  let list;
+  try {
+    list = vm.runInNewContext('(' + /var LIST = (\[[\s\S]*?\n {2}\]);/.exec(code)[1] + ')', { CENTRED: [] });
+  } catch (e) { return fail(relName('world.js'), `LIST is not readable: ${e.message}`); }
+  if (list.map((c) => c.cc).sort().join() !== COUNTRIES.slice().sort().join()) fail(relName('world.js'), `LIST has [${list.map((c) => c.cc)}], want every country`);
+  for (const c of list) if (cities.has(c.cc) && c.total !== cities.get(c.cc)) fail(relName('world.js'), `LIST ${c.cc} total ${c.total}, the data has ${cities.get(c.cc)} cities`);
+}
+
 // The World page: not a place page, so it has its own checks. Its script and style are read in checkSources().
 function checkWorld() {
   const name = relName('world.html');
@@ -1899,6 +2089,7 @@ function checkWorld() {
     if (attr(one(one(doc, `article.w-card[data-cc=${id}]`), 'a.w-open'), 'href') !== homes[i]) fail(name, `card ${id} needs a.w-open to ${homes[i]}`);
   });
   checkRefs({ cc: 'world', dir: '', foreign: new Set(homes) }, { name, doc, ids });
+  checkWorldCounts(doc);
   let size = 0;
   for (const f of ['world.html', 'world.css', 'world.js', 'site.css', 'site.js']) size += gz(readFile(f));
   size += gz(fs.readFileSync(path.join(REPO, 'js', 'world-geojson.js')));

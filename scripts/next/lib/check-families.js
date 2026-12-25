@@ -37,7 +37,9 @@ function checkCityFamilies(h, C, where, doc, slug, tvocab) {
   const has = (str) => { if (str && !h.visible(topic).includes(h.norm(str))) h.fail(w, `missing text: "${str.slice(0, 80)}"`); };
   const say = (el, de, en) => { h.speakIn(w, el, 'de', de); h.speakIn(w, el, 'en', en); };
   if (!fam) return has('Für diese Stadt ist noch kein Familiennamen-Abschnitt hinterlegt.');
-  const want = (fam.powerful || []).filter((p) => /^https?:\/\/\S+$/.test(p.source || ''));
+  // a sourced country shows every family, each with all of its `sources`
+  const all = !!C.config.sourced;
+  const want = (fam.powerful || []).filter((p) => all || /^https?:\/\/\S+$/.test(p.source || ''));
   // the leads are a per-country template and are not shown; without a family there is only one sentence
   for (const lead of [fam.leadDe, fam.leadEn]) if (lead && h.visible(topic).includes(h.norm(lead))) h.fail(w, `template lead is shown: "${lead.slice(0, 60)}"`);
   tvocab('family', want.length ? fam.vocab : []);
@@ -48,7 +50,8 @@ function checkCityFamilies(h, C, where, doc, slug, tvocab) {
     if (!card || h.visible(h.one(card, 'h3')) !== h.norm(p.name)) return h.fail(w, `card ${i + 1} should be "${p.name}"`);
     say(card, p.originDe, p.originEn);
     say(card, p.aboutDe, p.aboutEn);
-    if (linksOf(h, h.one(card, 'p.family-source'))[0] !== p.source) h.fail(w, `${p.name}: source link missing or not first: ${p.source.slice(0, 100)}`);
+    if (all) h.checkTextSources(C, `${w} ${p.name}`, card, p.sources);
+    else if (linksOf(h, h.one(card, 'p.family-source'))[0] !== p.source) h.fail(w, `${p.name}: source link missing or not first: ${p.source.slice(0, 100)}`);
   });
   if (!want.length) say(topic, fam.powerfulUnavailableDe || 'Für diese Stadt haben wir noch keine Familie mit guter Quelle gefunden.',
     fam.powerfulUnavailableEn || 'We have not yet found a well-sourced family for this city.');

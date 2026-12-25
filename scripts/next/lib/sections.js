@@ -34,9 +34,16 @@ function conversation(place, speakerEn) {
 }
 
 /* ---------- shared parts ---------- */
+// The pages a text rests on (its data's `sources`), shown under it. Not p.source, which names a figure's
+// source and scope.
+function textSources(list) {
+  if (!list || !list.length) return '';
+  return '<p class="text-source"><span lang="de">Quellen</span> · Sources: ' + list.map(s =>
+    '<a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.name) + '</a>' + (s.year ? ' (' + esc(s.year) + ')' : '')).join(' · ') + '</p>';
+}
 function item(img, it, again) {
   return '<article class="item">' + (it.img ? img(it.img, it.name + (it.en && it.en !== it.name ? ' (' + it.en + ')' : ''), again ? { cls: 'topic-photo', sizes: '(min-width: 800px) 720px, 92vw', again } : { sizes: '(min-width: 700px) 340px, 92vw' }) : '') +
-    '<h3>' + bi(it.name, it.en) + '</h3>' + pair(it.noteDe, it.note) + '</article>';
+    '<h3>' + bi(it.name, it.en) + '</h3>' + pair(it.noteDe, it.note) + textSources(it.sources) + '</article>';
 }
 function topicVocab(list) {
   if (!list || !list.length) return '';
@@ -50,7 +57,9 @@ const SCOPES = { city: ['Stadtwert', 'city figure'], state: ['Landeswert', 'stat
   'Kowloon Class A (<40 m²)': ['Kowloon, Klasse A (unter 40 m²)', 'Kowloon Class A (<40 m²)'],
   'Macao SAR residential': ['Wohnimmobilien in der Sonderverwaltungszone Macau', 'Macao SAR residential'],
   'Kiel-Meimersdorf': ['Kiel-Meimersdorf', 'Kiel-Meimersdorf'],
-  Trentino: ['Trentino', 'Trentino']
+  Trentino: ['Trentino', 'Trentino'],
+  france: ['Wert für ganz Frankreich', 'figure for all of France'],
+  agglomeration: ['Wert für den ganzen Großraum', 'figure for the whole metropolitan area']
 };
 function source(s) {
   if (!s) return '';
@@ -83,11 +92,11 @@ function unitHeading(de, en, unit) {
 function culture(c, img) {
   return lifePhoto(img, c.img, 'Kultur', 'Culture') + pair(c.leadDe, c.leadEn) +
     h3('Mainstream', 'Mainstream') + pair(c.mainstreamDe, c.mainstreamEn) +
-    h3('Subkultur', 'Subculture') + pair(c.subDe, c.subEn) + topicVocab(c.vocab);
+    h3('Subkultur', 'Subculture') + pair(c.subDe, c.subEn) + textSources(c.sources) + topicVocab(c.vocab);
 }
 
 function politics(p, img) {
-  const head = lifePhoto(img, p.img, 'Rathaus / Politik', 'City hall / politics') + pair(p.rulesDe, p.rulesEn) + pair(p.leaningDe, p.leaningEn) +
+  const head = lifePhoto(img, p.img, 'Rathaus / Politik', 'City hall / politics') + pair(p.rulesDe, p.rulesEn) + pair(p.leaningDe, p.leaningEn) + textSources(p.sources) +
     (p.electionLabelDe || p.electionLabelEn ? h3(p.electionLabelDe || p.electionLabelEn, p.electionLabelEn) : '');
   if (p.mode === 'diagram' && p.structure && p.structure.length) {
     return head + note('Sachliche Verwaltungsstruktur — keine erfundenen Wahlergebnisse.', 'Factual administrative structure — no invented election results.') +
@@ -108,7 +117,7 @@ function politics(p, img) {
 const NO_SHARES = ['Keine belegte Prozentverteilung hinterlegt.', 'No sourced percentage breakdown stored.'];
 function people(p, img) {
   const titleDe = p.titleDe || 'Bevölkerung (Staatsangehörigkeit)', titleEn = p.titleEn || 'Population by nationality';
-  const head = lifePhoto(img, p.img, 'Stadtbild', 'City scene') + pair(p.leadDe, p.leadEn) + h3(titleDe, titleEn);
+  const head = lifePhoto(img, p.img, 'Stadtbild', 'City scene') + pair(p.leadDe, p.leadEn) + textSources(p.sources) + h3(titleDe, titleEn);
   const groups = p.groups && p.groups.length ? p.groups : null;
   if (p.mode === 'unavailable') return head + note(p.noteDe || NO_SHARES[0], p.noteEn || NO_SHARES[1]) + topicVocab(p.vocab);
   if (p.mode === 'ethnicity' || p.mode === 'race_ethnicity') {
@@ -131,7 +140,7 @@ function people(p, img) {
 
 // isGermany: a German city without its own purchase price shows the Germany-wide figures.
 function housing(h, img, isGermany) {
-  const head = lifePhoto(img, h.img, 'Wohnen', 'Housing') + pair(h.leadDe, h.leadEn);
+  const head = lifePhoto(img, h.img, 'Wohnen', 'Housing') + pair(h.leadDe, h.leadEn) + textSources(h.sources);
   const buyApt = h.buyAptPerSqm || h.buyPerSqm;
   const unit = h.chartUnit != null ? h.chartUnit : ' €';
   const buyUnit = h.buyChartUnit != null ? h.buyChartUnit : ' €';
@@ -162,7 +171,7 @@ function housing(h, img, isGermany) {
       : { de: h.buyLabelDe || 'Eigentumswohnung Bestand', en: h.buyLabelEn || 'Existing apartment', value: buyApt, color: '#1e40af' }];
     if (h.buyHousePerSqm) bars.push({ de: 'Einfamilienhaus Bestand', en: 'Existing house', value: h.buyHousePerSqm, color: '#46962b' });
     html += buyHeading + chart(bars, buyUnit) + source(h.buySrc) +
-      (h.buyHousePerSqm ? '' : note('Ein Haus-Kaufpreis €/m² ist in dieser Quelle für die Stadt nicht ausgewiesen.', 'A house purchase price €/m² is not given for this city in this source.'));
+      (h.buyHousePerSqm || h.noHouseNote ? '' : note('Ein Haus-Kaufpreis €/m² ist in dieser Quelle für die Stadt nicht ausgewiesen.', 'A house purchase price €/m² is not given for this city in this source.'));
   } else if (isGermany && !h.skipNationalCompare) {
     html += h3('Miete im Vergleich (€/m²)', 'Rent comparison') +
       chart([{ de: 'Stadt Angebotsmiete', en: 'City asking rent', value: h.rentColdPerSqm, color: '#b3261e' },
@@ -180,7 +189,7 @@ function housing(h, img, isGermany) {
 function education(e, img) {
   return lifePhoto(img, e.img, 'Bildung', 'Education') + pair(e.leadDe, e.leadEn) +
     h3('Bildungsweg', 'Education path') + '<ol class="edu-path">' + (e.path || []).map(s => '<li>' + bi(s.de, s.en) + '</li>').join('') + '</ol>' +
-    pair(e.noteDe, e.noteEn) +
+    pair(e.noteDe, e.noteEn) + textSources(e.sources) +
     h3('Hochschulen vor Ort', 'Local universities') + '<ul class="uni-list">' + (e.unis || []).map(u => '<li>' + bi(u.de, u.en) + '</li>').join('') + '</ul>' +
     topicVocab(e.vocab);
 }
@@ -240,7 +249,8 @@ function famous(f, img) {
       '<h4 lang="de">' + esc(p.name) + '</h4>' +
       '<p class="meta">' + yearsLabel(p) + ' · ' + bi(fl[0], fl[1]) + ' · ' + link(p) + '</p>' +
       pair(p.aboutDe, p.aboutEn) +
-      (p.source ? '<p class="source"><a href="' + esc(p.source) + '" target="_blank" rel="noopener" aria-label="Quelle · Source: ' + esc(p.name) + '">Quelle · Source</a></p>' : '') +
+      (p.sources && p.sources.length ? textSources(p.sources)
+        : p.source ? '<p class="source"><a href="' + esc(p.source) + '" target="_blank" rel="noopener" aria-label="Quelle · Source: ' + esc(p.name) + '">Quelle · Source</a></p>' : '') +
       '</article>';
   };
   // Neighbouring empty periods without their own note are shown as one, with today's wording.
@@ -270,4 +280,4 @@ function famous(f, img) {
     '<div class="field-filter" role="group" aria-label="Gebiet filtern · Filter by field">' + filter + '</div>\n' + sections;
 }
 
-module.exports = { LEVELS, chart, source, topicVocab, conversation, item, culture, politics, people, housing, education, famous };
+module.exports = { LEVELS, chart, source, textSources, topicVocab, conversation, item, culture, politics, people, housing, education, famous };

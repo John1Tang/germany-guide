@@ -1,5 +1,5 @@
 'use strict';
-// Builds the pages of next/ from a country's data and its map in today's index.html.
+// Builds the pages of next/ from a country's data and its map in today's index.html (or config.svgFile).
 // Usage: node scripts/next/build.js <cc|all> [--out <dir>] [--countries <dir>]
 //   de      -> <out>/index.html, <out>/<slug>.html, <out>/state-<id>.html
 //   others  -> <out>/<cc>/...              <out> defaults to next/
@@ -21,7 +21,7 @@ const read = f => fs.readFileSync(path.join(ROOT, f), 'utf8').replace(/\r\n/g, '
 const NEXT = path.join(ROOT, 'next');
 const COUNTRIES = [['de', 'Deutschland', 'Germany'], ['cn', 'China', 'China'], ['us', 'USA', 'USA'], ['es', 'Spanien', 'Spain'],
   ['it', 'Italien', 'Italy'], ['ru', 'Russland', 'Russia'],
-  ['uk', 'Vereinigtes Königreich', 'United Kingdom']];
+  ['uk', 'Vereinigtes Königreich', 'United Kingdom'], ['fr', 'Frankreich', 'France']];
 const LEVEL_NAMES = {
   A1: 'Anfänger · Beginner', A2: 'Grundlagen · Elementary', B1: 'Mittelstufe · Intermediate',
   B2: 'Gute Mittelstufe · Upper intermediate', C1: 'Fortgeschritten · Advanced', C2: 'Annähernd muttersprachlich · Proficient'
@@ -113,22 +113,31 @@ function footer(ctx) {
   // the resized copies' list covers every photo of the country, replaced ones too
   let credits = 'next/img/' + ctx.cc + '/ATTRIBUTION.md';
   if (!fs.existsSync(path.join(ROOT, credits))) credits = ctx.config.attribution || 'images/' + ctx.cc + '/ATTRIBUTION.md';
-  if (!fs.existsSync(path.join(ROOT, credits))) credits = 'images/ATTRIBUTION.md';
+  if (!fs.existsSync(path.join(ROOT, credits))) {
+    // images/ATTRIBUTION.md credits today's site, which does not have a noOldSite country
+    if (!ctx.config.noOldSite) credits = 'images/ATTRIBUTION.md';
+    else if (ctx.out !== NEXT) credits = 'next/img/' + ctx.cc + '/ATTRIBUTION.md'; // trial build: where the list will be
+    else throw new Error(ctx.cc + ': no photo credits: write next/img/' + ctx.cc + '/ATTRIBUTION.md (photos.py) before building next/');
+  }
   return '<footer class="site-footer">' +
     '<p><span lang="de">Die Dialoge sind eigene Beispiele auf den Niveaus A1–C2.</span> <span lang="en">Dialogues are original examples at levels A1–C2.</span></p>' +
     '<p><span lang="de">Fotos: Wikimedia Commons</span> · <span lang="en">Photos: Wikimedia Commons</span> — <a href="' + ctx.rel(path.join(ROOT, credits)) + '">' + bi('Bildnachweise', 'Image credits') + '</a></p>' +
-    '<p><a class="old-version" href="' + ctx.rel(path.join(ROOT, 'index.html')) + '#country=' + ctx.cc + '">' + bi('Bisherige Version', 'Previous version') + '</a></p></footer>';
+    (ctx.config.noOldSite ? '' : '<p><a class="old-version" href="' + ctx.rel(path.join(ROOT, 'index.html')) + '#country=' + ctx.cc + '">' + bi('Bisherige Version', 'Previous version') + '</a></p>') +
+    '</footer>';
 }
 
 /* ---------- the map ---------- */
 // values copied from existing markup are already HTML-escaped
 const attr = (s, n) => (new RegExp('\\s' + n + '="([^"]*)"').exec(s) || [])[1];
 
+// Where the country's map is: in today's page, or a standalone SVG file of the same markup.
+const mapFile = config => config.svgFile || 'index.html';
+
 function mapSvg(ctx) {
   const { cc, config, DATA } = ctx;
-  const html = read('index.html');
+  const html = read(mapFile(config));
   const at = html.indexOf('id="' + config.svg + '"');
-  if (at < 0) throw new Error('No map #' + config.svg + ' in index.html');
+  if (at < 0) throw new Error('No map #' + config.svg + ' in ' + mapFile(config));
   let svg = html.slice(html.lastIndexOf('<svg', at), html.indexOf('</svg>', at) + 6);
   if (config.prepareSvg) svg = config.prepareSvg(svg); // a map with other markup (uk)
   const viewBox = attr(svg, 'viewBox').trim().split(/\s+/).map(Number);
@@ -195,7 +204,7 @@ function mapSvg(ctx) {
     .replace('<svg', '<svg class="country-map' + (wide ? ' is-wide' : '') + (dense ? ' is-dense' : '') + '"' +
       (viewBox[2] > 800 ? ' style="--u:' + Math.round(viewBox[2] / 7.22) / 100 + '"' : '')))
     .replace(/\n[ \t]+/g, '\n').replace(/\n{2,}/g, '\n');
-  const credit = mapCredit(ctx, /<p class="map-credit" id="map-credit">([\s\S]*?)<\/p>/.exec(html)[1].trim(), land.lakes);
+  const credit = mapCredit(ctx, /<p class="map-credit" id="map-credit">([\s\S]*?)<\/p>/.exec(read('index.html'))[1].trim(), land.lakes);
   const near = config.graticule ? neighbours(config, viewBox, land, Object.values(rings), insetFrames(svg)) : null;
   svg = addNeighbours(writeOut(svg, DATA.states), viewBox, near);
   const names = plan(svg, viewBox, cityNames(ctx, svg, cities), rings, near);
@@ -277,12 +286,17 @@ function route(positions, start) {
   return order;
 }
 
-// Today's legend box (neighbours, seas, kinds of units) lives in js/app.js.
+// Today's legend box (neighbours, seas, kinds of units) lives in js/app.js; a country that site does
+// not have brings its own in config.legendBoxHtml.
 function legend(ctx) {
   if (ctx.config.mapLegend === false) return '';
-  const block = new RegExp('\\n    ' + ctx.cc + ": \\{[\\s\\S]*?legendBoxHtml: ('(?:[^'\\\\]|\\\\.)*')").exec(read('js/app.js'));
-  if (!block) return '';
-  return '<details class="map-legend"><summary>' + bi('Legende', 'Legend') + '</summary>' + (0, eval)(block[1]) + '</details>';
+  let box = ctx.config.legendBoxHtml;
+  if (!box) {
+    const block = new RegExp('\\n    ' + ctx.cc + ": \\{[\\s\\S]*?legendBoxHtml: ('(?:[^'\\\\]|\\\\.)*')").exec(read('js/app.js'));
+    if (!block) return '';
+    box = (0, eval)(block[1]);
+  }
+  return '<details class="map-legend"><summary>' + bi('Legende', 'Legend') + '</summary>' + box + '</details>';
 }
 
 /* ---------- home ---------- */
@@ -299,7 +313,7 @@ function homePage(ctx, map, order) {
       '<p lang="de">' + esc(c.taglineDe) + '</p><p class="en" lang="en">' + esc(c.tagline) + '</p></a></li>';
   }).join('\n');
   const stateLinks = Object.keys(DATA.states).map(id => [id, DATA.states[id]])
-    .sort((a, b) => a[1].name < b[1].name ? -1 : a[1].name > b[1].name ? 1 : 0)
+    .sort((a, b) => a[1].name.localeCompare(b[1].name, 'de'))
     .map(([id, s]) => '<li data-place="' + ctx.stateKey(id) + '"><a href="' + stateFile(id) + '">' + bi(s.name, s.nameEn) + '</a></li>').join('');
   const countries = COUNTRIES.map(c => '<li><a href="' + ctx.rel(path.join(ctx.out, dir(c[0]), 'index.html')) + '"' +
     (c[0] === cc ? ' aria-current="page"' : '') + '>' + bi(c[1], c[2]) + '</a></li>').join('') +
@@ -364,7 +378,7 @@ function cityPage(ctx, id, next, lists) {
   const headPhoto = img(sv.img, altFor(sv.title, sv.titleEn), { cls: 'place-photo', eager: true, sizes: '(min-width: 600px) 240px, 92vw' });
   const sights = items(ctx, c.sights), food = items(ctx, c.food);
   const street = img(sv.img, altFor(sv.title, sv.titleEn), { cls: 'topic-photo', sizes: '(min-width: 800px) 720px, 92vw', again: true }) +
-    h3(sv.title, sv.titleEn) + pair(sv.briefingDe, sv.briefing);
+    h3(sv.title, sv.titleEn) + pair(sv.briefingDe, sv.briefing) + S.textSources(sv.sources);
   const topics = [
     topic('sights', 'Sehenswürdigkeiten', 'Sights', sights),
     topic('food', 'Essen', 'Food', food),
@@ -380,7 +394,7 @@ function cityPage(ctx, id, next, lists) {
   }
   const list = lists.find(l => l.cities.includes(id));
   topics.push(topic('family', 'Bekannte Familien', 'Notable families', F.cityTopic(ctx.FAMILY[id],
-    list && { href: 'index.html#' + list.anchor, de: 'Häufige Familiennamen: ' + ctx.config.nameDe, en: 'Common family names: ' + ctx.config.nameEn })));
+    list && { href: 'index.html#' + list.anchor, de: 'Häufige Familiennamen: ' + ctx.config.nameDe, en: 'Common family names: ' + ctx.config.nameEn }, ctx.config.sourced)));
   if (FAMOUS[id]) topics.push(topic('famous', 'Berühmte Menschen', 'Famous people', S.famous(FAMOUS[id], img)));
 
   const body = header(ctx) + '\n<main>\n' +
@@ -388,7 +402,7 @@ function cityPage(ctx, id, next, lists) {
     '<section class="place-head' + (sv.img ? '' : ' no-photo') + '"><h1>' + nameHeading(c.name, c.nameEn) + '</h1>' +
     headPhoto +
     '<p class="meta">' + bi(...regionLabel(ctx, state)) + ': <strong>' + esc(state.name) + '</strong></p>' +
-    '<p class="tagline" lang="de">' + esc(c.taglineDe) + '</p><p class="tagline-en" lang="en">' + esc(c.tagline) + '</p>' +
+    '<p class="tagline" lang="de">' + esc(c.taglineDe) + '</p><p class="tagline-en" lang="en">' + esc(c.tagline) + '</p>' + S.textSources(c.taglineSources) +
     (isDisputed(state) ? '<p class="note">' + bi(DISPUTED[0], DISPUTED[1]) + '</p>' : '') + '</section>\n' +
     S.conversation(c, ctx.speakerEn) + '\n' +
     nextCity(ctx, next) +
@@ -414,8 +428,8 @@ function statePage(ctx, id, order) {
     (sight ? img(sight.img, altFor(sight.name, sight.en), { cls: 'place-photo', eager: true, sizes: '(min-width: 600px) 240px, 92vw' }) : '') +
     '<p class="meta">' + bi(label[0], label[1]) + ' · ' + bi(...capital) + ': <strong>' + esc(s.capital) + '</strong>' +
     (cityState ? ' · ' + bi('Stadtstaat', 'city-state') : '') + '</p>' +
-    '<p class="tagline" lang="de">' + esc(s.taglineDe) + '</p><p class="tagline-en" lang="en">' + esc(s.tagline) + '</p>' +
-    (s.noteDe || s.noteEn ? '<div class="state-note"><p class="note" lang="de">' + esc(s.noteDe) + '</p>' + (s.noteEn ? '<p class="note" lang="en">' + esc(s.noteEn) + '</p>' : '') + '</div>' : '') +
+    '<p class="tagline" lang="de">' + esc(s.taglineDe) + '</p><p class="tagline-en" lang="en">' + esc(s.tagline) + '</p>' + S.textSources(s.taglineSources) +
+    (s.noteDe || s.noteEn ? '<div class="state-note"><p class="note" lang="de">' + esc(s.noteDe) + '</p>' + (s.noteEn ? '<p class="note" lang="en">' + esc(s.noteEn) + '</p>' : '') + S.textSources(s.noteSources) + '</div>' : '') +
     (isDisputed(s) ? '<p class="note">' + bi(DISPUTED[0], DISPUTED[1]) + '</p>' : '') + '</section>\n' +
     S.conversation(s, ctx.speakerEn) + '\n' +
     (cities.length ? nextCity(ctx, cities[0]) : nextCity(ctx, null)) +

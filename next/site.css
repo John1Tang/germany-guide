@@ -403,8 +403,8 @@ html:not(.js) :is(button[data-action], .level-picker, .conv-tools, .field-filter
 /* ---------- family names ---------- */
 .family { padding-block: 1rem; border-top: 1px solid var(--line); }
 .topic .family h3 { margin-top: 0; }
-.family-source, .chart-unit { font-size: .85rem; color: var(--soft); }
-.family-source a { overflow-wrap: anywhere; }
+.family-source, .chart-unit, .text-source { font-size: .85rem; color: var(--soft); }
+.family-source a, .text-source a { overflow-wrap: anywhere; }
 .family-link a, .family-places a { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 0 .3rem; min-height: 44px; }
 .family-places a { margin-right: .75rem; }
 .family-names { margin-top: 3rem; }

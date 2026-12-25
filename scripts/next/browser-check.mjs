@@ -19,8 +19,15 @@ const port = Number(opt('--port') || 0); // 0: Chrome picks a free one, so paral
 const pagesArg = opt('--pages');
 const NEXT = resolve(opt('--dir') || join(REPO, 'next'));
 const cc = argv[0];
-if (!/^(de|cn|us|es|it|ru|uk|world)$/.test(cc || '')) {
-  console.log('usage: node scripts/next/browser-check.mjs <de|cn|us|es|it|ru|uk|world> [--port N] [--pages a,b|all] [--dir <next folder>]');
+// The countries: code, German name, English name, number of cities. Written out here, not read from the
+// pages, so that a country or a number missing there fails.
+const COUNTRIES = [['de', 'Deutschland', 'Germany', 19], ['cn', 'China', 'China', 35], ['us', 'USA', 'USA', 54], ['es', 'Spanien', 'Spain', 19],
+  ['it', 'Italien', 'Italy', 20], ['ru', 'Russland', 'Russia', 85], ['uk', 'Vereinigtes Königreich', 'United Kingdom', 14], ['fr', 'Frankreich', 'France', 20]];
+const IDS = COUNTRIES.map((c) => c[0]);
+const HOMES = IDS.map((id) => (id === 'de' ? 'index.html' : `${id}/index.html`));
+const WORDS = { 7: ['sieben', 'seven'], 8: ['acht', 'eight'], 9: ['neun', 'nine'], 10: ['zehn', 'ten'], 11: ['elf', 'eleven'], 12: ['zwölf', 'twelve'] }[COUNTRIES.length];
+if (![...IDS, 'world'].includes(cc)) {
+  console.log(`usage: node scripts/next/browser-check.mjs <${IDS.join('|')}|world> [--port N] [--pages a,b|all] [--dir <next folder>]`);
   process.exit(1);
 }
 const sub = cc === 'de' ? '' : `${cc}/`;
@@ -43,7 +50,7 @@ function copySite(name, pages, siteJs) {
   const root = join(WORK, name);
   mkdirSync(join(root, 'next', sub), { recursive: true });
   link(join(REPO, 'images'), join(root, 'images'));
-  if (existsSync(join(NEXT, 'img'))) link(join(NEXT, 'img'), join(root, 'next', 'img'));
+  for (const d of ['img', 'photos']) if (existsSync(join(NEXT, d))) link(join(NEXT, d), join(root, 'next', d));
   copyFileSync(join(NEXT, 'site.css'), join(root, 'next', 'site.css'));
   if (siteJs) writeFileSync(join(root, 'next', 'site.js'), siteJs); else copyFileSync(join(NEXT, 'site.js'), join(root, 'next', 'site.js'));
   for (const p of pages) cpSync(join(NEXT, sub, p), join(root, 'next', sub, p));
@@ -417,6 +424,11 @@ async function modes(tab, cityFile) {
 // The World page from file://: it loads, every country opens a card that leads to its pages, a right
 // answer in the game counts, and the English is there on a phone too.
 async function world(tab) {
+  COUNTRIES.forEach(([id, , , n], i) => {
+    const file = join(NEXT, HOMES[i]);
+    const cards = existsSync(file) ? (readFileSync(file, 'utf8').match(/<li class="city-card[ "]/g) || []).length : 0;
+    ok(`world: ${id} home has ${n} city cards`, cards === n, `${cards} in ${HOMES[i]}`);
+  });
   let dir = NEXT;
   if (!existsSync(join(NEXT, '..', 'js', 'world-geojson.js'))) { // a copy of next/ elsewhere
     dir = join(WORK, 'site', 'world');
@@ -443,13 +455,30 @@ async function world(tab) {
         out:btns.filter(b=>{const r=b.getBoundingClientRect();return r.left<0||r.right>innerWidth||[...b.children].some(c=>shown(c)&&!c.classList.contains('w-sr')&&!inside(c,b))}).map(b=>b.dataset.cc),
         globe:shown(globe)&&g.left>=0&&g.right<=innerWidth&&g.bottom<=innerHeight,
         english:[...document.querySelectorAll('.w-lead .en-label, .w-cname-en')].filter(shown).length,
+        names:btns.map(b=>[b.dataset.cc,b.querySelector('.w-cname').textContent,(b.querySelector('.w-cname-en')||b.querySelector('.w-cname')).textContent,
+          b.querySelector('.w-progress').textContent,b.querySelector('.w-progress-sr').textContent]),
+        metas:[...document.querySelectorAll('.w-card')].map(c=>[c.dataset.cc,c.querySelector('.w-meta').textContent]),
+        texts:[document.querySelector('meta[name=description]').content,...['.w-lead [lang=de]','.w-lead .en-label','#w-invite p [lang=de]','#w-invite p [lang=en]']
+          .map(s=>document.querySelector(s).textContent)],
         small:btns.filter(b=>b.offsetHeight<44||b.offsetWidth<44).length}})()`);
     await tab.shot(`world-${w}`);
     ok(`${at}: no sideways scroll`, m.sw <= w, `${m.sw}/${w}`);
-    ok(`${at}: seven country buttons, on the first screen and nothing spilling out`, m.n === 7 && m.low <= h && !m.out.length && !m.small, JSON.stringify(m));
-    ok(`${at}: globe on the first screen`, m.globe, JSON.stringify(m));
-    ok(`${at}: English lead and country names shown`, m.english === 6, `${m.english} of 6`);
-    for (const id of ['de', 'cn', 'us', 'es', 'it', 'ru', 'uk']) {
+    const fit = { n: m.n, low: m.low, out: m.out, small: m.small, sw: m.sw };
+    ok(`${at}: ${COUNTRIES.length} country buttons, on the first screen and nothing spilling out`, m.n === COUNTRIES.length && m.low <= h && !m.out.length && !m.small, JSON.stringify(fit));
+    ok(`${at}: globe on the first screen`, m.globe, JSON.stringify(fit));
+    const english = 1 + COUNTRIES.filter((c) => c[1] !== c[2]).length;
+    ok(`${at}: English lead and country names shown`, m.english === english, `${m.english} of ${english}`);
+    // every number the page gives, against the list above
+    const sum = COUNTRIES.reduce((a, c) => a + c[3], 0);
+    const texts = [`Learn German through places: spin the globe and pick one of ${WORDS[1]} countries with ${sum} cities.`,
+      `${sum} Städte in ${WORDS[0]} Ländern – auf Deutsch.`, `${sum} cities in ${WORDS[1]} countries, in German.`,
+      `Wo liegt Spanien? Finden Sie ${WORDS[0]} Länder auf dem Globus.`, `Where is Spain? Find ${WORDS[1]} countries on the globe.`];
+    ok(`${at}: the texts count ${COUNTRIES.length} countries and ${sum} cities`, m.texts.join('|') === texts.join('|'), JSON.stringify(m.texts));
+    const names = COUNTRIES.map(([id, de, en, n]) => [id, de, en, `0/${n}`, `0 von ${n} Städten fertig · 0 of ${n} cities done`]);
+    ok(`${at}: every button has its names and city count`, JSON.stringify(m.names) === JSON.stringify(names), JSON.stringify(m.names.map((x) => `${x[0]} ${x[3]}`)));
+    const metas = COUNTRIES.map((c) => [c[0], `${c[3]} Städte · 0 fertig${c[3]} cities · 0 done`]);
+    ok(`${at}: every card has its city count`, JSON.stringify(m.metas) === JSON.stringify(metas), JSON.stringify(m.metas));
+    for (const id of IDS) {
       await tab.ev(click(button(id)));
       const card = await tab.ev(`[...document.querySelectorAll('.w-card')].filter(c=>c.checkVisibility()).map(c=>[c.dataset.cc,c.querySelector('.w-open').getAttribute('href')])`);
       const page = id === 'de' ? 'index.html' : `${id}/index.html`;
@@ -475,11 +504,12 @@ async function world(tab) {
       counter = await tab.ev(`document.querySelector('.w-count').textContent`);
       if (asked.length > 1) await tab.ev(click(`[data-answer="${target}"]`));
       await tab.ev(click('[data-w=next]'));
-      if (asked.length >= 7 || await tab.ev(`!document.querySelector('[data-w=again]').hidden`)) break;
+      if (asked.length >= COUNTRIES.length || await tab.ev(`!document.querySelector('[data-w=again]').hidden`)) break;
       target = await tab.ev('GG_WORLD.state().game.target');
+      if (!target) break; // fewer countries in the game than in the list: the check below says so
     }
     const end = await tab.ev(`document.querySelector('.w-feedback').textContent`);
-    ok(`${at}: the whole game asks every country once and counts them all`, dots === 7 && counter === '7 / 7' && new Set(asked).size === 7 && asked.length === 7 && end.includes('7 of 7') && end.includes('Perfekt!'), JSON.stringify({ dots, counter, asked, end }));
+    ok(`${at}: the whole game asks every country once and counts them all`, dots === IDS.length && counter === `${IDS.length} / ${IDS.length}` && [...asked].sort().join() === [...IDS].sort().join() && end.includes(`${IDS.length} of ${IDS.length}`) && end.includes('Perfekt!'), JSON.stringify({ dots, counter, asked, end }));
     ok(`${at}: no page errors, remote requests or failed files`, !tab.errors.length && !tab.remote.length && !tab.broken.length, [...tab.errors, ...tab.remote, ...tab.broken].slice(0, 2).join(' | '));
   }
   await tab.cdp('Page.removeScriptToEvaluateOnNewDocument', { identifier: stub.identifier });
@@ -544,8 +574,8 @@ try {
     console.log(`page checks: ${pageFails} failures; flow and modes: ${fails.length - pageFails}`);
   }
   // a trial build of one country has no other homes, so there is no World page to test there
-  const whole = ['world.html', 'index.html', 'cn/index.html', 'us/index.html', 'es/index.html', 'it/index.html', 'ru/index.html', 'uk/index.html'].every((f) => existsSync(join(NEXT, f)));
-  if (cc === 'de' && !whole) console.log('World test skipped: not all seven countries are built here');
+  const whole = ['world.html', ...HOMES].every((f) => existsSync(join(NEXT, f)));
+  if (cc === 'de' && !whole) console.log(`World test skipped: not all ${COUNTRIES.length} countries are built here`);
   if (cc === 'world' || (cc === 'de' && whole)) {
     try { await world(await newTab()); } catch (e) { ok('world: test completed', false, e.message); }
   }

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Welt – Germany Guide</title>
-<meta name="description" content="Learn German through places: spin the globe and pick one of seven countries with 246 cities.">
+<meta name="description" content="Learn German through places: spin the globe and pick one of eight countries with 266 cities.">
 <script>document.documentElement.classList.add('js')</script>
 <link rel="stylesheet" href="site.css">
 <link rel="stylesheet" href="world.css">
@@ -19,7 +19,7 @@
 <section class="w-hero">
 <div class="w-intro">
 <h1><span lang="de">Wohin heute?</span> <span class="en-label" lang="en">· Where to today?</span></h1>
-<p class="w-lead"><span lang="de">246 Städte in sieben Ländern – auf Deutsch.</span> <span class="en-label" lang="en">246 cities in seven countries, in German.</span></p>
+<p class="w-lead"><span lang="de">266 Städte in acht Ländern – auf Deutsch.</span> <span class="en-label" lang="en">266 cities in eight countries, in German.</span></p>
 </div>
 <div id="globe" class="w-globe">
 <div class="w-labels" aria-hidden="true"></div>
@@ -38,12 +38,13 @@
 <li><button class="w-country" type="button" data-cc="es" aria-pressed="false"><span class="w-cname" lang="de">Spanien</span> <span class="w-cname-en" lang="en">Spain</span> <span class="w-progress" aria-hidden="true">0/19</span><span class="w-bar" aria-hidden="true"><span></span></span><span class="w-sr w-progress-sr">0 von 19 Städten fertig · 0 of 19 cities done</span></button></li>
 <li><button class="w-country" type="button" data-cc="it" aria-pressed="false"><span class="w-cname" lang="de">Italien</span> <span class="w-cname-en" lang="en">Italy</span> <span class="w-progress" aria-hidden="true">0/20</span><span class="w-bar" aria-hidden="true"><span></span></span><span class="w-sr w-progress-sr">0 von 20 Städten fertig · 0 of 20 cities done</span></button></li>
 <li><button class="w-country" type="button" data-cc="ru" aria-pressed="false"><span class="w-cname" lang="de">Russland</span> <span class="w-cname-en" lang="en">Russia</span> <span class="w-progress" aria-hidden="true">0/85</span><span class="w-bar" aria-hidden="true"><span></span></span><span class="w-sr w-progress-sr">0 von 85 Städten fertig · 0 of 85 cities done</span></button></li>
-<li><button class="w-country" type="button" data-cc="uk" aria-pressed="false"><span class="w-cname" lang="de">Vereinigtes Königreich</span> <span class="w-cname-en" lang="en">United Kingdom</span> <span class="w-progress" aria-hidden="true">0/14</span><span class="w-bar" aria-hidden="true"><span></span></span><span class="w-sr w-progress-sr">0 von 14 Städten fertig · 0 of 14 cities done</span></button></li>
+<li class="w-wide"><button class="w-country" type="button" data-cc="uk" aria-pressed="false"><span class="w-cname" lang="de">Vereinigtes Königreich</span> <span class="w-cname-en" lang="en">United Kingdom</span> <span class="w-progress" aria-hidden="true">0/14</span><span class="w-bar" aria-hidden="true"><span></span></span><span class="w-sr w-progress-sr">0 von 14 Städten fertig · 0 of 14 cities done</span></button></li>
+<li><button class="w-country" type="button" data-cc="fr" aria-pressed="false"><span class="w-cname" lang="de">Frankreich</span> <span class="w-cname-en" lang="en">France</span> <span class="w-progress" aria-hidden="true">0/20</span><span class="w-bar" aria-hidden="true"><span></span></span><span class="w-sr w-progress-sr">0 von 20 Städten fertig · 0 of 20 cities done</span></button></li>
 </ul>
 <div class="w-panel">
 <div id="w-invite">
 <h2><span lang="de">Kleines Spiel</span> <span class="en-label" lang="en">· Quick game</span></h2>
-<p><span lang="de">Wo liegt Spanien? Finden Sie sieben Länder auf dem Globus.</span> <span class="en-label" lang="en">Where is Spain? Find seven countries on the globe.</span></p>
+<p><span lang="de">Wo liegt Spanien? Finden Sie acht Länder auf dem Globus.</span> <span class="en-label" lang="en">Where is Spain? Find eight countries on the globe.</span></p>
 <button class="w-primary" type="button" data-w="play"><span lang="de">Spielen</span> <span class="en-label" lang="en">· Play</span></button>
 </div>
 <article class="w-card" data-cc="de" aria-labelledby="w-h-de">
@@ -101,6 +102,14 @@
 <p class="w-greet-en" lang="en">Hello! Welcome to the United Kingdom.</p>
 <p class="w-meta"><span lang="de">14 Städte · 0 fertig</span><br><span class="en-label" lang="en">14 cities · 0 done</span></p>
 <a class="w-open" href="uk/index.html"><span lang="de">Das Vereinigte Königreich öffnen</span> <span class="en-label" lang="en">· Open the United Kingdom</span></a>
+</article>
+<article class="w-card" data-cc="fr" aria-labelledby="w-h-fr">
+<h2 id="w-h-fr"><span lang="de">Frankreich</span> <span class="en-label" lang="en">· France</span></h2>
+<button class="w-close" type="button" data-w="close" aria-label="Schließen · Close">×</button>
+<div class="speakable"><p class="speak-text" lang="de">Hallo! Willkommen in Frankreich.</p><button type="button" data-action="play-text" aria-label="Anhören · Listen"></button></div>
+<p class="w-greet-en" lang="en">Hello! Welcome to France.</p>
+<p class="w-meta"><span lang="de">20 Städte · 0 fertig</span><br><span class="en-label" lang="en">20 cities · 0 done</span></p>
+<a class="w-open" href="fr/index.html"><span lang="de">Frankreich öffnen</span> <span class="en-label" lang="en">· Open France</span></a>
 </article>
 <div id="w-game" hidden></div>
 </div>
