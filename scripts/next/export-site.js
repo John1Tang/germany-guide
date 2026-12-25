@@ -127,6 +127,17 @@ function attributionPage(markdown, cc) {
 /* ---------- page rewrites ---------- */
 const attributes = (tag) => Object.fromEntries([...tag.matchAll(/\s([a-zA-Z_:][-\w:.]*)="([^"]*)"/g)].map((m) => [m[1].toLowerCase(), m[2]]));
 const candidates = (srcset) => srcset.split(',').map((c) => c.trim().split(/\s+/)).filter((c) => c[0]);
+
+/* The host refuses srcset at its first review, so each photo gets one file, chosen by how large it is shown.
+   A fixed size ("120px"): the smallest file at least twice that. Anything wider (92vw on a phone): the file
+   nearest 800 px, not below 640 px when there is one. */
+function pickVariant(set, sizes) {
+  const all = candidates(set).map(([url, w]) => ({ url, w: parseInt(w, 10) })).sort((a, b) => a.w - b.w);
+  const fixed = /^(\d+)px$/.exec(sizes || '');
+  if (fixed) return (all.find((c) => c.w >= 2 * fixed[1]) || all[all.length - 1]).url;
+  const big = all.filter((c) => c.w >= 640);
+  return (big.length ? big : all).reduce((best, c) => (Math.abs(c.w - 800) < Math.abs(best.w - 800) ? c : best)).url;
+}
 const TAG = /<[a-zA-Z](?:[^<>"']|"[^"]*"|'[^']*')*>/g;
 
 function rewritePage(rel, html) {
@@ -140,10 +151,10 @@ function rewritePage(rel, html) {
   if (rel === 'world.html') html = html.replace('src="../js/world-geojson.js"', 'src="js/world-geojson.js"');
   return html.replace(TAG, (tag) => {
     if (/^<img\s/i.test(tag)) {
-      const set = attributes(tag).srcset;
-      if (!set) fail(rel + ': <img> without srcset: ' + tag);
-      const largest = candidates(set).sort((a, b) => parseInt(b[1], 10) - parseInt(a[1], 10))[0][0];
-      return tag.replace(/(\ssrc=")[^"]*"/, (m, start) => start + largest + '"');
+      const { srcset, sizes } = attributes(tag);
+      if (!srcset) fail(rel + ': <img> without srcset: ' + tag);
+      const file = pickVariant(srcset, sizes);
+      return tag.replace(/\s(?:srcset|sizes)="[^"]*"/g, '').replace(/(\ssrc=")[^"]*"/, (m, start) => start + file + '"');
     }
     return tag.replace(/(\shref="(?![a-z]+:)[^"]*?)ATTRIBUTION\.md(?=["#])/, '$1attribution.html');
   });
@@ -190,7 +201,7 @@ function check() {
       for (const [tag] of content.matchAll(TAG)) {
         const a = attributes(tag);
         for (const key of ['src', 'href', 'poster', 'data-src']) if (a[key]) refs.push(a[key].replace(/&amp;/g, '&'));
-        if (a.srcset) for (const c of candidates(a.srcset)) refs.push(c[0]);
+        if (a.srcset) errors.push(page + ': srcset left in the page: ' + tag);
       }
     }
     for (const raw of refs) {
@@ -217,8 +228,7 @@ function build() {
     if (rel.endsWith('.html')) {
       const html = rewritePage(rel, fs.readFileSync(path.join(SRC, rel), 'utf8'));
       for (const [tag] of html.matchAll(TAG)) {
-        const set = attributes(tag).srcset;
-        if (set) for (const c of candidates(set)) images.add(path.posix.join(path.posix.dirname(rel), c[0]));
+        if (/^<img\s/i.test(tag)) images.add(path.posix.join(path.posix.dirname(rel), attributes(tag).src));
       }
       write(rel, html);
     } else if (/\.(css|js)$/.test(rel)) copy(path.join(SRC, rel), rel);
@@ -231,7 +241,7 @@ function build() {
     }
   }
   for (const rel of images) {
-    if (rel.startsWith('..') || !rel.endsWith('.webp')) fail('unexpected srcset file: ' + rel);
+    if (rel.startsWith('..') || !rel.endsWith('.webp')) fail('unexpected image file: ' + rel);
     copy(path.join(SRC, rel), rel);
   }
   copy(path.join(REPO, 'js/world-geojson.js'), 'js/world-geojson.js');
