@@ -1,5 +1,5 @@
 /* Slim, self-contained copy of next/ for hosting.
-   Usage: node scripts/next/export-site.js --out D:/projects/germany-guide
+   Usage: node scripts/next/export-site.js --out D:/projects/germany-guide [--max-mib 128]
    Reads the repo, writes only the --out folder (built in a hidden sibling, checked, then swapped in). */
 'use strict';
 const fs = require('fs');
@@ -9,12 +9,15 @@ const crypto = require('crypto');
 const REPO = path.resolve(__dirname, '../..');
 const SRC = path.join(REPO, 'next');
 const MARKER = '.germany-guide-export';
-const MAX_BYTES = 128 * 1024 * 1024;
+const MAX_BYTES = 128 * 1024 * 1024; // the host's limit
 const MAX_FILES = 20000;
 
 const argAt = process.argv.indexOf('--out');
-if (argAt < 0 || !process.argv[argAt + 1]) fail('usage: node scripts/next/export-site.js --out <folder>');
+if (argAt < 0 || !process.argv[argAt + 1]) fail('usage: node scripts/next/export-site.js --out <folder> [--max-mib <n>]');
 const OUT = path.resolve(process.argv[argAt + 1]);
+const maxAt = process.argv.indexOf('--max-mib');
+const MAX_MIB = maxAt < 0 ? 128 : Number(process.argv[maxAt + 1]);
+if (!(MAX_MIB > 0)) fail('--max-mib needs a number above 0');
 
 function fail(message) { console.error('export failed: ' + message); process.exit(1); }
 const within = (parent, child) => {
@@ -129,15 +132,59 @@ function attributionPage(markdown, cc) {
 const attributes = (tag) => Object.fromEntries([...tag.matchAll(/\s([a-zA-Z_:][-\w:.]*)="([^"]*)"/g)].map((m) => [m[1].toLowerCase(), m[2]]));
 const candidates = (srcset) => srcset.split(',').map((c) => c.trim().split(/\s+/)).filter((c) => c[0]);
 
-/* The host refuses srcset at its first review, so each photo gets one file, chosen by how large it is shown.
-   A fixed size ("120px"): the smallest file at least twice that. Anything wider (92vw on a phone): the file
-   nearest 800 px, not below 640 px when there is one. */
-function pickVariant(set, sizes) {
-  const all = candidates(set).map(([url, w]) => ({ url, w: parseInt(w, 10) })).sort((a, b) => a.w - b.w);
-  const fixed = /^(\d+)px$/.exec(sizes || '');
-  if (fixed) return (all.find((c) => c.w >= 2 * fixed[1]) || all[all.length - 1]).url;
-  const big = all.filter((c) => c.w >= 640);
-  return (big.length ? big : all).reduce((best, c) => (Math.abs(c.w - 800) < Math.abs(best.w - 800) ? c : best)).url;
+/* The host refuses srcset at its first review, so each photo gets one file: the smallest one that is still sharp
+   in every place that shows it, else the widest there is. Sharp: at least as wide as the photo is drawn in a
+   1200 px window (ratio 1), and 1.5 times as wide in a 375 px window (ratio 2).
+   One entry per "sizes" value the pages use: the box [width, height] in CSS px at 1200 and at 375, measured in
+   a browser. The sizes values themselves are only hints to the browser and differ from the real boxes. Change
+   the layout in next/site.css and these change too. */
+const SLOTS = {
+  '(min-width: 600px) 240px, 92vw': [[288, 200], [343, 180]], // city and state head photo
+  '(min-width: 700px) 340px, 92vw': [[176, 132], [343, 180]], // sight and food cards
+  '(min-width: 800px) 720px, 92vw': [[720, 320], [343, 200]], // topic photos
+  '120px': [[112, 144], [96, 120]], // portraits
+  '(min-width: 700px) 360px, 92vw': [[420, 190], [309, 180]], // home start card
+  '(min-width: 900px) 300px, (min-width: 560px) 45vw, 92vw': [[258, 194], [104, 208]], // home city cards (tallest)
+};
+const dimensions = new Map(); // "img/cc/name-480.webp" -> its manifest entry {w, h}
+for (const rel of fs.readdirSync(path.join(SRC, 'img'), { recursive: true })) {
+  if (path.basename(rel) !== 'manifest.json') continue;
+  for (const variants of Object.values(JSON.parse(fs.readFileSync(path.join(SRC, 'img', rel), 'utf8'))))
+    for (const v of variants) dimensions.set(v.src, v);
+}
+const photos = new Map(); // a photo's variant files -> {all: variants by width, need: px, pick}
+
+// Which photo an <img> shows, and the file width its place on the page needs (photos are cropped to their box).
+function slotOf(rel, tag) {
+  const { srcset, sizes } = attributes(tag);
+  if (!srcset) fail(rel + ': <img> without srcset: ' + tag);
+  if (!Object.hasOwn(SLOTS, sizes)) fail(rel + ': unknown sizes value "' + sizes + '", add its box to SLOTS: ' + tag);
+  const all = candidates(srcset).map(([url]) => {
+    const file = path.posix.join(path.posix.dirname(rel), url);
+    const size = dimensions.get(file);
+    if (!size) fail(rel + ': not in an image manifest: ' + file);
+    return { file, w: size.w, h: size.h };
+  }).sort((a, b) => a.w - b.w);
+  const ratio = all[all.length - 1].w / all[all.length - 1].h;
+  const [wide, phone] = SLOTS[sizes].map(([w, h]) => Math.max(w, h * ratio));
+  return { key: all.map((v) => v.file).join(' '), all, need: Math.max(wide, 1.5 * phone) };
+}
+
+// A photo is exported once, so it gets the largest width that any of its places needs.
+function choosePhotos(pages) {
+  for (const [rel, html] of pages) {
+    for (const [tag] of html.matchAll(TAG)) {
+      if (!/^<img\s/i.test(tag)) continue;
+      const { key, all, need } = slotOf(rel, tag);
+      const photo = photos.get(key);
+      if (photo) photo.need = Math.max(photo.need, need);
+      else photos.set(key, { all, need, page: rel });
+    }
+  }
+  for (const photo of photos.values()) {
+    photo.pick = photo.all.find((v) => v.w >= photo.need) || photo.all[photo.all.length - 1];
+    if (!fs.existsSync(path.join(SRC, photo.pick.file))) fail(photo.page + ': chosen photo file is missing: next/' + photo.pick.file);
+  }
 }
 const TAG = /<[a-zA-Z](?:[^<>"']|"[^"]*"|'[^']*')*>/g;
 
@@ -152,9 +199,7 @@ function rewritePage(rel, html) {
   if (rel === 'world.html') html = html.replace('src="../js/world-geojson.js"', 'src="js/world-geojson.js"');
   return html.replace(TAG, (tag) => {
     if (/^<img\s/i.test(tag)) {
-      const { srcset, sizes } = attributes(tag);
-      if (!srcset) fail(rel + ': <img> without srcset: ' + tag);
-      const file = pickVariant(srcset, sizes);
+      const file = path.posix.relative(path.posix.dirname(rel), photos.get(slotOf(rel, tag).key).pick.file);
       return tag.replace(/\s(?:srcset|sizes)="[^"]*"/g, '').replace(/(\ssrc=")[^"]*"/, (m, start) => start + file + '"');
     }
     return tag.replace(/(\shref="(?![a-z]+:)[^"]*?)ATTRIBUTION\.md(?=["#])/, '$1attribution.html');
@@ -218,6 +263,7 @@ function check() {
   }
   const bytes = files.reduce((sum, f) => sum + fs.statSync(path.join(TMP, f)).size, 0);
   if (bytes >= MAX_BYTES) errors.push('too large: ' + bytes + ' bytes, limit ' + MAX_BYTES);
+  if (bytes > MAX_MIB * 1048576) errors.push('too large: ' + (bytes / 1048576).toFixed(2) + ' MiB, over --max-mib ' + MAX_MIB);
   if (files.length >= MAX_FILES) errors.push('too many files: ' + files.length);
   return { files, bytes, checked, errors };
 }
@@ -245,10 +291,12 @@ function flatImage(source) {
 
 function build() {
   const sources = listFiles(SRC).filter((f) => !f.startsWith('photos/'));
+  const pages = new Map(sources.filter((f) => f.endsWith('.html')).map((f) => [f, fs.readFileSync(path.join(SRC, f), 'utf8')]));
+  choosePhotos(pages);
   for (const rel of sources) {
     if (rel.endsWith('.html')) {
       const toRoot = '../'.repeat(rel.split('/').length - 1);
-      write(rel, rewritePage(rel, fs.readFileSync(path.join(SRC, rel), 'utf8')).replace(TAG, (tag) => {
+      write(rel, rewritePage(rel, pages.get(rel)).replace(TAG, (tag) => {
         if (!/^<img\s/i.test(tag)) return tag;
         const name = flatImage(path.posix.join(path.posix.dirname(rel), attributes(tag).src));
         return tag.replace(/(\ssrc=")[^"]*"/, (m, start) => start + toRoot + name + '"');
@@ -290,6 +338,11 @@ console.log('size: ' + result.bytes + ' bytes = ' + (result.bytes / 1048576).toF
 console.log('local references checked: ' + result.checked);
 console.log('photos: ' + flat.size + ' used, ' + written.size + ' files written; identical files merged: '
   + (flat.size - written.size) + ' (' + savedBytes + ' bytes saved)');
+const byWidth = {};
+for (const { pick } of photos.values()) byWidth[pick.w] = (byWidth[pick.w] || 0) + 1;
+console.log('photos at each width (px: count): ' + Object.entries(byWidth).map(([w, n]) => w + ': ' + n).join(', '));
+console.log('photos below the sharpness bar, no wider file exists: '
+  + [...photos.values()].filter((p) => p.pick.w < p.need).length + ' of ' + photos.size);
 console.log('removed "previous version" footer links to today\'s site: ' + notes.removedLinks);
 console.log('e-mail addresses in credits: ' + (notes.emails.join('; ') || 'none'));
 console.log('credit rows without an author in the source: ' + notes.noAuthor.length);
