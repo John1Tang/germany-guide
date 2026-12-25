@@ -83,7 +83,7 @@ function slots({DATA,LIFE,FAMOUS},items){const out=[];
   return out;}
 const res={};
 for(const cc of Object.keys(RAW)){
-  const r=slots(raw(cc));let c=r,config=true;
+  const r=slots(raw(cc));let c=r,gone=[],config=true;
   // corrections only, never the photo overlay this script itself writes
   try{const fixes='scripts/next/countries/'+cc+'-corrections.json';
     fs.accessSync('scripts/next/countries/'+cc+'.js');
@@ -100,10 +100,11 @@ for(const cc of Object.keys(RAW)){
     c=slots({DATA:pack.data,LIFE:pack.life,FAMOUS:pack.famous},items);
     if(typeof drop==='function'){drop();
       const left=new Set();(function walk(o){if(o&&typeof o==='object'){left.add(o);Object.values(o).forEach(walk);}})(pack);
-      c=c.filter((s,i)=>!items.has(i)||left.has(items.get(i)));
+      const here=(s,i)=>!items.has(i)||left.has(items.get(i));
+      gone=c.filter((s,i)=>!here(s,i));c=c.filter(here);
     }
   }catch(e){if(e.code!=='ENOENT')throw e;config=false;}
-  res[cc]={raw:r,now:c,config};
+  res[cc]={raw:r,now:c,gone,config};
 }
 process.stdout.write(JSON.stringify(res));
 """
@@ -333,7 +334,7 @@ def build_targets(only_hidden):
                     "place": s["place"], "placeDe": s["placeDe"], "pid": s["pid"], "item": s["item"], "years": s.get("years", "")}
 
         if cc == "uk":  # only the hand-picked list: nothing else is searched for
-            uk_picks(now, use, add)
+            uk_picks(now, d["gone"], use, add)
             continue
         # nulled by a correction, or an item a correction added without a photo
         hidden = {id(s) for s in now if not s["img"] and (
@@ -481,21 +482,24 @@ sights/nottingham-castle|a paving mosaic|Nottingham Castle and Gardens 03.jpg
 """
 
 
-def uk_picks(now, use, add):
+def uk_picks(now, gone, use, add):
     for line in UK_PICKS.strip().splitlines():
         where, shows, title = line.split("|")
         if where.startswith("life/"):
             _, pid, section = where.split("/")
-            uses = [s for s in now if s["role"] == "life" and s["pid"] == pid and s["item"] == section]
+            match = lambda s: s["role"] == "life" and s["pid"] == pid and s["item"] == section
             status = "repeated"
         elif "=" in where:
             where, name = where.split("=")
-            uses = [s for s in now if s["role"] == "portrait" and s["item"] == name]
+            match = lambda s: s["role"] == "portrait" and s["item"] == name
             status = "missing"
         else:
-            uses = [s for s in now if s["img"] and s["img"].rsplit(".", 1)[0] == "images/uk/" + where]
+            match = lambda s: s["img"] and s["img"].rsplit(".", 1)[0] == "images/uk/" + where
             status = "flagged"
+        uses = [s for s in now if match(s)]
         if not uses:
+            if any(match(s) for s in gone):  # its item was dropped: nothing to fill
+                continue
             raise SystemExit(f"UK_PICKS: no slot for {where}")
         # "old" is what the slot holds now, after the corrections
         add(f"uk:{where}", "uk", status, shows, ["file:File:" + title], [dict(use(s), old=s["img"]) for s in uses])
