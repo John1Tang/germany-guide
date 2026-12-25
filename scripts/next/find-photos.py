@@ -64,11 +64,12 @@ const RAW={de:['','GG_'],cn:['china-','GG_CN_'],us:['us-','GG_US_'],es:['es-','G
 function raw(cc){const [pre,g]=RAW[cc],w={};
   for(const f of ['data','city-life','famous-people'])vm.runInNewContext(fs.readFileSync('js/'+pre+f+'.js','utf8'),{window:w});
   return {DATA:w[g+'DATA'],LIFE:w[g+'CITY_LIFE'],FAMOUS:w[g+'FAMOUS_PEOPLE']};}
-function slots({DATA,LIFE,FAMOUS}){const out=[];
+function slots({DATA,LIFE,FAMOUS},items){const out=[];
   for(const kind of ['cities','states'])for(const [id,pl] of Object.entries(DATA[kind])){
     const b={pid:id,place:pl.nameEn||pl.name,placeDe:pl.name,kind,sid:pl.state||id};
     if(pl.streetView)out.push({...b,file:'data',path:[kind,id,'streetView','img'],img:pl.streetView.img||null,role:'street',item:pl.streetView.title,itemEn:pl.streetView.titleEn||''});
-    for(const k of ['sights','food'])(pl[k]||[]).forEach((it,i)=>out.push({...b,file:'data',path:[kind,id,k,i,'img'],img:it.img||null,role:k,item:it.name,itemEn:it.en||''}));
+    for(const k of ['sights','food'])(pl[k]||[]).forEach((it,i)=>{if(items)items.set(out.length,it);
+      out.push({...b,file:'data',path:[kind,id,k,i,'img'],img:it.img||null,role:k,item:it.name,itemEn:it.en||''});});
   }
   for(const [id,c] of Object.entries(LIFE))for(const k of ['culture','politics','people','housing','education']){
     const pl=DATA.cities[id]||{};
@@ -76,6 +77,7 @@ function slots({DATA,LIFE,FAMOUS}){const out=[];
   }
   for(const [id,c] of Object.entries(FAMOUS))(c.spans||[]).forEach((s,si)=>(s.people||[]).forEach((q,pi)=>{
     const pl=DATA.cities[id]||{};
+    if(items)items.set(out.length,q);
     out.push({pid:id,place:pl.nameEn||c.cityEn,placeDe:pl.name||c.cityDe,kind:'cities',file:'famous',path:[id,'spans',si,'people',pi,'img'],img:q.img||null,role:'portrait',item:q.name,years:q.years||''});
   }));
   return out;}
@@ -87,12 +89,19 @@ for(const cc of Object.keys(RAW)){
     fs.accessSync('scripts/next/countries/'+cc+'.js');
     const p=raw(cc),pack={data:p.DATA,life:p.LIFE,famous:p.FAMOUS};
     for(const k in pack)pack[k]=JSON.parse(JSON.stringify(pack[k]));
+    let drop;
     if(fs.existsSync(fixes)){ // "family" entries have no photo slot; a returned function removes dropped items
       const list=JSON.parse(fs.readFileSync(fixes,'utf8').replace(/^\uFEFF/,'')).filter(e=>e.file!=='family');
-      const drop=L.applyCorrections(pack,list,cc);
-      if(typeof drop==='function')drop();
+      drop=L.applyCorrections(pack,list,cc);
     }
-    c=slots({DATA:pack.data,LIFE:pack.life,FAMOUS:pack.famous});
+    // slot paths count in the original data (like the overlay's), so list the slots first, then
+    // drop, then leave out the slots whose item is gone
+    const items=new Map();
+    c=slots({DATA:pack.data,LIFE:pack.life,FAMOUS:pack.famous},items);
+    if(typeof drop==='function'){drop();
+      const left=new Set();(function walk(o){if(o&&typeof o==='object'){left.add(o);Object.values(o).forEach(walk);}})(pack);
+      c=c.filter((s,i)=>!items.has(i)||left.has(items.get(i)));
+    }
   }catch(e){if(e.code!=='ENOENT')throw e;config=false;}
   res[cc]={raw:r,now:c,config};
 }
@@ -488,7 +497,7 @@ def uk_picks(now, use, add):
             status = "flagged"
         if not uses:
             raise SystemExit(f"UK_PICKS: no slot for {where}")
-        # "old" is what the slot holds now: dropped items can move an item away from its raw index
+        # "old" is what the slot holds now, after the corrections
         add(f"uk:{where}", "uk", status, shows, ["file:File:" + title], [dict(use(s), old=s["img"]) for s in uses])
 
 
