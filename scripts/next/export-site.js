@@ -81,7 +81,7 @@ function attributionPage(markdown, cc) {
     const head = cells.shift();
     body.push('<table><thead><tr>' + head.map((c) => '<th>' + inline(c) + '</th>').join('') + '</tr></thead><tbody>');
     for (const row of cells) {
-      if (row.length > head.length) fail(cc + ': attribution row has too many cells: ' + row.join(' | '));
+      while (row.length > head.length) row[1] += ' (' + row.pop() + ')'; // a trailing note column (uk) goes after the source
       const where = cc + ' ' + row[0].replace(/`/g, '');
       while (row.length < head.length) row.push('');
       const last = head.length - 1;
