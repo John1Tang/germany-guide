@@ -39,7 +39,8 @@ function checkCityFamilies(h, C, where, doc, slug, tvocab) {
   if (!fam) return has('Für diese Stadt ist noch kein Familiennamen-Abschnitt hinterlegt.');
   // a sourced country shows every family, each with all of its `sources`
   const all = !!C.config.sourced;
-  const want = (fam.powerful || []).filter((p) => all || /^https?:\/\/\S+$/.test(p.source || ''));
+  const web = (u) => /^https?:\/\/\S+$/.test(u || '');
+  const want = (fam.powerful || []).filter((p) => all || web(p.source) || (p.sources || []).some((s) => web(s.url)));
   // the leads are a per-country template and are not shown; without a family there is only one sentence
   for (const lead of [fam.leadDe, fam.leadEn]) if (lead && h.visible(topic).includes(h.norm(lead))) h.fail(w, `template lead is shown: "${lead.slice(0, 60)}"`);
   tvocab('family', want.length ? fam.vocab : []);
@@ -51,7 +52,10 @@ function checkCityFamilies(h, C, where, doc, slug, tvocab) {
     say(card, p.originDe, p.originEn);
     say(card, p.aboutDe, p.aboutEn);
     if (all) h.checkTextSources(C, `${w} ${p.name}`, card, p.sources);
-    else if (linksOf(h, h.one(card, 'p.family-source'))[0] !== p.source) h.fail(w, `${p.name}: source link missing or not first: ${p.source.slice(0, 100)}`);
+    else if (!p.source && p.sources && p.sources.length) {
+      const links = linksOf(h, h.one(card, 'p.text-source'));
+      if (links.join(' ') !== p.sources.map((s) => s.url).join(' ')) h.fail(w, `${p.name}: source links are [${links.join(' ').slice(0, 120)}], want the family's sources`);
+    } else if (linksOf(h, h.one(card, 'p.family-source'))[0] !== p.source) h.fail(w, `${p.name}: source link missing or not first: ${p.source.slice(0, 100)}`);
   });
   if (!want.length) say(topic, fam.powerfulUnavailableDe || 'Für diese Stadt haben wir noch keine Familie mit guter Quelle gefunden.',
     fam.powerfulUnavailableEn || 'We have not yet found a well-sourced family for this city.');
@@ -82,7 +86,8 @@ function checkHomeFamilies(h, C, where, doc) {
     const names = p.names || [];
     const say = (el, de, en) => { h.speakIn(w, el, 'de', de); h.speakIn(w, el, 'en', en); };
     say(box, p.scopeLabelDe, p.scopeLabelEn);
-    const items = h.all(h.one(box, 'ol.name-ranks'), 'li');
+    const ol = h.one(box, 'ol.name-ranks');
+    const items = ol ? h.all(ol, 'li') : [];
     if (items.length !== names.length) h.fail(w, `${items.length} names, data has ${names.length}`);
     names.forEach((n, i) => {
       const li = items[i];
@@ -91,15 +96,31 @@ function checkHomeFamilies(h, C, where, doc) {
       if (n.nameEn && n.nameEn !== n.name && !title.includes(n.nameEn)) h.fail(w, `${n.name} lacks "${n.nameEn}"`);
       say(li, n.originDe, n.originEn);
       say(li, n.noteDe, n.noteEn);
+      h.checkTextSources(C, `${w} ${n.name}`, li, n.sources);
     });
     const counts = names.some((n) => n.count > 0) ? names.filter((n) => n.count != null).map((n) => h.german(n.count)) : [];
     const shown = h.all(box, 'div.bar-row').map((r) => h.visible(h.one(r, 'span.bar-value')));
     if (shown.join() !== counts.join()) h.fail(w, `chart values are [${shown}], data gives [${counts}]`);
-    if (!names.length) continue;
+    if (!names.length) {
+      // a sourced country says why there is no list, and on which pages that rests
+      if (C.config.sourced) {
+        say(box, p.unavailableDe || 'Eine belegte Top-10-Rangliste für diesen Ort liegt hier nicht vor.',
+          p.unavailableEn || 'A sourced top-10 ranking for this place is not available here.');
+        h.checkTextSources(C, `${w} list`, box, p.sources);
+      }
+      continue;
+    }
     const src = h.one(box, 'p.source');
     const text = h.visible(src);
     if (!linksOf(h, src).includes(p.srcUrl)) h.fail(w, `source link missing: ${p.srcUrl}`);
     for (const s of [p.srcName, p.year && `(${p.year})`, p.noteDe, p.noteEn]) if (s && !text.includes(h.norm(s))) h.fail(w, `source line lacks "${String(s).slice(0, 60)}"`);
+    if (C.config.sourced) {
+      // below the list's source line: the pages of popular.sources not linked there; the names' lines are theirs
+      const rest = (p.sources || []).filter((s) => s.url !== p.srcUrl);
+      const own = { ...box, kids: box.kids.filter((k) => k.tag !== 'ol') };
+      if (rest.length) h.checkTextSources(C, `${w} list`, own, rest);
+      else if (h.all(own, 'p.text-source').length) h.fail(w, 'a source line below the list, but no further source in the data');
+    }
     if (want.length > 1) {
       const places = linksOf(h, h.one(box, 'p.family-places')).join();
       const cities = l.cities.map((c) => `${c}.html`).join();

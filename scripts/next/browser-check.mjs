@@ -524,7 +524,7 @@ function choose() {
   const { DATA } = require('./lib/data.js').loadCountry(cc);
   const home = readFileSync(join(folder, 'index.html'), 'utf8');
   // route order as the home cards give it (check.js proves that order)
-  const route = [...home.matchAll(/<li class="city-card"[^>]*data-place="(?:[a-z]{2}\/)?([^"]+)"/g)].map((m) => m[1]);
+  const route = [...home.matchAll(/<li class="city-card[ "][^>]*data-place="(?:[a-z]{2}\/)?([^"]+)"/g)].map((m) => m[1]);
   const longest = (map, ids) => [...ids].sort((a, b) => map[b].name.length - map[a].name.length || a.localeCompare(b))[0];
   const cities = [route[0], longest(DATA.cities, route.slice(1, -1)), route[route.length - 1]];
   const first = DATA.cities[route[0]].state;

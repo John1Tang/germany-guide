@@ -335,7 +335,7 @@ function homePage(ctx, map, order) {
     '<details class="state-list"><summary>' + bi(Object.keys(DATA.states).length + ' ' + (config.regions || config.region).de, (config.regions || config.region).en) + '</summary><ul>' + stateLinks + '</ul></details>' +
     legend(ctx) + '</section>\n' +
     '<section class="cities" aria-labelledby="cities-h"><h2 id="cities-h">' + bi(cityCount + ' Städte', cityCount + ' cities') + '</h2>\n<ul class="city-grid">\n' + cards + '\n</ul></section>\n' +
-    F.commonSection(ctx.FAMILY, order, DATA.cities) +
+    F.commonSection(ctx.FAMILY, order, DATA.cities, ctx.config.sourced) +
     '<nav class="countries" aria-labelledby="countries-h"><h2 id="countries-h">' + bi('Länder', 'Countries') + '</h2><ul>' + countries + '</ul></nav>\n' +
     '</main>\n' + footer(ctx);
   return page(ctx, ctx.siteName + ' – Deutsch lernen durch Orte',

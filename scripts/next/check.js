@@ -1275,7 +1275,8 @@ function vocabList(where, items, vocab, extra) {
 function checkTextSources(C, where, el, list) {
   if (!C.config.sourced) return;
   const wanted = array(list).map(object);
-  if (!wanted.some((s) => /^https:\/\/\S+$/.test(s.url || ''))) return fail(where, 'no https source in the data');
+  const https = (s) => /^https:\/\/\S+$/.test(s.url || '');
+  if (!wanted.length || !wanted.every(https)) return fail(where, `no source, or one without an https address, in the data: [${wanted.filter((s) => !https(s)).map((s) => s.url).join(' ').slice(0, 120)}]`);
   // a region's head also holds its note with that note's own line
   const lines = all(el, 'p.text-source').filter((p) => p.parent === el || !matches(p.parent, 'div.state-note'));
   if (lines.length !== 1) return fail(where, `${lines.length} source lines (p.text-source), want 1`);

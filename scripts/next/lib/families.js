@@ -74,7 +74,7 @@ function cityTopic(fam, link, allSources) {
   if (!shown.length) return pair(fam.powerfulUnavailableDe || NO_FAMILIES[0], fam.powerfulUnavailableEn || NO_FAMILIES[1]) + more;
   const cards = shown.map(p => '<article class="family"><h3>' + marked(p.name) + '</h3>' +
     pair(p.originDe, p.originEn) + pair(p.aboutDe, p.aboutEn) +
-    (allSources && p.sources && p.sources.length ? textSources(p.sources) : sourceLine(p)) + '</article>').join('\n');
+    ((allSources || !p.source) && p.sources && p.sources.length ? textSources(p.sources) : sourceLine(p)) + '</article>').join('\n');
   return cards + (shown.length < 5 ? pair(fam.powerfulNoteDe, fam.powerfulNoteEn) : '') + topicVocab(fam.vocab) + more;
 }
 
@@ -98,9 +98,12 @@ const UNITS = { '': null, 'Tel.-Einträge': 'telephone entries', Personen: 'peop
 const NO_RANKING = ['Eine belegte Top-10-Rangliste für diesen Ort liegt hier nicht vor.', 'A sourced top-10 ranking for this place is not available here.'];
 const rankName = (n, name) => (n.rank != null ? n.rank + '. ' : '') + name;
 
-function nameList(popular) {
+// allSources (config.sourced): each name's `sources` under it, and below the list's source line the pages of
+// popular.sources that line does not link already.
+function nameList(popular, allSources) {
   const names = popular.names || [];
-  if (!names.length) return pair(popular.unavailableDe || NO_RANKING[0], popular.unavailableEn || NO_RANKING[1]);
+  if (!names.length) return pair(popular.unavailableDe || NO_RANKING[0], popular.unavailableEn || NO_RANKING[1]) +
+    (allSources ? textSources(popular.sources) : '');
   let html = '';
   if (names.some(n => n.count > 0)) {
     const unit = String(popular.countUnit || '').trim();
@@ -110,9 +113,9 @@ function nameList(popular) {
   }
   html += '<ol class="name-ranks">' + names.map(n => '<li><h3>' + esc(rankName(n, '')) + marked(n.name) +
     (n.nameEn && n.nameEn !== n.name ? ' <span class="en-label" lang="en">(' + esc(n.nameEn) + ')</span>' : '') + '</h3>' +
-    pair(n.originDe, n.originEn) + pair(n.noteDe, n.noteEn) + '</li>').join('\n') + '</ol>';
+    pair(n.originDe, n.originEn) + pair(n.noteDe, n.noteEn) + (allSources ? textSources(n.sources) : '') + '</li>').join('\n') + '</ol>';
   return html + source({ name: popular.srcName, year: popular.year, url: popular.srcUrl, scope: popular.scope || 'national',
-    noteDe: popular.noteDe, noteEn: popular.noteEn });
+    noteDe: popular.noteDe, noteEn: popular.noteEn }) + (allSources ? textSources((popular.sources || []).filter(s => s.url !== popular.srcUrl)) : '');
 }
 
 const SHOWN_PLACES = 3;
@@ -124,7 +127,7 @@ function listTitle(list, cities, several) {
 }
 
 // The home page's section; each list is a topic that site.js opens when the address names it.
-function commonSection(family, order, cities) {
+function commonSection(family, order, cities, allSources) {
   const lists = nameLists(family, order);
   if (!lists.length) return '';
   const several = lists.length > 1;
@@ -135,7 +138,7 @@ function commonSection(family, order, cities) {
       const places = several ? '<p class="family-places">' + bi('Gilt für', 'Applies to') + ': ' +
         list.cities.map(id => '<a href="' + id + '.html">' + bi(cities[id].name, cities[id].nameEn) + '</a>').join(' ') + '</p>' : '';
       return '<details class="topic" id="' + list.anchor + '"><summary><span lang="de">' + esc(de) + '</span> <span class="en-label" lang="en">' + esc(en) + '</span></summary>\n' +
-        pair(p.scopeLabelDe, p.scopeLabelEn) + places + nameList(p) + '\n</details>';
+        pair(p.scopeLabelDe, p.scopeLabelEn) + places + nameList(p, allSources) + '\n</details>';
     }).join('\n') + '\n</section>\n';
 }
 
