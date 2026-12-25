@@ -120,7 +120,8 @@ function people(p, img) {
     : p.spanishPct != null ? [p.spanishPct, 'Spanier', 'Spanish nationals']
       : p.italianPct != null ? [p.italianPct, 'Italiener', 'Italian nationals'] : [p.localPct, 'Deutsche', 'German nationals'];
   const bars = [{ de: p.localLabelDe || nationals[1], en: p.localLabelEn || nationals[2], value: nationals[0], color: '#1e40af' },
-    { de: 'Ausländer', en: 'Foreign nationals', value: p.foreignPct, color: '#d9a521' }];
+    // uk counts people born abroad, not foreign nationals, and says so
+    { de: p.foreignLabelDe || 'Ausländer', en: p.foreignLabelEn || 'Foreign nationals', value: p.foreignPct, color: '#d9a521' }];
   return head + chart(bars, ' %') +
     source({ name: p.srcName, year: p.year, url: p.srcUrl, scope: p.scope,
       noteDe: 'Kategorien wie in der amtlichen Statistik (keine „Rassen“-Gruppen).', noteEn: 'Categories as in official statistics (not “racial” groups).' }) +
@@ -136,6 +137,14 @@ function housing(h, img, isGermany) {
   const buyUnit = h.buyChartUnit != null ? h.buyChartUnit : ' €';
   const buyHeading = unitHeading('Kaufpreise', 'Purchase prices', h.buyUnit || '€/m²');
   const unavailable = (de, en) => note(h.unavailableDe || de, h.unavailableEn || en);
+  // uk: rent per month and average sale prices in pounds, never per m² (the *PerSqm keys hold whole prices)
+  if (h.rentMonthlyGbp != null) {
+    const prices = [{ de: h.buyLabelDe, en: h.buyLabelEn, value: buyApt, color: '#1e40af' }];
+    if (h.buyHousePerSqm) prices.push({ de: h.buyHouseLabelDe, en: h.buyHouseLabelEn, value: h.buyHousePerSqm, color: '#46962b' });
+    return head + unitHeading('Miete', 'Rent', h.rentUnit) +
+      chart([{ de: h.rentLabelDe, en: h.rentLabelEn, value: h.rentMonthlyGbp, color: '#b3261e' }], ' £') + source(h.rentSrc) +
+      h3('Kaufpreise (Durchschnitt in £)', 'Purchase prices (average, £)') + chart(prices, ' £') + source(h.buySrc) + topicVocab(h.vocab);
+  }
   if ((h.mode === 'note' || h.rentColdPerSqm == null) && !buyApt) {
     return head + unavailable('Keine belegte Zahl aus unseren Quellen vorhanden.', 'No sourced figure is available in our sources here.') + topicVocab(h.vocab);
   }

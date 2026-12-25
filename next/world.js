@@ -22,7 +22,7 @@
   // [share of its width, share of its height, x px, y px] from the anchor.
   var CENTRED = [-0.5, -0.5, 0, 0];
   var LIST = [
-    { cc: 'de', id: 'DEU', de: 'Deutschland', en: 'Germany', total: 19, view: [10.4, 50, 2.4], label: [10.4, 51], at: [-0.5, -1, 0, -9],
+    { cc: 'de', id: 'DEU', de: 'Deutschland', en: 'Germany', total: 19, view: [10.4, 50, 2.4], label: [10.4, 51], at: [0, -0.5, 8, 0],
       in: 'Deutschland liegt in Mitteleuropa, westlich von Polen.', inEn: 'Germany is in Central Europe, west of Poland.',
       place: ['In Mitteleuropa, westlich von Polen', 'In Central Europe, west of Poland'],
       greet: [['Guten Tag! Willkommen in Deutschland.', 'Good day! Welcome to Germany.'],
@@ -57,7 +57,14 @@
       place: ['Vom Osten Europas bis zum Pazifik', 'From the east of Europe to the Pacific'],
       greet: [['Hallo! Willkommen in Russland.', 'Hello! Welcome to Russia.'],
         ['Haben Sie Zeit mitgebracht? Das Land ist sehr groß.', 'Have you brought some time? The country is very big.'],
-        ['Auf einer langen Bahnfahrt kommt man leicht miteinander ins Gespräch.', 'On a long train journey it is easy to get talking.']] }
+        ['Auf einer langen Bahnfahrt kommt man leicht miteinander ins Gespräch.', 'On a long train journey it is easy to get talking.']] },
+    // the: the name as a sentence needs it
+    { cc: 'uk', id: 'GBR', de: 'Vereinigtes Königreich', en: 'United Kingdom', the: ['das Vereinigte Königreich', 'the United Kingdom'], total: 14, view: [-3, 54.5, 2.5], label: [-2, 54], at: [-0.5, -1, 0, -9],
+      in: 'Das Vereinigte Königreich liegt im Nordwesten Europas, auf Inseln vor dem Festland.', inEn: 'The United Kingdom is in north-western Europe, on islands off the mainland.',
+      place: ['Im Nordwesten Europas, auf Inseln vor dem Festland', 'In north-western Europe, on islands off the mainland'],
+      greet: [['Hallo! Willkommen im Vereinigten Königreich.', 'Hello! Welcome to the United Kingdom.'],
+        ['Schön, dass Sie hier sind! Nehmen Sie am besten einen Schirm mit.', 'Lovely to have you here! You had better take an umbrella with you.'],
+        ['In der Warteschlange kommt man leicht ins Gespräch, meistens über das Wetter.', 'It is easy to get talking in a queue, mostly about the weather.']] }
   ];
   var BY = {};
   LIST.forEach(function (c) { BY[c.cc] = c; });
@@ -69,6 +76,9 @@
   function clamp(v, a, b) { return v < a ? a : v > b ? b : v; }
   function wrap(lon) { return ((lon + 180) % 360 + 360) % 360 - 180; }
   function now() { return window.performance.now(); }
+  // the country's name inside a sentence: language 0 German, 1 English
+  function named(c, lang) { return c.the ? c.the[lang] : lang ? c.en : c.de; }
+  function capital(text) { return text.charAt(0).toUpperCase() + text.slice(1); }
   function bi(de, en) { return '<span lang="de">' + de + '</span> <span class="en-label" lang="en">· ' + en + '</span>'; }
   function rgb(hex) { var n = parseInt(hex.slice(1), 16); return [(n >> 16) / 255, (n >> 8 & 255) / 255, (n & 255) / 255]; }
   function vec(lon, lat) {
@@ -1886,10 +1896,10 @@
     game.gold = null;
     ui.round.hidden = false;
     ui.words.hidden = false;
-    ui.count.textContent = (game.round + 1) + ' / 6';
+    ui.count.textContent = (game.round + 1) + ' / ' + LIST.length;
     ui.dots.forEach(function (dot, i) { dot.className = i < game.round ? (game.hits[i] ? 'is-hit' : 'is-miss') : i === game.round ? 'is-now' : ''; });
-    ui.q.textContent = c.plural ? 'Wo liegen die ' + c.de + '?' : 'Wo liegt ' + c.de + '?';
-    ui.qEn.textContent = c.cc === 'us' ? 'Where is the USA?' : 'Where is ' + c.en + '?';
+    ui.q.textContent = c.plural ? 'Wo liegen die ' + c.de + '?' : 'Wo liegt ' + named(c, 0) + '?';
+    ui.qEn.textContent = c.cc === 'us' ? 'Where is the USA?' : 'Where is ' + named(c, 1) + '?';
     feedback('', '', false);
     ui.next.hidden = true;
     ui.again.hidden = true;
@@ -1917,8 +1927,8 @@
     if (!game || game.over || game.answered) return;
     var target = game.order[game.round], c = BY[cc];
     if (cc !== target) {
-      miss(c.plural ? 'Noch nicht: Das sind die ' + c.de + '.' : 'Noch nicht: Das ist ' + c.de + '.',
-        'Not yet: that is ' + (c.plural ? 'the ' : '') + c.en + '.', byKeyboard);
+      miss(c.plural ? 'Noch nicht: Das sind die ' + c.de + '.' : 'Noch nicht: Das ist ' + named(c, 0) + '.',
+        'Not yet: that is ' + (c.plural ? 'the ' : '') + named(c, 1) + '.', byKeyboard);
       return;
     }
     if (!game.tries) game.score++;
@@ -1939,7 +1949,7 @@
     var c = BY[game.order[game.round]];
     game.hits[game.round] = false;
     finishRound(c.cc, byKeyboard);
-    feedback((c.plural ? 'Hier liegen die ' : 'Hier liegt ') + c.de + '. ' + c.in, (c.cc === 'us' ? 'The USA is here. ' : c.en + ' is here. ') + c.inEn, false);
+    feedback((c.plural ? 'Hier liegen die ' : 'Hier liegt ') + named(c, 0) + '. ' + c.in, (c.cc === 'us' ? 'The USA is here. ' : capital(named(c, 1)) + ' is here. ') + c.inEn, false);
     if (mode !== 'none') flyTo(c.view[0], c.view[1], c.view[2]);
   }
 
@@ -1966,13 +1976,13 @@
     }
     game.over = true;
     game.gold = null;
-    var verdict = game.score === 6 ? ['Perfekt!', 'Perfect!'] : game.score >= 4 ? ['Sehr gut!', 'Very good!'] : ['Gut gemacht – noch eine Runde?', 'Well done. Another round?'];
+    var verdict = game.score === LIST.length ? ['Perfekt!', 'Perfect!'] : game.score >= LIST.length - 2 ? ['Sehr gut!', 'Very good!'] : ['Gut gemacht – noch eine Runde?', 'Well done. Another round?'];
     ui.round.hidden = true;
     ui.words.hidden = true;
     ui.next.hidden = true;
     ui.again.hidden = false;
     ui.quit.innerHTML = bi('Fertig', 'Done');
-    ui.feedback.innerHTML = '<span class="w-end" lang="de">' + game.score + ' von 6 beim ersten Versuch!</span> <span class="en-label" lang="en">' + game.score + ' of 6 on the first try!</span>' +
+    ui.feedback.innerHTML = '<span class="w-end" lang="de">' + game.score + ' von ' + LIST.length + ' beim ersten Versuch!</span> <span class="en-label" lang="en">' + game.score + ' of ' + LIST.length + ' on the first try!</span>' +
       '<br><span lang="de">' + verdict[0] + '</span> <span class="en-label" lang="en">' + verdict[1] + '</span>';
     ui.feedback.classList.add('is-right');
     if (mode !== 'none') flyTo(cam.lon, cam.lat, 1);
@@ -2137,8 +2147,8 @@
     if (window.GG_WORLD_GEOJSON) startRenderer();
     if (!renderer) {
       hero.classList.add('w-noglobe');
-      $('[lang=de]', $('p', invite)).textContent = 'Wo liegt Spanien? Finden Sie sechs Länder.';
-      $('[lang=en]', $('p', invite)).textContent = 'Where is Spain? Find six countries.';
+      $('[lang=de]', $('p', invite)).textContent = 'Wo liegt Spanien? Finden Sie sieben Länder.';
+      $('[lang=en]', $('p', invite)).textContent = 'Where is Spain? Find seven countries.';
       return;
     }
 

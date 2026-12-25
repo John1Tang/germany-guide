@@ -1,0 +1,2555 @@
+{
+ "cities": {
+  "london": {
+   "A1": {
+    "title": "Wo ist Big Ben?",
+    "titleEn": "Where is Big Ben?",
+    "lines": [
+     {
+      "who": "Tourist",
+      "de": "Schau mal, da ist Big Ben!",
+      "en": "Look, there’s Big Ben!"
+     },
+     {
+      "who": "Freundin",
+      "de": "Nein, der Turm heißt Elizabeth Tower.",
+      "en": "No, the tower is called the Elizabeth Tower."
+     },
+     {
+      "who": "Tourist",
+      "de": "Aha. Und wo ist dann Big Ben?",
+      "en": "I see. So where is Big Ben, then?"
+     },
+     {
+      "who": "Freundin",
+      "de": "Oben im Turm. Big Ben ist die Glocke.",
+      "en": "Up in the tower. Big Ben is the bell."
+     },
+     {
+      "who": "Tourist",
+      "de": "Schade! Ich sehe die Glocke nicht.",
+      "en": "What a pity! I can’t see the bell."
+     },
+     {
+      "who": "Freundin",
+      "de": "Warte eine Minute. Dann hörst du sie!",
+      "en": "Wait a minute. Then you’ll hear it!"
+     }
+    ],
+    "vocab": [
+     {
+      "de": "der Turm",
+      "en": "tower"
+     },
+     {
+      "de": "die Glocke",
+      "en": "bell"
+     },
+     {
+      "de": "oben",
+      "en": "up, at the top"
+     },
+     {
+      "de": "heißen",
+      "en": "to be called"
+     },
+     {
+      "de": "warten",
+      "en": "to wait"
+     },
+     {
+      "de": "hören",
+      "en": "to hear"
+     }
+    ]
+   },
+   "A2": {
+    "title": "Ein schwarzer Schirm",
+    "titleEn": "A black umbrella",
+    "lines": [
+     {
+      "who": "Freund",
+      "de": "Ich habe meinen Regenschirm in der U-Bahn vergessen!",
+      "en": "I’ve left my umbrella on the Tube!"
+     },
+     {
+      "who": "Freundin",
+      "de": "Keine Panik. Wir füllen das Formular vom Fundbüro aus.",
+      "en": "Don’t panic. We’ll fill in the lost property form."
+     },
+     {
+      "who": "Freund",
+      "de": "Gut. Ich bin mit der Central Line gefahren.",
+      "en": "Good. I was on the Central line."
+     },
+     {
+      "who": "Freundin",
+      "de": "Und wie sieht dein Schirm aus?",
+      "en": "And what does your umbrella look like?"
+     },
+     {
+      "who": "Freund",
+      "de": "Er ist schwarz und ziemlich groß.",
+      "en": "It’s black and quite big."
+     },
+     {
+      "who": "Freundin",
+      "de": "Halb London hat einen schwarzen Schirm! Weißt du noch etwas?",
+      "en": "Half of London has a black umbrella! Can you think of anything else?"
+     },
+     {
+      "who": "Freund",
+      "de": "Ja. Er ist wahrscheinlich noch nass.",
+      "en": "Yes. It’s probably still wet."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "der Regenschirm",
+      "en": "umbrella"
+     },
+     {
+      "de": "vergessen",
+      "en": "to forget, to leave behind"
+     },
+     {
+      "de": "das Formular",
+      "en": "form"
+     },
+     {
+      "de": "das Fundbüro",
+      "en": "lost property office"
+     },
+     {
+      "de": "ausfüllen",
+      "en": "to fill in"
+     },
+     {
+      "de": "nass",
+      "en": "wet"
+     }
+    ]
+   },
+   "B1": {
+    "title": "Die Stimme am Bahnsteig",
+    "titleEn": "The voice on the platform",
+    "lines": [
+     {
+      "who": "Kollegin",
+      "de": "Lass die Bahn ruhig fahren. Du musst dir hier eine besondere Stimme anhören.",
+      "en": "Just let the train go. There’s a special voice here you have to listen to."
+     },
+     {
+      "who": "Kollege",
+      "de": "„Mind the gap“? Das höre ich doch jeden Tag!",
+      "en": "“Mind the gap”? I hear that every day!"
+     },
+     {
+      "who": "Kollegin",
+      "de": "Aber nicht von Oswald Laurence. Das war ein Schauspieler, der 2007 gestorben ist.",
+      "en": "But not from Oswald Laurence. He was an actor who died in 2007."
+     },
+     {
+      "who": "Kollege",
+      "de": "Und warum hört man ihn nur noch hier an der Station Embankment?",
+      "en": "And why can you only hear him here at Embankment station now?"
+     },
+     {
+      "who": "Kollegin",
+      "de": "2012 war auch hier Schluss, obwohl seine Witwe oft kam, um ihn zu hören.",
+      "en": "In 2012 it stopped here too, although his widow often came to hear him."
+     },
+     {
+      "who": "Kollege",
+      "de": "Ach, die Arme! Dann stand sie hier und hörte plötzlich einen Fremden?",
+      "en": "Oh, the poor woman! So she stood here and suddenly heard a stranger?"
+     },
+     {
+      "who": "Kollegin",
+      "de": "Ja. Aber weil sie nach der Aufnahme gefragt hat, läuft die Ansage jetzt wieder.",
+      "en": "Yes. But because she asked about the recording, the announcement is being played again."
+     },
+     {
+      "who": "Kollege",
+      "de": "Weißt du was? Wir lassen die nächste Bahn auch noch fahren.",
+      "en": "You know what? Let’s let the next train go as well."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "die Stimme",
+      "en": "voice"
+     },
+     {
+      "de": "der Schauspieler",
+      "en": "actor"
+     },
+     {
+      "de": "die Witwe",
+      "en": "widow"
+     },
+     {
+      "de": "die Aufnahme",
+      "en": "recording"
+     },
+     {
+      "de": "der Fremde",
+      "en": "stranger"
+     },
+     {
+      "de": "plötzlich",
+      "en": "suddenly"
+     }
+    ]
+   },
+   "B2": {
+    "title": "Ganz ohne Aal",
+    "titleEn": "No eel at all",
+    "lines": [
+     {
+      "who": "Ehemann",
+      "de": "Könntest du mal nach einem Messer fragen? Ich habe nur Gabel und Löffel bekommen.",
+      "en": "Could you ask for a knife? I only got a fork and spoon."
+     },
+     {
+      "who": "Ehefrau",
+      "de": "Das gehört hier im East End so. Pie and Mash wird traditionell ohne Messer gegessen.",
+      "en": "That’s how it’s done here in the East End. Pie and mash is traditionally eaten without a knife."
+     },
+     {
+      "who": "Ehemann",
+      "de": "Und die Soße heißt „Liquor“? Ich würde vormittags eigentlich lieber auf Alkohol verzichten.",
+      "en": "And the sauce is called “liquor”? I’d actually rather do without alcohol in the morning."
+     },
+     {
+      "who": "Ehefrau",
+      "de": "Das ist Petersiliensoße. Früher wurde sie mit dem Wasser gemacht, in dem Aale gekocht worden waren.",
+      "en": "It’s parsley sauce. It used to be made with the water that eels had been cooked in."
+     },
+     {
+      "who": "Ehemann",
+      "de": "Hättest du mir das bloß gesagt, bevor ich sie probiert habe!",
+      "en": "If only you’d told me that before I tried it!"
+     },
+     {
+      "who": "Ehefrau",
+      "de": "Dann hättest du nie erfahren, wie gut sie dir schmeckt.",
+      "en": "Then you’d never have found out how much you like it."
+     },
+     {
+      "who": "Ehemann",
+      "de": "Das stimmt leider. Ich könnte mich glatt an den Aal gewöhnen.",
+      "en": "Sadly, that’s true. I could easily get used to the eel."
+     },
+     {
+      "who": "Ehefrau",
+      "de": "Keine Sorge, heute wird in vielen Läden einfach Hühnerbrühe genommen.",
+      "en": "Don’t worry, these days many shops simply use chicken stock."
+     },
+     {
+      "who": "Ehemann",
+      "de": "Wie schade! Könnten wir dann nicht einen Laden suchen, der noch Aal nimmt?",
+      "en": "What a shame! Couldn’t we look for a shop that still uses eel, then?"
+     }
+    ],
+    "vocab": [
+     {
+      "de": "das Messer",
+      "en": "knife"
+     },
+     {
+      "de": "die Petersilie",
+      "en": "parsley"
+     },
+     {
+      "de": "der Aal",
+      "en": "eel"
+     },
+     {
+      "de": "verzichten auf",
+      "en": "to do without"
+     },
+     {
+      "de": "sich gewöhnen an",
+      "en": "to get used to"
+     },
+     {
+      "de": "die Hühnerbrühe",
+      "en": "chicken stock"
+     }
+    ]
+   },
+   "C1": {
+    "title": "Ein getarntes Fernrohr",
+    "titleEn": "A telescope in disguise",
+    "lines": [
+     {
+      "who": "Besucherin",
+      "de": "Gut sechzig Meter für eine Gedenksäule? Da war wohl jemand nicht ganz frei von Eitelkeit.",
+      "en": "A good sixty metres for a memorial column? Somebody evidently wasn’t entirely free of vanity."
+     },
+     {
+      "who": "Stadtführer",
+      "de": "Die Höhe entspricht der Entfernung zu jener Stelle in der Pudding Lane, an der 1666 das Feuer ausbrach.",
+      "en": "The height equals the distance to the spot in Pudding Lane where the fire broke out in 1666."
+     },
+     {
+      "who": "Besucherin",
+      "de": "Man müsste die Säule also nur umkippen, um den Brandherd zu finden.",
+      "en": "So you would only have to tip the column over to find the seat of the fire."
+     },
+     {
+      "who": "Stadtführer",
+      "de": "So weit ging Robert Hooke dann doch nicht. Ihm schwebte vielmehr ein getarntes Fernrohr vor.",
+      "en": "Robert Hooke didn’t go quite that far. What he had in mind was more of a telescope in disguise."
+     },
+     {
+      "who": "Besucherin",
+      "de": "Ein Fernrohr, das ausschließlich senkrecht nach oben zeigt? Besonders vielseitig klingt das nicht.",
+      "en": "A telescope that points only straight up? That doesn’t sound particularly versatile."
+     },
+     {
+      "who": "Stadtführer",
+      "de": "Sollte es auch nicht: Aus kleinsten Verschiebungen der Sterne im Zenit sollte die Erdbahn berechnet werden.",
+      "en": "It wasn’t meant to: the Earth’s orbit was to be calculated from tiny shifts of the stars at the zenith."
+     },
+     {
+      "who": "Besucherin",
+      "de": "Und woran ist das Vorhaben gescheitert? Am Londoner Wetter, nehme ich an.",
+      "en": "And why did the plan fail? Because of the London weather, I assume."
+     },
+     {
+      "who": "Stadtführer",
+      "de": "Am Verkehr. Vorbeirollende Fuhrwerke ließen alles erzittern. Manche Londoner Probleme sind eben älter als das Auto.",
+      "en": "Because of the traffic. Passing carts made everything shake. Some London problems are simply older than the car."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "die Gedenksäule",
+      "en": "memorial column"
+     },
+     {
+      "de": "die Eitelkeit",
+      "en": "vanity"
+     },
+     {
+      "de": "das Fernrohr",
+      "en": "telescope"
+     },
+     {
+      "de": "getarnt",
+      "en": "disguised"
+     },
+     {
+      "de": "scheitern an",
+      "en": "to fail because of"
+     },
+     {
+      "de": "das Fuhrwerk",
+      "en": "horse-drawn cart"
+     }
+    ]
+   },
+   "C2": {
+    "title": "Kalte Füße",
+    "titleEn": "Cold feet",
+    "lines": [
+     {
+      "who": "Mitbewohnerin",
+      "de": "Du warst also heute früh im Männerteich schwimmen. Im Januar. Und deine Haare sitzen tadellos.",
+      "en": "So you went swimming in the men’s pond early this morning. In January. And your hair is immaculate."
+     },
+     {
+      "who": "Mitbewohner",
+      "de": "Man geht mit so etwas nicht hausieren. Das Wasser war, sagen wir, belebend.",
+      "en": "One doesn’t go around boasting about such things. The water was, shall we say, invigorating."
+     },
+     {
+      "who": "Mitbewohnerin",
+      "de": "„Belebend“ heißt bei uns im Damenteich: Die Zehen melden sich nach dem zweiten Tee zurück.",
+      "en": "In our ladies’ pond, “invigorating” means your toes report back for duty after the second cup of tea."
+     },
+     {
+      "who": "Mitbewohner",
+      "de": "Ich bin da hart im Nehmen. Nach zehn Minuten kam es mir beinahe mild vor.",
+      "en": "I’m tough that way. After ten minutes it seemed almost mild to me."
+     },
+     {
+      "who": "Mitbewohnerin",
+      "de": "Zehn Minuten! Da hat der Rettungsschwimmer bestimmt ergriffen seine Mütze gezogen.",
+      "en": "Ten minutes! The lifeguard must have been so moved that he took his hat off to you."
+     },
+     {
+      "who": "Mitbewohner",
+      "de": "Wir haben uns zugenickt. Auf der Hampstead Heath macht man nicht viele Worte.",
+      "en": "We nodded to each other. On Hampstead Heath people don’t waste words."
+     },
+     {
+      "who": "Mitbewohnerin",
+      "de": "Wie praktisch, dass die Teiche getrennt sind. So kommt beim Erzählen wenigstens niemand ins Schwimmen.",
+      "en": "How handy that the ponds are separate. At least that way nobody gets out of their depth telling the story."
+     },
+     {
+      "who": "Mitbewohner",
+      "de": "Na schön, ich stand nur am Ufer. Aber kalte Füße habe ich wirklich bekommen.",
+      "en": "All right, I only stood on the bank. But I really did get cold feet."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "tadellos",
+      "en": "immaculate, flawless"
+     },
+     {
+      "de": "mit etwas hausieren gehen",
+      "en": "to go around boasting about something"
+     },
+     {
+      "de": "belebend",
+      "en": "invigorating"
+     },
+     {
+      "de": "hart im Nehmen sein",
+      "en": "to be tough, to take a lot"
+     },
+     {
+      "de": "ins Schwimmen kommen",
+      "en": "to flounder, to get out of one’s depth"
+     },
+     {
+      "de": "kalte Füße bekommen",
+      "en": "to get cold feet"
+     }
+    ]
+   }
+  },
+  "edinburgh": {
+   "A1": {
+    "title": "Salz und Soße",
+    "titleEn": "Salt and sauce",
+    "lines": [
+     {
+      "who": "Kunde",
+      "de": "Guten Abend! Einmal Fisch mit Pommes, bitte.",
+      "en": "Good evening! Fish and chips, please."
+     },
+     {
+      "who": "Verkäuferin",
+      "de": "Gern. Mit Salz und Soße?",
+      "en": "Sure. Salt and sauce?"
+     },
+     {
+      "who": "Kunde",
+      "de": "Welche Soße ist das? Ketchup?",
+      "en": "What sauce is that? Ketchup?"
+     },
+     {
+      "who": "Verkäuferin",
+      "de": "Nein, braune Soße. Die ist typisch für Edinburgh.",
+      "en": "No, brown sauce. It’s typical of Edinburgh."
+     },
+     {
+      "who": "Kunde",
+      "de": "Ich möchte lieber Essig, wie in Glasgow.",
+      "en": "I’d rather have vinegar, like in Glasgow."
+     },
+     {
+      "who": "Verkäuferin",
+      "de": "Psst! Sagen Sie das hier bitte leise!",
+      "en": "Shh! Please say that quietly in here!"
+     }
+    ],
+    "vocab": [
+     {
+      "de": "der Fisch",
+      "en": "fish"
+     },
+     {
+      "de": "die Pommes",
+      "en": "chips"
+     },
+     {
+      "de": "das Salz",
+      "en": "salt"
+     },
+     {
+      "de": "die Soße",
+      "en": "sauce"
+     },
+     {
+      "de": "der Essig",
+      "en": "vinegar"
+     },
+     {
+      "de": "leise",
+      "en": "quietly"
+     }
+    ]
+   },
+   "A2": {
+    "title": "Finger in den Ohren",
+    "titleEn": "Fingers in your ears",
+    "lines": [
+     {
+      "who": "Touristin",
+      "de": "Warum hältst du dir die Ohren zu?",
+      "en": "Why are you covering your ears?"
+     },
+     {
+      "who": "Tourist",
+      "de": "Um eins schießt oben auf der Burg die Kanone.",
+      "en": "At one o’clock they fire the gun up at the castle."
+     },
+     {
+      "who": "Touristin",
+      "de": "Jeden Tag? Und warum macht man das?",
+      "en": "Every day? And why do they do that?"
+     },
+     {
+      "who": "Tourist",
+      "de": "Früher haben die Schiffe danach ihre Uhren gestellt.",
+      "en": "In the past, ships set their clocks by it."
+     },
+     {
+      "who": "Touristin",
+      "de": "Es ist schon fünf nach eins. Hast du etwas gehört?",
+      "en": "It’s already five past one. Did you hear anything?"
+     },
+     {
+      "who": "Tourist",
+      "de": "Nein, natürlich nicht. Ich habe mir ja die Ohren zugehalten!",
+      "en": "No, of course not. I was covering my ears!"
+     },
+     {
+      "who": "Touristin",
+      "de": "Lies mal weiter: Am Sonntag hat die Kanone frei.",
+      "en": "Read on: the gun has Sundays off."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "zuhalten",
+      "en": "to cover, to hold shut"
+     },
+     {
+      "de": "die Burg",
+      "en": "castle"
+     },
+     {
+      "de": "die Kanone",
+      "en": "cannon, gun"
+     },
+     {
+      "de": "das Schiff",
+      "en": "ship"
+     },
+     {
+      "de": "die Uhr stellen",
+      "en": "to set the clock"
+     },
+     {
+      "de": "weiterlesen",
+      "en": "to read on"
+     }
+    ]
+   },
+   "B1": {
+    "title": "Die Tasche voller Theater",
+    "titleEn": "A bag full of theatre",
+    "lines": [
+     {
+      "who": "Bruder",
+      "de": "Was hast du denn alles in der Tasche? Die ist ja furchtbar schwer!",
+      "en": "What on earth have you got in that bag? It’s terribly heavy!"
+     },
+     {
+      "who": "Schwester",
+      "de": "Flyer. Ich bin nur die Royal Mile hinuntergegangen, und alle haben mir etwas gegeben.",
+      "en": "Flyers. I only walked down the Royal Mile, and everybody gave me something."
+     },
+     {
+      "who": "Bruder",
+      "de": "Beim Fringe muss man lernen, freundlich Nein zu sagen.",
+      "en": "At the Fringe you have to learn to say no nicely."
+     },
+     {
+      "who": "Schwester",
+      "de": "Das schaffe ich nicht, weil die Künstler alle so nett sind.",
+      "en": "I can’t manage that, because the performers are all so nice."
+     },
+     {
+      "who": "Bruder",
+      "de": "Aber du hast hoffentlich niemandem versprochen, in seine Show zu kommen?",
+      "en": "But I hope you haven’t promised anybody you’d come to their show?"
+     },
+     {
+      "who": "Schwester",
+      "de": "Nur fünf Leuten. Ach nein, der Mann mit dem Einrad hat ja zwei Shows.",
+      "en": "Only five people. Oh no, the man with the unicycle has two shows."
+     },
+     {
+      "who": "Bruder",
+      "de": "Also sechs! Und worum geht es in der ersten, die gleich anfängt?",
+      "en": "So six! And what’s the first one about, the one that’s just about to start?"
+     },
+     {
+      "who": "Schwester",
+      "de": "Um eine Frau, die nicht Nein sagen kann.",
+      "en": "It’s about a woman who can’t say no."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "der Künstler",
+      "en": "artist, performer"
+     },
+     {
+      "de": "versprechen",
+      "en": "to promise"
+     },
+     {
+      "de": "das Einrad",
+      "en": "unicycle"
+     },
+     {
+      "de": "schaffen",
+      "en": "to manage"
+     },
+     {
+      "de": "es geht um",
+      "en": "it is about"
+     },
+     {
+      "de": "hinuntergehen",
+      "en": "to walk down"
+     }
+    ]
+   },
+   "B2": {
+    "title": "Karriere im Frack",
+    "titleEn": "A career in tails",
+    "lines": [
+     {
+      "who": "Kollege",
+      "de": "Dieser Pinguin soll Generalmajor sein? Das ist hoffentlich nur ein Spitzname.",
+      "en": "This penguin is supposed to be a major general? I hope that’s only a nickname."
+     },
+     {
+      "who": "Kollegin",
+      "de": "Keineswegs. Sir Nils Olav wurde 2023 von der norwegischen Königsgarde befördert, mit richtiger Zeremonie.",
+      "en": "Not at all. Sir Nils Olav was promoted by the Norwegian King’s Guard in 2023, with a proper ceremony."
+     },
+     {
+      "who": "Kollege",
+      "de": "Ich warte seit sechs Jahren auf eine Beförderung, und hier bekommt sie ein Vogel!",
+      "en": "I’ve been waiting six years for a promotion, and here a bird gets one!"
+     },
+     {
+      "who": "Kollegin",
+      "de": "Du müsstest eben klein anfangen. 1982 wurde Nils Olav auch erst zum Korporal ernannt.",
+      "en": "Well, you’d have to start small. In 1982 Nils Olav was only made a corporal, too."
+     },
+     {
+      "who": "Kollege",
+      "de": "1982? So alt wird doch kein Pinguin!",
+      "en": "1982? But no penguin lives that long!"
+     },
+     {
+      "who": "Kollegin",
+      "de": "Stimmt, das hier ist schon der dritte. Der Name wird zusammen mit dem Rang weitergegeben.",
+      "en": "True, this one is already the third. The name is passed on together with the rank."
+     },
+     {
+      "who": "Kollege",
+      "de": "Wenn ich meinen Chef beerben könnte, würde ich auch gelassener im Wasser herumstehen.",
+      "en": "If I could inherit my boss’s job, I’d stand around in the water more calmly, too."
+     },
+     {
+      "who": "Kollegin",
+      "de": "Der hier beschwert sich eben weder über das Büro noch über die Kantine.",
+      "en": "Well, this one complains neither about the office nor about the canteen."
+     },
+     {
+      "who": "Kollege",
+      "de": "Bei uns gäbe es ja auch nie so frischen Fisch!",
+      "en": "That’s because we’d never get fish that fresh!"
+     }
+    ],
+    "vocab": [
+     {
+      "de": "die Beförderung",
+      "en": "promotion"
+     },
+     {
+      "de": "der Spitzname",
+      "en": "nickname"
+     },
+     {
+      "de": "ernennen zu",
+      "en": "to appoint, to make"
+     },
+     {
+      "de": "weitergeben",
+      "en": "to pass on"
+     },
+     {
+      "de": "beerben",
+      "en": "to inherit from"
+     },
+     {
+      "de": "gelassen",
+      "en": "calm, relaxed"
+     }
+    ]
+   },
+   "C1": {
+    "title": "Vornehmer Aushub",
+    "titleEn": "Distinguished dirt",
+    "lines": [
+     {
+      "who": "Reisender",
+      "de": "Respekt! Eine Straße so elegant über einen natürlichen Hügel zu führen, erfordert Weitblick.",
+      "en": "Impressive! It takes vision to run a road so elegantly over a natural hill."
+     },
+     {
+      "who": "Stadtführerin",
+      "de": "Natürlich ist hier gar nichts. The Mound besteht aus dem Erdaushub für die Fundamente der New Town.",
+      "en": "There’s nothing natural about it. The Mound consists of the earth dug out for the foundations of the New Town."
+     },
+     {
+      "who": "Reisender",
+      "de": "Mit anderen Worten: Wir bewundern gerade eine Deponie aus dem achtzehnten Jahrhundert.",
+      "en": "In other words, we’re currently admiring an eighteenth-century dump."
+     },
+     {
+      "who": "Stadtführerin",
+      "de": "Aber eine vornehme. Weit über eine Million Karren Erde wurden in den trockengelegten See gekippt.",
+      "en": "But a distinguished one. Well over a million cartloads of earth were tipped into the drained loch."
+     },
+     {
+      "who": "Reisender",
+      "de": "Zweifellos nach einem kühnen Gesamtplan zur Verbindung von Altstadt und Neustadt.",
+      "en": "No doubt following a bold master plan to connect the Old Town and the New Town."
+     },
+     {
+      "who": "Stadtführerin",
+      "de": "Den Anfang soll ein Händler namens Boyd gemacht haben, und zwar mit ein paar Brettern im Morast.",
+      "en": "It is said to have been started by a tradesman called Boyd, with a few planks in the mud."
+     },
+     {
+      "who": "Reisender",
+      "de": "Aus reinem Gemeinsinn, versteht sich, und nicht etwa zur Abkürzung seines Arbeitswegs?",
+      "en": "Purely out of public spirit, of course, and not, say, to shorten his way to work?"
+     },
+     {
+      "who": "Stadtführerin",
+      "de": "Wegen der Abkürzung natürlich. Heute stehen Kunsttempel darauf. So stilvoll hat noch niemand seinen Aushub entsorgt.",
+      "en": "Because of the short cut, of course. Today temples of art stand on it. Nobody has ever disposed of their dirt in such style."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "der Erdaushub",
+      "en": "excavated earth"
+     },
+     {
+      "de": "die Deponie",
+      "en": "dump, landfill"
+     },
+     {
+      "de": "trockenlegen",
+      "en": "to drain"
+     },
+     {
+      "de": "vornehm",
+      "en": "distinguished, genteel"
+     },
+     {
+      "de": "der Morast",
+      "en": "mud, mire"
+     },
+     {
+      "de": "der Gemeinsinn",
+      "en": "public spirit"
+     }
+    ]
+   },
+   "C2": {
+    "title": "Ein Schreiner mit Stammkundschaft",
+    "titleEn": "A cabinetmaker with regular customers",
+    "lines": [
+     {
+      "who": "Nachbar",
+      "de": "Mein neuer Schreiner ist ein Goldstück. Er hat sogar mein Türschloss bewundert.",
+      "en": "My new cabinetmaker is a treasure. He even admired the lock on my door."
+     },
+     {
+      "who": "Nachbarin",
+      "de": "Wie aufmerksam. Schreiner mit einem Auge für Schlösser haben in Edinburgh ja Tradition.",
+      "en": "How attentive. Cabinetmakers with an eye for locks are something of a tradition in Edinburgh, after all."
+     },
+     {
+      "who": "Nachbar",
+      "de": "Sie spielen doch nicht etwa auf Deacon Brodie an? Der Pub ist übrigens ganz reizend.",
+      "en": "You’re not by any chance alluding to Deacon Brodie? The pub is quite charming, by the way."
+     },
+     {
+      "who": "Nachbarin",
+      "de": "Tagsüber Möbel und Stadtrat, nachts mit Nachschlüsseln bei der Kundschaft. Kundennähe nennt man das heute.",
+      "en": "Furniture and the town council by day, visiting his customers with copied keys by night. Nowadays that’s called staying close to the customer."
+     },
+     {
+      "who": "Nachbar",
+      "de": "Das ist über zweihundert Jahre her. Irgendwann muss man einen Schlussstrich ziehen.",
+      "en": "That was over two hundred years ago. At some point you have to draw a line under things."
+     },
+     {
+      "who": "Nachbarin",
+      "de": "Den zog 1788 der Henker. Brodies Wachsabdrücke müssen allerdings von bestechender Präzision gewesen sein.",
+      "en": "The hangman did that in 1788. Brodie’s wax impressions, though, must have been of captivating precision."
+     },
+     {
+      "who": "Nachbar",
+      "de": "Wachs? Meiner hatte heute auch ein Stück dabei. Für die Schubladen, hat er gesagt.",
+      "en": "Wax? Mine had a piece with him today, too. For the drawers, he said."
+     },
+     {
+      "who": "Nachbarin",
+      "de": "Dann läuft ja alles wie geschmiert. Zählen Sie bei Gelegenheit trotzdem mal Ihr Silber.",
+      "en": "Then everything’s running smoothly. Do count your silver some time, all the same."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "das Türschloss",
+      "en": "door lock"
+     },
+     {
+      "de": "anspielen auf",
+      "en": "to allude to"
+     },
+     {
+      "de": "der Nachschlüssel",
+      "en": "copied key"
+     },
+     {
+      "de": "einen Schlussstrich ziehen",
+      "en": "to draw a line under something"
+     },
+     {
+      "de": "bestechend",
+      "en": "captivating, impressive"
+     },
+     {
+      "de": "wie geschmiert laufen",
+      "en": "to run smoothly"
+     }
+    ]
+   }
+  },
+  "manchester": {
+   "A1": {
+    "title": "Rot oder Hellblau?",
+    "titleEn": "Red or sky blue?",
+    "lines": [
+     {
+      "who": "Kundin",
+      "de": "Ich möchte einen Schal für meinen Bruder.",
+      "en": "I’d like a scarf for my brother."
+     },
+     {
+      "who": "Verkäufer",
+      "de": "Gern. Rot oder hellblau?",
+      "en": "Sure. Red or sky blue?"
+     },
+     {
+      "who": "Kundin",
+      "de": "Rot, bitte. Rot ist so schön!",
+      "en": "Red, please. Red is so lovely!"
+     },
+     {
+      "who": "Verkäufer",
+      "de": "Ist Ihr Bruder für United oder City?",
+      "en": "Does your brother support United or City?"
+     },
+     {
+      "who": "Kundin",
+      "de": "Für City. Ist das wichtig?",
+      "en": "City. Does that matter?"
+     },
+     {
+      "who": "Verkäufer",
+      "de": "In Manchester? Ja! Hier, nehmen Sie Hellblau.",
+      "en": "In Manchester? Yes! Here, take the sky blue one."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "der Schal",
+      "en": "scarf"
+     },
+     {
+      "de": "der Bruder",
+      "en": "brother"
+     },
+     {
+      "de": "rot",
+      "en": "red"
+     },
+     {
+      "de": "hellblau",
+      "en": "light blue, sky blue"
+     },
+     {
+      "de": "wichtig",
+      "en": "important"
+     },
+     {
+      "de": "nehmen",
+      "en": "to take"
+     }
+    ]
+   },
+   "A2": {
+    "title": "Elf Bienen",
+    "titleEn": "Eleven bees",
+    "lines": [
+     {
+      "who": "Tochter",
+      "de": "Papa, ich habe schon elf Bienen gezählt!",
+      "en": "Dad, I’ve already counted eleven bees!"
+     },
+     {
+      "who": "Vater",
+      "de": "Mitten in der Stadt? Hat dich eine gestochen?",
+      "en": "In the middle of the city? Did one sting you?"
+     },
+     {
+      "who": "Tochter",
+      "de": "Nein! Sie sitzen auf den Mülleimern und den Bänken.",
+      "en": "No! They’re on the bins and the benches."
+     },
+     {
+      "who": "Vater",
+      "de": "Ach so! Die Biene ist das Symbol von Manchester.",
+      "en": "Oh, I see! The bee is the symbol of Manchester."
+     },
+     {
+      "who": "Tochter",
+      "de": "Warum haben sie denn keinen Löwen genommen?",
+      "en": "Why didn’t they choose a lion?"
+     },
+     {
+      "who": "Vater",
+      "de": "Die Menschen haben hier immer fleißig gearbeitet, wie die Bienen.",
+      "en": "People here have always worked hard, like the bees."
+     },
+     {
+      "who": "Tochter",
+      "de": "Zwölf! Ich war auch fleißig. Bekomme ich ein Eis?",
+      "en": "Twelve! I’ve worked hard, too. Do I get an ice cream?"
+     }
+    ],
+    "vocab": [
+     {
+      "de": "die Biene",
+      "en": "bee"
+     },
+     {
+      "de": "zählen",
+      "en": "to count"
+     },
+     {
+      "de": "stechen",
+      "en": "to sting"
+     },
+     {
+      "de": "der Mülleimer",
+      "en": "litter bin"
+     },
+     {
+      "de": "die Bank",
+      "en": "bench"
+     },
+     {
+      "de": "fleißig",
+      "en": "hard-working"
+     }
+    ]
+   },
+   "B1": {
+    "title": "Ein Haus mit Vergangenheit",
+    "titleEn": "A house with a past",
+    "lines": [
+     {
+      "who": "Nachbar",
+      "de": "Entschuldigung, könnten Sie die Musik leiser machen? Ich versuche zu schlafen.",
+      "en": "Excuse me, could you turn the music down? I’m trying to sleep."
+     },
+     {
+      "who": "Nachbarin",
+      "de": "Wissen Sie eigentlich, wie das Haus heißt, in dem Sie wohnen?",
+      "en": "Do you actually know the name of the building you live in?"
+     },
+     {
+      "who": "Nachbar",
+      "de": "Ja, Haçienda. Ich habe die Wohnung genommen, weil das nach Urlaub klingt.",
+      "en": "Yes, Haçienda. I took the flat because it sounds like a holiday."
+     },
+     {
+      "who": "Nachbarin",
+      "de": "Nach Urlaub! Hier stand der Club, in dem halb Manchester getanzt hat.",
+      "en": "A holiday! This is where the club was that half of Manchester danced in."
+     },
+     {
+      "who": "Nachbar",
+      "de": "Ein Club? Und was ist daraus geworden?",
+      "en": "A club? And what became of it?"
+     },
+     {
+      "who": "Nachbarin",
+      "de": "1997 war Schluss. Später hat man ihn abgerissen, um Wohnungen zu bauen.",
+      "en": "It closed in 1997. Later they knocked it down to build flats."
+     },
+     {
+      "who": "Nachbar",
+      "de": "Verstehe. Und deshalb spielen Sie die Musik nachts um eins so laut?",
+      "en": "I see. And that’s why you play the music so loud at one in the morning?"
+     },
+     {
+      "who": "Nachbarin",
+      "de": "Nein, ich höre schlecht, weil ich damals immer neben den Lautsprechern getanzt habe.",
+      "en": "No, I’m hard of hearing, because I always danced next to the speakers in those days."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "leise",
+      "en": "quiet"
+     },
+     {
+      "de": "klingen nach",
+      "en": "to sound like"
+     },
+     {
+      "de": "abreißen",
+      "en": "to demolish"
+     },
+     {
+      "de": "die Wohnung",
+      "en": "flat"
+     },
+     {
+      "de": "der Lautsprecher",
+      "en": "loudspeaker"
+     },
+     {
+      "de": "versuchen",
+      "en": "to try"
+     }
+    ]
+   },
+   "B2": {
+    "title": "Eine Tüte Chips",
+    "titleEn": "A bag of crisps",
+    "lines": [
+     {
+      "who": "Cousin",
+      "de": "Wenn ich jetzt diese Chipstüte aufmachte, würde das doch niemanden stören.",
+      "en": "If I opened this bag of crisps now, it surely wouldn’t disturb anybody."
+     },
+     {
+      "who": "Cousine",
+      "de": "Wir sitzen in der Zentralbibliothek, genau unter der Kuppel. Das wäre keine gute Idee.",
+      "en": "We’re sitting in the Central Library, right under the dome. That wouldn’t be a good idea."
+     },
+     {
+      "who": "Cousin",
+      "de": "Ich könnte sie ja ganz langsam öffnen, Zentimeter für Zentimeter.",
+      "en": "I could open it very slowly, centimetre by centimetre."
+     },
+     {
+      "who": "Cousine",
+      "de": "Dann würde es nur länger dauern. Früher soll hier jedes Geräusch mehrmals zurückgekommen sein.",
+      "en": "Then it would only take longer. In the old days every sound is said to have come back several times."
+     },
+     {
+      "who": "Cousin",
+      "de": "Mit einer einzigen Tüte hätte man also wie eine ganze Party geklungen?",
+      "en": "So with a single bag you’d have sounded like a whole party?"
+     },
+     {
+      "who": "Cousine",
+      "de": "Genau. Inzwischen ist das Echo gedämpft worden, aber ausprobieren würde ich es nicht.",
+      "en": "Exactly. The echo has been dampened since then, but I wouldn’t try it out."
+     },
+     {
+      "who": "Cousin",
+      "de": "Weder Chips noch Kekse? Wie soll man da eine Hausarbeit schreiben?",
+      "en": "Neither crisps nor biscuits? How is anyone supposed to write an essay like that?"
+     },
+     {
+      "who": "Cousine",
+      "de": "Lies mal, was oben am Kuppelrand steht: Weisheit ist das Wichtigste.",
+      "en": "Read what it says up there on the rim of the dome: wisdom is the most important thing."
+     },
+     {
+      "who": "Cousin",
+      "de": "Von Chips steht da nichts. Dann sind sie wenigstens nicht verboten.",
+      "en": "It doesn’t say anything about crisps. So at least they’re not forbidden."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "die Kuppel",
+      "en": "dome"
+     },
+     {
+      "de": "das Geräusch",
+      "en": "sound, noise"
+     },
+     {
+      "de": "dämpfen",
+      "en": "to dampen, to muffle"
+     },
+     {
+      "de": "die Tüte",
+      "en": "bag"
+     },
+     {
+      "de": "die Weisheit",
+      "en": "wisdom"
+     },
+     {
+      "de": "stören",
+      "en": "to disturb"
+     }
+    ]
+   },
+   "C1": {
+    "title": "Das Meer kommt nach Manchester",
+    "titleEn": "The sea comes to Manchester",
+    "lines": [
+     {
+      "who": "Besucher",
+      "de": "Ein Seehafen, hier? Bis zur Küste sind es doch rund sechzig Kilometer.",
+      "en": "A seaport, here? But it’s about sixty kilometres to the coast."
+     },
+     {
+      "who": "Ingenieurin",
+      "de": "Was man seinerzeit nicht als Hindernis, sondern als noch nicht ausgehobenen Kanal betrachtete.",
+      "en": "Which at the time was seen not as an obstacle but as a canal that hadn’t been dug yet."
+     },
+     {
+      "who": "Besucher",
+      "de": "Und das Ausladen in Liverpool mit anschließender Bahnfahrt kam nicht infrage?",
+      "en": "And unloading in Liverpool followed by a train journey was out of the question?"
+     },
+     {
+      "who": "Ingenieurin",
+      "de": "Genau das war der Anlass: Die dortigen Hafengebühren und die Bahntarife galten in Manchester als unverschämt.",
+      "en": "That was precisely the reason: the port dues there and the railway charges were considered outrageous in Manchester."
+     },
+     {
+      "who": "Besucher",
+      "de": "Achtundfünfzig Kilometer Kanal aus Ärger über eine Rechnung. So nachtragend muss man erst einmal sein.",
+      "en": "Fifty-eight kilometres of canal out of annoyance over a bill. It takes some doing to hold a grudge like that."
+     },
+     {
+      "who": "Ingenieurin",
+      "de": "Es hat sich gelohnt. Nach der Eröffnung 1894 stieg Manchester zeitweise zum drittgrößten Hafen des Landes auf.",
+      "en": "It paid off. After opening in 1894, Manchester rose for a time to be the country’s third-busiest port."
+     },
+     {
+      "who": "Besucher",
+      "de": "Und jetzt trinkt man Kaffee, wo früher Frachter anlegten.",
+      "en": "And now people drink coffee where freighters used to dock."
+     },
+     {
+      "who": "Ingenieurin",
+      "de": "Den immer größeren Schiffen wurde der Kanal zu eng. Aber wenigstens verdient Liverpool am Kaffee nichts.",
+      "en": "The canal became too narrow for the ever larger ships. But at least Liverpool doesn’t earn anything from the coffee."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "das Hindernis",
+      "en": "obstacle"
+     },
+     {
+      "de": "ausheben",
+      "en": "to dig, to excavate"
+     },
+     {
+      "de": "die Hafengebühr",
+      "en": "port dues"
+     },
+     {
+      "de": "nachtragend",
+      "en": "unforgiving, resentful"
+     },
+     {
+      "de": "der Frachter",
+      "en": "freighter"
+     },
+     {
+      "de": "anlegen",
+      "en": "to dock"
+     }
+    ]
+   },
+   "C2": {
+    "title": "Schicht für Schicht",
+    "titleEn": "Layer by layer",
+    "lines": [
+     {
+      "who": "Partnerin",
+      "de": "Es ist Freitagabend, und du klebst zum dritten Mal Tesafilm auf einen Bleistiftstrich. Muss ich mir Sorgen machen?",
+      "en": "It’s Friday evening, and you’re sticking tape on a pencil line for the third time. Should I be worried?"
+     },
+     {
+      "who": "Partner",
+      "de": "In dieser Stadt hat man es mit Klebeband und Graphit bis zum Nobelpreis gebracht.",
+      "en": "In this city, people got as far as the Nobel Prize with sticky tape and graphite."
+     },
+     {
+      "who": "Partnerin",
+      "de": "Ach so, du betreibst Grundlagenforschung. Und der ungespülte Abwasch ist vermutlich die Kontrollgruppe.",
+      "en": "Oh, I see, you’re doing basic research. And I suppose the unwashed dishes are the control group."
+     },
+     {
+      "who": "Partner",
+      "de": "Geim und Novoselov haben freitagabends auch bloß herumgespielt. Große Ideen vertragen keinen Zeitdruck.",
+      "en": "Geim and Novoselov were only playing around on Friday nights, too. Great ideas can’t stand time pressure."
+     },
+     {
+      "who": "Partnerin",
+      "de": "Nur hatten die beiden am Ende eine Schicht von einem einzigen Atom. Du hast Krümel.",
+      "en": "Except those two ended up with a layer a single atom thick. You have crumbs."
+     },
+     {
+      "who": "Partner",
+      "de": "Noch. Man muss Schicht für Schicht vorgehen und darf nicht am Alltäglichen kleben.",
+      "en": "For now. You have to proceed layer by layer and mustn’t get stuck on everyday matters."
+     },
+     {
+      "who": "Partnerin",
+      "de": "Am Alltäglichen klebt seit Dienstag die Lasagne. Davon könntest du eine Schicht abtragen.",
+      "en": "The lasagne has been stuck to everyday matters since Tuesday. You could remove a layer of that."
+     },
+     {
+      "who": "Partner",
+      "de": "Du wirst dich noch umsehen. Bis Stockholm anruft, nehme ich aber den Schwamm.",
+      "en": "You’ll be surprised one day. But until Stockholm calls, I’ll take the sponge."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "das Klebeband",
+      "en": "adhesive tape"
+     },
+     {
+      "de": "die Grundlagenforschung",
+      "en": "basic research"
+     },
+     {
+      "de": "die Schicht",
+      "en": "layer"
+     },
+     {
+      "de": "der Krümel",
+      "en": "crumb"
+     },
+     {
+      "de": "am Alltäglichen kleben",
+      "en": "to be stuck on everyday matters"
+     },
+     {
+      "de": "abtragen",
+      "en": "to remove, to take off"
+     }
+    ]
+   }
+  },
+  "cardiff": {
+   "A1": {
+    "title": "Der Bär auf der Mauer",
+    "titleEn": "The bear on the wall",
+    "lines": [
+     {
+      "who": "Nichte",
+      "de": "Onkel, da oben sitzt ein Löwe!",
+      "en": "Uncle, there’s a lion sitting up there!"
+     },
+     {
+      "who": "Onkel",
+      "de": "Keine Angst, er ist aus Stein.",
+      "en": "Don’t be scared, it’s made of stone."
+     },
+     {
+      "who": "Nichte",
+      "de": "Und da ist ein Bär! Wohnen sie hier?",
+      "en": "And there’s a bear! Do they live here?"
+     },
+     {
+      "who": "Onkel",
+      "de": "Ja, auf der Mauer am Bute Park.",
+      "en": "Yes, on the wall by Bute Park."
+     },
+     {
+      "who": "Nichte",
+      "de": "Der Bär sagt nichts. Ist er müde?",
+      "en": "The bear isn’t saying anything. Is he tired?"
+     },
+     {
+      "who": "Onkel",
+      "de": "Bestimmt. Er ist über hundert Jahre alt!",
+      "en": "Definitely. He’s over a hundred years old!"
+     }
+    ],
+    "vocab": [
+     {
+      "de": "der Löwe",
+      "en": "lion"
+     },
+     {
+      "de": "der Bär",
+      "en": "bear"
+     },
+     {
+      "de": "der Stein",
+      "en": "stone"
+     },
+     {
+      "de": "die Mauer",
+      "en": "wall"
+     },
+     {
+      "de": "müde",
+      "en": "tired"
+     },
+     {
+      "de": "oben",
+      "en": "up, on top"
+     }
+    ]
+   },
+   "A2": {
+    "title": "Musik ohne Gerät",
+    "titleEn": "Music without a machine",
+    "lines": [
+     {
+      "who": "Sohn",
+      "de": "Mama, ich habe bei Spillers eine Schallplatte gekauft!",
+      "en": "Mum, I’ve bought a record at Spillers!"
+     },
+     {
+      "who": "Mutter",
+      "de": "Schön! Den Laden gibt es schon seit 1894.",
+      "en": "Lovely! That shop’s been around since 1894."
+     },
+     {
+      "who": "Sohn",
+      "de": "Er ist jetzt in einer Passage. Da bleibt man trocken.",
+      "en": "It’s in an arcade now. You stay dry there."
+     },
+     {
+      "who": "Mutter",
+      "de": "Und welche Musik hast du ausgesucht?",
+      "en": "And what music did you choose?"
+     },
+     {
+      "who": "Sohn",
+      "de": "Einen Chor aus Wales. Ich möchte ihn sofort anhören!",
+      "en": "A choir from Wales. I want to listen to it right now!"
+     },
+     {
+      "who": "Mutter",
+      "de": "Aber wir haben doch gar keinen Plattenspieler!",
+      "en": "But we haven’t even got a record player!"
+     },
+     {
+      "who": "Sohn",
+      "de": "Ich weiß. Kannst du mir ein bisschen Geld leihen?",
+      "en": "I know. Can you lend me a bit of money?"
+     }
+    ],
+    "vocab": [
+     {
+      "de": "die Schallplatte",
+      "en": "record"
+     },
+     {
+      "de": "der Laden",
+      "en": "shop"
+     },
+     {
+      "de": "die Passage",
+      "en": "arcade"
+     },
+     {
+      "de": "aussuchen",
+      "en": "to choose"
+     },
+     {
+      "de": "der Plattenspieler",
+      "en": "record player"
+     },
+     {
+      "de": "leihen",
+      "en": "to lend"
+     }
+    ]
+   },
+   "B1": {
+    "title": "Die Maus im Glas",
+    "titleEn": "The mouse in the jar",
+    "lines": [
+     {
+      "who": "Austauschschüler",
+      "de": "Warum hängt an diesem Haus eigentlich ein blaues Schild?",
+      "en": "Why is there a blue plaque on this house, actually?"
+     },
+     {
+      "who": "Lehrerin",
+      "de": "Hier in Llandaff war der Süßigkeitenladen, den Roald Dahl als Kind geliebt hat.",
+      "en": "Here in Llandaff was the sweet shop that Roald Dahl loved as a child."
+     },
+     {
+      "who": "Austauschschüler",
+      "de": "Der Autor von „Charlie und die Schokoladenfabrik“? Dann war er bestimmt ein guter Kunde.",
+      "en": "The author of “Charlie and the Chocolate Factory”? Then he must have been a good customer."
+     },
+     {
+      "who": "Lehrerin",
+      "de": "Na ja. Er hat eine tote Maus in ein Bonbonglas gelegt.",
+      "en": "Well. He put a dead mouse in a jar of sweets."
+     },
+     {
+      "who": "Austauschschüler",
+      "de": "Igitt! Warum hat er das gemacht, obwohl er den Laden so mochte?",
+      "en": "Yuck! Why did he do that, although he liked the shop so much?"
+     },
+     {
+      "who": "Lehrerin",
+      "de": "Weil er und seine Freunde die Besitzerin nicht leiden konnten und sie erschrecken wollten.",
+      "en": "Because he and his friends couldn’t stand the owner and wanted to frighten her."
+     },
+     {
+      "who": "Austauschschüler",
+      "de": "Und hat er danach Ärger bekommen?",
+      "en": "And did he get into trouble afterwards?"
+     },
+     {
+      "who": "Lehrerin",
+      "de": "Ja, großen. Und jetzt zeig mir bitte, was du in der Hand hast.",
+      "en": "Yes, a lot. And now please show me what you’ve got in your hand."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "das Schild",
+      "en": "sign, plaque"
+     },
+     {
+      "de": "der Süßigkeitenladen",
+      "en": "sweet shop"
+     },
+     {
+      "de": "das Bonbonglas",
+      "en": "jar of sweets"
+     },
+     {
+      "de": "die Besitzerin",
+      "en": "owner"
+     },
+     {
+      "de": "erschrecken",
+      "en": "to frighten"
+     },
+     {
+      "de": "der Ärger",
+      "en": "trouble"
+     }
+    ]
+   },
+   "B2": {
+    "title": "Nach Gehör",
+    "titleEn": "By ear",
+    "lines": [
+     {
+      "who": "Freundin",
+      "de": "Du hast für dieses Spiel wirklich drei Wochen lang die walisische Hymne geübt?",
+      "en": "You really spent three weeks practising the Welsh anthem for this match?"
+     },
+     {
+      "who": "Freund",
+      "de": "Klar. Wenn in Cardiff das ganze Stadion singt, würde ich ungern nur den Mund bewegen.",
+      "en": "Of course. When the whole stadium in Cardiff is singing, I’d hate to just move my lips."
+     },
+     {
+      "who": "Freundin",
+      "de": "Und du hättest nicht einfach einen roten Schal tragen können?",
+      "en": "And you couldn’t simply have worn a red scarf?"
+     },
+     {
+      "who": "Freund",
+      "de": "Das wäre zu leicht gewesen. Der Mann neben mir war von meiner Aussprache richtig gerührt.",
+      "en": "That would have been too easy. The man next to me was really moved by my pronunciation."
+     },
+     {
+      "who": "Freundin",
+      "de": "Verstehst du denn überhaupt, was da gesungen wird?",
+      "en": "Do you even understand what’s being sung?"
+     },
+     {
+      "who": "Freund",
+      "de": "Den Titel schon: „Altes Land meiner Väter“. Den Rest habe ich nach Gehör gelernt.",
+      "en": "The title, yes: “Old Land of My Fathers”. I learned the rest by ear."
+     },
+     {
+      "who": "Freundin",
+      "de": "Stell dir vor, er hätte dich danach auf Walisisch angesprochen!",
+      "en": "Imagine if he’d spoken to you in Welsh afterwards!"
+     },
+     {
+      "who": "Freund",
+      "de": "Das hat er ja. Ich konnte nur antworten, indem ich den Refrain noch einmal sang.",
+      "en": "He did. The only way I could answer was by singing the chorus again."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "die Hymne",
+      "en": "anthem"
+     },
+     {
+      "de": "üben",
+      "en": "to practise"
+     },
+     {
+      "de": "die Aussprache",
+      "en": "pronunciation"
+     },
+     {
+      "de": "gerührt",
+      "en": "moved, touched"
+     },
+     {
+      "de": "nach Gehör",
+      "en": "by ear"
+     },
+     {
+      "de": "ansprechen",
+      "en": "to speak to, to address"
+     }
+    ]
+   },
+   "C1": {
+    "title": "Stammplatz im Museum",
+    "titleEn": "A regular’s seat in the museum",
+    "lines": [
+     {
+      "who": "Stammgast",
+      "de": "An diesem Fenster habe ich schon gesessen, als das hier noch eine ganz gewöhnliche Kneipe war.",
+      "en": "I used to sit at this window back when this was still a perfectly ordinary pub."
+     },
+     {
+      "who": "Museumsführer",
+      "de": "Nur nicht an diesem Ort. Bis 2012 stand der Vulcan in der Adam Street, nahe der Innenstadt.",
+      "en": "Just not in this place. Until 2012 the Vulcan stood in Adam Street, near the city centre."
+     },
+     {
+      "who": "Stammgast",
+      "de": "Eben. Nach der Schließung hieß es, das sei das Ende. Ich hatte mich bereits verabschiedet.",
+      "en": "Exactly. After it closed, they said that was the end. I had already said my goodbyes."
+     },
+     {
+      "who": "Museumsführer",
+      "de": "Stattdessen wurde das Gebäude Stein für Stein abgetragen, eingelagert und hier in St Fagans wieder aufgebaut.",
+      "en": "Instead, the building was taken down brick by brick, stored and rebuilt here at St Fagans."
+     },
+     {
+      "who": "Stammgast",
+      "de": "Mit Verlaub, zu meiner Zeit ging es hier drinnen deutlich weniger vornehm zu.",
+      "en": "With respect, in my day things were a good deal less genteel in here."
+     },
+     {
+      "who": "Museumsführer",
+      "de": "Gezeigt wird der Zustand nach dem Umbau um 1915, also lange vor Ihrem ersten Bier.",
+      "en": "What’s on show is its condition after the refurbishment of around 1915, long before your first beer."
+     },
+     {
+      "who": "Stammgast",
+      "de": "Dann ist mein Stammplatz jetzt gewissermaßen älter als ich. Wird hier denn noch ausgeschenkt?",
+      "en": "Then my regular seat is now older than I am, in a manner of speaking. Do you still serve drinks here?"
+     },
+     {
+      "who": "Museumsführer",
+      "de": "Selbstverständlich. Nur Ihr alter Deckel gehört nicht zur Sammlung, den dürfen Sie als bezahlt betrachten.",
+      "en": "Of course. Only your old tab isn’t part of the collection, so you may consider it paid."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "der Stammplatz",
+      "en": "regular seat"
+     },
+     {
+      "de": "abtragen",
+      "en": "to take down, to dismantle"
+     },
+     {
+      "de": "einlagern",
+      "en": "to put into storage"
+     },
+     {
+      "de": "der Umbau",
+      "en": "refurbishment, conversion"
+     },
+     {
+      "de": "ausschenken",
+      "en": "to serve (drinks)"
+     },
+     {
+      "de": "der Deckel",
+      "en": "beer mat; tab at a pub"
+     }
+    ]
+   },
+   "C2": {
+    "title": "Etwas mehr Brains",
+    "titleEn": "A little more Brains",
+    "lines": [
+     {
+      "who": "Rückkehrer",
+      "de": "Früher stand hier in Cardiff an Eisenbahnbrücken: „It’s Brains you want!“ Ich habe das persönlich genommen.",
+      "en": "Railway bridges here in Cardiff used to say: “It’s Brains you want!” I took it personally."
+     },
+     {
+      "who": "Bekannte",
+      "de": "Zu Recht. Andere Städte heißen ihre Gäste willkommen, Cardiff empfahl dir eben etwas mehr Hirn.",
+      "en": "Rightly so. Other cities welcome their guests; Cardiff simply recommended you a little more brain."
+     },
+     {
+      "who": "Rückkehrer",
+      "de": "Bis mir jemand verriet, dass Brains eine Brauerei ist. Seitdem betrachte ich jedes Bier als Weiterbildung.",
+      "en": "Until someone let on that Brains is a brewery. Since then I’ve regarded every beer as further education."
+     },
+     {
+      "who": "Bekannte",
+      "de": "Gegründet von einem Mr Brain, wohlgemerkt. Über den Markennamen musste er sich nicht lange den Kopf zerbrechen.",
+      "en": "Founded by a Mr Brain, mind you. He didn’t have to rack his brains for long over the brand name."
+     },
+     {
+      "who": "Rückkehrer",
+      "de": "Und ihr bekanntestes Bier, das SA, heißt im Volksmund „Skull Attack“, also Schädelattacke. Das nenne ich ehrliche Werbung.",
+      "en": "And their best-known beer, SA, is popularly called “Skull Attack”. That’s what I call honest advertising."
+     },
+     {
+      "who": "Bekannte",
+      "de": "Erst Hirn versprechen und dann den Schädel angreifen: Anatomisch hat das Hand und Fuß.",
+      "en": "First promise brains and then attack the skull: anatomically speaking, that holds together from head to toe."
+     },
+     {
+      "who": "Rückkehrer",
+      "de": "Gehen wir eins trinken? Ich könnte heute Abend wirklich noch etwas Brains vertragen.",
+      "en": "Shall we go for one? I could really do with some more Brains tonight."
+     },
+     {
+      "who": "Bekannte",
+      "de": "Das wollte ich dir seit Jahren sagen, mir fehlte nur die höfliche Formulierung.",
+      "en": "I’ve been wanting to tell you that for years; I just couldn’t find a polite way to put it."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "das Hirn",
+      "en": "brain"
+     },
+     {
+      "de": "die Brauerei",
+      "en": "brewery"
+     },
+     {
+      "de": "sich den Kopf zerbrechen",
+      "en": "to rack one’s brains"
+     },
+     {
+      "de": "im Volksmund",
+      "en": "popularly, colloquially"
+     },
+     {
+      "de": "der Schädel",
+      "en": "skull"
+     },
+     {
+      "de": "Hand und Fuß haben",
+      "en": "to be well thought out, to make sense"
+     }
+    ]
+   }
+  },
+  "belfast": {
+   "A1": {
+    "title": "Zweimal Brot",
+    "titleEn": "Bread twice",
+    "lines": [
+     {
+      "who": "Gast",
+      "de": "Guten Morgen! Was isst man hier in Belfast?",
+      "en": "Good morning! What do people eat here in Belfast?"
+     },
+     {
+      "who": "Kellnerin",
+      "de": "Ulster Fry, mit Ei, Speck und Kartoffelbrot.",
+      "en": "An Ulster fry, with egg, bacon and potato bread."
+     },
+     {
+      "who": "Gast",
+      "de": "Kartoffelbrot? Sind das Kartoffeln oder ist das Brot?",
+      "en": "Potato bread? Is that potatoes or is it bread?"
+     },
+     {
+      "who": "Kellnerin",
+      "de": "Beides! Und Sodabrot ist auch dabei.",
+      "en": "Both! And there’s soda bread with it, too."
+     },
+     {
+      "who": "Gast",
+      "de": "Zweimal Brot! Und wo ist das Gemüse?",
+      "en": "Bread twice! And where are the vegetables?"
+     },
+     {
+      "who": "Kellnerin",
+      "de": "Im Brot! Die Kartoffel ist doch Gemüse.",
+      "en": "In the bread! A potato is a vegetable, after all."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "das Ei",
+      "en": "egg"
+     },
+     {
+      "de": "der Speck",
+      "en": "bacon"
+     },
+     {
+      "de": "die Kartoffel",
+      "en": "potato"
+     },
+     {
+      "de": "das Brot",
+      "en": "bread"
+     },
+     {
+      "de": "das Gemüse",
+      "en": "vegetables"
+     },
+     {
+      "de": "beides",
+      "en": "both"
+     }
+    ]
+   },
+   "A2": {
+    "title": "Alles ist „wee“",
+    "titleEn": "Everything is “wee”",
+    "lines": [
+     {
+      "who": "Freundin",
+      "de": "Was heißt eigentlich „wee“? Das habe ich heute oft gehört.",
+      "en": "What does “wee” actually mean? I’ve heard it a lot today."
+     },
+     {
+      "who": "Freund",
+      "de": "Das heißt „klein“. In Belfast sagt man es ständig.",
+      "en": "It means “small”. In Belfast people say it all the time."
+     },
+     {
+      "who": "Freundin",
+      "de": "Der Kellner hat mir noch einen „wee“ Tee angeboten.",
+      "en": "The waiter offered me another “wee” tea."
+     },
+     {
+      "who": "Freund",
+      "de": "Und? Hast du nur einen kleinen Schluck bekommen?",
+      "en": "And? Did you only get a small sip?"
+     },
+     {
+      "who": "Freundin",
+      "de": "Nein, er hat die ganze Tasse vollgemacht!",
+      "en": "No, he filled the whole cup!"
+     },
+     {
+      "who": "Freund",
+      "de": "Und danach kam die „wee“ Kartenzahlung, richtig?",
+      "en": "And after that came the “wee” card payment, right?"
+     },
+     {
+      "who": "Freundin",
+      "de": "Genau. Aber die Rechnung war leider überhaupt nicht „wee“!",
+      "en": "Exactly. But unfortunately the bill wasn’t “wee” at all!"
+     }
+    ],
+    "vocab": [
+     {
+      "de": "klein",
+      "en": "small"
+     },
+     {
+      "de": "ständig",
+      "en": "constantly, all the time"
+     },
+     {
+      "de": "anbieten",
+      "en": "to offer"
+     },
+     {
+      "de": "der Schluck",
+      "en": "sip"
+     },
+     {
+      "de": "die Tasse",
+      "en": "cup"
+     },
+     {
+      "de": "die Rechnung",
+      "en": "bill"
+     }
+    ]
+   },
+   "B1": {
+    "title": "Ganz unter uns",
+    "titleEn": "Just between us",
+    "lines": [
+     {
+      "who": "Kollege",
+      "de": "Endlich allein! Mach bitte die Tür zu, damit uns niemand sieht.",
+      "en": "Alone at last! Please close the door so that nobody sees us."
+     },
+     {
+      "who": "Kollegin",
+      "de": "Ein Pub, in dem man eine Kabine mit eigener Tür bekommt! Das gefällt mir.",
+      "en": "A pub where you get a booth with its own door! I like that."
+     },
+     {
+      "who": "Kollege",
+      "de": "Die gibt es hier im Crown, weil manche Gäste lieber heimlich trinken wollten.",
+      "en": "They have them here in the Crown because some guests preferred to drink in secret."
+     },
+     {
+      "who": "Kollegin",
+      "de": "Und wofür ist der Knopf an der Wand?",
+      "en": "And what’s the button on the wall for?"
+     },
+     {
+      "who": "Kollege",
+      "de": "Das ist die alte Klingel, mit der man das Personal gerufen hat.",
+      "en": "That’s the old bell that people used to call the staff."
+     },
+     {
+      "who": "Kollegin",
+      "de": "Wunderbar. Dann können wir ja endlich in Ruhe über den Chef reden.",
+      "en": "Wonderful. Then we can finally talk about the boss in peace."
+     },
+     {
+      "who": "Kollege",
+      "de": "Leise! Obwohl die Tür zu ist, hört man nebenan bestimmt jedes Wort.",
+      "en": "Quiet! Even though the door’s closed, I’m sure they can hear every word next door."
+     },
+     {
+      "who": "Kollegin",
+      "de": "Stimmt. Da hat gerade jemand gelacht, der genau wie der Chef klingt.",
+      "en": "True. Somebody just laughed in there who sounds exactly like the boss."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "die Kabine",
+      "en": "booth"
+     },
+     {
+      "de": "heimlich",
+      "en": "secretly"
+     },
+     {
+      "de": "der Knopf",
+      "en": "button"
+     },
+     {
+      "de": "die Klingel",
+      "en": "bell"
+     },
+     {
+      "de": "das Personal",
+      "en": "staff"
+     },
+     {
+      "de": "nebenan",
+      "en": "next door"
+     }
+    ]
+   },
+   "B2": {
+    "title": "Der kleine Goliath",
+    "titleEn": "Little Goliath",
+    "lines": [
+     {
+      "who": "Enkel",
+      "de": "Oma, der kleinere Kran an der Werft müsste doch eigentlich David heißen, oder?",
+      "en": "Grandma, the smaller crane at the shipyard ought to be called David, oughtn’t it?"
+     },
+     {
+      "who": "Oma",
+      "de": "Schön wär’s. Der kleinere wurde Goliath genannt, und der größere heißt Samson.",
+      "en": "If only. The smaller one was named Goliath, and the bigger one is called Samson."
+     },
+     {
+      "who": "Enkel",
+      "de": "Das hätte man wirklich besser planen können. Ein kleiner Goliath ergibt doch keinen Sinn!",
+      "en": "They really could have planned that better. A small Goliath makes no sense!"
+     },
+     {
+      "who": "Oma",
+      "de": "Klein ist gut! Goliath ist sechsundneunzig Meter hoch, Samson nur zehn Meter höher.",
+      "en": "Small, you say! Goliath is ninety-six metres high, Samson only ten metres higher."
+     },
+     {
+      "who": "Enkel",
+      "de": "Wäre Samson zuerst gebaut worden, hätte er vielleicht den passenden Namen bekommen.",
+      "en": "If Samson had been built first, perhaps he’d have got the right name."
+     },
+     {
+      "who": "Oma",
+      "de": "Mag sein. Aber Goliath steht schon seit 1969 da und Samson erst seit 1974.",
+      "en": "Maybe. But Goliath has been there since 1969 and Samson only since 1974."
+     },
+     {
+      "who": "Enkel",
+      "de": "Also ist der jüngere Bruder größer als der ältere. Das kommt mir bekannt vor.",
+      "en": "So the younger brother is bigger than the older one. That sounds familiar."
+     },
+     {
+      "who": "Oma",
+      "de": "Dein Bruder würde sagen, dass es weder auf die Größe noch auf das Alter ankommt.",
+      "en": "Your brother would say that neither size nor age matters."
+     },
+     {
+      "who": "Enkel",
+      "de": "Das würde ich auch sagen, wenn ich in Belfast von überall zu sehen wäre.",
+      "en": "I’d say that too if I could be seen from everywhere in Belfast."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "der Kran",
+      "en": "crane"
+     },
+     {
+      "de": "die Werft",
+      "en": "shipyard"
+     },
+     {
+      "de": "Sinn ergeben",
+      "en": "to make sense"
+     },
+     {
+      "de": "passend",
+      "en": "suitable, right"
+     },
+     {
+      "de": "bekannt vorkommen",
+      "en": "to seem familiar"
+     },
+     {
+      "de": "ankommen auf",
+      "en": "to depend on, to matter"
+     }
+    ]
+   },
+   "C1": {
+    "title": "Nichts für den Papierkorb",
+    "titleEn": "Nothing for the waste-paper basket",
+    "lines": [
+     {
+      "who": "Besucherin",
+      "de": "Sie bewahren hier allen Ernstes Flugblätter, Anstecker und sogar Weihnachtskarten auf?",
+      "en": "You seriously keep leaflets, badges and even Christmas cards here?"
+     },
+     {
+      "who": "Mitarbeiter",
+      "de": "Seit 1968. Damals bekam unser Bibliothekar in der Innenstadt ein Flugblatt in die Hand gedrückt und behielt es.",
+      "en": "Since 1968. Back then our librarian had a leaflet pressed into his hand in the city centre and kept it."
+     },
+     {
+      "who": "Besucherin",
+      "de": "Die meisten hätten vermutlich eher den nächsten Papierkorb angesteuert.",
+      "en": "Most people would presumably have headed for the nearest waste-paper basket."
+     },
+     {
+      "who": "Mitarbeiter",
+      "de": "Eben. Daraus entstand eine Sammlung, die vom Nordirlandkonflikt über den Friedensprozess bis in die Gegenwart reicht.",
+      "en": "Exactly. It grew into a collection that ranges from the Northern Ireland conflict and the peace process to the present day."
+     },
+     {
+      "who": "Besucherin",
+      "de": "Und nach welchen Kriterien wird entschieden, wessen Papiere aufgehoben werden und wessen nicht?",
+      "en": "And by what criteria is it decided whose papers are kept and whose aren’t?"
+     },
+     {
+      "who": "Mitarbeiter",
+      "de": "Nach der Meinung der Verfasser jedenfalls nicht. Vertreten sind sämtliche Standpunkte, vom Plakat bis zur amtlichen Veröffentlichung.",
+      "en": "Not by the authors’ opinions, at any rate. All points of view are represented, from posters to official publications."
+     },
+     {
+      "who": "Besucherin",
+      "de": "Demnach lässt sich hier jede Sichtweise nachlesen, ohne dass einem jemand die richtige vorgibt.",
+      "en": "So you can read up on every point of view here without anyone telling you which is the right one."
+     },
+     {
+      "who": "Mitarbeiter",
+      "de": "So ist es gedacht. Brauchen Sie den Einkaufszettel da eigentlich noch, oder dürfte ich ihn haben?",
+      "en": "That’s the idea. Do you still need that shopping list, by the way, or might I have it?"
+     }
+    ],
+    "vocab": [
+     {
+      "de": "das Flugblatt",
+      "en": "leaflet"
+     },
+     {
+      "de": "der Anstecker",
+      "en": "badge"
+     },
+     {
+      "de": "die Sammlung",
+      "en": "collection"
+     },
+     {
+      "de": "der Verfasser",
+      "en": "author"
+     },
+     {
+      "de": "der Standpunkt",
+      "en": "point of view"
+     },
+     {
+      "de": "amtlich",
+      "en": "official"
+     }
+    ]
+   },
+   "C2": {
+    "title": "Zeit und Neigung",
+    "titleEn": "Time and inclination",
+    "lines": [
+     {
+      "who": "Freundin",
+      "de": "Du wolltest mir beim Umzug helfen, sofern du Zeit und Neigung hättest. Schöne Formulierung übrigens.",
+      "en": "You were going to help me move, provided you had the time and the inclination. Nicely put, by the way."
+     },
+     {
+      "who": "Freund",
+      "de": "Geborgt. Der Albert Clock sagt man in Belfast nach, sie habe beides: die Zeit und die Neigung.",
+      "en": "Borrowed. In Belfast they say of the Albert Clock that it has both the time and the inclination."
+     },
+     {
+      "who": "Freundin",
+      "de": "Reizend. Und welches von beiden ist dir seit gestern abhandengekommen?",
+      "en": "Charming. And which of the two have you mislaid since yesterday?"
+     },
+     {
+      "who": "Freund",
+      "de": "Der Turm neigt sich um gut einen Meter. Ich neige samstags eher zum Ausschlafen.",
+      "en": "The tower leans by a good metre. On Saturdays I lean more towards sleeping in."
+     },
+     {
+      "who": "Freundin",
+      "de": "Der Turm steht immerhin auf sumpfigem Grund. Wie erklärst du deine Schieflage?",
+      "en": "The tower does at least stand on marshy ground. How do you explain your own tilt?"
+     },
+     {
+      "who": "Freund",
+      "de": "Mit meinem Rücken. Eine einzige Waschmaschine, und ich bin auf Monate aus dem Lot.",
+      "en": "My back. One single washing machine and I’ll be out of kilter for months."
+     },
+     {
+      "who": "Freundin",
+      "de": "Wie bedauerlich. Dann verteile ich den Kartoffelauflauf eben an die, die aufrecht erschienen sind.",
+      "en": "How regrettable. Then I’ll just have to share the potato bake among those who turned up upright."
+     },
+     {
+      "who": "Freund",
+      "de": "Auflauf? Warum sagst du das nicht gleich? Ich spüre, wie meine Neigung zunimmt.",
+      "en": "Potato bake? Why didn’t you say so straight away? I can feel my inclination growing."
+     }
+    ],
+    "vocab": [
+     {
+      "de": "die Neigung",
+      "en": "inclination; tilt"
+     },
+     {
+      "de": "jemandem etwas nachsagen",
+      "en": "to say something of someone"
+     },
+     {
+      "de": "abhandenkommen",
+      "en": "to get lost, to go missing"
+     },
+     {
+      "de": "die Schieflage",
+      "en": "tilt; awkward position"
+     },
+     {
+      "de": "aus dem Lot",
+      "en": "out of plumb, out of kilter"
+     },
+     {
+      "de": "der Auflauf",
+      "en": "bake, casserole"
+     }
+    ]
+   }
+  }
+ },
+ "facts": [
+  {
+   "city": "london",
+   "level": "A1",
+   "claim": "Big Ben is the nickname of the Great Bell; the tower was renamed Elizabeth Tower in 2012. The bell strikes the hours.",
+   "source": "https://en.wikipedia.org/wiki/Big_Ben"
+  },
+  {
+   "city": "london",
+   "level": "A2",
+   "claim": "Lost items are reported with the enquiry form on the TfL website; staff match them to the owner’s description.",
+   "source": "https://www.ianvisits.co.uk/articles/umbrellas-on-the-move-tfls-lost-property-office-finds-a-permanent-home-in-west-ham-66460/"
+  },
+  {
+   "city": "london",
+   "level": "B1",
+   "claim": "Embankment was the last station with the announcement recorded by the actor Oswald Laurence; it was replaced in 2012, his widow asked for the recording and it was reinstated.",
+   "source": "https://www.cbsnews.com/news/mind-the-gap-announcers-widow-brings-back-husbands-voice-on-londons-tube"
+  },
+  {
+   "city": "london",
+   "level": "B1",
+   "claim": "Laurence died in 2007; in 2025 his voice could still be heard at Embankment.",
+   "source": "https://secretldn.com/mind-the-gap-embankment-station/"
+  },
+  {
+   "city": "london",
+   "level": "B2",
+   "claim": "Pie and mash is eaten with fork and spoon, rarely a knife; liquor is a parsley sauce traditionally made with the water from stewed eels, today often with chicken stock; shops are common in East and South London.",
+   "source": "https://en.wikipedia.org/wiki/Pie_and_mash"
+  },
+  {
+   "city": "london",
+   "level": "C1",
+   "claim": "The Monument is 202 feet (61.6 m) tall and stands about 202 feet from the spot in Pudding Lane where the Great Fire started in 1666; vibrations from heavy traffic made it unsuitable for the experiments.",
+   "source": "https://en.wikipedia.org/wiki/Monument_to_the_Great_Fire_of_London"
+  },
+  {
+   "city": "london",
+   "level": "C1",
+   "claim": "Hooke designed it as a disguised zenith telescope to measure tiny shifts of stars overhead and calculate the Earth’s orbit; traffic and wind spoiled the observations.",
+   "source": "https://chalkdustmagazine.com/blog/hookes-monument/"
+  },
+  {
+   "city": "london",
+   "level": "C2",
+   "claim": "On Hampstead Heath the men’s pond and the ladies’ pond are separate, both open all year round and lifeguarded.",
+   "source": "https://hampsteadheath.net/swimming-ponds"
+  },
+  {
+   "city": "london",
+   "level": "C2",
+   "claim": "Kenwood Ladies’ Pond is open all year and has lifeguards on duty.",
+   "source": "https://www.cityoflondon.gov.uk/things-to-do/green-spaces/hampstead-heath/where-to-go-at-hampstead-heath/kenwood-ladies-pond"
+  },
+  {
+   "city": "edinburgh",
+   "level": "A1",
+   "claim": "In Edinburgh fish and chips are eaten with thinned brown sauce (“chippy sauce”), in Glasgow rather with salt and vinegar.",
+   "source": "https://www.tastingtable.com/2054477/english-vs-scottish-fish-and-chips-difference"
+  },
+  {
+   "city": "edinburgh",
+   "level": "A1",
+   "claim": "Malt vinegar or water mixed with brown sauce is popular on fish and chips in Edinburgh.",
+   "source": "https://en.wikipedia.org/wiki/Chippy_sauce"
+  },
+  {
+   "city": "edinburgh",
+   "level": "A2",
+   "claim": "The One o’Clock Gun is fired at 1 p.m. every day except Sundays, Good Friday and Christmas Day; ships in the Firth of Forth once set their clocks by it.",
+   "source": "https://edinburghcastle.scot/discover/highlights/one-oclock-gun"
+  },
+  {
+   "city": "edinburgh",
+   "level": "B1",
+   "claim": "During the Fringe in August flyers are handed out “at every turn”, and a five-minute walk down the Royal Mile is packed with variety; street performers appear throughout the city.",
+   "source": "https://edinburgh.org/festivals/edinburgh-festival-fringe/"
+  },
+  {
+   "city": "edinburgh",
+   "level": "B2",
+   "claim": "Edinburgh Zoo’s king penguin Sir Nils Olav was made corporal in 1982 and major general in 2023.",
+   "source": "https://www.edinburghzoo.org.uk/news/major-general-sir-nils-olav-baron-bouvet-islands"
+  },
+  {
+   "city": "edinburgh",
+   "level": "B2",
+   "claim": "Three penguins have held the name since 1972, each taking over from the last; the promotion by the Norwegian King’s Guard took place on 21 August 2023.",
+   "source": "https://en.wikipedia.org/wiki/Nils_Olav"
+  },
+  {
+   "city": "edinburgh",
+   "level": "C1",
+   "claim": "The Mound is an artificial hill made of about 1.5 million cartloads of earth from the foundations of the New Town, tipped into the drained Nor Loch; the National Gallery and the Royal Scottish Academy stand on it.",
+   "source": "https://en.wikipedia.org/wiki/The_Mound"
+  },
+  {
+   "city": "edinburgh",
+   "level": "C1",
+   "claim": "A tradesman named Boyd laid planks across the loch bed as a shorter way between New Town and Old Town; the volume is estimated here at two million cartloads.",
+   "source": "https://edinphoto.org.uk/1_edin/1_edinburgh_early_descriptions_mound.htm"
+  },
+  {
+   "city": "edinburgh",
+   "level": "C2",
+   "claim": "William “Deacon” Brodie, cabinetmaker and town councillor, copied his customers’ keys from wax impressions, burgled them at night and was hanged in 1788; a pub on the Royal Mile bears his name.",
+   "source": "https://en.wikipedia.org/wiki/William_Brodie"
+  },
+  {
+   "city": "manchester",
+   "level": "A1",
+   "claim": "Manchester United play in red shirts.",
+   "source": "https://en.wikipedia.org/wiki/Manchester_United_F.C."
+  },
+  {
+   "city": "manchester",
+   "level": "A1",
+   "claim": "Manchester City’s traditional home colour is sky blue.",
+   "source": "https://en.wikipedia.org/wiki/Manchester_City_F.C."
+  },
+  {
+   "city": "manchester",
+   "level": "A2",
+   "claim": "The bee, on the city’s coat of arms since 1842, stands for industry and hard work and can be seen on Manchester’s bollards, benches and bins.",
+   "source": "https://www.visitmanchester.com/ideas-and-inspiration/blog/post/the-story-behind-the-manchester-bee-and-why-it-s-used-everywhere-in-the-city/"
+  },
+  {
+   "city": "manchester",
+   "level": "B1",
+   "claim": "The Haçienda club held its last night in June 1997, was demolished in 2002 and replaced by flats that kept the name.",
+   "source": "https://en.wikipedia.org/wiki/The_Ha%C3%A7ienda"
+  },
+  {
+   "city": "manchester",
+   "level": "B2",
+   "claim": "The dome of the Great Hall used to repeat any short noise several times until sound-absorbing material was added; around its rim runs an inscription beginning “Wisdom is the principal thing”.",
+   "source": "https://en.wikipedia.org/wiki/Manchester_Central_Library"
+  },
+  {
+   "city": "manchester",
+   "level": "B2",
+   "claim": "Even a whisper used to come back several times; soundproofing has fixed this.",
+   "source": "https://citydays.com/places/manchester-central-library/"
+  },
+  {
+   "city": "manchester",
+   "level": "C1",
+   "claim": "The 58 km Manchester Ship Canal, opened in 1894, was built because dock dues at Liverpool and railway charges were considered excessive; Manchester, about 40 miles inland, became Britain’s third-busiest port; larger ships later could not use it and the docks became Salford Quays.",
+   "source": "https://en.wikipedia.org/wiki/Manchester_Ship_Canal"
+  },
+  {
+   "city": "manchester",
+   "level": "C2",
+   "claim": "Geim and Novoselov isolated graphene, one atom thick, at the University of Manchester in 2004 with adhesive tape and graphite, in the spirit of their Friday night experiments; Nobel Prize in Physics 2010.",
+   "source": "https://www.graphene.manchester.ac.uk/about/history/"
+  },
+  {
+   "city": "cardiff",
+   "level": "A1",
+   "claim": "Stone animals, among them lions and a bear from the original wall of the 1890s, sit on the Animal Wall along the southern edge of Bute Park beside Cardiff Castle.",
+   "source": "https://bute-park.com/the-animal-wall/"
+  },
+  {
+   "city": "cardiff",
+   "level": "A2",
+   "claim": "Spillers Records in Cardiff was founded in 1894 and has been in Morgan Arcade since 2010.",
+   "source": "https://thecityofarcades.com/stories/spillers-records"
+  },
+  {
+   "city": "cardiff",
+   "level": "B1",
+   "claim": "As a boy Roald Dahl and his friends put a dead mouse in a gobstopper jar at the sweet shop in Llandaff to scare the owner; he was caned; a blue plaque marks the shop.",
+   "source": "https://www.visitwales.com/things-do/culture/cultural-activities/roald-dahls-wales"
+  },
+  {
+   "city": "cardiff",
+   "level": "B1",
+   "claim": "The shop at 11 High Street, Llandaff was, in Dahl’s words, “the very centre of our lives”; the plaque dates from 2009.",
+   "source": "https://en.wikipedia.org/wiki/11_High_Street,_Llandaff"
+  },
+  {
+   "city": "cardiff",
+   "level": "B2",
+   "claim": "“Hen Wlad Fy Nhadau” (“The Old Land of My Fathers”) is the de facto Welsh anthem; hearing it before a rugby match at the Principality Stadium in Cardiff is considered a must.",
+   "source": "https://en.wikipedia.org/wiki/Hen_Wlad_Fy_Nhadau"
+  },
+  {
+   "city": "cardiff",
+   "level": "C1",
+   "claim": "The Vulcan in Adam Street, Cardiff closed in 2012, was taken apart by hand and reopened at St Fagans in May 2024, restored to its look after the refurbishment of about 1915.",
+   "source": "https://en.wikipedia.org/wiki/The_Vulcan,_Cardiff"
+  },
+  {
+   "city": "cardiff",
+   "level": "C1",
+   "claim": "It operates as a real pub inside the museum and serves beer.",
+   "source": "https://www.theartnewspaper.com/2024/04/30/welsh-pub-serving-beer-to-open-at-museum-outside-cardiff"
+  },
+  {
+   "city": "cardiff",
+   "level": "C2",
+   "claim": "The Cardiff brewery Brains was founded in 1882 by Samuel Arthur Brain; its slogan “It’s Brains you want!” was painted on railway bridges in the city; its flagship beer SA is nicknamed “Skull Attack”.",
+   "source": "https://en.wikipedia.org/wiki/Brains_Brewery"
+  },
+  {
+   "city": "belfast",
+   "level": "A1",
+   "claim": "The Ulster fry comes with soda bread and potato bread, which is made from cooked potatoes, as well as bacon and eggs.",
+   "source": "https://en.wikipedia.org/wiki/Ulster_fry"
+  },
+  {
+   "city": "belfast",
+   "level": "A2",
+   "claim": "In Belfast “wee” is added to everything, for example a “wee top-up” of tea or a “wee swipe” of the credit card.",
+   "source": "https://www.irishtimes.com/opinion/an-irish-diary/2023/04/21/royal-wee-frank-mcnally-on-the-great-northern-diminutive-the-joys-of-belfast-and-mo-mowlams-hand-of-history"
+  },
+  {
+   "city": "belfast",
+   "level": "B1",
+   "claim": "The snugs of the Crown Bar gave privacy to people who wanted to drink unseen; a bell system called the staff.",
+   "source": "https://nationaltrust.org.uk/visit/northern-ireland/the-crown-bar/visiting-the-crown-bar"
+  },
+  {
+   "city": "belfast",
+   "level": "B1",
+   "claim": "Each snug has its own private door, and guests pressed a button to ring the antique bell.",
+   "source": "https://www.ireland.com/en-us/magazine/food-and-drink/irish-pubs-crown/"
+  },
+  {
+   "city": "belfast",
+   "level": "B2",
+   "claim": "The Harland & Wolff shipyard cranes: Goliath (1969) is 96 m high, Samson (1974) 106 m.",
+   "source": "https://en.wikipedia.org/wiki/Samson_and_Goliath_(cranes)"
+  },
+  {
+   "city": "belfast",
+   "level": "C1",
+   "claim": "The Linen Hall Library’s political collection began in 1968 when librarian Jimmy Vitty was handed a leaflet in the city centre and kept it; it covers all shades of opinion through the peace process to today and includes badges, Christmas cards, posters and government publications.",
+   "source": "https://linenhall.com/collections/northern-ireland-political-collection/"
+  },
+  {
+   "city": "belfast",
+   "level": "C1",
+   "claim": "The library, founded in 1788, is open to the public; its collection looks at all sides of the conflict.",
+   "source": "https://en.wikipedia.org/wiki/Linen_Hall_Library"
+  },
+  {
+   "city": "belfast",
+   "level": "C2",
+   "claim": "The Albert Memorial Clock leans about four feet because it was built on wooden piles on marshy reclaimed land; a local saying has it that the tower “has the time and the inclination”.",
+   "source": "https://en.wikipedia.org/wiki/Albert_Memorial_Clock,_Belfast"
+  }
+ ],
+ "plan": [
+  {
+   "city": "london",
+   "level": "A1",
+   "situation": "Two German friends in front of the clock tower at Westminster: he is looking at Big Ben without seeing it",
+   "skill": "simple questions, wo, present tense, article and pronoun"
+  },
+  {
+   "city": "london",
+   "level": "A2",
+   "situation": "Two friends fill in the online form of the lost property office for an umbrella left on the Tube",
+   "skill": "Perfekt, describing an object, dative after mit"
+  },
+  {
+   "city": "london",
+   "level": "B1",
+   "situation": "Two colleagues at Embankment station: she lets the train leave because of a voice",
+   "skill": "relative clauses, obwohl/weil, um … zu"
+  },
+  {
+   "city": "london",
+   "level": "B2",
+   "situation": "A couple in an East End pie and mash shop: he misses a knife and distrusts the sauce",
+   "skill": "Konjunktiv II, unreal past, passive"
+  },
+  {
+   "city": "london",
+   "level": "C1",
+   "situation": "A visitor at the Monument thinks it is vain; the city guide explains what it was also meant to do",
+   "skill": "Nominalstil, passive with sollen, participles, dry humour"
+  },
+  {
+   "city": "london",
+   "level": "C2",
+   "situation": "Flatmates: he claims to have been swimming in the men’s pond on Hampstead Heath in January",
+   "skill": "irony, implied doubt, idioms (kalte Füße bekommen, ins Schwimmen kommen)"
+  },
+  {
+   "city": "edinburgh",
+   "level": "A1",
+   "situation": "Chip shop: a customer asks for vinegar in the city of brown sauce",
+   "skill": "ordering, möchte, yes/no questions"
+  },
+  {
+   "city": "edinburgh",
+   "level": "A2",
+   "situation": "Two tourists below the castle wait for the One o’Clock Gun on the wrong day",
+   "skill": "Perfekt, time, separable verbs"
+  },
+  {
+   "city": "edinburgh",
+   "level": "B1",
+   "situation": "August, Fringe time: a sister has accepted every flyer on the Royal Mile, and every invitation",
+   "skill": "weil, zu + infinitive, relative clauses"
+  },
+  {
+   "city": "edinburgh",
+   "level": "B2",
+   "situation": "Two colleagues at Edinburgh Zoo: he has been waiting for a promotion, the king penguin has just had one",
+   "skill": "passive, Konjunktiv II, weder … noch"
+  },
+  {
+   "city": "edinburgh",
+   "level": "C1",
+   "situation": "A traveller admires a hill in the city centre until the guide tells him what The Mound is made of",
+   "skill": "Nominalstil, passive, reported claims with sollen"
+  },
+  {
+   "city": "edinburgh",
+   "level": "C2",
+   "situation": "Two neighbours in an Old Town staircase talk about a very attentive cabinetmaker",
+   "skill": "irony, wordplay (Schloss, Schlussstrich, bestechend), implied warning"
+  },
+  {
+   "city": "manchester",
+   "level": "A1",
+   "situation": "Football shop: a customer almost buys her brother the wrong scarf",
+   "skill": "buying, colours, für + accusative"
+  },
+  {
+   "city": "manchester",
+   "level": "A2",
+   "situation": "Father and daughter in the city centre: she is counting the bees on the street furniture",
+   "skill": "Perfekt, places with dative, giving a simple reason"
+  },
+  {
+   "city": "manchester",
+   "level": "B1",
+   "situation": "The Haçienda flats: a new tenant complains about loud music to a neighbour who knew the club",
+   "skill": "weil/deshalb, relative clauses, um … zu"
+  },
+  {
+   "city": "manchester",
+   "level": "B2",
+   "situation": "Two cousins under the dome of Manchester Central Library: may one open a bag of crisps here?",
+   "skill": "Konjunktiv II, passive, weder … noch, sollen for hearsay"
+  },
+  {
+   "city": "manchester",
+   "level": "C1",
+   "situation": "At the former docks: a visitor cannot believe that an inland city built itself a seaport",
+   "skill": "Nominalstil, extended attributes, giving reasons, irony"
+  },
+  {
+   "city": "manchester",
+   "level": "C2",
+   "situation": "A couple on a Friday evening: he is playing with sticky tape and pencil and calls it research",
+   "skill": "irony, wordplay (kleben, Schicht), mock-academic language"
+  },
+  {
+   "city": "cardiff",
+   "level": "A1",
+   "situation": "Uncle and niece at the Animal Wall by Bute Park",
+   "skill": "simple questions, animals, sein, place"
+  },
+  {
+   "city": "cardiff",
+   "level": "A2",
+   "situation": "A son comes home from Spillers Records with a record and one small problem",
+   "skill": "Perfekt, seit + dative, modal verbs"
+  },
+  {
+   "city": "cardiff",
+   "level": "B1",
+   "situation": "Teacher and exchange student in front of Roald Dahl’s old sweet shop in Llandaff",
+   "skill": "relative clauses, weil/obwohl, Perfekt"
+  },
+  {
+   "city": "cardiff",
+   "level": "B2",
+   "situation": "After the rugby match: he has learned the Welsh anthem by ear, and his neighbour in the stadium believed him",
+   "skill": "Konjunktiv II, unreal past, indem, passive"
+  },
+  {
+   "city": "cardiff",
+   "level": "C1",
+   "situation": "A former regular finds his old Cardiff pub, the Vulcan, rebuilt in the open-air museum at St Fagans",
+   "skill": "passive, participles, reported speech, Nominalstil"
+  },
+  {
+   "city": "cardiff",
+   "level": "C2",
+   "situation": "A returnee to Cardiff once took a brewery’s advertisement personally",
+   "skill": "wordplay (Hirn, Kopf, Schädel, Hand und Fuß), polite insult"
+  },
+  {
+   "city": "belfast",
+   "level": "A1",
+   "situation": "Breakfast in a café: a hungry guest asks about the Ulster fry and misses the vegetables",
+   "skill": "ordering, simple questions, mit + dative"
+  },
+  {
+   "city": "belfast",
+   "level": "A2",
+   "situation": "Two friends in Belfast: she has heard the word “wee” all day and wonders how small things are here",
+   "skill": "Perfekt, dative pronouns, adjectives of size"
+  },
+  {
+   "city": "belfast",
+   "level": "B1",
+   "situation": "Two colleagues in a snug of the Crown bar feel unobserved enough to talk about their boss",
+   "skill": "relative clauses, damit, obwohl, weil"
+  },
+  {
+   "city": "belfast",
+   "level": "B2",
+   "situation": "Grandmother and grandson look at the two shipyard cranes: why is Goliath the smaller one?",
+   "skill": "Konjunktiv II, unreal past in the passive, weder … noch, comparison"
+  },
+  {
+   "city": "belfast",
+   "level": "C1",
+   "situation": "A visitor at the Linen Hall Library and a member of staff who cannot see paper thrown away",
+   "skill": "Nominalstil, passive, two-part connectors, precise neutral wording"
+  },
+  {
+   "city": "belfast",
+   "level": "C2",
+   "situation": "Two friends: he had promised to help her move if he had “the time and the inclination”, like the leaning Albert Clock",
+   "skill": "wordplay (Neigung, sich neigen, aus dem Lot), polite evasion"
+  }
+ ]
+}

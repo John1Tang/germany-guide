@@ -53,6 +53,8 @@ body[data-page=world] main { overflow-x: clip; overflow-clip-margin: 2rem; }
 /* ---------- countries ---------- */
 .w-countries { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .4rem; margin: 0; padding: 0; list-style: none; align-content: start; }
 .w-countries li { display: grid; min-width: 0; }
+/* the seventh country fills its row */
+.w-countries li:last-child { grid-column: 1 / -1; }
 .w-countries .w-country { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "name num" "en num" "bar bar"; align-content: center; align-items: center; gap: 0 .35rem; min-width: 0; min-height: 52px; padding: .35rem .65rem .45rem; border-color: var(--line); border-radius: 12px; background: var(--card); color: var(--ink); text-align: left; }
 .w-countries .w-country:hover { border-color: var(--accent); }
 .w-countries .w-country[aria-pressed=true] { background: var(--tint); border-color: var(--gold-dark); box-shadow: inset 0 0 0 1px var(--gold-dark); color: var(--ink); }
@@ -125,7 +127,8 @@ html.js .w-card:not(.is-open) { display: none; }
   .w-intro h1 .en-label { font-size: .85rem; }
   .w-lead { font-size: .9rem; line-height: 1.35; }
   .w-lead .en-label { font-size: .8rem; line-height: 1.3; color: var(--soft); }
-  .w-globe { width: min(100%, 20.625rem); }
+  /* on a short screen smaller, so that the third row of countries (seven of them) stays on the first screen */
+  .w-globe { width: min(100%, 20.625rem, max(15rem, 100vh - 23rem)); }
   .w-name b { font-size: .85rem; }
   .w-name.is-selected b { font-size: .95rem; }
   /* name, then "Germany 0/19" on one line, then the bar */
@@ -153,7 +156,7 @@ html.js .w-card:not(.is-open) { display: none; }
   .w-globe { align-self: start; width: max(20rem, min(100% + 1.5rem, 100vh - 6.5rem, 42.5rem)); }
 }
 
-/* ---------- without JavaScript: the six cards as a plain list of links ---------- */
+/* ---------- without JavaScript: the seven cards as a plain list of links ---------- */
 html:not(.js) :is(.w-globe, .w-countries, #w-invite, #w-game, .w-close) { display: none !important; }
 html:not(.js) .w-hero { display: block; }
 html:not(.js) .w-panel { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); gap: .75rem; margin-top: 1rem; }

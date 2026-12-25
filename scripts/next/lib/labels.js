@@ -88,7 +88,8 @@ const MAJOR = {
   us: "new-york los-angeles chicago phoenix boston denver atlanta austin columbus indianapolis nashville sacramento honolulu",
   es: "barcelona valencia sevilla zaragoza palma las-palmas",
   it: "milano napoli torino palermo genova bologna firenze venezia bari",
-  ru: "saint-petersburg novosibirsk yekaterinburg kazan nizhny-novgorod chelyabinsk krasnoyarsk samara ufa rostov-on-don omsk krasnodar voronezh perm volgograd vladivostok"
+  ru: "saint-petersburg novosibirsk yekaterinburg kazan nizhny-novgorod chelyabinsk krasnoyarsk samara ufa rostov-on-don omsk krasnodar voronezh perm volgograd vladivostok",
+  uk: "birmingham manchester glasgow liverpool leeds edinburgh bristol"
 };
 const majorRank = (cc, slug) => {
   const i = (MAJOR[cc] || "").split(" ").indexOf(slug);

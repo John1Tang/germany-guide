@@ -19,7 +19,7 @@ const SPEAKERS = require('./speakers');
 const { familySource } = require('./families');
 
 const ROOT = path.resolve(__dirname, '..', '..', '..');
-const ORDER = ['de', 'cn', 'us', 'es', 'it', 'ru'];
+const ORDER = ['de', 'cn', 'us', 'es', 'it', 'ru', 'uk'];
 const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
 
 function countriesDir(opts) {
