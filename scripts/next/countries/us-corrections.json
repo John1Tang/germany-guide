@@ -86826,6 +86826,32 @@
   "path": [
    "albany",
    "powerful",
+   1,
+   "originDe"
+  ],
+  "old": "Cuomo ist eine moderne New Yorker Politikerfamilie mit Albany-Regierungssitz.",
+  "new": "Cuomo ist eine moderne New Yorker Politikerfamilie, deren Gouverneure in Albany amtierten.",
+  "reason": "broken wording \"with X (as) seat\"",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "albany",
+   "powerful",
+   1,
+   "originEn"
+  ],
+  "old": "Cuomo is a modern New York political family with Albany seat of government.",
+  "new": "Cuomo is a modern New York political family whose governors served in Albany.",
+  "reason": "broken wording \"with X (as) seat\"",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "albany",
+   "powerful",
    2,
    "aboutDe"
   ],
@@ -87073,12 +87099,64 @@
   "path": [
    "annapolis",
    "powerful",
+   1,
+   "originEn"
+  ],
+  "old": "Carroll is a Maryland Catholic planter/political family with capital ties.",
+  "new": "Carroll is a Maryland Catholic planter/political family with ties to the capital.",
+  "reason": "broken wording \"state/capital ties\"",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "annapolis",
+   "powerful",
+   2,
+   "aboutDe"
+  ],
+  "old": "Samuel Chase unterzeichnete die Unabhängigkeitserklärung und wurde Richter am US Supreme Court; er wirkte aus Maryland mit Annapolis als Hauptstadt. Die Chase-Familie gehörte zur revolutionären Elite des Staates. Land und Ämter trugen ihren Status.",
+  "new": "Samuel Chase unterzeichnete die Unabhängigkeitserklärung und wurde Richter am US Supreme Court; seine Anwaltslaufbahn in Maryland hatte er in Annapolis begonnen. Die Chase-Familie gehörte zur revolutionären Elite des Staates. Land und Ämter trugen ihren Status.",
+  "reason": "broken wording \"with/on capital X\"; the Supreme Court office was not in Annapolis, his law practice was (source: the entry’s own, a fact from it was added)",
+  "source": "https://en.wikipedia.org/wiki/Samuel_Chase"
+ },
+ {
+  "file": "family",
+  "path": [
+   "annapolis",
+   "powerful",
+   2,
+   "aboutEn"
+  ],
+  "old": "Samuel Chase signed the Declaration of Independence and became a U. S. Supreme Court justice; he worked from Maryland with Annapolis as capital. The Chase family belonged to the state’s revolutionary elite. Land and offices carried their status.",
+  "new": "Samuel Chase signed the Declaration of Independence and became a U. S. Supreme Court justice; he had begun his legal practice in Annapolis, Maryland. The Chase family belonged to the state’s revolutionary elite. Land and offices carried their status.",
+  "reason": "broken wording \"with/on capital X\"; the Supreme Court office was not in Annapolis, his law practice was (source: the entry’s own, a fact from it was added)",
+  "source": "https://en.wikipedia.org/wiki/Samuel_Chase"
+ },
+ {
+  "file": "family",
+  "path": [
+   "annapolis",
+   "powerful",
    2,
    "originDe"
   ],
   "old": "Chase war Maryland Politikerfamilie mit Annapolis-Bühne.",
   "new": "Chase war eine Politikerfamilie aus Maryland mit Annapolis als Bühne.",
   "reason": "German grammar/compounding",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "annapolis",
+   "powerful",
+   2,
+   "originEn"
+  ],
+  "old": "Chase was a Maryland political family with Annapolis as stage.",
+  "new": "Chase was a Maryland political family whose stage was Annapolis.",
+  "reason": "broken wording \"with X as stage\"",
   "source": null
  },
  {
@@ -87606,8 +87684,21 @@
    "originDe"
   ],
   "old": "Baxter war Maine-Gouverneursfamilie mit Augusta-Amtssitz.",
-  "new": "Baxter war eine Gouverneursfamilie aus Maine mit Amtssitz in Augusta.",
-  "reason": "German grammar/compounding",
+  "new": "Baxter ist die Familie von Percival Baxter, Gouverneur von Maine mit Amtssitz in Augusta.",
+  "reason": "broken wording \"with X (as) seat\"; the card names one governor",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "augusta-me",
+   "powerful",
+   4,
+   "originEn"
+  ],
+  "old": "Baxter was a Maine gubernatorial family with Augusta as seat.",
+  "new": "Baxter is the family of Percival Baxter, governor of Maine with his seat in Augusta.",
+  "reason": "broken wording \"with X (as) seat\"; the card names one governor",
   "source": null
  },
  {
@@ -87693,6 +87784,32 @@
   "path": [
    "austin",
    "powerful",
+   0,
+   "originDe"
+  ],
+  "old": "Johnson ist der Name von Lyndon B. Johnson; Austin ist Regierungssitz und LBJ-Bibliotheksort.",
+  "new": "Johnson ist der Name von Lyndon B. Johnson; Austin ist die Hauptstadt von Texas und Standort der LBJ-Bibliothek.",
+  "reason": "read as if the president's seat of government were Austin",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "austin",
+   "powerful",
+   0,
+   "originEn"
+  ],
+  "old": "Johnson is Lyndon B. Johnson’s name; Austin is the seat of government and LBJ Library site.",
+  "new": "Johnson is Lyndon B. Johnson’s name; Austin is the Texas capital and home of the LBJ Library.",
+  "reason": "read as if the president's seat of government were Austin",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "austin",
+   "powerful",
    1,
    "aboutDe"
   ],
@@ -87713,6 +87830,32 @@
   "new": "Dell Computer made Austin a tech hub. Founder wealth shapes local philanthropy. The name stands for the Silicon Hills.",
   "reason": "company name is Dell Computer; same as DE",
   "source": "https://en.wikipedia.org/wiki/Michael_Dell"
+ },
+ {
+  "file": "family",
+  "path": [
+   "austin",
+   "powerful",
+   1,
+   "originDe"
+  ],
+  "old": "Dell ist die PC-Unternehmerfamilie/Michael Dell mit Austin-Firmensitz.",
+  "new": "Dell ist die PC-Unternehmerfamilie um Michael Dell mit Verbindung zu Austin.",
+  "reason": "broken wording; the source does not place the headquarters in Austin, so it is left out",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "austin",
+   "powerful",
+   1,
+   "originEn"
+  ],
+  "old": "Dell is the PC entrepreneurial family/Michael Dell with Austin HQ.",
+  "new": "Dell is the PC entrepreneurial family of Michael Dell, with ties to Austin.",
+  "reason": "broken wording; the source does not place the headquarters in Austin, so it is left out",
+  "source": null
  },
  {
   "file": "family",
@@ -87931,9 +88074,22 @@
    "originDe"
   ],
   "old": "Long ist die Louisiana Populisten-Dynastie (Huey und Earl Long) mit Baton-Rouge-Regierungssitz.",
-  "new": "Long ist die populistische Dynastie Louisianas (Huey und Earl Long) mit Regierungssitz Baton Rouge.",
-  "reason": "Grammar; 450 ft = 137 m not 140 m; old source (Long family) never mentions Baton Rouge",
+  "new": "Long ist die populistische Dynastie Louisianas (Huey und Earl Long); Regierungssitz ist Baton Rouge.",
+  "reason": "broken wording \"with X (as) seat\"; Huey Long was also a senator",
   "source": "https://en.wikipedia.org/wiki/Huey_Long"
+ },
+ {
+  "file": "family",
+  "path": [
+   "baton-rouge",
+   "powerful",
+   0,
+   "originEn"
+  ],
+  "old": "Long is the Louisiana populist dynasty (Huey and Earl Long) with Baton Rouge seat of government.",
+  "new": "Long is the Louisiana populist dynasty (Huey and Earl Long); Baton Rouge is the seat of government.",
+  "reason": "broken wording \"with X (as) seat\"; Huey Long was also a senator",
+  "source": null
  },
  {
   "file": "family",
@@ -87957,8 +88113,21 @@
    "originDe"
   ],
   "old": "Edwards war Louisiana-Gouverneursfamilie mit Baton Rouge-Sitz.",
-  "new": "Edwards war eine Gouverneursfamilie aus Louisiana mit Sitz in Baton Rouge.",
-  "reason": "German grammar/compounding",
+  "new": "Edwards ist die Familie von Edwin Edwards, Gouverneur von Louisiana mit Amtssitz in Baton Rouge.",
+  "reason": "broken wording \"with X (as) seat\"; the card names one governor",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "baton-rouge",
+   "powerful",
+   1,
+   "originEn"
+  ],
+  "old": "Edwards was a Louisiana gubernatorial family with Baton Rouge seat.",
+  "new": "Edwards is the family of Edwin Edwards, governor of Louisiana with his seat in Baton Rouge.",
+  "reason": "broken wording \"with X (as) seat\"; the card names one governor",
   "source": null
  },
  {
@@ -87972,6 +88141,19 @@
   "old": "Roemer war Louisiana-Gouverneur mit Baton Rouge-Amtssitz.",
   "new": "Roemer war Gouverneur von Louisiana mit Amtssitz in Baton Rouge.",
   "reason": "German grammar/compounding",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "baton-rouge",
+   "powerful",
+   2,
+   "originEn"
+  ],
+  "old": "Roemer was Louisiana governor with Baton Rouge as seat.",
+  "new": "Roemer was Louisiana governor with his seat in Baton Rouge.",
+  "reason": "broken wording \"with X (as) seat\"",
   "source": null
  },
  {
@@ -88152,8 +88334,21 @@
    "originDe"
   ],
   "old": "Hoeven war Gouverneur und Senator mit Bismarck-Amtssitz.",
-  "new": "Hoeven war Gouverneur und Senator mit Amtssitz in Bismarck.",
-  "reason": "German: half-English compound",
+  "new": "Hoeven war Gouverneur mit Amtssitz in Bismarck und später Senator.",
+  "reason": "German: half-English compound; a senator's seat is not in the state capital",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "bismarck",
+   "powerful",
+   3,
+   "originEn"
+  ],
+  "old": "Hoeven was governor and senator with Bismarck as seat.",
+  "new": "Hoeven was governor, with his seat in Bismarck, and later a senator.",
+  "reason": "a senator's seat is not in the state capital",
   "source": null
  },
  {
@@ -88167,6 +88362,19 @@
   "old": "Dalrymple war North Dakota-Gouverneur mit Bismarck-Sitz.",
   "new": "Dalrymple war Gouverneur von North Dakota mit Sitz in Bismarck.",
   "reason": "German grammar/compounding",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "bismarck",
+   "powerful",
+   4,
+   "originEn"
+  ],
+  "old": "Dalrymple was North Dakota governor with Bismarck seat.",
+  "new": "Dalrymple was North Dakota governor with his seat in Bismarck.",
+  "reason": "broken wording \"with X (as) seat\"",
   "source": null
  },
  {
@@ -88627,6 +88835,19 @@
  {
   "file": "family",
   "path": [
+   "carson-city",
+   "powerful",
+   4,
+   "originEn"
+  ],
+  "old": "O’Callaghan was Nevada governor with Carson City as seat.",
+  "new": "O’Callaghan was Nevada governor with his seat in Carson City.",
+  "reason": "broken wording \"with X (as) seat\"",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
    "charleston-wv",
    "leadDe"
   ],
@@ -88759,8 +88980,21 @@
    "originDe"
   ],
   "old": "Jay Rockefeller war West Virginia-Gouverneur und Senator mit Charleston-Amtssitz.",
-  "new": "Jay Rockefeller war Gouverneur von West Virginia und Senator mit Amtssitz in Charleston.",
-  "reason": "German: half-English compound",
+  "new": "Jay Rockefeller war Gouverneur von West Virginia mit Amtssitz in Charleston und später Senator.",
+  "reason": "German: half-English compound; a senator's seat is not in the state capital",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "charleston-wv",
+   "powerful",
+   1,
+   "originEn"
+  ],
+  "old": "Jay Rockefeller was West Virginia governor and senator with Charleston as seat.",
+  "new": "Jay Rockefeller was West Virginia governor, with his seat in Charleston, and later a senator.",
+  "reason": "a senator's seat is not in the state capital",
   "source": null
  },
  {
@@ -88807,6 +89041,19 @@
   "path": [
    "charleston-wv",
    "powerful",
+   2,
+   "originEn"
+  ],
+  "old": "Moore was West Virginia governor with Charleston seat.",
+  "new": "Moore was West Virginia governor with his seat in Charleston.",
+  "reason": "broken wording \"with X (as) seat\"",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "charleston-wv",
+   "powerful",
    3,
    "aboutDe"
   ],
@@ -88839,6 +89086,19 @@
   "old": "Underwood war West Virginia-Gouverneur mit Charleston-Amtssitz.",
   "new": "Underwood war Gouverneur von West Virginia mit Amtssitz in Charleston.",
   "reason": "German: half-English compound",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "charleston-wv",
+   "powerful",
+   3,
+   "originEn"
+  ],
+  "old": "Underwood was West Virginia governor with Charleston as seat.",
+  "new": "Underwood was West Virginia governor with his seat in Charleston.",
+  "reason": "broken wording \"with X (as) seat\"",
   "source": null
  },
  {
@@ -88941,8 +89201,21 @@
    "aboutDe"
   ],
   "old": "Francis E. Warren war Gouverneur und langjähriger Senator. Cheyenne als Hauptstadt war Amtsitz. Die Familie prägte frühe Staatselite.",
-  "new": "Francis E. Warren war Gouverneur und langjähriger Senator. Cheyenne als Hauptstadt war Amtssitz. Die Familie prägte frühe Staatselite.",
-  "reason": "typo",
+  "new": "Francis E. Warren war Gouverneur und langjähriger Senator. Cheyenne als Hauptstadt war sein Amtssitz als Gouverneur. Die Familie prägte frühe Staatselite.",
+  "reason": "a senator's seat is not in the state capital",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "cheyenne",
+   "powerful",
+   0,
+   "aboutEn"
+  ],
+  "old": "Francis E. Warren was governor and long-time senator. Cheyenne as capital was the office seat. The family shaped the early state elite.",
+  "new": "Francis E. Warren was governor and long-time senator. Cheyenne as capital was his official seat as governor. The family shaped the early state elite.",
+  "reason": "a senator's seat is not in the state capital",
   "source": null
  },
  {
@@ -88956,6 +89229,32 @@
   "old": "Warren ist eine Wyoming Politiker-/Rancherfamilie mit Cheyenne-Bezug.",
   "new": "Warren ist eine Politiker- und Rancherfamilie aus Wyoming mit Verbindung zu Cheyenne.",
   "reason": "German: half-English compound",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "cheyenne",
+   "powerful",
+   1,
+   "aboutDe"
+  ],
+  "old": "Joseph M. Carey war Gouverneur und US-Senator von Wyoming; die Careys gehörten zu den frühen Viehzüchter- und Politikeliten. Cheyenne als Hauptstadt war sein Amtssitz. Ranchvermögen und Ämter überschnitten sich.",
+  "new": "Joseph M. Carey war Gouverneur und US-Senator von Wyoming; die Careys gehörten zu den frühen Viehzüchter- und Politikeliten. Cheyenne als Hauptstadt war sein Amtssitz als Gouverneur. Ranchvermögen und Ämter überschnitten sich.",
+  "reason": "a senator's seat is not in the state capital",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "cheyenne",
+   "powerful",
+   1,
+   "aboutEn"
+  ],
+  "old": "Joseph M. Carey was governor and U. S. senator of Wyoming; the Careys belonged to the early cattle and political elite. Cheyenne as capital was his official seat. Ranch wealth and office overlapped.",
+  "new": "Joseph M. Carey was governor and U. S. senator of Wyoming; the Careys belonged to the early cattle and political elite. Cheyenne as capital was his official seat as governor. Ranch wealth and office overlapped.",
+  "reason": "a senator's seat is not in the state capital",
   "source": null
  },
  {
@@ -88980,8 +89279,8 @@
    "aboutDe"
   ],
   "old": "John B. Kendrick war Rinderbaron, Gouverneur und US-Senator von Wyoming. Sein Ranchvermögen trug politische Macht; Cheyenne war Amtssitz. Der Name verbindet Open-Range-Reichtum mit der Hauptstadt.",
-  "new": "John B. Kendrick war Rinderbaron, Gouverneur und US-Senator von Wyoming. Sein Ranchvermögen trug politische Macht; Cheyenne war Amtssitz.",
-  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "new": "John B. Kendrick war Rinderbaron, Gouverneur und US-Senator von Wyoming. Sein Ranchvermögen trug politische Macht; Cheyenne war sein Amtssitz als Gouverneur.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label; a senator's seat is not in the state capital",
   "source": null
  },
  {
@@ -88993,8 +89292,8 @@
    "aboutEn"
   ],
   "old": "John B. Kendrick was a cattle baron, governor and U. S. senator of Wyoming. His ranch fortune fed political power; Cheyenne was the official seat. The name links open-range wealth to the capital.",
-  "new": "John B. Kendrick was a cattle baron, governor and U. S. senator of Wyoming. His ranch fortune fed political power; Cheyenne was the official seat.",
-  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "new": "John B. Kendrick was a cattle baron, governor and U. S. senator of Wyoming. His ranch fortune fed political power; Cheyenne was his official seat as governor.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label; a senator's seat is not in the state capital",
   "source": null
  },
  {
@@ -89006,8 +89305,21 @@
    "originDe"
   ],
   "old": "Kendrick war Wyoming-Gouverneur und Senator mit Cheyenne-Sitz.",
-  "new": "Kendrick war Wyoming-Gouverneur und Senator mit Sitz in Cheyenne.",
-  "reason": "German: half-English compound",
+  "new": "Kendrick war Wyoming-Gouverneur mit Sitz in Cheyenne und auch Senator.",
+  "reason": "German: half-English compound; a senator's seat is not in the state capital",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "cheyenne",
+   "powerful",
+   2,
+   "originEn"
+  ],
+  "old": "Kendrick was Wyoming governor and senator with Cheyenne seat.",
+  "new": "Kendrick was Wyoming governor, with his seat in Cheyenne, and also a senator.",
+  "reason": "a senator's seat is not in the state capital",
   "source": null
  },
  {
@@ -89045,8 +89357,21 @@
    "originDe"
   ],
   "old": "Simpson war Wyoming-Senatorenfamilie mit Cheyenne-Staatsbezug.",
-  "new": "Simpson war Wyoming-Senatorenfamilie mit Verbindung zu Cheyenne.",
-  "reason": "German: half-English compound",
+  "new": "Simpson war eine Senatorenfamilie aus Wyoming mit Verbindung zu Cheyenne.",
+  "reason": "German: half-English compound; broken wording \"state/capital ties\"; German lacked the article",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "cheyenne",
+   "powerful",
+   3,
+   "originEn"
+  ],
+  "old": "Simpson was a Wyoming Senate family with Cheyenne state ties.",
+  "new": "Simpson was a Wyoming Senate family with ties to Cheyenne.",
+  "reason": "broken wording \"state/capital ties\"; German lacked the article",
   "source": null
  },
  {
@@ -89401,6 +89726,19 @@
   "path": [
    "columbia-sc",
    "powerful",
+   3,
+   "originEn"
+  ],
+  "old": "Thurmond was a long-serving senator with Columbia state ties.",
+  "new": "Thurmond was a long-serving senator with ties to Columbia.",
+  "reason": "broken wording \"state/capital ties\"",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "columbia-sc",
+   "powerful",
    4,
    "aboutDe"
   ],
@@ -89431,8 +89769,21 @@
    "originDe"
   ],
   "old": "Hollings war Gouverneur und Senator mit Columbia-Amtssitz.",
-  "new": "Hollings war Gouverneur und Senator mit Amtssitz in Columbia.",
-  "reason": "German: half-English compound",
+  "new": "Hollings war Gouverneur mit Amtssitz in Columbia und auch Senator.",
+  "reason": "German: half-English compound; a senator's seat is not in the state capital",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "columbia-sc",
+   "powerful",
+   4,
+   "originEn"
+  ],
+  "old": "Hollings was governor and senator with Columbia as seat.",
+  "new": "Hollings was governor, with his seat in Columbia, and also a senator.",
+  "reason": "a senator's seat is not in the state capital",
   "source": null
  },
  {
@@ -89860,8 +90211,21 @@
    "originDe"
   ],
   "old": "Sununu ist eine New Hampshire Politikerfamilie mit Concord-Amtssitz.",
-  "new": "Sununu ist eine Politikerfamilie aus New Hampshire mit Amtssitz in Concord.",
-  "reason": "German grammar/compounding",
+  "new": "Sununu ist eine Politikerfamilie aus New Hampshire, deren Gouverneure in Concord amtierten.",
+  "reason": "broken wording \"with X (as) seat\"; the family is more than its governors",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "concord",
+   "powerful",
+   3,
+   "originEn"
+  ],
+  "old": "Sununu is a New Hampshire political family with Concord as seat.",
+  "new": "Sununu is a New Hampshire political family whose governors served in Concord.",
+  "reason": "broken wording \"with X (as) seat\"; the family is more than its governors",
   "source": null
  },
  {
@@ -90532,6 +90896,19 @@
   "path": [
    "dover",
    "powerful",
+   0,
+   "originEn"
+  ],
+  "old": "Du Pont is the Delaware chemical dynasty; Dover is the capital, Wilmington/region the industry seat.",
+  "new": "Du Pont is the Delaware chemical dynasty; Dover is the capital, while the industry was based in and around Wilmington.",
+  "reason": "broken wording \"the industry seat\"",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "dover",
+   "powerful",
    1,
    "aboutDe"
   ],
@@ -90741,6 +91118,19 @@
    "frankfort",
    "powerful",
    0,
+   "originEn"
+  ],
+  "old": "Todd is a Kentucky family (Mary Todd Lincoln) with Frankfort/Lexington capital-region ties.",
+  "new": "Todd is a Kentucky family (Mary Todd Lincoln) with ties to the Frankfort–Lexington capital region.",
+  "reason": "broken wording \"state/capital ties\"",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "frankfort",
+   "powerful",
+   0,
    "source"
   ],
   "old": "https://en.wikipedia.org/wiki/Mary_Todd_Lincoln",
@@ -90759,6 +91149,19 @@
   "old": "Crittenden war eine Kentucky Politikerfamilie mit Frankfort-Bühne.",
   "new": "Die Crittendens waren eine Politikerfamilie aus Kentucky, deren Bühne Frankfort war.",
   "reason": "German: missing hyphen/wrong compound (Deppenleerzeichen)",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "frankfort",
+   "powerful",
+   1,
+   "originEn"
+  ],
+  "old": "Crittenden was a Kentucky political family with Frankfort as stage.",
+  "new": "Crittenden was a Kentucky political family whose stage was Frankfort.",
+  "reason": "broken wording \"with X as stage\"",
   "source": null
  },
  {
@@ -90926,8 +91329,21 @@
    "originDe"
   ],
   "old": "Scranton war Pennsylvania-Gouverneursfamilie mit Harrisburg-Amtssitz.",
-  "new": "Scranton war Pennsylvania-Gouverneursfamilie mit Amtssitz in Harrisburg.",
-  "reason": "German: half-English compound",
+  "new": "Scranton ist die Familie von William Scranton, Gouverneur von Pennsylvania mit Amtssitz in Harrisburg.",
+  "reason": "German: half-English compound; broken wording \"with X (as) seat\"; the card names one governor",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "harrisburg",
+   "powerful",
+   2,
+   "originEn"
+  ],
+  "old": "Scranton was a Pennsylvania gubernatorial family with Harrisburg as seat.",
+  "new": "Scranton is the family of William Scranton, governor of Pennsylvania with his seat in Harrisburg.",
+  "reason": "broken wording \"with X (as) seat\"; the card names one governor",
   "source": null
  },
  {
@@ -90980,6 +91396,19 @@
   "old": "Rendell war Pennsylvania-Gouverneur mit Harrisburg-Amtssitz.",
   "new": "Rendell war Pennsylvania-Gouverneur mit Amtssitz in Harrisburg.",
   "reason": "German: half-English compound",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "harrisburg",
+   "powerful",
+   4,
+   "originEn"
+  ],
+  "old": "Rendell was Pennsylvania governor with Harrisburg as seat.",
+  "new": "Rendell was Pennsylvania governor with his seat in Harrisburg.",
+  "reason": "broken wording \"with X (as) seat\"",
   "source": null
  },
  {
@@ -92014,6 +92443,19 @@
   "path": [
    "jefferson-city",
    "powerful",
+   1,
+   "originEn"
+  ],
+  "old": "Donnell was Missouri governor with Jefferson City seat.",
+  "new": "Donnell was Missouri governor with his seat in Jefferson City.",
+  "reason": "broken wording \"with X (as) seat\"",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "jefferson-city",
+   "powerful",
    4,
    "aboutDe"
   ],
@@ -92436,6 +92878,19 @@
   "old": "Norris war Nebraska-Senator mit Lincoln-Staatsbezug.",
   "new": "Norris war Nebraska-Senator mit Verbindung zu Lincoln.",
   "reason": "German: half-English compound",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "lincoln",
+   "powerful",
+   1,
+   "originEn"
+  ],
+  "old": "Norris was a Nebraska senator with Lincoln state ties.",
+  "new": "Norris was a Nebraska senator with ties to Lincoln.",
+  "reason": "broken wording \"state/capital ties\"",
   "source": null
  },
  {
@@ -92876,8 +93331,21 @@
    "originDe"
   ],
   "old": "La Follette ist eine Wisconsin Progressiven-Dynastie mit Madison-Amtsitz.",
-  "new": "La Follette ist eine progressive Politikerdynastie aus Wisconsin mit Amtssitz Madison.",
-  "reason": "half-English compound: English place name used as a German adjective or unhyphenated; typo Amtsitz",
+  "new": "La Follette ist eine progressive Politikerdynastie aus Wisconsin, deren Gouverneure in Madison amtierten.",
+  "reason": "a senator's seat is not in the state capital (the dynasty includes senators)",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "madison",
+   "powerful",
+   0,
+   "originEn"
+  ],
+  "old": "La Follette is a Wisconsin Progressive dynasty with Madison office seat.",
+  "new": "La Follette is a Wisconsin Progressive dynasty whose governors served in Madison.",
+  "reason": "a senator's seat is not in the state capital (the dynasty includes senators)",
   "source": null
  },
  {
@@ -92956,6 +93424,19 @@
   "old": "Proxmire war Wisconsin-Senator mit Madison-Staatsbezug.",
   "new": "Proxmire war Wisconsin-Senator mit Verbindung zu Madison.",
   "reason": "German: half-English compound",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "madison",
+   "powerful",
+   2,
+   "originEn"
+  ],
+  "old": "Proxmire was a Wisconsin senator with Madison state ties.",
+  "new": "Proxmire was a Wisconsin senator with ties to Madison.",
+  "reason": "broken wording \"state/capital ties\"",
   "source": null
  },
  {
@@ -93158,6 +93639,19 @@
   "path": [
    "montgomery",
    "powerful",
+   2,
+   "originEn"
+  ],
+  "old": "Wallace was the Alabama gubernatorial family with Montgomery as seat.",
+  "new": "Wallace was the Alabama gubernatorial family that governed from Montgomery.",
+  "reason": "broken wording \"with X (as) seat\"",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "montgomery",
+   "powerful",
    3,
    "aboutDe"
   ],
@@ -93279,8 +93773,8 @@
    "aboutDe"
   ],
   "old": "Redfield Proctor und Verwandte hielten Gouverneurs- und Senatsämter. Montpelier als Hauptstadt rahmt die Staatspolitik. Industrie- und Amtsmacht überlappten.",
-  "new": "Redfield Proctor und Verwandte hielten Gouverneurs- und Senatsämter. Industrie- und Amtsmacht überlappten.",
-  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "new": "Redfield Proctor und Verwandte hielten Gouverneurs- und Senatsämter. Industrie und politische Ämter überschnitten sich.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label; broken wording \"office power/roles\"",
   "source": null
  },
  {
@@ -93292,8 +93786,8 @@
    "aboutEn"
   ],
   "old": "Redfield Proctor and relatives held gubernatorial and Senate offices. Montpelier as capital frames state politics. Industry and office power overlapped.",
-  "new": "Redfield Proctor and relatives held gubernatorial and Senate offices. Industry and office power overlapped.",
-  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "new": "Redfield Proctor and relatives held gubernatorial and Senate offices. Industry and public office overlapped.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label; broken wording \"office power/roles\"",
   "source": null
  },
  {
@@ -93331,8 +93825,8 @@
    "aboutDe"
   ],
   "old": "Patrick Leahy war über vier Jahrzehnte US-Senator aus Vermont und zeitweise Senate President pro tempore. Seine Machtbasis lag in der Demokratischen Organisation des Staates mit Hauptstadt Montpelier. Der Name steht für dauerhafte Senatsmacht.",
-  "new": "Patrick Leahy war über vier Jahrzehnte US-Senator aus Vermont und zeitweise Senate President pro tempore. Seine Machtbasis lag in der Demokratischen Organisation des Staates mit Hauptstadt Montpelier.",
-  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "new": "Patrick Leahy war über vier Jahrzehnte US-Senator aus Vermont und zeitweise Senate President pro tempore. Seine Machtbasis lag in der Demokratischen Organisation des Staates, dessen Hauptstadt Montpelier ist.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label; broken wording \"with/on capital X\"",
   "source": null
  },
  {
@@ -93344,8 +93838,8 @@
    "aboutEn"
   ],
   "old": "Patrick Leahy was a U. S. senator from Vermont for over four decades and at times Senate president pro tempore. His power base lay in the state’s Democratic organisation centred on capital Montpelier. The name stands for lasting Senate power.",
-  "new": "Patrick Leahy was a U. S. senator from Vermont for over four decades and at times Senate president pro tempore. His power base lay in the state’s Democratic organisation centred on capital Montpelier.",
-  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "new": "Patrick Leahy was a U. S. senator from Vermont for over four decades and at times Senate president pro tempore. His power base lay in the Democratic organisation of the state, whose capital is Montpelier.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label; broken wording \"with/on capital X\"",
   "source": null
  },
  {
@@ -93359,6 +93853,19 @@
   "old": "Leahy war langjähriger Vermont-Senator mit Montpelier-Staatsbezug.",
   "new": "Leahy war langjähriger Vermont-Senator mit Verbindung zu Montpelier.",
   "reason": "German: half-English compound",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "montpelier",
+   "powerful",
+   2,
+   "originEn"
+  ],
+  "old": "Leahy was a long-serving Vermont senator with Montpelier state ties.",
+  "new": "Leahy was a long-serving Vermont senator with ties to Montpelier.",
+  "reason": "broken wording \"state/capital ties\"",
   "source": null
  },
  {
@@ -93405,6 +93912,19 @@
   "path": [
    "montpelier",
    "powerful",
+   3,
+   "originEn"
+  ],
+  "old": "Dean was Vermont governor with Montpelier as seat.",
+  "new": "Dean was Vermont governor with his seat in Montpelier.",
+  "reason": "broken wording \"with X (as) seat\"",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "montpelier",
+   "powerful",
    4,
    "aboutDe"
   ],
@@ -93437,6 +93957,19 @@
   "old": "Jim Douglas war Vermont-Gouverneur mit Montpelier-Amtssitz.",
   "new": "Jim Douglas war Vermont-Gouverneur mit Amtssitz in Montpelier.",
   "reason": "German: half-English compound",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "montpelier",
+   "powerful",
+   4,
+   "originEn"
+  ],
+  "old": "Jim Douglas was Vermont governor with Montpelier as seat.",
+  "new": "Jim Douglas was Vermont governor with his seat in Montpelier.",
+  "reason": "broken wording \"with X (as) seat\"",
   "source": null
  },
  {
@@ -93528,6 +94061,19 @@
   "old": "Gore ist eine Tennessee Politikerfamilie mit Nashville/Hauptstadt-Bezug.",
   "new": "Gore ist eine Politikerfamilie aus Tennessee mit Verbindung zur Hauptstadt Nashville.",
   "reason": "German: half-English compound",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "nashville",
+   "powerful",
+   0,
+   "originEn"
+  ],
+  "old": "Gore is a Tennessee political family with Nashville/capital ties.",
+  "new": "Gore is a Tennessee political family with ties to the capital, Nashville.",
+  "reason": "broken wording \"state/capital ties\"",
   "source": null
  },
  {
@@ -94222,6 +94768,19 @@
  {
   "file": "family",
   "path": [
+   "olympia",
+   "powerful",
+   3,
+   "originEn"
+  ],
+  "old": "Evans was Washington governor with Olympia as seat.",
+  "new": "Evans was Washington governor with his seat in Olympia.",
+  "reason": "broken wording \"with X (as) seat\"",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
    "phoenix",
    "popular",
    "names",
@@ -94607,6 +95166,19 @@
   "old": "Janklow war South Dakota-Gouverneur mit Pierre-Amtssitz.",
   "new": "Janklow war Gouverneur von South Dakota mit Amtssitz in Pierre.",
   "reason": "German: half-English compound",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "pierre",
+   "powerful",
+   3,
+   "originEn"
+  ],
+  "old": "Janklow was South Dakota governor with Pierre as seat.",
+  "new": "Janklow was South Dakota governor with his seat in Pierre.",
+  "reason": "broken wording \"with X (as) seat\"",
   "source": null
  },
  {
@@ -95030,6 +95602,19 @@
   "path": [
    "raleigh",
    "powerful",
+   1,
+   "originEn"
+  ],
+  "old": "Aycock was North Carolina governor with Raleigh as seat.",
+  "new": "Aycock was North Carolina governor with his seat in Raleigh.",
+  "reason": "broken wording \"with X (as) seat\"",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "raleigh",
+   "powerful",
    2,
    "aboutDe"
   ],
@@ -95108,6 +95693,19 @@
   "path": [
    "raleigh",
    "powerful",
+   3,
+   "originEn"
+  ],
+  "old": "Sanford was North Carolina governor with Raleigh as seat.",
+  "new": "Sanford was North Carolina governor with his seat in Raleigh.",
+  "reason": "broken wording \"with X (as) seat\"",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "raleigh",
+   "powerful",
    4,
    "aboutDe"
   ],
@@ -95141,6 +95739,19 @@
   "new": "Helms war langjähriger Senator von North Carolina mit Verbindung zu Raleigh.",
   "reason": "German: half-English compound",
   "source": "https://en.wikipedia.org/wiki/Jesse_Helms"
+ },
+ {
+  "file": "family",
+  "path": [
+   "raleigh",
+   "powerful",
+   4,
+   "originEn"
+  ],
+  "old": "Helms was a long-serving North Carolina senator with Raleigh state ties.",
+  "new": "Helms was a long-serving North Carolina senator with ties to Raleigh.",
+  "reason": "broken wording \"state/capital ties\"",
+  "source": null
  },
  {
   "file": "family",
@@ -95602,6 +96213,19 @@
   "path": [
    "saint-paul",
    "powerful",
+   0,
+   "originDe"
+  ],
+  "old": "Hill ist der Name des Eisenbahn-Magnaten James J. Hill mit Twin-Cities-Sitz (Saint Paul).",
+  "new": "Hill ist der Name des Eisenbahn-Magnaten James J. Hill mit Sitz in den Twin Cities (Saint Paul).",
+  "reason": "broken German compound or missing word",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "saint-paul",
+   "powerful",
    1,
    "aboutDe"
   ],
@@ -95622,6 +96246,32 @@
   "new": "Frederick Weyerhaeuser, a timber industrialist, moved his family and business offices to Saint Paul in 1891. He bought a house at 266 Summit Avenue, close to James J. Hill’s mansion. The family’s timber wealth shaped the Midwest.",
   "reason": "Old source never mentions Saint Paul; 'built the empire from Saint Paul' overstated",
   "source": "https://www.mnhs.org/mnopedia/search/index/person/weyerhaeuser-frederick-1834-1914"
+ },
+ {
+  "file": "family",
+  "path": [
+   "saint-paul",
+   "powerful",
+   1,
+   "originDe"
+  ],
+  "old": "Weyerhaeuser ist eine Holzindustrie-Dynastie mit historischem Saint-Paul-Geschäftssitz.",
+  "new": "Weyerhaeuser ist eine Holzindustrie-Dynastie mit historischen Geschäftsbüros in Saint Paul.",
+  "reason": "broken wording \"business seat\"",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "saint-paul",
+   "powerful",
+   1,
+   "originEn"
+  ],
+  "old": "Weyerhaeuser is a timber dynasty with a historic Saint Paul business seat.",
+  "new": "Weyerhaeuser is a timber dynasty with historic business offices in Saint Paul.",
+  "reason": "broken wording \"business seat\"",
+  "source": null
  },
  {
   "file": "family",
@@ -95894,6 +96544,19 @@
   "old": "McNary war Oregon-Senator mit Salem-Staatsbezug.",
   "new": "McNary war Oregon-Senator mit Verbindung zu Salem.",
   "reason": "German: half-English compound",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "salem",
+   "powerful",
+   1,
+   "originEn"
+  ],
+  "old": "McNary was an Oregon senator with Salem state ties.",
+  "new": "McNary was an Oregon senator with ties to Salem.",
+  "reason": "broken wording \"state/capital ties\"",
   "source": null
  },
  {
@@ -96321,8 +96984,8 @@
    "aboutDe"
   ],
   "old": "Antonio José Martínez (1793–1867) war Priester, Verleger und Politiker in Nuevo México; er gründete Schulen und eine Druckerei in Taos und wirkte auf Santa Fe. Bildungs- und Amtsrollen prägten den Norden New Mexicos. Santa Fe als Hauptstadt rahmt seinen Einfluss.",
-  "new": "Antonio José Martínez (1793–1867) war Priester, Verleger und Politiker in Nuevo México; er gründete Schulen und eine Druckerei in Taos und saß mehrfach in der gesetzgebenden Versammlung von New Mexico. Bildungs- und Amtsrollen prägten den Norden New Mexicos.",
-  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "new": "Antonio José Martínez (1793–1867) war Priester, Verleger und Politiker in Nuevo México; er gründete Schulen und eine Druckerei in Taos und saß mehrfach in der gesetzgebenden Versammlung von New Mexico. Seine Bildungsarbeit und seine Ämter prägten den Norden New Mexicos.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label; broken wording \"office power/roles\"",
   "source": "https://en.wikipedia.org/wiki/Antonio_Jos%C3%A9_Mart%C3%ADnez"
  },
  {
@@ -96334,8 +96997,8 @@
    "aboutEn"
   ],
   "old": "Antonio José Martínez (1793–1867) was a priest, publisher and politician in New Mexico; he founded schools and a press in Taos and influenced Santa Fe. Education and office roles shaped northern New Mexico. Santa Fe as capital frames his influence.",
-  "new": "Antonio José Martínez (1793–1867) was a priest, publisher and politician in New Mexico; he founded schools and a press in Taos and served several times in the New Mexico legislature. Education and office roles shaped northern New Mexico.",
-  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "new": "Antonio José Martínez (1793–1867) was a priest, publisher and politician in New Mexico; he founded schools and a press in Taos and served several times in the New Mexico legislature. His work in education and public office shaped northern New Mexico.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label; broken wording \"office power/roles\"",
   "source": "https://en.wikipedia.org/wiki/Antonio_Jos%C3%A9_Mart%C3%ADnez"
  },
  {
@@ -96538,8 +97201,8 @@
    "aboutDe"
   ],
   "old": "Anwalts- und Amtsmacht band Stuart an die Hauptstadt Illinois’. Familien- und Mentorennetzwerke prägten die lokale Elite. Der Name ist in Springfields Rechtsgeschichte dokumentiert.",
-  "new": "Anwalts- und Amtsmacht band Stuart an die Hauptstadt Illinois’. Familien- und Mentorennetzwerke prägten die lokale Elite.",
-  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "new": "Anwaltsberuf und Politik banden Stuart an die Hauptstadt Illinois’. Familien- und Mentorennetzwerke prägten die lokale Elite.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label; broken wording \"office power\"",
   "source": null
  },
  {
@@ -96551,8 +97214,8 @@
    "aboutEn"
   ],
   "old": "Legal and office power tied Stuart to Illinois’s capital. Family and mentor networks shaped the local elite. The name is documented in Springfield legal history.",
-  "new": "Legal and office power tied Stuart to Illinois’s capital. Family and mentor networks shaped the local elite.",
-  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "new": "Law and politics tied Stuart to Illinois’s capital. Family and mentor networks shaped the local elite.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label; broken wording \"office power\"",
   "source": null
  },
  {
@@ -96657,6 +97320,19 @@
   "old": "Stevenson war Illinois Politikerfamilie mit Springfield-/Staatsbezug.",
   "new": "Die Stevensons waren eine Politikerfamilie aus Illinois mit Verbindung zu Springfield und zum Bundesstaat.",
   "reason": "German: half-English compound",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "springfield-il",
+   "powerful",
+   4,
+   "originEn"
+  ],
+  "old": "Stevenson was an Illinois political family with Springfield/state ties.",
+  "new": "Stevenson was an Illinois political family with ties to Springfield and the state.",
+  "reason": "broken wording \"state/capital ties\"",
   "source": null
  },
  {

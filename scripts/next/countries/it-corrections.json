@@ -25885,8 +25885,8 @@
    "aboutEn"
   ],
   "old": "The Giovino (also Angiovino) come from Simeri near Catanzaro and entered the city’s noble seat from the 16th century; Geraldino was Sindaco dei Nobili in 1577. They acquired the barony of Mastro Ruggero and hold the title “nobile di Catanzaro”. Catanzaro is clearly the house’s reference.",
-  "new": "The Giovino (also Angiovino) come from Simeri near Catanzaro and entered the city’s noble seat from the 16th century; Geraldino was Sindaco dei Nobili in 1577. They acquired the barony of Mastro Ruggero and held the title “nobile di Catanzaro”; the family is now extinct.",
-  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "new": "The Giovino (also Angiovino) come from Simeri near Catanzaro and were admitted to the city’s council of nobles from the 16th century; Geraldino was Sindaco dei Nobili in 1577. They acquired the barony of Mastro Ruggero and held the title “nobile di Catanzaro”; the family is now extinct.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label; \"noble seat\" mistranslated the German Adelsrat",
   "source": "https://www.nobili-napoletani.it/Giovino.htm"
  },
  {
@@ -26806,8 +26806,8 @@
    "aboutDe"
   ],
   "old": "Die Filangieri waren ein einflussreiches neapolitanisches Juristen- und Adelsgeschlecht; Gaetano Filangieri wurde als Aufklärungsjurist berühmt. Land- und Amtsmacht trugen Status im Königreich Neapel. Neapel war Wirkungsort.",
-  "new": "Die Filangieri waren ein einflussreiches neapolitanisches Juristen- und Adelsgeschlecht; Gaetano Filangieri wurde als Aufklärungsjurist berühmt. Land- und Amtsmacht trugen Status im Königreich Neapel. Neapel war ihr Wirkungsort.",
-  "reason": "fragment-like sentence",
+  "new": "Die Filangieri waren ein einflussreiches neapolitanisches Juristen- und Adelsgeschlecht; Gaetano Filangieri wurde als Aufklärungsjurist berühmt. Landbesitz und Ämter verliehen Status im Königreich Neapel. Neapel war ihr Wirkungsort.",
+  "reason": "broken wording \"office power/roles\"",
   "source": null
  },
  {
@@ -26819,8 +26819,8 @@
    "aboutEn"
   ],
   "old": "The Filangieri were an influential Neapolitan jurist and noble family; Gaetano Filangieri became famous as an Enlightenment jurist. Land and office power carried status in the Kingdom of Naples. Naples was the place of activity.",
-  "new": "The Filangieri were an influential Neapolitan jurist and noble family; Gaetano Filangieri became famous as an Enlightenment jurist. Land and office power carried status in the Kingdom of Naples. Naples was where they were active.",
-  "reason": "unidiomatic",
+  "new": "The Filangieri were an influential Neapolitan jurist and noble family; Gaetano Filangieri became famous as an Enlightenment jurist. Land and public office conferred status in the Kingdom of Naples. Naples was where they were active.",
+  "reason": "broken wording \"office power/roles\"",
   "source": null
  },
  {

@@ -23042,8 +23042,8 @@
    "aboutEn"
   ],
   "old": "The house of Campo Sagrado belongs to the Asturian nobility tied to capital Oviedo. Titles and landholding sustained their standing in the region. Oviedo remained the name’s urban reference.",
-  "new": "The house of Campo Sagrado belongs to the Asturian nobility tied to capital Oviedo. Titles and landholding sustained their standing in the region.",
-  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "new": "The house of Campo Sagrado belongs to the Asturian nobility tied to the capital, Oviedo. Titles and landholding sustained their standing in the region.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label; broken wording \"with/on capital X\"",
   "source": null
  },
  {
