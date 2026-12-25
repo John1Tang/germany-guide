@@ -417,7 +417,7 @@ life/birmingham/politics|the street photo again|Council House, Victoria Square, 
 life/birmingham/culture|the street photo again|Birmingham Hippodrome.jpg
 life/birmingham/education|the street photo again|Aston Webb buildings in snow, The University of Birmingham, Dec 2009.jpg
 life/birmingham/housing|the street photo again|Terraced housing on Coldbath Lane - geograph.org.uk - 5798357.jpg
-life/manchester/politics|the street photo again|2016 Manchester (29573729432).jpg
+life/manchester/politics|the street photo again|Manchester's epicentre - geograph.org.uk - 5363709.jpg
 life/manchester/culture|the street photo again|Palace Theatre, Manchester, September 2017.jpg
 life/manchester/education|the street photo again|Old Quadrangle, Manchester 1.jpg
 life/manchester/housing|the street photo again|Platt Lane in Rusholme.jpg
@@ -434,7 +434,7 @@ life/leeds/people|the street photo again|Leeds - Briggate - 1.jpg
 life/newcastle/politics|the street photo again|Newcastle Civic Centre.JPG
 life/newcastle/culture|the street photo again|Theatre Royal, Newcastle.jpg
 life/newcastle/education|the street photo again|Newcastle University campus.jpg
-life/newcastle/housing|the street photo again|Cheltenham Terrace, Heaton, Newcastle - geograph.org.uk - 7601988.jpg
+life/newcastle/housing|the street photo again|Tyneside flats in Jesmond - geograph.org.uk - 6392411.jpg
 life/newcastle/people|the street photo again|Northumberland Street, Newcastle.jpg
 life/nottingham/politics|the street photo again|Nottingham City Council - geograph.org.uk - 3266780.jpg
 life/nottingham/culture|the street photo again|Theatre Royal, Nottingham - geograph.org.uk - 7313941.jpg
