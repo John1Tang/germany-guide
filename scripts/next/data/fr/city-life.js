@@ -912,8 +912,8 @@ window.GG_FR_CITY_LIFE = {
    ]
   },
   "education": {
-   "leadDe": "Die Universität begann nicht in Rennes, sondern 1460 in Nantes; 1735 zog aber nur die juristische Fakultät hierher um. Heute hat die Stadt zwei Universitäten. Eine davon, die Université de Rennes, löste am 1. Januar 2023 die Universität Rennes-I ab. Ihre Naturwissenschaften sitzen auf dem Campus Beaulieu.",
-   "leadEn": "The university did not begin in Rennes but in Nantes, in 1460; in 1735 it was only the faculty of law that moved here. Today the city has two universities. One of them, the Université de Rennes, replaced the university Rennes-I on 1 January 2023. Its natural sciences are based on the Beaulieu campus.",
+   "leadDe": "Die Universität begann nicht in Rennes, sondern 1460 in Nantes; 1735 zog nur die juristische Fakultät nach Rennes um. Heute hat die Stadt zwei Universitäten. Eine davon, die Université de Rennes, löste am 1. Januar 2023 die Universität Rennes-I ab. Naturwissenschaften studiert man dort auf dem Campus Beaulieu.",
+   "leadEn": "The university did not begin in Rennes but in Nantes, in 1460; in 1735 only the faculty of law moved to Rennes. Today the city has two universities. One of them, the Université de Rennes, replaced the university Rennes-I on 1 January 2023. Natural sciences are taught on its Beaulieu campus.",
    "noteDe": "Wer möchte, kann in Rennes von der Vorschule bis zur Universität Bretonisch lernen. Bretonischunterricht gibt es zum Beispiel an den Diwan-Schulen.",
    "noteEn": "Anyone who wants to can learn Breton in Rennes from nursery school to university. The Diwan schools are one place where the language is taught.",
    "unis": [
@@ -1251,8 +1251,8 @@ window.GG_FR_CITY_LIFE = {
    ]
   },
   "education": {
-   "leadDe": "Papst Clemens V. gründete 1306 die Universität von Orléans. Auch der spätere Reformator Johannes Calvin fand dort Unterkunft. Die heutige Hochschule ist seit 1971 von Tours getrennt. Ihr Campus liegt im Stadtteil La Source, und das Präsidium sitzt in einem Schloss im Parc floral.",
-   "leadEn": "Pope Clement V founded the University of Orléans in 1306. John Calvin, later a Protestant reformer, was also given lodging there. Today’s university has been separate from Tours since 1971. Its campus is in the La Source district, and its president’s office is in a château in the Parc floral.",
+   "leadDe": "Papst Clemens V. gründete 1306 die Universität von Orléans. Auch der spätere Reformator Johannes Calvin studierte dort. Die heutige Hochschule ist seit 1971 von Tours getrennt. Ihr Campus liegt im Stadtteil La Source, und das Präsidium sitzt in einem Schloss im Parc floral.",
+   "leadEn": "Pope Clement V founded the University of Orléans in 1306. John Calvin, later a Protestant reformer, also studied there. Today’s university has been separate from Tours since 1971. Its campus is in the La Source district, and its president’s office is in a château in the Parc floral.",
    "noteDe": "Bei den Schulferien gehört Orléans zur Zone B. Das Lycée Pothier geht auf ein Kolleg der Jesuiten von 1617 zurück; der spätere Minister Jean Zay war dort Schüler.",
    "noteEn": "For school holidays, Orléans belongs to zone B. The Lycée Pothier goes back to a Jesuit college of 1617; Jean Zay, later a government minister, was a pupil there.",
    "unis": [
@@ -1321,8 +1321,8 @@ window.GG_FR_CITY_LIFE = {
      "url": "https://fr.wikipedia.org/wiki/Universit%C3%A9_d'Orl%C3%A9ans"
     },
     {
-     "name": "Wikipedia (fr): Orléans",
-     "url": "https://fr.wikipedia.org/wiki/Orl%C3%A9ans"
+     "name": "Wikipedia (fr): Jean Calvin",
+     "url": "https://fr.wikipedia.org/wiki/Jean_Calvin"
     },
     {
      "name": "Wikipedia (fr): Académie d’Orléans-Tours",
@@ -2696,7 +2696,7 @@ window.GG_FR_CITY_LIFE = {
    "leadEn": "Claude Monet painted Rouen Cathedral again and again; the series has 30 pictures in all. Today the façade itself becomes a canvas: in July and August 2026 two light shows ran there every evening, free of charge.",
    "mainstreamDe": "Alle vier bis sechs Jahre legen große Segelschiffe an den Kais der Seine an. Die Armada ist eines der größten Treffen dieser Art in Frankreich. Die neunte Ausgabe ist vom 17. bis zum 27. Juni 2027 geplant.",
    "mainstreamEn": "Every four to six years, tall ships moor at the quays of the Seine. The Armada is one of the largest gatherings of its kind in France. The ninth is planned for 17 to 27 June 2027.",
-   "subDe": "Die Rockband Dogs aus Rouen sang ab 1973 meist auf Englisch. Nach ihrem Sänger Dominique Laboubée heißt heute ein Platz vor einem früheren Plattenladen. Neue Bands proben im 106: Der Konzertsaal in einem alten Hafenschuppen hat fünf Proberäume.",
+   "subDe": "Die Rockband Dogs aus Rouen sang ab 1973 meist auf Englisch. Nach ihrem Sänger Dominique Laboubée ist heute ein Platz vor einem früheren Plattenladen benannt. Neue Bands proben im 106: Der Konzertsaal in einem alten Hafenschuppen hat fünf Proberäume.",
    "subEn": "The rock band Dogs from Rouen, formed in 1973, sang mostly in English. A square in front of a former record shop is now named after their singer, Dominique Laboubée. New bands rehearse at Le 106: the concert hall in an old port shed has five rehearsal studios.",
    "img": null,
    "vocab": [
@@ -3297,7 +3297,7 @@ window.GG_FR_CITY_LIFE = {
    ]
   },
   "education": {
-   "leadDe": "Papst Eugen IV. gründete 1441 die Universität, und zwar auf Wunsch des Erzbischofs Pey Berland. Heute hat die Université de Bordeaux mehr als 50.000 Studierende. Ein eigenes Institut, das ISVV, forscht und lehrt zu Reben und Wein. Ein Studienprogramm befasst sich mit Lasern und Photonik. Sprachen, Kunst und Geisteswissenschaften studiert man an der Université Bordeaux-Montaigne.",
+   "leadDe": "Papst Eugen IV. gründete 1441 die Universität, und zwar auf Wunsch des Erzbischofs Pey Berland. Heute hat die Université de Bordeaux mehr als 50.000 Studierende. Ein eigenes Institut, das ISVV, forscht und lehrt zu Reben und Wein. Ein Graduiertenprogramm befasst sich mit Lasern und Photonik. Sprachen, Kunst und Geisteswissenschaften studiert man an der Université Bordeaux-Montaigne.",
    "leadEn": "Pope Eugene IV founded the university in 1441 at the request of Archbishop Pey Berland. Today the University of Bordeaux has more than 50,000 students. It has its own institute, the ISVV, for teaching and research on vines and wine. One graduate programme deals with lasers and photonics. Languages, arts and humanities are taught at Bordeaux Montaigne University.",
    "noteDe": "Wer neben dem französischen Baccalauréat auch das deutsche Abitur will, geht nach Pessac. Dort bietet das Lycée Pape-Clément das Abibac an. Seine Partnerschule ist die Ziehenschule in Frankfurt am Main.",
    "noteEn": "Pupils who want the German Abitur as well as the French baccalauréat go to Pessac. The Lycée Pape-Clément there offers the Abibac. Its partner school is the Ziehenschule in Frankfurt am Main.",
@@ -3556,8 +3556,8 @@ window.GG_FR_CITY_LIFE = {
    "localLabelEn": "French nationals",
    "foreignLabelDe": "Ausländische Staatsangehörige",
    "foreignLabelEn": "Foreign nationals",
-   "leadDe": "Im Jahr 2023 zählte Toulouse 514.819 Einwohner. 86,5 Prozent hatten die französische Staatsangehörigkeit, 13,5 Prozent eine ausländische. Fast die Hälfte war zwischen 15 und 39 Jahre alt: 21,6 Prozent waren höchstens 24, weitere 26,7 Prozent mindestens 25.",
-   "leadEn": "Toulouse had 514,819 inhabitants in 2023. Of these, 86.5 percent held French nationality and 13.5 percent a foreign one. Almost half were aged between 15 and 39: 21.6 percent were 24 or younger, and another 26.7 percent were 25 or older.",
+   "leadDe": "Im Jahr 2023 zählte Toulouse 514.819 Einwohner. 86,5 Prozent hatten die französische Staatsangehörigkeit, 13,5 Prozent eine ausländische. Fast die Hälfte war zwischen 15 und 39 Jahre alt: 21,6 Prozent waren 15 bis 24, weitere 26,7 Prozent 25 bis 39.",
+   "leadEn": "Toulouse had 514,819 inhabitants in 2023. Of these, 86.5 percent held French nationality and 13.5 percent a foreign one. Almost half were aged between 15 and 39: 21.6 percent were 15 to 24, and another 26.7 percent were 25 to 39.",
    "sources": [
     {
      "name": "INSEE: dossier complet, Toulouse",
@@ -4718,7 +4718,7 @@ window.GG_FR_CITY_LIFE = {
    "leadEn": "Winter has shaped Nice. There were already around 300 winter guests in the 1780s. And every year in February the city celebrates carnival for two weeks.",
    "mainstreamDe": "Der Karneval von Nizza gehört zu den größten der Welt. Das Nice Jazz Festival gab es zum ersten Mal 1948, dann erst 1971 wieder. Das Musée Matisse zeigt seine Sammlung seit 1963 in einer Villa aus dem 17. Jahrhundert in Cimiez.",
    "mainstreamEn": "The Nice Carnival is one of the largest in the world. The Nice Jazz Festival was first held in 1948, and then not again until 1971. The Musée Matisse has shown its collection in a 17th-century villa in Cimiez since 1963.",
-   "subDe": "Im früheren Schlachthof arbeitet heute das Kulturzentrum Le 109. Den Anfang machte 2009 der Kunstverein La Station. Auch L’Entre-Pont sitzt dort, ein Verband von rund vierzig Vereinen für Bühnenkunst. Eine frühere Künstlergruppe war die École de Nice, zu der Yves Klein und Ben gehörten.",
+   "subDe": "Im früheren Schlachthof ist heute das Kulturzentrum Le 109. Den Anfang machte 2009 der Kunstverein La Station. Auch L’Entre-Pont sitzt dort, ein Verband von rund vierzig Vereinen für Bühnenkunst. Eine frühere Künstlergruppe war die École de Nice, zu der Yves Klein und Ben gehörten.",
    "subEn": "The former slaughterhouse is now the arts centre Le 109. The art association La Station made the start in 2009. L’Entre-Pont, a federation of around forty performing arts associations, is based there too. The École de Nice was an earlier group of artists; Yves Klein and Ben belonged to it.",
    "img": null,
    "vocab": [

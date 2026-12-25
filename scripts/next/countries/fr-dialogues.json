@@ -2256,7 +2256,7 @@
     "lines": [
      {
       "who": "Kollege",
-      "de": "Deine Oma ist wunderbar, obwohl ich nur die Hälfte von ihren Sätzen verstehe.",
+      "de": "Deine Oma ist wunderbar, obwohl ich nur die Hälfte verstehe.",
       "en": "Your grandma is wonderful, although I only understand half of what she says."
      },
      {
@@ -2820,7 +2820,7 @@
    },
    "C1": {
     "title": "Rüben für den Dekan",
-    "titleEn": "Beetroot for the dean",
+    "titleEn": "Sugar beet for the dean",
     "lines": [
      {
       "who": "Studentin",
@@ -5852,7 +5852,7 @@
      {
       "who": "Kollege",
       "de": "Ich wasche meine Hände in Unschuld. Von deiner Überraschungsparty habe ich absolut nichts gewusst.",
-      "en": "I wash my hands of it. I knew absolutely nothing about your surprise party."
+      "en": "My hands are clean. I knew absolutely nothing about your surprise party."
      },
      {
       "who": "Kollegin",
@@ -5888,7 +5888,7 @@
     "vocab": [
      {
       "de": "seine Hände in Unschuld waschen",
-      "en": "to wash one’s hands of something, to claim innocence"
+      "en": "to say one had nothing to do with it (literally: to wash one’s hands in innocence)"
      },
      {
       "de": "eine weiße Weste haben",
@@ -8806,7 +8806,7 @@
      },
      {
       "who": "Ehefrau",
-      "de": "Bei ihm ist daraus ein Palast geworden, Schatz. Bei uns ist es bisher nur der Keller.",
+      "de": "Bei ihm ist daraus ein Palast geworden, Schatz. Unsere haben es bisher nur bis in den Keller geschafft.",
       "en": "His turned into a palace, darling. Ours have only got as far as the cellar."
      },
      {
@@ -12345,8 +12345,8 @@
      },
      {
       "who": "Tochter",
-      "de": "Leer sie doch aus, sonst wird die Düne noch höher!",
-      "en": "Then empty them out, or the dune will get even higher!"
+      "de": "Leer sie unten aus, sonst wird die Düne noch höher!",
+      "en": "Empty them out down there, or the dune will get even higher!"
      }
     ],
     "vocab": [
@@ -13116,7 +13116,7 @@
      },
      {
       "who": "Kundin",
-      "de": "Hm. Kann ich bitte beide probieren?",
+      "de": "Hm. Kann ich bitte beides probieren?",
       "en": "Hm. Can I try both, please?"
      },
      {
@@ -13126,7 +13126,7 @@
      },
      {
       "who": "Kundin",
-      "de": "Beide, bitte. Und ein sehr großes Glas Wasser!",
+      "de": "Beides, bitte. Und ein sehr großes Glas Wasser!",
       "en": "Both, please. And a very big glass of water!"
      }
     ],
@@ -13520,12 +13520,12 @@
   },
   "FR-PAC": {
    "A1": {
-    "title": "Bitte lachen!",
+    "title": "Bitte lächeln!",
     "titleEn": "Smile, please!",
     "lines": [
      {
       "who": "Mann",
-      "de": "Das Feld ist ganz lila! Lach bitte!",
+      "de": "Das Feld ist ganz lila! Lächle bitte!",
       "en": "The field is all purple! Smile, please!"
      },
      {
@@ -13535,7 +13535,7 @@
      },
      {
       "who": "Mann",
-      "de": "Ich höre sie. Sie machen Honig. Lach!",
+      "de": "Ich höre sie. Sie machen Honig. Lächle!",
       "en": "I can hear them. They’re making honey. Smile!"
      },
      {
@@ -13564,8 +13564,8 @@
       "en": "purple"
      },
      {
-      "de": "lachen",
-      "en": "to laugh, to smile"
+      "de": "lächeln",
+      "en": "to smile"
      },
      {
       "de": "die Biene",
@@ -13669,7 +13669,7 @@
      },
      {
       "who": "Bruder",
-      "de": "Hm. Das erinnert mich an etwas, das ich sehr gern mag.",
+      "de": "Hm. Das erinnert mich an etwas, was ich sehr gern mag.",
       "en": "Hmm. It reminds me of something I’m very fond of."
      },
      {
@@ -14108,13 +14108,13 @@
      },
      {
       "who": "Partner",
-      "de": "Eigentlich ist es ganz gemütlich so … Moment mal, warum hält er jetzt an?",
-      "en": "Actually, it’s quite cosy like this … Hang on, why is he stopping now?"
+      "de": "Eigentlich ist es ganz gemütlich so … Moment mal, warum hält der Karren jetzt an?",
+      "en": "Actually, it’s quite cosy like this … Hang on, why is the cart stopping now?"
      },
      {
       "who": "Partnerin",
-      "de": "Er will uns vorbeilassen. Schade, jetzt musst du dich wieder beeilen.",
-      "en": "He wants to let us past. What a pity, now you have to hurry again."
+      "de": "Der Fahrer will uns vorbeilassen. Schade, jetzt musst du dich wieder beeilen.",
+      "en": "The driver wants to let us past. What a pity, now you have to hurry again."
      }
     ],
     "vocab": [
@@ -14776,7 +14776,7 @@
      },
      {
       "de": "alles Banane",
-      "en": "it’s all nonsense, it doesn’t matter (literally: all banana)"
+      "en": "it’s all fine, it doesn’t matter (literally: all banana)"
      },
      {
       "de": "widersprechen",
@@ -20737,7 +20737,7 @@
   {
    "state": "FR-OCC",
    "level": "C2",
-   "situation": "Two civil servants from Jena have both called in sick. They are now standing at a vat of woad dye in a workshop in Lectoure, in south-western France.",
+   "situation": "Two civil servants from Jena have both called in sick. They are now standing at a vat of woad dye in a workshop in Toulouse.",
    "skill": "wordplay on blau, irony"
   },
   {

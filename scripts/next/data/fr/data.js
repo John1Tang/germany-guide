@@ -29,7 +29,7 @@ window.GG_FR_DATA = {
      "name": "Puy de Dôme",
      "en": "Puy de Dôme",
      "note": "Ten kilometres west of Clermont-Ferrand, this lava dome rises to 1,465 metres. The Gallo-Romans built a temple to the god Mercury at the top. In 1648 Blaise Pascal had his brother-in-law Périer carry out an experiment here that is still named after the mountain.",
-     "noteDe": "Zehn Kilometer westlich von Clermont-Ferrand ragt diese Lavakuppel 1.465 Meter hoch auf. Die Gallorömer bauten dem Gott Merkur oben einen Tempel. 1648 ließ Blaise Pascal seinen Schwager Périer hier ein Experiment durchführen, das bis heute nach dem Berg heißt.",
+     "noteDe": "Zehn Kilometer westlich von Clermont-Ferrand liegt diese 1.465 Meter hohe Lavakuppel. Die Gallorömer bauten dem Gott Merkur oben einen Tempel. 1648 ließ Blaise Pascal seinen Schwager Périer hier ein Experiment durchführen, das bis heute nach dem Berg benannt ist.",
      "img": null,
      "sources": [
       {
@@ -166,8 +166,8 @@ window.GG_FR_DATA = {
     {
      "name": "Königliche Saline in Arc-et-Senans",
      "en": "Royal Saltworks at Arc-et-Senans",
-     "note": "Eleven separate buildings form a half circle around the great wood yard. Claude-Nicolas Ledoux had them built from 1775 for a salt factory whose brine came from Salins-les-Bains. It operated until 1895, and the site has had World Heritage status since 1982.",
-     "noteDe": "Elf einzelne Gebäude bilden einen Halbkreis um den großen Holzhof. Claude-Nicolas Ledoux ließ sie ab 1775 für eine Salzfabrik errichten, deren Sole aus Salins-les-Bains kam. Der Betrieb lief bis 1895, seit 1982 ist die Anlage Welterbe.",
+     "note": "Eleven separate buildings form a half circle around the great wood yard. The architect Claude-Nicolas Ledoux built them from 1775 for a salt factory whose brine came from Salins-les-Bains. It operated until 1895, and the site has had World Heritage status since 1982.",
+     "noteDe": "Elf einzelne Gebäude bilden einen Halbkreis um den großen Holzhof. Der Architekt Claude-Nicolas Ledoux baute sie ab 1775 für eine Salzfabrik, deren Sole aus Salins-les-Bains kam. Der Betrieb lief bis 1895, seit 1982 ist die Anlage Welterbe.",
      "img": null,
      "sources": [
       {
@@ -444,7 +444,7 @@ window.GG_FR_DATA = {
      "name": "Pithiviers",
      "en": "pithiviers (almond puff pastry)",
      "note": "This puff-pastry cake bears the name of its home town in the Loiret department. The sweet version has almond cream inside. The pithiviers fondant is older, and is often covered with icing and candied fruit.",
-     "noteDe": "Der Kuchen aus Blätterteig trägt den Namen seiner Heimatstadt im Département Loiret. In der süßen Fassung steckt Mandelcreme. Älter ist der Pithiviers fondant, den oft Zuckerguss und kandierte Früchte bedecken.",
+     "noteDe": "Der Kuchen aus Blätterteig trägt den Namen seiner Heimatstadt im Département Loiret. In der süßen Variante steckt Mandelcreme. Älter ist der Pithiviers fondant, den oft Zuckerguss und kandierte Früchte bedecken.",
      "img": null,
      "sources": [
       {
@@ -767,7 +767,7 @@ window.GG_FR_DATA = {
      "name": "Maroilles",
      "en": "Maroilles cheese",
      "note": "This soft cow’s-milk cheese with a washed rind comes from the Thiérache. It is named after a village that had an important abbey. The large size matures for at least five weeks. The cheese smells strong and tastes that way too.",
-     "noteDe": "Der weiche Kuhmilchkäse mit gewaschener Rinde kommt aus der Thiérache. Er heißt nach einem Ort, in dem es eine bedeutende Abtei gab. Die große Form reift mindestens fünf Wochen. Der Käse riecht kräftig und schmeckt auch so.",
+     "noteDe": "Der weiche Kuhmilchkäse mit gewaschener Rinde kommt aus der Thiérache. Er ist nach einem Ort benannt, in dem es eine bedeutende Abtei gab. Die große Form reift mindestens fünf Wochen. Der Käse riecht kräftig und schmeckt auch so.",
      "img": null,
      "sources": [
       {
@@ -901,7 +901,7 @@ window.GG_FR_DATA = {
      "name": "Paris-Brest",
      "en": "Paris-Brest (choux ring with praline cream)",
      "note": "The choux pastry ring is shaped like a wheel and so recalls the Paris–Brest–Paris cycle race. Inside is praline cream, on top are flaked almonds. Louis Durand of Maisons-Laffitte is said to have invented it around 1910; some sources name other pastry cooks.",
-     "noteDe": "Der Ring aus Brandteig ist wie ein Rad geformt und erinnert so an das Radrennen Paris–Brest–Paris. Innen steckt Pralinencreme, obenauf liegen Mandelblättchen. Erfunden haben soll ihn um 1910 Louis Durand aus Maisons-Laffitte; manche Quellen nennen andere Konditoren.",
+     "noteDe": "Der Ring aus Brandteig ist wie ein Rad geformt und erinnert so an das Radrennen Paris–Brest–Paris. Innen steckt Pralinécreme, obenauf liegen Mandelblättchen. Erfunden haben soll ihn um 1910 Louis Durand aus Maisons-Laffitte; manche Quellen nennen andere Konditoren.",
      "img": null,
      "sources": [
       {
@@ -995,7 +995,7 @@ window.GG_FR_DATA = {
      "name": "Omaha Beach",
      "en": "Omaha Beach",
      "note": "Omaha is an American code name. On no other landing beach did the Allies lose so many soldiers: several thousand Americans were killed, wounded or missing here on 6 June 1944. Above the beach lies the American cemetery with almost 9,400 graves.",
-     "noteDe": "Omaha ist ein amerikanischer Deckname. An keinem anderen Landungsstrand verloren die Alliierten so viele Soldaten: Mehrere Tausend Amerikaner wurden hier am 6. Juni 1944 getötet, verwundet oder vermisst. Oberhalb liegt der amerikanische Friedhof mit fast 9.400 Gräbern.",
+     "noteDe": "Omaha ist ein amerikanischer Deckname. An keinem anderen Landungsstrand verloren die Alliierten so viele Soldaten: Am 6. Juni 1944 zählten die Amerikaner hier mehrere Tausend Tote, Verwundete und Vermisste. Oberhalb liegt der amerikanische Friedhof mit fast 9.400 Gräbern.",
      "img": null,
      "sources": [
       {
@@ -1422,8 +1422,8 @@ window.GG_FR_DATA = {
     {
      "name": "Papstpalast in Avignon",
      "en": "Palace of the Popes in Avignon",
-     "note": "In the 14th century western Christendom had its seat here on the Rhône. The popes’ Gothic palace was also a fortress, and six conclaves were held in it. In 2025 it counted 778,551 visitors.",
-     "noteDe": "Im 14. Jahrhundert hatte die westliche Christenheit ihren Sitz hier an der Rhone. Der gotische Palast der Päpste war zugleich Festung, und sechs Konklaven fanden darin statt. 2025 zählte er 778.551 Besucher.",
+     "note": "In the 14th century the papacy had its seat here on the Rhône. The popes’ Gothic palace was also a fortress, and six conclaves were held in it. In 2025 it counted 778,551 visitors.",
+     "noteDe": "Im 14. Jahrhundert hatte das Papsttum seinen Sitz hier an der Rhone. Der gotische Palast der Päpste war zugleich Festung, und sechs Konklaven fanden darin statt. 2025 zählte er 778.551 Besucher.",
      "img": null,
      "sources": [
       {
@@ -1694,8 +1694,8 @@ window.GG_FR_DATA = {
     {
      "name": "Rhum agricole aus Martinique",
      "en": "Martinique rhum agricole",
-     "note": "This rum is made from fresh sugar cane juice, known here as vesou. The designation of origin “Rhum de la Martinique” has been protected since 1996. To be called “rhum vieux”, it must age in wood for at least three years.",
-     "noteDe": "Dieser Rum wird aus frischem Zuckerrohrsaft gemacht, den man hier Vesou nennt. Seit 1996 ist die Herkunftsbezeichnung „Rhum de la Martinique“ geschützt. Als „Rhum vieux“ muss er mindestens drei Jahre im Holz reifen.",
+     "note": "This rum is made from fresh sugar cane juice, known here as vesou. The designation of origin “Rhum de la Martinique” has been protected since 1996. To be called “rhum vieux”, it must age in wooden casks for at least three years.",
+     "noteDe": "Dieser Rum wird aus frischem Zuckerrohrsaft gemacht, den man hier Vesou nennt. Seit 1996 ist die Herkunftsbezeichnung „Rhum de la Martinique“ geschützt. Als „Rhum vieux“ muss er mindestens drei Jahre im Holzfass reifen.",
      "img": null,
      "sources": [
       {
@@ -1916,7 +1916,7 @@ window.GG_FR_DATA = {
      "name": "Hell-Bourg",
      "en": "Hell-Bourg",
      "note": "The name has nothing to do with hell: since 1841 the village has been called after the governor Anne Chrétien Louis de Hell. Many Creole houses from the late 19th and early 20th centuries still stand here.",
-     "noteDe": "Mit der Hölle hat der Name nichts zu tun: Seit 1841 heißt das Dorf nach dem Gouverneur Anne Chrétien Louis de Hell. Hier stehen noch viele kreolische Häuser aus dem späten 19. und frühen 20. Jahrhundert.",
+     "noteDe": "Mit der Hölle hat der Name nichts zu tun: Seit 1841 ist das Dorf nach dem Gouverneur Anne Chrétien Louis de Hell benannt. Hier stehen noch viele kreolische Häuser aus dem späten 19. und frühen 20. Jahrhundert.",
      "img": null,
      "sources": [
       {
@@ -2011,7 +2011,7 @@ window.GG_FR_DATA = {
      "name": "Mont Choungui",
      "en": "Mont Choungui",
      "note": "In the south of Grande-Terre this cone rises to 593 metres. It is what is left of a great volcano whose rock stands up to erosion better than others. Only one mountain in Mayotte is higher: Mont Bénara, at 660 metres.",
-     "noteDe": "Im Süden von Grande-Terre ragt dieser Kegel 593 Meter hoch auf. Er ist der Rest eines großen Vulkans, dessen Gestein der Erosion besser standhält als anderes. Nur ein Berg auf Mayotte ist höher: der Mont Bénara mit 660 Metern.",
+     "noteDe": "Im Süden von Grande-Terre erhebt sich dieser 593 Meter hohe Kegel. Er ist der Rest eines großen Vulkans, dessen Gestein der Erosion besser standhält als anderes. Nur ein Berg auf Mayotte ist höher: der Mont Bénara mit 660 Metern.",
      "img": null,
      "sources": [
       {
@@ -2052,8 +2052,8 @@ window.GG_FR_DATA = {
     {
      "name": "Salz aus Bandrélé",
      "en": "Bandrélé salt",
-     "note": "In Bandrélé it is mostly women who make salt from the silt left behind by the high tide. They are called “mamas shingos”, mothers of salt. The brine dries over a wood fire. Nowhere else on the island is this still done.",
-     "noteDe": "In Bandrélé gewinnen vor allem Frauen Salz aus dem Schlamm, den die Flut zurücklässt. Man nennt sie „Mamas Shingos“, Mütter des Salzes. Die Salzlake trocknet über einem Holzfeuer. Nirgendwo sonst auf der Insel arbeitet man noch so.",
+     "note": "In Bandrélé it is mostly women who make salt from the silt left behind by the high tide. They are called “mamas shingos”, mothers of salt. The brine is boiled down to salt over a wood fire. Nowhere else on the island is this still done.",
+     "noteDe": "In Bandrélé gewinnen vor allem Frauen Salz aus dem Schlamm, den die Flut zurücklässt. Man nennt sie „Mamas Shingos“, Mütter des Salzes. Die Salzlake wird über einem Holzfeuer zu Salz eingekocht. Nirgendwo sonst auf der Insel arbeitet man noch so.",
      "img": null,
      "sources": [
       {
@@ -2216,7 +2216,7 @@ window.GG_FR_DATA = {
     "title": "Rue de la Liberté",
     "titleEn": "Rue de la Liberté",
     "briefing": "There are no cars here: the shopping street has belonged to pedestrians since 2012. It leads from Place Darcy to the Palace of the Dukes. At the corner of Rue Bossuet stands a half-timbered house from the 15th century. Its three gables gave it the name “House of the Three Faces”. Many buildings in the street are listed.",
-    "briefingDe": "Autos fehlen hier: Seit 2012 gehört die Einkaufsstraße den Fußgängern. Sie führt von der Place Darcy zum Palast der Herzöge. An der Ecke zur Rue Bossuet steht ein Fachwerkhaus aus dem 15. Jahrhundert. Wegen seiner drei Giebel heißt es „Haus der drei Gesichter“. Viele Häuser der Straße stehen unter Denkmalschutz.",
+    "briefingDe": "Hier fahren keine Autos: Seit 2012 gehört die Einkaufsstraße den Fußgängern. Sie führt von der Place Darcy zum Palast der Herzöge. An der Ecke zur Rue Bossuet steht ein Fachwerkhaus aus dem 15. Jahrhundert. Wegen seiner drei Giebel heißt es „Haus der drei Gesichter“. Viele Häuser der Straße stehen unter Denkmalschutz.",
     "sources": [
      {
       "name": "Wikipedia (fr): Rue de la Liberté (Dijon)",
@@ -2352,8 +2352,8 @@ window.GG_FR_DATA = {
     {
      "name": "Parlament der Bretagne",
      "en": "Parliament of Brittany",
-     "note": "Work on this building, designed by Germain Gaultier and Salomon de Brosse, began in 1618, and the court moved in in 1655. In February 1994 it caught fire during a demonstration by fishermen. Today a court works here again: the Rennes court of appeal.",
-     "noteDe": "Ab 1618 entstand dieser Bau nach Plänen von Germain Gaultier und Salomon de Brosse, 1655 zog das Gericht ein. Im Februar 1994 brannte er bei einer Demonstration von Fischern. Heute arbeitet hier wieder ein Gericht: das Berufungsgericht von Rennes.",
+     "note": "Work on this building, designed by Germain Gaultier and Salomon de Brosse, began in 1618, and the court moved in in 1655. In February 1994 it caught fire during a demonstration by fishermen. Today a court sits here again: the Rennes court of appeal.",
+     "noteDe": "Ab 1618 entstand dieser Bau nach Plänen von Germain Gaultier und Salomon de Brosse, 1655 zog das Gericht ein. Im Februar 1994 brannte er bei einer Demonstration von Fischern. Heute tagt hier wieder ein Gericht: das Berufungsgericht von Rennes.",
      "img": null,
      "sources": [
       {
@@ -2595,13 +2595,18 @@ window.GG_FR_DATA = {
     {
      "name": "Maison Bonaparte",
      "en": "Bonaparte House",
-     "note": "Napoleon was born here and spent his childhood in the house. After the family had fled in 1793, the English stored animal fodder and weapons in its rooms. It has been a national museum since 1967. People once danced in its gallery.",
-     "noteDe": "Hier wurde Napoleon geboren, und hier verbrachte er seine Kindheit. Nachdem die Familie 1793 geflohen war, lagerten die Engländer in den Räumen Viehfutter und Waffen. Seit 1967 ist das Haus ein Nationalmuseum. In der Galerie wurde früher getanzt.",
+     "note": "Napoleon was born here and spent his childhood in the house. After the family had fled in 1793, the British stored animal fodder and weapons in its rooms. It has been a national museum since 1967. People once danced in its gallery.",
+     "noteDe": "Hier wurde Napoleon geboren, und hier verbrachte er seine Kindheit. Nachdem die Familie 1793 geflohen war, lagerten die Briten in den Räumen Viehfutter und Waffen. Seit 1967 ist das Haus ein Nationalmuseum. In der Galerie wurde früher getanzt.",
      "img": null,
      "sources": [
       {
        "name": "Wikipedia (fr): Musée de la Maison Bonaparte",
        "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_de_la_Maison_Bonaparte"
+      },
+      {
+       "name": "Wikipedia (fr): Royaume de Corse (1794-1796)",
+       "url": "https://fr.wikipedia.org/wiki/Royaume_de_Corse_(1794-1796)",
+       "year": 1794
       }
      ]
     },
@@ -2777,7 +2782,7 @@ window.GG_FR_DATA = {
     {
      "name": "Gänseleberpastete nach Straßburger Art",
      "en": "Strasbourg foie gras pâté",
-     "note": "Around 1780 the cook Jean-Pierre Clause filled a round pastry crust with whole goose livers, veal and lard. Whether he really invented the dish is uncertain. From 1784 he sold his pâtés in a shop of his own in the city.",
+     "note": "Around 1780 the cook Jean-Pierre Clause filled a round pastry crust with whole goose livers, veal and fat pork. Whether he really invented the dish is uncertain. From 1784 he sold his pâtés in a shop of his own in the city.",
      "noteDe": "Der Koch Jean-Pierre Clause füllte um 1780 eine runde Teigkruste mit ganzen Gänselebern, Kalbfleisch und Speck. Ob er das Gericht wirklich erfunden hat, ist unsicher. Ab 1784 verkaufte er seine Pasteten in einem eigenen Geschäft in der Stadt.",
      "img": null,
      "sources": [
@@ -3454,7 +3459,7 @@ window.GG_FR_DATA = {
     "title": "Place de la Comédie",
     "titleEn": "Place de la Comédie",
     "briefing": "The grand façade on the south-west side belongs to the theatre that gave the square its name. The fountain with the Three Graces, Aglaea, Euphrosyne and Thalia, is a handy place to meet. This used to be a road junction; only since 1985 has the square belonged to pedestrians. Its nickname is “the egg”, at first the name of the pedestrian area between the roads.",
-    "briefingDe": "Die große Fassade an der Südwestseite gehört dem Theater, nach dem der Platz heißt. Am Brunnen mit den drei Grazien Aglaia, Euphrosyne und Thalia trifft man sich gern. Früher lag hier eine Straßenkreuzung, erst seit 1985 gehört der Platz den Fußgängern. Sein Spitzname ist „das Ei“; so hieß zuerst die Fläche für Fußgänger zwischen den Straßen.",
+    "briefingDe": "Die große Fassade an der Südwestseite gehört dem Theater, nach dem der Platz benannt ist. Am Brunnen mit den drei Grazien Aglaia, Euphrosyne und Thalia trifft man sich gern. Früher lag hier eine Straßenkreuzung, erst seit 1985 gehört der Platz den Fußgängern. Sein Spitzname ist „das Ei“; so hieß zuerst die Fläche für Fußgänger zwischen den Straßen.",
     "sources": [
      {
       "name": "Wikipedia (fr): Place de la Comédie",
@@ -3951,7 +3956,7 @@ window.GG_FR_DATA = {
      "name": "Fort Delgrès",
      "en": "Fort Delgrès",
      "note": "Governor Charles Houël had a first keep built here in 1649. From 1803 the fort bore the name of Richepance, who had put down Louis Delgrès’s uprising. Since 1989 it has been named after Delgrès, who fought against slavery.",
-     "noteDe": "Gouverneur Charles Houël ließ hier 1649 einen ersten Wehrturm bauen. Ab 1803 trug das Fort den Namen von Richepance, der den Aufstand von Louis Delgrès niedergeschlagen hatte. Seit 1989 heißt es nach Delgrès, der gegen die Sklaverei kämpfte.",
+     "noteDe": "Gouverneur Charles Houël ließ hier 1649 einen ersten Wehrturm bauen. Ab 1803 trug das Fort den Namen von Richepance, der den Aufstand von Louis Delgrès niedergeschlagen hatte. Seit 1989 ist es nach Delgrès benannt, der gegen die Sklaverei kämpfte.",
      "img": null,
      "sources": [
       {
@@ -4030,7 +4035,7 @@ window.GG_FR_DATA = {
      "name": "Fisch-Court-bouillon auf kreolische Art",
      "en": "Creole fish court-bouillon",
      "note": "In Creole the dish is called “koubouyon pwason”. The fish is first marinated in lime juice, then cooked with tomatoes and annatto oil. It usually comes with rice. In 2019 a caterer shared her mother’s recipe with the broadcaster RCI.",
-     "noteDe": "Auf Kreolisch heißt das Gericht „koubouyon pwason“. Der Fisch zieht erst in Limettensaft und gart dann mit Tomaten und Annatto-Öl. Meist gibt es Reis dazu. 2019 verriet eine Caterin beim Sender RCI das Rezept ihrer Mutter.",
+     "noteDe": "Auf Kreolisch heißt das Gericht „koubouyon pwason“. Der Fisch zieht erst in Limettensaft und gart dann mit Tomaten und Annatto-Öl. Meist gibt es Reis dazu. 2019 verriet eine Catererin beim Sender RCI das Rezept ihrer Mutter.",
      "img": null,
      "sources": [
       {
@@ -4101,13 +4106,18 @@ window.GG_FR_DATA = {
     {
      "name": "Fort Saint-Louis",
      "en": "Fort Saint-Louis",
-     "note": "Jacques Dyel du Parquet began the first fortifications here around 1638. Under English occupation in 1762 and 1763 the place was called Fort Edward. Today the French Navy uses it as a base. Green iguanas live within the walls, the last animals of a former zoo.",
-     "noteDe": "Um 1638 begann hier Jacques Dyel du Parquet mit den ersten Befestigungen. Unter englischer Besatzung hieß die Anlage 1762 und 1763 Fort Edward. Heute nutzt die französische Marine sie als Stützpunkt. Drinnen leben Grüne Leguane, letzte Tiere eines ehemaligen Zoos.",
+     "note": "Jacques Dyel du Parquet began the first fortifications here around 1638. Under British occupation in 1762 and 1763 the place was called Fort Edward. Today the French Navy uses it as a base. Green iguanas live within the walls, the last animals of a former zoo.",
+     "noteDe": "Um 1638 begann hier Jacques Dyel du Parquet mit den ersten Befestigungen. Unter britischer Besatzung hieß die Anlage 1762 und 1763 Fort Edward. Heute nutzt die französische Marine sie als Stützpunkt. Drinnen leben Grüne Leguane, letzte Tiere eines ehemaligen Zoos.",
      "img": null,
      "sources": [
       {
        "name": "Wikipedia (fr): Fort Saint-Louis (Martinique)",
        "url": "https://fr.wikipedia.org/wiki/Fort_Saint-Louis_(Martinique)"
+      },
+      {
+       "name": "Wikipedia (en): Fort Saint Louis (Martinique)",
+       "url": "https://en.wikipedia.org/wiki/Fort_Saint_Louis_(Martinique)",
+       "year": 1763
       }
      ]
     },
@@ -4150,8 +4160,8 @@ window.GG_FR_DATA = {
     {
      "name": "Pain au beurre",
      "en": "pain au beurre (plaited communion brioche)",
-     "note": "This “butter bread” is a soft, slightly sweet brioche, often shaped as a plait or a ring. After a young person’s communion it was shared with the communion chocolate. The recipe comes from Martinique. In Fort-de-France the pastry shop Suréna is one place that sells it.",
-     "noteDe": "Dieses „Butterbrot“ ist eine weiche, leicht süße Brioche, oft als Zopf oder Kranz. Nach der Kommunion junger Leute gab es das Brot mit Kommunionsschokolade. Das Rezept stammt aus Martinique. In Fort-de-France bekommt man das Gebäck etwa in der Konditorei Suréna.",
+     "note": "This “butter bread” is a soft, slightly sweet brioche, often shaped as a plait or a ring. After a first communion it was shared, with hot communion chocolate to drink. The recipe comes from Martinique. In Fort-de-France the pastry shop Suréna is one place that sells it.",
+     "noteDe": "Dieses „Butterbrot“ ist eine weiche, leicht süße Brioche, oft als Zopf oder Kranz. Nach der Erstkommunion gab es das Brot, dazu trank man heiße Kommunionsschokolade. Das Rezept stammt aus Martinique. In Fort-de-France bekommt man das Gebäck in der Konditorei Suréna.",
      "img": null,
      "sources": [
       {
@@ -4165,6 +4175,14 @@ window.GG_FR_DATA = {
       {
        "name": "Du bocal à l'assiette: Suréna",
        "url": "https://dubocalalassiette.fr/blog/patisserie-surena-fort-de-france/"
+      },
+      {
+       "name": "IDEOZ Voyages: Pain au beurre martiniquais",
+       "url": "https://voyages.ideoz.fr/recette-cuisine-antillaise-pain-au-beurre/"
+      },
+      {
+       "name": "AZ Martinique: Communion chocolate",
+       "url": "https://azmartinique.com/en/all-to-know/recipes/communion-chocolate"
       }
      ]
     },
@@ -4292,7 +4310,7 @@ window.GG_FR_DATA = {
      "name": "Pimentade",
      "en": "pimentade (fish in chilli and tomato broth)",
      "note": "Fish usually goes into the pot, sometimes meat. It cooks in a broth with tomato sauce and chilli, “piment” in French. This Creole dish is eaten with white rice or couac.",
-     "noteDe": "Meist kommt Fisch in den Topf, manchmal auch Fleisch. Er gart in einem Sud mit Tomatensoße und Chili, auf Französisch „piment“. Zu diesem kreolischen Gericht isst man weißen Reis oder Couac.",
+     "noteDe": "Meist kommt Fisch in den Topf, manchmal auch Fleisch. Beides gart in einem Sud mit Tomatensoße und Chili, auf Französisch „piment“. Zu diesem kreolischen Gericht isst man weißen Reis oder Couac.",
      "img": null,
      "sources": [
       {

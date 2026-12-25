@@ -928,7 +928,7 @@ window.GG_FR_FAMILY_NAMES = {
     "name": "Familie Vatar",
     "originDe": "Die Familie Vatar stammte vermutlich aus Burgund. In Rennes hatte sie einen wichtigen Kunden, das Parlament der Bretagne: Für dieses Gericht druckte Jean Vatar (1608–1678).",
     "originEn": "The Vatar family probably came from Burgundy. In Rennes they had an important client, the Parliament of Brittany: Jean Vatar (1608–1678) printed for this court.",
-    "aboutDe": "Vor der Revolution war die Zahl der Drucker in Rennes begrenzt, und die Vatars gehörten dazu. Sie verkauften auch Bücher. Von 1784 bis 1792 erschienen bei ihnen die „Affiches de Rennes“, ein Wochenblatt mit Anzeigen aus der Stadt. Ihr Haus half außerdem, die Ideen der Aufklärung zu verbreiten. Nach einem späteren Drucker der Familie heißt heute die Rue Hippolyte Vatar.",
+    "aboutDe": "Vor der Revolution war die Zahl der Drucker in Rennes begrenzt, und die Vatars gehörten dazu. Sie verkauften auch Bücher. Von 1784 bis 1792 erschienen bei ihnen die „Affiches de Rennes“, ein Wochenblatt mit Anzeigen aus der Stadt. Ihr Haus half außerdem, die Ideen der Aufklärung zu verbreiten. Nach einem späteren Drucker der Familie ist heute die Rue Hippolyte Vatar benannt.",
     "aboutEn": "Before the Revolution the number of printers in Rennes was limited, and the Vatars were among them. They also sold books. From 1784 to 1792 they published the “Affiches de Rennes”, a weekly with advertisements from the city. Their firm helped to spread the ideas of the Enlightenment as well. Today the Rue Hippolyte Vatar is named after a later printer of the family.",
     "source": "https://fr.wikipedia.org/wiki/Famille_Vatar",
     "sourceLabel": "Wikipedia (fr): Famille Vatar",
@@ -4137,8 +4137,8 @@ window.GG_FR_FAMILY_NAMES = {
     "name": "Familie Montaudoüin",
     "originDe": "Die Montaudoüins waren im 18. Jahrhundert Kaufleute und Reeder in Nantes. Sie handelten auch mit versklavten Menschen. Durch den Kauf königlicher Ämter stieg die Familie in den Adel auf.",
     "originEn": "The Montaudoüins were merchants and shipowners in Nantes in the 18th century. They also traded in enslaved people. By buying royal offices, the family rose into the nobility.",
-    "aboutDe": "Die Firma der Witwe Montaudouin und ihrer Söhne rüstete von 1733 bis 1748 Schiffe für 23 Fahrten aus. 16 davon dienten dem Sklavenhandel. Auch als Adlige blieben die Montaudoüins im Seehandel. Ein Mitglied der Familie schrieb über Wirtschaft und war korrespondierendes Mitglied der Akademie der Wissenschaften. 1783 begann nach einem Entwurf von Mathurin Crucy der Bau des Hôtel Montaudouin. Zu den ersten Bewohnerinnen dieses Stadtpalais gehörte Madame Montaudouin de la Clartière.",
-    "aboutEn": "The firm of the widow Montaudouin and her sons fitted out ships for 23 voyages between 1733 and 1748. Of these, 16 were for the slave trade. Even as nobles, the Montaudoüins stayed in maritime trade. One member of the family wrote about economics and was a corresponding member of the Academy of Sciences. Building work on the Hôtel Montaudouin, designed by Mathurin Crucy, began in 1783. Madame Montaudouin de la Clartière was among the first residents of this town house.",
+    "aboutDe": "Die Firma der Witwe Montaudoüin und ihrer Söhne rüstete von 1733 bis 1748 Schiffe für 23 Fahrten aus. 16 davon dienten dem Sklavenhandel. Auch als Adlige blieben die Montaudoüins im Seehandel. Ein Mitglied der Familie schrieb über Wirtschaft und war korrespondierendes Mitglied der Akademie der Wissenschaften. 1783 begann nach einem Entwurf von Mathurin Crucy der Bau des Hôtel Montaudoüin. Zu den ersten Bewohnerinnen dieses Stadtpalais gehörte Madame Montaudoüin de la Clartière.",
+    "aboutEn": "The firm of the widow Montaudoüin and her sons fitted out ships for 23 voyages between 1733 and 1748. Of these, 16 were for the slave trade. Even as nobles, the Montaudoüins stayed in maritime trade. One member of the family wrote about economics and was a corresponding member of the Academy of Sciences. Building work on the Hôtel Montaudoüin, designed by Mathurin Crucy, began in 1783. Madame Montaudoüin de la Clartière was among the first residents of this town house.",
     "source": "https://fr.wikipedia.org/wiki/Famille_de_Montaudo%C3%BCin",
     "sourceLabel": "Wikipedia (fr): Famille de Montaudoüin",
     "sources": [
@@ -4794,11 +4794,11 @@ window.GG_FR_FAMILY_NAMES = {
   },
   "powerful": [
    {
-    "name": "Familie Brea",
+    "name": "Familie Bréa",
     "originDe": "Die Familie stammte aus Montalto in Ligurien. Louis Bréa, auch Ludovico genannt, wurde um 1450 in Nizza geboren, sein Neffe François um 1495.",
     "originEn": "The family came from Montalto in Liguria. Louis Bréa, also called Ludovico, was born in Nice around 1450 and his nephew François around 1495.",
-    "aboutDe": "Mindestens vier Breas malten: die Brüder Louis, Pietro und Antonio und Antonios Sohn François. Ihr Fach war das Altarbild. Louis arbeitete in Nizza, im Hinterland und in Genua. Sein ältestes erhaltenes Werk, eine Pietà von 1475, hängt bis heute in der Kirche des Klosters von Cimiez. Dort ist auch seine Kreuzigung von 1512 zu sehen.",
-    "aboutEn": "At least four Breas painted: the brothers Louis, Pietro and Antonio, and Antonio’s son François. Their speciality was the altarpiece. Louis worked in Nice, its hinterland and Genoa. His earliest surviving work, a Pietà of 1475, still hangs in the church of Cimiez monastery. His Crucifixion of 1512 can be seen there too.",
+    "aboutDe": "Mindestens vier Bréas malten: die Brüder Louis, Pietro und Antonio und Antonios Sohn François. Ihr Fach war das Altarbild. Louis arbeitete in Nizza, im Hinterland und in Genua. Sein ältestes erhaltenes Werk, eine Pietà von 1475, hängt bis heute in der Kirche des Klosters von Cimiez. Dort ist auch seine Kreuzigung von 1512 zu sehen.",
+    "aboutEn": "At least four Bréas painted: the brothers Louis, Pietro and Antonio, and Antonio’s son François. Their speciality was the altarpiece. Louis worked in Nice, its hinterland and Genoa. His earliest surviving work, a Pietà of 1475, still hangs in the church of Cimiez monastery. His Crucifixion of 1512 can be seen there too.",
     "source": "https://fr.wikipedia.org/wiki/Louis_Br%C3%A9a",
     "sourceLabel": "Wikipedia (fr): Louis Bréa",
     "sources": [
@@ -6084,7 +6084,7 @@ window.GG_FR_FAMILY_NAMES = {
     "name": "Familie Carrère",
     "originDe": "Raphaël Carrère verdiente sein Geld als großer Zuckerhändler. 1905 zog er mit seiner Frau Amélie und fünf Töchtern in ein Haus in der Rue de Paris.",
     "originEn": "Raphaël Carrère made his money as a major sugar merchant. In 1905 he moved into a house in Rue de Paris with his wife Amélie and five daughters.",
-    "aboutDe": "Schon in den 1820er-Jahren stand hier ein Holzhaus, das nur ein Erdgeschoss hatte. Ab 1908 kam ein Stockwerk dazu, und so entstand die heutige Maison Carrère. Seit 1998 steht sie unter Denkmalschutz. Der Gemeindeverband CINOR ist seit 2001 Eigentümer. Wo früher die Zuckerhändlerfamilie wohnte, arbeitet jetzt das Tourismusbüro. Das Haus kann man besichtigen.",
+    "aboutDe": "Schon in den 1820er-Jahren stand hier ein Holzhaus, das nur ein Erdgeschoss hatte. Ab 1908 kam ein Stockwerk dazu, und so entstand die heutige Maison Carrère. Seit 1998 steht sie unter Denkmalschutz. Der Gemeindeverband CINOR ist seit 2001 Eigentümer. Wo früher die Zuckerhändlerfamilie wohnte, sitzt jetzt das Tourismusbüro. Das Haus kann man besichtigen.",
     "aboutEn": "As early as the 1820s a wooden house with only a ground floor stood here. From 1908 an upper floor was added, and that created today’s Maison Carrère. It has been a listed monument since 1998. The intercommunal body CINOR has owned it since 2001. Where the sugar merchant’s family once lived, the tourist office now works. The house is open to visitors.",
     "source": "https://fr.wikipedia.org/wiki/Maison_Carrère",
     "sourceLabel": "Wikipedia (fr): Maison Carrère",
