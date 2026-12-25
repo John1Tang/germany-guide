@@ -1,6 +1,6 @@
 """Make small WebP copies of every photo one country uses, into next/img/<cc>/.
 
-Usage: python scripts/next/photos.py <de|cn|us|es|it|ru|uk> [--part i/n]
+Usage: python scripts/next/photos.py <de|cn|us|es|it|ru|uk|fr> [--part i/n]
        python scripts/next/photos.py --encode|--verify [--workers n] < list.json
 
 Widths: street view 480 and 800, city-life 800, sights and food 480, famous
@@ -54,7 +54,7 @@ COUNTRIES = {
     for cc, prefix, g in (
         ("de", "", "GG_"), ("cn", "china-", "GG_CN_"), ("us", "us-", "GG_US_"),
         ("es", "es-", "GG_ES_"), ("it", "it-", "GG_IT_"), ("ru", "ru-", "GG_RU_"),
-        ("uk", "uk-", "GG_UK_"))
+        ("uk", "uk-", "GG_UK_"), ("fr", "fr-", "GG_FR_"))
 }
 ROLE_WIDTHS = {"street": (480, 800), "life": (800,), "item": (480,), "portrait": (240,)}
 
