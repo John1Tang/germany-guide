@@ -152,18 +152,24 @@ const candidates = (srcset) => srcset.split(',').map((c) => c.trim().split(/\s+/
 
 /* The host refuses srcset at its first review, so each photo gets one file, encoded from its original at the
    width it needs: the smallest that is still sharp in every place that shows it, but never wider than the
-   smallest sharp file in next/img (else the widest there). Sharp: at least as wide as the photo is drawn in a
-   1200 px window (ratio 1), and 1.5 times as wide in a 375 px window (ratio 2).
-   One entry per "sizes" value the pages use: the box [width, height] in CSS px at 1200 and at 375, measured in
-   a browser. The sizes values themselves are only hints to the browser and differ from the real boxes. Change
-   the layout in next/site.css and these change too. */
+   smallest file in next/img that meets the standard bar (else the widest there). Sharp: at least as wide as
+   the photo is drawn in a 1200 px window (ratio 1), and phone times as wide as it is drawn in a 375 px window
+   (ratio 2). The standard bar has phone = PHONE for every photo.
+   One entry per "sizes" value the pages use:
+     box    [width, height] in CSS px at 1200 and at 375, measured in a browser. The sizes values themselves are
+            only hints to the browser and differ from the real boxes. Change the layout in next/site.css and
+            these change too.
+     phone  file pixels per CSS px wanted at 375, 2 being one per device pixel. It sets the width to encode,
+            not which next/img file caps it, so it never changes a file name. Portraits have 2: they are drawn
+            so small that at 1.5 lettering and engraved lines were lost. */
+const PHONE = 1.5;
 const SLOTS = {
-  '(min-width: 600px) 240px, 92vw': [[288, 200], [343, 180]], // city and state head photo
-  '(min-width: 700px) 340px, 92vw': [[176, 132], [343, 180]], // sight and food cards
-  '(min-width: 800px) 720px, 92vw': [[720, 320], [343, 200]], // topic photos
-  '120px': [[112, 144], [96, 120]], // portraits
-  '(min-width: 700px) 360px, 92vw': [[420, 190], [309, 180]], // home start card
-  '(min-width: 900px) 300px, (min-width: 560px) 45vw, 92vw': [[258, 194], [104, 209]], // home city cards (tallest)
+  '(min-width: 600px) 240px, 92vw': { box: [[288, 200], [343, 180]], phone: PHONE }, // city and state head photo
+  '(min-width: 700px) 340px, 92vw': { box: [[176, 132], [343, 180]], phone: PHONE }, // sight and food cards
+  '(min-width: 800px) 720px, 92vw': { box: [[720, 320], [343, 200]], phone: PHONE }, // topic photos
+  '120px': { box: [[112, 144], [96, 120]], phone: 2 }, // portraits
+  '(min-width: 700px) 360px, 92vw': { box: [[420, 190], [309, 180]], phone: PHONE }, // home start card
+  '(min-width: 900px) 300px, (min-width: 560px) 45vw, 92vw': { box: [[258, 194], [104, 209]], phone: PHONE }, // home city cards (tallest)
 };
 const dimensions = new Map(); // "img/cc/name-480.webp" -> its manifest entry {w, h}
 const originals = new Map(); // "img/cc/name-480.webp" -> the originals it was made from (identical files share it)
@@ -190,13 +196,14 @@ function slotOf(rel, tag) {
   }).sort((a, b) => a.w - b.w);
   const largest = all[all.length - 1];
   const ratio = largest.w / largest.h;
-  const [wide, phone] = SLOTS[sizes].map(([w, h]) => Math.max(w, h * ratio));
+  const { box, phone } = SLOTS[sizes];
+  const [wide, narrow] = box.map(([w, h]) => Math.max(w, h * ratio));
   // need picks among the next/img files. exact is the width to encode: whole pixels, and enough that the rounded
   // height covers the box too. The true shape may be half a pixel flatter than the rounded variant says.
   const flattest = (largest.h - 0.5) / largest.w;
-  const exact = Math.max(...SLOTS[sizes].map(([w, h], i) =>
-    Math.max(Math.ceil(w * [1, 1.5][i]), Math.ceil((Math.ceil(h * [1, 1.5][i]) - 0.5) / flattest))));
-  return { key: all.map((v) => v.file).join(' '), all, need: Math.max(wide, 1.5 * phone), exact };
+  const exact = Math.max(...box.map(([w, h], i) =>
+    Math.max(Math.ceil(w * [1, phone][i]), Math.ceil((Math.ceil(h * [1, phone][i]) - 0.5) / flattest))));
+  return { key: all.map((v) => v.file).join(' '), all, need: Math.max(wide, PHONE * narrow), exact };
 }
 
 // A photo is exported once, so it gets the largest width that any of its places needs.
