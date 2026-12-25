@@ -21543,8 +21543,8 @@
    "aboutDe"
   ],
   "old": "Immobilien und Statusbauten zeigten Familienkapital. Modernisme-Häuser waren soziale Machtzeichen. Sie stehen für Barcelonas Grundstücksreichtum.",
-  "new": "Immobilien und Statusbauten zeigten Familienkapital. Modernisme-Häuser waren soziale Machtzeichen.",
-  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "new": "Immobilien und Statusbauten zeigten Familienkapital in Barcelona. Modernisme-Häuser waren soziale Machtzeichen.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label; corrected after the second check",
   "source": null
  },
  {
@@ -21556,8 +21556,8 @@
    "aboutEn"
   ],
   "old": "Property and status buildings showed family capital. Modernisme houses were social power signs. They stand for Barcelona real-estate wealth.",
-  "new": "Property and status buildings showed family capital. Modernisme houses were social power signs.",
-  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "new": "Property and status buildings showed family capital in Barcelona. Modernisme houses were social power signs.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label; corrected after the second check",
   "source": null
  },
  {
@@ -24284,8 +24284,8 @@
    "aboutDe"
   ],
   "old": "Kulturelles Kapital und späteres Museumsvermögen binden den Namen an Valencia. Es ist keine klassische Finanzdynastie, aber eine klar benannte einflussreiche Familie der Stadt. Der Stadtbezug ist eindeutig.",
-  "new": "Der Maler Joaquín Sorolla (1863–1923) wurde in Valencia geboren. Es ist keine klassische Finanzdynastie; das Museo Sorolla befindet sich in seinem früheren Haus in Madrid.",
-  "reason": "rewritten without the editor’s wording, from the facts already there",
+  "new": "Der Maler Joaquín Sorolla (1863–1923) wurde in Valencia geboren. Die Familie ist keine klassische Finanzdynastie; das Museo Sorolla befindet sich im früheren Haus des Malers in Madrid.",
+  "reason": "rewritten without the editor’s wording, from the facts already there; corrected after the second check",
   "source": "https://en.wikipedia.org/wiki/Joaqu%C3%ADn_Sorolla"
  },
  {
@@ -24297,8 +24297,8 @@
    "aboutEn"
   ],
   "old": "Cultural capital and later museum wealth bind the name to Valencia. It is not a classic finance dynasty, but a clearly named influential family of the city. The city link is clear.",
-  "new": "The painter Joaquín Sorolla (1863–1923) was born in Valencia. It is not a classic finance dynasty; the Sorolla Museum is in his former house in Madrid.",
-  "reason": "rewritten without the editor’s wording, from the facts already there",
+  "new": "The painter Joaquín Sorolla (1863–1923) was born in Valencia. The family is not a classic finance dynasty; the Sorolla Museum is in the painter’s former house in Madrid.",
+  "reason": "rewritten without the editor’s wording, from the facts already there; corrected after the second check",
   "source": "https://en.wikipedia.org/wiki/Joaqu%C3%ADn_Sorolla"
  },
  {
@@ -24323,8 +24323,8 @@
    "originDe"
   ],
   "old": "Sorolla ist der Name des Malers Joaquín Sorolla; die Familie ist valencianisch verankert.",
-  "new": "Sorolla ist der Name des Malers Joaquín Sorolla; die Familie stammt aus Valencia.",
-  "reason": "rewritten without the editor’s wording, from the facts already there",
+  "new": "Sorolla ist der Name des Malers Joaquín Sorolla; die Familie ist in Valencia verwurzelt.",
+  "reason": "rewritten without the editor’s wording, from the facts already there; corrected after the second check",
   "source": null
  },
  {
@@ -24362,8 +24362,8 @@
    "aboutDe"
   ],
   "old": "Markenexport schuf modernes Vermögen um Valencia. Der Familienname ist weltweit mit der Region verbunden. Er steht neben Trénor.",
-  "new": "Markenexport schuf modernes Vermögen um Valencia. Er steht neben Trénor.",
-  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "new": "Markenexport schuf modernes Vermögen um Valencia. Die Familie steht neben den Trénor.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label; corrected after the second check",
   "source": null
  },
  {
@@ -24375,8 +24375,8 @@
    "aboutEn"
   ],
   "old": "Brand exports created modern wealth around Valencia. The family name is globally tied to the region. It stands beside Trénor.",
-  "new": "Brand exports created modern wealth around Valencia. It stands beside Trénor.",
-  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "new": "Brand exports created modern wealth around Valencia. The family stands beside the Trénor family.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label; corrected after the second check",
   "source": null
  },
  {
@@ -24897,8 +24897,8 @@
    "aboutDe"
   ],
   "old": "Lokale Biographien nennen den Namen in Adel und Beamtenwesen. Einfluss band sich an die Provinzhauptstadt. Land und Ämter trugen Status.",
-  "new": "Die Familie gehörte zu Adel und Beamtenschaft. Einfluss band sich an die Provinzhauptstadt. Land und Ämter trugen Status.",
-  "reason": "rewritten without the editor’s wording, from the facts already there",
+  "new": "Die Familie gehörte zu Adel und Beamtenschaft. Ihr Einfluss war an die Provinzhauptstadt gebunden. Land und Ämter verliehen Status.",
+  "reason": "rewritten without the editor’s wording, from the facts already there; corrected after the second check",
   "source": null
  },
  {
@@ -24910,8 +24910,8 @@
    "aboutEn"
   ],
   "old": "Local biographies name the family in nobility and office. Influence tied to the provincial capital. Land and offices carried status.",
-  "new": "The family belonged to the nobility and officialdom. Influence tied to the provincial capital. Land and offices carried status.",
-  "reason": "rewritten without the editor’s wording, from the facts already there",
+  "new": "The family belonged to the nobility and officialdom. Its influence was tied to the provincial capital. Land and offices conferred status.",
+  "reason": "rewritten without the editor’s wording, from the facts already there; corrected after the second check",
   "source": null
  },
  {

@@ -86921,8 +86921,8 @@
    "aboutDe"
   ],
   "old": "Landrenten trugen enormes Vermögen. Albany lag im Kern ihrer Herrschaft. Der Name ist eines der klarsten Kolonial-Vermögenshäuser.",
-  "new": "Albany lag im Kern ihrer Herrschaft.",
-  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "new": "Albany lag im Kern ihrer Herrschaft. Die Van Rensselaers waren ein reiches Haus der Kolonialzeit.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label; corrected after the second check",
   "source": "https://en.wikipedia.org/wiki/Van_Rensselaer_family"
  },
  {
@@ -86934,8 +86934,8 @@
    "aboutEn"
   ],
   "old": "Land rents fed huge wealth. Albany sat at the core of their lordship. The name is among the clearest colonial wealth houses.",
-  "new": "Albany sat at the core of their lordship.",
-  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "new": "Albany sat at the core of their lordship. The Van Rensselaers were a wealthy house of the colonial era.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label; corrected after the second check",
   "source": "https://en.wikipedia.org/wiki/Van_Rensselaer_family"
  },
  {
@@ -87142,8 +87142,8 @@
    "aboutDe"
   ],
   "old": "Spiro Agnew war Gouverneur von Maryland und später US-Vizepräsident. Sein Amtssitz als Gouverneur war Annapolis. Der Name steht für exekutive Macht der 1960er/70er aus der Hauptstadt.",
-  "new": "Spiro Agnew war Gouverneur von Maryland und später US-Vizepräsident. Sein Amtssitz als Gouverneur war Annapolis.",
-  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label (source: the entry’s own, a removed sentence held a number)",
+  "new": "In den 1960er- und 1970er-Jahren war Spiro Agnew erst Gouverneur von Maryland und dann US-Vizepräsident. Sein Amtssitz als Gouverneur war Annapolis.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label; corrected after the second check (source: the entry’s own, a removed sentence held a number)",
   "source": "https://en.wikipedia.org/wiki/Spiro_Agnew"
  },
  {
@@ -87155,8 +87155,8 @@
    "aboutEn"
   ],
   "old": "Spiro Agnew was governor of Maryland and later U. S. vice president. His official seat as governor was Annapolis. The name stands for 1960s–70s executive power from the capital.",
-  "new": "Spiro Agnew was governor of Maryland and later U. S. vice president. His official seat as governor was Annapolis.",
-  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label (source: the entry’s own, a removed sentence held a number)",
+  "new": "In the 1960s and 1970s Spiro Agnew was first governor of Maryland and then U. S. vice president. His official seat as governor was Annapolis.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label; corrected after the second check (source: the entry’s own, a removed sentence held a number)",
   "source": "https://en.wikipedia.org/wiki/Spiro_Agnew"
  },
  {
@@ -87170,6 +87170,19 @@
   "old": "Agnew war Maryland-Gouverneur mit Annapolis-Amtssitz.",
   "new": "Agnew war Maryland-Gouverneur mit Amtssitz in Annapolis.",
   "reason": "German: half-English compound",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "annapolis",
+   "powerful",
+   4,
+   "originEn"
+  ],
+  "old": "Agnew was Maryland governor with Annapolis as seat.",
+  "new": "Agnew was governor of Maryland with his seat in Annapolis.",
+  "reason": "English wording fixed after the second check",
   "source": null
  },
  {
@@ -88061,8 +88074,8 @@
    "originDe"
   ],
   "old": "Langer ist eine North-Dakota Politikerfamilie mit Bismarck-Amtsbezug.",
-  "new": "Langer war ein Politiker aus North Dakota mit Verbindung zu Bismarck.",
-  "reason": "German: half-English compound",
+  "new": "Langer war ein Politiker aus North Dakota, der durch Ämter mit Bismarck verbunden war.",
+  "reason": "German: half-English compound; corrected after the second check",
   "source": "https://en.wikipedia.org/wiki/William_Langer"
  },
  {
@@ -88074,8 +88087,8 @@
    "originEn"
   ],
   "old": "Langer is a North Dakota political family with Bismarck office ties.",
-  "new": "Langer was a North Dakota politician with Bismarck office ties.",
-  "reason": "'Political dynasty' unsupported",
+  "new": "Langer was a North Dakota politician tied to Bismarck through public office.",
+  "reason": "English wording fixed after the second check",
   "source": "https://en.wikipedia.org/wiki/William_Langer"
  },
  {
@@ -88759,8 +88772,8 @@
    "aboutDe"
   ],
   "old": "Arch A. Moore Jr. war dreimal Gouverneur von West Virginia und führte die Landesregierung in Charleston. Seine langen Amtszeiten prägten die Hauptstadtpolitik. Der Name steht für republikanische Exekutivmacht im Staat.",
-  "new": "Arch A. Moore Jr. war dreimal Gouverneur von West Virginia und führte die Landesregierung in Charleston. Seine langen Amtszeiten prägten die Hauptstadtpolitik.",
-  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "new": "Der Republikaner Arch A. Moore Jr. war dreimal Gouverneur von West Virginia und führte die Landesregierung in Charleston. Seine langen Amtszeiten prägten die Hauptstadtpolitik.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label; corrected after the second check",
   "source": null
  },
  {
@@ -88772,8 +88785,8 @@
    "aboutEn"
   ],
   "old": "Arch A. Moore Jr. was three-time governor of West Virginia and led the state government in Charleston. His long terms shaped capital politics. The name stands for Republican executive power in the state.",
-  "new": "Arch A. Moore Jr. was three-time governor of West Virginia and led the state government in Charleston. His long terms shaped capital politics.",
-  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "new": "Arch A. Moore Jr., a Republican, was three-time governor of West Virginia and led the state government in Charleston. His long terms shaped capital politics.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label; corrected after the second check",
   "source": null
  },
  {
@@ -89262,8 +89275,21 @@
    "originDe"
   ],
   "old": "Hammond war eine South-Carolina Pflanzer-/Politikerfamilie mit Columbia-Amtsbezug.",
-  "new": "Hammond war eine Pflanzer- und Politikerfamilie aus South Carolina mit Verbindung zu Columbia.",
-  "reason": "German: half-English compound",
+  "new": "Hammond war eine Pflanzer- und Politikerfamilie aus South Carolina, die durch Ämter mit Columbia verbunden war.",
+  "reason": "German: half-English compound; corrected after the second check",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "columbia-sc",
+   "powerful",
+   0,
+   "originEn"
+  ],
+  "old": "Hammond was a South Carolina planter/political family with Columbia office ties.",
+  "new": "Hammond was a South Carolina planter and political family tied to Columbia through public office.",
+  "reason": "English wording fixed after the second check",
   "source": null
  },
  {
@@ -89379,8 +89405,8 @@
    "aboutDe"
   ],
   "old": "Ernest Hollings war Gouverneur und lange US-Senator aus South Carolina. Als Gouverneur amtierte er in Columbia. Der Name steht für Nachkriegs-Demokratenmacht in der Hauptstadt.",
-  "new": "Ernest Hollings war Gouverneur und lange US-Senator aus South Carolina. Als Gouverneur amtierte er in Columbia.",
-  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "new": "Der Demokrat Ernest Hollings war Gouverneur und lange US-Senator aus South Carolina. Als Gouverneur amtierte er in der Nachkriegszeit in Columbia.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label; corrected after the second check",
   "source": null
  },
  {
@@ -89392,8 +89418,8 @@
    "aboutEn"
   ],
   "old": "Ernest Hollings was governor and long-time U. S. senator from South Carolina. As governor he served in Columbia. The name stands for postwar Democratic power in the capital.",
-  "new": "Ernest Hollings was governor and long-time U. S. senator from South Carolina. As governor he served in Columbia.",
-  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "new": "Ernest Hollings, a Democrat, was governor and long-time U. S. senator from South Carolina. As governor he served in Columbia in the postwar era.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label; corrected after the second check",
   "source": null
  },
  {
@@ -89587,8 +89613,8 @@
    "aboutDe"
   ],
   "old": "Modeeinzelhandel schuf eines der großen Ohio-Vermögen. Columbus/New Albany ist Bezug. Mäzenatentum prägt die Stadt.",
-  "new": "Modeeinzelhandel schuf eines der großen Ohio-Vermögen. Mäzenatentum prägt die Stadt.",
-  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "new": "Modeeinzelhandel schuf eines der großen Ohio-Vermögen. Die Familie ist mit Columbus und New Albany verbunden. Mäzenatentum prägt die Stadt.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label; corrected after the second check",
   "source": null
  },
  {
@@ -89600,8 +89626,8 @@
    "aboutEn"
   ],
   "old": "Fashion retail created one of Ohio’s great fortunes. Patronage shapes the city.",
-  "new": "Fashion retail created one of Ohio’s great fortunes. Patronage shapes the city.",
-  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "new": "Fashion retail created one of Ohio’s great fortunes. The family is tied to Columbus and New Albany. Patronage shapes the city.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label; corrected after the second check",
   "source": "https://en.wikipedia.org/wiki/Les_Wexner"
  },
  {
@@ -89847,8 +89873,8 @@
    "aboutDe"
   ],
   "old": "Judd Gregg war Gouverneur und US-Senator aus New Hampshire. Als Gouverneur amtierte er in Concord. Der Name steht für republikanische Exekutiv- und Senatsmacht aus der Hauptstadt.",
-  "new": "Judd Gregg war Gouverneur und US-Senator aus New Hampshire. Als Gouverneur amtierte er in Concord.",
-  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "new": "Der Republikaner Judd Gregg war Gouverneur und US-Senator aus New Hampshire. Als Gouverneur amtierte er in Concord.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label; corrected after the second check",
   "source": null
  },
  {
@@ -89860,8 +89886,8 @@
    "aboutEn"
   ],
   "old": "Judd Gregg was governor and U. S. senator from New Hampshire. As governor he served in Concord. The name stands for Republican executive and Senate power from the capital.",
-  "new": "Judd Gregg was governor and U. S. senator from New Hampshire. As governor he served in Concord.",
-  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "new": "Judd Gregg, a Republican, was governor and U. S. senator from New Hampshire. As governor he served in Concord.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label; corrected after the second check",
   "source": null
  },
  {
@@ -90926,9 +90952,9 @@
    "aboutDe"
   ],
   "old": "Ed Rendell war Gouverneur von Pennsylvania und zuvor Bürgermeister von Philadelphia. Als Gouverneur führte er die Landesregierung in Harrisburg. Der Name steht für exekutive Macht der 2000er in der Hauptstadt.",
-  "new": "Ed Rendell war Gouverneur von Pennsylvania und zuvor Bürgermeister von Philadelphia. Als Gouverneur führte er die Landesregierung in Harrisburg.",
-  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label (source: the entry’s own, a removed sentence held a number)",
-  "source": "https://en.wikipedia.org/wiki/Ed_Rendell"
+  "new": "Ed Rendell war in den 2000er-Jahren Gouverneur von Pennsylvania und zuvor Bürgermeister von Philadelphia. Als Gouverneur führte er die Landesregierung in Harrisburg.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label; corrected after the second check",
+  "source": null
  },
  {
   "file": "family",
@@ -90939,9 +90965,9 @@
    "aboutEn"
   ],
   "old": "Ed Rendell was governor of Pennsylvania and previously mayor of Philadelphia. As governor he led the state government in Harrisburg. The name stands for 2000s executive power in the capital.",
-  "new": "Ed Rendell was governor of Pennsylvania and previously mayor of Philadelphia. As governor he led the state government in Harrisburg.",
-  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label (source: the entry’s own, a removed sentence held a number)",
-  "source": "https://en.wikipedia.org/wiki/Ed_Rendell"
+  "new": "Ed Rendell was governor of Pennsylvania in the 2000s and previously mayor of Philadelphia. As governor he led the state government in Harrisburg.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label; corrected after the second check",
+  "source": null
  },
  {
   "file": "family",
@@ -91394,8 +91420,8 @@
    "aboutDe"
   ],
   "old": "Zucker, Land und Schifffahrt trugen das Familien-/Firmenvermögen. Honolulu blieb der Hub. Der Name ist fest mit der territorialen Oligarchie verbunden.",
-  "new": "Zucker, Land und Schifffahrt trugen das Familien-/Firmenvermögen.",
-  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "new": "Zucker, Land und Schifffahrt trugen das Familien-/Firmenvermögen. Honolulu blieb das Zentrum.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label; corrected after the second check",
   "source": null
  },
  {
@@ -91407,8 +91433,8 @@
    "aboutEn"
   ],
   "old": "Sugar, land and shipping fed the family/firm fortune. Honolulu remained the hub. The name is firmly tied to the territorial oligarchy.",
-  "new": "Sugar, land and shipping fed the family/firm fortune.",
-  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "new": "Sugar, land and shipping fed the family/firm fortune. Honolulu remained the hub.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label; corrected after the second check",
   "source": null
  },
  {
@@ -91758,8 +91784,21 @@
    "originDe"
   ],
   "old": "Bilbo war Mississippi-Gouverneur und Senator mit Jackson-Amtssitz.",
-  "new": "Bilbo war Mississippi-Gouverneur und Senator mit Amtssitz in Jackson.",
-  "reason": "German: half-English compound",
+  "new": "Bilbo war Gouverneur von Mississippi mit Amtssitz in Jackson und später Senator.",
+  "reason": "German: half-English compound; corrected after the second check",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "jackson",
+   "powerful",
+   1,
+   "originEn"
+  ],
+  "old": "Bilbo was Mississippi governor and senator with Jackson as seat.",
+  "new": "Bilbo was governor of Mississippi, with his seat in Jackson, and later a senator.",
+  "reason": "English wording fixed after the second check",
   "source": null
  },
  {
@@ -91940,8 +91979,21 @@
    "originDe"
   ],
   "old": "Phelps war eine Missouri Politikerfamilie mit Jefferson-City-Amtsbezug.",
-  "new": "Phelps war eine Politikerfamilie aus Missouri mit Verbindung zu Jefferson City.",
-  "reason": "German: half-English compound",
+  "new": "Phelps war eine Politikerfamilie aus Missouri, die durch Ämter mit Jefferson City verbunden war.",
+  "reason": "German: half-English compound; corrected after the second check",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "jefferson-city",
+   "powerful",
+   0,
+   "originEn"
+  ],
+  "old": "Phelps was a Missouri political family with Jefferson City office ties.",
+  "new": "Phelps was a Missouri political family tied to Jefferson City through public office.",
+  "reason": "English wording fixed after the second check",
   "source": null
  },
  {
@@ -92226,9 +92278,9 @@
    "aboutDe"
   ],
   "old": "Jennifer Granholm war Gouverneurin von Michigan und führte die Landesregierung in Lansing. Später wurde sie US-Energieministerin. Der Name steht für exekutive Macht der 2000er in der Hauptstadt.",
-  "new": "Jennifer Granholm war Gouverneurin von Michigan und führte die Landesregierung in Lansing. Später wurde sie US-Energieministerin.",
-  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label (source: the entry’s own, a removed sentence held a number)",
-  "source": "https://en.wikipedia.org/wiki/Jennifer_Granholm"
+  "new": "Jennifer Granholm war in den 2000er-Jahren Gouverneurin von Michigan und führte die Landesregierung in Lansing. Später wurde sie US-Energieministerin.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label; corrected after the second check",
+  "source": null
  },
  {
   "file": "family",
@@ -92239,9 +92291,9 @@
    "aboutEn"
   ],
   "old": "Jennifer Granholm was governor of Michigan and led the state government in Lansing. She later became U. S. energy secretary. The name stands for 2000s executive power in the capital.",
-  "new": "Jennifer Granholm was governor of Michigan and led the state government in Lansing. She later became U. S. energy secretary.",
-  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label (source: the entry’s own, a removed sentence held a number)",
-  "source": "https://en.wikipedia.org/wiki/Jennifer_Granholm"
+  "new": "Jennifer Granholm was governor of Michigan in the 2000s and led the state government in Lansing. She later became U. S. energy secretary.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label; corrected after the second check",
+  "source": null
  },
  {
   "file": "family",
@@ -92254,6 +92306,19 @@
   "old": "Granholm war Michigan-Gouverneurin mit Lansing-Amtssitz.",
   "new": "Granholm war Michigan-Gouverneurin mit Amtssitz in Lansing.",
   "reason": "German: half-English compound",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "lansing",
+   "powerful",
+   4,
+   "originEn"
+  ],
+  "old": "Granholm was Michigan governor with Lansing as seat.",
+  "new": "Granholm was governor of Michigan with her seat in Lansing.",
+  "reason": "English wording fixed after the second check",
   "source": null
  },
  {
@@ -92317,8 +92382,21 @@
    "originDe"
   ],
   "old": "Bryan (William Jennings Bryan) war Nebraska-Politiker mit Lincoln-Hauptstadtbezug.",
-  "new": "Bryan (William Jennings Bryan) war Nebraska-Politiker mit Verbindung zu Lincoln.",
-  "reason": "German: half-English compound",
+  "new": "Bryan (William Jennings Bryan) war Nebraska-Politiker mit Verbindung zur Hauptstadt Lincoln.",
+  "reason": "German: half-English compound; corrected after the second check",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "lincoln",
+   "powerful",
+   0,
+   "originEn"
+  ],
+  "old": "Bryan (William Jennings Bryan) was a Nebraska politician with Lincoln capital ties.",
+  "new": "Bryan (William Jennings Bryan) was a Nebraska politician with ties to the capital, Lincoln.",
+  "reason": "English wording fixed after the second check",
   "source": null
  },
  {
@@ -93227,8 +93305,21 @@
    "originDe"
   ],
   "old": "Proctor war eine Vermont Politiker-/Marmorindustrie-Familie mit Montpelier-Amtsbezug.",
-  "new": "Proctor war eine Politiker- und Marmorindustrie-Familie aus Vermont mit Verbindung zu Montpelier.",
-  "reason": "German: half-English compound",
+  "new": "Proctor war eine Politiker- und Marmorindustrie-Familie aus Vermont, die durch Ämter mit Montpelier verbunden war.",
+  "reason": "German: half-English compound; corrected after the second check",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "montpelier",
+   "powerful",
+   0,
+   "originEn"
+  ],
+  "old": "Proctor was a Vermont political/marble-industry family with Montpelier office ties.",
+  "new": "Proctor was a Vermont political and marble-industry family tied to Montpelier through public office.",
+  "reason": "English wording fixed after the second check",
   "source": null
  },
  {
@@ -93318,8 +93409,8 @@
    "aboutDe"
   ],
   "old": "Jim Douglas war Gouverneur von Vermont und führte die Landesregierung in Montpelier. Seine Amtszeiten prägten die Hauptstadtpolitik der 2000er. Der Name steht für republikanische Exekutivmacht im Kleinstaat.",
-  "new": "Jim Douglas war Gouverneur von Vermont und führte die Landesregierung in Montpelier. Seine Amtszeiten prägten die Hauptstadtpolitik der 2000er.",
-  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "new": "Der Republikaner Jim Douglas war Gouverneur von Vermont und führte die Landesregierung in Montpelier. Seine Amtszeiten prägten die Hauptstadtpolitik der 2000er.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label; corrected after the second check",
   "source": null
  },
  {
@@ -93331,8 +93422,8 @@
    "aboutEn"
   ],
   "old": "Jim Douglas was governor of Vermont and led the state government in Montpelier. His terms shaped 2000s capital politics. The name stands for Republican executive power in the small state.",
-  "new": "Jim Douglas was governor of Vermont and led the state government in Montpelier. His terms shaped 2000s capital politics.",
-  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "new": "Jim Douglas, a Republican, was governor of Vermont and led the state government in Montpelier. His terms shaped 2000s capital politics.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label; corrected after the second check",
   "source": null
  },
  {
@@ -93825,8 +93916,8 @@
    "aboutDe"
   ],
   "old": "Kerr-McGee und Senatsmacht überschnitten sich. Oklahoma City war politischer und wirtschaftlicher Bezug. Vermögen war ölgestützt.",
-  "new": "Kerr-McGee und Senatsmacht überschnitten sich. Das Vermögen beruhte auf Öl.",
-  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label; rewritten without the editor’s wording, from the facts already there",
+  "new": "Kerr-McGee und Senatsmacht überschnitten sich. Politisch und wirtschaftlich war die Familie mit Oklahoma City verbunden. Das Vermögen beruhte auf Öl.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label; rewritten without the editor’s wording, from the facts already there; corrected after the second check",
   "source": null
  },
  {
@@ -93838,8 +93929,8 @@
    "aboutEn"
   ],
   "old": "Kerr-McGee and Senate power overlapped. Oklahoma City was the political and economic link. Wealth was oil-based.",
-  "new": "Kerr-McGee and Senate power overlapped. The wealth was based on oil.",
-  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label; rewritten without the editor’s wording, from the facts already there",
+  "new": "Kerr-McGee and Senate power overlapped. Politically and economically the family was tied to Oklahoma City. The wealth was based on oil.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label; rewritten without the editor’s wording, from the facts already there; corrected after the second check",
   "source": null
  },
  {
@@ -94098,8 +94189,8 @@
    "aboutDe"
   ],
   "old": "Daniel J. Evans war dreimal Gouverneur von Washington und später US-Senator. Als Gouverneur amtierte er in Olympia. Der Name steht für exekutive Macht und moderate Republikanerpolitik in der Hauptstadt.",
-  "new": "Daniel J. Evans war dreimal Gouverneur von Washington und später US-Senator. Als Gouverneur amtierte er in Olympia.",
-  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "new": "Der moderate Republikaner Daniel J. Evans war dreimal Gouverneur von Washington und später US-Senator. Als Gouverneur amtierte er in Olympia.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label; corrected after the second check",
   "source": null
  },
  {
@@ -94111,8 +94202,8 @@
    "aboutEn"
   ],
   "old": "Daniel J. Evans was three-time governor of Washington and later a U. S. senator. As governor he served in Olympia. The name stands for executive power and moderate Republican politics in the capital.",
-  "new": "Daniel J. Evans was three-time governor of Washington and later a U. S. senator. As governor he served in Olympia.",
-  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "new": "Daniel J. Evans, a moderate Republican, was three-time governor of Washington and later a U. S. senator. As governor he served in Olympia.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label; corrected after the second check",
   "source": null
  },
  {
@@ -94943,9 +95034,9 @@
    "aboutDe"
   ],
   "old": "Clyde R. Hoey war Gouverneur und US-Senator aus North Carolina. Als Gouverneur amtierte er in Raleigh. Der Name steht für Demokratische Exekutiv- und Senatsmacht der Mitte des 20. Jahrhunderts.",
-  "new": "Clyde R. Hoey war Gouverneur und US-Senator aus North Carolina. Als Gouverneur amtierte er in Raleigh.",
-  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label (source: the entry’s own, a removed sentence held a number)",
-  "source": "https://en.wikipedia.org/wiki/Clyde_R._Hoey"
+  "new": "Der Demokrat Clyde R. Hoey war Mitte des 20. Jahrhunderts Gouverneur und US-Senator aus North Carolina. Als Gouverneur amtierte er in Raleigh.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label; corrected after the second check",
+  "source": null
  },
  {
   "file": "family",
@@ -94956,9 +95047,9 @@
    "aboutEn"
   ],
   "old": "Clyde R. Hoey was governor and U. S. senator from North Carolina. As governor he served in Raleigh. The name stands for mid-20th-century Democratic executive and Senate power.",
-  "new": "Clyde R. Hoey was governor and U. S. senator from North Carolina. As governor he served in Raleigh.",
-  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label (source: the entry’s own, a removed sentence held a number)",
-  "source": "https://en.wikipedia.org/wiki/Clyde_R._Hoey"
+  "new": "Clyde R. Hoey, a Democrat, was governor and U. S. senator from North Carolina in the mid-20th century. As governor he served in Raleigh.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label; corrected after the second check",
+  "source": null
  },
  {
   "file": "family",
@@ -95814,9 +95905,9 @@
    "aboutDe"
   ],
   "old": "Bob Packwood war US-Senator aus Oregon und zeitweise Finanzausschussvorsitzender. Salem als Hauptstadt blieb Landesbezug seiner Karriere. Der Name steht für Senatsmacht der späten 20. Jahrhunderts.",
-  "new": "Bob Packwood war US-Senator aus Oregon und zeitweise Finanzausschussvorsitzender.",
-  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label (source: the entry’s own, a removed sentence held a number)",
-  "source": "https://en.wikipedia.org/wiki/Bob_Packwood"
+  "new": "Bob Packwood war im späten 20. Jahrhundert US-Senator aus Oregon und zeitweise Finanzausschussvorsitzender.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label; corrected after the second check",
+  "source": null
  },
  {
   "file": "family",
@@ -95827,9 +95918,9 @@
    "aboutEn"
   ],
   "old": "Bob Packwood was a U. S. senator from Oregon and at times Finance Committee chair. Salem as capital remained the state reference of his career. The name stands for late-20th-century Senate power.",
-  "new": "Bob Packwood was a U. S. senator from Oregon and at times Finance Committee chair.",
-  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label (source: the entry’s own, a removed sentence held a number)",
-  "source": "https://en.wikipedia.org/wiki/Bob_Packwood"
+  "new": "Bob Packwood was a U. S. senator from Oregon in the late 20th century and at times Finance Committee chair.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label; corrected after the second check",
+  "source": null
  },
  {
   "file": "family",
@@ -96521,6 +96612,19 @@
   "path": [
    "springfield-il",
    "powerful",
+   3,
+   "originEn"
+  ],
+  "old": "Yates was Illinois governor with Springfield as seat.",
+  "new": "Yates was governor of Illinois with his seat in Springfield.",
+  "reason": "English wording fixed after the second check",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "springfield-il",
+   "powerful",
    4,
    "aboutDe"
   ],
@@ -96616,8 +96720,21 @@
    "originDe"
   ],
   "old": "Askew ist eine politische Familie Floridas mit Tallahassee-Amtsbezug.",
-  "new": "Askew ist eine politische Familie Floridas mit Verbindung zu Tallahassee.",
-  "reason": "German: half-English compound",
+  "new": "Askew ist eine politische Familie Floridas, die durch Ämter mit Tallahassee verbunden ist.",
+  "reason": "German: half-English compound; corrected after the second check",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "tallahassee",
+   "powerful",
+   0,
+   "originEn"
+  ],
+  "old": "Askew is a Florida political family with Tallahassee office ties.",
+  "new": "Askew is a Florida political family tied to Tallahassee through public office.",
+  "reason": "English wording fixed after the second check",
   "source": null
  },
  {
@@ -96722,6 +96839,19 @@
   "old": "Pepper war ein einflussreicher Florida-Kongresspolitiker mit Tallahassee-Staatsbezug.",
   "new": "Pepper war ein einflussreicher Florida-Kongresspolitiker mit Verbindung zu Tallahassee.",
   "reason": "German: half-English compound",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "tallahassee",
+   "powerful",
+   3,
+   "originEn"
+  ],
+  "old": "Pepper was an influential Florida congressman with Tallahassee state ties.",
+  "new": "Pepper was an influential Florida congressman with ties to Tallahassee.",
+  "reason": "English wording fixed after the second check",
   "source": null
  },
  {
@@ -96865,6 +96995,19 @@
   "old": "Curtis war Vizepräsident aus Kansas mit Topeka-Staatsbezug.",
   "new": "Curtis war Vizepräsident aus Kansas mit Verbindung zu Topeka.",
   "reason": "German: half-English compound",
+  "source": null
+ },
+ {
+  "file": "family",
+  "path": [
+   "topeka",
+   "powerful",
+   2,
+   "originEn"
+  ],
+  "old": "Curtis was vice president from Kansas with Topeka state ties.",
+  "new": "Curtis was vice president from Kansas with ties to Topeka.",
+  "reason": "English wording fixed after the second check",
   "source": null
  },
  {

@@ -26575,8 +26575,8 @@
    "aboutDe"
   ],
   "old": "Vom Familienunternehmen wurde ein globaler Konzern. Hochhaus und Marke prägen Mailands Identität. Pirelli steht für moderne Industriemacht.",
-  "new": "Vom Familienunternehmen wurde ein globaler Konzern. Hochhaus und Marke prägen Mailands Identität.",
-  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "new": "Aus dem Familienunternehmen wurde ein globaler Konzern. Hochhaus und Marke prägen Mailands Identität.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label; corrected after the second check",
   "source": null
  },
  {
@@ -27547,8 +27547,8 @@
    "aboutDe"
   ],
   "old": "Bankvermögen aus Siena und römische Ämter schufen Fürstenstatus. Piazza und Paläste tragen den Namen. Sie zählen zur dokumentierten Kurienelite.",
-  "new": "Bankvermögen aus Siena und römische Ämter schufen Fürstenstatus. Piazza und Paläste tragen den Namen. Sie zählen zur Kurienelite.",
-  "reason": "rewritten without the editor’s wording, from the facts already there",
+  "new": "Bankvermögen aus Siena und römische Ämter schufen Fürstenstatus. Eine Piazza und Paläste tragen den Namen. Die Familie zählt zur Kurienelite.",
+  "reason": "rewritten without the editor’s wording, from the facts already there; corrected after the second check",
   "source": null
  },
  {
@@ -27560,8 +27560,8 @@
    "aboutEn"
   ],
   "old": "Banking wealth from Siena and Roman offices created princely status. Squares and palaces bear the name. They rank in the documented curial elite.",
-  "new": "Banking wealth from Siena and Roman offices created princely status. Squares and palaces bear the name. They rank in the curial elite.",
-  "reason": "rewritten without the editor’s wording, from the facts already there",
+  "new": "Banking wealth from Siena and Roman offices created princely status. A piazza and palaces bear the name. The family ranks in the curial elite.",
+  "reason": "rewritten without the editor’s wording, from the facts already there; corrected after the second check",
   "source": null
  },
  {
@@ -28135,8 +28135,8 @@
    "aboutDe"
   ],
   "old": "Marinekommando und Politik sicherten Einfluss. Familienpaläste speichern Status. Sie gehören zu den klassischen Case vecchie.",
-  "new": "Marinekommando und Politik sicherten Einfluss. Sie gehören zu den klassischen Case vecchie.",
-  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "new": "Marinekommando und Politik sicherten Einfluss. Familienpaläste zeigen den Rang des Geschlechts. Die Morosini gehören zu den klassischen Case vecchie.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label; corrected after the second check",
   "source": null
  },
  {
@@ -28148,8 +28148,8 @@
    "aboutEn"
   ],
   "old": "Naval command and politics secured influence. Family palaces store status. They belong to the classic case vecchie.",
-  "new": "Naval command and politics secured influence. They belong to the classic case vecchie.",
-  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "new": "Naval command and politics secured influence. Family palaces show the rank of the house. The Morosini belong to the classic case vecchie.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label; corrected after the second check",
   "source": null
  },
  {
@@ -28187,8 +28187,8 @@
    "aboutDe"
   ],
   "old": "Musik- und Kunstförderung konvertierte Handelsgewinn in Prestige. Paläste wurden Bühnen dynastischer Selbstdarstellung. Kulturelles Kapital war Teil venezianischer Macht.",
-  "new": "Kunstförderung verwandelte Handelsgewinn in Prestige. Paläste wurden Bühnen dynastischer Selbstdarstellung.",
-  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "new": "In Venedig verwandelte Kunstförderung Handelsgewinn in Prestige. Paläste wurden Bühnen dynastischer Selbstdarstellung.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label; corrected after the second check",
   "source": "https://en.wikipedia.org/wiki/Vendramin"
  },
  {
@@ -28200,8 +28200,8 @@
    "aboutEn"
   ],
   "old": "Music and art patronage converted trade profit into prestige. Palaces became stages of dynastic self-display. Cultural capital was part of Venetian power.",
-  "new": "Art patronage converted trade profit into prestige. Palaces became stages of dynastic self-display.",
-  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label",
+  "new": "In Venice, art patronage converted trade profit into prestige. Palaces became stages of dynastic self-display.",
+  "reason": "removed editor’s note that only says something is documented, named, a link, or is an empty label; corrected after the second check",
   "source": "https://en.wikipedia.org/wiki/Vendramin"
  },
  {
