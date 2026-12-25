@@ -12,6 +12,9 @@ const MARKER = '.germany-guide-export';
 const MAX_BYTES = 128 * 1024 * 1024; // the host's limit
 const MAX_FILES = 20000;
 
+// An option this script does not know (--max-mib=112, a typo) must not be ignored: the size limit would be off.
+const unknown = process.argv.slice(2).find((a, i) => i % 2 === 0 && a !== '--out' && a !== '--max-mib');
+if (unknown !== undefined) fail('unknown argument "' + unknown + '"; usage: node scripts/next/export-site.js --out <folder> [--max-mib <n>]');
 const argAt = process.argv.indexOf('--out');
 if (argAt < 0 || !process.argv[argAt + 1]) fail('usage: node scripts/next/export-site.js --out <folder> [--max-mib <n>]');
 const OUT = path.resolve(process.argv[argAt + 1]);
