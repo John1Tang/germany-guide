@@ -1,4 +1,4 @@
-window.RU_DATA = {
+window.GG_RU_DATA = {
   "states": {
     "RU-AL": {
       "name": "Republik Altai",

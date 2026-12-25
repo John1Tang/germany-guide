@@ -1,0 +1,380 @@
+{
+  "london": [
+    {
+      "name": "Isaac Newton",
+      "years": "1643–1727",
+      "field": "science",
+      "link": "lived",
+      "startYear": 1643,
+      "source": "https://en.wikipedia.org/wiki/Isaac_Newton",
+      "aboutEn": "Isaac Newton (1643–1727) was a mathematician and physicist whose laws of motion and universal gravitation reshaped science. Born in Lincolnshire, he studied and taught at Cambridge, then spent later decades in London as Warden and Master of the Royal Mint and President of the Royal Society. The Principia and his work on optics made London a stage for scientific authority as much as Cambridge had been for discovery. He is buried in Westminster Abbey. For learners he links East of England university culture with London's institutions of science and state.",
+      "aboutDe": "Isaac Newton (1643–1727) war Mathematiker und Physiker; seine Bewegungsgesetze und die Gravitation veränderten die Wissenschaft. In Lincolnshire geboren, studierte und lehrte er in Cambridge und wirkte später in London als Münzwardein und Präsident der Royal Society. Die Principia und seine Optik machten London zu einer Bühne wissenschaftlicher Autorität. Er liegt in Westminster Abbey begraben. Für Lernende verbindet er Universitätskultur Ostenglands mit Londons Wissenschafts- und Staatsinstitutionen."
+    },
+    {
+      "name": "Charles Darwin",
+      "years": "1809–1882",
+      "field": "science",
+      "link": "lived",
+      "startYear": 1809,
+      "source": "https://en.wikipedia.org/wiki/Charles_Darwin",
+      "aboutEn": "Charles Darwin (1809–1882) developed the theory of evolution by natural selection. Born in Shrewsbury, he studied in Edinburgh and Cambridge, sailed on HMS Beagle, then lived much of his later life at Down House in Kent while remaining tied to London's scientific societies. On the Origin of Species (1859) made him world-famous. London museums and the Linnean Society mark his public scientific life.",
+      "aboutDe": "Charles Darwin (1809–1882) entwickelte die Evolutionstheorie durch natürliche Selektion. In Shrewsbury geboren, studierte er in Edinburgh und Cambridge, segelte mit der Beagle und lebte später vor allem in Down House in Kent, blieb aber mit Londons Wissenschaftsgesellschaften verbunden. Die Entstehung der Arten (1859) machte ihn weltbekannt."
+    },
+    {
+      "name": "Virginia Woolf",
+      "years": "1882–1941",
+      "field": "art",
+      "link": "lived",
+      "startYear": 1882,
+      "source": "https://en.wikipedia.org/wiki/Virginia_Woolf",
+      "aboutEn": "Virginia Woolf (1882–1941) was a novelist and essayist at the centre of the Bloomsbury Group. Born in Kensington, she lived and wrote in London and Sussex; Mrs Dalloway and To the Lighthouse reshaped modernist fiction. The Hogarth Press, which she ran with Leonard Woolf, published new voices from their London base. Her diaries and essays map streets, parties and the inner life of the capital.",
+      "aboutDe": "Virginia Woolf (1882–1941) war Romanautorin und Essayistin im Zentrum der Bloomsbury Group. In Kensington geboren, lebte und schrieb sie in London und Sussex; Mrs Dalloway und To the Lighthouse prägten die moderne Prosa. Der Hogarth Press verlegte neue Stimmen von London aus."
+    },
+    {
+      "name": "Winston Churchill",
+      "years": "1874–1965",
+      "field": "politics",
+      "link": "lived",
+      "startYear": 1874,
+      "source": "https://en.wikipedia.org/wiki/Winston_Churchill",
+      "aboutEn": "Winston Churchill (1874–1965) was a statesman and writer who served as British prime minister during the Second World War and again in the 1950s. Much of his political life centred on Westminster; wartime Cabinet rooms under Whitehall are now a museum. He also painted and won the Nobel Prize in Literature. London is the geography of his parliamentary career and wartime leadership.",
+      "aboutDe": "Winston Churchill (1874–1965) war Staatsmann und Schriftsteller; er war britischer Premierminister im Zweiten Weltkrieg und erneut in den 1950er-Jahren. Sein politisches Leben konzentrierte sich auf Westminster; die Kriegskabinettsräume unter Whitehall sind heute Museum."
+    },
+    {
+      "name": "Ada Lovelace",
+      "years": "1815–1852",
+      "field": "science",
+      "link": "lived",
+      "startYear": 1815,
+      "source": "https://en.wikipedia.org/wiki/Ada_Lovelace",
+      "aboutEn": "Ada Lovelace (1815–1852) was a mathematician who wrote early notes on Charles Babbage's Analytical Engine, including what many historians treat as an early algorithm description. She lived and worked in London society and scientific circles. Her notes on the engine's potential beyond pure calculation made her a founding figure in computing history.",
+      "aboutDe": "Ada Lovelace (1815–1852) war Mathematikerin; ihre Anmerkungen zu Charles Babbages Analytical Engine gelten vielen Historikern als frühe Algorithmus-Beschreibung. Sie lebte und wirkte in Londons Gesellschaft und Wissenschaftskreisen."
+    },
+    {
+      "name": "Mary Seacole",
+      "years": "1805–1881",
+      "field": "science",
+      "link": "lived",
+      "startYear": 1805,
+      "source": "https://en.wikipedia.org/wiki/Mary_Seacole",
+      "aboutEn": "Mary Seacole (1805–1881) was a Jamaican-born nurse and businesswoman who cared for soldiers during the Crimean War and later lived in London. Her memoir Wonderful Adventures of Mrs Seacole in Many Lands made her publicly known. Statues and plaques in London honour her after long neglect in mainstream nursing histories.",
+      "aboutDe": "Mary Seacole (1805–1881) war eine auf Jamaika geborene Krankenschwester und Unternehmerin; sie pflegte Soldaten im Krimkrieg und lebte später in London. Ihre Memoiren machten sie bekannt. Statuen und Tafeln in London ehren sie nach langer Vernachlässigung."
+    }
+  ],
+  "manchester": [
+    {
+      "name": "Alan Turing",
+      "years": "1912–1954",
+      "field": "science",
+      "link": "lived",
+      "startYear": 1912,
+      "source": "https://en.wikipedia.org/wiki/Alan_Turing",
+      "aboutEn": "Alan Turing (1912–1954) was a mathematician and computing pioneer. After wartime codebreaking at Bletchley Park he worked at the University of Manchester on early computers, including the Manchester Mark 1. The Turing Test and his theoretical machine model shaped computer science. Manchester remembers him with a statue in Sackville Gardens.",
+      "aboutDe": "Alan Turing (1912–1954) war Mathematiker und Computing-Pionier. Nach der Codeknacker-Arbeit in Bletchley Park arbeitete er an der University of Manchester an frühen Computern, darunter dem Manchester Mark 1."
+    },
+    {
+      "name": "Emmeline Pankhurst",
+      "years": "1858–1928",
+      "field": "politics",
+      "link": "born",
+      "startYear": 1858,
+      "source": "https://en.wikipedia.org/wiki/Emmeline_Pankhurst",
+      "aboutEn": "Emmeline Pankhurst (1858–1928) was born in Manchester and led the Women's Social and Political Union in the fight for women's suffrage. Militant campaigns, speeches and imprisonments made her a defining figure of British politics. The Pankhurst Centre in Manchester preserves her former home.",
+      "aboutDe": "Emmeline Pankhurst (1858–1928) wurde in Manchester geboren und führte die Women's Social and Political Union im Kampf um das Frauenwahlrecht. Das Pankhurst Centre in Manchester bewahrt ihr früheres Haus."
+    },
+    {
+      "name": "L. S. Lowry",
+      "years": "1887–1976",
+      "field": "art",
+      "link": "lived",
+      "startYear": 1887,
+      "source": "https://en.wikipedia.org/wiki/L._S._Lowry",
+      "aboutEn": "L. S. Lowry (1887–1976) painted industrial North West landscapes and matchstick figures. He lived in Salford and Greater Manchester and recorded mills, streets and football crowds. The Lowry arts centre in Salford Quays bears his name.",
+      "aboutDe": "L. S. Lowry (1887–1976) malte industrielle Landschaften des Nordwestens und Streichholz-Figuren. Er lebte in Salford und Greater Manchester. Das Lowry-Kunstzentrum in Salford Quays trägt seinen Namen."
+    }
+  ],
+  "liverpool": [
+    {
+      "name": "John Lennon",
+      "years": "1940–1980",
+      "field": "art",
+      "link": "born",
+      "startYear": 1940,
+      "source": "https://en.wikipedia.org/wiki/John_Lennon",
+      "aboutEn": "John Lennon (1940–1980) was born in Liverpool and co-founded the Beatles, whose early career centred on Merseyside clubs before global fame. Songwriting with Paul McCartney reshaped popular music. Museums and childhood homes in Liverpool map his beginnings.",
+      "aboutDe": "John Lennon (1940–1980) wurde in Liverpool geboren und gründete mit den Beatles eine Band, deren Frühkarriere in Merseyside-Clubs begann. Museen und Elternhäuser in Liverpool zeigen seine Anfänge."
+    },
+    {
+      "name": "William Gladstone",
+      "years": "1809–1898",
+      "field": "politics",
+      "link": "born",
+      "startYear": 1809,
+      "source": "https://en.wikipedia.org/wiki/William_Ewart_Gladstone",
+      "aboutEn": "William Ewart Gladstone (1809–1898) was born in Liverpool and became a dominant Liberal prime minister of the Victorian era. His budgets, Irish policy debates and long rivalry with Disraeli shaped Westminster politics.",
+      "aboutDe": "William Ewart Gladstone (1809–1898) wurde in Liverpool geboren und war ein prägender liberaler Premierminister der Viktorianischen Ära. Haushalte und Irland-Politik prägten Westminster."
+    }
+  ],
+  "edinburgh": [
+    {
+      "name": "James Clerk Maxwell",
+      "years": "1831–1879",
+      "field": "science",
+      "link": "born",
+      "startYear": 1831,
+      "source": "https://en.wikipedia.org/wiki/James_Clerk_Maxwell",
+      "aboutEn": "James Clerk Maxwell (1831–1879) was born in Edinburgh and formulated classical electromagnetism. Maxwell's equations unify electricity, magnetism and light. He also contributed to statistical mechanics and colour photography.",
+      "aboutDe": "James Clerk Maxwell (1831–1879) wurde in Edinburgh geboren und formulierte den klassischen Elektromagnetismus. Maxwells Gleichungen vereinen Elektrizität, Magnetismus und Licht."
+    },
+    {
+      "name": "Walter Scott",
+      "years": "1771–1832",
+      "field": "art",
+      "link": "born",
+      "startYear": 1771,
+      "source": "https://en.wikipedia.org/wiki/Walter_Scott",
+      "aboutEn": "Walter Scott (1771–1832) was born in Edinburgh and became the era's defining historical novelist with Waverley and Ivanhoe. The Scott Monument on Princes Street dominates the city centre skyline.",
+      "aboutDe": "Walter Scott (1771–1832) wurde in Edinburgh geboren und wurde mit Waverley und Ivanhoe zum prägenden historischen Romancier. Das Scott Monument an der Princes Street beherrscht die Skyline."
+    },
+    {
+      "name": "Alexander Graham Bell",
+      "years": "1847–1922",
+      "field": "science",
+      "link": "born",
+      "startYear": 1847,
+      "source": "https://en.wikipedia.org/wiki/Alexander_Graham_Bell",
+      "aboutEn": "Alexander Graham Bell (1847–1922) was born in Edinburgh and later worked in Canada and the United States on speech and telegraphy. He is widely credited among inventors of the telephone.",
+      "aboutDe": "Alexander Graham Bell (1847–1922) wurde in Edinburgh geboren und arbeitete später in Kanada und den USA an Sprache und Telegrafie. Er zählt zu den Erfindern des Telefons."
+    }
+  ],
+  "glasgow": [
+    {
+      "name": "James Watt",
+      "years": "1736–1819",
+      "field": "science",
+      "link": "lived",
+      "startYear": 1736,
+      "source": "https://en.wikipedia.org/wiki/James_Watt",
+      "aboutEn": "James Watt (1736–1819) improved the steam engine with a separate condenser while working in Glasgow and later in Birmingham. Born in Greenock, he instrument-made at the University of Glasgow before partnering with Matthew Boulton.",
+      "aboutDe": "James Watt (1736–1819) verbesserte die Dampfmaschine mit getrenntem Kondensator; er wirkte in Glasgow und später in Birmingham. In Greenock geboren, arbeitete er als Instrumentenbauer an der University of Glasgow."
+    },
+    {
+      "name": "Charles Rennie Mackintosh",
+      "years": "1868–1928",
+      "field": "art",
+      "link": "born",
+      "startYear": 1868,
+      "source": "https://en.wikipedia.org/wiki/Charles_Rennie_Mackintosh",
+      "aboutEn": "Charles Rennie Mackintosh (1868–1928) was born in Glasgow and became the city's defining Art Nouveau architect and designer. The Glasgow School of Art building and tea-room interiors made his geometric rose motif famous.",
+      "aboutDe": "Charles Rennie Mackintosh (1868–1928) wurde in Glasgow geboren und wurde zum prägenden Jugendstil-Architekten der Stadt. Die Glasgow School of Art und Tearoom-Interieurs machten sein Rosenmotiv berühmt."
+    }
+  ],
+  "birmingham": [
+    {
+      "name": "Matthew Boulton",
+      "years": "1728–1809",
+      "field": "science",
+      "link": "lived",
+      "startYear": 1728,
+      "source": "https://en.wikipedia.org/wiki/Matthew_Boulton",
+      "aboutEn": "Matthew Boulton (1728–1809) was a Birmingham manufacturer who partnered with James Watt to commercialise the improved steam engine at Soho Manufactory. He minted coins and belonged to the Lunar Society.",
+      "aboutDe": "Matthew Boulton (1728–1809) war Birminghamer Fabrikant und Partner von James Watt bei der Vermarktung der verbesserten Dampfmaschine in der Soho Manufactory."
+    },
+    {
+      "name": "Joseph Priestley",
+      "years": "1733–1804",
+      "field": "science",
+      "link": "lived",
+      "startYear": 1733,
+      "source": "https://en.wikipedia.org/wiki/Joseph_Priestley",
+      "aboutEn": "Joseph Priestley (1733–1804) was a chemist and dissenting minister who isolated oxygen and lived for years in Birmingham. The 1791 Priestley Riots destroyed his house and laboratory; he later emigrated to Pennsylvania.",
+      "aboutDe": "Joseph Priestley (1733–1804) war Chemiker und dissidentischer Geistlicher; er isolierte Sauerstoff und lebte Jahre in Birmingham. Die Priestley Riots 1791 zerstörten Haus und Labor."
+    }
+  ],
+  "cambridge": [
+    {
+      "name": "Stephen Hawking",
+      "years": "1942–2018",
+      "field": "science",
+      "link": "lived",
+      "startYear": 1942,
+      "source": "https://en.wikipedia.org/wiki/Stephen_Hawking",
+      "aboutEn": "Stephen Hawking (1942–2018) was a theoretical physicist at the University of Cambridge, known for work on black holes and for A Brief History of Time. Despite motor neurone disease he remained a public scientific voice.",
+      "aboutDe": "Stephen Hawking (1942–2018) war theoretischer Physiker an der University of Cambridge, bekannt für Schwarze Löcher und A Brief History of Time."
+    },
+    {
+      "name": "Francis Crick",
+      "years": "1916–2004",
+      "field": "science",
+      "link": "lived",
+      "startYear": 1916,
+      "source": "https://en.wikipedia.org/wiki/Francis_Crick",
+      "aboutEn": "Francis Crick (1916–2004) co-discovered the double-helix structure of DNA with James Watson at Cambridge's Cavendish Laboratory in 1953. Their Nature paper, building on work including Rosalind Franklin's X-ray images, transformed biology. Cambridge remains the geography of that moment.",
+      "aboutDe": "Francis Crick (1916–2004) entdeckte 1953 mit James Watson am Cavendish Laboratory in Cambridge die Doppelhelix-Struktur der DNA. Ihre Nature-Arbeit veränderte die Biologie."
+    },
+    {
+      "name": "Isaac Newton",
+      "years": "1643–1727",
+      "field": "science",
+      "link": "lived",
+      "startYear": 1643,
+      "source": "https://en.wikipedia.org/wiki/Isaac_Newton",
+      "aboutEn": "Isaac Newton studied and held the Lucasian Chair at Cambridge, where he developed calculus, optics experiments and the Principia. Trinity College claims him as the university home of his greatest work.",
+      "aboutDe": "Isaac Newton studierte und hatte den Lucasischen Lehrstuhl in Cambridge, wo er Infinitesimalrechnung, Optik und die Principia entwickelte. Trinity College beansprucht ihn als Universitätsort seines Hauptwerks."
+    }
+  ],
+  "bristol": [
+    {
+      "name": "Paul Dirac",
+      "years": "1902–1984",
+      "field": "science",
+      "link": "born",
+      "startYear": 1902,
+      "source": "https://en.wikipedia.org/wiki/Paul_Dirac",
+      "aboutEn": "Paul Dirac (1902–1984) was born in Bristol and became a founder of quantum mechanics and quantum electrodynamics. The Dirac equation predicted antimatter; he shared the 1933 Nobel Prize in Physics.",
+      "aboutDe": "Paul Dirac (1902–1984) wurde in Bristol geboren und wurde zu einem Begründer der Quantenmechanik. Die Dirac-Gleichung sagte Antimaterie voraus; 1933 Nobelpreis für Physik."
+    },
+    {
+      "name": "Cary Grant",
+      "years": "1904–1986",
+      "field": "art",
+      "link": "born",
+      "startYear": 1904,
+      "source": "https://en.wikipedia.org/wiki/Cary_Grant",
+      "aboutEn": "Cary Grant (1904–1986), born Archibald Leach in Bristol, became a defining Hollywood leading man. Bristol harbourside and the Watershed celebrate his origins; his career unfolded in the United States.",
+      "aboutDe": "Cary Grant (1904–1986), als Archibald Leach in Bristol geboren, wurde zum prägenden Hollywood-Leading-Man. Bristol erinnert an seine Herkunft; seine Karriere entfaltete sich in den USA."
+    }
+  ],
+  "cardiff": [
+    {
+      "name": "Roald Dahl",
+      "years": "1916–1990",
+      "field": "art",
+      "link": "born",
+      "startYear": 1916,
+      "source": "https://en.wikipedia.org/wiki/Roald_Dahl",
+      "aboutEn": "Roald Dahl (1916–1990) was born in Cardiff to Norwegian parents and became one of the world's most-read children's authors, including Charlie and the Chocolate Factory and Matilda. Cardiff celebrates his birthplace.",
+      "aboutDe": "Roald Dahl (1916–1990) wurde in Cardiff als Sohn norwegischer Eltern geboren und wurde einer der meistgelesenen Kinderbuchautoren, darunter Charlie und die Schokoladenfabrik und Matilda."
+    },
+    {
+      "name": "Aneurin Bevan",
+      "years": "1897–1960",
+      "field": "politics",
+      "link": "lived",
+      "startYear": 1897,
+      "source": "https://en.wikipedia.org/wiki/Aneurin_Bevan",
+      "aboutEn": "Aneurin Bevan (1897–1960) was a Welsh Labour politician who, as health minister, led the creation of the National Health Service in 1948. Born in Tredegar, he is tightly linked to South Wales politics and Cardiff as the capital stage of Welsh public life.",
+      "aboutDe": "Aneurin Bevan (1897–1960) war walisischer Labour-Politiker und als Gesundheitsminister treibende Kraft bei der Gründung des NHS 1948. In Tredegar geboren, eng mit südwalisischen Politik und Cardiff verbunden."
+    }
+  ],
+  "belfast": [
+    {
+      "name": "C. S. Lewis",
+      "years": "1898–1963",
+      "field": "art",
+      "link": "born",
+      "startYear": 1898,
+      "source": "https://en.wikipedia.org/wiki/C._S._Lewis",
+      "aboutEn": "C. S. Lewis (1898–1963) was born in Belfast and became a scholar and author of The Chronicles of Narnia. He spent much of his career at Oxford and Cambridge, but Belfast childhood landscapes feed into his fiction.",
+      "aboutDe": "C. S. Lewis (1898–1963) wurde in Belfast geboren und wurde Gelehrter und Autor der Narnia-Chroniken. Er lehrte in Oxford und Cambridge; Belfaster Kindheitslandschaften fließen in seine Fiktion ein."
+    },
+    {
+      "name": "Van Morrison",
+      "years": "1945–",
+      "field": "art",
+      "link": "born",
+      "startYear": 1945,
+      "source": "https://en.wikipedia.org/wiki/Van_Morrison",
+      "aboutEn": "Van Morrison (born 1945) is a singer-songwriter born in Belfast, known for Astral Weeks and Brown Eyed Girl. His lyrics often return to East Belfast streets and the city's musical crossroads of blues, soul and Celtic folk.",
+      "aboutDe": "Van Morrison (* 1945) ist Sänger und Songwriter aus Belfast, bekannt für Astral Weeks und Brown Eyed Girl. Seine Texte kehren oft zu Straßen in East Belfast zurück."
+    }
+  ],
+  "leeds": [
+    {
+      "name": "Barbara Hepworth",
+      "years": "1903–1975",
+      "field": "art",
+      "link": "born",
+      "startYear": 1903,
+      "source": "https://en.wikipedia.org/wiki/Barbara_Hepworth",
+      "aboutEn": "Barbara Hepworth (1903–1975) was born in Wakefield and became a leading modernist sculptor. Leeds City Art Gallery and Yorkshire Sculpture Park hold major works; she later lived in St Ives. For this map she anchors Leeds-region modern art.",
+      "aboutDe": "Barbara Hepworth (1903–1975) wurde in Wakefield geboren und wurde eine führende modernistischer Bildhauerin. Leeds City Art Gallery und Yorkshire Sculpture Park halten Hauptwerke."
+    },
+    {
+      "name": "H. H. Asquith",
+      "years": "1852–1928",
+      "field": "politics",
+      "link": "born",
+      "startYear": 1852,
+      "source": "https://en.wikipedia.org/wiki/H._H._Asquith",
+      "aboutEn": "H. H. Asquith (1852–1928) was born in Morley near Leeds and served as Liberal prime minister from 1908 to 1916, overseeing pre-war reforms and the early First World War.",
+      "aboutDe": "H. H. Asquith (1852–1928) wurde in Morley bei Leeds geboren und war 1908–1916 liberaler Premierminister."
+    }
+  ],
+  "nottingham": [
+    {
+      "name": "D. H. Lawrence",
+      "years": "1885–1930",
+      "field": "art",
+      "link": "born",
+      "startYear": 1885,
+      "source": "https://en.wikipedia.org/wiki/D._H._Lawrence",
+      "aboutEn": "D. H. Lawrence (1885–1930) was born in Eastwood near Nottingham and wrote novels such as Sons and Lovers that drew on Midlands mining communities. Nottinghamshire landscapes remain central to his early fiction.",
+      "aboutDe": "D. H. Lawrence (1885–1930) wurde in Eastwood bei Nottingham geboren und schrieb Romane wie Sons and Lovers über Midlands-Bergbaugemeinden."
+    },
+    {
+      "name": "George Green",
+      "years": "1793–1841",
+      "field": "science",
+      "link": "born",
+      "startYear": 1793,
+      "source": "https://en.wikipedia.org/wiki/George_Green_(mathematician)",
+      "aboutEn": "George Green (1793–1841) was a Nottingham miller and self-taught mathematician whose Essay introduced Green's functions and theorems still used in physics. Green's Windmill in Sneinton is a museum.",
+      "aboutDe": "George Green (1793–1841) war Nottinghamer Müller und Autodidakt; sein Essay führte Greensche Funktionen und Theoreme ein. Greens Windmill in Sneinton ist Museum."
+    }
+  ],
+  "brighton": [
+    {
+      "name": "Martha Gunn",
+      "years": "1726–1815",
+      "field": "art",
+      "link": "lived",
+      "startYear": 1726,
+      "source": "https://en.wikipedia.org/wiki/Martha_Gunn",
+      "aboutEn": "Martha Gunn (1726–1815) was the most famous of Brighton's Georgian dippers who helped fashionable bathers into the sea. Portraits and local lore make her a symbol of early seaside tourism culture rather than fine art; we file her under art for popular cultural history of the resort.",
+      "aboutDe": "Martha Gunn (1726–1815) war die bekannteste der Brighton-Dipperinnen, die badende Gäste ins Meer halfen. Porträts und Lokalüberlieferung machen sie zum Symbol früher Seebad-Kultur."
+    },
+    {
+      "name": "Sir Anthony Berry",
+      "years": "1925–1984",
+      "field": "politics",
+      "link": "lived",
+      "startYear": 1925,
+      "source": "https://en.wikipedia.org/wiki/Anthony_Berry",
+      "aboutEn": "Sir Anthony Berry (1925–1984) was a Conservative MP killed in the Brighton hotel bombing during the 1984 Conservative Party Conference. The attack is a defining modern political event in the city's history.",
+      "aboutDe": "Sir Anthony Berry (1925–1984) war konservativer Abgeordneter und kam beim Bombenanschlag auf das Brighton-Hotel während des Parteitags 1984 ums Leben."
+    }
+  ],
+  "newcastle": [
+    {
+      "name": "George Stephenson",
+      "years": "1781–1848",
+      "field": "science",
+      "link": "lived",
+      "startYear": 1781,
+      "source": "https://en.wikipedia.org/wiki/George_Stephenson",
+      "aboutEn": "George Stephenson (1781–1848) was an engineer of early railways, often called the Father of Railways. He worked in North East collieries and built locomotives including Locomotion No. 1 and Rocket.",
+      "aboutDe": "George Stephenson (1781–1848) war Ingenieur der frühen Eisenbahn, oft Vater der Eisenbahnen genannt. Er arbeitete in Nordost-Zechen und baute Lokomotiven wie Locomotion No. 1 und Rocket."
+    },
+    {
+      "name": "Cardinal Basil Hume",
+      "years": "1923–1999",
+      "field": "politics",
+      "link": "born",
+      "startYear": 1923,
+      "source": "https://en.wikipedia.org/wiki/Basil_Hume",
+      "aboutEn": "Basil Hume (1923–1999) was born in Newcastle upon Tyne and became Cardinal Archbishop of Westminster. A Benedictine monk and public moral voice in late-20th-century Britain, he links North East origins with London church leadership.",
+      "aboutDe": "Basil Hume (1923–1999) wurde in Newcastle upon Tyne geboren und wurde Kardinal-Erzbischof von Westminster. Als Benediktiner verbindet er Nordost-Herkunft mit Londoner Kirchenführung."
+    }
+  ]
+}

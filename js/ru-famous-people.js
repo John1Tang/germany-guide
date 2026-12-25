@@ -1,4 +1,4 @@
-window.RU_FAMOUS_PEOPLE = {
+window.GG_RU_FAMOUS_PEOPLE = {
   "gorno-altaysk": {
     "cityDe": "Gorno-Altaisk",
     "cityEn": "Gorno-Altaysk",

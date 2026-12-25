@@ -1,0 +1,654 @@
+{
+  "regions": {
+    "GB-NE": {
+      "name": "Nordostengland",
+      "nameEn": "North East England",
+      "capital": "Newcastle upon Tyne",
+      "tagline": "Hadrian's Wall country, shipyards and Geordie cities on the Tyne and Wear.",
+      "taglineDe": "Hadrianswall-Land, Werften und Geordie-Städte an Tyne und Wear.",
+      "sights": [
+        [
+          "Hadrianswall",
+          "Hadrian's Wall",
+          "Roman frontier earthworks and forts across Northumberland.",
+          "Römische Grenzbefestigung und Kastelle durch Northumberland."
+        ],
+        [
+          "Durham Cathedral",
+          "Durham Cathedral",
+          "Norman cathedral above the River Wear.",
+          "Normannische Kathedrale über dem River Wear."
+        ],
+        [
+          "Angel of the North",
+          "Angel of the North",
+          "Antony Gormley's steel angel south of Gateshead.",
+          "Antony Gormleys Stahlengel südlich von Gateshead."
+        ]
+      ],
+      "food": [
+        [
+          "Stottie cake",
+          "stottie cake",
+          "Dense flat bread roll from the North East.",
+          "Dichtes flaches Brötchen aus dem Nordosten."
+        ],
+        [
+          "Pan haggerty",
+          "pan haggerty",
+          "Potato, onion and cheese pan bake.",
+          "Kartoffel-Zwiebel-Käse-Pfannengericht."
+        ],
+        [
+          "Singing hinnies",
+          "singing hinnies",
+          "Griddle cakes that 'sing' as they cook.",
+          "Pfannkuchen, die beim Braten 'singen'."
+        ]
+      ]
+    },
+    "GB-NW": {
+      "name": "Nordwestengland",
+      "nameEn": "North West England",
+      "capital": "Manchester",
+      "tagline": "Industrial revolution cities, lakes and Atlantic ports.",
+      "taglineDe": "Städte der Industriellen Revolution, Seen und Atlantikhäfen.",
+      "sights": [
+        [
+          "Lake District",
+          "Lake District",
+          "Mountains and lakes in Cumbria; England's largest national park.",
+          "Berge und Seen in Cumbria; Englands größter Nationalpark."
+        ],
+        [
+          "Manchester Town Hall",
+          "Manchester Town Hall",
+          "Gothic Revival civic palace in Albert Square.",
+          "Neugotisches Rathaus am Albert Square."
+        ],
+        [
+          "Liverpool waterfront",
+          "Liverpool waterfront",
+          "Pier Head with the Three Graces on the Mersey.",
+          "Pier Head mit den Three Graces an der Mersey."
+        ]
+      ],
+      "food": [
+        [
+          "Lancashire hotpot",
+          "Lancashire hotpot",
+          "Lamb and potato stew baked under a potato lid.",
+          "Lamm-Kartoffel-Eintopf unter Kartoffeldecke."
+        ],
+        [
+          "Eccles cake",
+          "Eccles cake",
+          "Flaky pastry filled with currants from Eccles.",
+          "Blätterteiggebäck mit Johannisbeeren aus Eccles."
+        ],
+        [
+          "Black pudding",
+          "black pudding",
+          "Blood sausage strongly linked to Bury markets.",
+          "Blutwurst, stark mit Bury-Märkten verbunden."
+        ]
+      ]
+    },
+    "GB-YH": {
+      "name": "Yorkshire und Humber",
+      "nameEn": "Yorkshire and the Humber",
+      "capital": "Leeds",
+      "tagline": "Wool towns, Dales and a long North Sea coast.",
+      "taglineDe": "Wollstädte, Dales und eine lange Nordseeküste.",
+      "sights": [
+        [
+          "York Minster",
+          "York Minster",
+          "Gothic cathedral at the heart of York.",
+          "Gotische Kathedrale im Zentrum von York."
+        ],
+        [
+          "Yorkshire Dales",
+          "Yorkshire Dales",
+          "Limestone valleys and villages in the national park.",
+          "Kalkstein-Täler und Dörfer im Nationalpark."
+        ],
+        [
+          "Royal Armouries Leeds",
+          "Royal Armouries Museum",
+          "National museum of arms and armour in Leeds.",
+          "Nationalmuseum für Waffen und Rüstungen in Leeds."
+        ]
+      ],
+      "food": [
+        [
+          "Yorkshire pudding",
+          "Yorkshire pudding",
+          "Baked batter traditionally served with roast beef.",
+          "Ausgebackener Teig, traditionell zu Roastbeef."
+        ],
+        [
+          "Parkin",
+          "parkin",
+          "Ginger oatmeal cake linked to Yorkshire Bonfire Night.",
+          "Ingwer-Haferkuchen zu Guy Fawkes in Yorkshire."
+        ],
+        [
+          "Wensleydale cheese",
+          "Wensleydale cheese",
+          "Mild crumbly cheese from the Yorkshire Dales.",
+          "Milder bröckeliger Käse aus den Yorkshire Dales."
+        ]
+      ]
+    },
+    "GB-EM": {
+      "name": "East Midlands",
+      "nameEn": "East Midlands",
+      "capital": "Nottingham",
+      "tagline": "Robin Hood country, lace towns and Peak District edges.",
+      "taglineDe": "Robin-Hood-Land, Spitzenstädte und Ränder des Peak District.",
+      "sights": [
+        [
+          "Peak District",
+          "Peak District",
+          "Britain's first national park, shared with neighbouring regions.",
+          "Britains erster Nationalpark, geteilt mit Nachbarregionen."
+        ],
+        [
+          "Lincoln Cathedral",
+          "Lincoln Cathedral",
+          "Medieval cathedral once among Europe's tallest buildings.",
+          "Mittelalterliche Kathedrale, einst unter Europas höchsten Bauten."
+        ],
+        [
+          "Nottingham Castle",
+          "Nottingham Castle",
+          "Castle site above the city, tied to Robin Hood lore.",
+          "Burghügel über der Stadt, mit Robin-Hood-Sagen verbunden."
+        ]
+      ],
+      "food": [
+        [
+          "Melton Mowbray pork pie",
+          "Melton Mowbray pork pie",
+          "Protected-recipe pork pie from Leicestershire.",
+          "Geschützte Schweinefleischpastete aus Leicestershire."
+        ],
+        [
+          "Stilton cheese",
+          "Stilton cheese",
+          "Blue cheese named for the village; made in designated counties.",
+          "Blauschimmelkäse; Herstellung in festgelegten Counties."
+        ],
+        [
+          "Bakewell pudding",
+          "Bakewell pudding",
+          "Almond-custard pastry from Bakewell in Derbyshire.",
+          "Mandel-Pudding-Gebäck aus Bakewell in Derbyshire."
+        ]
+      ]
+    },
+    "GB-WM": {
+      "name": "West Midlands",
+      "nameEn": "West Midlands",
+      "capital": "Birmingham",
+      "tagline": "Workshop of the world, canals and Shakespeare country.",
+      "taglineDe": "Werkstatt der Welt, Kanäle und Shakespeare-Land.",
+      "sights": [
+        [
+          "Black Country Living Museum",
+          "Black Country Living Museum",
+          "Open-air industrial heritage museum in Dudley.",
+          "Freilichtmuseum zur Industriegeschichte in Dudley."
+        ],
+        [
+          "Stratford-upon-Avon",
+          "Stratford-upon-Avon",
+          "Shakespeare's birthplace town in Warwickshire.",
+          "Geburtsstadt Shakespeares in Warwickshire."
+        ],
+        [
+          "Birmingham canals",
+          "Birmingham canal network",
+          "One of the densest historic canal networks in the UK.",
+          "Eines der dichtesten historischen Kanalnetze im UK."
+        ]
+      ],
+      "food": [
+        [
+          "Balti",
+          "balti",
+          "Pakistani-British curry style strongly linked to Birmingham.",
+          "Pakistani-britische Curry-Art, stark mit Birmingham verbunden."
+        ],
+        [
+          "Pork scratchings",
+          "pork scratchings",
+          "Crispy pork rind snack popular in Midlands pubs.",
+          "Knusprige Schweineschwarte, beliebt in Midlands-Pubs."
+        ],
+        [
+          "Faggots and peas",
+          "faggots and peas",
+          "Meat parcels with mushy peas; Midlands comfort food.",
+          "Fleischklöße mit Erbsenbrei; Midlands-Hausmannskost."
+        ]
+      ]
+    },
+    "GB-EE": {
+      "name": "Ostengland",
+      "nameEn": "East of England",
+      "capital": "Cambridge",
+      "tagline": "Fens, university cities and North Sea shores.",
+      "taglineDe": "Fens, Universitätsstädte und Nordseeküste.",
+      "sights": [
+        [
+          "King's College Chapel",
+          "King's College Chapel",
+          "Perpendicular Gothic chapel on the Cambridge Backs.",
+          "Perpendicular-gotische Kapelle an den Cambridge Backs."
+        ],
+        [
+          "Norwich Cathedral",
+          "Norwich Cathedral",
+          "Norman cathedral with a tall spire in Norwich.",
+          "Normannische Kathedrale mit hohem Turm in Norwich."
+        ],
+        [
+          "Constable Country",
+          "Constable Country",
+          "Stour Valley landscapes painted by John Constable.",
+          "Stour-Valley-Landschaften, gemalt von John Constable."
+        ]
+      ],
+      "food": [
+        [
+          "Cromer crab",
+          "Cromer crab",
+          "Brown crab landed at Cromer on the Norfolk coast.",
+          "Taschenkrebs, angelandet in Cromer an der Norfolk-Küste."
+        ],
+        [
+          "Colchester oysters",
+          "Colchester oysters",
+          "Historic oyster fishery on the Essex coast.",
+          "Historische Austernfischerei an der Essex-Küste."
+        ],
+        [
+          "Saffron cake",
+          "saffron cake",
+          "Cornish-linked saffron loaf also baked in East Anglia traditions.",
+          "Safranbrot in ostanglischen Backtraditionen."
+        ]
+      ]
+    },
+    "GB-LN": {
+      "name": "Greater London",
+      "nameEn": "Greater London",
+      "capital": "London",
+      "tagline": "Capital region on the Thames: government, finance and world museums.",
+      "taglineDe": "Hauptstadtregion an der Themse: Regierung, Finanzen und Weltmuseen.",
+      "sights": [
+        [
+          "Tower of London",
+          "Tower of London",
+          "Norman fortress and former palace on the Thames.",
+          "Normannische Festung und ehemalige Residenz an der Themse."
+        ],
+        [
+          "British Museum",
+          "British Museum",
+          "National museum of human history in Bloomsbury.",
+          "Nationalmuseum zur Menschheitsgeschichte in Bloomsbury."
+        ],
+        [
+          "Westminster Abbey",
+          "Westminster Abbey",
+          "Gothic church of coronations beside Parliament.",
+          "Gotische Krönungskirche neben dem Parlament."
+        ]
+      ],
+      "food": [
+        [
+          "Fish and chips",
+          "fish and chips",
+          "Fried fish with chips; a UK classic with deep London roots.",
+          "Frittierter Fisch mit Pommes; UK-Klassiker mit London-Wurzeln."
+        ],
+        [
+          "Full English breakfast",
+          "full English breakfast",
+          "Eggs, bacon, sausage, beans and toast breakfast plate.",
+          "Frühstücksteller mit Ei, Speck, Wurst, Bohnen und Toast."
+        ],
+        [
+          "Afternoon tea",
+          "afternoon tea",
+          "Tea with sandwiches, scones and cakes in hotel tradition.",
+          "Tee mit Sandwiches, Scones und Kuchen in Hoteltradition."
+        ]
+      ]
+    },
+    "GB-SE": {
+      "name": "Südostengland",
+      "nameEn": "South East England",
+      "capital": "Brighton",
+      "tagline": "Channel coast, Downs and towns within reach of London.",
+      "taglineDe": "Kanalküste, Downs und Städte im Einzugsgebiet Londons.",
+      "sights": [
+        [
+          "Brighton Pavilion",
+          "Royal Pavilion",
+          "John Nash's Indo-Saracenic royal palace in Brighton.",
+          "John Nashs indo-sarazenischer Königspalast in Brighton."
+        ],
+        [
+          "Canterbury Cathedral",
+          "Canterbury Cathedral",
+          "Mother church of the Anglican Communion in Kent.",
+          "Mutterkirche der Anglikanischen Gemeinschaft in Kent."
+        ],
+        [
+          "White Cliffs of Dover",
+          "White Cliffs of Dover",
+          "Chalk cliffs facing the Strait of Dover.",
+          "Kreidefelsen zur Straße von Dover."
+        ]
+      ],
+      "food": [
+        [
+          "Whitstable oysters",
+          "Whitstable oysters",
+          "Oysters from the north Kent coast.",
+          "Austern von der Nordküste Kents."
+        ],
+        [
+          "Gypsy tart",
+          "gypsy tart",
+          "Sweet evaporated-milk tart from Kent school dinners.",
+          "Süßer Milch-Tarte aus Kent."
+        ],
+        [
+          "Sussex pond pudding",
+          "Sussex pond pudding",
+          "Suet pudding with a lemon 'pond' inside.",
+          "Talgteig-Pudding mit Zitronen-'Teich' innen."
+        ]
+      ]
+    },
+    "GB-SW": {
+      "name": "Südwestengland",
+      "nameEn": "South West England",
+      "capital": "Bristol",
+      "tagline": "West Country coasts, moors and Celtic-edged landscapes.",
+      "taglineDe": "West-Country-Küsten, Moore und keltisch geprägte Landschaften.",
+      "sights": [
+        [
+          "Stonehenge",
+          "Stonehenge",
+          "Prehistoric stone circle on Salisbury Plain.",
+          "Prähistorischer Steinkreis auf der Salisbury Plain."
+        ],
+        [
+          "Bath",
+          "City of Bath",
+          "Roman baths and Georgian crescents in a World Heritage city.",
+          "Römische Bäder und georgianische Crescents in der Welterbestadt."
+        ],
+        [
+          "Clifton Suspension Bridge",
+          "Clifton Suspension Bridge",
+          "Brunel's bridge over the Avon Gorge at Bristol.",
+          "Brunels Brücke über die Avon Gorge bei Bristol."
+        ]
+      ],
+      "food": [
+        [
+          "Cornish pasty",
+          "Cornish pasty",
+          "Protected folded pastry with beef and vegetables.",
+          "Geschützte gefaltete Pastete mit Rind und Gemüse."
+        ],
+        [
+          "Clotted cream",
+          "clotted cream",
+          "Thick cream for cream teas, linked to Devon and Cornwall.",
+          "Dicke Sahne zum Cream Tea, mit Devon und Cornwall verbunden."
+        ],
+        [
+          "Cheddar cheese",
+          "Cheddar cheese",
+          "Hard cheese named for Cheddar in Somerset.",
+          "Hartkäse, benannt nach Cheddar in Somerset."
+        ]
+      ]
+    },
+    "GB-SCT": {
+      "name": "Schottland",
+      "nameEn": "Scotland",
+      "capital": "Edinburgh",
+      "tagline": "Highlands, islands and two historic capitals of culture and industry.",
+      "taglineDe": "Highlands, Inseln und zwei historische Zentren von Kultur und Industrie.",
+      "sights": [
+        [
+          "Edinburgh Castle",
+          "Edinburgh Castle",
+          "Fortress on the Castle Rock above the Royal Mile.",
+          "Festung auf dem Castle Rock über der Royal Mile."
+        ],
+        [
+          "Loch Ness",
+          "Loch Ness",
+          "Large Highland loch by Urquhart Castle.",
+          "Großer Highlands-See bei Urquhart Castle."
+        ],
+        [
+          "Kelvingrove Art Gallery",
+          "Kelvingrove Art Gallery and Museum",
+          "Victorian museum and gallery in Glasgow's West End.",
+          "Viktorianisches Museum und Galerie im West End Glasgows."
+        ]
+      ],
+      "food": [
+        [
+          "Haggis",
+          "haggis",
+          "Savoury sheep-offal pudding, often with neeps and tatties.",
+          "Herzhaftes Schafsinnereien-Gericht, oft mit Neeps und Tatties."
+        ],
+        [
+          "Scotch broth",
+          "Scotch broth",
+          "Barley and vegetable soup with lamb or beef.",
+          "Gersten-Gemüsesuppe mit Lamm oder Rind."
+        ],
+        [
+          "Shortbread",
+          "shortbread",
+          "Butter biscuit strongly associated with Scotland.",
+          "Buttergebäck, stark mit Schottland verbunden."
+        ]
+      ]
+    },
+    "GB-WLS": {
+      "name": "Wales",
+      "nameEn": "Wales",
+      "capital": "Cardiff",
+      "tagline": "Bilingual nation of castles, coal valleys and a long Atlantic coast.",
+      "taglineDe": "Zweisprachige Nation mit Burgen, Kohletälern und langer Atlantikküste.",
+      "sights": [
+        [
+          "Cardiff Castle",
+          "Cardiff Castle",
+          "Roman fort, Norman keep and Victorian interiors in Cardiff.",
+          "Römisches Kastell, normannischer Keep und viktorianische Innenräume."
+        ],
+        [
+          "Snowdon / Yr Wyddfa",
+          "Snowdon / Yr Wyddfa",
+          "Highest peak in Wales, in Eryri (Snowdonia).",
+          "Höchster Berg in Wales, in Eryri (Snowdonia)."
+        ],
+        [
+          "Pontcysyllte Aqueduct",
+          "Pontcysyllte Aqueduct",
+          "Thomas Telford's canal aqueduct, a World Heritage site.",
+          "Thomas Telfords Kanal-Aquädukt, Welterbe."
+        ]
+      ],
+      "food": [
+        [
+          "Welsh rarebit",
+          "Welsh rarebit",
+          "Savoury cheese sauce on toast.",
+          "Herzhaftes Käsesoße auf Toast."
+        ],
+        [
+          "Cawl",
+          "cawl",
+          "Traditional Welsh broth with meat and vegetables.",
+          "Traditioneller walisischer Eintopf mit Fleisch und Gemüse."
+        ],
+        [
+          "Bara brith",
+          "bara brith",
+          "Speckled fruit tea bread.",
+          "Geflecktes Früchte-Teebrot."
+        ]
+      ]
+    },
+    "GB-NIR": {
+      "name": "Nordirland",
+      "nameEn": "Northern Ireland",
+      "capital": "Belfast",
+      "tagline": "Causeway Coast, Belfast industry and shared Irish–British history.",
+      "taglineDe": "Causeway Coast, Belfaster Industrie und geteilte irisch-britische Geschichte.",
+      "sights": [
+        [
+          "Giant's Causeway",
+          "Giant's Causeway",
+          "Interlocking basalt columns on the Antrim coast.",
+          "Ineinandergreifende Basaltsäulen an der Antrim-Küste."
+        ],
+        [
+          "Titanic Belfast",
+          "Titanic Belfast",
+          "Museum on the slipways where Titanic was built.",
+          "Museum an den Helgen, wo die Titanic gebaut wurde."
+        ],
+        [
+          "Peace Bridge Derry",
+          "Peace Bridge",
+          "Footbridge across the Foyle in Derry/Londonderry.",
+          "Fußgängerbrücke über den Foyle in Derry/Londonderry."
+        ]
+      ],
+      "food": [
+        [
+          "Ulster fry",
+          "Ulster fry",
+          "Breakfast plate with soda bread, potato bread and fried items.",
+          "Frühstücksteller mit Sodabrot, Kartoffelbrot und Gebratenem."
+        ],
+        [
+          "Irish stew",
+          "Irish stew",
+          "Lamb or mutton stew with potatoes and onions.",
+          "Lamm- oder Hammel-Eintopf mit Kartoffeln und Zwiebeln."
+        ],
+        [
+          "Yellowman",
+          "yellowman",
+          "Honeycomb toffee associated with the Auld Lammas Fair.",
+          "Honigwaben-Karamell vom Auld Lammas Fair."
+        ]
+      ]
+    }
+  },
+  "cities": {
+    "newcastle": {
+      "streetDe": "Grey Street",
+      "streetEn": "Grey Street",
+      "briefDe": "Gebogene georgianische Geschäftsstraße vom Grainger Town-Plan, mit dem Theatre Royal und Blick zur Grey's Monument.",
+      "briefEn": "Curving Georgian commercial street from the Grainger Town plan, with the Theatre Royal and a view to Grey's Monument."
+    },
+    "manchester": {
+      "streetDe": "Deansgate",
+      "streetEn": "Deansgate",
+      "briefDe": "Lange Nord-Süd-Achse durch die Innenstadt mit Backsteinlagern, Glasfassaden und dem Beetham Tower am südlichen Ende.",
+      "briefEn": "Long north–south spine through the centre with brick warehouses, glass fronts and the Beetham Tower at the southern end."
+    },
+    "liverpool": {
+      "streetDe": "Pier Head",
+      "streetEn": "Pier Head",
+      "briefDe": "Uferpromenade an der Mersey vor den Three Graces — Royal Liver, Cunard und Port of Liverpool Building.",
+      "briefEn": "Waterfront promenade on the Mersey in front of the Three Graces — Royal Liver, Cunard and Port of Liverpool Building."
+    },
+    "leeds": {
+      "streetDe": "Briggate",
+      "streetEn": "Briggate",
+      "briefDe": "Historische Einkaufsstraße mit Arkaden, Kaufhäusern und dem Victoria Quarter unter Glasdächern.",
+      "briefEn": "Historic shopping street with arcades, department stores and the glass-roofed Victoria Quarter."
+    },
+    "nottingham": {
+      "streetDe": "Old Market Square",
+      "streetEn": "Old Market Square",
+      "briefDe": "Einer der größten öffentlichen Plätze Großbritanniens vor dem Council House mit dem Löwenbrunnen.",
+      "briefEn": "One of Britain's largest public squares in front of the Council House with the lion statues."
+    },
+    "birmingham": {
+      "streetDe": "New Street",
+      "streetEn": "New Street",
+      "briefDe": "Zentrale Einkaufsmeile zwischen Bahnhof New Street und Victoria Square, modern überdacht und belebt.",
+      "briefEn": "Central shopping street between New Street station and Victoria Square, modern-covered and busy."
+    },
+    "cambridge": {
+      "streetDe": "King's Parade",
+      "streetEn": "King's Parade",
+      "briefDe": "Pflasterstraße vor King's College Chapel mit Fahrrädern, Touristen und Blick auf die gotische Kapellenfassade.",
+      "briefEn": "Paved street in front of King's College Chapel with bikes, visitors and a view of the Gothic chapel front."
+    },
+    "london": {
+      "streetDe": "Parliament Square",
+      "streetEn": "Parliament Square",
+      "briefDe": "Platz zwischen Westminster Abbey, Palace of Westminster und Whitehall mit Statuen und dem Big-Ben-Turm im Blick.",
+      "briefEn": "Square between Westminster Abbey, the Palace of Westminster and Whitehall, with statues and the Big Ben tower in view."
+    },
+    "brighton": {
+      "streetDe": "Madeleine Street / seafront",
+      "streetEn": "Brighton seafront",
+      "briefDe": "Strandpromenade mit Kieselstrand, Palace Pier und Regency-Fassaden entlang der Marine Parade.",
+      "briefEn": "Seafront promenade with shingle beach, the Palace Pier and Regency façades along Marine Parade."
+    },
+    "bristol": {
+      "streetDe": "Harbourside",
+      "streetEn": "Harbourside",
+      "briefDe": "Ehemaliger Hafenbecken-Rand mit Museen, Cafés und Blick zur Clifton-Richtung über das Floating Harbour.",
+      "briefEn": "Former dock edge with museums, cafés and views across the Floating Harbour toward Clifton."
+    },
+    "edinburgh": {
+      "streetDe": "Royal Mile",
+      "streetEn": "Royal Mile",
+      "briefDe": "Mittelalterliche Hauptachse von Edinburgh Castle bergab zur Holyrood — Kopfsteinpflaster, closes und Touristenläden.",
+      "briefEn": "Medieval main spine from Edinburgh Castle down to Holyrood — cobbles, closes and tourist shops."
+    },
+    "glasgow": {
+      "streetDe": "Buchanan Street",
+      "streetEn": "Buchanan Street",
+      "briefDe": "Fußgängerzone der Style Mile mit Sandsteinfassaden, Straßenmusik und Blick zum Royal Concert Hall.",
+      "briefEn": "Pedestrian Style Mile with sandstone façades, buskers and a view toward the Royal Concert Hall."
+    },
+    "cardiff": {
+      "streetDe": "Cardiff Castle / Castle Street",
+      "streetEn": "Castle Street",
+      "briefDe": "Straße am Cardiff Castle mit der bunten Burganlage, Arkaden und dem Wechsel von Altstadt und Civic Centre.",
+      "briefEn": "Street beside Cardiff Castle with the colourful castle complex, arcades and the shift from old town to Civic Centre."
+    },
+    "belfast": {
+      "streetDe": "Donegall Square",
+      "streetEn": "Donegall Square",
+      "briefDe": "Platz um das Sandstein-Rathaus mit Gärten, Straßenbahnen und Blick in die Linen Quarter.",
+      "briefEn": "Square around the sandstone City Hall with gardens, trams and views into the Linen Quarter."
+    }
+  }
+}
