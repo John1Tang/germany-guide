@@ -53,10 +53,10 @@ function sourceLine(p) {
     s.more.map(u => ' · ' + external(u, pageName(u))).join('') + '</p>';
 }
 
-// "爱新觉罗 · Aisin-Gioro": the Chinese or Russian part is marked as such.
+// "爱新觉罗 · Aisin-Gioro": each part is marked with its language (Latin names like the other people's: de).
 const marked = text => String(text).split(' · ').map(part => {
-  const lang = /\p{Script=Han}/u.test(part) ? 'zh' : /\p{Script=Cyrillic}/u.test(part) ? 'ru' : '';
-  return lang ? '<span lang="' + lang + '">' + esc(part) + '</span>' : esc(part);
+  const lang = /\p{Script=Han}/u.test(part) ? 'zh' : /\p{Script=Cyrillic}/u.test(part) ? 'ru' : 'de';
+  return '<span lang="' + lang + '">' + esc(part) + '</span>';
 }).join(' · ');
 
 /* ---------- city page ---------- */
