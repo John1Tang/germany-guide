@@ -101,6 +101,11 @@ function checkHomeFamilies(h, C, where, doc) {
     const counts = names.some((n) => n.count > 0) ? names.filter((n) => n.count != null).map((n) => h.german(n.count)) : [];
     const shown = h.all(box, 'div.bar-row').map((r) => h.visible(h.one(r, 'span.bar-value')));
     if (shown.join() !== counts.join()) h.fail(w, `chart values are [${shown}], data gives [${counts}]`);
+    if (want.length > 1) {
+      const places = linksOf(h, h.one(box, 'p.family-places')).join();
+      const cities = l.cities.map((c) => `${c}.html`).join();
+      if (places !== cities) h.fail(w, `places are [${places}], want [${cities}]`);
+    }
     if (!names.length) {
       // a sourced country says why there is no list, and on which pages that rests
       if (C.config.sourced) {
@@ -120,11 +125,6 @@ function checkHomeFamilies(h, C, where, doc) {
       const own = { ...box, kids: box.kids.filter((k) => k.tag !== 'ol') };
       if (rest.length) h.checkTextSources(C, `${w} list`, own, rest);
       else if (h.all(own, 'p.text-source').length) h.fail(w, 'a source line below the list, but no further source in the data');
-    }
-    if (want.length > 1) {
-      const places = linksOf(h, h.one(box, 'p.family-places')).join();
-      const cities = l.cities.map((c) => `${c}.html`).join();
-      if (places !== cities) h.fail(w, `places are [${places}], want [${cities}]`);
     }
   }
 }

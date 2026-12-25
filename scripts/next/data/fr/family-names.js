@@ -6085,7 +6085,7 @@ window.GG_FR_FAMILY_NAMES = {
     "originDe": "Raphaël Carrère verdiente sein Geld als großer Zuckerhändler. 1905 zog er mit seiner Frau Amélie und fünf Töchtern in ein Haus in der Rue de Paris.",
     "originEn": "Raphaël Carrère made his money as a major sugar merchant. In 1905 he moved into a house in Rue de Paris with his wife Amélie and five daughters.",
     "aboutDe": "Schon in den 1820er-Jahren stand hier ein Holzhaus, das nur ein Erdgeschoss hatte. Ab 1908 kam ein Stockwerk dazu, und so entstand die heutige Maison Carrère. Seit 1998 steht sie unter Denkmalschutz. Der Gemeindeverband CINOR ist seit 2001 Eigentümer. Wo früher die Zuckerhändlerfamilie wohnte, sitzt jetzt das Tourismusbüro. Das Haus kann man besichtigen.",
-    "aboutEn": "As early as the 1820s a wooden house with only a ground floor stood here. From 1908 an upper floor was added, and that created today’s Maison Carrère. It has been a listed monument since 1998. The intercommunal body CINOR has owned it since 2001. Where the sugar merchant’s family once lived, the tourist office now works. The house is open to visitors.",
+    "aboutEn": "As early as the 1820s a wooden house with only a ground floor stood here. From 1908 an upper floor was added, and that created today’s Maison Carrère. It has been a listed monument since 1998. The intercommunal body CINOR has owned it since 2001. Where the sugar merchant’s family once lived, the tourist office is now based. The house is open to visitors.",
     "source": "https://fr.wikipedia.org/wiki/Maison_Carrère",
     "sourceLabel": "Wikipedia (fr): Maison Carrère",
     "sources": [
