@@ -240,7 +240,7 @@ def export_one(job):
                     raise
     except Exception as error:
         raise RuntimeError(f"cannot encode {src}: {error}") from None
-    return {"file": str(target), "sha": sha(data), "w": w, "h": h, "encoded": made}
+    return {"file": str(target), "sha": sha(data), "w": w, "h": h, "full": width, "encoded": made}
 
 
 def verify_one(job):

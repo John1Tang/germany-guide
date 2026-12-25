@@ -255,7 +255,7 @@ function python(mode, jobs) {
   if (run.status !== 0) fail('photos.py ' + mode + ' failed' + (run.error ? ': ' + run.error.message : ' (see above)'));
   return JSON.parse(run.stdout);
 }
-const encoded = new Map(); // the next/img file a photo would have got -> {file (in the cache), sha, w, h, encoded}
+const encoded = new Map(); // the next/img file a photo would have got -> {file (in the cache), sha, w, h, full (original width), encoded}
 let encodeSeconds = 0;
 function encodePhotos() {
   const from = Date.now();
@@ -411,8 +411,10 @@ console.log('photos: ' + flat.size + ' used, ' + written.size + ' files written;
 const byWidth = {};
 for (const { width } of photos.values()) byWidth[width] = (byWidth[width] || 0) + 1;
 console.log('photos at each width (px: count): ' + Object.entries(byWidth).map(([w, n]) => w + ': ' + n).join(', '));
-console.log('photos below a sharpness bar, no wider file is possible: '
-  + [...photos.values()].filter((p) => p.width < p.exact).length + ' of ' + photos.size);
+const below = [...photos.values()].filter((p) => p.width < p.exact);
+const capped = below.filter((p) => encoded.get(p.pick.file).full > p.width).length;
+console.log('photos below a sharpness bar: ' + below.length + ' of ' + photos.size + '; the original is no wider: '
+  + (below.length - capped) + '; the original is wider, held at the next/img file\'s width: ' + capped);
 console.log('photo quality: ' + QUALITY + '; encoded now: ' + [...encoded.values()].filter((e) => e.encoded).length
   + ', from the cache: ' + [...encoded.values()].filter((e) => !e.encoded).length + ' (' + encodeSeconds.toFixed(1) + ' s, '
   + WORKERS + ' workers)');
