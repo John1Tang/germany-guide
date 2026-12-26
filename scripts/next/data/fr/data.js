@@ -3942,12 +3942,16 @@ window.GG_FR_DATA = {
     "img": "next/photos/fr/basse-terre-street.jpg",
     "title": "Stadtzentrum",
     "titleEn": "Town centre",
-    "briefing": "Cours Nolivos was once a stretch of the main street. Around 1765 Governor Nolivos had tall tamarind trees planted here, and rich merchants wanted to live there. Some of their houses are still standing. The square owes its present width to a fire: in 1844 the town lost 46 houses. People sit on benches between two rows of trees, with the town hall at the northern end.",
-    "briefingDe": "Der Cours Nolivos war einmal ein Stück der Hauptstraße. Um 1765 ließ Gouverneur Nolivos hier hohe Tamarinden pflanzen, und reiche Kaufleute wollten dort wohnen. Einige ihrer Häuser stehen noch. Dass der Platz heute so breit ist, liegt an einem Brand: 1844 verlor die Stadt 46 Häuser. Man sitzt auf Bänken zwischen zwei Baumreihen, am Nordende steht das Rathaus.",
+    "briefing": "Green hills rise behind the colourful houses of the centre. The pointed tower belongs to the cathedral, whose rounded gable with a cross can be seen on the left of the picture. In 2004 an earthquake shook the tower. During the restoration its sheet-metal roof was replaced with one of wooden shingles. With the houses it was the other way round: on the old Maison Liensol, for example, sheet metal replaced the wooden shingles.",
+    "briefingDe": "Hinter den bunten Häusern im Zentrum liegen grüne Hügel. Der spitze Turm gehört zur Kathedrale, deren runden Giebel mit Kreuz man links im Bild sieht. 2004 erschütterte ein Erdbeben den Turm. Bei der Restaurierung bekam er statt des Blechdachs ein Dach aus Holzschindeln. Bei den Häusern war es umgekehrt: Auf der alten Maison Liensol zum Beispiel ersetzte Blech die Holzschindeln.",
     "sources": [
      {
-      "name": "POP (Ministère de la Culture): Place du Cours-Nolivos",
-      "url": "https://pop.culture.gouv.fr/notice/merimee/IA97100994"
+      "name": "POP (Ministère de la Culture): clocher de la cathédrale Notre-Dame de Guadeloupe",
+      "url": "https://pop.culture.gouv.fr/notice/merimee/IA97101003"
+     },
+     {
+      "name": "POP (Ministère de la Culture): Maison Liensol",
+      "url": "https://pop.culture.gouv.fr/notice/merimee/IA97100920"
      }
     ]
    },
