@@ -2,15 +2,14 @@
 // Country config for next/fr/. Read through lib/data.js; see lib/data.js and build.js.
 // France is not in today's site: its data and its map live in scripts/next/data/fr/.
 
-// Lambert conformal conic: for Europe the parameters of the official Lambert-93 (standard parallels
-// 44° and 49° N, origin 46.5° N 3° E), one local cone for each overseas inset. Scale and offset, and
-// the inset frames below, are the numbers the map script writes with scripts/next/data/fr/map.svg.
+// Projections of the map (scripts/next/build-map-fr.py writes these numbers): Lambert conformal
+// conic on a sphere, one for the main map and one for each of the five overseas insets.
 const R = Math.PI / 180;
 function lambert(par1, par2, lat0, lon0, scale, tx, ty) {
   const t = lat => Math.tan(Math.PI / 4 + lat * R / 2);
   const n = Math.log(Math.cos(par1 * R) / Math.cos(par2 * R)) / Math.log(t(par2) / t(par1));
-  const f = Math.cos(par1 * R) * t(par1) ** n / n;
-  const rho = lat => f / t(lat) ** n;
+  const F = Math.cos(par1 * R) * t(par1) ** n / n;
+  const rho = lat => F / t(lat) ** n;
   return (lon, lat) => {
     const theta = n * (lon - lon0) * R, r = rho(lat);
     return [tx + scale * r * Math.sin(theta), ty - scale * (rho(lat0) - r * Math.cos(theta))];
@@ -40,21 +39,35 @@ module.exports = {
   graticule: {
     lonStep: 2, latStep: 2,
     areas: [
-      { bbox: [0, 0, 1000, 800], lon: [-12, 16], lat: [38, 54], project: lambert(44, 49, 46.5, 3, 4000, 600, 400) },
-      // insets, below their title lines: Guadeloupe, Martinique, French Guiana, Réunion, Mayotte
-      { bbox: [10, 30, 160, 160], lon: [-64, -59], lat: [14, 18], lonStep: 0.5, latStep: 0.5, project: lambert(15.7, 16.7, 16.2, -61.55, 4500, 85, 95) },
-      { bbox: [10, 188, 160, 318], lon: [-63, -59], lat: [13, 16.5], lonStep: 0.5, latStep: 0.5, project: lambert(14.3, 15, 14.65, -61, 8000, 85, 253) },
-      { bbox: [10, 346, 160, 476], lon: [-57, -49], lat: [0, 8], lonStep: 2, latStep: 2, project: lambert(3, 5, 4, -53, 1500, 85, 411) },
-      { bbox: [10, 504, 160, 634], lon: [53, 58], lat: [-23, -19], lonStep: 0.5, latStep: 0.5, project: lambert(-21.4, -20.9, -21.1, 55.5, 7000, 85, 569) },
-      { bbox: [10, 662, 160, 792], lon: [43, 47], lat: [-14.5, -11], lonStep: 0.25, latStep: 0.25, project: lambert(-13, -12.6, -12.83, 45.17, 12000, 85, 727) }
+      { bbox: [290, 0, 1065, 720], lon: [-7.03, 13.19], lat: [39.88, 52.78], project: lambert(44, 49, 46.5, 3, 3939.2118, 674.0142, 357.5064) },
+      { bbox: [7, 36, 283, 141], lon: [-62.6, -60.41], lat: [15.69, 16.64], lonStep: 2, latStep: 2, project: lambert(15.9, 16.4, 16.2, -61.4, 8431.1297, 159.2893, 84.0725) },
+      { bbox: [7, 178, 283, 283], lon: [-62.43, -59.72], lat: [14.18, 15.37], lonStep: 2, latStep: 5, project: lambert(14.45, 14.85, 14.65, -61.0, 6763.4001, 153.7114, 245.4847) },
+      { bbox: [7, 320, 283, 425], lon: [-59.39, -46.88], lat: [1.31, 6.9], lonStep: 5, latStep: 5, project: lambert(3.0, 5.0, 4.0, -53.0, 1424.0287, 148.3203, 375.3324) },
+      { bbox: [7, 462, 283, 567], lon: [54.34, 56.74], lat: [-21.53, -20.52], lonStep: 5, latStep: 1, project: lambert(-21.3, -20.95, -21.1, 55.5, 7950.904, 139.8428, 524.6823) },
+      { bbox: [7, 604, 283, 709], lon: [44.57, 45.77], lat: [-13.1, -12.58], lonStep: 5, latStep: 1, project: lambert(-12.95, -12.7, -12.82, 45.15, 15132.9726, 140.7084, 651.3087) }
     ]
   },
-  // [lon, lat] from Wikidata coordinate location (P625), read 25 Dec 2026
+  // [longitude, latitude]: Wikidata P625 of each commune, read 2026-12-25
   cityLonLat: {
-    paris: [2.3522, 48.8567], lyon: [4.835, 45.7675], marseille: [5.3764, 43.2967], toulouse: [1.4433, 43.6044],
-    nice: [7.2683, 43.7019], nantes: [-1.5539, 47.2172], montpellier: [3.8772, 43.6109], strasbourg: [7.7522, 48.5733],
-    bordeaux: [-0.5794, 44.8378], lille: [3.0575, 50.6319], rennes: [-1.6808, 48.1142], dijon: [5.0419, 47.3231],
-    orleans: [1.9042, 47.9022], rouen: [1.1025, 49.4431], ajaccio: [8.7364, 41.9256], 'basse-terre': [-61.7328, 15.9969],
-    'fort-de-france': [-61.0667, 14.6], cayenne: [-52.335, 4.9386], 'saint-denis': [55.448, -20.8789], mamoudzou: [45.2317, -12.7814]
-  }
+    'paris': [2.352222, 48.856667],
+    'marseille': [5.376389, 43.296667],
+    'lyon': [4.835, 45.7675],
+    'toulouse': [1.443333, 43.604444],
+    'nice': [7.268333, 43.701944],
+    'nantes': [-1.553889, 47.217222],
+    'montpellier': [3.877231, 43.610919],
+    'strasbourg': [7.752222, 48.573333],
+    'bordeaux': [-0.579444, 44.837778],
+    'lille': [3.0575, 50.631944],
+    'rennes': [-1.680833, 48.114167],
+    'rouen': [1.1025, 49.443056],
+    'dijon': [5.041944, 47.323056],
+    'orleans': [1.904167, 47.902222],
+    'ajaccio': [8.736389, 41.925556],
+    'basse-terre': [-61.732778, 15.996944],
+    'fort-de-france': [-61.066667, 14.6],
+    'cayenne': [-52.335, 4.938611],
+    'saint-denis': [55.448056, -20.878889],
+    'mamoudzou': [45.231667, -12.781389]
+  },
 };

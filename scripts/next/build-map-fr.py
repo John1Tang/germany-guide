@@ -97,15 +97,17 @@ INSETS = [
     ('FR-974', 'saint-denis', (-21.3, -20.95), -21.1, 55.5),
     ('FR-976', 'mamoudzou', (-12.95, -12.7), -12.82, 45.15),
 ]
+# smallest longitude step of an inset (default 1): 61° W runs through Martinique, its number covered the south tip
+LON_STEP = {'FR-972': 2}
 # names exactly as js/world-geojson.js has them (check.js tests each against that outline)
 NEIGHBOURS = [('GBR', 'Vereinigtes Königreich', -0.9, 51.35), ('BEL', 'Belgien', 4.6, 50.55),
               ('LUX', 'Luxemburg', 6.1, 49.8), ('DEU', 'Deutschland', 8.3, 49.5), ('CHE', 'Schweiz', 8.0, 46.85),
               ('ITA', 'Italien', 8.1, 44.9), ('ESP', 'Spanien', -0.8, 42.1)]
 SEAS = [(['Atlantik'], -3.7, 46.2), (['Golf von', 'Biskaya'], -3.2, 44.8), (['Ärmelkanal'], -1.7, 50.05),
-        (['Mittelmeer'], 5.4, 42.3), (['Nordsee'], 2.6, 51.5)]
+        (['Mittelmeer'], 5.35, 42.45), (['Nordsee'], 2.6, 51.5)]
 
 HEIGHT = 720
-COLUMN = 276                        # width of the inset column
+COLUMN = 290                        # width of the inset column (Fort-de-France at phone size needs it)
 FRAME_X, FRAME_Y, FRAME_GAP = 6, 8, 8
 FRAME_W, FRAME_H = COLUMN - 12, 134
 TITLE_BAND = 28
@@ -316,11 +318,11 @@ def inset(index, spec, regions, view_width):
         if move_x and move_y:
             # the smallest move that also brings a whole degree well inside, one axis at a time
             here = Lambert(*parallels, lat0, lon0, scale, tx, ty)
-            sx = move_for_line(here, bbox, 0, move_x, font)
+            sx = move_for_line(here, bbox, 0, move_x, font, LON_STEP.get(region, 1))
             sy = move_for_line(here, bbox, 1, move_y, font)
             if sx is not None and sy is not None:
                 lcc = Lambert(*parallels, lat0, lon0, scale, tx + sx, ty + sy)
-                steps = step_for(lcc, bbox, 0, font), step_for(lcc, bbox, 1, font)
+                steps = step_for(lcc, bbox, 0, font, LON_STEP.get(region, 1)), step_for(lcc, bbox, 1, font)
                 if all(steps):
                     break
         scale *= 0.96
@@ -357,15 +359,15 @@ def room_for_lines(lcc, bbox, axis, step, font):
         yield bbox[axis] + before - min(across), bbox[axis + 2] - after - max(across)
 
 
-def move_for_line(lcc, bbox, axis, allowed, font):
+def move_for_line(lcc, bbox, axis, allowed, font, least=1):
     """The smallest allowed move that brings a whole-degree line well inside, or None."""
-    moves = [min(max(0, m[0]), m[1]) for m in (overlap(allowed, r) for r in room_for_lines(lcc, bbox, axis, 1, font)) if m]
+    moves = [min(max(0, m[0]), m[1]) for m in (overlap(allowed, r) for r in room_for_lines(lcc, bbox, axis, least, font)) if m]
     return min(moves, key=abs, default=None)
 
 
-def step_for(lcc, bbox, axis, font):
+def step_for(lcc, bbox, axis, font, least=1):
     """The widest whole-degree step that draws a line well inside the inset, or None."""
-    for step in (5, 2, 1):
+    for step in (s for s in (5, 2, 1) if s >= least):
         if any(lo <= 0.5 and hi >= -0.5 for lo, hi in room_for_lines(lcc, bbox, axis, step, font)):
             return step
     return None
