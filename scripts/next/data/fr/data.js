@@ -61,7 +61,7 @@ window.GG_FR_DATA = {
      "en": "Chauvet Cave and its replica",
      "note": "Around a thousand paintings and engravings, 447 pictures of animals among them, came to light in 1994. To spare the cave the fate of Lascaux, an expert report advised against opening it. Since 2015 visitors have seen a replica a few kilometres away.",
      "noteDe": "Rund tausend Malereien und Gravuren, darunter 447 Tierbilder, kamen 1994 ans Licht. Damit es der Höhle nicht wie Lascaux ergeht, riet ein Gutachten davon ab, sie zu öffnen. Besucher sehen seit 2015 einen Nachbau, einige Kilometer entfernt.",
-     "img": "next/photos/fr/fr-ara-sight2.jpg",
+     "img": null,
      "sources": [
       {
        "name": "Wikipedia (fr): Grotte Chauvet",
