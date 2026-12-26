@@ -7,7 +7,7 @@ window.GG_FR_CITY_LIFE = {
    "mainstreamEn": "Around 8 December Lyon celebrates the Fête des Lumières, its festival of lights, for four days. October belongs to the cinema: the Institut Lumière has run its own film festival since 2009. It also has a museum in Antoine Lumière’s former home.",
    "subDe": "Im Viertel États-Unis steht man mitten auf der Straße im Museum: 25 Wandbilder, jedes über 200 Quadratmeter groß, bedecken dort die Giebel der Wohnblocks. Den Anstoß gaben die Bewohner. Achtzehn Bilder zeigen das Werk des Lyoner Architekten Tony Garnier.",
    "subEn": "In the États-Unis district you can stand in the street and be in a museum: 25 murals, each more than 200 square metres in size, cover the gable ends of the blocks of flats. The residents got it started. Eighteen of the murals show the work of the Lyon architect Tony Garnier.",
-   "img": null,
+   "img": "next/photos/fr/lyon-culture.jpg",
    "vocab": [
     {
      "de": "die Handpuppe",
@@ -56,7 +56,7 @@ window.GG_FR_CITY_LIFE = {
   "politics": {
    "rulesDe": "Bürgermeister ist der Grüne Grégory Doucet, im März 2026 für eine zweite Amtszeit wiedergewählt. Vieles regelt aber die Métropole de Lyon: Sie ist für 58 Gemeinden zuständig und übernimmt dort die Aufgaben eines Départements. Seit dem 26. März 2026 steht mit Véronique Sarselli (Les Républicains) erstmals eine Frau an ihrer Spitze. Auf der Presqu’île ist der Verkehr seit Juni 2025 beschränkt; seit dem 9. Dezember 2026 dürfen Autos montags bis freitags von 6 bis 20 Uhr wieder hinein.",
    "rulesEn": "The mayor is the Green politician Grégory Doucet, re-elected in March 2026 for a second term. Much is decided, however, by the Métropole de Lyon, which covers 58 communes and also has the powers of a department. Since 26 March 2026 it has been headed for the first time by a woman, Véronique Sarselli (Les Républicains). On the Presqu’île, traffic has been restricted since June 2025; since 9 December 2026 cars have been allowed back in from 6 am to 8 pm, Monday to Friday.",
-   "img": null,
+   "img": "next/photos/fr/lyon-politics.jpg",
    "vocab": [
     {
      "de": "die Amtszeit",
@@ -290,7 +290,7 @@ window.GG_FR_CITY_LIFE = {
     }
    ],
    "sixYearPrimary": false,
-   "img": null,
+   "img": "next/photos/fr/lyon-education.jpg",
    "vocab": [
     {
      "de": "das Gesetz",
@@ -338,7 +338,7 @@ window.GG_FR_CITY_LIFE = {
    "mainstreamEn": "The opera performs in two houses. One of them is the Auditorium of 1998, with 1,611 seats. For big concerts there is the Zénith, which holds about 9,000 people. The centre Le Consortium shows contemporary art.",
    "subDe": "Les Tanneries entstand 1998 durch eine Besetzung und verwaltet sich selbst, seit 2016 in einem Lagerhaus, das die Stadt bereitstellt. Auch das Quartier libre des Lentillères ist ein Freiraum: Dort pflegte man 2025 seit fünfzehn Jahren einen gemeinsamen Garten. Bands proben in den sieben Studios von La Vapeur, und in zwei Sälen gibt es Konzerte.",
    "subEn": "Les Tanneries, born as a squat in 1998, runs itself, since 2016 in a warehouse provided by the city. The Quartier libre des Lentillères is another free space: by 2025 people there had been tending a shared garden for fifteen years. Bands rehearse in the seven studios of La Vapeur, which also has two concert halls.",
-   "img": null,
+   "img": "next/photos/fr/dijon-culture.jpg",
    "vocab": [
     {
      "de": "das Grabmal",
@@ -392,7 +392,7 @@ window.GG_FR_CITY_LIFE = {
   "politics": {
    "rulesDe": "Bürgermeisterin Nathalie Koenders von den Sozialisten wurde im März 2026 wiedergewählt. Im zweiten Wahlgang bekam ihre Liste 58,41 Prozent und 47 Sitze im Stadtrat. Seit dem 9. November 2026 leitet sie auch den Gemeindeverband Dijon Métropole. Ihr Vorgänger dort, François Rebsamen, wechselte in den Senat. Im Alltag gilt: Die Rue de la Liberté ist nur für Fußgänger da.",
    "rulesEn": "Mayor Nathalie Koenders, a Socialist, was re-elected in March 2026. In the second round her list won 58.41 percent and 47 seats on the city council. Since 9 November 2026 she has also headed Dijon Métropole, the joint authority of the city and its neighbours. Her predecessor there, François Rebsamen, moved to the Senate. One everyday rule: Rue de la Liberté is for pedestrians only.",
-   "img": null,
+   "img": "next/photos/fr/dijon-politics.jpg",
    "vocab": [
     {
      "de": "der zweite Wahlgang",
@@ -612,7 +612,7 @@ window.GG_FR_CITY_LIFE = {
     }
    ],
    "sixYearPrimary": false,
-   "img": null,
+   "img": "next/photos/fr/dijon-education.jpg",
    "vocab": [
     {
      "de": "der Weinbau",
@@ -660,7 +660,7 @@ window.GG_FR_CITY_LIFE = {
    "mainstreamEn": "Since 2006 Les Champs Libres has brought a large library, the Musée de Bretagne and the Espace des sciences with its planetarium under one roof. The opera house of 1836 has 642 seats and is one of the smallest in France. Street arts are the business of the festival Les Tombées de la nuit, founded in 1980.",
    "subDe": "Konzerte gibt es im Ubu, wo auch schon die Trans Musicales stattfanden. Parallel zu dem großen Festival läuft noch ein zweites, Bars en Trans. Street-Art sieht man draußen: Die Biennale Teenage Kicks bringt seit 2013 neue Wandbilder an die Fassaden.",
    "subEn": "There are concerts at the Ubu, which has also hosted the Trans Musicales. A second festival, Bars en Trans, runs alongside the big one. Street art is outdoors: the Teenage Kicks biennial has been putting new murals on the city’s walls since 2013.",
-   "img": null,
+   "img": "next/photos/fr/rennes-culture.jpg",
    "vocab": [
     {
      "de": "die Entdeckung",
@@ -715,7 +715,7 @@ window.GG_FR_CITY_LIFE = {
   "politics": {
    "rulesDe": "Im März 2026 wählte Rennes einen neuen Stadtrat. Die Sozialistin Nathalie Appéré blieb Bürgermeisterin und begann mit einer linken und grünen Mehrheit ihre dritte Amtszeit. Im April wurde sie außerdem als Präsidentin von Rennes Métropole wiedergewählt, dem Verband von 43 Gemeinden. In Bus und Metro fahren Kinder unter 12 Jahren gratis. Ab 5 Jahren brauchen sie aber eine KorriGo-Karte und müssen sie bei jeder Fahrt ans Lesegerät halten.",
    "rulesEn": "In March 2026 Rennes elected a new city council. The Socialist Nathalie Appéré stayed on as mayor and began her third term with a left and green majority. In April she was also re-elected president of Rennes Métropole, the association of 43 communes. Children under 12 travel free on the buses and the metro. From the age of 5, however, they need a KorriGo card and have to tap it on every journey.",
-   "img": null,
+   "img": "next/photos/fr/rennes-politics.jpg",
    "vocab": [
     {
      "de": "der Stadtrat",
@@ -953,7 +953,7 @@ window.GG_FR_CITY_LIFE = {
     }
    ],
    "sixYearPrimary": false,
-   "img": null,
+   "img": "next/photos/fr/rennes-education.jpg",
    "vocab": [
     {
      "de": "die Naturwissenschaft",
@@ -1005,7 +1005,7 @@ window.GG_FR_CITY_LIFE = {
    "mainstreamEn": "The Musée des Beaux-Arts was founded in 1797. In France only the Louvre has more pastels. Every two years in September, river boats moor at the quays for the Festival de Loire. The event has existed since 2003, and admission is free.",
    "subDe": "Im Konzertsaal L’Astrolabe treten aktuelle Bands auf. Das Team gründete 2016 auch Hop Pop Hop, ein Festival für musikalische Entdeckungen. Auf der Straße begann M. Chat: Die gelbe Katze des Künstlers Thoma Vuille tauchte 1997 zum ersten Mal in Orléans auf.",
    "subEn": "Current bands play at the concert hall L’Astrolabe. In 2016 its team also set up Hop Pop Hop, a festival for discovering new music. M. Chat began on the street: the yellow cat by the artist Thoma Vuille first appeared in Orléans in 1997.",
-   "img": null,
+   "img": "next/photos/fr/orleans-culture.jpg",
    "vocab": [
     {
      "de": "die Befreiung",
@@ -1059,7 +1059,7 @@ window.GG_FR_CITY_LIFE = {
   "politics": {
    "rulesDe": "Im März 2026 wurde Bürgermeister Serge Grouard wiedergewählt; es ist seine fünfte Amtszeit. Seine Liste bekam im zweiten Wahlgang 57,81 Prozent. Der Stadtrat hat 55 Sitze und wird für sechs Jahre gewählt. Die Opposition besteht nur aus Linken und Grünen. Grouard leitet auch den Gemeindeverband Orléans Métropole. Im Sommer wichtig: Baden in der Loire ist streng verboten.",
    "rulesEn": "In March 2026 mayor Serge Grouard was re-elected; this is his fifth term. His list won 57.81 percent in the second round. The city council has 55 seats and is elected for six years. The left and the Greens are the only opposition. Grouard also heads Orléans Métropole, the joint authority of the city and its neighbours. Worth knowing in summer: swimming in the Loire is strictly forbidden.",
-   "img": null,
+   "img": "next/photos/fr/orleans-politics.jpg",
    "vocab": [
     {
      "de": "die Amtszeit",
@@ -1292,7 +1292,7 @@ window.GG_FR_CITY_LIFE = {
     }
    ],
    "sixYearPrimary": false,
-   "img": null,
+   "img": "next/photos/fr/orleans-education.jpg",
    "vocab": [
     {
      "de": "der Papst",
@@ -1410,7 +1410,7 @@ window.GG_FR_CITY_LIFE = {
   "politics": {
    "rulesDe": "Bürgermeister ist Stéphane Sbraggia. Seine Liste „Forza Aiacciu“ gewann den zweiten Wahlgang am 22. März 2026 mit 46,51 Prozent und bekam 36 Sitze im Stadtrat. Im April wählte ihn auch der Gemeindeverband CAPA wieder zum Präsidenten. Für ganz Korsika gibt es seit 2018 eine einzige Gebietskörperschaft mit eigener Versammlung statt einer Region und zwei Départements. Im Alltag praktisch: Von 12 bis 14 Uhr parkt man auf der Straße kostenlos.",
    "rulesEn": "The mayor is Stéphane Sbraggia. His list, Forza Aiacciu, won the second round on 22 March 2026 with 46.51 percent and took 36 seats on the city council. In April the CAPA, the association of local municipalities, also re-elected him as its president. Since 2018 a single authority with its own assembly has covered all of Corsica, replacing one region and two departments. Handy in daily life: street parking is free from 12 to 2 pm.",
-   "img": null,
+   "img": "next/photos/fr/ajaccio-politics.jpg",
    "vocab": [
     {
      "de": "der zweite Wahlgang",
@@ -1644,7 +1644,7 @@ window.GG_FR_CITY_LIFE = {
     }
    ],
    "sixYearPrimary": false,
-   "img": null,
+   "img": "next/photos/fr/ajaccio-education.jpg",
    "vocab": [
     {
      "de": "die Krankenpflegeschule",
@@ -1684,7 +1684,7 @@ window.GG_FR_CITY_LIFE = {
    "mainstreamEn": "The Opéra national du Rhin was formed in 1972, when the ensembles of Strasbourg, Mulhouse and Colmar merged. The museum of modern and contemporary art devotes a central space to Hans Arp, who was born in Strasbourg.",
    "subDe": "Konzerte gibt es im Bahnhofsviertel in der Laiterie, auf einem alten Industriegelände. In der Choucrouterie rennen die Schauspieler der satirischen Revue den ganzen Abend von einer Bühne zur anderen.",
    "subEn": "In the station quarter there are concerts at La Laiterie, on an old industrial site. At the Choucrouterie the actors in the satirical revue run from one stage to the other all evening.",
-   "img": null,
+   "img": "next/photos/fr/strasbourg-culture.jpg",
    "vocab": [
     {
      "de": "der Abgeordnete",
@@ -1733,7 +1733,7 @@ window.GG_FR_CITY_LIFE = {
   "politics": {
    "rulesDe": "Seit März 2026 ist Catherine Trautmann vom sozialistischen PS wieder Bürgermeisterin, 25 Jahre nachdem sie das Amt abgegeben hatte. Der Stadtrat hat 65 Sitze. Trautmann leitet auch die Eurométropole, zu der 33 Gemeinden gehören. Autos mit der Plakette Crit’Air 4 dürfen seit 2024 nur noch mit Ausnahmegenehmigung in die Umweltzone. Der Karfreitag und der 26. Dezember sind hier Feiertage, anders als im übrigen Frankreich.",
    "rulesEn": "Catherine Trautmann of the Socialist PS has been mayor again since March 2026, 25 years after she last held the office. The city council has 65 seats. Trautmann also heads the Eurométropole, which has 33 communes. Since 2024, cars with a Crit’Air 4 sticker have needed an exemption to enter the low-emission zone. Good Friday and 26 December are public holidays here, unlike in the rest of France.",
-   "img": null,
+   "img": "next/photos/fr/strasbourg-politics.jpg",
    "vocab": [
     {
      "de": "der Stadtrat",
@@ -1961,7 +1961,7 @@ window.GG_FR_CITY_LIFE = {
     }
    ],
    "sixYearPrimary": false,
-   "img": null,
+   "img": "next/photos/fr/strasbourg-education.jpg",
    "vocab": [
     {
      "de": "der Nobelpreis",
@@ -2009,7 +2009,7 @@ window.GG_FR_CITY_LIFE = {
    "mainstreamEn": "The opera house was built from 1907 to 1913 but not officially opened until 1923. Since 2006 lille3000 has put on a long cultural season with its own theme about every three years. The seventh was called “Fiesta” and ran from April to November 2025.",
    "subDe": "Konzerte gibt es im Aéronef: Ein 1989 gegründeter Verein betreibt den Saal, der seit 1995 in Euralille liegt. Im Arbeiterviertel Wazemmes trifft man sich auf einem der größten Märkte Europas. Und wer Street-Art sucht, findet in der Stadt mehr als 170 Werke.",
    "subEn": "For concerts there is L’Aéronef, a hall run by an association founded in 1989 and based in Euralille since 1995. In the working-class district of Wazemmes, people meet at one of the largest markets in Europe. And anyone looking for street art will find more than 170 works in the city.",
-   "img": null,
+   "img": "next/photos/fr/lille-culture.jpg",
    "vocab": [
     {
      "de": "der Flohmarkt",
@@ -2059,7 +2059,7 @@ window.GG_FR_CITY_LIFE = {
   "politics": {
    "rulesDe": "Bürgermeister ist der Sozialist Arnaud Deslandes. Am 22. März 2026 gewann seine Liste, inzwischen mit den Grünen vereint, den zweiten Wahlgang. Der Stadtrat hat 61 Mitglieder; stärkste Kraft der Opposition ist La France insoumise. Über die Stadt hinaus verbindet die Métropole Européenne de Lille 95 Gemeinden. Ihr Präsident ist seit Januar 2026 Éric Skyronka, der Bürgermeister von Sailly-lez-Lannoy. In ihrer Umweltzone sind seit 2025 Autos verboten, die vor 1997 zugelassen wurden.",
    "rulesEn": "The mayor is the Socialist Arnaud Deslandes. On 22 March 2026 his list, now joined with the Greens, won the second round. The city council has 61 members, and La France insoumise is the largest opposition force. Beyond the city, the Métropole Européenne de Lille brings together 95 communes. Its president since January 2026 has been Éric Skyronka, the mayor of Sailly-lez-Lannoy. Its low-emission zone has been closed since 2025 to cars registered before 1997.",
-   "img": null,
+   "img": "next/photos/fr/lille-politics.jpg",
    "vocab": [
     {
      "de": "der Wahlgang",
@@ -2296,7 +2296,7 @@ window.GG_FR_CITY_LIFE = {
     }
    ],
    "sixYearPrimary": false,
-   "img": null,
+   "img": "next/photos/fr/lille-education.jpg",
    "vocab": [
     {
      "de": "der Dekan",
@@ -2348,7 +2348,7 @@ window.GG_FR_CITY_LIFE = {
    "mainstreamEn": "There is more to the Louvre than the Mona Lisa: the Venus de Milo, the Seated Scribe and the Code of Hammurabi are on show there too.",
    "subDe": "Im Quartier Latin wird seit 1946 im Caveau de la Huchette Jazz gespielt. In Belleville bedeckten Künstler die Rue Dénoyez in den 2000er- und 2010er-Jahren nach und nach mit Graffiti. Unter dem Dach von Les Halles hat der Hip-Hop ein eigenes Zentrum, La Place, mit Konzertsaal und Studio.",
    "subEn": "Jazz has been played at the Caveau de la Huchette in the Latin Quarter since 1946. In Belleville, artists gradually covered the Rue Dénoyez with graffiti in the 2000s and 2010s. Under the canopy of Les Halles, hip-hop has its own centre, La Place, with a concert hall and a studio.",
-   "img": null,
+   "img": "next/photos/fr/paris-culture.jpg",
    "vocab": [
     {
      "de": "das Dach",
@@ -2399,7 +2399,7 @@ window.GG_FR_CITY_LIFE = {
   "politics": {
    "rulesDe": "Seit März 2026 ist der Sozialist Emmanuel Grégoire Bürgermeister, als Nachfolger von Anne Hidalgo. Er leitet auch den Conseil de Paris mit 163 Mitgliedern und hat zugleich die Aufgaben eines Département-Präsidenten. Die Arrondissements wählen eigene Räte mit eigenen Bürgermeistern. An der Spitze der Métropole du Grand Paris steht Patrick Ollier. In den ersten vier Arrondissements ist Durchgangsverkehr seit November 2024 verboten; Bußgelder gab es im Herbst 2026 noch nicht.",
    "rulesEn": "The Socialist Emmanuel Grégoire has been mayor since March 2026, succeeding Anne Hidalgo. He also chairs the Conseil de Paris, which has 163 members, and does the job of a department president as well. The arrondissements elect their own councils, headed by their own mayors. The Métropole du Grand Paris is led by Patrick Ollier. Through traffic has been banned in the first four arrondissements since November 2024, but in autumn 2026 there were still no fines.",
-   "img": null,
+   "img": "next/photos/fr/paris-politics.jpg",
    "vocab": [
     {
      "de": "der Nachfolger",
@@ -2645,7 +2645,7 @@ window.GG_FR_CITY_LIFE = {
     }
    ],
    "sixYearPrimary": false,
-   "img": null,
+   "img": "next/photos/fr/paris-education.jpg",
    "vocab": [
     {
      "de": "der Kaplan",
@@ -2698,7 +2698,7 @@ window.GG_FR_CITY_LIFE = {
    "mainstreamEn": "Every four to six years, tall ships moor at the quays of the Seine. The Armada is one of the largest gatherings of its kind in France. The ninth is planned for 17 to 27 June 2027.",
    "subDe": "Die Rockband Dogs aus Rouen sang ab 1973 meist auf Englisch. Nach ihrem Sänger Dominique Laboubée ist heute ein Platz vor einem früheren Plattenladen benannt. Neue Bands proben im 106: Der Konzertsaal in einem alten Hafenschuppen hat fünf Proberäume.",
    "subEn": "The rock band Dogs from Rouen, formed in 1973, sang mostly in English. A square in front of a former record shop is now named after their singer, Dominique Laboubée. New bands rehearse at Le 106: the concert hall in an old port shed has five rehearsal studios.",
-   "img": null,
+   "img": "next/photos/fr/rouen-culture.jpg",
    "vocab": [
     {
      "de": "die Leinwand",
@@ -2748,7 +2748,7 @@ window.GG_FR_CITY_LIFE = {
   "politics": {
    "rulesDe": "Bürgermeister Nicolas Mayer-Rossignol von der Sozialistischen Partei (PS) wurde im März 2026 für eine zweite Amtszeit wiedergewählt. Seine Liste bekam im zweiten Wahlgang 48,14 Prozent. Stärkste Opposition im Stadtrat ist ein Bündnis aus Rechten und rechter Mitte. Mayer-Rossignol leitet auch die Métropole Rouen Normandie mit 71 Gemeinden. In der Umweltzone brauchen Autos eine Plakette: Zugelassen sind die Stufen Crit’Air 0 bis 3.",
    "rulesEn": "Mayor Nicolas Mayer-Rossignol of the Socialist Party (PS) was re-elected for a second term in March 2026. His list won 48.14 percent in the second round. The main opposition on the city council is an alliance of the right and centre-right. Mayer-Rossignol also heads the Métropole Rouen Normandie, which covers 71 communes. Cars need a sticker in the low-emission zone: Crit’Air classes 0 to 3 are allowed in.",
-   "img": null,
+   "img": "next/photos/fr/rouen-politics.jpg",
    "vocab": [
     {
      "de": "die Amtszeit",
@@ -2984,7 +2984,7 @@ window.GG_FR_CITY_LIFE = {
     }
    ],
    "sixYearPrimary": false,
-   "img": null,
+   "img": "next/photos/fr/rouen-education.jpg",
    "vocab": [
     {
      "de": "der Standort",
@@ -3049,7 +3049,7 @@ window.GG_FR_CITY_LIFE = {
    "mainstreamEn": "The Grand-Théâtre by the architect Victor Louis opened on 7 April 1780 with Racine’s “Athalie”. Nine muses and three goddesses in stone stand at the top of its front. The museum of contemporary art, the CAPC, is in the former Entrepôt Lainé in the Chartrons district.",
    "subDe": "In einem Teil der alten Niel-Kaserne sitzt seit 2014 Darwin, mit Bar, Restaurant und Skatepark. 2025 zog auch das Literaturfestival Escale du livre dorthin. An den Bassins à flot liegt die alte Fähre La Vendée: Das Clubschiff hieß früher I.Boat, jetzt heißt es UBLO.",
    "subEn": "Darwin has occupied part of the old Niel barracks since 2014, with a bar, a restaurant and a skate park. In 2025 the literary festival Escale du livre moved there too. The old ferry La Vendée is moored at the Bassins à flot: the club ship used to be called I.Boat and is now called UBLO.",
-   "img": null,
+   "img": "next/photos/fr/bordeaux-culture.jpg",
    "vocab": [
     {
      "de": "das Lagerhaus",
@@ -3101,7 +3101,7 @@ window.GG_FR_CITY_LIFE = {
   "politics": {
    "rulesDe": "Seit dem 27. März 2026 ist Thomas Cazenave (Renaissance) Bürgermeister; der Stadtrat wählte ihn, nachdem er bei der Kommunalwahl den grünen Amtsinhaber geschlagen hatte. Im April übernahm er auch den Vorsitz von Bordeaux Métropole. Dieser Verband umfasst 28 Gemeinden mit fast 800.000 Menschen. Auf gebührenpflichtigen Plätzen am Straßenrand parkt man seit August 2026 einmal am Tag 30 Minuten gratis. Danach wird es ohne Parkschein teuer: 39 Euro.",
    "rulesEn": "Thomas Cazenave (Renaissance) has been mayor since 27 March 2026; the city council elected him after he had beaten the sitting Green mayor in the local elections. In April he also became president of Bordeaux Métropole. This body covers 28 communes with almost 800,000 people. Since August 2026 paid on-street spaces have been free for 30 minutes once a day. After that, parking without a pay-and-display ticket is expensive: 39 euros.",
-   "img": null,
+   "img": "next/photos/fr/bordeaux-politics.jpg",
    "vocab": [
     {
      "de": "der Stadtrat",
@@ -3338,7 +3338,7 @@ window.GG_FR_CITY_LIFE = {
     }
    ],
    "sixYearPrimary": false,
-   "img": null,
+   "img": "next/photos/fr/bordeaux-education.jpg",
    "vocab": [
     {
      "de": "der Erzbischof",
@@ -3387,7 +3387,7 @@ window.GG_FR_CITY_LIFE = {
    "mainstreamEn": "Besides the Théâtre du Capitole, Toulouse has a house for giant machines: the Halle de la Machine in Montaudran. It is home to a 47-tonne Minotaur that carries visitors on its back. When it went through the streets in November 2018, some 900,000 people came.",
    "subDe": "In den 1990er-Jahren war Toulouse für seine Graffiti bekannt; heute fördert der Verein Mister Freeze die Kunst an den Wänden. Der Konzertsaal Le Bikini wurde 2001 bei der Explosion der Fabrik AZF zerstört. Seit 2007 gibt es ihn wieder, nun am Canal du Midi in Ramonville-Saint-Agne.",
    "subEn": "In the 1990s Toulouse was known for its graffiti; today the association Mister Freeze promotes art on walls. The concert hall Le Bikini was destroyed in 2001 when the AZF factory exploded. It has been back since 2007, now beside the Canal du Midi in Ramonville-Saint-Agne.",
-   "img": null,
+   "img": "next/photos/fr/toulouse-culture.jpg",
    "vocab": [
     {
      "de": "das Rathaus",
@@ -3437,7 +3437,7 @@ window.GG_FR_CITY_LIFE = {
   "politics": {
    "rulesDe": "Jean-Luc Moudenc wurde im März 2026 mit 53,87 Prozent der Stimmen für eine dritte Amtszeit in Folge als Bürgermeister wiedergewählt. Seit dem 9. April 2026 ist er auch Präsident von Toulouse Métropole, dem Verbund der Stadt mit ihren Nachbargemeinden. Die Umweltzone spürt man im Alltag: Autos mit der Plakette Crit’Air 4 oder 5 und solche ohne Einstufung dürfen dort weder fahren noch parken. Ein Pass erlaubt Ausnahmen an 52 Tagen im Jahr.",
    "rulesEn": "Jean-Luc Moudenc was re-elected mayor in March 2026 for a third consecutive term, with 53.87 percent of the vote. On 9 April 2026 he was also elected president of Toulouse Métropole, the body that joins the city with its neighbouring communes. The low-emission zone affects daily life: cars with a Crit’Air 4 or 5 sticker, and unclassified ones, may neither drive nor park there. A pass allows exceptions on 52 days a year.",
-   "img": null,
+   "img": "next/photos/fr/toulouse-politics.jpg",
    "vocab": [
     {
      "de": "die Amtszeit",
@@ -3664,7 +3664,7 @@ window.GG_FR_CITY_LIFE = {
     }
    ],
    "sixYearPrimary": false,
-   "img": null,
+   "img": "next/photos/fr/toulouse-education.jpg",
    "vocab": [
     {
      "de": "das Erbe",
@@ -3716,7 +3716,7 @@ window.GG_FR_CITY_LIFE = {
    "mainstreamEn": "In June the Domaine d’O belongs to the theatre: the Printemps des comédiens has been held there since 1987. In July comes the Festival Radio France, with concerts in and around Montpellier. Some of its events are free.",
    "subDe": "Über der Tür des Rockstore ragt das Heck eines roten Cadillac aus der Wand; seit 1986 trägt der Konzertclub diesen Namen. Graffiti sieht man vor allem am Verdanson. Beim Battle of the Year traten hier mehrere Jahre lang Hip-Hop-Tänzer an.",
    "subEn": "The back of a red Cadillac sticks out of the wall above the door of the Rockstore, a concert club that has had this name since 1986. The Verdanson is the main place for graffiti. For several years hip-hop dancers competed here in the Battle of the Year.",
-   "img": null,
+   "img": "next/photos/fr/montpellier-culture.jpg",
    "vocab": [
     {
      "de": "die Sammlung",
@@ -3769,7 +3769,7 @@ window.GG_FR_CITY_LIFE = {
   "politics": {
    "rulesDe": "Bürgermeister bleibt der Sozialist Michaël Delafosse, der im März 2026 wiedergewählt wurde. Seine Liste bekam im zweiten Wahlgang 50,13 Prozent und 53 Sitze im Stadtrat. Er leitet auch die Métropole, in der 31 Gemeinden zusammenarbeiten. Wer dort wohnt, fährt seit Dezember 2023 kostenlos Tram, braucht dafür aber den Pass Gratuité. Alle anderen kaufen weiter Fahrkarten.",
    "rulesEn": "The Socialist Michaël Delafosse remains mayor after his re-election in March 2026. In the second round his list won 50.13 percent and 53 seats on the city council. He also heads the métropole, in which 31 communes work together. People who live there have been able to ride the tram free since December 2023, but they need the Pass Gratuité. Everyone else still buys tickets.",
-   "img": null,
+   "img": "next/photos/fr/montpellier-politics.jpg",
    "vocab": [
     {
      "de": "der Bürgermeister",
@@ -4009,7 +4009,7 @@ window.GG_FR_CITY_LIFE = {
     }
    ],
    "sixYearPrimary": false,
-   "img": null,
+   "img": "next/photos/fr/montpellier-education.jpg",
    "vocab": [
     {
      "de": "die Fakultät",
@@ -4062,7 +4062,7 @@ window.GG_FR_CITY_LIFE = {
    "mainstreamEn": "The Great Elephant of the Machines de l’île was inaugurated on 30 June 2007. The Folle Journée has brought classical music to the city every winter since 1995. The Voyage à Nantes fills two summer months with culture. Its green line on the ground leads to artworks and monuments all year round.",
    "subDe": "Die Straßentheatertruppe Royal de Luxe hat ihren Sitz seit 1989 in Nantes. Wer gern sprüht, darf das ganz legal an den 27 Wänden des städtischen Projekts Murs Libres. Seit 2022 betreut sie der Verein Plus de Couleurs. Im Lieu unique gibt es neben Ausstellungen auch eine Bar mit Club und ein Restaurant.",
    "subEn": "The street theatre company Royal de Luxe has been based in Nantes since 1989. Anyone who likes spray-painting can do so legally on the 27 walls of the city’s Murs Libres scheme. The association Plus de Couleurs has looked after them since 2022. Besides exhibitions, Le Lieu unique has a bar with a club and a restaurant.",
-   "img": null,
+   "img": "next/photos/fr/nantes-culture.jpg",
    "vocab": [
     {
      "de": "die Werft",
@@ -4116,7 +4116,7 @@ window.GG_FR_CITY_LIFE = {
   "politics": {
    "rulesDe": "Bürgermeisterin ist die Sozialistin Johanna Rolland, im März 2026 für eine dritte Amtszeit wiedergewählt. Vor dem zweiten Wahlgang schloss sich ihre Liste mit der von La France insoumise zusammen; beide wollten danach unabhängig bleiben. Rolland leitet auch Nantes Métropole, zu der 24 Gemeinden gehören. Am Wochenende fährt man mit den Bussen und Bahnen von Naolib kostenlos; nur für den Flughafen-Shuttle gilt das nicht.",
    "rulesEn": "The mayor is the Socialist Johanna Rolland, re-elected in March 2026 for a third term. Before the second round her list merged with that of La France insoumise; both said they would stay independent afterwards. Rolland also heads Nantes Métropole, which covers 24 communes. At weekends Naolib’s buses and trams are free; only the airport shuttle is excluded.",
-   "img": null,
+   "img": "next/photos/fr/nantes-politics.jpg",
    "vocab": [
     {
      "de": "die Amtszeit",
@@ -4339,7 +4339,7 @@ window.GG_FR_CITY_LIFE = {
     }
    ],
    "sixYearPrimary": false,
-   "img": null,
+   "img": "next/photos/fr/nantes-education.jpg",
    "vocab": [
     {
      "de": "der Herzog",
@@ -4383,7 +4383,7 @@ window.GG_FR_CITY_LIFE = {
    "mainstreamEn": "The opera house opened in 1787 and burned down almost completely in 1919. Five years later, in December 1924, the new hall was inaugurated. The Fiesta des Suds is much younger: this music festival has existed since 1992.",
    "subDe": "Aus der alten Tabakfabrik im Viertel Belle de Mai wurde 1992 das Kulturzentrum La Friche. Seit 2009 gibt es dort auch einen Skatepark. Am Cours Julien findet man Street-Art, Caféterrassen und mehrere Konzertsäle.",
    "subEn": "In 1992 the old tobacco factory in the Belle de Mai district became the arts centre La Friche. It has had a skatepark since 2009 as well. On the Cours Julien you find street art, café terraces and several concert halls.",
-   "img": null,
+   "img": "next/photos/fr/marseille-culture.jpg",
    "vocab": [
     {
      "de": "die Bühne",
@@ -4429,7 +4429,7 @@ window.GG_FR_CITY_LIFE = {
   "politics": {
    "rulesDe": "Benoît Payan ist seit 2020 Bürgermeister. Seine Liste, der Printemps marseillais, gewann den zweiten Wahlgang am 22. März 2026 mit 54,34 Prozent. Die sechzehn Arrondissements sind zu acht Sektoren zusammengefasst; deren Räte dürfen vor allem beraten. Die Métropole d’Aix-Marseille-Provence umfasst 92 Gemeinden und wird von Nicolas Isnard (Les Républicains) geleitet. Wer in der Hochsaison zur Calanque de Sugiton will, muss vorher reservieren. Das kostet nichts.",
    "rulesEn": "Benoît Payan has been mayor since 2020. His list, the Printemps marseillais, won the second round on 22 March 2026 with 54.34 percent. The sixteen arrondissements are grouped into eight sectors, whose councils mainly have an advisory role. The Métropole d’Aix-Marseille-Provence covers 92 communes and is headed by Nicolas Isnard (Les Républicains). Anyone who wants to visit the Calanque de Sugiton in high season has to book in advance. It costs nothing.",
-   "img": null,
+   "img": "next/photos/fr/marseille-politics.jpg",
    "vocab": [
     {
      "de": "der zweite Wahlgang",
@@ -4667,7 +4667,7 @@ window.GG_FR_CITY_LIFE = {
     }
    ],
    "sixYearPrimary": false,
-   "img": null,
+   "img": "next/photos/fr/marseille-education.jpg",
    "vocab": [
     {
      "de": "die Hochschule",
@@ -4720,7 +4720,7 @@ window.GG_FR_CITY_LIFE = {
    "mainstreamEn": "The Nice Carnival is one of the largest in the world. The Nice Jazz Festival was first held in 1948, and then not again until 1971. The Musée Matisse has shown its collection in a 17th-century villa in Cimiez since 1963.",
    "subDe": "Im früheren Schlachthof ist heute das Kulturzentrum Le 109. Den Anfang machte 2009 der Kunstverein La Station. Auch L’Entre-Pont sitzt dort, ein Verband von rund vierzig Vereinen für Bühnenkunst. Eine frühere Künstlergruppe war die École de Nice, zu der Yves Klein und Ben gehörten.",
    "subEn": "The former slaughterhouse is now the arts centre Le 109. The art association La Station made the start in 2009. L’Entre-Pont, a federation of around forty performing arts associations, is based there too. The École de Nice was an earlier group of artists; Yves Klein and Ben belonged to it.",
-   "img": null,
+   "img": "next/photos/fr/nice-culture.jpg",
    "vocab": [
     {
      "de": "der Karneval",
@@ -4770,7 +4770,7 @@ window.GG_FR_CITY_LIFE = {
   "politics": {
    "rulesDe": "Seit der Kommunalwahl im März 2026 ist Éric Ciotti von der Partei UDR Bürgermeister. Seine Liste mit dem Rassemblement National und weiteren Partnern bekam im zweiten Wahlgang 48,54 Prozent. Der bisherige Bürgermeister Christian Estrosi kam auf 37,20 Prozent. Seit April leitet Ciotti auch die Métropole Nice Côte d’Azur mit 51 Gemeinden. Für den Alltag wichtig: Seit 2024 sind alle öffentlichen Strände in Nizza rauchfrei.",
    "rulesEn": "Éric Ciotti of the UDR party has been mayor since the local elections of March 2026. His list, with the Rassemblement National and other partners, won 48.54 percent in the second round. The outgoing mayor, Christian Estrosi, took 37.20 percent. Since April Ciotti has also headed the Métropole Nice Côte d’Azur, which has 51 communes. One everyday rule: all of Nice’s public beaches have been smoke-free since 2024.",
-   "img": null,
+   "img": "next/photos/fr/nice-politics.jpg",
    "vocab": [
     {
      "de": "die Kommunalwahl",
@@ -4993,7 +4993,7 @@ window.GG_FR_CITY_LIFE = {
     }
    ],
    "sixYearPrimary": false,
-   "img": null,
+   "img": "next/photos/fr/nice-education.jpg",
    "vocab": [
     {
      "de": "die Vorgängerin",
@@ -5041,7 +5041,7 @@ window.GG_FR_CITY_LIFE = {
    "mainstreamEn": "The theatre L’Artchipel opened in 1996 and holds the title “scène nationale”. The programme offers theatre, dance and concerts, but also cinema and contemporary art.",
    "subDe": "Voukoum bedeutet auf Kreolisch „Unordnung“. So nennt sich eine Karnevalsbewegung, die 1988 in Basse-Terre entstand. Zu ihrem Fest „Dékatman mas“ kamen im Januar 2025 mehr als 2.000 Menschen in die Gärten von L’Artchipel. Zur Musik der Insel gehört der Gwoka, gespielt auf Trommeln namens „ka“. Seit 2014 steht er auf der Liste der UNESCO.",
    "subEn": "Voukoum means “disorder” in Creole. It is the name of a carnival movement that started in Basse-Terre in 1988. In January 2025 more than 2,000 people came to its “Dékatman mas” festival in the gardens of L’Artchipel. Gwoka is part of the island’s music, played on drums called “ka”. It has been on the UNESCO list since 2014.",
-   "img": null,
+   "img": "next/photos/fr/basse-terre-culture.jpg",
    "vocab": [
     {
      "de": "der Umzug",
@@ -5092,7 +5092,7 @@ window.GG_FR_CITY_LIFE = {
   "politics": {
    "rulesDe": "Bürgermeister André Atallah vom Parti socialiste (PS) begann am 20. März 2026 seine zweite Amtszeit. Seine Liste hatte schon im ersten Wahlgang mit 56,86 Prozent gewonnen, doch 58,84 Prozent der Wahlberechtigten wählten nicht. Den Gemeindeverband Grand Sud Caraïbe leitet weiter Thierry Abelli, gewählt mit 22 zu 20 Stimmen. Auch Präfektur, Regionalrat und Départementsrat sitzen in der Stadt. Am Vulkan Soufrière sperrte der Präfekt 2024 die gefährlichste Zone sogar für Bergführer. Zum Gipfel darf man nur mit einem zugelassenen Bergführer.",
    "rulesEn": "Mayor André Atallah of the Parti socialiste (PS) began his second term on 20 March 2026. His list had won in the first round with 56.86 percent, but 58.84 percent of registered voters did not vote. Thierry Abelli still heads the intercommunal body Grand Sud Caraïbe, elected by 22 votes to 20. The prefecture, the regional council and the departmental council are in the town too. On the Soufrière volcano the prefect closed the most dangerous zone in 2024, even to mountain guides. You may only go to the summit with an authorised guide.",
-   "img": null,
+   "img": "next/photos/fr/basse-terre-politics.jpg",
    "vocab": [
     {
      "de": "die Amtszeit",
@@ -5325,7 +5325,7 @@ window.GG_FR_CITY_LIFE = {
     }
    ],
    "sixYearPrimary": false,
-   "img": null,
+   "img": "next/photos/fr/basse-terre-education.jpg",
    "vocab": [
     {
      "de": "das Krankenhaus",
@@ -5382,7 +5382,7 @@ window.GG_FR_CITY_LIFE = {
    "mainstreamEn": "In summer the Festival culturel brings together theatre, music, dance, literature and food. The 55th edition ran from 26 June to 25 July 2026, and its theme was the Black diaspora. The night parade Bèt à Fé goes round the Savane.",
    "subDe": "Beim Bèlè gehören Gesang, Musik, Tanz und Erzählen zusammen. Ein Bèlè-Abend beginnt gegen 20 Uhr und endet erst im Morgengrauen. In Fort-de-France pflegt der Verein Bèlè An Wout diese Tradition seit 2019. Für Graffiti gab es im Dezember 2024 das erste ArtMada Street Festival.",
    "subEn": "Bèlè combines song, music, dance and storytelling. A bèlè evening starts at about 8 pm and only ends at dawn. In Fort-de-France the association Bèlè An Wout has kept this tradition going since 2019. Graffiti got its own event in December 2024, the first ArtMada Street Festival.",
-   "img": null,
+   "img": "next/photos/fr/fort-de-france-culture.jpg",
    "vocab": [
     {
      "de": "der Aschermittwoch",
@@ -5434,7 +5434,7 @@ window.GG_FR_CITY_LIFE = {
   "politics": {
    "rulesDe": "Bürgermeister ist Didier Laguerre von der Partei PPM, der Fortschrittspartei Martiniques. Im März 2026 kam seine Liste im zweiten Wahlgang auf 50,10 Prozent und 37 Sitze. Seit April leitet er auch den Gemeindeverband CACEM mit Le Lamentin, Schœlcher und Saint-Joseph. Für die ganze Insel sind ein Exekutivrat und die Versammlung von Martinique zuständig. Am Stadtstrand La Française gilt: Man badet auf eigene Gefahr.",
    "rulesEn": "The mayor is Didier Laguerre of the PPM, the Martinican Progressive Party. In March 2026 his list won 50.10 percent and 37 seats in the second round. Since April he has also headed the CACEM, the joint authority with Le Lamentin, Schœlcher and Saint-Joseph. An executive council and the Assembly of Martinique are responsible for the whole island. One rule at the city beach, La Française: you bathe at your own risk.",
-   "img": null,
+   "img": "next/photos/fr/fort-de-france-politics.jpg",
    "vocab": [
     {
      "de": "der Wahlgang",
@@ -5743,7 +5743,7 @@ window.GG_FR_CITY_LIFE = {
    "mainstreamEn": "On Saturday evenings people go to a masked ball in a dance hall known as a “université”. There the Touloulous ask the men to dance. A man may not refuse. Who is under the costume stays a secret.",
    "subDe": "Im Viertel Rénovation Urbaine gehören seit November 2026 zehn Wandbilder zum Projekt L’Empreinte. Für die zweite Ausgabe ließen sich neun Künstler von Erinnerungen der Bewohner anregen. Im selben Monat begann das Fispaac, das erste Slam- und Poesiefestival in Französisch-Guayana, auch mit Terminen in Cayenne.",
    "subEn": "Since November 2026 the L’Empreinte project has had ten murals in the Rénovation Urbaine district. For its second edition nine artists drew on residents’ memories. The same month saw the start of Fispaac, the first slam and poetry festival in French Guiana, with events in Cayenne too.",
-   "img": null,
+   "img": "next/photos/fr/cayenne-culture.jpg",
    "vocab": [
     {
      "de": "der Aschermittwoch",
@@ -5780,7 +5780,7 @@ window.GG_FR_CITY_LIFE = {
   "politics": {
    "rulesDe": "Bürgermeisterin Sandra Trochimara wurde im März 2026 im ersten Wahlgang mit 72,4 Prozent wiedergewählt. Fast zwei Drittel der Wahlberechtigten gaben keine Stimme ab. Seit April leitet sie auch den Gemeindeverband Centre Littoral mit sechs Gemeinden. Für ganz Französisch-Guayana ist eine einzige Gebietskörperschaft zuständig; sie hat Département und Region abgelöst. Wer einreist und mindestens ein Jahr alt ist, muss gegen Gelbfieber geimpft sein.",
    "rulesEn": "Mayor Sandra Trochimara was re-elected in the first round in March 2026 with 72.4 percent. Almost two thirds of voters stayed away. Since April she has also headed Centre Littoral, an association of six communes. A single territorial authority covers the whole of French Guiana; it replaced the department and the region. Anyone arriving who is at least one year old must be vaccinated against yellow fever.",
-   "img": null,
+   "img": "next/photos/fr/cayenne-politics.jpg",
    "vocab": [
     {
      "de": "der Wahlgang",
@@ -6016,7 +6016,7 @@ window.GG_FR_CITY_LIFE = {
     }
    ],
    "sixYearPrimary": false,
-   "img": null,
+   "img": "next/photos/fr/cayenne-education.jpg",
    "vocab": [
     {
      "de": "der Standort",
@@ -6070,7 +6070,7 @@ window.GG_FR_CITY_LIFE = {
    "mainstreamEn": "The Musée Léon-Dierx has been showing art since 1912. Its collection includes works by Cézanne, Gauguin and Renoir that once belonged to Lucien Vollard. The island also celebrates Dipavali, the Tamil festival of light.",
    "subDe": "Maloya war lange verboten. Im Juli 2026 trafen sich im Stade de l’Est mehr als 300 Maloya-Musiker, Sänger und Tänzer zum Festival Kabar défilé. Auch Straßenkunst gehört zur Insel: Seit 1992 malt Jace seine Gouzous auf Wände, kleine und meist orangefarbene Figuren ohne Gesicht.",
    "subEn": "Maloya was banned for a long time. In July 2026 more than 300 maloya musicians, singers and dancers met at the Stade de l’Est for the Kabar défilé festival. Street art is part of the island too: since 1992 Jace has been painting his Gouzous on walls, small and mostly orange figures without a face.",
-   "img": null,
+   "img": "next/photos/fr/saint-denis-culture.jpg",
    "vocab": [
     {
      "de": "die Abschaffung",
@@ -6124,7 +6124,7 @@ window.GG_FR_CITY_LIFE = {
   "politics": {
    "rulesDe": "Die Liste von Bürgermeisterin Ericka Bareigts (PS) siegte am 15. März 2026 im ersten Wahlgang mit 62,22 Prozent. Mit Sainte-Marie und Sainte-Suzanne bildet die Stadt den Gemeindeverband CINOR, den seit April 2026 Jacques Lowinsky leitet. Am Meer gilt auf der ganzen Insel eine strenge Regel: Wegen der Haie ist das Baden seit 2013 verboten. Ausnahmen sind die Lagune und die überwachten Zonen.",
    "rulesEn": "The list of Mayor Ericka Bareigts of the Socialist Party (PS) won in the first round on 15 March 2026 with 62.22 percent of the vote. With Sainte-Marie and Sainte-Suzanne the city forms the intercommunal body CINOR, headed by Jacques Lowinsky since April 2026. A strict rule applies by the sea all over the island: because of sharks, bathing has been banned since 2013. The exceptions are the lagoon and the supervised zones.",
-   "img": null,
+   "img": "next/photos/fr/saint-denis-politics.jpg",
    "vocab": [
     {
      "de": "der Wahlgang",
@@ -6349,7 +6349,7 @@ window.GG_FR_CITY_LIFE = {
     }
    ],
    "sixYearPrimary": false,
-   "img": null,
+   "img": "next/photos/fr/saint-denis-education.jpg",
    "vocab": [
     {
      "de": "der Stadtteil",
@@ -6397,7 +6397,7 @@ window.GG_FR_CITY_LIFE = {
    "mainstreamEn": "For the debaa, the dancers from a village all wear the same clothes. Since 2025 it has been in the French inventory of intangible cultural heritage. In October 2026 the first “Rencontre des mondes” parade went through Mamoudzou, from Pointe Mahabou to Place de la République.",
    "subDe": "Der Sänger M’Toro Chamou aus Mamoudzou begann in der Rapgruppe M’Tsapéré Power. Im Viertel Cavani bot der Verein Hip-hop Evolution im Mai 2026 Tanzworkshops und Auftritte an. Beim Festival Milatsika in Chiconi mischte Subo 2025 Rap mit traditioneller Musik, und Chaldi sang im Rhythmus des Mgodro.",
    "subEn": "The singer M’Toro Chamou from Mamoudzou started out in the rap group M’Tsapéré Power. In the Cavani district the association Hip-hop Evolution put on dance workshops and shows in May 2026. At the Milatsika festival in Chiconi in 2025, Subo mixed rap with traditional music and Chaldi sang to the mgodro rhythm.",
-   "img": null,
+   "img": "next/photos/fr/mamoudzou-culture.jpg",
    "vocab": [
     {
      "de": "der Gesang",
@@ -6445,7 +6445,7 @@ window.GG_FR_CITY_LIFE = {
   "politics": {
    "rulesDe": "Bürgermeister ist Ambdilwahedou Soumaila von der Partei Les Républicains. Im März 2026 wurde er schon im ersten Wahlgang mit gut 60 Prozent wiedergewählt. Seine Liste hat 42 der 49 Sitze im Stadtrat. Er leitet auch den Gemeindeverband CADEMA, zu dem Dembéni gehört. Auch die Präfektur und die Assemblée de Mayotte, seit 2026 die Nachfolgerin des Départementsrats, sitzen in Mamoudzou. Im Alltag wichtig: 2020 untersagte eine Verordnung den Verkauf ohne Genehmigung auf den Gehwegen am Markt.",
    "rulesEn": "The mayor is Ambdilwahedou Soumaila of the party Les Républicains. In March 2026 he was re-elected in the first round with just over 60 percent. His list holds 42 of the 49 seats on the town council. He also heads CADEMA, the joint authority that includes Dembéni. The prefecture and the Assemblée de Mayotte, which succeeded the departmental council in 2026, are in Mamoudzou too. One rule for everyday life: in 2020 an order banned selling on the pavements by the market without a permit.",
-   "img": null,
+   "img": "next/photos/fr/mamoudzou-politics.jpg",
    "vocab": [
     {
      "de": "der Bürgermeister",
@@ -6674,7 +6674,7 @@ window.GG_FR_CITY_LIFE = {
     }
    ],
    "sixYearPrimary": false,
-   "img": null,
+   "img": "next/photos/fr/mamoudzou-education.jpg",
    "vocab": [
     {
      "de": "die Hochschule",
