@@ -190,12 +190,12 @@
  },
  {
   "file": "next/photos/fr/basse-terre-street.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Maison_Chapp_04.JPG",
-  "title": "File:Maison Chapp 04.JPG",
-  "author": "Aristoi",
-  "licence": "CC BY-SA 3.0",
-  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-  "changes": "resized"
+  "page": "https://commons.wikimedia.org/wiki/File:Vue_du_centre_de_Basse-Terre,_Guadeloupe.jpg",
+  "title": "File:Vue du centre de Basse-Terre, Guadeloupe.jpg",
+  "author": "Pom'",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "changes": "resized, cropped"
  },
  {
   "file": "next/photos/fr/bordeaux-culture.jpg",
@@ -385,6 +385,15 @@
   "licence": "Public domain",
   "licenceUrl": "",
   "changes": "resized"
+ },
+ {
+  "file": "next/photos/fr/cayenne-portrait-leon-gontran-damas.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:CLR_James_and_L%C3%A9on_Damas,_2nd_Congress_of_African_People,_San_Diego,_1972_(cropped).jpg",
+  "title": "File:CLR James and Léon Damas, 2nd Congress of African People, San Diego, 1972 (cropped).jpg",
+  "author": "Unknown author",
+  "licence": "Public domain",
+  "licenceUrl": "",
+  "changes": "none"
  },
  {
   "file": "next/photos/fr/cayenne-sight0.jpg",
@@ -936,6 +945,15 @@
   "changes": "resized"
  },
  {
+  "file": "next/photos/fr/fr-ara-sight2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:29_PanneauDesChevaux(VueG%C3%A9n%C3%A9rale).jpg",
+  "title": "File:29 PanneauDesChevaux(VueGénérale).jpg",
+  "author": "Claude Valette",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "changes": "resized"
+ },
+ {
   "file": "next/photos/fr/fr-bfc-food0.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Comte_AOP.jpg",
   "title": "File:Comte AOP.jpg",
@@ -1045,11 +1063,11 @@
  },
  {
   "file": "next/photos/fr/fr-cvl-food0.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Closeup_of_tarte_tatin_(13513714244).jpg",
-  "title": "File:Closeup of tarte tatin (13513714244).jpg",
-  "author": "Franck Chicot from Nantes, France",
-  "licence": "CC BY-SA 2.0",
-  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Tarte_Tatin_aux_reinettes.JPG",
+  "title": "File:Tarte Tatin aux reinettes.JPG",
+  "author": "Marianne Casamance",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "changes": "resized"
  },
  {
@@ -2098,8 +2116,8 @@
  },
  {
   "file": "next/photos/fr/nantes-culture.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Grand_%C3%A9l%C3%A9phant,_Nantes-03.jpg",
-  "title": "File:Grand éléphant, Nantes-03.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Grand_%C3%A9l%C3%A9phant,_Nantes-01.jpg",
+  "title": "File:Grand éléphant, Nantes-01.jpg",
   "author": "MHM55",
   "licence": "CC BY-SA 4.0",
   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -2593,11 +2611,11 @@
  },
  {
   "file": "next/photos/fr/paris-sight1.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:La_cour_carr%C3%A9e_du_Louvre_(30246011643).jpg",
-  "title": "File:La cour carrée du Louvre (30246011643).jpg",
-  "author": "madras91",
-  "licence": "CC BY 2.0",
-  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cour_Carr%C3%A9e_du_Louvre_in_2019.jpg",
+  "title": "File:Cour Carrée du Louvre in 2019.jpg",
+  "author": "Arunkumar Vijayan",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "changes": "resized"
  },
  {
@@ -2755,9 +2773,9 @@
  },
  {
   "file": "next/photos/fr/rouen-politics.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:2025-05-28_Rouen_H%C3%B4tel_de_Ville.jpg",
-  "title": "File:2025-05-28 Rouen Hôtel de Ville.jpg",
-  "author": "ScheWo",
+  "page": "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_Ville_-_Rouen_(FR76)_-_2021-11-14_-_1.jpg",
+  "title": "File:Hôtel Ville - Rouen (FR76) - 2021-11-14 - 1.jpg",
+  "author": "Chabe01",
   "licence": "CC BY-SA 4.0",
   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "changes": "resized"
@@ -2797,6 +2815,15 @@
   "licence": "CC BY-SA 3.0",
   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "changes": "resized"
+ },
+ {
+  "file": "next/photos/fr/rouen-sight1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Rouen_(9525121656).jpg",
+  "title": "File:Rouen (9525121656).jpg",
+  "author": "OliBac from FRANCE",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "changes": "resized, cropped"
  },
  {
   "file": "next/photos/fr/rouen-sight2.jpg",

@@ -61,7 +61,7 @@ window.GG_FR_DATA = {
      "en": "Chauvet Cave and its replica",
      "note": "Around a thousand paintings and engravings, 447 pictures of animals among them, came to light in 1994. To spare the cave the fate of Lascaux, an expert report advised against opening it. Since 2015 visitors have seen a replica a few kilometres away.",
      "noteDe": "Rund tausend Malereien und Gravuren, darunter 447 Tierbilder, kamen 1994 ans Licht. Damit es der Höhle nicht wie Lascaux ergeht, riet ein Gutachten davon ab, sie zu öffnen. Besucher sehen seit 2015 einen Nachbau, einige Kilometer entfernt.",
-     "img": null,
+     "img": "next/photos/fr/fr-ara-sight2.jpg",
      "sources": [
       {
        "name": "Wikipedia (fr): Grotte Chauvet",
@@ -3108,7 +3108,7 @@ window.GG_FR_DATA = {
      "en": "Gros-Horloge (Great Clock)",
      "note": "The movement dates from 1389 and is one of the oldest in France. A golden sun with 24 rays shines on the dial, which is 2.50 metres across. Below it, a Renaissance arch spans the street.",
      "noteDe": "Das Uhrwerk stammt von 1389 und gehört zu den ältesten in Frankreich. Auf dem 2,50 Meter breiten Zifferblatt leuchtet eine goldene Sonne mit 24 Strahlen. Darunter spannt sich ein Renaissancebogen über die Straße.",
-     "img": null,
+     "img": "next/photos/fr/rouen-sight1.jpg",
      "sources": [
       {
        "name": "Wikipedia (fr): Gros-Horloge",
@@ -3940,8 +3940,8 @@ window.GG_FR_DATA = {
    ],
    "streetView": {
     "img": "next/photos/fr/basse-terre-street.jpg",
-    "title": "Cours Nolivos",
-    "titleEn": "Cours Nolivos",
+    "title": "Stadtzentrum",
+    "titleEn": "Town centre",
     "briefing": "Cours Nolivos was once a stretch of the main street. Around 1765 Governor Nolivos had tall tamarind trees planted here, and rich merchants wanted to live there. Some of their houses are still standing. The square owes its present width to a fire: in 1844 the town lost 46 houses. People sit on benches between two rows of trees, with the town hall at the northern end.",
     "briefingDe": "Der Cours Nolivos war einmal ein Stück der Hauptstraße. Um 1765 ließ Gouverneur Nolivos hier hohe Tamarinden pflanzen, und reiche Kaufleute wollten dort wohnen. Einige ihrer Häuser stehen noch. Dass der Platz heute so breit ist, liegt an einem Brand: 1844 verlor die Stadt 46 Häuser. Man sitzt auf Bänken zwischen zwei Baumreihen, am Nordende steht das Rathaus.",
     "sources": [

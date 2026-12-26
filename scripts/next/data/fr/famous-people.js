@@ -2778,7 +2778,7 @@ window.GG_FR_FAMOUS_PEOPLE = {
       ],
       "aboutEn": "Léon-Gontran Damas (1912–1978) was born in Cayenne. From 1924 he went to the Lycée Schœlcher in Fort-de-France. There he met Aimé Césaire, who became his friend and later his colleague. In 1934 he was given a research mission to his native land. “Pigments”, his first collection of poems, came out in 1937. “Retour de Guyane” (roughly “Return from Guiana”), the book about his research trip, followed in 1938. From 1948 to 1951 the poet sat in parliament as deputy for French Guiana. Later he taught at Howard University. He died in Washington in 1978. In Cayenne the Allée des Trois Fleuves pays tribute to his work. In Rémire-Montjoly a lycée has borne his name since the 1991/1992 school year.",
       "aboutDe": "Léon-Gontran Damas (1912–1978) wurde in Cayenne geboren. Ab 1924 besuchte er das Lycée Schœlcher in Fort-de-France. Dort lernte er Aimé Césaire kennen, der sein Freund und später sein Kollege wurde. 1934 bekam er einen Forschungsauftrag für seine Heimat. 1937 erschien „Pigments“, sein erster Gedichtband. 1938 folgte „Retour de Guyane“ (auf Deutsch etwa „Rückkehr aus Guayana“), das Buch zu seiner Forschungsreise. Von 1948 bis 1951 saß der Dichter als Abgeordneter für Französisch-Guayana im Parlament. Später unterrichtete er an der Howard University. Er starb 1978 in Washington. In Cayenne ist die Allée des Trois Fleuves eine Hommage an sein Werk. In Rémire-Montjoly trägt seit dem Schuljahr 1991/1992 ein Lycée seinen Namen.",
-      "img": null
+      "img": "next/photos/fr/cayenne-portrait-leon-gontran-damas.jpg"
      }
     ]
    },

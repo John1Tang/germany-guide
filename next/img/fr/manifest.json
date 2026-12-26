@@ -153,14 +153,14 @@
  ],
  "next/photos/fr/basse-terre-street.jpg": [
   {
-   "h": 360,
+   "h": 387,
    "src": "img/fr/new-basse-terre-street-480.webp",
    "w": 480
   },
   {
-   "h": 600,
-   "src": "img/fr/new-basse-terre-street-800.webp",
-   "w": 800
+   "h": 580,
+   "src": "img/fr/new-basse-terre-street-720.webp",
+   "w": 720
   }
  ],
  "next/photos/fr/bordeaux-culture.jpg": [
@@ -312,6 +312,13 @@
   {
    "h": 86,
    "src": "img/fr/new-cayenne-portrait-jean-richer-240.webp",
+   "w": 240
+  }
+ ],
+ "next/photos/fr/cayenne-portrait-leon-gontran-damas.jpg": [
+  {
+   "h": 236,
+   "src": "img/fr/new-cayenne-portrait-leon-gontran-damas-240.webp",
    "w": 240
   }
  ],
@@ -757,6 +764,13 @@
    "w": 480
   }
  ],
+ "next/photos/fr/fr-ara-sight2.jpg": [
+  {
+   "h": 320,
+   "src": "img/fr/new-fr-ara-sight2-480.webp",
+   "w": 480
+  }
+ ],
  "next/photos/fr/fr-bfc-food0.jpg": [
   {
    "h": 304,
@@ -843,7 +857,7 @@
  ],
  "next/photos/fr/fr-cvl-food0.jpg": [
   {
-   "h": 320,
+   "h": 360,
    "src": "img/fr/new-fr-cvl-food0-480.webp",
    "w": 480
   }
@@ -1687,7 +1701,7 @@
  ],
  "next/photos/fr/nantes-culture.jpg": [
   {
-   "h": 630,
+   "h": 533,
    "src": "img/fr/new-nantes-culture-800.webp",
    "w": 800
   }
@@ -2087,7 +2101,7 @@
  ],
  "next/photos/fr/paris-sight1.jpg": [
   {
-   "h": 324,
+   "h": 320,
    "src": "img/fr/new-paris-sight1-480.webp",
    "w": 480
   }
@@ -2253,6 +2267,13 @@
   {
    "h": 360,
    "src": "img/fr/new-rouen-sight0-480.webp",
+   "w": 480
+  }
+ ],
+ "next/photos/fr/rouen-sight1.jpg": [
+  {
+   "h": 400,
+   "src": "img/fr/new-rouen-sight1-480.webp",
    "w": 480
   }
  ],
