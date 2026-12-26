@@ -1737,6 +1737,15 @@
   "changes": "resized"
  },
  {
+  "file": "next/photos/fr/lyon-sight0.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Basilica_of_Notre-Dame_de_Fourvi%C3%A8re_-_panoramio.jpg",
+  "title": "File:Basilica of Notre-Dame de Fourvière - panoramio.jpg",
+  "author": "Zoran Kurelić Rabko",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "changes": "resized, cropped"
+ },
+ {
   "file": "next/photos/fr/lyon-sight1.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Longue_traboule_Lyon_9.jpg",
   "title": "File:Longue traboule Lyon 9.jpg",

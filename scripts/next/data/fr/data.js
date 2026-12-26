@@ -2114,7 +2114,7 @@ window.GG_FR_DATA = {
      "en": "Basilica of Notre-Dame de Fourvière",
      "note": "Work on this basilica, designed by Pierre Bossan, began in 1872, partly in thanks that Lyon had been spared in the war of 1870. Mockers called it the upside-down elephant. Today more than two million tourists come every year.",
      "noteDe": "Ab 1872 entstand diese Basilika nach Plänen von Pierre Bossan, auch als Dank dafür, dass Lyon im Krieg von 1870 verschont blieb. Spötter nannten sie den umgedrehten Elefanten. Heute kommen jedes Jahr mehr als zwei Millionen Touristen.",
-     "img": null,
+     "img": "next/photos/fr/lyon-sight0.jpg",
      "sources": [
       {
        "name": "Wikipedia (fr): Basilique de Fourvière",
